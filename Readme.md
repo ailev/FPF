@@ -69,9 +69,13 @@ Choose a task for which you can judge whether the answer lets someone do the wor
 
 To judge the effect on the same tasks, compare results under conditions that matter and account for how often those tasks occur and what their errors and corrections cost. To decide whether to adopt the workflow, include the work each arrangement would create or remove, such as review, training or repeated corrections. A result on one task may already expose a defect or settle that task. To make a claim across the workload, use evidence or justified bounds covering the differences that could change the decision. [Design a comparison for its intended use](https://fpf.tools/G.9:4.2).
 
+## What changed on 5 December 2026
+
+The preceding edition connected advice to the control mantra. The return from advice now explicitly covers the choice to take up new work as well as action on an existing commitment. A sufficient explanation can still complete the request. In the archive migration example, evidence from another source may establish compatibility. If the agreement also requires a named test, that test remains due unless a substitute or exception is authorized. [Previous edition](https://github.com/ailev/FPF/commit/ad8a67906d48ebaa3923b2fe67365784dca92c99) · [Advice and evidence, §§4.2–4.4](https://fpf.tools/C.11.DUA#C.11.DUA:4.2) · [Archive migration, §5.6](https://fpf.tools/C.43#C.43:5.6)
+
 ## What is available
 
-**FPF Core** contains 408 patterns in 19.339 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 408 patterns in 19.340 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
