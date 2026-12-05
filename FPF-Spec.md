@@ -60674,6 +60674,8 @@ Apply the same appraisal to any prescribed record. If it has binding force, dist
 
 Finish when the recipient has the warranted answer and continuation for the present question, including a justified stop when necessary. Reopen when the receiving use, possible consequence, feasible means, source basis or information opportunity changes materially.
 
+If it is still unclear how a recommendation could take effect in the work, use **C.43:4.3–4.6** to connect it to a decision or an action already required, the means of acting in time, and the consequences that could call for revision. To explain what happened, trace which advice reached the recipient, what they actually did, and what the evidence supports about its effect (**C.43:4.1–4.2**).
+
 #### C.11.DUA:4.5 - Keep recognition and assurance about the same advice
 
 The opening and worked situations help the reader recognize a consequential demand and repair it. The checklist below tests that same advice and the work it demands. It does not introduce a separate admission record or require every use to undergo a new review.
@@ -95911,6 +95913,8 @@ To explain how an existing control arrangement can behave, recover the installed
 **Assess the situation → construct possible continuations → compare and choose → realize the action → examine what happened → revise the continuation.**
 
 Each phrase recalls a relation developed above. Assessment is sufficient relative to the choice. Alternatives include future conditional actions. Comparison includes the consequences and means of the whole continuation. Realization connects a decision to a change in the subject. Examination supplies evidence for the next use. Revision follows the dependency whose basis changed.
+
+When offering advice is one possible intervention, ask what following it would make possible, whose work it would require or displace, and when the recipient could use it. If you still need to decide whether that work is worthwhile or when to suggest it, use **C.11.DUA** with §4.3–4.4.
 
 Use the mantra to locate the unresolved connection, then work there. A new observation can send reasoning to the model, a resource constraint to the alternatives, or a changed purpose to the comparison basis. Several answers can be refined together. The arrows give a teaching order, not a one-pass workflow or a required first step. Use the fuller explanation and subject Methods when a remembered phrase no longer supplies the needed operation.
 
