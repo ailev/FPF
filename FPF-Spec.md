@@ -140446,17 +140446,17 @@ For a new decision, recover the particular assertion, its sources and its scope.
 
 **Earlier published headings.** The following titles open the edition that defined the older records. Use the interpretation above for a record made under that edition.
 
-> #### [C.23 - MethodFamily Evidence & Maturity (Method‑SoS‑LOG)](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#c23---methodfamily-evidence--maturity-methodsoslog)
+> #### [“C.23 - MethodFamily Evidence & Maturity (Method‑SoS‑LOG)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#c23---methodfamily-evidence--maturity-methodsoslog)
 >
-> #### [C.23:4.3 - Maturity ladder (poset, not a scalar; Description, not Spec)](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#c2343---maturity-ladder-poset-not-a-scalar-description-not-spec)
+> #### [“C.23:4.3 - Maturity ladder (poset, not a scalar; Description, not Spec)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#c2343---maturity-ladder-poset-not-a-scalar-description-not-spec)
 >
-> #### [G.8 - Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g8---package-method-family-admissibility-rules-and-maturity-ladders-sos-log)
+> #### [“G.8 - Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g8---package-method-family-admissibility-rules-and-maturity-ladders-sos-log)
 >
-> #### [G.8:4 - Solution — Publish SoS‑LOG bundles and maturity cards as UTS‑citable kit](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g84---solution--publish-soslog-bundles-and-maturity-cards-as-utscitable-kit)
+> #### [“G.8:4 - Solution — Publish SoS‑LOG bundles and maturity cards as UTS‑citable kit”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g84---solution--publish-soslog-bundles-and-maturity-cards-as-utscitable-kit)
 >
-> #### [G.8:4.5 - Maturity ladder as a citable poset (published card)](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g845---maturity-ladder-as-a-citable-poset-published-card)
+> #### [“G.8:4.5 - Maturity ladder as a citable poset (published card)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g845---maturity-ladder-as-a-citable-poset-published-card)
 >
-> #### [G.12:4.9.5 - `G.12:Ext.MaturityLadderPanel` — maturity view](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g12495---g12extmaturityladderpanel--maturity-view)
+> #### [“G.12:4.9.5 - `G.12:Ext.MaturityLadderPanel` — maturity view”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g12495---g12extmaturityladderpanel--maturity-view)
 
 #### G.8:4.6 - Interfaces (minimal I/O standard; conceptual)
 
