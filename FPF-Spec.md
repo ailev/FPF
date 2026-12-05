@@ -30,7 +30,7 @@ The pattern bodies contain the normative Solutions, boundaries, worked examples 
 | Practical entries | Shows examples of applying one pattern and selected cards for work that uses several. Each example points to the patterns it uses. |
 | Decide Whether FPF Fits | Distinguishes suitable FPF use from cases better served by a narrower method, domain source, or ordinary conversation. |
 | When Several Transformation Flows Form One Network | Connects project, reasoning, evidence, and publication flows without collapsing their different results. |
-| Perform several levels of work through one action | Connects constituent performance, encompassing work, capability and resources; shows when a changed whole requires a different action. |
+| How one action contributes to encompassing work | Connects constituent performance, encompassing work, capability and resources; shows when a changed whole requires a different action. |
 | Recover a lost path from outside use to recursive builders | Traces a needed result back from its intended use to construction, work and the means available to the builders. Use the relevant pattern at the first unsupported step. |
 | One-Minute Example | Shows the ordinary question-to-pattern-to-result rhythm in a compact case. |
 | What FPF Is | Defines FPF as a transdisciplinary pattern language and reasoning architecture. |
@@ -451,8 +451,8 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | D.1 | **Clarify an Ethical Claim's Value Basis (Value Plurality)** | Stable | Makes the ethical claim or question, affected EntityOfConcern, value concern, and intended use explicit. Qualifies the basis of an ethical judgement and uses a frame or evidence return for the reasoning or reliance that needs it. | **Builds on:** E.2, A.1, A.7. **Coordinates with:** D.2, D.3, D.4, D.5, A.10, B.3, C.11, C.11.DUA. |
-| D.2 | **Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)** | Stable | Use when an action, policy or change to a system or method may affect who benefits, who bears a cost or risk, or who is responsible. Trace how the change reaches the parties concerned, including through a shared service or membership in overlapping groups. | **Builds on:** D.1, A.1, B.1, C.30.ILC. **Coordinates with:** D.3, D.4, D.5, A.15, A.3.4, C.16. |
-| D.3 | **Describe an Ethical Conflict Across Levels or Scopes** | Stable | Use when ethical claims conflict, require a trade-off or leave a priority unresolved. The claims can concern the same people under the same conditions. Relate each claim to the affected entity, its value premise, the consequences and their timing. A brief note can suffice. Identify the account when another reader needs to cite, compare or revise it. Keywords: interlevel ethical conflict. | **Builds on:** D.1, D.2, A.1, A.14, C.13. **Coordinates with:** E.10.ROLE, D.4, C.2.1, E.17, C.30.ILC, C.16, A.10, B.3. |
+| D.2 | **Identify Who May Benefit or Bear Harm** | Stable | Use when an action, policy or change to a system or method may affect who benefits, who bears a cost or risk, or who is responsible. Trace how the change reaches the parties concerned, including through a shared service or membership in overlapping groups. | **Builds on:** D.1, A.1, B.1, C.30.ILC. **Coordinates with:** D.3, D.4, D.5, A.15, A.3.4, C.16. |
+| D.3 | **Describe the Claims and Grounds of an Ethical Conflict** | Stable | Use when ethical claims conflict, require a trade-off or leave a priority unresolved. The claims can concern the same people under the same conditions. Relate each claim to the affected entity, its value premise, the consequences and their timing. A brief note can suffice. Identify the account when another reader needs to cite, compare or revise it. Keywords: ethical conflict, competing claims, affected parties. | **Builds on:** D.1, D.2, A.1, A.14, C.13. **Coordinates with:** E.10.ROLE, D.4, C.2.1, E.17, C.30.ILC, C.16, A.10, B.3. |
 | D.4 | **Ethical Mediation and Decision Use** | Stable | Use an already described ethical conflict to develop feasible alternatives and compare them under the stated value premises. Return a supported recommendation, conditional continuation, refusal or impasse, with any inquiry or neighboring-pattern return that the decision needs. | **Builds on:** D.3, C.11. **Coordinates with:** D.5, A.10, B.3, C.28, C.30.ILC, A.20, A.21. |
 | D.5 | **Bias Audit and Ethical Assurance** | Stable | Start from the bias, fairness or impact question and intended use. A qualified metric comparison or bounded finding can suffice. Choose audit depth and further inquiry from the claim that will rely on the result; causal and assurance conclusions retain their own support requirements. | **Builds on:** D.1, D.4, E.5.4. **Coordinates with:** A.10, B.3, C.16, C.28, E.13. |
 
@@ -943,7 +943,7 @@ Decide which conclusion about the entity is needed. To date its first existence,
 
 Missing agency basis, Work granularity, production-participation predicate, identity-specification or inception basis, completion criterion or applicability, boundary or composition facts, or required substrate is a branch-local blocker. Actual change, output or result, identifier allocation, evidence, delivery and acceptance remain separate claims.
 
-## Perform several levels of work through one action
+## How one action contributes to encompassing work
 
 While adding an amount to a customer's running total, an agent can be calculating that total and preparing the report that contains it. These are related descriptions of the work being performed through the action. The report can still be unfinished. Earlier data collection supplies an input; it need not be taking place during the addition.
 
@@ -8676,7 +8676,7 @@ CommitmentConflictInputClaim:
 
 A rule can settle priority from the duties' content and due times. Use the issuer information only when selection depends on origin or authority. For a joint declaration keep the contributors to that act together. For several required approvals identify each act and who was entitled to make it. These conflict inputs stay outside commitment identity by default. Each authority relation must already obtain under its own predicate, and each selecting rule must be current and applicable to this selection use under the pattern that defines it. If this selection use requires an authority relation or selecting rule and that input is unavailable or no current pattern defines it, put its exact unresolved result in `unresolvedInputRefs`, such as `missing-governor[commitment conflict authority relation]` or `missing-governor[commitment conflict selecting rule]`. An optional field means that the input is not required for this use; it never licenses dropping a required input.
 
-For an interlevel ethical conflict, use D.3 to map the conflict and D.4 for mediation or decision use. When an explicit choice among already available options is current, C.11 supplies the `ChoiceRule` and `ChoiceResult`. Otherwise apply the direct pattern for the claimed conflict result; if none exists, return `missing-governor[commitment conflict resolution]`.
+For an ethical conflict, use D.3 to map the conflict and D.4 for mediation or decision use. When an explicit choice among already available options is current, C.11 supplies the `ChoiceRule` and `ChoiceResult`. Otherwise apply the direct pattern for the claimed conflict result; if none exists, return `missing-governor[commitment conflict resolution]`.
 
 Evidence used only to measure or verify the duty belongs to the support for the assertion. An evidence-producing or evidence-retaining duty instead names that production or retention content among its duty referents.
 
@@ -8816,7 +8816,7 @@ policy mentions one system-role kind
 
 - An individual-duty assertion must establish the applicable rule and actual instituting basis. A generic policy statement can remain sufficient when no individual duty is being asserted.
 - Domains with another instituting basis need the pattern that defines that basis. Until then, return the `missing-governor` result.
-- Conflict resolution remains outside this pattern. Preserve each current commitment plus the exact source, independently obtaining authority relation, and selecting rule required by the named conflict or choice use; apply D.3/D.4 for an interlevel ethical conflict, C.11 for an explicit choice among available options, or return `missing-governor[commitment conflict resolution]` when no direct result rule exists.
+- Conflict resolution remains outside this pattern. Preserve each current commitment plus the exact source, independently obtaining authority relation, and selecting rule required by the named conflict or choice use; apply D.3/D.4 for an ethical conflict, C.11 for an explicit choice among available options, or return `missing-governor[commitment conflict resolution]` when no direct result rule exists.
 
 ### A.2.8:11 - Rationale
 
@@ -21707,7 +21707,7 @@ Use the simpler direct clarification when it already settles the action. Reopen 
 - **C.2.1** supplies designation, interpretation and EntityOfConcern distinctions.
 - **A.6.3.RT** changes representation while preserving the EntityOfConcern; **A.6.4** governs bounded use across a change of that object.
 - **B.5.EA** articulates a distinction from experience while preserving the source participant's correction.
-- **B.1.5.EW** recovers how constituent actions enact the encompassing work; a change of reference position is not itself a change of Method level.
+- **B.1.5.EW** recovers how constituent actions enact the encompassing work; a change of reference position is not itself a change in the scale of Method composition.
 - **A.15.10** recovers a transferred or interrupted continuation. Use this method when an unresolved agent-relative expression prevents that continuation.
 
 ### A.6.P.RI:End
@@ -29536,7 +29536,7 @@ The five characteristics are FPF engineering choices. A domain profile develops 
 *   **Coordinates with:**
     * `B.2 Meta-Holon Transition (MHT)`: Changed supervision and a documented agency-characteristic threshold crossing can raise a whole-reidentification question about an established prior whole. B.2 first tests whether that whole's identity rule accommodates the change and whether the whole meets the receiving use. Only an established transition warrants the MHT declaration.
     * `B.3 Trust & Assurance Calculus`: A profile can supply evidence-backed characteristic results when a named reliability, safety or other assurance argument uses them. Retain each result’s bearer, scale and basis; the didactic Grade is not the assurance input.
-    * `D.2 Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)`: For a multilevel ethical concern, name the local gain, possible loss, affected levels or scopes and next subject question. State responsibility or accountability separately under the rule defining that relation and its participants; use an agency-characteristic input only if that rule calls for it.
+    * `D.2 Identify Who May Benefit or Bear Harm`: For an ethical concern about the effects of an action, name the local gain, the parties who may bear a loss, how the action could affect them and the question that still needs answering. State responsibility or accountability separately under the rule defining that relation and its participants; use an agency-characteristic input only if that rule calls for it.
 
 ### A.13:End
 
@@ -34134,7 +34134,7 @@ If the useful method is already being considered, continue with selection or app
 
 A searchable library helps someone who has begun to search. A well-written description helps someone who reaches and understands it. Neither ensures that a familiar, apparently adequate way of working will make room for a relevant alternative.
 
-The missed relation may be between levels of work. A component can function correctly while its contribution no longer serves the larger task. Conversely, improving a constituent capability can be more useful than replacing the whole method. Unless that relation is noticed, the practitioner may keep optimizing the wrong contribution.
+What was missed may be how the constituent work contributes to the larger task. A component can function correctly while its contribution no longer serves the larger task. Conversely, improving a constituent capability can be more useful than replacing the whole method. Unless that relation is noticed, the practitioner may keep optimizing the wrong contribution.
 
 Prompting creates its own problem. Frequent recommendations interrupt work, consume interpretation time and can turn an adequate answer into an unnecessary procedure. The practical question is where and how to make a useful possibility apparent, while preserving the option to continue without it.
 
@@ -42799,7 +42799,7 @@ HolonAggregationClaim@Context:
   partRelationRefs:
   constructionBasisRef?
   selectedStructureRef?
-  wholeLevelCharacteristicRefs?
+  wholeCharacteristicRefs?
   assuranceGroundingRef?
   neighboringNonPartRelationRefs?
   mathLensOrRepresentationRef?
@@ -43737,7 +43737,7 @@ Many useful aggregates are not simple unordered wholes. A manufacturing sequence
 
 ### B.1.4:1.1 - Problem
 
-Confusing these relations produces four recurring errors. First, `SerialStepOf` or another ordered relation is read as ordinary parthood, so changing the order looks harmless even when the aggregate meaning changes. Second, a phase label is read as a new holon level or a new whole, so identity change is hidden instead of handled by whole reidentification. Third, design-time plans, possible method order, run-time histories, and evidence windows are folded together as one sequence. Fourth, a user treats mathematical notation as the represented object or relation, without establishing the correspondence needed for the bounded use.
+Confusing these relations produces four recurring errors. First, `SerialStepOf` or another ordered relation is read as ordinary parthood, so changing the order looks harmless even when the aggregate meaning changes. Second, a phase label is read as a difference in composition scale or the appearance of a new whole, so identity change is hidden instead of handled by whole reidentification. Third, design-time plans, possible method order, run-time histories, and evidence windows are folded together as one sequence. Fourth, a user treats mathematical notation as the represented object or relation, without establishing the correspondence needed for the bounded use.
 
 The resulting aggregate is unusable for the proposed claim: the user cannot tell which carrier is being followed, which positions or phases are included, which relation is ordered, which time window is covered, whether gaps or overlaps matter, or which pattern must carry a stronger work, resource, transformation, evidence, or whole-reidentification claim.
 
@@ -43902,7 +43902,7 @@ Union counts a shared instant once when intervals overlap. Its set-based policy 
 | --- | --- | --- |
 | Notation becomes ontology | `Gamma_ctx`, `Gamma_time`, graph, or algebra wording is treated as the in-life object or relation. | Recover the ordered or temporal relation first, then treat notation as a selected expression. |
 | Sequence becomes work | A method order, plan order, document order, or performed-work history is treated as the same thing. | Name the claim and use the applicable method, description, work-plan, dated-Work, or evidence pattern. |
-| Phase becomes level | A phase label is used as a new system level or a new whole. | Recover the subject first: C.2.1 identity/edition law for an episteme, A.15.1 for Work, or the carrier's identity rule and proper `PhaseOf` for another enduring individual. Open whole reidentification only when that question remains current. |
+| Phase becomes level | A phase label is used as a change of System composition or the appearance of a new whole. | Recover the subject first: C.2.1 identity/edition law for an episteme, A.15.1 for Work, or the carrier's identity rule and proper `PhaseOf` for another enduring individual. Open whole reidentification only when that question remains current. |
 | Coverage becomes authority | A complete-looking timeline is treated as sufficient evidence or currentness. | Use the applicable evidence, source-currentness, and temporal-adequacy patterns when those claims are current. |
 
 ### B.1.4:6 - Conformance Checklist
@@ -43921,7 +43921,7 @@ Union counts a shared instant once when intervals overlap. Its set-based policy 
 | Overread | Repair |
 | --- | --- |
 | A sequence is treated as physical parthood. | Recover ordered relation refs and use contextual aggregation; use part-whole patterns only for part-whole claims. |
-| A phase label is treated as a new system level. | Recover the carrier identity and phase relation. If a clear whole-reidentification question remains, use `B.2` directly; use `B.2.P` first only when emergence-family wording hides the claim kind. |
+| A phase label is treated as a change in the scale of System composition. | Recover the carrier identity and phase relation. If a clear whole-reidentification question remains, use `B.2` directly; use `B.2.P` first only when emergence-family wording hides the claim kind. |
 | A planning order is treated as performed work. | Use `A.15.2` for work plan and `A.15.1` for dated work occurrence. |
 | A resource total is inferred from temporal coverage without its resource-accounting rule. | Establish the resource claim under `B.1.6`. One account may state both the independently supported temporal and resource results. |
 | A diagram or table substitutes for the independently represented object or relation. | Establish that subject and the representation correspondence. A diagram or table may present or return the aggregate result; its form alone establishes neither the represented facts nor their identity. |
@@ -51113,7 +51113,7 @@ Probabilistic program development also uses refinement and abstraction as conver
 
 ### B.5.MR:12 - Relations
 
-Use B.5.TC for comparisons of theoretical accounts, C.2.1 for the identity and grounding of epistemes, C.29 for a mathematical representation and its correspondence, B.1 for reasoning across holonic scales, and C.37.MM for coordinating and handing on models. E.10.D2 governs the use of a description as a specification. F.19 helps recover assertions from their expression. F.17:12.6 and F.18:4.5 give the names for both directions and their ordered levels.
+Use B.5.TC for comparisons of theoretical accounts, C.2.1 for the identity and grounding of epistemes, C.29 for a mathematical representation and its correspondence, B.1 for reasoning across composition scales, and C.37.MM for coordinating and handing on models. E.10.D2 governs the use of a description as a specification. F.19 helps recover assertions from their expression. F.17:12.6 and F.18:4.5 give the names for both directions and their ordered levels.
 
 ### B.5.MR:End
 
@@ -72650,7 +72650,7 @@ Architecture work may use C.29-local descriptions for graph, flow, control, stru
 | `MLU.Description@ArchitectureLCA` | layered control structure or multi-rate control model | planner, regulator, plant, observer, feedback timing, and externality separation | stability or causal-use questions require their dynamics, evidence, and `C.28` basis |
 | `MLU.Description@EpiplexityStructuralInformation` | bounded-observer structural information or two-part code | learnable reusable structure versus residual or unmodeled structure | establish any utility, assurance, out-of-distribution guarantee, or causal-proof claim through its subject pattern |
 | `MLU.Description@RGArchitecture` | scale map over architecture descriptions, fixed-point or basin metaphor, or declared coarse-graining map | scale-stability of an architecture vector and exploding exceptions | a literal physical-RG claim requires its domain theory |
-| `MLU.Description@MultilevelLearningFrustration` | multilevel learning over structurally renormalizable descriptions, frustrated optimization landscape, or variational residual model | residual-reducing architecture moves across declared scopes or holon levels | a project-wide optimization claim requires a separately justified global function |
+| `MLU.Description@MultilevelLearningFrustration` | multilevel learning over structurally renormalizable descriptions, frustrated optimization landscape, or variational residual model | residual-reducing architecture moves across declared scopes or composition scales | a project-wide optimization claim requires a separately justified global function |
 
 `MLU.Description@RGArchitecture` applies only when the use names a declared aggregation scope, scale variable or scale window, coarse-graining rule, preserved structure, lost structure, source-return condition, declared use, and stop condition. Include a blocked overread only when it passes F.19's plausible-reader test. If the claim becomes a scale-preference claim, `C.31.ASAP` governs the architecture preference side; C.29 keeps the declared mathematical-lens use.
 
@@ -72687,7 +72687,7 @@ R_l : A_l -> A_{l+1}
 
 The index `_l` selects the aggregation scope declared for this representation. State which parts form the whole at that scope and which distinctions the coarse-graining rule leaves open for the requested inference. The index can group system components while the referenced work or specification concerns a different whole. Use the relation to that work or specification when its result supplies a premise. Return to the finer account when a distinction it retains changes the conclusion.
 
-`MLU.Description@MultilevelLearningFrustration` applies only when the use names declared holon levels or declared scopes, a mapping between them, conflicting constraints or residuals, preserved structure, lost structure, and the nearest neighboring FPF pattern for any measurement, causal, evidence, assurance, work, selected-set, or decision claim.
+`MLU.Description@MultilevelLearningFrustration` applies only when the use names declared composition scales or declared scopes, a mapping between them, conflicting constraints or residuals, preserved structure, lost structure, and the nearest neighboring FPF pattern for any measurement, causal, evidence, assurance, work, selected-set, or decision claim.
 
 Content of a multilevel-learning and frustration description, using an adequate existing account where available:
 
@@ -75961,7 +75961,7 @@ For an architecture-description claim, record its C.2.1 identity and only the vi
 | A multi-view description set has functional, deployment, control, and evidence-reuse views. | Identify every description episteme separately, including its EntityOfConcern and scheme. Each cited view also names its viewpoint and obtaining conformance relation; an `ArchitectureDescriptionViewUseClaim` records how the views are used in the set. Evidence-reuse claims do not stay inside C.30.AD. |
 | A plant safety architecture description combines control, deployment, evidence, and operator-view material. | `C.30.AD` records description identities, view conformance, description-set use, and correspondence among views. Use `C.30.LCA` for the control view and `A.10`, `G.6`, or `B.3` for evidence or assurance. If a system-role assignment, F.6 Work attribution, authority, allocation, or responsibility is claimed, cite its separate direct relation, or record the missing governor if a rule needed to state or test that claim is absent. |
 | A product-line platform document reuses module-interface, variability, and deployment views across products. | `C.30.AD` records description epistemes, architecture claims carried as content, structural views, and source-to-use paths for reused views. A source-return condition is added only when a product-specific use exceeds the declared reuse boundary. `A.6.M` normalizes module-interface claims and routes any proposed direct relation; `C.31.RSA` accounts reusable structure or bespoke residue only after structure refs and accounting frame are declared. |
-| A multi-view architecture description says local optimization at one declared holon level creates frustration in another. | `C.30.AD` records set use, correspondence, and each view use boundary. Use `C.30.ILC` for the residual; use `C.29` only when the description contains a recoverable level or scale mapping with preserved and lost structure. |
+| A multi-view architecture description says local optimization at one declared composition scale creates frustration in another. | `C.30.AD` records set use, correspondence, and each view use boundary. Use `C.30.ILC` for the residual; use `C.29` only when the description contains a recoverable level or scale mapping with preserved and lost structure. |
 | An operations model groups individual queues and interactions into three broad bands. | Name the operating subject, the fine and coarse description structures, the grouping map, the distinctions preserved and lost, and the use of the three-band view. This establishes a coarser description, not three subject levels. Use `C.30.STRAT`, `C.29`, `A.22`, or `C.30` only if their separate subject or model claims are needed and supported. |
 | An architecture document compares residual-reducing candidate decompositions or optimization moves. | Record with `C.30.AD` only the description or publication use of that comparison. Use `C.32.MLAO` for residual-reducing frames, `C.32` for candidate palettes, `A.19.CPM` or `A.19.SelectorMechanism` for comparison and selector-policy use, `C.18` or `C.19` for archives, fronts, and current-pool treatment, `G.5` for selected-set result declaration, and `C.11` for final local choice. For a measurement claim, use the pattern that defines or tests the measured characteristic and result. |
 | A review note, dashboard, or generated report describes gaps in an architecture description rather than the architecture itself. | Treat the second description as its own `U.Episteme` and name its source, representation, publication, review, or evaluation relation. Keep the path to the first description and its EntityOfConcern visible without treating either description as architecture, residual, decision, or proof. |
@@ -76607,7 +76607,7 @@ Use this pattern when a source uses a compact architecture or stratification lab
 
 Typical labels are `layer`, `level`, `tier`, `stack`, `ladder`, `rung`, structural uses of `vertical` or `horizontal`, and architecture-operation words such as `block`, `expert`, `cache`, `router`, and `gate`.
 
-**What goes wrong if missed.** A useful local label is treated as ontology. A `layer` is assumed to be a holon level, control layer, publication layer, scale window, or module boundary without deciding which. A `stack` is treated as architecture; a `block` as a module; an `expert` as a system-role kind or performer; a `cache` as a state or memory relation; a `router` as a decision policy; a `gate` as a gate decision. Word shape establishes none of these.
+**What goes wrong if missed.** A useful local label is treated as ontology. A `layer` is assumed to be a composition scale, control layer, publication layer, scale window, or module boundary without deciding which. A `stack` is treated as architecture; a `block` as a module; an `expert` as a system-role kind or performer; a `cache` as a state or memory relation; a `router` as a decision policy; a `gate` as a gate decision. Word shape establishes none of these.
 
 **What this buys.** The reader can keep the source word while making its meaning and safe use explicit. Once the object, relation, or claim is clear, use the pattern that defines, constrains, or tests it.
 
@@ -76690,7 +76690,7 @@ The note is neither the selected structure nor the relation, claim, publication,
 
 **Functional layers and modular levels.** A functional layer groups functions by what they contribute or are intended to achieve. A module interface states conditions under which another module can use or replace what it supplies. To speak of modular levels, name the order, such as enclosure by a composite module or an acyclic dependency among modules. Two peers may exchange data through a well-defined interface. Their exchange alone supplies no higher or lower module. Dependencies can leave some modules unordered. When a numbered level for each module matters, state how the levels are assigned. A functional layer can span several modules and a module can serve several functions. Use A.6.F for the functional contribution and A.6.M for the module and interface claims.
 
-**Composition, extent and model abstraction.** A system-composition level locates an identified system along a stated chain of integrated components. Physical size requires a named quantity, such as length, and a basis for comparison. For a Method, Work, episteme or discipline, recover the composition relation for that kind. A system level can thus identify a scale of System composition. A stack of Methods can identify scales of Method composition when its Methods actually stand in those relations. Following several such chains in one inquiry requires the links that connect them. When a number is used for a level, recover the ordering and the reference whole. A composition with several branches need not give all participants one common ranking. Model abstraction compares what two models admit for the same inquiry under B.5.MR.
+**Composition, extent and model abstraction.** Moving from a component to its enclosing System changes the scale of System composition. Physical size requires a named quantity, such as length, and a basis for comparison. For a Method, Work, episteme or discipline, recover the composition relation for that kind. A source can give a numbered system level when it specifies the reference whole and its rule for assigning levels. A stack of Methods can identify scales of Method composition when its Methods actually stand in those relations. Following several such chains in one inquiry requires the links that connect them. When a number is used for a level, recover the ordering and the reference whole. A composition with several branches need not give all participants one common ranking. Model abstraction compares what two models admit for the same inquiry under B.5.MR.
 
 In a functional account, *functional layer* names the local kind of grouping defined by its organizing contribution. Identify a particular grouping through its organizing function, its membership criterion and the functions included in that design or operation. Different Methods can realise the same functional layer. When the source uses *layer* to designate the repeatable Method itself, identify that Method under A.3.1. Call the Method composite when its construction admits the specified constituent Methods and organizes their contributions under B.1.5.CM. If the layer denotes a functional grouping, the composition claim concerns its implementing Method. Membership of that Method in a further encompassing Method needs its own basis. A supervisor's command to a controller may establish a control relation across layers while both perform separate Methods. Use C.30.LCA or C.32.LCA for that relation. Library.Reference:6.2.2 collects the working terms for these different uses.
 
@@ -78189,7 +78189,7 @@ Use this pattern when a project situation contains a cross-scope architecture re
 "Local agent autonomy conflicts with the control or policy scope."
 "At one scale window the architecture is stable; at the next, bespoke bridges appear."
 "The team optimizes latency, but the evidence or assurance scope becomes unrepairable."
-"We may need to add, split, or mediate a declared holon level, declared scope, control layer, interface grammar, work scope, or evidence scope, but it is not clear which architecture move is admissible."
+"We may need to add, split, or mediate a constituent or encompassing whole, a declared scope, a control layer, interface grammar, work scope, or evidence scope, but it is not clear which architecture move is admissible."
 ```
 
 **First-minute use slice.** After an assembly team retunes its arm controllers, individual arms finish faster. The team also reports more cell stoppages and more audit exceptions. The engineer takes the assembly cell as the holon of interest and separates the two decisions.
@@ -78199,60 +78199,60 @@ Use this pattern when a project situation contains a cross-scope architecture re
 
 A documented timing incompatibility rules out timely acknowledgement through that interface. If timely acknowledgement is required, the specified exchange cannot meet that requirement. Carry this finding into redesign when a different arrangement is commissioned. If timeout with a fallback is permitted, check whether that alternative meets the cell’s need. Evidence that the interface caused a particular stop warrants addressing that occurrence. The aggregate counts alone leave both diagnoses open. A mediator or changed control layer becomes a candidate when the diagnosed coupling calls for it. Use C.30.ASV when its structural view is needed.
 
-The first result names the affected holon levels or scopes, the structure that carries them, the residual-bearing locus, any attempted local repair or reason for its insufficiency, and the first warranted architecture move. An adequate ordinary explanation can finish the question. `CrossScopeArchitectureResidualTriageRecord@Context` can organize the result when its fields help the receiving use.
+The first result names the affected composition scales or scopes, the structure that carries them, the residual-bearing locus, any attempted local repair or reason for its insufficiency, and the first warranted architecture move. An adequate ordinary explanation can finish the question. `CrossScopeArchitectureResidualTriageRecord@Context` can organize the result when its fields help the receiving use.
 
 The primary `EntityOfConcern` is the cross-scope or interlevel architecture residual in the described holon or holon family for a named architecture concern and intended use. The described holon may be an admitted system, organization-as-system, episteme, work occurrence, discipline, or another admitted holon kind. Publication-family material uses the episteme and publication patterns. A MethodDescription is an episteme; a Method uses `A.3.1` and the relations claimed for it.
 
 A phrase in a description, a diagram label, or a mathematical-lens output may make the residual visible, but it is not the residual itself and does not become the center of this pattern.
 
-`InterlevelConflict@Context` applies when two or more declared holon levels, declared scopes, or level-bearing structure relations of the same described holon or holon family impose incompatible or tensioned constraints, objectives, admissibility conditions, tempos, resource allocations, information-transfer relations, or assurance requirements.
+`CrossScopeArchitectureConflict@Context` applies when two or more declared composition scales, declared scopes, or relations between affected structures of the same described holon or holon family impose incompatible or tensioned constraints, objectives, admissibility conditions, tempos, resource allocations, information-transfer relations, or assurance requirements.
 
-Examples include declared system levels, declared episteme levels, aggregation scopes, typed control layers, declared organizational scopes, work scopes, evidence scopes, system scopes, environment scopes, description-use scopes, publication-use scopes, or other declared scopes.
+Examples include scales of System or episteme composition, aggregation scopes, typed control layers, declared organizational scopes, work scopes, evidence scopes, system scopes, environment scopes, description-use scopes, publication-use scopes, or other declared scopes.
 
-A selected structure matters here only when it carries, separates, or relates the declared levels or scopes. A conflict between structures belongs in C.30.ILC only when those structures are assigned to different declared holon levels, declared scopes, scale windows, or coarse-graining steps; a conflict confined to the same level and scope, or one whose relevant assignment remains unknown, belongs elsewhere until that cross-level or cross-scope basis is recovered.
+A selected structure matters here only when it carries, separates, or relates the declared composition scales or scopes. A conflict between structures belongs in C.30.ILC only when those structures are assigned to different declared composition scales, declared scopes, scale windows, or coarse-graining steps; a conflict confined to the same composition scale and scope, or one whose relevant assignment remains unknown, belongs elsewhere until that cross-level or cross-scope basis is recovered.
 
-`FrustrationResidual` applies when a persistent cross-scope or interlevel residual remains after local repairs have been attempted or deemed insufficient: local optimization in one declared holon level or declared scope improves local fit while degrading, blocking, or destabilizing another declared holon level, declared scope, or level-bearing structure relation.
+`FrustrationResidual` applies when a persistent cross-scope or interlevel residual remains after local repairs have been attempted or deemed insufficient: local optimization at one composition scale or declared scope improves local fit while degrading, blocking, or destabilizing another declared composition scale, declared scope, or relation between affected structures.
 
-`ComplexityGrowthPressure` is admitted only as conditional architecture pressure: reducing an interlevel residual may require adding, splitting, mediating, or stabilizing a declared holon level, declared scope, aggregation scope, interface grammar, control loop, evidence scope, work-method scope, abstraction scope, source-return scope, or declared system level when that special case is being claimed. It is not a claim that complexity is good or that complexity necessarily grows.
+`ComplexityGrowthPressure` is admitted only as conditional architecture pressure: reducing an interlevel residual may require adding, splitting, mediating, or stabilizing a constituent at an identified composition scale, declared scope, aggregation scope, interface grammar, control loop, evidence scope, work-method scope, abstraction scope, source-return scope, or System constituent when System composition is at issue. It is not a claim that complexity is good or that complexity necessarily grows.
 
 **Entry condition.** For the described holon in context, name:
 
-- declared holon levels or declared scopes;
+- declared composition scales or declared scopes;
 - the selected structure or architecture structure kind that carries them;
 - one residual-bearing locus;
 - one first admissible architecture move or a supported `noArchitectureMove` result.
 
 If any cannot be named, keep the issue at ordinary problem framing or `ProblemCard@Context`; do not claim `CrossScopeArchitectureResidualTriageRecord@Context` yet.
 
-What goes wrong if C.30.ILC is missed: a local improvement, control layer, scale label, interface grammar, or evidence reuse is treated as whole-holon architecture adequacy while the residual moves into another declared holon level or declared scope.
+What goes wrong if C.30.ILC is missed: a local improvement, control layer, scale label, interface grammar, or evidence reuse is treated as whole-holon architecture adequacy while the residual moves to another composition scale or declared scope.
 
-What this buys: the practitioner can keep conflict or frustration language as an entry label while naming the residual-bearing locus, the affected declared holon levels or scopes, the selected structure that carries them, any local repair or reason for its insufficiency, and one first architecture move or sufficient `noArchitectureMove` result.
+What this buys: the practitioner can keep conflict or frustration language as an entry label while naming the residual-bearing locus, the affected declared composition scales or scopes, the selected structure that carries them, any local repair or reason for its insufficiency, and one first architecture move or sufficient `noArchitectureMove` result.
 
-`Interlevel conflict` and `frustration` may appear in ordinary project descriptions, but the conforming record describes the residual through declared holon levels or declared scopes, the selected structure that carries them, and a residual-bearing locus. The pattern does not create a generic level scale or `U.Frustration`.
+`Interlevel conflict` and `frustration` may appear in ordinary project descriptions, but the conforming record describes the residual through declared composition scales or declared scopes, the selected structure that carries them, and a residual-bearing locus. The pattern does not create a generic level scale or `U.Frustration`.
 
-It asks which declared holon level, declared scope, aggregation scope, control layer, organizational scope, work scope, evidence scope, system scope, environment scope, scale window, interface grammar, allocation boundary, publication section, or source-return condition bears the residual. When a level concerns holon composition, identify the kind of whole involved, its constituents and the relation the residual depends on. A system, a body of knowledge or an occurrence of Work can each have relevant constituents. Comparing a service model with a less detailed model of the same service raises a different question. Which relevant distinctions does the second model still carry? Use B.5.MR if the comparison is one of refinement.
+It asks which declared composition scale, declared scope, aggregation scope, control layer, organizational scope, work scope, evidence scope, system scope, environment scope, scale window, interface grammar, allocation boundary, publication section, or source-return condition bears the residual. For a composition scale, identify the kind of whole, its constituents and the relation the residual depends on. A system, a body of knowledge or an occurrence of Work can each have relevant constituents. Comparing a service model with a less detailed model of the same service raises a different question. Which relevant distinctions does the second model still carry? Use B.5.MR if the comparison is one of refinement.
 
-Use the subject pattern when the issue under repair is only ethical value framing, interlevel ethical conflict structure, ethical mediation or decision use, measurement, scale relation, coarse-graining relation, mathematical-lens validation, candidate generation, residual-reducing candidate-set work, final selection, causal outcome, evidence, or assurance. Use C.30.ILC only for the architecture residual-bearing locus.
+Use the subject pattern when the issue under repair is only ethical value framing, ethical conflict structure, ethical mediation or decision use, measurement, scale relation, coarse-graining relation, mathematical-lens validation, candidate generation, residual-reducing candidate-set work, final selection, causal outcome, evidence, or assurance. Use C.30.ILC only for the architecture residual-bearing locus.
 
 ### C.30.ILC:2 - Problem
 
-Architecture work often starts from a residual: a local fix works in one declared holon level or declared scope and fails in another. Component optimization increases whole-holon or product-line integration cost. A new module boundary reduces local complexity and increases exceptions at the product-line scope. A control layer improves local safety and creates accountability or latency claims elsewhere. A reusable evidence set reduces repeated work and hides a new source-return condition.
+Architecture work often starts from a residual: a local fix works at one composition scale or declared scope and fails in another. Component optimization increases whole-holon or product-line integration cost. A new module boundary reduces local complexity and increases exceptions at the product-line scope. A control layer improves local safety and creates accountability or latency claims elsewhere. A reusable evidence set reduces repeated work and hides a new source-return condition.
 
-The architecture intuition concerns how local optimization at one declared holon level or declared scope can create a persistent residual in another declared holon level, declared scope, or level-bearing structure relation. It does not introduce a new `Frustration` kind.
+The architecture intuition concerns how local optimization at one declared composition scale or declared scope can create a persistent residual at another composition scale, declared scope, or relation between affected structures. It does not introduce a new `Frustration` kind.
 
 When a recoverable multilevel, scale, or coarse-graining mapping is claimed, use `C.29` to state and test that lens use. When the claim compares architecture alternatives over a declared scale window, use `C.31.ASAP`.
 
 Use `C.32.MLAO` and `C.32` for residual-reducing candidate work, and use `G.5` only to declare a selected-set result. If that result is made available to an audience, use `E.17` for a source-backed publication face and return to source and `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability.
 
-An ordinary conflict between structures is not enough for the RG lens or frustration mathematical lens, but a conflict between structures assigned to different declared holon levels or scale windows may be enough when the mapping, preserved-structure line, and lost-structure line are recoverable. The first C.30.ILC output is the grounded residual account and first warranted move.
+An ordinary conflict between structures is not enough for the RG lens or frustration mathematical lens, but a conflict between structures assigned to different declared composition scales or scale windows may be enough when the mapping, preserved-structure line, and lost-structure line are recoverable. The first C.30.ILC output is the grounded residual account and first warranted move.
 
 Without a pattern, teams either discuss the residual as vague `complexity`, treat it as an ordinary negotiation problem, jump into measurement, use mathematical frustration language as proof, or jump to candidate generation too early. `C.30.ILC` keeps the first move small: identify whether the residual is architecture-shaping and name the first admissible architecture move or subject-pattern application.
 
-The practical work is often not to draw another view. It is to assign the residual to the locus named by value that can bear it: declared holon level, declared scope, level-bearing selected structure, structure kind, constraint, characteristic or Q-bundle, evidence-reuse boundary, source-return condition, or non-architecture claim kind.
+The practical work is often not to draw another view. It is to assign the residual to the locus named by value that can bear it: declared composition scale, declared scope, level-bearing selected structure, structure kind, constraint, characteristic or Q-bundle, evidence-reuse boundary, source-return condition, or non-architecture claim kind.
 
 ### C.30.ILC:3 - Forces
 
-* Local optimization can be real and still be harmful at another declared holon level or declared scope.
+* Local optimization can be real and still be harmful at another declared composition scale or declared scope.
 * `Level`, `layer`, `scope`, `scale`, `abstraction`, `organization`, `system`, and `environment` labels can sound precise while naming different project-side entities, relations, scopes, or claim kinds.
 * Frustration language can be useful because it points to incompatible constraints or fitness contributions, but it can also implicitly introduce a physics, biology, psychology, or global-optimizer ontology into architecture prose.
 * Measurement is tempting because the residual feels numeric, but a measure before declared-scope and structure-kind recovery can hide the conflict.
@@ -78262,7 +78262,7 @@ The practical work is often not to draw another view. It is to assign the residu
 
 ### C.30.ILC:4 - Solution
 
-When an architecture concern involves residuals across declared levels or scopes, identify the related structures, the conflicting conditions and the locus where the loss remains. Preserve an adequate ordinary account; use `CrossScopeArchitectureResidualTriageRecord@Context` when its fields help retain or compare those distinctions. The record does not itself establish the conflict. When a bounded exception would address it, determine what makes that exception effective. A standing rule may already cover the case. If the decision is reserved, an architect can propose the exception and explain its scope. Giving it effect requires the decision entrusted to the named person, service or joint body. Where no exception is permitted, seek a design within the constraint.
+When an architecture concern involves residuals across declared composition scales or scopes, identify the related structures, the conflicting conditions and the locus where the loss remains. Preserve an adequate ordinary account; use `CrossScopeArchitectureResidualTriageRecord@Context` when its fields help retain or compare those distinctions. The record does not itself establish the conflict. When a bounded exception would address it, determine what makes that exception effective. A standing rule may already cover the case. If the decision is reserved, an architect can propose the exception and explain its scope. Giving it effect requires the decision entrusted to the named person, service or joint body. Where no exception is permitted, seek a design within the constraint.
 
 ```text
 CrossScopeArchitectureResidualTriageRecord@Context ::= {
@@ -78273,15 +78273,15 @@ CrossScopeArchitectureResidualTriageRecord@Context ::= {
   qualificationWindowRef?,
   boundedModelUseStructureRef?,
 
-  declaredHolonLevelRefs?: FinSet(DeclaredHolonLevelRef),
-  declaredScopeRefs: FinSet(AggregationScopeRef | DeclaredSystemLevelRef |
+  declaredCompositionScaleRefs?: FinSet(DeclaredCompositionScaleRef),
+  declaredScopeRefs: FinSet(AggregationScopeRef | DeclaredSystemCompositionScaleRef |
                             ControlLayerRef | WorkEvidenceScopeRef |
                             OrganizationScopeRef | SystemEnvironmentScopeRef |
                             RateBandRef | ScaleWindowRef |
                             PublicationSectionRef | OtherDeclaredScopeRef),
   structureKindRefs: FinSet(ArchitectureStructureKindRef),
 
-  interlevelConflictDescription?,
+  crossScopeConflictDescription?,
   conflictCarrierRefs?:
     FinSet(ConstraintRef | ObjectiveRef | AdmissibilityConditionRef |
            TempoRef | ResourceAllocationRef | InformationTransferRelationRef |
@@ -78306,9 +78306,9 @@ CrossScopeArchitectureResidualTriageRecord@Context ::= {
   whyLocalRepairInsufficient?,
 
   firstAdmissibleArchitectureMove:
-    splitDeclaredHolonLevel | mergeDeclaredHolonLevel |
+    splitDeclaredCompositionScale | mergeDeclaredCompositionScale |
     splitDeclaredScope | mergeDeclaredScope |
-    splitDeclaredSystemLevel | mergeDeclaredSystemLevel |
+    splitDeclaredSystemCompositionScale | mergeDeclaredSystemCompositionScale |
     addMediator | addInterfaceGrammar | addControlLayer |
     addEvidenceScope | addWorkMethodScope | changeAllocation |
     exposeHiddenCoupling | acceptBoundedException |
@@ -78321,25 +78321,25 @@ CrossScopeArchitectureResidualTriageRecord@Context ::= {
 }
 ```
 
-**Layer, level, tier, stack, and declared-scope labels.** Use `declaredHolonLevelRefs` for levels in the established composition of the holon kind at issue. A mismatch between a particular work occurrence and its constituent actions, for instance, can matter to a handover. For control functions, ranges of operation and other scopes, recover the relation the claim actually uses (C.30.STRAT:4.2). `System level` may remain as ordinary recognition language when a practitioner would naturally use it, but the record recovers the project-side scope references through `declaredHolonLevelRefs` or `declaredScopeRefs`; a system level is not the default architecture level.
+**Layer, level, tier, stack, and declared-scope labels.** The field `declaredCompositionScaleRefs` identifies composition scales. For each reference, identify the kind of holon, the constituent or enclosing whole and the relation that grounds its position. `declaredScopeRefs` can identify a scope even when there is no part–whole claim. A mismatch between a particular work occurrence and its constituent actions, for instance, can matter to a handover. For control functions, ranges of operation and other scopes, recover the relation the claim actually uses (C.30.STRAT:4.2). `System level` may remain as ordinary recognition language when a practitioner would naturally use it, but the record recovers the project-side scope references through `declaredCompositionScaleRefs` or `declaredScopeRefs`; a system level is not the default architecture level.
 
-When the source says layer, level, tier, or stack, recover one or more of: `declaredHolonLevelRef`, `controlLayerRef`, `declaredSystemLevelRef`, `aggregationScopeRef`, `rateBandRef`, `organizationLevelRef`, `workEvidenceScopeRef`, `scaleWindowRef`, or `publicationSectionRef` when the wording only names a document layer.
+When the source says layer, level, tier, or stack, recover one or more of: `declaredCompositionScaleRef`, `controlLayerRef`, `declaredSystemCompositionScaleRef`, `aggregationScopeRef`, `rateBandRef`, `organizationScopeRef`, `workEvidenceScopeRef`, `scaleWindowRef`, or `publicationSectionRef` when the wording only names a document layer.
 
-A move such as `splitDeclaredHolonLevel`, `splitDeclaredScope`, or, in the special system-level case, `splitDeclaredSystemLevel` is admissible only when the affected declared holon level, declared scope, selected structure, declared system level, aggregation scope, control layer, organization scope, work scope, evidence scope, system scope, environment scope, rate band, scale window, publication section, or source-return condition is named.
+A move such as `splitDeclaredCompositionScale`, `splitDeclaredScope`, or, when System composition is at issue, `splitDeclaredSystemCompositionScale` is admissible only when the affected composition scale, scope, selected structure, System constituent or encompassing System, aggregation scope, control layer, organization scope, work scope, evidence scope, system scope, environment scope, rate band, scale window, publication section, or source-return condition is named.
 
-A layer label is not a structure kind, not a system level, not a rate band, and not evidence of separation by itself.
+Recover which structure, System composition or rate band the source refers to and what separates its members.
 
-**Interlevel conflict, frustration residual, and complexity-growth recovery.** A conflict is architecture-shaping only when the account identifies the declared holon levels or declared scopes, the selected structure or structure kind that carries them, and the conflict carrier: constraint, objective, admissibility condition, tempo, resource allocation, information-transfer relation, or assurance requirement. A frustration residual is architecture-shaping when the cross-scope loss persists after attempted local repair, or when a stated reason shows why that repair would leave the loss unresolved. Complexity-growth pressure is only a candidate reason to add, split, mediate, or stabilize structure when that change is expected to reduce the residual enough to justify the new cost and its own residue.
+**Interlevel conflict, frustration residual, and complexity-growth recovery.** A conflict is architecture-shaping only when the account identifies the declared composition scales or declared scopes, the selected structure or structure kind that carries them, and the conflict carrier: constraint, objective, admissibility condition, tempo, resource allocation, information-transfer relation, or assurance requirement. A frustration residual is architecture-shaping when the cross-scope loss persists after attempted local repair, or when a stated reason shows why that repair would leave the loss unresolved. Complexity-growth pressure is only a candidate reason to add, split, mediate, or stabilize structure when that change is expected to reduce the residual enough to justify the new cost and its own residue.
 
 Identify the constraints whose combination matters, their connections and what their sources establish. When different models group the arrangements differently, check whether the apparently conflicting conditions can occur together in the use under inquiry. If separate summaries lost their pairing, restore the joint constraint before attributing a conflict to the architecture. The loss of that relation can itself answer a question about the descriptions. If an exchange can return an acknowledgement no earlier than 10 seconds after a request and the receiver accepts it only within 5 seconds of that same request, the design cannot complete that exchange as specified. The two bounds already settle the design decision. To attribute a particular cell stop to this conflict, establish which request was outstanding at the deadline, whether a reply had arrived by then and which rule actually stopped the cell. A competing explanation matters when it changes the causal account or the action the recipient needs. Apply C.28 when attributing a change in the rate of stops across jobs to the retuning.
 
-**Multilevel optimization boundary.** First establish whether local optimization in one declared holon level or scope degrades another declared holon level or scope. This triage neither optimizes the architecture nor proves that one global function exists. A mathematical treatment needs a recoverable mapping between declared levels, scopes, scale windows or coarse-graining steps, with the distinctions preserved and lost for its use. Retain an adequate domain treatment directly. Use C.29 when formulation, transfer or reliance remains unresolved; its `MLU.Description@MultilevelLearningFrustration` form is optional unless the receiving interface requires it.
+**Multilevel optimization boundary.** First establish whether local optimization at one composition scale or scope degrades another declared composition scale or scope. This triage neither optimizes the architecture nor proves that one global function exists. A mathematical treatment needs a recoverable mapping between declared levels, scopes, scale windows or coarse-graining steps, with the distinctions preserved and lost for its use. Retain an adequate domain treatment directly. Use C.29 when formulation, transfer or reliance remains unresolved; its `MLU.Description@MultilevelLearningFrustration` form is optional unless the receiving interface requires it.
 
-Conflicting structures can enter this lens only when each structure is assigned to a declared holon level, scope, scale window, or coarse-graining step and the mapping shows why the conflict is interlevel. If scale window, RG relation, coarse-graining relation, preserved structure, lost structure, or conflict residual slope becomes an architecture scale-preference claim, use `C.31.ASAP` and use C.29 for any remaining mathematical formulation, transfer or reliance question.
+Conflicting structures can enter this lens only when each structure is assigned to a declared composition scale, scope, scale window, or coarse-graining step and the mapping shows why the conflict is interlevel. If scale window, RG relation, coarse-graining relation, preserved structure, lost structure, or conflict residual slope becomes an architecture scale-preference claim, use `C.31.ASAP` and use C.29 for any remaining mathematical formulation, transfer or reliance question.
 
 If the practitioner needs to generate residual-reducing candidate architecture moves, apply `C.32.MLAO` for the residual-reducing multilevel candidate frame and `C.32` for the candidate palette. Use `A.19.CPM` for comparison under a declared comparator, `G.5` only when selected-set result declaration is current, and `C.11` when final local choice is current. For audience publication, use `E.17` for a source-backed face and return to source and `E.24.PUB` for the publication occurrence and audience availability. Use `C.32.PAD` when a project architecture decision is current.
 
-Stop the C.30.ILC use at the residual and first admissible move. If the case is only a conflict between two selected structures with no recoverable assignment to different declared levels or scopes, keep it in `C.30`, `C.30.ASV`, `D.3`, `D.4`, `C.28`, evidence, assurance, or decision patterns as applicable.
+Stop the C.30.ILC use at the residual and first admissible move. If the case is only a conflict between two selected structures with no recoverable assignment to different declared composition scales or scopes, keep it in `C.30`, `C.30.ASV`, `D.3`, `D.4`, `C.28`, evidence, assurance, or decision patterns as applicable.
 
 **Stop condition.** Stop when the account names the residual and the first warranted move, including a supported conclusion that no architecture move is needed. The triage does not measure scale preference, generate candidate architectures, mediate ethical conflict, or select a decision. Apply a subject pattern only when making a claim of its kind:
 
@@ -78352,11 +78352,11 @@ Stop the C.30.ILC use at the residual and first admissible move. If the case is 
 | final local choice | `C.11` |
 | causal outcome claim | `C.28` |
 | evidence or assurance | `A.10` for source recovery and bounded reliance; `G.6` for addressable provenance paths; `B.3` when a named assurance claim is current |
-| ethical conflict description, mediation, or decision use | `D.3` for the interlevel ethical conflict description; `D.4` for mediation and decision use of that description |
+| ethical conflict description, mediation, or decision use | `D.3` for the ethical conflict description; `D.4` for mediation and decision use of that description |
 
 **D.3 and D.4 boundary.** D.3 connects each ethical claim to the affected entity, declared level relation or scope, value premise and any frame edition used, expected consequence, horizon, and evidence use or uncertainty when current, then states the tension among the sides. Identify the conflict-description episteme when the receiving use needs to cite or revise it. A D.4 use takes that description into mediation, refusal, evidence demand, causal return, assurance return, architecture return, accepted residual, or bounded decision use.
 
-`C.30.ILC` handles architecture-specific recognition: whether the conflict or residual is borne by declared holon levels or declared scopes within a selected structure. Such a residual may concern allocation, interfaces, control rates, work reuse, evidence reuse, scale windows, or coarse-graining loss. Structural views may help describe the selected structure and locate the residual. `C.30.ILC` is a triage and architecture-move pattern, not an ethical mediation pattern.
+`C.30.ILC` handles architecture-specific recognition: whether the conflict or residual is borne by declared composition scales or declared scopes within a selected structure. Such a residual may concern allocation, interfaces, control rates, work reuse, evidence reuse, scale windows, or coarse-graining loss. Structural views may help describe the selected structure and locate the residual. `C.30.ILC` is a triage and architecture-move pattern, not an ethical mediation pattern.
 
 **Architecture-move examples.**
 
@@ -78383,16 +78383,16 @@ A multilevel-learning or frustration treatment retains the relevant level, scope
 
 | Archetype | Without C.30.ILC | With C.30.ILC |
 |---|---|---|
-| Holon levels | A residual across component, system, episteme, publication-use, control, environment, or product-line scopes is called generic complexity. | The affected declared holon levels or declared scopes, the level-bearing structure, the residual, and the first architecture move are named. |
+| Composition scales and scopes | A residual across component, system, episteme, publication-use, control, environment, or product-line scopes is called generic complexity. | The affected declared composition scales or declared scopes, the structure carrying the affected parts or scopes, the residual, and the first architecture move are named. |
 | Episteme as described holon | A diagram, measurement note, or conflict memo has its own structure, but a second description about it is interpreted as if it selected a repair. | The episteme can be the described holon; the description of that episteme remains separate from decision, evidence, measurement, selection, or mediation and is governed by the subject pattern when those claims are being made. |
 
 ### C.30.ILC:6 - Bias-Annotation
 
-* **Local-success bias.** A local improvement is treated as whole-architecture improvement. Repair by naming the wider declared holon level or declared scope and the residual.
-* **Pseudo-level bias.** `Level`, `layer`, or `scope` sounds precise but no declared holon level or declared scope exists. Repair through `declaredHolonLevelRefs` or `declaredScopeRefs`.
+* **Local-success bias.** A local improvement is treated as whole-architecture improvement. Repair by naming the wider declared composition scale or declared scope and the residual.
+* **Pseudo-level bias.** `Level`, `layer`, or `scope` sounds precise but no declared composition scale or declared scope exists. Repair through `declaredCompositionScaleRefs` or `declaredScopeRefs`.
 * **Generic-structure-conflict bias.** A conflict between selected structures is treated as cross-scope or interlevel conflict although the relevant levels or scopes and their relation are unrecovered. Identify those levels or scopes and the structure that carries them; otherwise keep the case in `C.30`, `C.30.ASV`, or its subject pattern. Different declared scopes can matter at the same level.
-* **Frustration-ontology bias.** A useful conflict or frustration entry label becomes a new first-order architecture kind, physics ontology, biology ontology, or psychology claim. Repair by recovering declared holon levels or declared scopes, the level-bearing structure, conflict carriers, residual-bearing locus, and the subject pattern for any lens, proof, evidence, mediation, or synthesis claim.
-* **Global-optimizer bias.** Local optimization in one declared holon level or declared scope is used as if the architecture optimizes one global function. Repair by keeping the local optimization claim as a triage input unless `C.29` supplies an admissible mathematical-lens use with recoverable level mapping or scale mapping and the candidate-set or decision pattern carries any synthesis or selection claim.
+* **Frustration-ontology bias.** A useful conflict or frustration entry label becomes a new first-order architecture kind, physics ontology, biology ontology, or psychology claim. Repair by recovering declared composition scales or declared scopes, the structure carrying the affected parts or scopes, conflict carriers, residual-bearing locus, and the subject pattern for any lens, proof, evidence, mediation, or synthesis claim.
+* **Global-optimizer bias.** Local optimization at one composition scale or declared scope is used as if the architecture optimizes one global function. Repair by keeping the local optimization claim as a triage input unless `C.29` supplies an admissible mathematical-lens use with recoverable level mapping or scale mapping and the candidate-set or decision pattern carries any synthesis or selection claim.
 * **Measurement-first bias.** A number is used as a cross-scope residual without identifying its characteristic, bearer or comparison basis. Use `C.16` or the applicable characteristic rule to establish that measurement; it may help discover the residual before architecture triage is complete. The architecture conclusion still needs the affected scopes and structural relation.
 * **Mediation-default bias.** Every conflict is treated as ethical mediation or negotiation. Repair by checking whether the use under repair is architecture structure, allocation, interface grammar, control, work or evidence scope, source-return, or another declared level-bearing architecture relation.
 * **Synthesis-jump bias.** A local residual immediately triggers candidate generation. Repair by identifying the first admissible architecture move before applying `C.32.MLAO` and `C.32`; use `G.5` only when selected-set result declaration is current.
@@ -78404,8 +78404,8 @@ The conformance checklist below verifies the preceding guidance after the practi
 | ID | Check | Why it matters |
 |---|---|---|
 | CC-ILC-1 | A conforming use names `describedHolonRef`, the architecture concern, intended use, ClaimScope or qualification window when each changes the result, and any independently selected bounded model-use structure relied on. | Keeps the triage grounded without narrowing architecture to systems or making a generic context field supply locality. |
-| CC-ILC-2 | A conforming use names declared holon levels or declared scopes, not only `level`, `layer`, `scope`, or `scale` prose. | Prevents pseudo-level and pseudo-scope reasoning. |
-| CC-ILC-3 | A conforming use names the selected structure or structure kind that carries, separates, or relates the declared levels or scopes affected by the residual. | Distinguishes a cross-level or cross-scope residual from a conflict confined to the same level and scope or one whose relevant assignment is unknown. |
+| CC-ILC-2 | A conforming use names declared composition scales or declared scopes, not only `level`, `layer`, `scope`, or `scale` prose. | Prevents pseudo-level and pseudo-scope reasoning. |
+| CC-ILC-3 | A conforming use names the selected structure or structure kind that carries, separates, or relates the declared composition scales or scopes affected by the residual. | Distinguishes a cross-level or cross-scope residual from a conflict confined to the same composition scale and scope or one whose relevant assignment is unknown. |
 | CC-ILC-4 | A conforming use identifies the conflict carriers. For a claimed frustration residual, it states any attempted local repair and its insufficiency, or the reason that such repair would leave the loss unresolved. | Prevents premature synthesis and repeated local fixes. |
 | CC-ILC-5 | A conforming use states one first admissible architecture move or `noArchitectureMove`. For `acceptBoundedException`, distinguish the proposed next decision from an exception already in force and establish which rule or authorized act supports the claimed status. | Makes the output action-guiding without candidate generation. |
 | CC-ILC-6 | Evidence, assurance, measurement, causal, ethical, selection, scale, RG, coarse-graining, mathematical-lens, and residual-reducing candidate-set claim kinds use their subject patterns. | Prevents triage from becoming proof, lens adequacy, mediation, synthesis, or selection. |
@@ -78417,13 +78417,13 @@ The conformance checklist below verifies the preceding guidance after the practi
 
 | Anti-pattern | Symptom | Repair |
 |---|---|---|
-| Generic complexity bucket | Everything becomes `complexity` or `interlevel conflict`. | Name declared holon levels or declared scopes, level-bearing structure, residual, and first architecture move. |
-| Structure conflict as interlevel conflict | Two structures are in tension, but the relevant declared levels or scopes and their relation are unrecovered. | Use `C.30`, `C.30.ASV`, `D.3`, `D.4`, `C.28`, evidence, assurance, or decision patterns as applicable; use C.30.ILC only when the conflict is across declared levels or scopes. |
+| Generic complexity bucket | Everything becomes `complexity` or `interlevel conflict`. | Name declared composition scales or declared scopes, structure carrying the affected parts or scopes, residual, and first architecture move. |
+| Structure conflict as interlevel conflict | Two structures are in tension, but the relevant declared composition scales or scopes and their relation are unrecovered. | Use `C.30`, `C.30.ASV`, `D.3`, `D.4`, `C.28`, evidence, assurance, or decision patterns as applicable; use C.30.ILC only when the conflict is across declared composition scales or scopes. |
 | Frustration-as-ontology | `Frustration` is treated as a new FPF kind, psychological state, physics kind, biology kind, assurance score, or proof. | Keep frustration as an entry label; recover `FrustrationResidual`, conflict carriers, residual-bearing locus, and subject patterns for `C.29`, evidence, assurance, causal, mediation, or synthesis claims when those claim kinds are being made. |
 | Optimization-as-global-proof | A local optimization claim is treated as proof that the whole architecture optimizes one global objective. | Record local and wider-scope claims separately; use `C.29` only for an admissible mathematical lens with recoverable level mapping or scale mapping and use candidate-generation, comparison, or decision patterns for synthesis and selection. |
 | Measurement-first conflict | An unspecified measurement is treated as the architectural conflict. | Recover the measured characteristic, bearer and comparison under `C.16` or its domain rule, then establish which declared scopes and relations make any observed loss architectural. Useful measurements need not wait for completed ILC triage. |
 | Risk color as cross-scope decision | A red, yellow, or green risk cell, risk matrix, or maturity score decides the cross-scope architecture move or resource-allocation priority. | Recover the affected scopes, structure, residual and the loss or threat and measurement basis used. Establish an allocation or gate conclusion under its own applicable rule. A color alone supplies neither that rule nor its supporting facts. |
-| Mediation-only conflict | A structural residual is treated as ethical mediation with no architecture move. | Use `D.3` only when an interlevel ethical conflict needs a description and `D.4` only when that description is being mediated or used in a decision. |
+| Mediation-only conflict | A structural residual is treated as ethical mediation with no architecture move. | Use `D.3` only when an ethical conflict needs a description and `D.4` only when that description is being mediated or used in a decision. |
 | Hidden candidate generation | The residual immediately spawns many designs. | State the first admissible move; apply `C.32.MLAO` and `C.32` only when residual-reducing candidate work is being claimed, and apply `G.5` only when selected-set result declaration is current. |
 | Scope word without recoverable scope | The text relies on `level`, `layer`, `scale`, or `scope` without making its meaning recoverable. | Name the level, scope or mapping in ordinary wording or the record. Keep an already clear local term; word shape alone establishes no scope relation. |
 
@@ -78437,18 +78437,18 @@ Use `C.30.ILC` to identify the residual that makes optimization relevant. Use `C
 
 ### C.30.ILC:10 - Rationale
 
-Interlevel conflict and frustration serve as Plain entry labels by pointing to a recurrent architecture failure: local repair in one declared holon level or declared scope leaves a residual in another. Used as generic labels, they can hide which level, scope, level-bearing structure, relation, conflict carrier, or source-return condition bears the residual.
+Interlevel conflict and frustration serve as Plain entry labels by pointing to a recurrent architecture failure: local repair at one composition scale or declared scope leaves a residual in another. Used as generic labels, they can hide which level, scope, structure carrying the affected parts or scopes, relation, conflict carrier, or source-return condition bears the residual.
 
 A local optimum or successful local repair is therefore not treated as whole-architecture adequacy. It becomes relevant to C.30.ILC triage only when the residual-bearing locus is recoverable and the next architecture use can be named.
 
-`C.30.ILC` keeps the entry label but recovers the architecture relation or structure claim. It treats conflict or frustration as architecture-shaping only when declared holon levels or declared scopes, the level-bearing structure, conflict carriers, and residual-bearing loci are named. This lets FPF preserve the practical intuition without introducing a second ontology of levels, a hidden measurement pattern, a physics or biology transfer, a global optimizer proof, or a prescribed architecture work order.
+`C.30.ILC` keeps the entry label but recovers the architecture relation or structure claim. It treats conflict or frustration as architecture-shaping only when declared composition scales or declared scopes, the structure carrying the affected parts or scopes, conflict carriers, and residual-bearing loci are named. This lets FPF preserve the practical intuition without introducing a second ontology of levels, a hidden measurement pattern, a physics or biology transfer, a global optimizer proof, or a prescribed architecture work order.
 
 ### C.30.ILC:11 - SoTA-Echoing
 
 | SoTA and practice source | What it contributes | FPF adoption stance | Practitioner implication |
 |---|---|---|---|
-| Scenario-based architecture trade-off practice, with ATAM-like reasoning used here as lineage and practice source for concern, scenario, sensitivity point, and trade-off recognition rather than as a decision or evidence method. | Architecture work often starts from cross-concern and cross-scope trade-offs rather than one local measurement result. | Adopt and adapt: use the conflict cue for triage, require declared holon levels or scopes, level-bearing structure, and subject patterns for final selection, evidence, assurance, and gate passage. | A residual can start an architecture move without becoming a decision, proof, or safety case. |
-| Vanchurin, Wolf, Katsnelson, and Koonin multilevel learning and frustration line, plus the Akhtyrchenko, Katsnelson, and Ustyuzhanin 2026 MSPD paper as selected source pressure rather than full-literature ranking. | Local optimization at one declared holon level, scope, or level-bearing structure relation can create persistent residual in another; frustrated optimization and MSPD-like reasoning can be candidate mathematical lenses when a level mapping or scale mapping is recoverable. | Use this line for architecture triage. A remaining mathematical formulation, transfer or reliance question uses `C.29`, with `MLU.Description@MultilevelLearningFrustration` available when that form helps retain the mapping and preservation/loss boundary. | First recover holon levels or scopes, level-bearing structure, conflict carriers, residual-bearing locus, local repair, and the first architecture move. Keep an adequate domain result; apply `C.32.MLAO` and `C.32` when residual-reducing candidate work is needed and `G.5` when selected-set result declaration is current. |
+| Scenario-based architecture trade-off practice, with ATAM-like reasoning used here as lineage and practice source for concern, scenario, sensitivity point, and trade-off recognition rather than as a decision or evidence method. | Architecture work often starts from cross-concern and cross-scope trade-offs rather than one local measurement result. | Adopt and adapt: use the conflict cue for triage, require declared composition scales or scopes, structure carrying the affected parts or scopes, and subject patterns for final selection, evidence, assurance, and gate passage. | A residual can start an architecture move without becoming a decision, proof, or safety case. |
+| Vanchurin, Wolf, Katsnelson, and Koonin multilevel learning and frustration line, plus the Akhtyrchenko, Katsnelson, and Ustyuzhanin 2026 MSPD paper as selected source pressure rather than full-literature ranking. | Local optimization at one declared composition scale, scope, or relation between affected structures can create persistent residual in another; frustrated optimization and MSPD-like reasoning can be candidate mathematical lenses when a level mapping or scale mapping is recoverable. | Use this line for architecture triage. A remaining mathematical formulation, transfer or reliance question uses `C.29`, with `MLU.Description@MultilevelLearningFrustration` available when that form helps retain the mapping and preservation/loss boundary. | First recover composition scales or scopes, structure carrying the affected parts or scopes, conflict carriers, residual-bearing locus, local repair, and the first architecture move. Keep an adequate domain result; apply `C.32.MLAO` and `C.32` when residual-reducing candidate work is needed and `G.5` when selected-set result declaration is current. |
 | Control and cyber-physical systems practice. | Local autonomy, feedback, supervisor relations, and rate separation can create cross-scope conflict. | Reuse through `C.30.LCA`, `B.2.5`, `C.27`, and `A.3.3`; do not let ILC carry control proof. | A control conflict is governed by control-structure or dynamics patterns only when those claims are being made. |
 | FPF source-return and semantic-coarsening discipline. | Compressed views and reusable records can hide distinctions that matter in a wider scope. | Adopt: add `sourceReturnCondition?` when hidden distinctions carry the residual. | A bounded exception or source-return trigger may be the correct first move. |
 
@@ -78470,7 +78470,7 @@ For these claims and uses, apply:
 | Source recovery and bounded reliance | `A.10` |
 | Addressable provenance paths | `G.6` |
 | A named assurance claim, when current | `B.3` |
-| Interlevel ethical conflict description | `D.3` |
+| Ethical conflict description | `D.3` |
 | Mediation and decision use of that description | `D.4` |
 
 When audience availability is current, use `E.17` for a source-backed face and return to source and `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability. Use `C.30.ILC` only to triage a cross-scope architecture residual.
@@ -80481,7 +80481,7 @@ Candidate architecture changes are local C.32 entries for candidate configuratio
 | `placementOrDeploymentChange` | Change locality, deployment, material placement, installation, or maintenance access. | Name the affected structure and the latency, access, source-return, or environment burden. |
 | `flowOrControlVariant` | Change transformation flow, control depth, rate band, feedback boundary, or mediator relation. | State the timing, control, observability, or accountability burden created by the change. |
 | `interfaceGrammarChange` | Narrow, split, widen, or stabilize an interaction boundary. | Apply `A.6.M` when module-interface relation repair is current. |
-| `declaredScopeOrHolonLevelChange` | Split, merge, add, or remove a declared holon-level reference, declared scope, evidence scope, work-method scope, or aggregation scope. | Name the affected reference, use `C.30.STRAT` when the wording is only a stratification term, and use `B.2` only when whole reidentification is current. |
+| `declaredScopeOrCompositionScaleChange` | Propose a change in how constituents are grouped in the identified whole, or split, merge, add or remove a declared scope. Identify the affected constituents, whole or scope in the candidate. | Name the affected reference, use `C.30.STRAT` when the wording is only a stratification term, and use `B.2` only when whole reidentification is current. |
 | `boundedException` | Keep a residual because removing it costs more than it buys now. | State the exception, reopen trigger, and next subject pattern if later source use or decision use expands. |
 
 **Didactic mini-slices.** Use these as examples of the kind of work C.32 expects, not as domain-specific templates.
@@ -81737,7 +81737,7 @@ A commissioning team may need a single archived reading before releasing an inst
 
 #### C.32.HCS:4.3 - Rebinding rule
 
-When a starter head is reused at another bearer kind, holon level, domain, or concrete use, rebind it. Identify the target bearer, relevant relations and receiving result. State what is known about the conditions, quality meaning and attainable observation; carry unanswered binding questions to ACS. State which part of the source construction survives and which part needs replacement. The reusable item is a candidate head, not an already valid project row.
+When a starter head is reused at another bearer kind, composition scale, domain, or concrete use, rebind it. Identify the target bearer, relevant relations and receiving result. State what is known about the conditions, quality meaning and attainable observation; carry unanswered binding questions to ACS. State which part of the source construction survives and which part needs replacement. The reusable item is a candidate head, not an already valid project row.
 
 Example: `availability` for an engineered service may use time-window and service-scope measures. A method-side case may ask whether a particular System can access a Method description and evidence relation in the working situation. A kind case may ask whether A.2.7 admits substitution; an assignment case may ask whether holder replacement or assignment continuity obtains; a responsibility case needs its own relation. These are different bearers, predicates, and scales.
 
@@ -81943,7 +81943,7 @@ C.32.ACS supplies the project criteria set and scale rows. It does not create th
 | Force | Tension |
 |---|---|
 | Catalogue breadth vs project attention | Many quality names are available, but a project needs a small criteria set for the next improvement cycle. |
-| Holon recurrence vs bearer rebinding | Characteristic heads can recur across holon families or declared holon levels, but each project row must bind the project bearer and scale. |
+| Holon recurrence vs bearer rebinding | Characteristic heads can recur across kinds of holon and scales of composition. Each project row identifies the actual bearer and the measurement scale for its characteristic. |
 | Optimization indicator vs guardrail | A row can drive optimization, protect against loss, or only provide context. These uses must not collapse. |
 | Architecture characteristic vs function | Functional adequacy constrains synthesis, but functional characteristics are not architecture criteria by name. |
 | Q-Bundle richness vs row use | Composite quality families belong to C.25, while ACS admits rows or slots for architecture work. |
@@ -82229,7 +82229,7 @@ Evolutionary-architecture sources often say "fitness function". Recover the oper
 | Trade-off pressure | Improving one architecture characteristic can worsen another. |
 | Automation value | Frequent automated evals reveal drift early, but their results can be overread. |
 | Error prevention | Some eval operations are tests, yet error checking must not replace variant comparison. |
-| Evolution | A useful eval can expire when the source-currentness relation, environment, declared holon-level ref, or scale window changes. |
+| Evolution | A useful eval can expire when the source-currentness relation, environment, identified constituent or encompassing whole, or the scale window changes. |
 
 ### C.32.ACE:4 - Solution
 
@@ -82801,7 +82801,7 @@ Typical entry phrases:
 
 The primary `EntityOfConcern` is a residual-reducing candidate frame for one grounded architecture question. The frame identifies conditions that conflict when the required contributions are combined. Each pair may be compatible while the whole combination exceeds a shared limit. Identify the combination the original question actually requires. A candidate changes their connection, provision or requirements. When previous work transferred a burden, follow it to the participant who now bears it. The described holon can be a system, organization-as-system, discipline, AI-agent setup, built asset, episteme, work occurrence, or an instance of another admitted holon kind. Recover source labels such as practice, culture, tradition, style, or method before architecture use. Use `E.10.ROLE` for unresolved `role` wording: it may resolve to a local system-role kind, an assignment occurrence, a participant position in a direct relation, a function claim, an organization or representation position, or ordinary wording. Carry only the recovered object or relation, never a generic role-side structure. Candidate Systems, assignments, Methods, plans, and structures remain modal content until their own facts obtain; a publication family appears only under its applicable pattern. Use `E.24.PUB` for a publication occurrence and audience availability; add `E.17` when a source-backed face and source return are needed. C.32.MLAO is not a universal optimizer, adequacy claim, selector, decision, assurance argument, publication pattern, or software-system-only pattern.
 
-What goes wrong if C.32.MLAO is missed: local success is called whole-holon architecture success, or an optimization phrase hides the residual that shifted to another declared holon-level ref or declared scope ref.
+What goes wrong if C.32.MLAO is missed: local success is called whole-holon architecture success, or an optimization phrase hides the residual that shifted to another composition scale or another declared scope.
 
 What C.32.MLAO buys in practice: the practitioner can prepare residual-reducing architecture candidates for later comparison by explaining expected residual reduction, possible new burden, affected scopes and relevant preservation or loss. Include source-return conditions when later use needs omitted distinctions.
 
@@ -82822,12 +82822,14 @@ Common exits by claim kind:
 - `C.30.AD` for architecture-description work, `E.17` for a source-backed publication face and source return, and `E.24.PUB` for the publication occurrence and audience availability.
 - `C.32.PAD` for project decision.
 
-The first useful output is an account of candidate changes, the residual each addresses and its possible new burden. An ordinary explanation can suffice. Use `MultilevelArchitectureResidualOptimizationFrame@Project` when a structured record helps retain or compare these contributions:
+The first useful output is an account of candidate changes, the residual each addresses and its possible new burden. An ordinary explanation can suffice. Use `CrossScopeArchitectureResidualOptimizationFrame@Project` when a structured record helps retain or compare these contributions:
+
+Use `declaredCompositionScaleRefs` for the composition scales at which the identified constituents or wholes bear the residual. Use `declaredScopeRefs` for the scopes involved.
 
 For a first pass, name the residual, affected holon, scopes and structures, candidate changes, expected burden and relevant window. Keep unknown structure, criteria or feasibility as questions to resolve. Before a candidate supports a comparison or stronger claim, supply the criteria, ClaimScope and other bindings that use requires. Add front, archive, NQD, OEE, C.29 lens, ideality, scale-amenability, function-bearer, and architecture-influence-correspondence refs only when that support is current for the candidate being framed.
 
 ```text
-MultilevelArchitectureResidualOptimizationFrame@Project:
+CrossScopeArchitectureResidualOptimizationFrame@Project:
   projectWorkOccurrenceRef?: U.EntityRef constrained to U.Work
   residualOptimizationFrameProjectUseRelationRef?: U.RelationRef defined by the exact synthesis-use or work-use pattern
   describedHolonRef:
@@ -82835,7 +82837,7 @@ MultilevelArchitectureResidualOptimizationFrame@Project:
   objectiveBasisRefs:
   claimScopeRef?: U.ClaimScope
   residualTriageRef:
-  declaredHolonLevelRefs?:
+  declaredCompositionScaleRefs?:
   declaredScopeRefs:
   selectedStructureRefs:
   residualBearingLoci:
@@ -82854,7 +82856,7 @@ MultilevelArchitectureResidualOptimizationFrame@Project:
   residualReducingCandidates:
     - candidateRef:
       selectedStructureChanged:
-      affectedLevelOrScope:
+      affectedCompositionScaleOrScope:
       affectedArchitectureCharacteristicRefs:
       affectedCriteriaRowRefs?:
       architectureCharacteristicEvalResultRefs?:
@@ -82895,7 +82897,7 @@ Develop candidate changes around one recoverable residual; record them in the fo
 Work in eight steps:
 
 1. Start from a `C.30.ILC`-compatible residual triage.
-2. Name the affected levels or scopes and the selected structures that carry the residual. Supply declared refs when the receiving use requires them.
+2. Name the affected composition scales or scopes and the selected structures that carry the residual. Supply declared refs when the receiving use requires them.
 3. Explain why reducing the residual matters. Reuse adequate architecture-characteristic criteria and Q-Bundle slots; develop missing criteria through `C.32.ACS` when needed for the proposed use.
 4. Develop or reuse a C.32 candidate palette. Investigation of a candidate may expose structure or criteria not yet understood.
 5. For each candidate, state the residual it is expected to reduce, the selected structure changed, and the characteristics or criteria affected.
@@ -82914,7 +82916,7 @@ For a claim of improvement across scopes, identify what is being compared and fo
 | `addMediator` | Direct cross-scope dependency is brittle. | Adds mediation and names mediator failure mode. |
 | `addControlStructure` | Rate, feedback, policy, or supervisor conflict persists. | Adds or changes control relations, states timing burden, and names any direct control-responsibility predicate with actual participants; if none is admitted, records the missing governor instead of inferring responsibility from the control structure. |
 | `addInterfaceGrammar` | Variation grows through unmanaged interface variants. | Names allowed variation, conformance expectation, and exception risk. |
-| `repairFunctionBearerGap` | A residual-reducing functional change has no feasible bearer at the affected declared holon-level ref or scope ref. | Proposes or changes a feasible bearer, splits the function, changes placement, resource access, or control relations, or rejects the candidate. Any responsibility change uses its direct domain predicate; if none is admitted, record the missing governor. |
+| `repairFunctionBearerGap` | A residual-reducing functional change has no feasible bearer at the affected composition scale or within the declared scope. | Proposes or changes a feasible bearer, splits the function, changes placement, resource access, or control relations, or rejects the candidate. Any responsibility change uses its direct domain predicate; if none is admitted, record the missing governor. |
 | `addEvidenceScope` | Reusable candidate bearer lacks reusable evidence scope. | Makes evidence maintenance part of the candidate. For a current evidence use, apply `A.10` for source recovery and bounded reliance, and the applicable subject rule to judge whether the evidence supports the named claim or meets the named requirement. |
 | `addWorkMethodScope` | Repeated work remains bespoke because method structure is missing. | Proposes reusable method structure for the repeated work and names review or training burden. |
 | `repairArchitectureInfluenceCorrespondence` | A rule, operating arrangement or performed Work constrains a proposed change. For a claim of correspondence between two architectures, establish the structures on both sides and the relation between them. | Open `C.32.CONWAY`; keep the changed referent and any actual A.3.4 `U.Transformation` separate, then prepare candidate alternatives that change the influence-source side, change the transformed side, change both, or keep a bounded mismatch. |
@@ -82962,7 +82964,7 @@ If the current claim is explicit comparison, use `A.19.CPM` with admitted profil
 | Failure mode | C.32.MLAO repair action |
 |---|---|
 | **Local improvement shifts the residual elsewhere** | Record the scope and selected structure that improved, the scope and selected structure that worsened, and the new burden created. |
-| **Universal optimizer is assumed** | Treat optimization as bounded residual reduction over declared holon-level refs or declared scope refs, with comparison inputs, pattern for the next question, and stop condition. |
+| **Universal optimizer is assumed** | Treat optimization as bounded residual reduction over the identified composition scales or scopes, with comparison inputs, pattern for the next question, and stop condition. |
 | **Proxy result substitutes for comparison or choice claim** | When a score, vector, graph partition, front, DSM, or C.29 lens output is used to prefer a candidate, name the selected structures, relevant preserved or lost structure, architecture characteristic, and pattern for the next question. |
 | **Level or scale wording leaves the relevant distinction unclear** | Use `E.10.ARCH`, `C.30.STRAT` or `C.16.P` for the unresolved meaning, and `E.10`/`B.2.P` for an unresolved whole-reidentification claim. Keep adequate ordinary wording and supply exact refs only where the receiving claim needs them. |
 | **Software-source overfit** | Treat software examples as domain lineage; admit other holons only after selected structures and affected scopes are recoverable. |
@@ -82999,7 +83001,7 @@ If the current claim is explicit comparison, use `A.19.CPM` with admitted profil
 
 ### C.32.MLAO:10 - Rationale
 
-`C.30.ILC` names cross-scope residuals and first architecture repair directions. `C.32` creates candidate palettes. C.32.MLAO is needed when the constructive candidate work is specifically about reducing a residual across declared holon-level refs or declared scope refs.
+`C.30.ILC` names cross-scope residuals and first architecture repair directions. `C.32` creates candidate palettes. C.32.MLAO is needed when the constructive candidate work is specifically about reducing a residual across the identified composition scales or scopes.
 
 The work is to prepare candidate architecture changes for later comparison by naming residual reduced and burden created, not by using an optimizer phrase, scalar output, or locally improved structure as the candidate frame.
 
@@ -83012,7 +83014,7 @@ These rows document transfers from source practice into C.32.MLAO. Each row name
 | Source to inspect | Why this source is load-bearing here | Transfer into C.32.MLAO | Blocked overread |
 |---|---|---|---|
 | Current FPF architecture residual, criteria, eval, comparison, and level-recovery line: `E.10`, `E.10.ARCH`, `C.30.STRAT`, `B.2.P`, `B.2`, `C.30.ILC`, `C.32.ACS`, `C.32.ACE`, `A.19.CPM`, `A.19.SelectorMechanism`, `C.11`, `G.5`, `C.29`, `C.31`, `C.31.ASAP`, and architecture source section 15.3 | Current local law for interlevel and cross-scope architecture residuals. C.32.MLAO starts only after residual triage; use the applicable patterns to recover criteria, eval, stratification terms, whole reidentification, comparison, selection, choice, and selected-set result declaration. | Require C.30.STRAT recovery when stratification wording is ambiguous and B.2.P recovery when BOSC, MHT, MET, MFT, or emergence wording is ambiguous. Before candidates support comparison, selection, choice or selected-set result declaration, supply the scope, structure, criteria, loss and evidence bindings required by that use. | Resolve unclear predicates before relying on them. An ordinary same-scope structure conflict uses its subject pattern; it does not by itself establish a cross-scope residual. |
-| Vanchurin, Wolf, Katsnelson, and Koonin, `Towards a Theory of Evolution as Multilevel Learning` (`https://arxiv.org/abs/2110.14602`); Wolf, Katsnelson, and Koonin, `Physical foundations of biological complexity` (`https://arxiv.org/abs/1803.09975`); Akhtyrchenko, Katsnelson, and Ustyuzhanin, `Directing Open-Ended Evolution ... via Multi-Scale Path Divergence`, submitted 2026-06-12 (`https://arxiv.org/abs/2606.17091`) | Mathematical source line for multilevel residual and scale-dependent frustration. The MSPD contribution makes the selected scale-dependent frustration computable over its substrate. | Use frustration and multiscale divergence as optional mathematical results for residual-bearing loci across declared holon-level refs or declared scope refs. Use C.29 for an unresolved representation-choice, transfer, or reliance question. | Source-domain ontology stays outside architecture; a scalar output must be interpreted as pressure, loss, or residual over selected structures before a receiving comparison or choice pattern can use it. |
+| Vanchurin, Wolf, Katsnelson, and Koonin, `Towards a Theory of Evolution as Multilevel Learning` (`https://arxiv.org/abs/2110.14602`); Wolf, Katsnelson, and Koonin, `Physical foundations of biological complexity` (`https://arxiv.org/abs/1803.09975`); Akhtyrchenko, Katsnelson, and Ustyuzhanin, `Directing Open-Ended Evolution ... via Multi-Scale Path Divergence`, submitted 2026-06-12 (`https://arxiv.org/abs/2606.17091`) | Mathematical source line for multilevel residual and scale-dependent frustration. The MSPD contribution makes the selected scale-dependent frustration computable over its substrate. | Use frustration and multiscale divergence as optional mathematical results for residual-bearing loci across the identified composition scales or scopes. Use C.29 for an unresolved representation-choice, transfer, or reliance question. | Source-domain ontology stays outside architecture; a scalar output must be interpreted as pressure, loss, or residual over selected structures before a receiving comparison or choice pattern can use it. |
 | Evolutionary architecture: Ford, Parsons, Kua, and Sadalage, `Building Evolutionary Architectures`, 2nd ed. (`https://www.oreilly.com/library/view/building-evolutionary-architectures/9781492097532/`) | Current practitioner architecture line for guided incremental change over declared architecture characteristics, affected selected structures, and feedback from source-side fitness functions. | Assess the new burden a residual-reducing candidate could introduce, preserving a supported finding of no identified burden and the stop or reopen condition; recover what each source-side fitness function does and use `C.32.ACE` when the current question is an eval program over architecture criteria. | A local eval improvement needs an architecture interpretation before a comparison, selection, or choice pattern for the next question can use it. |
 | TRIZ ideality and laws of technical-system evolution, read with `C.19.1` BLP | Older heuristic line: systems tend toward more useful function with less cost, harm, and support apparatus; BLP supplies FPF scale-amenability discipline for general bearers. | Use ideality and scale amenability to generate residual-reducing candidates, not to select them. | Removing a part, consolidating functions, or choosing a universal bearer is not residual reduction without grounds for the affected structures, characteristics and possible new burden; a scale-advantage claim or applicable policy also requires the selected scale boundary. |
 | Multi-objective and hardware-aware NAS: Elsken, Metzen, and Hutter 2019 (`https://www.jmlr.org/papers/v20/18-598.html`); Sukthanker et al., v3 revised 2025-02-04 (`https://arxiv.org/abs/2402.18213`); Sinha et al. 2024 (`https://arxiv.org/abs/2404.12403`) | Current architecture-search line where functional graph candidates are judged against hardware, latency, cost, and transfer constraints; useful as a general co-design lesson beyond ML. | Before claiming feasible residual reduction from a changed functional structure, name bearers that could perform it at the affected scopes. | A functional graph, resource score or Pareto member does not establish feasible residual reduction without a bearer that could carry the function under the stated constraints. |
@@ -85132,7 +85134,7 @@ Common failures:
 | Cheap first note vs full record | Many cases need one note before a full architecture description, view correspondence record, measurement, or eval result. |
 | Observer boundary | Code agents, learned representations, probes, and epiplexity-like lenses expose structure under observation and budget limits. |
 | Source label pressure | Domain labels are useful recognition cues. Resolve an ambiguous label only when its meaning changes the selected structure, relation, bearer, characteristic, or next claim; use the rule or test for that claim. |
-| Evolution | Captured structural information may no longer be adequate for the declared use when source publication edition, realized structure, environment, bearer, or holon level changes. |
+| Evolution | Captured structural information may no longer be adequate for the declared use when source publication edition, realized structure, environment, bearer, or composition scale changes. |
 
 ### C.33:4 - Solution
 
@@ -86124,7 +86126,7 @@ CulturalEvolutionCaseCard@Context:
   MeasurementOrVisibilityRelationRefs: jury scores, replay counts, class adoption counts
   VariantSetRefs: choreography variants and teaching variants from the lab archive
   CharacteristicSpaceRefs: musical timing, body vocabulary, risk, teachability, audience recognizability
-  LevelOrScopeRefs: festival scene, teaching network, platform circulation scope
+  affectedScopeRefs: festival scene, teaching network, platform circulation scope
   StyleOrTraditionTermRows: "contemporary" term row above
   CurrentEvolutionaryQuestion: change recognition and teaching methods without collapsing the style label into one root kind
   ApplicablePatternRefs: C.36; use C.18, C.19, G.5, A.3.1 and G.11 for the archive, pool, selected-set, Method and refresh claims made
@@ -86135,7 +86137,7 @@ Suppose the festival needs six of its eight partner classes to teach the variant
 
 The project's next move may concern the archive (`C.18`), the pool of variants (`C.19`), a declared selection (`G.5`), teaching, recognition or platform mediation. Use `E.24.PUB` for a publication occurrence or audience availability and `E.17` for a source-backed projection.
 
-If the case also claims a new level, new holon, model-use or scope reframe, feedback-down relation, whole reidentification, cross-scope frustration residual, or interlevel ethical conflict, keep the C.36 result and test the additional claim separately.
+If the case also claims a new level, new holon, model-use or scope reframe, feedback-down relation, whole reidentification, cross-scope frustration residual, or ethical conflict, keep the C.36 result and test the additional claim separately.
 
 For example, use B.2 or B.2.P for MHT and whole reidentification; A.1 or the applicable System or holon pattern for kind and boundary claims; B.2.5 for an obtaining supervisor-subholon feedback relation; C.30.ILC and C.29 for cross-scope architecture residual or mathematical-lens use; and D.2, D.3, or D.4 for value, harm, responsibility, or admissible sacrifice across levels.
 
@@ -86157,7 +86159,7 @@ Suppose the benchmark rewards passing fixed examples and the team's own commissi
 | selector-facing retained set, shortlist, ranked shortlist, specialist handoff, abstain, or escalation | `G.5` |
 | refresh, deprecation, edition, source currentness, lineage, or currentness reporting | `G.11` |
 | generated or discovered result intended for architecture use, architecture candidate, selected structure, architecture description, or architecture structural view | `C.35` for the result's supported use, the organization concerned and whether the claim is established, refuted, unestablished, or a proposal, including any unresolved basis, and any material condition, limitation or return; `C.32` for candidate synthesis; and `C.30`, `C.30.AD`, or `C.30.ASV` for the architecture, description, or view question |
-| new level, new holon, MHT, whole reidentification, model-use or scope reframe, supervisor-subholon feedback, cross-scope frustration residual, or interlevel ethical conflict | keep the C.36 cultural-evolution result and use A.1, B.2, B.2.P, B.2.5, C.30.ILC, C.29, D.2, D.3, D.4, or the applicable holon, System, architecture, mathematical-lens, or ethics pattern |
+| new level, new holon, MHT, whole reidentification, model-use or scope reframe, supervisor-subholon feedback, cross-scope frustration residual, or ethical conflict | keep the C.36 cultural-evolution result and use A.1, B.2, B.2.P, B.2.5, C.30.ILC, C.29, D.2, D.3, D.4, or the applicable holon, System, architecture, mathematical-lens, or ethics pattern |
 | local choice among already available options | `C.11`; use `C.36` separately only when generation, transmission, recognition, selection, retention, or loss across a practice or population is also at issue |
 | problem-to-work carry-through | `E.18.1` |
 | dynamics, temporal adequacy, or mathematical-lens use | `A.3.3` for a state space and transition law; `C.27` for temporal adequacy; `C.29` for a remaining mathematical representation, transfer, or reliance question |
@@ -88002,7 +88004,7 @@ For an existing whole, establish its relevant constituents and organizing relati
 
 Suppose the available records concern two stores and their transport service. One client wants the closing stock, another needs six crates delivered by noon today, and a third asks whether the service can fulfil that order on every shift. Choose what to model from the commission. For stock, consider which sites and goods belong in the balance. For today's shipment, trace the handover that can change the promise and retain its arrival time precisely enough to resolve the deadline. For all shifts, examine which other bookings and capacity limits the model must admit. A confirmed reservation may settle today's capacity without a model of the vehicle's internal construction.
 
-When an explanation promises to work at every relevant level of composition, specify the eligible wholes. A stock balance can hold for each store and for a group of stores. Combining the accounts works when the stocks cover the group without overlap, the units and time window agree, and the two entries for an internal transfer cancel. Stock in transit must also be accounted for. These conditions explain why the balance survives regrouping. To explain whether a delivery can cross the same stores on time, follow the handovers and the capacity available for them. Separate balances leave that joint behavior open.
+When an explanation promises to work at every relevant composition scale, specify the eligible wholes. A stock balance can hold for each store and for a group of stores. Combining the accounts works when the stocks cover the group without overlap, the units and time window agree, and the two entries for an internal transfer cancel. Stock in transit must also be accounted for. These conditions explain why the balance survives regrouping. To explain whether a delivery can cross the same stores on time, follow the handovers and the capacity available for them. Separate balances leave that joint behavior open.
 
 **What may we leave out before combining the parts?** If a known bound or direct observation already settles the decision about the whole, use it. To claim that a proposed summary calculation preserves a result, compare it with the result for the connected detailed arrangements. A derivation can cover all admitted arrangements without constructing them one by one. If two arrangements give the same summaries but call for different decisions, recover the missing connection, use an independent source that settles the question, or give the narrower answer the summaries support. A calibrated meter on a common supply, for instance, can give the present total without reconstructing its branch currents. An exact answer is recoverable when it is the same for every admitted arrangement with those summaries. Check that the proposed calculation actually gives that answer. A bound can already settle a limit even when the exact value is unknown.
 
@@ -96205,7 +96207,7 @@ Before these cultural routes, send unresolved generic development or evolution w
    - Use A.1.1 only when the decision depends on bounded model use or one of its direct model-applicability, actual-use, or fixed-content-coherence relations. Use A.10, C.20, or C.23 only when the claim is about evidence use, discipline composition, or method-family maturity.
 4. **Variant-set, archive, front, pool, selected-set, publication, and refresh wording.** Use C.18, C.19, G.5, E.17, E.24.PUB, G.11, or E.18.1 according to whether the next question concerns generation or retention, current-pool treatment, a selected-set result declaration, publication, refresh, or problem-to-work carry-through.
 5. **Platform, regime, and mediator wording.** Do not presume a System. The phrase may identify, for example, a mediating System or architecture, recognition or selection relation, measurement or visibility relation, publication or source-currentness relation, episteme, bounded model-use structure, direct model-use relation, claim scope, or ordinary project label. Admit a System only when that System is the object. Keep any local system-role kind, classification, and assignment separate and optional. If the current governing rule needed to state or test the intended claim for the named participants and use is absent, return A.6.RCD's `missing-governor`.
-6. **Meta-holon-transition (MHT), level, boundary, feedback, model-use or scope reframe, and frustration wording.** For a claim about more abstract or more concrete models, name the model and what is preserved or newly determined under `B.5.MR:4.3`. For a claim about more teams or a longer interval, name the population or period. Recover whether any further claim concerns a new holon or level, whole reidentification, a System boundary, a relation that crosses a holon boundary, supervisor-subholon feedback, bounded model use or claim scope, cross-scope architecture residual, mathematical-lens use, or interlevel ethical conflict. Use A.1, A.1.1, B.2.P, B.2, B.2.2, B.2.3, B.2.4, B.2.5, C.30.ILC, C.29, D.2, D.3, or D.4 according to that recovered claim. Keep C.36 only for the cultural-evolution case.
+6. **Meta-holon-transition (MHT), level, boundary, feedback, model-use or scope reframe, and frustration wording.** For a claim about more abstract or more concrete models, name the model and what is preserved or newly determined under `B.5.MR:4.3`. For a claim about more teams or a longer interval, name the population or period. Recover whether any further claim concerns a new holon or level, whole reidentification, a System boundary, a relation that crosses a holon boundary, supervisor-subholon feedback, bounded model use or claim scope, cross-scope architecture residual, mathematical-lens use, or ethical conflict. Use A.1, A.1.1, B.2.P, B.2, B.2.2, B.2.3, B.2.4, B.2.5, C.30.ILC, C.29, D.2, D.3, or D.4 according to that recovered claim. Keep C.36 only for the cultural-evolution case.
 7. **Attractor and dynamics wording.** Recover the model supporting a basin, stable-dynamics, state-transition-law, or other mathematical claim. Use an adequate domain result directly; use A.3.3 for a state space and transition law, C.27 for temporal adequacy, and C.29 when a separate mathematical representation, transfer, or reliance question remains. Keep a loose style or tradition meaning in ordinary wording.
 8. **Architecture wording.** Use C.30 for an architecture question or ArchitectureClaim, C.30.ASV for a structural-view question, and C.30.AD for an architecture-description question. A selected structure, ArchitectureRelation, claim, description, view, representation, and publication remain distinct. Treat `ArchitectureOf@Context` only as a legacy retrieval phrase resolved by the current C.30 edition, not as a current record or ontology.
 
@@ -96224,7 +96226,7 @@ The trigger phrases are examples. Recover the intended object, relation, or clai
 | practice, technique, developmental machinery | Method or MethodDescription; relations among Methods or a selected Structure of them; WorkPlan or dated Work; direct participation; local system-role kind or classification; assignment species or occurrence; relation between system-role kinds; bounded model-use structure or one of its direct relations; discipline position; evidence-use claim; quote-only wording | A.3.1, A.3.2, A.13, A.15.1, A.15.2, F.6, E.10.ROLE, A.2, A.2.1, A.2.7, A.1.1, A.10, C.20, or C.23 |
 | platform, platform regime, measurement regime | mediating System or architecture; recognition, selection, measurement, visibility, publication, source-currentness, or direct model-use relation; bounded model-use structure; claim scope; ordinary project label | A.1, A.1.1, C.30, C.16, A.19, E.17, E.24.PUB, G.11, or C.36 |
 | adopted, passed on, took hold | authorized decision, delivery or receipt of material, acquisition or retention by a recipient, observed first use, use traced to a source, or repeated practice in a stated population and interval | C.36, C.36.MC, the governing practice or the project decision record |
-| MHT, level, boundary, feedback down, model-use or scope reframe, frustration, interlevel conflict | relative level of model abstraction or refinement; population or period; new holon or level; whole reidentification; System boundary; relation crossing a holon boundary; supervisor-subholon feedback; bounded model use or claim scope; cross-scope residual; mathematical-lens use; interlevel ethical conflict | B.5.MR, C.36, A.1, A.1.1, B.2.P, B.2, B.2.2, B.2.3, B.2.4, B.2.5, C.30.ILC, C.29, D.2, D.3, or D.4 |
+| MHT, level, boundary, feedback down, model-use or scope reframe, frustration, interlevel conflict | relative level of model abstraction or refinement; population or period; new holon or level; whole reidentification; System boundary; relation crossing a holon boundary; supervisor-subholon feedback; bounded model use or claim scope; cross-scope residual; mathematical-lens use; ethical conflict | B.5.MR, C.36, A.1, A.1.1, B.2.P, B.2, B.2.2, B.2.3, B.2.4, B.2.5, C.30.ILC, C.29, D.2, D.3, or D.4 |
 | attractor, basin, stable style | loose style term or a dynamics, temporal, or mathematical-lens claim | F.17, F.18, F.9, A.3.3, C.27, C.29, or C.36 |
 | archive, front, Q-front, current pool, portfolio, retained set | archive or front relation; pool-policy result; selected-set result declaration; publication relation; refresh relation | C.18, C.19, G.5, E.17, E.24.PUB, G.11, or E.18.1 |
 
@@ -97057,7 +97059,7 @@ These sources supply developed treatments in medicine and research; their requir
 
 ### D.1:End
 
-## D.2 - Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)
+## D.2 - Identify Who May Benefit or Bear Harm
 
 > **Type:** D-family ethical entry pattern
 > **Status:** Stable
@@ -97075,7 +97077,7 @@ These sources supply developed treatments in medicine and research; their requir
 
 An organization can save work by moving it to its members. A project can meet its target while people outside the project lose access to a service. A standard can improve coordination for some users while excluding a device on which others rely. In each case, follow the change from the decision to those who may gain or lose.
 
-Use a level of composition when the concern depends on what a constituent does within an identified whole. Two groups can share members, or rely on the same service, without either group being a constituent of the other. Identify the relation that carries the effect. Someone can bear a consequence without taking part in the decision.
+Identify the scale of composition when the concern depends on what a constituent does within an identified whole. Two groups can share members, or rely on the same service, without either group being a constituent of the other. Identify the relation that carries the effect. Someone can bear a consequence without taking part in the decision.
 
 ### D.2:1.0 - Problem
 
@@ -97085,7 +97087,7 @@ A change can benefit one affected entity while imposing harm, exclusion or risk 
 
 | Force | Tension |
 | --- | --- |
-| Local benefit vs. cross-level harm | A change can improve one declared scope while imposing cost, risk, or exclusion elsewhere. |
+| A local benefit can impose costs elsewhere | A change can improve one declared scope while imposing cost, risk, or exclusion elsewhere. |
 | Situation-defined levels vs. fixed ladders | Identify the relevant composition, membership or exposure in the situation and the conditions assumed in the claim. |
 | Affected entities and their descriptions | Identify the affected entity, whether a system or an episteme such as a standard, and explain whose use or interests make the change an ethical concern. |
 | Early recognition vs. premature mediation | Use D.2 to make the conflict visible, D.3 to describe its sides and tension, and D.4 for mediation. |
@@ -97097,10 +97099,10 @@ Start with the proposed action or arrangement and the gain it promises. Use an e
 
 Connect each material consequence to the party or entity affected, the value premise that makes it matter and the conditions under which the change could produce it. If the claim concerns a whole, establish how the effects on its constituents bear on the property in question. A saving for one office may be extra work for another. If the claim concerns other settings, establish which conditions of that explanation hold there. State the next question. Use D.3 when the sides and their tension need describing. When an adequate account of the conflict already exists, it can go directly into the D.4 comparison.
 
-Use `MultilevelEthicsEntry@Context` when the practitioner or a recipient needs to recover these connections for comparison or revision. Keep its content in the existing answer or working note when that suffices. If an existing note says only “level or scope”, recover which relation, affected population or applicability condition the note identified. Retain a reference to a `U.WorkScope` with the capability it qualifies, or to a `U.PublicationScope` with the publication view or form it qualifies. If the meaning of the old label is still unclear, keep the original wording and identify that uncertainty. Add the evidence, value-frame editions and supporting relations on which the stated concern relies.
+Use `EthicalConcernEntry@Context` when the practitioner or a recipient needs to recover these connections for comparison or revision. Keep its content in the existing answer or working note when that suffices. If an existing note says only “level or scope”, recover which relation, affected population or applicability condition the note identified. Retain a reference to a `U.WorkScope` with the capability it qualifies, or to a `U.PublicationScope` with the publication view or form it qualifies. If the meaning of the old label is still unclear, keep the original wording and identify that uncertainty. Add the evidence, value-frame editions and supporting relations on which the stated concern relies.
 
 ```text
-MultilevelEthicsEntry@Context:
+EthicalConcernEntry@Context:
   ethicalConcernRef
   affectedEntityOfConcernRef
   valueFrameEditionRefs?
@@ -97150,11 +97152,11 @@ Material systems and epistemes can be affected EntitiesOfConcern. For an epistem
 | A city service gains capacity while access for night-shift workers in one district may worsen. | Identify the service, who can use it at the relevant hours, how the proposed change affects access, and whose responsibilities or value claims it engages. | `D.3` conflict description |
 | A technical standard improves interoperability but excludes a minority device, language, publication form, or data source. | Standard or episteme whole, affected systems, publication and use relations, consequence horizon. | `D.3`, with `C.2.1` and `E.17` as needed |
 | An overall result meets its target while the outcome for a particular group is unknown. | Recover who entered the count, which outcome was measured, and whether the result supports the claim about that group. | `D.5`, with `C.28` when a causal claim matters |
-| An architecture move reduces residual at one holon level while creating cross-scope residual elsewhere. | Architecture structure, selected scopes, residual, affected value concerns. | `C.30.ILC`; use `D.3` if ethical conflict is live |
+| An architecture move reduces residual at one composition scale while creating cross-scope residual elsewhere. | Architecture structure, selected scopes, residual, affected value concerns. | `C.30.ILC`; use `D.3` if ethical conflict is live |
 
 ### D.2:4 - Boundaries
 
-D.2 recognizes ethical concerns across levels and scopes. Use the corresponding subject method to judge a conflict, mediate it or conduct an audit.
+D.2 identifies who may benefit or bear harm and how the change could reach them. Use the corresponding subject method to judge a conflict, mediate it or conduct an audit.
 
 An affected population identifies who may experience a change. A composition relation identifies a whole and its constituent. A claim’s scope identifies the conditions under which the assertion applies (`A.2.6`). A proposed use can fall within the stated scope while evidence for its predicted effect is still missing. The same fact can matter to more than one of these questions. A change to a service can affect an entire organization on one occasion. To use that explanation for future decisions, identify what would carry the effect again. `B.5.MR` compares what models fix or leave open. Use `C.29` when a mathematical representation is needed to examine scale, a trade-off or an allocation.
 
@@ -97213,14 +97215,14 @@ This construction makes the traced concern available for the next question witho
 
 - Builds on `D.1` for ethical value frame boundary.
 - Use `A.1`, `B.1` and `C.13` to recover holons and composition, and `A.2.6` to establish where a claim applies.
-- Coordinates with `D.3` for the interlevel ethical conflict description and with `D.4` for mediation or decision use.
+- Coordinates with `D.3` for the ethical conflict description and with `D.4` for mediation or decision use.
 - Coordinates with `D.5` for bias, fairness, impact audit, causal-fairness audit consumption, and ethical assurance.
 - Coordinates with `C.11.DUA` when a proposed inquiry or disputed protective requirement needs contribution, feasibility, and burden appraisal.
 - Coordinates with `A.15`, `A.3.4`, `C.16`, `C.29`, and `C.30.ILC` when method, work, transformation, measurement, mathematical lens, or architecture residual claims are current.
 
 ### D.2:End
 
-## D.3 - Describe an Ethical Conflict Across Levels or Scopes
+## D.3 - Describe the Claims and Grounds of an Ethical Conflict
 
 > **Type:** D-family ethical conflict-description pattern
 > **Status:** Stable
@@ -97251,7 +97253,7 @@ An ethical conflict is often argued before it is described. The affected objects
 | Force | Tension |
 | --- | --- |
 | Conflict description vs. decision use | Make the sides and their tension inspectable for mediation or decision use under D.4. |
-| Level and scope plurality vs. fixed ladder | Recover the relevant relations and scopes from the case; structural levels do not establish ethical priority. |
+| Different grounds for a consequence | Recover the relevant relations and scopes from the case; structural levels do not establish ethical priority. |
 | Conflict vs. description | A narrative, table, graph, or formal expression can describe the conflict but is not the situation, claims, harms, or relations it describes. |
 | First result vs. reusable precision | The first result needs connected sides and a tension statement; later reuse may need an identified episteme and typed supporting relations. |
 | Agency evidence vs. responsibility | Evidence may support an agency characteristic or threshold. Responsibility needs its direct predicate and participants; no score, label, collection name, or assignment supplies it. |
@@ -97276,7 +97278,7 @@ A short working note can be sufficient. Develop a more elaborate description onl
 
 #### D.3:2.2 - Reusable conflict description
 
-Identify the account of the conflict when another reader needs to cite, compare, revise or publish that account. A short note can serve. The account is one C.2.1 `U.Episteme`, here called an `InterlevelEthicalConflictDescription`. If a publication reports one observation, identify the source for that observation.
+Identify the account of the conflict when another reader needs to cite, compare, revise or publish that account. A short note can serve. The account is one C.2.1 `U.Episteme`, here called an `EthicalConflictDescription`. If a publication reports one observation, identify the source for that observation.
 
 Apply the C.2.1 identity test:
 
@@ -97289,7 +97291,7 @@ Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies 
 Use this content shape when a reusable record helps:
 
 ```text
-InterlevelEthicalConflictDescription — C.2.1 identity:
+EthicalConflictDescription — C.2.1 identity:
   entityOfConcernRef
   claimGraph:
     descriptionClaimScopeRef?
@@ -97297,7 +97299,7 @@ InterlevelEthicalConflictDescription — C.2.1 identity:
       - sideId
         ethicalClaim: plain statement that identifies the claim; add a ClaimAddress only when reusing an existing claim
         affectedEntityRef
-        declaredLevelRelationRef?
+        effectBearingRelationRef?
         sideClaimScopeRef?
         affectedWorkExtentRef?
         valuePremise
@@ -97351,7 +97353,7 @@ An episteme is ethically current when its claim content, source use, publication
 
 | Do this in D.3 | Do not do this in D.3 |
 | --- | --- |
-| Derive the declared levels and scopes from the case. | Impose a fixed moral ladder. |
+| Identify each affected party and trace how the proposed action reaches it. | Impose a fixed moral ladder. |
 | Connect every side's claim, affected entity, scope, value frame, consequence, and horizon. | Present flat bags of entities, values, evidence, and relations as if their connections were obvious. |
 | Keep the conflict description, the situation it describes, and its narrative, table, graph, form, carrier, and publication separate. | Treat a file or diagram as the conflict, or treat description content as proof that a direct relation obtains. |
 | Add Method, Work, assignment, classification, evidence use, agency, responsibility, publication, assurance, causal, or architecture detail only when current. | Require assurance-like apparatus before the first map exists. |
@@ -97375,7 +97377,7 @@ Tension: performing the plan would advance Side A by enabling the harm named in 
 Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
 ```
 
-This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `InterlevelEthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
+This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `EthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
 
 If the account relies on a particular consulting Work, use A.13 and A.15.1 to establish that occurrence and its performer at the claimed scale. Evidence of a change affecting residents can already support the conflict description when its individual author is unknown. Add F.6 only if the note must also identify the assignment under which that Work was performed. Add agency or relation detail only when that claim changes the account, using its pattern and preserving its affirmative, negative, conditional or unresolved result.
 
@@ -97497,7 +97499,7 @@ The comparison below selects contributions from the named sources and editions f
 
 ### D.4:1 - Problem Frame
 
-Once an interlevel ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, use one level's value as a trump card, or hide a refusal behind technical language.
+Once an ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, use one level's value as a trump card, or hide a refusal behind technical language.
 
 From the conflict account, ask which continuations can be justified and what remains to be established. Use the subject method for any missing basis.
 
@@ -97705,8 +97707,8 @@ For **deciding how much investigation this mediation needs**, **adopt** C.11.DUA
 **Not this pattern when.**
 
 - If the ethical value frame is missing, use `D.1`.
-- For multilevel ethics entry, use `D.2`.
-- To describe the sides and tension of an interlevel ethical conflict, use `D.3`.
+- To identify who may be affected, use `D.2`.
+- To describe the sides and tension of an ethical conflict, use `D.3`.
 - For mediation or decision use of that conflict, use `D.4`.
 - If the question is only evidence, causality, assurance, measurement, or architecture residual without bias, fairness, human or group impact, or ethical assurance, use the corresponding subject pattern.
 
@@ -97836,7 +97838,7 @@ The C.28 result is one evidence basis for the audit conclusion. Interpret it wit
 
 State the protection on which the recipient will rely and the use for which it is claimed. A record can establish the examination that occurred. Use observations or records that support the particular claim about access or participation. For a claim based on people’s accounts, identify whose experience or view they report. A representative can speak within a mandate. To attribute a response, endorsement or assent to a particular person, establish that person’s contribution. To rely on the protection, connect its criterion to the relevant findings, the people and decisions they cover, the effects of mitigation and the remaining exposure. Establish who may authorize proceeding with that exposure when such a decision is required.
 
-Use `B.3` for the assurance relation. Establish the needed evidence and its currentness through the applicable subject and source rules; use `A.10` when the source-to-use relation is implicit or must be made replayable. Use `D.3` to describe an interlevel ethical conflict and `D.4` to mediate or use it in a decision. Use `C.30.ILC` when the issue is an architecture residual rather than a bias or fairness audit.
+Use `B.3` for the assurance relation. Establish the needed evidence and its currentness through the applicable subject and source rules; use `A.10` when the source-to-use relation is implicit or must be made replayable. Use `D.3` to describe an ethical conflict and `D.4` to mediate or use it in a decision. Use `C.30.ILC` when the issue is an architecture residual rather than a bias or fairness audit.
 
 ### D.5:6 - Archetypal Grounding (Worked Slice)
 
@@ -99585,7 +99587,7 @@ Use these local names:
 | `FPFAccessCarrier` | Local designation for one independently identified physical or digital entity, such as a versioned skill-pack bundle, retrieval-index file, or response document, whose actual state or realization yields a particular access-facing FPF expression. Identify any selected reusable form and its conformance separately. Services, endpoints, retrieval routes, search functions, and assistant integrations use `FPFAccessRoute`; name a returned carrier separately. |
 | `FPFAccessRoute` | One identified service, endpoint, retrieval, search, or assistant route through which a declared audience or system may obtain the selected edition or reach a named carrier. Actual access, availability, reliance, authority, and Work use their own direct predicates and evidence. |
 | `FPFEditionRebuildabilityRecord` | Claim-bearing record for one FPF edition. It names the exact sources, publication units and forms, presentation carriers, access routes, edition relations, projections, quality and currentness results, and refresh routes needed to reconstruct that edition's public form. A blocked-overread reference is optional and must pass `F.19`'s grounded-contribution test. |
-| `FPFLevelAdequacyAssertionRef` | Exact whole-FPF adequacy assertion under the predicate defined in `E.2.DA`. Individual pattern-quality assertions use `E.21`, and DRR-quality assertions use `E.9.DA`. |
+| `WholeFPFAdequacyAssertionRef` | Exact whole-FPF adequacy assertion under the predicate defined in `E.2.DA`. Individual pattern-quality assertions use `E.21`, and DRR-quality assertions use `E.9.DA`. |
 
 The progressive-minimum F.18 NameCard `NC-FPF-EDITION-REBUILDABILITY-RECORD` names the family of claim-bearing records defined by the `FPFEditionRebuildabilityRecord` row and declaration in `E.4.FPF:4`. That section is the record family's subject-pattern locator. This is an ordinary record family. Keep each under its direct kind: an individual record, its Markdown carrier, the assembly Method, the Work that enacts it, and an E.10 `Map` (a mapping `U.Method`).
 
@@ -125843,7 +125845,7 @@ In a pattern about an ontic, structure, architecture, characteristic space, meth
 
 To use a publication as grounds for a conclusion about its subject, identify which claim the expression conveys and what makes that claim apply to the subject of the question. For a conclusion spanning scales, trace each required inference to the whole or constituents it concerns. The same published model can be used at several composition scales only where its assumptions and distinctions support the inference at those scales.
 
-For example, an engineer checking the clearance of Pump #37 is asking about the pump. If the question becomes what its inspection card specifies, the card episteme becomes the subject. A verified reading of the card answers the second question. Using its value for the installed pump requires grounds that the measurement applies to that pump at the relevant time. A change of holonic scale requires a whole–part relation, such as the pump and its impeller. To compare levels of model abstraction, use B.5.MR on models of the same subject under the same inquiry and interpretation. If a summary drops a constraint, check which answers that change permits and whether the user relied on their exclusion. Publication of the card remains a separate relation.
+For example, an engineer checking the clearance of Pump #37 is asking about the pump. If the question becomes what its inspection card specifies, the card episteme becomes the subject. A verified reading of the card answers the second question. Using its value for the installed pump requires grounds that the measurement applies to that pump at the relevant time. A change of composition scale requires a whole–part relation, such as the pump and its impeller. To compare levels of model abstraction, use B.5.MR on models of the same subject under the same inquiry and interpretation. If a summary drops a constraint, check which answers that change permits and whether the user relied on their exclusion. Publication of the card remains a separate relation.
 
 ### E.24.PUB:5 - Archetypal Grounding
 
@@ -134949,7 +134951,9 @@ For the shared ReferenceScheme fix an inquiry and an interpretation. Each admiss
 | --- | --- | --- | --- |
 | `NC-MODEL-REFINEMENT`; B.5.MR:4.2 refinement relation kind | **model refinement**: C refines A exactly when the feasible-preservation test above holds. Strictness adds exclusion. | Refinement retains the specification-theory comparison. Stronger model can suggest quality; specialization can mean type restriction; detailing can change expression alone. Concretization has a separately defined mathematical use in abstract interpretation and is not an unqualified English alias here. | Retains the established English designation and states its converse. Reopen when the predicate, inquiry interpretation or supported construction changes, or repeated use confuses preservation with accuracy. |
 | `NC-MODEL-ABSTRACTION`; B.5.MR:4.2 converse relation kind | **model abstraction**: A is an abstraction of C exactly when C refines A under the same comparison. | Abstraction names the converse without promising a unique inverse construction. Generalization can mean a wider empirical claim; weakening can suggest lower quality; lifting has source-dependent direction and may construct a fine-scale state. | Makes the converse of the existing comparison explicit. Reopen when the predicate changes or readers repeatedly recover omission of visible detail without comparing assertions. |
-| `NC-MODEL-ABSTRACTION-LEVEL`, B.5.MR:4.3 inquiry-relative level of model abstraction | **Level of model abstraction** when reading towards more abstract models. **Level of model refinement** when reading the same order towards more concrete models. In an established chain, a strict step changes the answers the models admit for the inquiry. | These names identify what is ordered and the direction of reading. A level of detail concerns a representation, a holonic level concerns constituent–whole organization, and a metamodel can govern construction of a model. Each has its own comparison. | F.17:12.6 records both expressions for one governed value. Reopen the choice if the comparison changes or readers apply it as a global rank of disciplines, publications or languages. |
+| `NC-MODEL-ABSTRACTION-LEVEL`, B.5.MR:4.3 inquiry-relative level of model abstraction | **Level of model abstraction** when reading towards more abstract models. **Level of model refinement** when reading the same order towards more concrete models. In an established chain, a strict step changes the answers the models admit for the inquiry. | These names identify what is ordered and the direction of reading. A level of detail concerns a representation, a composition scale identifies the constituent or encompassing whole under a stated part–whole relation, and a metamodel can govern construction of a model. Each has its own comparison. | F.17:12.6 records both expressions for one governed value. Reopen the choice if the comparison changes or readers apply it as a global rank of disciplines, publications or languages. |
+
+When following an identified constituent into its encompassing whole, name the kind at first use, for example *scale of System composition* or *scale of Method composition*. When reporting a measured value, name the characteristic and its measurement scale (A.18). A named level on an ordinal scale takes its meaning from that scale. The term sheet in [Library.Reference:6.2.2](https://fpf.tools/Library.Reference:6.2.2) gives the corresponding terms for Work, epistemes and disciplines.
 
 In ordinary speech a team can say “the local model is more concrete about where the check may take place” and name the choice it has fixed. *Refining a model* and *abstracting a model* name the work of constructing or selecting one. The comparative adjectives describe the models once a strict difference has been established.
 

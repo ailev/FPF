@@ -71,11 +71,13 @@ To judge the effect on the same tasks, compare results under conditions that mat
 
 ## What changed on 5 December 2026
 
+Use *composition scale* when following a component, submethod or constituent performance into its whole. A strict step towards a more concrete model of that same whole rules out an answer the earlier model admitted for the question. Measuring both the part and whole can use one measurement scale. The term sheet and the patterns now make these choices consistently. Architecture records now use `declaredCompositionScaleRefs` for the affected parts and wholes. Update templates and consumers that name this field or its split and merge operations. The ethics entry and conflict description also identify the affected parties even when they are peers. [Previous edition](https://github.com/ailev/FPF/commit/63f7f9dbbc803c002bfa5f2439f07671affae735) [Term sheet](FPF-LIBRARY-REFERENCE.md#libraryreference622---unified-term-sheet-for-scales-layers-and-model-abstraction) · [Choosing a name](https://fpf.tools/F.18:4.5)
+
 The preceding edition connected advice to the control mantra. The return from advice now explicitly covers the choice to take up new work as well as action on an existing commitment. A sufficient explanation can still complete the request. In the archive migration example, evidence from another source may establish compatibility. If the agreement also requires a named test, that test remains due unless a substitute or exception is authorized. [Previous edition](https://github.com/ailev/FPF/commit/ad8a67906d48ebaa3923b2fe67365784dca92c99) · [Advice and evidence, §§4.2–4.4](https://fpf.tools/C.11.DUA#C.11.DUA:4.2) · [Archive migration, §5.6](https://fpf.tools/C.43#C.43:5.6)
 
 ## What is available
 
-**FPF Core** contains 408 patterns in 19.340 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 408 patterns in 19.341 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 

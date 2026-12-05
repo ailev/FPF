@@ -8594,7 +8594,7 @@ The first useful result has three parts:
    claims about a joint arrangement with named participants and relations, and supported causal or contribution
    claims;
 2. separate specifications of possible-future selected structures for the project system-of-interest and builder arrangement, including the
-   genuine holonic levels, non-holonic dependencies, and Work relations that matter to the decision; and
+   established scales of System composition, non-holonic dependencies, and Work relations that matter to the decision; and
 3. one replayable `ChoiceResult` for a bounded investment or reconfiguration.
 
 **First move.** Recover the changes that the investment has to support. It may serve one supplier replacement, several permitted adaptations or a continuing stream that shares equipment and support. Keep the differences that affect the choice, including changes that can occur together. For each claim, identify the observations, qualified models or estimates
@@ -8967,7 +8967,7 @@ content only for views used in this decision.
 #### SYSE.23:4.3 - What Changes in Practice
 
 Managers can tie an evolvability investment to a named future-change family. Engineers can say what kind of claim matters and whether it holds,
-which current structure or Work result it concerns, which part–whole or membership level or
+which current structure or Work result it concerns, which part–whole, membership or
 system-of-interest–builder relation matters, what burden each alternative moves, and why the `ChoiceRule` permits the present result. They
 compare platform investment and redesign of the project system-of-interest on one declared basis.
 
@@ -8994,14 +8994,13 @@ The team then fills three different architecture views:
 
 | View and `EntityOfConcern` | Relations used and their status | Decision use |
 | --- | --- | --- |
-| holonic and membership view of controller `C17`, rig `R4`, and family `F7` | `C17` has processor board, I/O assembly, and network module as constructive parts. `R4` has a host, I/O rack, compressor emulator, and network-fault injector as constructive parts. Six actual controllers are members of `F7` under the current effectivity basis. | A versioned compressor boundary can localize component replacement while adding processor load at controller level and configuration/evidence burden at family-member level. Rig parameterization can reduce rewiring Work while adding maintenance and qualification burden at rig-whole level. These are simultaneous cross-level conflicts, not stages. |
+| holonic and membership view of controller `C17`, rig `R4`, and family `F7` | `C17` has processor board, I/O assembly, and network module as constructive parts. `R4` has a host, I/O rack, compressor emulator, and network-fault injector as constructive parts. Six actual controllers are members of `F7` under the current effectivity basis. | A versioned compressor boundary can localize component replacement while adding load to the processor in C17. Each affected F7 member can also require configuration-specific evidence. Parameterizing R4 can reduce rewiring while increasing the cost of maintaining and qualifying the rig. These burdens can arise together. |
 | non-holonic system-of-interest–builder relation view of the `C17`–`R4` test arrangement | the controller compressor interface corresponds to a rig adapter; the rig provides a test service to release Work; the evidence pipeline depends on configuration identity | The controller does not contain the rig, team, or Method as parts. Changing either side can move the supplier-change and assurance burden. |
 | Work view of the next supplier-change trial | The trial plan requires adapter parameterization before closed-loop testing. It schedules evidence review alongside later tests, and rollback preparation and service planning alongside the release decision. | The investment comparison assumes that the people and equipment needed for the planned overlap will be available. If the reviewer is committed elsewhere, secure that time or compare a schedule with serial review. Actual work times can establish which activities overlapped after the trial. |
 
-The holonic and membership view exposes processor and evidence burdens at levels different from the interface
-change. The rig provides a test service from outside the controller. The Work view supplies the precedence
+The interface change can burden both the processor in C17 and the teams gathering evidence for affected members of F7. The rig provides a test service from outside the controller. The Work view supplies the precedence
 and resource assumptions for estimating completion time. An order of work establishes precedence for that
-trial. Levels of system composition require a part–whole relation.
+trial. A change in the scale of System composition requires a part–whole relation.
 
 Three alternatives survive admission beside the incumbent:
 
@@ -9149,7 +9148,7 @@ not answer the physical tooling or stock constraint.
 | software-transfer bias | Feature flags, CI/CD, fitness functions, or microservices are copied into physical engineering unchanged. | Preserve material configuration, manufacturing, integration, specialist, safety, assurance, release, and service constraints. |
 | platform halo | A new engineering platform is assumed to improve product outcomes. | Compare its finite contribution to representative changes of the project system-of-interest and displaced provider burden. |
 | automation and AI bias | Variant generation or code change is treated as autonomous whole-project evolution. | Identify the performing Agents, assignments, Work, review, authority, evidence, and release decisions. |
-| level-and-stage bias | The project system-of-interest, family, builders, platform, Methods, capabilities, and culture are arranged as one vertical sequence, or genuine part–whole levels disappear with the false stack. | Recover part–whole or membership levels, non-holonic system-of-interest–builder relations, and Work order or overlap separately; state cross-level conflicts when they matter. |
+| level-and-stage bias | The project system-of-interest, family, builders, platform, Methods, capabilities, and culture are arranged as one vertical sequence, or the actual composition of the Systems disappears with the false stack. | Identify the constituents at each relevant composition scale. Recover membership, the relation between a System and its builder, and the order or overlap of Work on their own grounds. State where their demands conflict. |
 | success-story bias | One fast change is treated as establishing a durable characteristic or cultural improvement. | State the case, exposure, horizon, competing explanations, transfer limit, and later observations required. |
 
 ### SYSE.23:7 - Conformance Checklist
@@ -9177,7 +9176,7 @@ Apply all ten conditions, within the scope each one states.
 | *The system is evolvable* | No claim kind, subject, change family, scale, horizon, or evidence is named. | Classify the claim, identify its subject, and use `C.25` only when several typed quality coordinates are required. |
 | Work result becomes System quality | One change duration or defect count is assigned to a platform, family, Method, or team. | Keep the Work occurrence, enacted Method, result/resource coordinate, configuration, and conditions visible; make a separate architecture or capability claim only with its own evidence. |
 | Mechanism equals characteristic | The presence of modules, APIs, tests, a digital twin, or AI establishes evolvability. | Assess the declared architecture characteristic or Work result and preserve the mechanism as an explanatory input. |
-| Builder mistaken for a system-of-interest part | A factory, test rig, platform, or team is drawn below the project system-of-interest as a holonic level. | Recover the builder, service, dependency, assignment, or Work relation separately; also retain genuine part–whole levels inside the project system-of-interest and builder Systems when they matter. |
+| Builder mistaken for a system-of-interest part | A factory, test rig, platform, or team is drawn below the project system-of-interest as though it were a constituent. | Recover the builder, service, dependency, assignment, or Work relation separately; also retain the relevant scales of composition within both the project system-of-interest and the builder Systems when they matter. |
 | Possible future equals current architecture | Roadmap benefits enter the baseline. | Keep current relations, candidate specifications, implementation Work, and later readings separate. |
 | More variants equals improvement | Candidate count rises while admissibility, integration, evidence, and selection degrade. | Preserve archive value, Front basis, guardrails, and finite resource constraints. |
 | Platform metric chooses product investment | Deployment or test speed improves locally, but consequences for the project system-of-interest and provider burden are absent. | Compare changes to the project system-of-interest and builder arrangement on one shared basis and expose displaced burden. |

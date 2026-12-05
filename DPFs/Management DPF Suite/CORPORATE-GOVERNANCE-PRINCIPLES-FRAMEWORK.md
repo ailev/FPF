@@ -2287,7 +2287,7 @@ If the director hears the amendment but cannot interpret a material assumption, 
 
 ### CGOV.16:6 - Bias-Annotation
 
-An organizational hierarchy can suggest that reporting lines are levels of method composition. They are different relations. This pattern follows performed actions and their organizing conditions; it does not infer a Method vertical from seniority.
+An organizational hierarchy can suggest that a reporting line establishes which Method includes another. They are different relations. This pattern follows performed actions and their organizing conditions; it does not infer a Method vertical from seniority.
 
 The worked examples emphasize decisions because their participation and counting conditions reveal the connection clearly. Disclosure, control and the exercise of shareholder rights can raise the same kind of question, but identify which operations perform parts of the disclosure, control or exercise of the right in question.
 
@@ -2318,7 +2318,7 @@ The method adds explanation where isolated task descriptions fail. Its scope can
 
 ### CGOV.16:10 - Architectural Rationale
 
-The same work can enact methods at several levels of composition. Its constituent actions receive conditions from their encompassing use and make that use performable. Treating this only as a sequence of outputs misses what is being done through what at the chosen moment.
+The same work can enact Methods at several composition scales. Its constituent actions receive conditions from their encompassing use and make that use performable. Treating this only as a sequence of outputs misses what is being done through what at the chosen moment.
 
 Corporate rights, participation rules and conditions for an institutional act to take effect constrain the constituent/encompassing relation. Recovering that relation helps authorized participants perform or correct the corporate act.
 

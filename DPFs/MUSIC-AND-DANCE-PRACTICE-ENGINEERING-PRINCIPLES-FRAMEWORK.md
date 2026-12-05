@@ -808,7 +808,7 @@ Identify the work and method relevant to the question. For a proposal, describe 
 - who performs the Work, which other participants support it, and which material or descriptions are used;
 - a reusable Method from its MethodDescription and from dated Work;
 - performance Work from engineering or inquiry Work that changes or studies the practice;
-- simultaneous contribution at several holonic scales from a temporal or logical unfolding inside one Method;
+- simultaneous contribution at several composition scales from a temporal or logical unfolding inside one Method;
 - capability-development Work from later Work in which capability is exercised; and
 - enabling or build-the-builder Work from the performance it later enables.
 
@@ -7098,7 +7098,7 @@ If none of these relations matters to the question, use ordinary comparison.
 
 #### MDPE.14:3.3 - Use the residual frame when the conflict crosses declared scopes
 
-Use `C.30.ILC` when the conflict is an architecture residual across named holon levels or declared scopes of the described whole or whole family, and a selected structure carries or relates those scopes. After that residual is recovered, use `C.32.MLAO` if residual-reducing architecture candidates are needed. In that branch:
+Use `C.30.ILC` when the conflict is an architecture residual across named composition scales or declared scopes of the described whole or whole family, and a selected structure carries or relates those scopes. After that residual is recovered, use `C.32.MLAO` if residual-reducing architecture candidates are needed. In that branch:
 
 - identify the remaining conflict and the affected holons or declared scopes,
 - name the selected structures and architecture characteristics,
