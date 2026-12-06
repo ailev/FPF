@@ -318,9 +318,9 @@ If the supplier benefits from continued use, that fact also does not settle para
 
 #### DTM.1:5.2 - The same spread permits opposite evaluations
 
-Suppose a conditional population model gives fractions 0.30, 0.25 and 0.45 in three modes of tool use. Scores of 1, 0.5 and 0.1 for a separately specified task give a mean of 0.47. Scores of 1, 1.4 and 0.9 for another justified assessment give 1.055.
+Suppose 30%, 25% and 45% of a team use three different ways of working. The manager wants to know how the team’s output compares with the previous arrangement on two tasks. In this comparison every participant spends the same time on each task, so the population shares also give the shares of working time. For each task, take the old number of accepted results per hour as its own baseline of 1. On the first task the three modes deliver 1, 0.5 and 0.1 times that baseline. Weighting those rates by the shares of hours gives 0.47 of the old rate. On the second task, with the same shares of hours, rates of 1, 1.4 and 0.9 times its baseline give 1.055 of its old rate.
 
-The arithmetic is a constructed example, not measurements of users. Its purpose is to expose the missing premise: state fractions do not determine task performance. The practitioner must supply the task, capability criterion and evidence for the scores. A model of spread cannot supply them merely by naming one state “dependent.”
+Under these assumptions the team loses output on the first task and gains on the second. To use this comparison for the team’s actual work, the manager needs to know which task the order concerns and how many acceptable results each mode delivers per hour on that task.
 
 #### DTM.1:5.3 - A remembered movement is not the promised capability
 

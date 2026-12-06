@@ -467,7 +467,7 @@ To examine improvement of the estimating rule, take two equally common condition
 
 B has the larger prediction error. With B’s estimates, the common rule selects the more useful response in the second group. Comparing the consequences therefore favours B for this use; it does not establish B as the better probability model for other uses. The probabilities supplying this examination are stipulated model inputs, not information assumed available during a real intervention.
 
-If the added cost of the early arrangement rises from 10 to 25, its total becomes 45. At `p = 0.20`, the day-5 arrangement's 36 now wins. Reopen the response and forecast comparison with that changed support cost, or construct another obtainable arrangement. Under the changed costs, the common rule selects day 5 in both groups with either forecast. Both arrangements now have a mean model cost of 32. These costs are calculated for the stated service conditions.
+If the added cost of the early arrangement rises from 10 to 25, its total becomes 45. At `p = 0.20`, the day-5 arrangement's 36 now wins. Reopen the response and forecast comparison with that changed support cost, or construct another obtainable arrangement. Under the changed costs, the common rule selects day 5 in both groups with either forecast. Both forecasting variants now lead to a mean cost of 32, while replacing on day 1 would cost 45 in either group. These costs are calculated for the stated service conditions.
 
 ### MNT.2:6 - Bias-Annotation
 

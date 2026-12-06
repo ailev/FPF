@@ -89,6 +89,8 @@ In CAD.5, a *channel* is a realizable observation alternative with a measurement
 
 In CAD.1–CAD.4, *planner*, *tracker* and *layer* name functional contributions in a control organization. To decide how far to follow one, start with the behavior due at the plant. Which decisions supply it, which control laws implement them and which physical controllers perform them in time? Several functions may share a processor or one function may use several processors. To identify a constituent of the design Method, establish which operation its construction requires. An engineer may instead use the result of an earlier supplier test. To claim that a particular controller executed a command, use evidence of that execution. These relations let the designer change an allocation while retaining the parts of the model on which the required behavior still depends.
 
+When the issue is timing, specify the measured quantity. A sensor may deliver a sample every 100 ms. A requirement that a valve begin opening within 300 ms of a pressure drop concerns an event and a physical response. It also depends on when the observation becomes usable, how and when the controller chooses, and when the actuator starts moving. A plotting convention that puts a slower trace above a faster trace establishes their display order. To claim a planning and a tracking layer in service, identify which implementation supplies the target and which uses it to correct deviations. For a proposed design, state that allocation as a design choice and test it against the timing requirement.
+
 Choose the detail of each model for the control question. If two plant states have the same planning description, could they require incompatible commands or give different answers about admissibility? Keep the distinction, establish a bound that settles the question for both, or identify the information needed before acting. When the decisions interact, check whether distinctions removed from their separate models determine which states, commands and delays are possible together. This gives the engineer grounds for using a reduced model at a particular layer. Control layers can use models of comparable detail or models that preserve different distinctions.
 
 | Recurring design question | What its Method constructs | Why the result can be needed independently |
@@ -1030,6 +1032,8 @@ For a design, determine the effect of boundary events admitted by the interface 
 
 #### CAD.2:5.1 - A held reference
 
+A planner updates the actuator’s reference less often than its feedback loop runs. Use the jump between two held references to derive how much tracking error the interface must allow.
+
 For the constructed plant $x_{k+1}=x_k+u_k$, choose
 
 $$
@@ -1042,13 +1046,13 @@ $$
 e_{j+1,0}=a^Ne_{j,0}-\Delta r_j.
 $$
 
-For $|\Delta r_j|\leq\delta$, the interval $|e|\leq E$ is invariant at block starts if
+To check a proposed tracking tolerance $E$ for every reference jump $|\Delta r_j|\leq\delta$, start with an error of at most $E$ at the current block start. At the next block start the old error contributes at most $a^N E$ and the new jump contributes at most $\delta$. The interval is therefore invariant if
 
 $$
-E\geq a^NE+\delta,\quad\text{hence}\quad E=\frac{\delta}{1-a^N}.
+a^N E+\delta\leq E,\qquad\text{equivalently}\qquad E\geq E_{\min}=\frac{\delta}{1-a^N}.
 $$
 
-It also bounds intermediate fast instants because $|a|\leq1$. The initialization condition is $|e_{0,0}|\leq E$. With $N=4,\delta=0.1$, $E=8/75$. The reference jump, not instability of the fast law, determines this worst-case envelope.
+Here $a=1/2$. The fast steps between jumps contract the error, so this check covers them too, provided $|e_{0,0}|\leq E$. With $N=4$ and $\delta=0.1$, the least radius meeting the inequality is $8/75$. A tolerance of $0.12$ also passes with an initial error within that tolerance.
 
 #### CAD.2:5.2 - A continuous reference segment
 

@@ -782,9 +782,7 @@ The results depend on the stipulated formation, modification and payment-allocat
 
 #### FDM.4:5.2 - Deriving the position through an interpreted calculation
 
-Suppose the lender receives 60 under terms classifying it as refundable cash collateral. The loan obligation of 105 remains outstanding. Subtracting 60 from 105 gives 45 arithmetically. Here the appropriate account retains **105** due on the loan and identifies the separate collateral position.
-
-By interpreting the receipt under the contract, the modeler derives its financial effect and constructs the position account. The repayment terms permit subtraction from the debt. The collateral terms require a separate collateral position. The bank receipt is the financial event interpreted in that work.
+The borrower owes 105. On day 30 the lender’s bank account is credited with 60. What balance should the lender report on the loan that evening? Under the repayment terms in §5.1 the receipt reduces the debt to 45. Now keep the same receipt and change the agreement. The lender must hold the 60 as refundable collateral and may first apply it to the loan after day 35. At the close of day 30, the lender therefore reports 105 outstanding on the loan and 60 held as collateral. The cash receipt is the same in both accounts of what happened. Its effect on the obligation follows from the terms in force on that date.
 
 If the modeller can calculate but lacks the required interpretation, use an adequate existing interpretation or obtain one from a qualified source. Develop the modeller’s own interpretive capability if the work also requires that ability. With the terms established, use the existing evidence of receipt. If collateral can later be applied to the debt, establish the relevant event and its effect before updating the obligation.
 

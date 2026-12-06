@@ -137,6 +137,8 @@ Formal computational epiplexity has a specified model and computational bound. A
 
 Recover the account that supports the connection the recipient needs. It may be a mathematical definition and derivation, a causal finding, a Method account or a recommendation's rationale. Select its relevant claims while preserving answer-changing conditions, alternatives and limits. The minimum useful account can be very short. Recover the required connection from the commission and the subject sources before using a draft or a worked case as the measure of what the explanation owes. For a claim about a whole, establish whether the reader needs a rule holding at each relevant composition scale, a conclusion carried from a part to its whole or back, or a conclusion about how the parts work together. Where models differ in abstraction, identify the distinction the reasoning must preserve. A case may itself supply the required general argument.
 
+A stores clerk checking an order can ask, “Which pump did we fit?” To explain the maintenance decision to a peer, the engineer can say, “This fuel pump is a subsystem of the engine, and the engine is a subsystem of our aircraft. The bench result tells me what the pump delivered at its outlet. Our release requirement concerns pressure at the engine inlet at take-off flow. At that flow the installed line loses pressure between those two points, so I need the installed pump’s outlet pressure and a bound on that loss, or an applicable inlet measurement, before I can sign off that requirement.” A pump identification answers the clerk. The pressure locations, duty and loss explain why the installation matters to the engineer. EXD.2:4.2 applies the same question about the reach of evidence to a valve and its test sheet.
+
 For example, an analyst asks you to explain why the unit named in a report changes the figure it should publish. As the explainer, decide which relations the analyst needs and which facts make the calculation legitimate. For a nonempty list the mean is its sum divided by its count. First decide what gets counted once. Group A contains two people with values 2 and 4. Group B contains six other people, each with value 8. The mean per person is `(6 + 48)/8 = 6.75`. If the decision gives each group equal influence, the mean of the group means is `(3 + 8)/2 = 5.5`. The word *other* supplies a premise of the first calculation. If the same person occurs on both lists, adding their counts gives the number of entries. For one value per person, first settle which value represents someone with several measurements. With one entry per person per list and a common value for a shared person, add the two group sums and the two counts, then subtract the overlap’s sum and count to obtain the figures for the union. Other evidence can settle the mean directly. If every person has the same value, any nonempty union has that mean whatever its size. Return to the report question. Explain how the requested unit determines the calculation, and whether the available records settle that calculation or only a bound the analyst can use.
 
 If a consequential connection lacks grounds, identify the missing premise, derivation or other subject contribution. A causal explanation requires suitable evidence about the cause. A recommendation needs the premises and conditions supporting it, including any alternatives material to its rationale. A mathematical step may follow from a definition or a derivation already available. Use a qualified existing result when it supplies the connection. Otherwise state the conditional answer or the limit and seek further subject work when the task warrants it.
@@ -290,6 +292,8 @@ Finish when the question and its conditions are clear enough for the requested u
 
 ### EXD.1:5 - Archetypal Grounding
 
+An explainer must find out which question the recipient needs answered. The same two group means can lead to a question about individuals or a question about branches.
+
 Suppose a learner asks why averaging two group means gave the wrong result. Group A contains 2 and 4, and group B six values of 8. The task explicitly calls for the mean across all eight individuals. The learner can add and divide but has calculated `(3 + 8)/2 = 5.5`.
 
 The question is why group sizes matter when every individual receives equal weight. Multiplying each count by its mean recovers its group sum: `2 × 3 = 6` and `6 × 8 = 48`. Both sums belong in the numerator, and both counts in the denominator. The pooled mean is `(6 + 48)/(2 + 6) = 6.75`. Explain this connection when it is what the recipient lacks.
@@ -405,7 +409,11 @@ Choose the example for its role in the whole explanation. Derive the relevant va
 
 #### EXD.2:4.2 - Work the correspondence, not only the answer
 
+Read the worked explanation as someone who knows the field but is learning the general rule. At the outset of each worked example, make the general question and its field subjects recognisable together. “What can an archivist infer about the original letter from agreement between two transcriptions?” brings evidence and its claim into one editorial decision when the archivist identifies which claim each transcription supports. For every relation essential to its conclusion, point to the author’s words naming both the relation and the particular rule, action or evidence that instantiates it here. Then carry out the inference using those words. If the text says “apply the general rule to this case”, an expert may be able to supply the relation unaided. Teaching that very move requires the author to demonstrate it. In E.7:4.1 an archivist traces the second transcription’s reading of the surname to the first transcription. That provenance explains why an error in the first can give the same reading in both. The source relation belongs to those two documents and changes what their agreement can establish about the original letter. A separate exercise can leave that choice to the learner.
+
 Show the quantities, operations, relations and conditions needed for the result. Identify which feature of the instance corresponds to which part of the claim and why each consequential inference follows. When explaining how to design an example, show the explainer’s choice and the reason for it. In the example with two nonempty groups, unequal counts and unequal means distinguish the two weighting rules. Multiplying count by mean is the mathematical operation used within that example.
+
+For an explanation that teaches a transferable way of thinking, put the instance and the category to which the explainer assigns it together in the practical inference. “The signed sheet records that valve V17 passed the seat-leak test. V17 is the **subject of that result**. We installed V28, and our release rule requires the installed valve to have passed. I therefore need an applicable result for V28.” The serial recorded in the sheet’s *valve tested* field identifies the object that was tested. The sheet can answer what happened to V17. Which valve the rule covers determines its use in today’s decision. A reader in another field can take the same question to a different record without assuming the answer. A colleague who only needs a serial number can ask for it directly.
 
 For a calculation, name the units and what each numerator or denominator counts. For a causal example, separate the observations and the inferred mechanism. For an analogy, identify the relation that carries over and a consequential condition or difference that limits it. Two things can look alike while the relation needed for this inference differs.
 
@@ -434,6 +442,8 @@ Continue a worked case when its earlier result or conditions help explain the ne
 Assess the example against the recipient’s task. Does it supply the relation, its reason and the conditions that could change its use? For a claim about what the recipient actually recovered, examine their contribution. Recalling a story or giving the right number can establish a narrower result. Correct missing subject content when repair is part of the task, and distinguish the worked example from evidence that someone learned from it.
 
 ### EXD.2:5 - Archetypal Grounding
+
+To build an example about weighting, vary the group sizes while keeping their means fixed. The reader can then see which result follows from equal influence for each individual.
 
 A recipient can average a list but combines group means without considering counts. The question is the mean across eight distinct people. Each person appears in exactly one of the two groups.
 
@@ -571,6 +581,8 @@ Check how the specified inference or comparison can be made under the intended c
 Identify changes in content, expression and help. A warranted design comparison can justify a choice under the stated conditions. Identify any uncertainty that makes the choice provisional. A claim of observed advantage needs evidence of the relevant comparison. Identify a missing condition or check the subject source when the representation suggests a different claim. Restore the condition when preparing or repairing the explanation. Stop adding forms when the arrangement suffices.
 
 ### EXD.3:5 - Archetypal Grounding
+
+Use two expressions of the same pooled mean to see which relations their layout makes easy to follow. Both the prose and the table must still show whose values are being averaged.
 
 The account explains the mean across all eight individuals in two groups. Its prose form states:
 
@@ -711,6 +723,8 @@ If the exchange ends with a gap, report the established part and the missing inp
 
 ### EXD.4:5 - Archetypal Grounding
 
+The two groups give the listener and the explainer a way to change the conversation. A request about a mean across individuals calls for one explanation. A report that weights branches equally calls for another.
+
 In this constructed exchange, group A contains 2 and 4, so its mean is 3. Group B contains six values of 8, so its mean is 8. The initial task asks for the mean across all eight individuals.
 
 | Contribution | What it changes or establishes |
@@ -731,7 +745,7 @@ In advisory work, a recipient might say, “I understand why the assignment fits
 
 An engineer explains that a proposed service reduces response time from eight minutes to five. A colleague replies: “You keep treating my objection as resistance to speed. I need somebody available throughout the night.” The comparison of response times does not answer that staffing concern.
 
-Take up the correction the colleague supplied. “You need continuous overnight coverage. The two response times leave open whether somebody is available throughout the night.” For a coverage decision, explain what service the colleague needs and use evidence about the people and arrangements that could provide the overnight presence requested. If the question concerns how the five minutes were measured, use the actual conditions of that measurement.
+Take up the correction the colleague supplied. “You need someone available throughout the night. Let’s look at who can take the call during each shift and at the handover.” Compare the coverage the colleague needs with the duty arrangement. That gives the colleague a way to accept the coverage, identify a gap or ask for a different arrangement.
 
 ### EXD.4:6 - Bias-Annotation
 
@@ -863,6 +877,8 @@ When the learning purpose calls for a further attempt, choose one that can show 
 If a difficulty persists and the learning task continues, reconsider its cause and the help needed. Stop immediate correction when the learner’s response meets the criterion. Use HCD and suitable evidence for a separate question about later retrieval, reduced help or transfer.
 
 ### EXD.5:5 - Archetypal Grounding
+
+The learner’s written average lets a tutor ask which things the learner weighted equally. The response determines how much of the explanation the learner can construct.
 
 The fixed task asks for the mean across eight different people. Two people in group A have mean 3. The other six people, in group B, have mean 8. The learner's first product is “(3 + 8) / 2 = 5.5, because there are two averages.”
 

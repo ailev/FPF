@@ -1185,7 +1185,7 @@ nodes: A, B, C, D
 direct-input pairs (supplier, receiver): (A, B), (B, C)
 ```
 
-The reading rule selects the pair whose receiver is C and returns its supplier, B. Translating back draws one node per declared name and one arrow per pair. This recovers the named directed structure, including isolated D. It need not recover the original layout.
+The reading rule selects the pair whose receiver is C and returns its supplier, B. Translating back draws one node per declared name and one arrow per pair. This recovers the named directed structure, including isolated D. It need not recover the original layout. A reader can say, “Here B is the supplier whose result C needs directly. Moving B’s box above C would change the picture only.” If A, B and C represent planned manufacturing operations, the drawing can tell the planner which input to arrange for C. The receiving worker or a handover record can establish whether the input actually arrived.
 
 A list of node names alone fails. The second drawing with A→B and A→C would give the same list but a different answer for C. Retaining the pairs repairs that loss. Retaining only pairs would create a different loss: isolated D would disappear from a reconstructed drawing.
 
@@ -1401,7 +1401,6 @@ An accepted model revision changes B9's adopted length to 2.02 m while keeping t
 
 Suppose instead that 2.02 m is a new observation while the dimension note still describes a nominal 2.00 m design. Those values can coexist. Keep their different meanings and let the modeling work decide whether its adopted L changes. The correspondence does not itself turn an observation into a revised design.
 
-This example coordinates quantities and references. It establishes no claim that twenty segments are sufficient for a physical simulation; that is a separate modeling and computational question.
 
 ### NOT.6:6 - Bias-Annotation
 
@@ -1809,7 +1808,7 @@ A performer initially facing north reads `R; F(2)` as an eastward unit displacem
 
 Now the performer starts facing east. The same score yields one unit south and two units east, ending at (2, -1). Treating R as page-right would give a different route. If the intended task is to preserve the original ordered displacements in the grid frame regardless of orientation, choose a grid-relative notation or construct the appropriate body-relative instructions; keeping the marks unchanged does not meet that new task.
 
-The score leaves the speed and path within each displacement unspecified. It can guide a prepared person moving a token. Making a physical robot perform it additionally requires an applicable motion method and an account of its realization. Reading the endpoint establishes neither that method nor a performed movement.
+A player can use the score to move a token on the table. For a robot following the same score, its motion method supplies the speed and trajectory left open by each displacement.
 
 ### NOT.8:6 - Bias-Annotation
 

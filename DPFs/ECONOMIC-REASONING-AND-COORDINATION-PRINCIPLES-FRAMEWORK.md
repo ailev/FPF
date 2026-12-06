@@ -312,13 +312,13 @@ The 40 credits can still be used for their scheduling purpose. Use euro terms fo
 
 #### ECO.1:5.2 - A choice without a market quotation
 
-Suppose a community can repair either of two paths with the same available volunteer time but has no defensible money value for the two improvements. It can compare access needs and the repairs each path allows. That comparison can support a choice. A financial-return claim would require a basis for valuing the outcomes in money.
+For a choice based on access, use the comparison of consequences in [ECO.1:4.3](https://fpf.tools/ECO.1:4.3). If the community has two workable repairs and no agreed preference between their effects, take the access consequences to the people entitled to choose.
 
 #### ECO.1:5.3 - A useful marginal value inside a model
 
 A workshop has ten usable machine-hours and demand for up to twelve identical one-hour jobs. Each completed job contributes €30 after the other relevant variable costs; the remaining inputs and commitments permit any of these jobs. The model's best contribution rises from €300 at ten hours to €330 at eleven and €360 at twelve. A thirteenth hour adds nothing under that demand limit.
 
-Each of the next two usable hours adds €30 in this model. If a matching hour is available at €20, the added job contributes €10 after that purchase. The model does not supply an hour or an operator. Keep the conditional comparison where that answers the question. Recalculate the affected margin if demand, job mix or a required complement changes.
+Each of the next two usable hours adds €30 in this model. If the workshop can buy a matching hour for €20 and staff it, the extra job contributes €10 after the purchase. Recalculate that margin if demand, the job mix or the available inputs change.
 
 ### ECO.1:6 - Bias-Annotation
 
@@ -593,7 +593,7 @@ In another case, each of two sponsors authorizes the release of €500 provided 
 
 #### ECO.4:5.2 - An AI service can explain but cannot commit
 
-Suppose an AI service prepares a clear investment proposal but has no authority to reserve funds. This can satisfy a request to prepare the proposal. Funding still requires a commitment by a party authorized to make it. Improving the explanation would not itself reserve the money.
+An AI service authorized to prepare an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account.
 
 ### ECO.4:6 - Bias-Annotation
 
@@ -1006,7 +1006,7 @@ If a volunteer is also the contractor, the two relations still differ. The perso
 
 #### ECO.8:5.2 - Local water agreements share a wider constraint
 
-Two canal groups allocate within their areas. Each local rule can be feasible while their combined withdrawals exceed the common supply. That joint limit can answer a question about present feasibility. If a workable arrangement is required, connect the allocations through the physical limit and a decision the parties can carry out.
+Two canal groups each have a local limit of 60 m³ for the morning. They draw from the same 100 m³, and water supplied to one group is unavailable to the other that morning. Can the agreements be honoured together? If each group has been promised its full allowance on request, two requests for 60 would require 120 m³. If 60 is a ceiling and a joint dispatcher can allocate the shared water, 60 and 40 satisfy both local limits. To judge the agreements, establish what delivery each group can claim and who can decide the split when both request 60.
 
 ### ECO.8:6 - Bias-Annotation
 
@@ -1102,7 +1102,7 @@ If the old arrangement also favours friends and excludes newcomers in the same c
 
 #### ECO.9:5.2 - Copying a rule without its supporting capability
 
-A neighboring cash-only shop copies the credit software but lacks anyone who can interpret exceptions and maintain limits. It can continue the cash service. Credit remains unavailable unless it can obtain a capable performer, suitable simpler terms or another provider. The software copy establishes none of those contributions.
+A neighbouring cash-only shop copies the credit software. To offer the same credit terms it also needs someone who can interpret exceptions and maintain the limits. It can continue its cash service while it secures that capability or chooses terms its staff can support.
 
 ### ECO.9:6 - Bias-Annotation
 

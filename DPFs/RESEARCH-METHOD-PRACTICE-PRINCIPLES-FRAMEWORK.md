@@ -1149,7 +1149,7 @@ Compare the following relations when their supplied conditions make them serious
 
 **ResearchDesignHold scenario.** The measurement result does not yet establish whether the indicator distinguishes the two degradation mechanisms. If it can, the experimental comparison may work. If it cannot, that comparison fails and a field or model strategy may be preferable. If selection is required now and no supported option covers both outcomes, return this dependency and its consequences. The measurement specialist may already have suitable evidence. A decision to obtain a new result is a separate commitment.
 
-**QualifiedNoNewStudy scenario.** The evidence leaves the Pump-P4 relation unresolved. The matched specimens have been lost and the available field and model material cannot distinguish the competing mechanisms for this case. Select no new study for the present allocation. Future specimens would belong to a different case. Newly released field records could make a relevant comparison attainable and justify reconsideration. A maintenance interval remains a separate decision.
+**QualifiedNoNewStudy scenario.** The evidence leaves the Pump-P4 relation unresolved. The matched specimens have been lost and the available field and model material cannot distinguish the competing mechanisms for this case. Suppose equivalent specimens are unavailable within the present allocation. Select no new study for now. If comparable specimens later become available, a new experiment could address the same mechanism question for the stated material and operating conditions. A historical question about the lost specimens themselves would require evidence about those specimens. Newly released field records could also make an informative comparison attainable. A maintenance interval remains a separate decision.
 
 #### RMP.2:5.2 - Citizen Stream Salinity: Dispositions without an Affiliation Gate
 
@@ -1982,7 +1982,7 @@ The interpretation concerns these accounts. Estimating a workforce percentage wo
 
 #### RMP.5:5.5 - Repeated measurements and an uncertain contrast
 
-In this experiment the researcher independently assigns each of eight specimens to a condition, then measures each specimen three times by the supplied method. The 24 readings can describe within-specimen variation. Use the eight specimens as the independent experimental units and account for the repeated readings in the analysis.
+In this experiment the researcher independently assigns each of eight specimens to a condition, then measures each specimen three times by the supplied method. The 24 readings can describe within-specimen variation. Use the eight assigned specimens as the experimental units and account for repeated readings on each. If the interval calculation treats specimen responses as independent, check that assumption against how the specimens were prepared and observed.
 
 Suppose the estimated contrast is 2 scale units, with an uncertainty interval from −1 to 5 scale units. Report that estimate and interval with the comparison and methodological assumptions. If the supplied equivalence rule requires the entire interval to lie within (−6, 6) scale units, it meets the rule. It fails the same rule with a margin of (−2, 2). Without an applicable margin or practical threshold, these results alone leave equivalence and practical sufficiency open.
 
@@ -2702,9 +2702,7 @@ Different dry and wet rates are one hypothesis. A suitable field comparison coul
 
 #### RMP.8:5.2 - Correct the same historical event
 
-Several later accounts claim that a public protest prompted the decision to close a factory. They share one retrospective memoir. An authenticated record dates that decision before the protest.
-
-The dated record rules out the protest as the cause of the earlier decision. Retain the supported chronology and leave the cause open. Any effect on later implementation is a separate question.
+Use the chronology established in [RMP.7:5.4](#rmp754---shared-memoir-and-contrary-chronology). The authenticated decision predates the protest, and the later histories draw on one memoir.
 
 A museum description attributes the decision to the protest. The editor responsible receives the corrected chronology, its source and the remaining causal limit. The correction concerns the decision to close. The timing and cause of the physical closure need their own evidence. Restrict protected detail to permitted uses and identify what an outside reader can authenticate from the public summary.
 
@@ -3708,7 +3706,7 @@ Suppose a separate set of 30 old quotations contains 20 late and 10 on-time quot
 
 Under the stated table model, absence raises the predicted probability of lateness in those records. High workload or complex cases could coincide with absence, and a substitute could behave differently. Estimating an effect of the proposed staffing arrangement requires a suitable intervention comparison. For a forecast about later quotations, establish that the earlier table is an appropriate basis.
 
-To compare approval delay, missing input and their combined contribution, identify which observations differ in expectedness under the accounts. Use likelihoods when the model supports them or a weaker contrast the available records permit. Two accounts can allow the same finding with different probabilities. When their expected findings coincide, report the unresolved distinction. Include plausible coexisting mechanisms and give any mixture of alternatives a justified composition.
+To compare approval delay, missing input and their combined contribution, identify which observations differ in expectedness under the accounts. Use likelihoods when the model supports them or a weaker contrast the available records permit. Two accounts can allow the same finding with different probabilities. For example, two accounts can predict the same mean delay of two days. One predicts two days on every request. The other predicts one or three days with equal probability. An observed three-day wait distinguishes them under those assumptions. If both accounts give an observation the same positive likelihood, that observation leaves their relative odds unchanged. Include plausible coexisting mechanisms and give any mixture of alternatives a justified composition.
 
 Use [statistical inference under an observation model (MMP.13)](Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp13---infer-unknowns-statistically-under-a-stated-observation-model) for the probability model and update, [observations that distinguish model alternatives (MMP.16)](Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp16---design-observations-to-separate-mathematical-model-alternatives) for the alternatives an obtainable observation can distinguish, and [intervention-effect identification (MMP.15)](Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp15---identify-an-intervention-effect-from-available-data) for identification of the stated intervention effect. The manager can use the result relevant to the staffing question. The decision owner with authority to commit the resources decides under the applicable criteria.
 

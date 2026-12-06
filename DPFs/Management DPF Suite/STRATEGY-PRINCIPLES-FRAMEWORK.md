@@ -1376,7 +1376,7 @@ Construct whole alternatives for a stated strategic question, or develop reusabl
 
 Use a direction from STR.5 or another sufficient source. State the result, recipient, situation, horizon and conditions that an option in this family must address. Recover continuing obligations and the question or decision the family will inform.
 
-A platform, an available service and a person's capability are not the same result. If each is only part of obtaining the desired customer contribution, put it inside a whole option. If the proposals pursue different contributions, retain different families and explain the higher-level strategic question under which they can later be compared.
+Identify what each proposed option needs to obtain the customer result. A team may use a platform as its means, commission a provider to perform a service and rely on an adviser’s capability to interpret the resulting report. Explain how those contributions would work together. Keep the proposals in one family when both meet the same receiving requirement, even if their implementations or additional benefits differ. If only one supplies the result as commissioned and the other addresses a different need, identify the separate families before comparing the use of shared resources. In the SensorCo case, preparing a trial and improving the device compete for the same four engineer-days. The board can compare what allocating those days to either undertaking would make possible and what it would displace.
 
 #### STR.6:4.2 - Find and explain complete ways
 

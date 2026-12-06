@@ -1186,7 +1186,7 @@ A second qualified team receives the method, tooling, permitted examples and a s
 
 Now suppose the second team cannot distinguish a semantic error from a formatting error. When an authoritative and accessible code list determines the meaning, a qualified script can make that distinction during delivery. Where the same code still has two possible meanings, obtain the missing context or arrange timely expert help. If the customer commissioned the operator’s own judgement, establish what the operator can decide with the support offered.
 
-In a public literacy programme, repeatable delivery may require prepared facilitators, accessible devices, examples that participants can use and ongoing help. A shared slide deck alone is not the service.
+In a public literacy programme, ask what the second branch must be able to deliver. Suppose each participant is to read an unfamiliar notice aloud and receive individual feedback from a facilitator. Both branches have permission to use the same set of notices. Sending the slides supplies the reading material at both sites. Who will hear each participant and respond? One qualified facilitator can cover both groups if they meet at different times, the facilitator can hear them from both sites, and the sessions leave enough time for everyone. The same staffing cannot serve two simultaneous groups that each need the facilitator’s undivided attention for the whole session. Change the schedule or arrange another qualified facilitator before promising both sessions.
 
 ### CUST.6:6 - Bias-Annotation
 

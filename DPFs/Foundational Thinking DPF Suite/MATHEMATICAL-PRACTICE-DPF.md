@@ -518,11 +518,11 @@ The operations on the report select the construction. Project the two fields for
 
 #### MATH.16:5.3 - Two views of one quantity
 
-A model has candidate states A and B for two component descriptions. Each description specifies the value of a shared quantity in C. For example, the two ends of an ideal connection may be required to have equal potential.
+Let A and B be the sets of possible states of two component models. Each state supplies a value of the shared quantity through a map `u:A -> C` or `v:B -> C`. For two terminals joined by an ideal wire, these maps return terminal potentials measured from the same reference. Which pairs of component states meet the voltage condition?
 
-The product contains arbitrary state pairs. Requiring agreement selects the pullback of the two quantity maps. Its projections retain both component states, so a later calculation can still use their other quantities.
+The product `A × B` contains every pair. The pullback consists of the pairs `(a,b)` for which `u(a)=v(b)`. The projections return the complete states a and b, leaving their other quantities available to the next calculation.
 
-The physical account must justify the ideal connection and the meaning of that potential. If the connection has a relevant drop, the equality premise changes. A relation involving the drop and other quantities must be modeled before constructing its compatible states. Use the justified physical relation to construct the compatible states.
+If the connection imposes a 2 V drop from the first terminal to the second, a pair with readings 5 V and 3 V now meets the condition. Use the maps `a ↦ u(a)−2 V` and `b ↦ v(b)` to select the new pairs. A drop that varies with current calls for its own voltage–current relation.
 
 #### MATH.16:5.4 - Construct an object that can itself be applied
 
@@ -4458,8 +4458,6 @@ The retained laws already imply `0*y=0`. Indeed, `(0+0)*y=0*y+0*y` by distributi
 A different change works: over the rational numbers, define `inv(0)=0` and `inv(x)=1/x` for `x!=0`. This gives a total operation, retains the nonzero reciprocal law, and leaves the field operations unchanged. It has not made cancellation of a zero factor valid.
 
 For a use involving the equation `x*y=x*z`, cancellation still requires `x!=0`. At `x=0`, all rational y,z satisfy the equation. A calculation using total reciprocal notation must retain that condition or inspect the zero case.
-
-The total reciprocal is consistent with rational arithmetic. Its inverse law still applies only at nonzero inputs.
 
 ### MATH.22:6 - Bias-Annotation
 

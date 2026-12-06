@@ -270,7 +270,7 @@ Use a case to develop a narrative or examine a difficulty in an existing one. A 
 
 ### NSTD.Reference:7.1 - Case A - FPF Learning Route Probe With Seminar Carrier
 
-A seminar or slide series is being designed to teach readers to apply FPF patterns. A complete course is a teaching publication in its own right. A pattern may contain a worked example of how to teach it.
+Suppose a seminar teaches how to relate evidence to a claim. A shift log records that a pump stopped at 10:12. The first slide asks when the stop was recorded; the next asks what caused it. The timestamp can answer the first question, while several faults could produce that entry. Place this distinction before the exercise in which learners must choose which claim a new log entry supports. A complete course is a teaching publication in its own right. A pattern may contain a worked example of how to teach it.
 
 The example draws on NSTD.1, NSTD.2, NSTD.3, NSTD.5, NSTD.6 and NSTD.8.
 
@@ -307,7 +307,7 @@ Identify the established canon, premise, theme, character motives, causal relati
 
 The possible future of the fictional world is constrained by the selected canon or local premises. Compare proposals directly with those sources, using an architecture description where the work actually relies on one.
 
-Choose when events occur, where the narrative discloses them and which clues it offers earlier. A delayed disclosure can sustain interest. A missing means of action can make the proposed event impossible.
+To separate the order of events from the order of disclosure, suppose the earlier novel established that only the captain's key can unlock the archive. The sequel may open with the archive already unlocked and reveal the transfer of the key two scenes later. For that transfer to explain how the archivist opened it, it must occur before the unlocking in the story's chronology. Moving only the disclosure preserves the explanation; moving the transfer itself past the unlocking calls for another means consistent with the canon. A delayed disclosure can sustain interest. A missing means of action can make the proposed event impossible.
 
 For a proposed plot, the author might proceed as follows.
 
@@ -329,7 +329,7 @@ If the continuation contradicts canon, revisit the relevant premise or event. If
 
 ### NSTD.Reference:7.3 - Case C - Homotopy Theory Explanation
 
-An expositor wants learners to follow a mathematical construction through definitions, examples and dependencies that a graph may show together.
+An expositor wants learners to distinguish a drawing of two paths from a homotopy between them. In the plane, draw the paths (t, 0) and (t, t(1 − t)) for 0 ≤ t ≤ 1. They start and end together. How could one path deform continuously into the other while keeping both endpoints fixed? Introduce a second parameter s and take H(t, s) = (t, s t(1 − t)). Increasing s from 0 to 1 supplies the intermediate paths. Continuity and the values at t = 0 and t = 1 justify the claim. The drawing can motivate the choice before the learner reads the definition. If the paths must stay in a smaller region, the same formula requires checking where its intermediate points lie.
 
 The case uses NSTD.1, NSTD.2, NSTD.3, NSTD.5 and NSTD.6. NSTD.8 helps arrange the content when a series of lessons is needed.
 
@@ -1041,14 +1041,7 @@ A continuation can present scenes for suspense. Establish what the chosen events
 
 A scientific account can build tension around a failed attempt, a surprising measurement and a revised hypothesis. If the explanation remains uncertain, keep the unresolved alternative in view. Identify the calculations, proposed mechanisms and experimental observations needed to check the resulting claims.
 
-An architecture explanation can be repaired as follows.
-
-1. Initial symptom: "The team first tried A, then B, and finally discovered the right architecture."
-2. Identify the inference the sentence invites. It treats the last design in time as the right one.
-3. Recover the relevant candidates, criteria, rejected alternatives and the decision basis or operating observations that actually exist.
-4. Present the problem, alternatives and trade-off. Use a separate sequence if the implementation order matters.
-5. Identify consequential omissions, such as a lower-level exception or an alternative outside the chosen scope.
-6. Refer to the architecture description, candidate comparison or decision record for the particular structure, trade-off or authorized decision the reader needs.
+For the repair in [NSTD.2:5.2](#nstd252---before-and-after-repair-architecture-order), the decision record supplies what the teams accepted. A maintainer investigating a delayed request may instead need the client’s exception path and the order of the deployed calls. Use that sequence for the incident account and keep the design trade-off available for the question about the choice.
 
 For a mathematics lesson, the corresponding revision might run as follows.
 
@@ -1706,7 +1699,7 @@ In both versions, choose the intended relationship, use the expressions relevant
 
 #### NSTD.4:5.6 - Unlike entry: make a new fictional narrator
 
-A writer has no prior voice to imitate. The scene premise is that a novice night guard finds an unexpected key; the writer wants guarded curiosity, with the narrator reluctant to admit fear. Two trials use the same event:
+A writer has no prior voice to imitate. The scene premise is that a novice night guard finds an unexpected key; the writer wants guarded curiosity, with the narrator reluctant to admit fear. Both drafts begin with the discovery. The second lets the guard’s next actions reveal how the discovery feels.
 
 > An unexpected key was discovered at 02:10. Its origin remained unknown.
 
@@ -1947,14 +1940,12 @@ A franchise continuation can use suspense, raised stakes or identification for t
 
 In live commentary, excitement can keep attention on an unfolding play. Identify the observed event, the score, any tactical inference and what awaits an official ruling. The unresolved outcome can itself supply the suspense.
 
-The following examples show how a device can help or obstruct a particular use.
+For tension and analogy, use the comparisons in [NSTD.5:5.3](#nstd553---engagement-device-selection-matrix). The following choices concern what the reader will expect, retain or be able to consult.
 
 | Device | Good use | Failure mode | Repair |
 | --- | --- | --- | --- |
 | Hook | Raises a question the account helps the reader answer or explore. | Promises a particular answer the material never supplies. | Change a hook the author chose. When the commission requires the promised answer, supply its grounds or identify what remains open. |
-| Tension | Keeps an unresolved relation worth following. | Presents a disputed explanation as a settled outcome. | Retain the live alternative and its grounds. |
 | Identification | Helps readers experience a viewpoint. | Sympathy hides another affected participant or relevant alternative. | Restore the missing viewpoint or alternative where the intended decision needs it. |
-| Analogy | Makes abstract structure graspable. | Replaces definition or proof boundary. | State where analogy stops and source returns. |
 | Repetition | Keeps an easily lost relation available. | Repeats a slogan that obscures the relation. | Repeat the meaningful distinction; add a reconstruction attempt when learning calls for it. |
 | Compression | Can make a passage usable in the available time. | Removes a distinction the reader needs at a later choice. | Retain the distinction or give the reader access to it before that choice. If the material supports only a narrower account, state its reach and return any outstanding part of the commission. Use `A.6.3.CSC` for a question about the allowed coarsening. |
 | Literary style | Supports pacing, atmosphere or a felt experience. | Its appeal is used to vouch for a factual claim or for quality under another criterion. | Identify the intended expressive result and the basis for any stronger claim. Use language-state or quality guidance where that question remains open. |
@@ -2312,7 +2303,7 @@ The judgement asserts liking and recall of the main point. It leaves open the ev
 
 After evaluation statement:
 
-> For onboarding, assume learners can reconstruct the ordinary route for using the pattern. A numerical amount still needs a defined set of relations, conditions and evidence. Readers can use the handout for the familiar case. For the assigned new case, two slogans give no usable route to conditions that readers must consult. Source-return readiness is at most `2` for that use. Engagement boundedness is `4` because the constructed story invites comparison of workloads and preserves the conditions needed for that choice. If the task includes repair, add usable directions to those two sources first.
+> For onboarding, assume learners can reconstruct the ordinary route for using the pattern. A numerical amount still needs a defined set of relations, conditions and evidence. On that assumption the handout serves a request to retrace the familiar route. To assess whether learners can use it to do the work, examine what they produced for that case and which choices the handout supplied. For the assigned new case, two slogans give no usable route to conditions that readers must consult. Source-return readiness is at most `2` for that use. Engagement boundedness is `4` because the constructed story invites comparison of workloads and preserves the conditions needed for that choice. If the task includes repair, add usable directions to those two sources first.
 
 For an improvement under `E.23`, add those two references and compare whether readers can now locate the applicable conditions under the intended support. Revisit structural recovery if changed access or wording can affect it. Reuse a previous amount only with its selection, scale, conditions and evidence. A quality label of `4` provides no numerator or denominator.
 
@@ -2854,7 +2845,7 @@ For improvement across runs, use a suitable NSTD.6 assessment of the affected ve
 #### NSTD.8:5.1 - Worked learning route: FPF onboarding
 
 
-A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action.
+A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action. One opening scene can make *EntityOfConcern* useful in dialogue. A resident tells a technician, “Does this test sheet go with the valve we installed?” To a fellow resident she gives the reasoning: “The serial number makes the removed valve the subject of the pressure claim on this sheet. To accept the replacement, I’ll look up the test of the valve we fitted.” The technician can answer the practical question. The fellow resident can take the same question about subject and evidence to another project. When the story itself named the relevant category, the next exercise can show what the learner does with it; a fresh, unlabelled question leaves its selection to the learner.
 
 ```text
 LearningNarrativeRoute@FPFOnboarding:

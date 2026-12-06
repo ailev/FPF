@@ -903,18 +903,11 @@ and Shimon plays the material, attribute those contributions to the respective p
 
 #### MDPE.8:4.3 - A dance party
 
-At a dance party, bodily regulation, movement, partnered coordination, phrase shaping and
-event support can occur together. Evidence of a dancer’s particular turn can answer a
-question about that turn. A project to improve it may instead need to examine coordination,
-the figure method itself, floor organization, teaching or individual capability. Claims about the wider production
-and recognition of a style need evidence from the relevant participants and occasions.
+At a dance party a pair shortens a travelling turn. From the floor edge the teacher sees the shorter path. Before choosing an exercise, she checks where the full turn would have ended on that beat. Suppose another pair occupied that space and the dancers tell her they shortened the turn to keep their shared pulse. For that occurrence she can explain the change from the available exit and their choice. To assess their ability to perform the longer turn, she can use a passage in which the exit was free. If the same obstruction keeps recurring, the organizer has a question about the layout of the floor.
 
 #### MDPE.8:4.4 - *The Call*
 
-Holly Herndon and Mat Dryhurst’s project *The Call* includes a songbook, choir work, recordings, datasets, models, an
-installation and rules for participation. A question about choir–model material, one about the recording or model
-system, and one about the proposed participant practice each need a suitable method and evidence for the claim. The documented artifacts and exhibition
-can answer what the project produced. Establishing a durable style requires evidence of later uptake and retention.
+In *The Call*, what can the record of a finished exhibition tell a later choir? It can identify the songbook, recordings and models the project produced. To decide what another choir needs, trace which material it can use and which singing and recording work its members must be able to do. [MDPE.1:4.2](#mdpe142---the-call) distinguishes the possible commissions. [MDPE.21:4.3](#mdpe2143---the-call-as-a-medium-and-practice-case) works through the receiving group’s conditions.
 
 ### MDPE.8:5 - Checks and Common Repairs
 
@@ -2401,7 +2394,7 @@ positions:            0 1 2 3 4 5 6 7
 
 The onsets are 0, 3 and 6. Their cyclic gaps are 3, 3 and 2, including the return from 6 to the next cycle’s 0. The three gaps differ by at most one pulse. For other onset and pulse counts, use the repeated-distribution algorithm in chapter 21 or an already established seed. The two sharing steps here derive this particular pattern.
 
-The seed strikes at 6, where the other instrument needs a clear cue. Advance every onset by two pulses modulo 8. Positions 0, 3 and 6 become 2, 5 and 0. In cycle order they are 0, 2 and 5, with gaps 2, 3 and 3. Both placements have three attacks with the same cyclic spacing and an attack at the fixed origin. Only the shifted placement has no new attack at 6. A ringing stroke at 5 could still sound through the cue. Damping that stroke can change what sounds at 6 while leaving all three onsets in place.
+The seed strikes at 6, where the other instrument needs a clear cue. Add two to each onset position modulo 8, keeping the accompaniment’s pulse 0 fixed. Positions 0, 3 and 6 become 2, 5 and 0. In cycle order they are 0, 2 and 5, with gaps 2, 3 and 3. Both placements have three attacks with the same cyclic spacing and an attack at the fixed origin. Only the shifted placement has no new attack at 6. A ringing stroke at 5 could still sound through the cue. Damping that stroke can change what sounds at 6 while leaving all three onsets in place.
 
 #### MDPE.30:5.2 - Turn the onsets into actual hand and sound parts
 
@@ -4196,10 +4189,7 @@ Evidence of listening or recognition concerns what recipients actually did.
 
 #### MDPE.5:4.6 - Shimon and its development team
 
-When Shimon autonomously continues a composition and plays its marimba under the supported
-conditions, the robot performs that bounded music work. People configure it, organize and
-operate the concert and choose later changes to the practice. Producing, curating or selecting
-later performances depends on the contributions and authority of whoever does that work.
+For the production account, credit Shimon with the marimba performance described in [MDPE.3:4.2](#mdpe342---shimon-marimba-control-gesture-and-people) and the team with configuring the instrument and producing the concert. When deciding whom to approach for another event, establish who can book the act and authorize use of that configuration.
 
 #### MDPE.5:4.7 - Direct-Method stop
 
@@ -4624,7 +4614,7 @@ comparison through MDPE.12 can help when the remaining question requires connect
 | Who observed and who performed? | A dancer’s report, an instrument trace and a software classification are assigned the same role. | Identify the contribution of each relevant performer, partner, listener, teacher, judge, sensor or processing system. |
 | Direct Methods remain primary | The pattern becomes a universal evaluation Method. | Use Music, Dance, sensing, field, historical, and recognition Methods for their results. |
 | Does the representation preserve the needed structure? | Onset positions are used to infer a continuous gesture or weight arrival. | Identify the feature or relation the operation requires and choose a representation that preserves it. For a timing comparison, specify the event being timed. |
-| Do the values support the proposed comparison? | An average hides differences in criteria or scale. | Compare like measurements and preserve relevant trade-offs, limits, vetoes and distributions. |
+| Do the values support the proposed comparison? | Ask what the mean is to answer. Two dances can have the same mean panel score and differ on a required timing minimum. | For the mean on an agreed common scale, use the individual scores and the stated weighting. For the timing minimum, compare the timing scores with the threshold. Obtain the scores or scale correspondence that the requested calculation needs. |
 | Does the evidence cover actual use? | Press coverage, a curriculum, attendance or views are taken as prevalence. | Identify the recorded publication, access or performance and its population and period. Give the basis and uncertainty for any broader inference. |
 | Is further evidence worth obtaining for this use? | An estimate is presented as an established fact, or an expensive decision automatically triggers more research. | State what the evidence supports and respect any binding conditions. Obtain further evidence when its attainable contribution warrants its cost and delay. For an action, use a bounded judgement where adequate, narrow the action or stop (`C.11.DUA`). |
 | Who may act on the comparison? | An evidential conclusion is treated as authority to act. | Give the findings when they answer the question. Where a decision follows, establish the relevant authority, consent and ethical conditions for the action. |
@@ -7989,7 +7979,7 @@ Amal uses the new cue explanation, and Noor and Li produce mutually readable res
 
 #### MDPE.15:5.6 - When the domain method answers the question
 
-Use an existing result or the appropriate domain method directly when it answers the question about the selected change, work performed, observed result or remaining limit. Use this comparison when it matters whether one of these has been mistaken for another. Investigate a later effect or cultural question only when that is needed.
+In [the preceding lesson](#mdpe1555---teaching-change-test-performance-under-changed-conditions), Amal’s observation of Noor and Li answers who practised together when Teo was absent. If that is the school’s question, Amal can report the pair directly.
 
 ### MDPE.15:6 - Bias Annotation
 
