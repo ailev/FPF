@@ -676,6 +676,10 @@ The following F.18 NameCards select designations in the FPF systems-thinking and
 
 ### Library.Reference:6.3 - A faster command can defeat an unchanged controller
 
+A design can keep the same parts while losing its ability to deliver. To assess a change, establish the result that matters and the range of conditions over which it is promised. Work back to a contribution on which that result depends. Compare what one component or participant can supply under the changed conditions with what the next one needs, then follow their interaction forward to the result. For a promise that covers every permitted input, one permitted failure defeats it. For a question about whether a particular set of commitments can fit, one arrangement satisfying all of them can establish feasibility. These questions call for different evidence, as the controller and the diagnostic service show.
+
+Changing the timing at an interface can invalidate a design even when the equipment and the two functions it performs stay the same. A control engineer can check the promise by relating the commands the planner may issue to the errors and actuator demands the tracking law can produce. Here the question is whether all permitted commands still respect two operating limits.
+
 Consider a constructed sampled controller with plant `x[k+1] = x[k] + u[k]` and tracking law `u[k] = (r[j] - x[k])/2`. The planner's command `r[j]` is held for `N` fast steps. The state is fully observed; this model has no disturbance, computation delay or unmodeled saturation. Commands satisfy `|r[j]| ≤ 8.9`; consecutive command changes have magnitude at most `δ`. Required sampled limits are `|x[k]| ≤ 10` and `|u[k]| ≤ 0.6`.
 
 Planning and tracking are two functional contributions that can run on one processor. A system breakdown can include a controller, plant and their components. To establish that two physical systems exist, identify the equipment. Here the question is whether command and tracking are compatible under the sampled limits.
@@ -699,6 +703,8 @@ The coarser bound `|r| + E` would have suggested reducing the command magnitude 
 [CAD.1–CAD.4 in Control Architecture Design](DPFs/Engineering%20DPF%20Suite/CONTROL-ARCHITECTURE-DESIGN-PRINCIPLES-FRAMEWORK.md) develop the corresponding architecture, interface, feasibility and co-design questions. This sampled calculation leaves real-plant adequacy, continuous-time constraints, shared-processor scheduling and the planner's further objectives to their required constructions. Keeping only two boxes loses the recurrence and cannot decide this change; retaining the recurrence, command conditions and initial state is enough for the demonstrated sampled-limit comparison. Processor detail becomes relevant if computation or delay changes that premise.
 
 ### Library.Reference:6.4 - The same organization can require different performance and provision
+
+A service designer faces a related question about work. Delivery, support and development can draw on the same person's time even when the organization chart shows a single post. To decide what the service can promise, put the work in the order it requires and see whether the qualified people are available when each contribution is due.
 
 Consider a prospective diagnostic service with two accepted reports due by hour six of an eight-hour day. Each report needs two hours of analyst preparation followed by one hour of an authorized expert's judgement and acceptance. The analyst has eight available hours. The expert has four allocable hours with no further fixed calendar restriction in this constructed case. The protocol in use is qualified, and the expert is authorized to accept both reports. Under this service's agreement, the recipient obtains the report as soon as the expert accepts it in their shared register.
 
@@ -1200,7 +1206,7 @@ Re-examine a provisional account when a finding contradicts it or exposes a dist
 
 ## Library.Reference:8 - A worked connection across the Library
 
-The following constructed case illustrates how these contributions fit together.
+When a client needs an answer now and wants its staff to handle future questions independently, compare each proposed arrangement against both uses. Which judgement can a specialist supply today? Which judgement must the staff eventually be able to make, and what support will they have? In the following case several laboratories also need the same specialist before their reporting deadlines.
 
 Three materials laboratories must decide how to report instrument measurements for a new class of samples. Their calculation works within its validated range, but results for the new class disagree. The directors want dependable reports for the tests due this week and a way for their own practitioners to investigate future unfamiliar cases independently. They are considering better access to sources, an external specialist, a shared office and local support. Which arrangement can provide both results?
 

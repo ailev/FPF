@@ -1838,7 +1838,7 @@ Steps 3–10 locate the grounds for the claim at issue. A supported finding can 
 | dependency | source, correspondence, identity, composition, mapping, realization or interface premise consumed |
 | coverage | examined cases and matching earlier results; material unexamined or unresolved premises, distinguished from passing ones |
 | use disposition | supported local failure or gap, or positive result with its conditions and full load-bearing coverage; excluded subset and hard stops |
-| continuation | repairs or direct-owner returns, focused retest, affected consumers, reopen condition |
+| continuation | what needs repair, who can supply a missing decision or source finding, which uses are affected and what to retest when a condition changes |
 
 #### SIE.10:4.3 - What Changes in Practice
 
@@ -1877,7 +1877,7 @@ After repair, a positive conclusion for that receiving use needs the corrected i
 
 | Lens | Likely drift | Repair |
 | --- | --- | --- |
-| Governance | The validation team is treated as release, quality, safety, or business authority. | State the semantic conclusion and return the owning decision with its conditions. |
+| Governance | The validation team is treated as the authority for release, quality, safety or a business decision. | Give the semantic conclusion and its conditions to the person or body authorized to make the decision that remains. |
 | Architecture | Available automated tests define all validation layers. | Add qualified semantic, identity, authority, and receiving-work evidence where automation cannot decide. |
 | Ontology/Epistemology | Well-formed representation, true relation, supported claim, and usable decision collapse. | Test each claim against the evidence it calls for, then establish which claims the receiving decision needs together. |
 | Pragmatics | A decisive failure still triggers every layer test. | Finish the bounded failure with sufficient evidence; require full load-bearing coverage for a positive whole-use or permitted subset claim. |
@@ -1898,7 +1898,7 @@ Apply the checks to the conclusion claimed. For a positive result, cover each lo
 - [ ] The evidence covers the features of receiving Work that determine the claim. A claim about an actual performance has evidence of its occurrence, and any newly commissioned trial was performed.
 - [ ] The positive, boundary, negative, unlike or changed-source cases selected address failure modes left open by the other evidence.
 - [ ] Whole-use disposition is pass, narrow, unresolved, or stop with no score-based compensation of hard stops.
-- [ ] Repairs, direct-owner returns, focused retests, affected consumers, and reopen conditions are explicit.
+- [ ] A reader can identify who can correct a defect or supply the decision or source finding needed, which uses depend on it and what change calls for which checks.
 - [ ] No external release, acceptance, authorization, effect, or universal correctness claim is implied.
 
 ### SIE.10:8 - Common Anti-Patterns and How to Avoid Them

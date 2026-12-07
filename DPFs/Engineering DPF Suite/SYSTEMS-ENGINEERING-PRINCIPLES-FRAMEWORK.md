@@ -188,6 +188,8 @@ The following selected examples show how an engineering answer depends on result
 - **Start with:** SYSE.1 to establish the project system and SYSE.2 for its intended use. If both are understood, begin with the first missing result.
 - **Stop or return:** Return the recommendation to the release authority when it can decide. Reopen only the conclusions affected by a changed configuration, use, source or observation.
 
+To advise on a release, start with the use someone wants to authorize and the configuration that will be used. Follow its requirements to the units and interfaces on which they depend. For each result you intend to rely on, establish what was tested and under which conditions. A component limit can settle a system requirement if the installation preserves the relation that makes the limit decisive. When several acceptable components must work together, examine the connection that could defeat their combined use. Return the supported options and their conditions to the person who can authorize that use.
+
 In [APP-SYSE-01](#syseapplication1---app-syse-01--navigation-walkthrough-release-a-vibration-control-change-for-a-district-heating-pump-station), the station's configuration PS17-C42 combines a pump-train modification and software changes. SYSE.16 identifies the surrounding heating arrangement; SYSE.17 finds the systems that may bear consequences, including connected users and maintainers. Their results let SYSE.2 describe the proposed operating use and the station arrangement that could support it.
 
 SYSE.5 uses that account to develop different functional allocations and physical or software bearers. SYSE.6 compares these alternatives and selects the structures on which realization will depend. If no complete way of obtaining an included result is available, SYSE.24 compares arrangements such as adapting existing equipment or obtaining a supplied contribution, including integration and continued support. SYSE.3 then develops the required realization work and its means. An unsupported branch can return the project to the architecture choice.
@@ -1310,11 +1312,9 @@ any assumptions that remain unsupported.
 
 ### SYSE.16:5 - Worked Case: Upgrading an Occupied Building's Heat-Pump Plant
 
-An engineering team is deciding whether to add a new controller configuration to an existing heat-pump plant for
-the next heating season. The decision asks whether occupied rooms can remain within the selected thermal range
-while the plant responds to grid signals.
+A systems engineer tracing the surroundings of a proposed change starts with the result the change must deliver. What outside the item can help produce that result, prevent it or experience another consequence? Follow the relevant transfers and interactions across the item boundary. Check who can supply information or work needed for the decision. A possible consequence, a promise to inspect it and an observation of it each support a different conclusion.
 
-The engineering-use account distinguishes these structures and relations:
+The team is considering a new controller configuration for an existing heat-pump plant. For the next heating season, can occupied rooms stay within the selected thermal range while the plant responds to grid signals? To answer, the engineers trace what can affect room temperature and what the upgrade itself could affect:
 
 - **Actual System and containing whole.** The heat-pump plant is an actual System and a proper part of the
   building heating System. The proposed controller is an intended referent. The occupied building and its
@@ -1340,11 +1340,7 @@ the installation and access conditions. If those conditions already determine th
 can answer that spatial question directly. If occupant and grid-control behaviour leave the operating situation
 unsettled, develop the relevant scenarios before relying on that use.
 
-The account changes three next decisions. The Agent applying `SYSE.17` uses the possible acoustic-exposure and
-maintenance-access consequences. The Agent applying `SYSE.8` uses the maintenance commitment, provider and access
-relations, and the need for the inspection result. The Agent applying `SYSE.2` uses the revised use claims and
-low-noise and cabinet-location alternatives. If the team also considers remote monitoring, that is a proposed
-offering: this account establishes neither its provider commitment nor its authority. The remote monitoring claim remains conditional. The team can act on the supported inputs.
+In reviewing whom the upgrade could affect, the team can now investigate nighttime noise and maintenance access (`SYSE.17`). To obtain the inspection result before choosing the controller configuration, the operator checks what HeatCare-7 has undertaken, whether the technician can enter the plant room in time, and which result has arrived (`SYSE.8`). In comparing proposed uses, the engineers can consider low-noise operation and a different cabinet location under the stated conditions (`SYSE.2`). Remote monitoring would add a proposed service. Its provider’s commitment and authority still need to be established if the team intends to rely on it.
 
 **When the full pattern is unnecessary.** If the current question is only whether one already identified sensor
 is a proper part of one known controller under an admitted relation, use the direct System and parthood patterns.

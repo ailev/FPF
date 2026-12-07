@@ -488,6 +488,8 @@ Test complementary retrieval on cases independently authored from the working ne
 
 ### KCAE.INDEX:5 - Archetypal Grounding
 
+A corpus-access engineer must make material findable even when the customer knows the symptom and the manual uses another name. Compare ways the missing material could be reached. An exact identifier may lead straight to the source, while a description of the work can bring in candidates whose wording differs. Keep enough source context to distinguish the candidates for the customer’s actual question. Here is how that choice plays out as a support collection changes.
+
 CedarBench has a hypothetical snapshot of 6,000 documents and 32,000 retrieval units. Many support requests use customer vocabulary absent from the English manual. The engineer builds a lexical field preserving product identifiers, a dense field from complete source units, structural parent/reference relations and an exact reader. The query “our analyst removes double reports every morning” yields a throughput article lexically and a receipt-reconciliation note semantically. The pool retains both and opens their conditions.
 
 A new supplier note appears before its embedding is ready. The current-source inventory and direct reader expose it; the route reports that dense coverage lags. An independent block pass can examine the new units. The example combines a maintained retrieval view with a reader for current sources. In a three-document historical dossier, a cached full reading can replace this machinery with less total effort.

@@ -1798,7 +1798,7 @@ Practitioners stop asking whether a position is “filled” as if that settled 
 
 ### OCE.6:5 - Archetypal Grounding -- PumpWorks Assignment and Access
 
-`PW-ReleaseEvidenceIntegrationPosition` exists and is vacant. PumpWorks considers `Engineer-E27`, an actual System classified under `SystemsIntegrationEngineerSystemRole`, for the recurring release-evidence integration contribution.
+Can the engineer prepare the release evidence during the booked rig window, and who can accept it? The organization designer starts with the work the release team needs, then checks the arrangements that could make it possible. Filling a position settles who holds it from an effective date. The engineer also needs usable access during the work, the capability to integrate the evidence and a route to the people authorized to accept it and release the result. At PumpWorks the position `PW-ReleaseEvidenceIntegrationPosition` is vacant, and the proposed holder is `Engineer-E27`, classified under `SystemsIntegrationEngineerSystemRole`.
 
 The organization declares `PumpWorksReleaseIntegrationAppointment <: U.SystemRoleAssignment`. Its required participants are the holder System, one assigned role-kind value from the PumpWorks integration-role domain, and the actual `PW-ReleaseEvidenceIntegrationPosition`. Its predicate requires an effective appointment decision issued under the named PumpWorks staffing authority, an in-force position, fixed participants, the required holder acceptance, and no current suspension. One occurrence is the maximal uninterrupted interval during which that predicate remains true for those participants.
 

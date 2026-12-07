@@ -572,7 +572,7 @@ The practitioner can compare materially different accounts, including accounts p
 
 #### PSDA.1:5.1 - Four formulations of the flood-pump situation
 
-For the board's pre-season decision, the `PSDA.12` account supports four formulations worth examining.
+Before the board chooses a pump or a deployment plan, it needs to decide which problem its pre-season decision should address. Read the flood account in `PSDA.12` with a question in mind. Even if the pumps could remove enough water in total, what else could leave people exposed? Protection may be uneven, the equipment may be unavailable when needed, or deployment itself may put people at risk. Conversely, well-maintained equipment deployed in suitable places can still move too little water. These possibilities give the board four formulations to examine.
 
 1. **Capacity shortage:** peak inflow can exceed available pumping capacity; flow, reliability, and deployment evidence matter; permanent or mobile capacity becomes salient.
 2. **Unequal protection:** current arrangements shift flood exposure toward particular districts and mobility-constrained residents; distribution, access, and representation evidence matter; allocation and protection rules become salient.

@@ -4110,25 +4110,16 @@ the report. If someone is considering another performance, identify the conditio
 
 #### MDPE.5:4.1 - *The Call*: a human–AI choral medium
 
-In *The Call*, Holly Herndon and Mat Dryhurst and their collaborators worked with fifteen UK community choirs. The
-choirs sang shared musical material, and the project team recorded them using its protocol. The recordings contributed to a dataset for bespoke
-models. The spatial audio installation used those models to make a human–AI choral experience available to visitors. An account of this
-production traces how the singing, recording and model training contributed to the installation.
+How did a joint musical production make a choral experience available to exhibition visitors? Follow the sound and its transformations through the contributions the artists and producers combined. In *The Call*, Holly Herndon and Mat Dryhurst and their collaborators worked with fifteen UK community choirs. The choirs sang shared musical material. The project team recorded them under its protocol, used the recordings in a dataset for bespoke models, and used the models in the spatial audio installation. A live choral performance, its recording and the sound a visitor encountered each played a different part in that production.
 
 The choirs’ performances, their recordings, the dataset, the trained models and the exhibition are identifiable results. The project account can establish their roles in this case.
 Comparative cost, recognition of a style, a production method’s wider applicability and cultural continuation each require evidence about those questions.
 
 #### MDPE.5:4.2 - `TYMYLYS`: a modern-Dance production
 
-The NDT production of *Tell Your Mom You Love Your Skin* combined a guest choreographer and design team, dancers,
-costume and technical capabilities, suppliers, venue, final rehearsal, film, archive, and touring constraints.
-Costume and hanging wooden elements had to meet aesthetic, movement, material, robustness, and transport needs.
-Final rehearsal integrated light, sound, stage, and Dance before the premiere.
+A production director examining a dance premiere can ask what the dancers could enact and the spectators could encounter only once several contributions worked together. For the NDT production of *Tell Your Mom You Love Your Skin*, choreographer Alan Lucien Øyen, the dancers, costumers, lighting and sound teams, stage crew and other contributors brought different parts to the stage. The costumes and hanging wooden elements had to serve the work’s aesthetic and movement requirements, withstand use and travel to the next venue. The final rehearsal brought light, sound, stage and dance together before the premiere.
 
-The choreographer Alan Lucien Øyen, the dancers, costumers, lighting and sound teams, stage crew and other contributors supplied different parts of the
-production. The question here is how their combined work affected what the dancers could enact and what spectators could encounter. The
-company’s film and archive document aspects of the production. Critics’ reviews and the artistic director’s judgement provide material
-for MDPE.12 when the question concerns observation or evaluation. Touring, organization and operations retain their own requirements.
+The company’s film and archive document parts of that production. A critic’s review or the artistic director’s judgement can support a different inquiry into the resulting performance (MDPE.12). Suppliers, venue, touring, organization and operations each retain their own requirements.
 
 #### MDPE.5:4.3 - A social-dance integration trial
 
@@ -4568,13 +4559,9 @@ If the score changes a cell’s duration or replaces sound with a rest, read its
 
 #### MDPE.12:4.4 - Institutional visibility versus actual practice
 
-Suppose official standards, university courses, and professional press repeatedly name one engineering Method,
-while project teams are observed using other Methods and reporting compliance in the official vocabulary. Or
-suppose academic Dance literature is dominated by ballet while adult social-dance events are much more common in
-everyday practice. The two source sets describe different cultural processes.
+A dance researcher wants to know which practices are common among adult social dancers in a particular city and season. Choose observations that can answer that question. If most of the dance literature the researcher can obtain concerns ballet, the count describes what that literature covers. Observations at a suitable range of social events can establish which forms people actually practise there. To infer how common they are across the city, examine which dancers and events those observations could miss. A grounded expert estimate may serve a decision when a population study is impractical. Give its sources, population and uncertainty.
 
-Use records suited to the population and period. Sparse documentation of an informal practice can leave its prevalence unknown. When a
-large prevalence study is infeasible and an estimate will serve the purpose, identify the expert’s sources, population and uncertainty.
+The same distinction arises in engineering. A method may appear repeatedly in standards, university courses and the professional press. Project teams may use another method while describing compliance in the official vocabulary. To investigate use, examine the operations they actually performed. To investigate institutional visibility, the standards and courses themselves are relevant evidence.
 
 #### MDPE.12:4.5 - `TYMYLYS`: occurrence, reviews, and process judgement
 

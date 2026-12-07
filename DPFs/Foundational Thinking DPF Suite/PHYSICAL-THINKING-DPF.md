@@ -639,6 +639,8 @@ For the stated values, this speed-departure bound at 0.05 s is about 0.026064 ra
 
 #### PHY.5:5.2 - Decide when a chain can be treated as a continuous medium
 
+A physicist deciding how much spatial detail a model must keep starts from the observable. Which wave patterns will the apparatus excite, and how accurately must the model predict the motion of a crest or the travel of a wave packet? Compare the predictions of the discrete and continuous models across the relevant wavelengths. Use the reference speed specified for the error allowance. The following chain gives different corrections for crest and packet speeds even though the continuous model gives them the same value.
+
 Consider an infinite ideal one-dimensional chain with identical masses m, spacing a and linear springs of stiffness kappa. Each mass moves a small distance u_j from its reference position. The balance is
 
 `m*u_j'' = kappa*(u_(j+1)-2*u_j+u_(j-1)).`
@@ -1090,6 +1092,8 @@ If a computed consequence fails, locate whether the fault is the physical princi
 
 #### PHY.7:5.1 - Represent a constraint, then move its support
 
+How does a physicist derive the motion of an object whose support limits its movement? Choose coordinates that admit exactly the allowed configurations. Recover velocity in the physical frame from that description, include the interactions that do work in the allowed motion, and derive the resulting evolution. That choice of coordinates can spare us calculating an ideal support reaction when the desired result is angular acceleration. Moving the support changes the velocity even if we keep the same angle as our coordinate.
+
 A point mass m moves in a vertical plane on an ideal rigid, massless rod of length l. Its frictionless pivot is initially fixed. Gravity is uniform with acceleration g. Let theta be the angle from the downward vertical; relative to the pivot,
 
 `x=l*sin(theta);  y=-l*cos(theta)`.
@@ -1116,7 +1120,7 @@ With pivot acceleration `X_ddot=2 m/s^2` at the same angle, the angular accelera
 
 **Changed interaction.** For the fixed pivot, add an established damping torque `Q=-b*theta_dot`, with `b>=0`. The virtual-work equation gives `m*l^2*theta_ddot+b*theta_dot+m*g*l*sin(theta)=0`. The mechanical energy has derivative `-b*theta_dot^2`. Appending this dissipative torque to a conservative scalar potential would require a different physical account. PHY.6 supplies the corresponding balance and receiving energy form; a more elaborate dissipative action is useful only when the intended work needs it.
 
-The general move is to construct the allowed configuration and its velocities, derive the consequence, and rebuild only the affected contribution when the support or interaction changes.
+For another constrained system, ask what the support prescribes and which forces can do work in the permitted motion. A prescribed displacement can change the kinetic energy through velocity. An added dissipative force can change the work balance even when the allowed positions stay the same.
 
 #### PHY.7:5.2 - Recover an interaction that energy alone would miss
 

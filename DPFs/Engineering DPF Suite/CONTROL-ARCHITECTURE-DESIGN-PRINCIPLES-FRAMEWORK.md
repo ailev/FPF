@@ -584,7 +584,7 @@ For a specified arrangement, explain what the available observations and retaine
 
 #### CAD.5:5.1 - A rapid partial observation and a delayed complete observation
 
-Consider two normalized deviation coordinates:
+A control engineer has to choose sensors and decide which earlier measurements and inputs the controller should retain. A fresh measurement of only part of the state and an older measurement of the whole state can each leave a relevant uncertainty. The following design compares using either source alone and using them together against the same state, input and budget limits. The plant has two normalized deviation coordinates:
 
 $$
 x_{k+1}=

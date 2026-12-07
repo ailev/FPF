@@ -507,7 +507,7 @@ When the input class, answer guarantee, representation or available solver chang
 
 #### CMP.1:5.1 - Solve difference constraints through a graph problem
 
-The input is a finite set of variables and inequalities of the form:
+A programmer already has a graph solver. Can it be used to answer a question posed as inequalities? A reduction has to translate the question into a graph and show how *each* possible solver answer settles the original question. Here each variable will give a vertex, and each bound will constrain what can happen along one directed edge. The input is a finite set of variables and inequalities of the form:
 
 `x_v <= x_u+w(u,v)`,
 
