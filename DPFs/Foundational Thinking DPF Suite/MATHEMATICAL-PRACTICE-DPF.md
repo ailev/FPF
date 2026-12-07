@@ -4628,7 +4628,7 @@ Retain the result that survived. Changing the theorem should not erase a valid c
 
 Compare the few continuations whose answers would change further work. A useful result can supply a missing lemma, a reusable combining operation, an explanation of failure, or a method that makes another class of questions approachable. Immediate engineering application is one possible use; developing a new mathematical operation can also enable later inquiry whose destination is not yet known.
 
-Choose a first attempt that the available contributors can perform. For a broad characterization, this might be one direction of the theorem. For an extremal problem, it might be one explicit improved construction or a bound. For a limit question, it might be the estimate needed to justify one passage to the limit.
+If a proposal is due, specify a first attempt that the available contributors can perform. If the inquiry is to begin now, carry out a first mathematical operation and retain its result. For a broad characterization, this might be one direction of the theorem. For an extremal problem, it might be one explicit improved construction or a bound. For a limit question, it might be the estimate needed to justify one passage to the limit.
 
 Return what the mathematical inquiry asked for. A conjecture under development needs its basis and a worthwhile next operation. A verified counterexample can finish a request to decide whether a stated claim holds. An attainable new conjecture about a restricted class can then be worth proposing in its own right. If a characterization is due, identify the implication the counterexample settles and the part still to be established.
 
@@ -4680,7 +4680,7 @@ For means alone, take u=[0], u'=[0,0], and v=v'=[6]. The input summaries match, 
 
 Now ask whether median and count suffice. Take u=[0,1,100] and u'=[-100,1,2]. Each has count 3 and median 1. Append the same list [50,50]. The resulting five-element medians are respectively 50 and 2. This new conjecture is refuted by the same method.
 
-The next useful problem concerns what more to retain. Sorted full lists are sufficient and can be merged, while a use requiring less storage can ask for a restricted input class or an approximate median with a stated error. The mathematical obstruction now informs a computational and modeling choice.
+The next useful problem concerns what more to retain. Sorted full lists are sufficient and can be merged, while a use requiring less storage can ask for a restricted input class or an approximate median with a stated error. To begin the restricted-class inquiry, take lists whose entries can only be 0, 1 or 2 and whose combined length is odd. Keep the count of each value. Adding the two lists’ counts gives the counts for their concatenation. The first value whose cumulative count reaches the middle rank is its median. This answers the restricted question and gives a concrete alternative to retaining both full lists.
 
 #### MATH.23:5.3 - A failed limit argument reveals a stronger condition
 
@@ -4713,7 +4713,7 @@ For the conjecture being developed:
 - A counterexample is classified at the claim, lemma or implementation it defeats.
 - A changed hypothesis, construction or conclusion has an explicit consequence for the requested mathematics. A result about a subclass can settle the earlier question when the inference carries back to that question.
 - The grounds have the reach the claim requires. A single admissible counterexample refutes a universal statement. A proof for the full class, including an exhaustive finite argument where applicable, can establish it.
-- If further work is selected, its first attainable operation and the earlier construction it needs are recoverable. A supported answer can finish the question already posed.
+- For a proposed continuation, state the first attainable operation and the earlier construction it needs. To report that mathematical work on it has begun, give the case checked, bound derived, construction made or other result of the first operation. A supported answer can finish the question already posed.
 
 ### MATH.23:8 - Common Anti-Patterns and How to Avoid Them
 

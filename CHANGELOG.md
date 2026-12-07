@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 8 December 2026
+
+**Learning a method, choosing the next problem, and passing that practice on.** When a participant works on a question set by a mentor, the result can show what they learned to do. To establish their initiative after a success, follow how they noticed a new possibility, framed a worthwhile question and began work on it. To understand a culture of development, look at what another participant or team takes up in its own work. A finite commission can close when its recipient has the promised answer or capability. The worked cases now follow the project lead who questions an estimate, the planner who frames the next inquiry, and the mathematician who begins work on a new conjecture. [Develop a capability with support](https://fpf.tools/C.40.JD:4.5) · [Continue after a result](https://fpf.tools/C.40.NP:4.2) · [A planner's next question](https://fpf.tools/Library.Reference:9.4.6) · [Mathematical inquiry](https://fpf.tools/MATH.23:4.6)
+
 ## 7 December 2026
 
 **Assigning work and tracing who can act on its result.** Start with the work the recipient needs to do, then identify the capabilities, permissions and resources each part of the work requires. An outside laboratory can undertake an inspection, a robot can take the measurements, and a customer can decide whether to accept the result. The revised patterns keep those roles distinct through the assignment, handover and evidence of acceptance. A service can receive a report and act on it. For a learner’s own choice of method, the evidence must identify the choice that learner made with the help available. [Agency in a role](https://fpf.tools/A.13) · [Performance and its support](https://fpf.tools/A.15.8) · [Roles in a joint undertaking](https://fpf.tools/Library.Reference:9.3.6)

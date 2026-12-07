@@ -153,7 +153,7 @@ Tutoring and guidance concern another connection: the person chooses or revises 
 
 ### HCE.Reference:4.3 - Revise the professional arrangement when the learning promise changes
 
-The following constructed variations teach how to select the professional question that a changed condition reopens. A lost reason to pursue a mastery, an absent learning action and a lost tool lead to different returns. The local programme decisions make those differences inspectable; the reusable result is the ability to retain adequate contributions while obtaining the one whose grounds or realization failed.
+The following constructed variations teach how to select the professional question that a changed condition reopens. A lost reason to pursue a mastery, an absent learning action and a lost tool lead to different returns. The local programme decisions make those differences inspectable; the reader can use the same distinctions to retain contributions that still suffice and recover the one that has failed. To assess the reader’s judgement, examine a case in which the reader had to decide what to reconsider.
 
 Suppose a provider proposes an attractive new course in writing diagnostic software. Employers express interest, prospective learners register, and the provider can produce clear lessons. Inquiry into the proposed workplace use then finds that those employers already obtain maintained software from a specialist. Their technicians need to judge whether its recommendation fits the observed equipment and when to escalate. The proposed connection between software-writing mastery and that workplace benefit has failed. The educational direction must be reconsidered before better teaching of software writing could justify this course for that use.
 

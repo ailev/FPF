@@ -379,14 +379,15 @@ Only the content needed for the next responsible action is required. A recurrent
 
 Use this account when a company and its participants want to develop through real work and must decide what they are undertaking together. A useful first result is a bounded proposal: which new possibilities matter, whose contributions must change, what help remains necessary, and how the work will be provided. A successful project can leave people dependent on exceptional help; a valuable personal capability can have no supported use in the company. The proposal must explain the connection it intends to obtain.
 
-Four results can arise in the same undertaking. Select the results the participants want this undertaking to produce. Establish how they can be obtained together and what evidence supports each.
+Several results can arise in the same undertaking. Select the results the participants want this undertaking to produce. Establish how they can be obtained together and what evidence supports each.
 
 | Result | What becomes possible | Grounds for relying on it |
 | --- | --- | --- |
 | A useful work result | A customer or another recipient can use the product, decision or service | The relevant domain criteria and evidence of fitness for the stated use |
 | A person's capability | The person can perform a specified action with the permitted means | Observed action under the stated conditions; a transfer claim additionally concerns a meaningful change of task or conditions |
 | A team or company's capability | The organization can obtain the specified result on the occasions in question through the contributions available under its working arrangement. Repeatability requires grounds that the necessary provision will remain available | Available performers, effective access, authority, means and coordination, together with relevant performance evidence |
-| Cultural reproduction or development | Participants keep shared ways of working in use, pass them on or improve them | Further episodes in which continuing or other participants use those ways with obtainable support, adapting or developing them where needed |
+| Reproduction or change of a shared practice | Participants keep a way of working in use, pass it on or improve it | Subsequent work in which other or continuing participants use that way with the available support, adapting it where needed |
+| A culture of continuing development | Participants pass on the practice of finding worthwhile problems and organizing the next attempt | Trace what another participant or team learned from its colleagues or their shared practice, then how it used that contribution to notice a possibility, frame a question of its own and start work with the help and authority available |
 
 The recipient's experience is another relevant result. A helper can make a task pleasant and deliver a correct answer by performing its difficult operation. That may satisfy a service request while leaving the person unable to perform the promised action. Conversely, learning that is technically possible can become practically unavailable through excessive burden or adverse participation conditions. Ask whose result is being obtained and which observation supports it.
 
