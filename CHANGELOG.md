@@ -1,5 +1,7 @@
 # FPF Library changelog
 
+Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
+
 ## 7 December 2026
 
 **Using first principles to enter an unfamiliar field.** Before you know the local names, a general concept can tell you what to look for. To judge whether several reports independently support a claim, trace how each came by the particular observation. To decide whether a whole can deliver a promised result, identify the contributions its parts must make together and investigate how they interact. The profession supplies ways to investigate those questions. The project supplies the people, objects and evidence on which the answer depends. The Library already explained how a familiar conceptual scheme can expose a question worth investigating. The revised examples now show what that question leads the practitioner to seek before the relevant documents, equipment or people have been identified. [Build a first model](https://fpf.tools/B.5.FM:4.2.1) [Ground an explanation](https://fpf.tools/E.7:4.1) · [Choose names that carry the inference](https://fpf.tools/F.18:4.3.1) · [Design a learning narrative](https://fpf.tools/NSTD.8:4.1)
