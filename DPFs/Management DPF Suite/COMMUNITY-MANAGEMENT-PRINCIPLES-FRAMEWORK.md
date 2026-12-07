@@ -111,7 +111,7 @@ The four Parts group related questions so you can start where you need help. You
 
 Community Management concerns building, sustaining, changing and ending arrangements for useful participation, relationships and joint contributions. Its Methods serve organisers and participants, including people who do this work without a community-manager position. The word management grants no authority over participants: the permissions in force, accepted commitments and common mandate determine who can decide what.
 
-A community can support a wider cultural purpose. That purpose can also be served by people or agents who obtain and use a practice independently. A population carrying a practice need not communicate, identify with a community or act as one decision-making body. C.36 and C.36.RP address that wider cultural question directly; this framework supplies the community contribution and the qualified alternatives described in its patterns.
+A community can support a wider cultural purpose. That purpose can also be served by agents using the practice independently, including people, software agents and organizations. A population carrying a practice need not communicate, identify with a community or act as one decision-making body. C.36 and C.36.RP address that wider cultural question directly; this framework supplies the community contribution and the qualified alternatives described in its patterns.
 
 Use these methods to construct or change such contributions in professional networks, employee and customer communities, voluntary groups, communities of practice and other shared activities. The immediate difficulty may be an unclear offer, an unanswered request, inaccessible participation, exhausted organisers, a disputed rule, a missing shared resource, a practice that nobody can reuse, or a collective view that cannot reach a decision. People may also want more of an already useful activity. The framework helps turn that intent into a contribution people can obtain and sustain.
 
@@ -689,7 +689,7 @@ The organiser helps the person obtain a form of participation that fits their pu
 
 **First useful result:** the person can choose and attempt an understandable next action, knows where a response or help will come from, and can reduce or decline the proposed involvement. An identified unavailable condition is a useful return when it prevents that action.
 
-The organiser needs a credible account of what the arrangement offers, such as CB.1 supplies, and access to the people who can provide the promised help. The person's relevant domain knowledge may already be sufficient; difficulty entering a space does not establish a need for professional training.
+The organiser needs a credible account of what the arrangement offers, such as CB.1 supplies, and access to participants able to provide the promised help. The person's relevant domain knowledge may already be sufficient; difficulty entering a space does not establish a need for professional training.
 
 **Ordinary non-use.** If the person already has a suitable way to participate and is using it, leave it available. If the central question is whether the community contribution is worthwhile, use CB.1. If an established organisational contribution has failed and its cause is unclear, OCE.10 supplies the deeper inquiry into the work episode.
 
@@ -1151,7 +1151,7 @@ Obtain the material, tools, access and permissions needed for the chosen work. O
 
 Provide the preparation the contributor needs. A peer can help formulate a case or inspect an example. A qualified HCD contribution can develop a missing human capability. If the underlying professional method is unavailable, return that development or inquiry question to Method Engineering or Research Method Practice.
 
-Identify the receiving work. For a contribution promised to a particular person or team, establish who will receive it and any response that is due. A public reference can serve a defined class of users through a place they can reach. Making an entry available there can complete a publication request before any individual uses it. If people are invited to submit work for a decision, arrange who can inspect it and on what terms contributors can expect a reply.
+Identify the receiving work. For a contribution promised to a particular recipient, establish who will receive it and any response that is due. A public reference can serve a defined class of users through a place they can reach. Making an entry available there can complete a publication request before any individual uses it. If people are invited to submit work for a decision, arrange who can inspect it and on what terms contributors can expect a reply.
 
 #### CB.5:4.3 - Choose the work and its acceptance conditions
 
@@ -1631,7 +1631,7 @@ For a service working under agreed terms, establish what it undertakes and which
 
 Use evidence appropriate to the contribution. A potential host can work through a representative session; a prospective moderator can explain how they would respond to a difficult case; a maintenance organiser can show how they obtain and return a correction. Assess the needed work, rather than using visible enthusiasm or friendship as its proxy.
 
-Select preparation and support from the gaps revealed. One person may need the local access procedure, another practice in giving a brief, and another a qualified colleague for a domain judgement. A person who can welcome members need not be able to teach the practice or decide a complaint. Obtain those separate contributions where needed.
+Select preparation and support from the gaps revealed. One person may need the local access procedure, another practice in giving a brief, and another a qualified colleague for a domain judgement. A participant able to welcome members need not be able to teach the practice or decide a complaint. Obtain those separate contributions where needed.
 
 Make selection understandable when several people seek a role. State the work criteria, who selects, how relevant conflicts are handled and how an unsuccessful applicant can obtain a useful explanation. Keep the inquiry proportionate: a small voluntary hosting task may need one working conversation, while a role with consequential decisions requires the relevant mandate and preparation.
 
@@ -2200,7 +2200,7 @@ The arrangement can support reliance when the contributions, permissions and ter
 | Failure | Better move |
 | --- | --- |
 | Count a grant as complete provision | Recover the qualified work, access and timing that the money still needs to obtain. |
-| Treat donated time as unlimited | Agree a contribution and its limit with the person who will perform it. |
+| Treat donated time as unlimited | Agree a contribution and its limit with the agent undertaking the work. |
 | Promise every department a different benefit from one organiser | Reconcile the receiving results and provide the work each requires. |
 | Use gratitude to carry a continuing service deficit | Obtain cover or establish what the agreement provides for when the service falls short. |
 | Count an allocated cost reduction as spendable cash | Obtain the actual capacity and payment consequences through the applicable MA and OPS methods. |
@@ -2421,7 +2421,7 @@ For the intended decision, check that:
 - The available accounts, observations or records establish the connections that matter for the receiver’s decision, at the extent claimed.
 - Useful contrary observations, burdens and unsuccessful uses are included where they can change the judgement.
 - Reports, observed occurrences, contribution explanations and causal claims retain their different evidence requirements.
-- A recommendation reaches the person who can use it. When the change is to be tried or introduced, its permissions, people and resources are available.
+- A recommendation reaches the intended decision maker. When the change is to be tried or introduced, its permissions, people and resources are available.
 - The recipient obtains the commissioned finding. Where people contributed accounts, give them the agreed return. Further collection has a reason.
 
 A coherent local account can support a bounded improvement. A broader claim needs evidence with the corresponding reach.
@@ -3004,7 +3004,7 @@ For a question about a current mandate, apply its governing basis to the subject
 
 Name the intended common result and decisions needed to obtain it. For a joint event, these may concern its programme, common spending and use of a shared name. A local club's recurring schedule can remain outside that common subject.
 
-Identify whose work, resources, access or accepted commitments each decision would change. Include people who supply upkeep or bear an effect without attending the central meeting. Ask what their participation can change: providing facts, proposing an option, consenting to use of their resource or making the shared choice.
+Identify whose work, resources, access or accepted commitments each decision would change. Include the parties that supply upkeep or bear an effect without attending the central meeting. Ask what their participation can change: providing facts, proposing an option, consenting to use of their resource or making the shared choice.
 
 Distinguish a community preference from a separate permission or professional judgement. A group can prefer a venue while its owner determines whether it is available. Members can choose a service aim while a qualified provider determines whether a particular promised performance is supportable. When the decision needs permission or a professional judgement, use one that already applies or obtain it from the rights holder or qualified provider, respectively.
 
@@ -3999,7 +3999,7 @@ C.36 distinguishes obtaining the practice, performing it, continuing to use it a
 
 No communication among the learners is required for these results. If unusual cases later need mutual interpretation, CB.2 becomes a serious additional option. If a newcomer wants occasional company, a voluntary activity can serve that separate purpose. If the professional method itself fails in a changed equipment context, work guided by Core's Method-development patterns and, when research is needed, RMP becomes current; enlarging the learner population would not resolve that question.
 
-Later, the association replaces the website hosting the guide. Using CB.11, it obtains permission to move the material and a capable person who accepts correction requests. It updates the directory links it controls and notifies existing users through their usual information channel. After the old host closes, an independent user follows the updated directory, reaches the moved guide and reports a missing example reference; the new maintainer restores it. The practice remains obtainable through this provision.
+Later, the association replaces the website hosting the guide. Using CB.11, it obtains permission to move the material and an agreement with the editorial team to receive and resolve correction requests. It updates the directory links it controls and notifies existing users through their usual information channel. After the old host closes, an independent user follows the updated directory, reaches the moved guide and reports a missing example reference; the new maintainer restores it. The practice remains obtainable through this provision.
 
 ## CB.Application:4 - Application 4 - Separate customer help, learning and provider commitments
 

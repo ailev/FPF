@@ -2626,7 +2626,7 @@ Preserve viable value while respecting time, cash urgency, claimant differences 
 #### FIN.22:4.1 - Establish what must be kept alive, and until when
 
 
-Begin with the debtor's immediate payments and the time available to make a different route possible. FIN.2 supplies the dated cash need; FIN.12 supplies binding conditions, affected actions and remedy deadlines. Identify essential operations, people, assets and relationships that would be lost if funding stopped. A valuation of future recoveries is unusable as a survival plan if the debtor cannot reach the date at which they arise.
+Begin with the debtor's immediate payments and the time available to make a different route possible. FIN.2 supplies the dated cash need; FIN.12 supplies binding conditions, affected actions and remedy deadlines. Identify essential operations, the parties capable of performing them, assets and relationships that would be lost if funding stopped. A valuation of future recoveries is unusable as a survival plan if the debtor cannot reach the date at which they arise.
 
 Keep an immediate stabilization action distinct from the eventual restructuring. A short agreed extension or interim facility may buy time to investigate and negotiate; it does not establish that the business is viable. Include its price, security, consents and fallback if the wider plan fails. An assumption of continued supply or creditor forbearance needs grounds that cover the proposed period. Obtain applicable legal advice about duties, procedure and authority when those determine the available action.
 
@@ -4461,7 +4461,7 @@ Separate a one-time mistake, a method defect and a recurring way of using the me
 #### FIN.20:4.3 - Recover how the variants are learned and selected
 
 
-When the decision depends on how participants acquire the operation, trace the practice they encounter. They may copy a colleague's working file, imitate what succeeds in a meeting, follow a provider's default or learn from a worked case. Actual instructions and records of use can establish that path. Ask the people involved when their account is needed to resolve the difference between the written policy and the practice being copied.
+When the decision depends on how participants acquire the operation, trace the practice they encounter. They may copy a colleague's working file, imitate what succeeds in a meeting, follow a provider's default or learn from a worked case. Actual instructions and records of use can establish that path. Ask the actual participants when their account is needed to resolve the difference between the written policy and the practice being copied.
 
 Identify what makes one variant acceptable or attractive. A forecast that reveals an unwelcome funding need may be praised for early warning, ignored because it creates work, or changed because its author is judged against the target. A local variant can spread because it is quicker even if it omits a condition important to the receiver. A cumbersome but legitimate control can also motivate workarounds. Recover the actual selection pressure before choosing another reminder or template.
 

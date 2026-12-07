@@ -1193,7 +1193,7 @@ For each important exposure, determine what action would prevent it, detect it s
 
 Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Remove a discretionary duplicate that adds no useful protection or information.
 
-Where duties should be separated, check the actual access and influence. Two names on a chart do not provide separation if the same person can approve both steps. When separation is impractical, identify an allowed alternative and the exposure it leaves. If an applicable rule requires separation, a cheaper alternative needs the appropriate authorized change before it can replace that requirement.
+Where duties should be separated, check the actual access and influence. Two names on a chart do not provide separation if the same agent controls both approvals. Trace who can exercise each permission, including when a service submits an approval on behalf of a unit. When separation is impractical, identify an allowed alternative and the exposure it leaves. If an applicable rule requires separation, a cheaper alternative needs the appropriate authorized change before it can replace that requirement.
 
 #### CGOV.9:4.3 - Establish the ability to perform it
 

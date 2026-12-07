@@ -1478,7 +1478,7 @@ Identify the concerns and objectives the comparison is meant to represent. Organ
 
 #### PSDA.6:4.1 - Recover whose concern changes the comparison
 
-Identify the subject, affected people or Systems, configuration, horizon and receiving question. A compatible `PSDA.12` account may establish attributed concerns, duties, interests, missing voices or limits of representation. Establish any value transformation or authority to combine preferences on its own grounds.
+Identify the subject, affected systems, including people whose interests are at stake, configuration, horizon and receiving question. A compatible `PSDA.12` account may establish attributed concerns, duties, interests, missing voices or limits of representation. Establish any value transformation or authority to combine preferences on its own grounds.
 
 For each material concern, establish who expresses it or bears its consequences and under which conditions. Where representation or governing force depends on an assignment, role classification or authority relation, use evidence that the relation holds. A title such as resident, manager or expert identifies a possible contribution without establishing a mandate.
 
@@ -5240,7 +5240,7 @@ The board can use the calculation now, with an account of the affected groups, t
 
 ### PSDA.Application:2.1 - Two useful entries, not one compulsory advising process
 
-Use the [development-direction profile](#development-direction-advising) when one party must recommend a development direction to another. Identify the developing person or system and the recipient of the advice. Where a sponsor or later chooser matters, establish the relevant role and authority. Use the actual relationships and permissions to determine what may be shared, relied on or decided.
+Use the [development-direction profile](#development-direction-advising) when one party must recommend a development direction to another. Identify the holder whose capability or way of working should change and the recipient of the advice. Where a sponsor or later chooser matters, establish the relevant role and authority. Use the actual relationships and permissions to determine what may be shared, relied on or decided.
 
 Use [Construct a Bounded Development Opportunity (FPF C.40.OCN)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40ocn---construct-a-bounded-opportunity) to explore worthwhile future work for your own inquiry. A conditional opportunity and the question that would distinguish its uses can complete that task. Advice becomes a separate result when a performer makes a recommendation for another recipient.
 
@@ -5448,7 +5448,7 @@ A first problem aid for this use can have four sections:
 
 | Section and instruction | Filled report example |
 | --- | --- |
-| **What receiving work is obstructed?** Identify the work, affected people, occasion and requirement. State the difficulty at the strength its source supports. | The planner reports needing clarification on four items before this week’s planning meeting. The agreed input must identify the work to be assigned. Inspect what reached the planner and how the four items were handled to establish which assignments were held up. |
+| **What receiving work is obstructed?** Identify the work, those who perform or depend on it, the occasion and the requirement. State the difficulty at the strength its source supports. | The planner reports needing clarification on four items before this week’s planning meeting. The agreed input must identify the work to be assigned. Inspect what reached the planner and how the four items were handled to establish which assignments were held up. |
 | **What supports that account?** Distinguish testimony, inspected material and conclusions. Identify the cases, their sources and any missing or contrary evidence. | In twenty rows selected for diagnosis, the planner requested clarification for four. The sent and received material is available for inspection. Whether the identifiers existed before submission remains unknown. The selection does not establish an organization-wide failure rate. |
 | **What else could explain or change the difficulty?** Keep alternatives that affect the requested explanation, its grounds, the next inquiry or the response. Describe an observed obstruction even when its cause is open. | Available information may have been omitted, the identifiers may differ, or the information may have arrived too late. A recording defect remains possible until the receipt is checked. |
 | **What would count as useful improvement, and what is needed next?** State the receiving result and constraints; name the next consequential question, not every unknown. | The planner can identify and assign the required work in time without unbounded clarification work elsewhere. Inspect one affected handoff's actual information and availability time before attributing the delay to the reporting rule. |

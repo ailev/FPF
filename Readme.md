@@ -4,7 +4,7 @@
 
 FPF Library brings together the **First Principles Framework (FPF Core)** and domain frameworks for people, AI agents, teams and organizations. Its methods connect reasoning, research, design, management and learning. Each is explained as a pattern: a recognizable difficulty, the conditions in which it arises, a way to obtain a useful result, worked cases and limits.
 
-**Use FPF with the AI assistant and workflow you already have.** Start with one method when it fits. When the job calls for several kinds of expertise, work out what each practice can contribute and where the contributions must fit together. Ask what a difference in their assumptions would change for the people who use the result. Include learning when the team needs new skills for later work. You can use one method for one calculation, design, decision or learning need and stop there.
+**Use FPF with the AI assistant and workflow you already have.** Start with one method when it fits. When the job calls for several kinds of expertise, work out what each practice can contribute and where the contributions must fit together. Ask what a difference in their assumptions would change for the recipients who use the result. Include learning when the team needs new skills for later work. You can use one method for one calculation, design, decision or learning need and stop there.
 
 Obtaining a result, acquiring the capability to produce it, and improving how you develop further capabilities call for different work and evidence. FPF helps connect them: engineering can establish what will work, management can organize its delivery, and learning methods can help the intended performers acquire what they need. Choose the contributions your work requires.
 
@@ -75,14 +75,14 @@ Recent editions and what they change for readers are recorded in the [FPF Librar
 
 ## What is available
 
-**FPF Core** contains 409 patterns in 19.568 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 409 patterns in 19.576 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
 | DPF Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.005 |
-| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.803 |
+| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.006 |
+| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.804 |
 | [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.073 |
 | [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.320 |
 
@@ -112,7 +112,7 @@ An assistant can retrieve methods, calculate, compare alternatives, draft and ch
 
 The README pages help you locate a method. Its full pattern gives the grounds for using it. A maintained comparison can also explain competing approaches, failures and limits.
 
-When you write a guide or a pattern, start with the work its reader should be able to do. Someone asked to design a way of working needs grounds for choosing an operation or arrangement. If several contributions must work together, explain what connects them and supports the result. The same decision can require different information for the person making it and for the people who must carry it out. Choose each account from the work its reader has to do. An example can show how one author made those choices. Give the reader the means to make them in their own work, and preserve that opportunity in any assignment issued separately. [Explanation Design](https://fpf.tools/EXD.Reference:3) · [FPF pattern authoring](https://fpf.tools/E.8) · [Developing a domain framework](https://fpf.tools/E.4.DPF) · [Choosing viewpoints](https://fpf.tools/E.17.0:4.8)
+When you write a guide or a pattern, start with the work its reader should be able to do. Someone asked to design a way of working needs grounds for choosing an operation or arrangement. If several contributions must work together, explain what connects them and supports the result. The same decision can require different information for the decision maker and for the agents that will carry it out. Choose each account from the work its reader has to do. An example can show how one author made those choices. Give the reader the means to make them in their own work, and preserve that opportunity in any assignment issued separately. [Explanation Design](https://fpf.tools/EXD.Reference:3) · [FPF pattern authoring](https://fpf.tools/E.8) · [Developing a domain framework](https://fpf.tools/E.4.DPF) · [Choosing viewpoints](https://fpf.tools/E.17.0:4.8)
 
 For a precise reference, retain the complete PatternID or section address and enough context to identify the publication. [Using FPF Library: resolve a portable reference](USING-FPF.md#resolve-a-portable-reference) explains how this works across files, search and MCP. You need not learn document codes before choosing what to read.
 

@@ -2254,7 +2254,7 @@ These current lines support continuing, use-led, model-linked revision in the se
 
 ### SYSE.54:1 - Problem frame
 
-Use this pattern when people involved in the same service or product describe incompatible accounts of what
+Use this pattern when participants in the same service or product describe incompatible accounts of what
 happens, why it happens and what should happen next. An equipment dispatcher sees a confirmed booking,
 maintenance sees an unavailable kit, and a software developer sees an updated row. An engineering team needs
 the shared behaviour and its unresolved conditions before it can improve the use or design its support.
@@ -2317,7 +2317,7 @@ operations can repeat as the account changes; the selected depth determines whic
 Choose among three EventStorming purposes. **Big Picture** locates important disagreements across a domain or business line. **Process Modelling** explains a selected behaviour, its alternatives and the decisions responsible for them. **Software Design** asks how state, consistency and interface boundaries can support that behaviour. These choices concern different questions. Within any of them, choose which events, parts of the work and timing or state distinctions the answer needs. A single transition can matter to a domain-wide decision. A common rule can settle a local software question.
 
 State the practical question and initial scope, the current or proposed situation, and the decision or learning
-that would make the session useful. Invite the people who know the consequential perspectives, including
+that would make the session useful. Obtain the consequential perspectives from the participants who hold them, including
 those handling exceptions or receiving the result. A representative cannot fill an unknown fact by agreement.
 Record the missing perspective and obtain it before relying on the affected claim. Arrange an account that everyone can follow and correct. A participant can edit the board directly or dictate an entry, hear or inspect what was recorded and correct it. Give remote participants the same opportunity to contribute and challenge the account. Provide direct editing when their task requires it.
 
@@ -10128,7 +10128,7 @@ Distinguish a requirement about what must hold from a claim that it holds and fr
 that claim. An old approval establishes who decided; it does not repair an invalid engineering premise.
 
 The deciding engineer can use this account to see whether a connection holds or where it fails. If the original reason
-cannot be recovered, identify the person or function responsible for the design or assurance claim and the
+cannot be recovered, identify the agent responsible for the design or assurance claim and the
 question that needs reconstruction. The missing reason limits reliance; it does not establish a physical failure.
 Use `SYSE.10:4` for the model, specimen, measurement and inference qualifications needed by the account.
 
@@ -14705,7 +14705,7 @@ Identify the user task and the condition that merits action. Distinguish budget 
 
 Recover the qualified observation and response basis; for budget-risk alerting, include the applicable objective and response policy. Determine how much loss may occur before a useful response is no longer possible, including measurement delay, notification, acknowledgement, diagnosis and mitigation time.
 
-Choose an interrupting notification, ordinary work item or observation-only signal according to that response need. Identify the person or mechanism responsible for the response and the action they are authorized and able to take. If nobody can receive or perform the response, return that missing capability instead of declaring the alert operational.
+Choose an interrupting notification, ordinary work item or observation-only signal according to that response need. Identify the agent assigned to respond, how it receives the notification and which action it can take within its authority. Where a device carries out a fixed response, identify the mechanism and the condition that triggers it. If nobody can receive or perform the response, return that missing capability instead of declaring the alert operational.
 
 #### SYSE.37:4.2 - Derive a budget-risk rule on the right basis
 
@@ -14898,7 +14898,7 @@ Do not confuse a successful later attempt with completion of an earlier one. Res
 
 Apply [PagerDuty, During an Incident](https://response.pagerduty.com/during/during_an_incident/) for coordinated major-incident response, adapted to the organization's actual severity decision, people and communication facilities. Its operative contribution is coordinated command, expert investigation/repair, a shared working account and internal/customer communication through assigned roles.
 
-Identify the people or services assigned to lead and support the response, the technical actions they are permitted to take, who may communicate, and the available contact paths. Apply the source’s role-specific instructions to those assignments. Use sample commands or public-announcement guidance only where the local facilities and authority support them.
+Identify the agents assigned to lead and support the response, the technical actions they are permitted to take, who may communicate, and the available contact paths. Apply the source’s role-specific instructions to those assignments. Use sample commands or public-announcement guidance only where the local facilities and authority support them.
 
 The first coordinated result is a managed response with assigned work and shared current information, followed by a bounded recovery or continuation decision. Refer missing assignments or permissions to whoever is authorized to provide them. Security incidents also need the appropriate specialist response.
 

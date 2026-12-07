@@ -102,7 +102,7 @@ Second, construct evidence of achievement in GOALS.2. Asking how a result would 
 
 Third, determine reliance and make the demands fit together. An ambition guides a worthwhile search beyond the current expectation. A forecast describes what is expected under stated conditions. The effective terms of a commitment establish what another participant may rely on. GOALS.3 compares new proposals with continuing service, existing duties and the available windows for shared work. A gap in provision changes the forecast and may require recovery or an authorized change. Apply the existing terms to what is already due.
 
-Fourth, people and agents carry out subject work. GOALS.6 helps a person connect an adopted aim to suitable action, competing aims and assistance. GOALS.7 does the corresponding assignment and continuation work for an AI system under its actual capabilities and authority. The subject methods produce the result. [C.39 in FPF](../../FPF-Spec.md) develops a missing way of working. [HCD](<../Human Capability Engineering DPF Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md>) supplies development of a human contribution when that is needed.
+Fourth, agents perform the work through which a goal can be achieved. The holder may be an individual, an AI agent or an organization acting through an assigned unit. GOALS.6 helps a person connect an adopted aim to suitable action, competing aims and assistance. GOALS.7 does the corresponding assignment and continuation work for an AI system under its actual capabilities and authority. The subject methods produce the result. [C.39 in FPF](../../FPF-Spec.md) develops a missing way of working. [HCD](<../Human Capability Engineering DPF Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md>) supplies development of a human contribution when that is needed.
 
 Fifth, GOALS.4 connects observation to diagnosis and a warranted continuation. It uses [C.43](../../FPF-Spec.md), which supplies the full connection of observation, choice and action. The domain addition here concerns which goal-related meaning changes: a forecast, a means hypothesis, an achievement test, a resource allocation, an aspiration or a commitment. An adverse observation can leave the goal sound; a goal can become obsolete while every indicator is green.
 
@@ -663,7 +663,7 @@ The intended users are leaders, teams and supporting practitioners able to obtai
 
 ### GOALS.5:2 - Problem
 
-Copying an objective template is easy. Making the selected changes happen together requires useful goals, adequate KRs, shared capacity, truthful reporting, response decisions and people able to use the practice. An organization can display an extensive OKR tree while concealing priorities, resource conflicts and unfinished results. Conversely, insisting that every useful piece of work become an OKR can burden adequate service and learning.
+Copying an objective template is easy. Making the selected changes happen together requires useful goals, adequate KRs, shared capacity, truthful reporting, response decisions and agents able to apply the practice under the agreed mandates. An organization can display an extensive OKR tree while concealing priorities, resource conflicts and unfinished results. Conversely, insisting that every useful piece of work become an OKR can burden adequate service and learning.
 
 ### GOALS.5:3 - Forces
 
@@ -1077,7 +1077,7 @@ GOALS.2 supplies the achievement evidence and GOALS.4 its changing context. LDR.
 
 ### GOALS.9:1 - Problem frame
 
-**Use this when** people or an organization need to acquire or sustain a goal practice, repeated failures persist, or the present practice should change or end. The result depends on the decision at hand. For a proposed launch, establish how the participants could provide the practice. For an appointment, establish the contribution available under the intended conditions. For a report that the practice has continued, use evidence of its use in the period claimed.
+**Use this when** the agents responsible for the work need to establish or sustain a goal practice, repeated failures persist, or the present practice should change or end. The result depends on the decision at hand. For a proposed launch, establish how the participants could provide the practice. For an appointment, establish the contribution available under the intended conditions. For a report that the practice has continued, use evidence of its use in the period claimed.
 
 If competent participants supply the needed result under current conditions, use that contribution. Add an intervention only for a contribution that is missing.
 

@@ -2237,7 +2237,7 @@ This section addresses task design for a named person or a future audience under
 - [ ] The domain facts and success criteria have a qualified basis or are explicitly stipulated for the teaching case. Conditions of actual use, including hazards and specialist authorization, have grounds suited to that use.
 - [ ] The task is sufficiently whole for the target action but omits complexity that changes neither action nor interpretation.
 - [ ] The result recipient, required work product, and use or conclusion it must support are identifiable. Include any subsequent operation that depends on it.
-- [ ] For each material contribution, the task identifies what the learner, other people and tools supply, and which environmental conditions, permissions or authority the task requires.
+- [ ] For each material contribution, the task identifies what the human learner contributes, what other agents carry out and what the permitted tools supply, and which environmental conditions, permissions or authority the task requires.
 - [ ] Permitted help is stated before each attempt, and answer-bearing cues are removed only where the target requires it.
 - [ ] When a demonstration or worked explanation is used, it exposes the action or reasoning needed. The task gives the learner an opportunity to use that help and the practitioner a way to observe the learner’s response.
 - [ ] Help and repetition fit the practice purpose. To judge recognition or selection, establish what the learner chose while the choice was open. Use a changed condition when adaptation is at issue or a remembered answer could explain the response. Suitable earlier work can supply the observation.
@@ -2687,7 +2687,7 @@ Provide accessible cases, preparation in the criteria and time for the peer to r
 
 For the consequential assessment, the teacher or designated assessor applies the domain criteria. Peer preparation may reduce search and coordination work. Establish the size of any saving from the work performed. The peer exchange has its own learning purpose.
 
-For the final attempt, allocate time for reading, the individual conversation and any needed correction and calibrated repeat check. A prepared colleague can replace an unavailable teacher if their competence, authority, access and time fit this assessment. If the commissioned assessment accepts existing evidence, a qualified assessor may use suitable prior work. If the required meeting cannot be staffed on time, apply any authorized scheduling rule or return the conflict to the person who can change the date.
+For the final attempt, allocate time for reading, the individual conversation and any needed correction and calibrated repeat check. A prepared colleague can replace an unavailable teacher if their competence, authority, access and time fit this assessment. If the commissioned assessment accepts existing evidence, a qualified assessor may use suitable prior work. If the required meeting cannot be staffed on time, apply any authorized scheduling rule or return the conflict to the holder of scheduling authority.
 
 #### HCD.7:5.3 - AI Search and Critique with Human Checking
 

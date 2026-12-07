@@ -2645,7 +2645,7 @@ For a simple serial return with immediately available supporting resources, the 
 
 Use each duration once. For example, a stop procedure that already saves and releases the auxiliary state does not need a second saving allowance.
 
-Where operations can overlap or must wait for a person, tool or calendar window, construct their precedence and resource placement through OPS.10.2. Adding durations alone then does not determine the return time. End the schedule when the protected work is ready to start. Include any restoration still required after a pause or transfer.
+Where operations can overlap or must wait for a performer, tool or access window, construct their precedence and resource placement through OPS.10.2. Adding durations alone then does not determine the return time. End the schedule when the protected work is ready to start. Include any restoration still required after a pause or transfer.
 
 Compare the resulting readiness with the protected requirement. For an anytime-call claim, cover the states in which the auxiliary work may be interrupted, including its longest indivisible segment and consequential calls during setup. For a known-time requirement, place completion and restoration before that time. Keep the information available when each decision must be made; an arrangement cannot choose the right auxiliary start using a later call's timing.
 
@@ -3701,7 +3701,7 @@ MMP.10 supplies the constraint formulation and its interpretation. CMP.4 supplie
 
 ### OPS.11:0 - Use This When
 
-Use this Method when a proposed operating change depends on or affects another arrangement: material processing and order transactions, test work and release evidence, resource access and service commitments, or observation and supervisory decisions. Typical symptoms are a feasible local plan that cannot be completed in practice, a faster resource followed by more waiting elsewhere, or incompatible decisions by people responsible for different parts of the operation.
+Use this Method when a proposed operating change depends on or affects another arrangement: material processing and order transactions, test work and release evidence, resource access and service commitments, or observation and supervisory decisions. Typical symptoms are a feasible local plan that cannot be completed in practice, a faster resource followed by more waiting elsewhere, or incompatible decisions by agents responsible for different parts of the operation.
 
 The first result identifies the couplings needed for the operating question, the feasible alternatives and their consequences, any decisions needed from other holders, and what would call for reconsideration. It can be a supported decision to keep the present arrangement, a coordinated change, a proposal or a precise missing input. Start from the operating question or proposed change.
 
@@ -4239,7 +4239,7 @@ Begin with alternatives that reduce unnecessary demands or change the operating 
 | --- | --- | --- |
 | Collection or coordination work has no current use. | Remove or simplify the unnecessary work after checking its receiving decision, assurance and recovery use. | Retain the information or action that a real consumer still needs. |
 | Admitted demand exceeds supported service. | Limit new admissions, change scope or renegotiate the service time. | Preserve existing commitments until the authorized parties revise them. |
-| One person must serve incompatible duties. | Provide qualified relief, separate the duties or change their timing. | The relief must have the capability, assignment and support the receiving task requires. |
+| One performer has been assigned duties it cannot carry out together. | Provide qualified relief, separate the duties or change their timing. | The relief must have the capability, assignment and support the receiving task requires. |
 | Rework and handovers create repeated interruptions. | Repair the input, handover or support arrangement that creates the interruption. | Keep consequential exceptions visible and ensure that someone can handle them. |
 | A changed task exceeds current capability. | Compare changing the task, supplying support and developing capability. Obtain the capability result if the chosen arrangement relies on it. | A training proposal must fit the actual learning need and available time. |
 
@@ -5377,7 +5377,7 @@ A compact plan can use these positions:
 
 #### OPS.16:4.5 - Establish actual Work and direct results separately
 
-For existing observations or after a new trial interval, identify only Work that actually occurred. A question about the service result can be settled while the identity of an individual operator remains open. When the claim concerns a Work occurrence, use `A.15.1` to establish its actual performer, temporal extent, containing System and enacted admitted Methods at the scope claimed. Attribute a particular contribution to a person or unit when the evidence identifies that performer. Establish a departure against the applicable plan or rule. Identify each direct result through its relevant domain owner. Keep later service Work, recovery Work, observation Work and decision Work as separate wholes where their identities require it.
+For existing observations or after a new trial interval, identify only Work that actually occurred. A question about the service result can be settled while the identity of an individual operator remains open. When the claim concerns a Work occurrence, use `A.15.1` to establish its actual performer, temporal extent, containing System and enacted admitted Methods at the scope claimed. Attribute each contribution at the scale the evidence supports. A supplier’s acceptance record can establish delivery by the firm. To credit a particular robot, service or individual with an operation, trace that operation to its performer. Establish a departure against the applicable plan or rule. Identify each direct result through its relevant domain owner. Keep later service Work, recovery Work, observation Work and decision Work as separate wholes where their identities require it.
 
 For each claimed occurrence, identify the admitted Method it enacted. Observations gathered under a test or inspection Method can inform the candidate account. To identify a Method as a constituent of another, establish the relation by which it contributes to that Method’s construction. The candidate account records the reusable way under investigation and its current grounds.
 
@@ -6360,7 +6360,7 @@ Choose the relation needed to answer the question about the population or suppor
 | Predicate family | Operations question | Example positive and discriminating negative |
 | --- | --- | --- |
 | generation | Did the named practitioners originate a distinguishable operating variation during the stated interval? | A source-traceable variation and its generating Work are recoverable; the negative is a relabelled carrier with no changed practice claim. |
-| receiving use and any attribution of transmission | Does the receiving person or team perform the relevant work under the support conditions of the intended use? If the source matters, which contribution from it did the receiver use? | A supported receiving case can show current use. To attribute transmission to a handover, trace the operation it supplied into the receiver’s work. Check individual independence when it is part of the promised capability. |
+| receiving use and any attribution of transmission | Does the receiving agent perform the relevant work under the support conditions of the intended use? If the source matters, which contribution from it did the receiver use? | A supported receiving case can show current use. To attribute transmission to a handover, trace the operation it supplied into the receiver’s work. Check individual independence when it is part of the promised capability. |
 | recognition | Does the named population identify the practice or result as the one meant by the local term in applicable cases? | Practitioners distinguish the practice from its serious rival; the negative is agreement on the label with incompatible case judgments. |
 | selection | Who selected the practice, under what authority, for which conditions? | An authorized act can select the practice before anyone uses it. When the choice is delegated to practitioners, identify the decisions they made. Check later work when the question also concerns enactment. |
 | memory | Can the population or its identified memory arrangement recover the value and its applicability at the named interval? | Practitioners recover the current rule and stop from identified carriers; the negative is an archive entry that directs a stale or unsupported action. |
@@ -6517,7 +6517,7 @@ If the provider or model changes to an unqualified edition, the current branch s
 | label and school bias | A familiar community name, such as SRE or Kanban, substitutes for the practice being continued. | Recover the actual Method or candidate and the population claim needed here. |
 | carrier bias | A maintained carrier is taken as evidence that the practice continues. | Recover receiving Work and the population predicate separately from access. |
 | mandate bias | A required field or policy is read as selection and enactment by every practitioner. | Test actual eligible decisions and retain unsupported, copied, or bypassed cases. |
-| Unsupported attribution to an organization | An organizational decision is taken as proof that every participant used the practice. | Establish the act by which the organization selected the practice. For a claim about use, identify the units or people concerned and the evidence of what they did. |
+| Unsupported attribution to an organization | An organizational decision is taken as proof that every participant used the practice. | Establish the act by which the organization selected the practice. For a claim about use, identify the agents concerned and the evidence of how they used the practice. |
 | success-story bias | A favorable service result proves transmission, retention, and causality. | Observe the cultural predicate and operating consequence separately; use `C.28` only for causal reliance. |
 | intervention bias | Performing training or changing a carrier is reported as successful cultural change. | Separate proposal, Work, changed subject, later predicate, and later consequence. |
 | maturity bias | Several missing relations are averaged into an adoption stage. | Return supported predicates and explicit gaps, including `unknown`. |

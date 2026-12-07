@@ -1639,7 +1639,7 @@ A missed observation, an excluded case, a failed run, an inaccessible source and
 
 If the outcome was known when a choice was made, retain that timing and the grounds for the choice under the method used. An advance commitment needs earlier evidence. Date any later sensitivity analysis or independent criticism separately.
 
-Identify the people, teams, tools or services whose contributions affected the inquiry. For AI-assisted work, preserve the following details when they matter to the examination.
+Identify the researchers, teams, AI agents or service providers that actually contributed, the operations each carried out and the tools used. For AI-assisted work, preserve the following details when they matter to the examination.
 
 - The model or service, its known version or configuration, and the time it was used.
 - The relevant input context and the output used, to the extent permitted by the applicable protection and access conditions.

@@ -1145,7 +1145,7 @@ If the user asks why a deployed predictor returned a particular value, identify 
 
 For human instruction, an AI assistant can prompt for the learner’s reasoning and preserve the response, any help given and a further attempt when the question needs one. The person’s explanation gives evidence of what they did under those conditions. A result the assistant produces itself can help inspect public instructions or construct a candidate answer. Claims about either performer’s capabilities or mechanisms need evidence about that performer.
 
-For an exchange, identify the current question, its subject grounds and what the participants contributed. For an observed result, specify the system or person, version where relevant, access and assistance. Distinguish interaction behavior, performance on the immediate task against its criterion, confidence, later retention and decision quality when interpreting evidence.
+For an exchange, identify the current question, its subject grounds and what the participants contributed. For an observed result, identify the performer, its configuration where relevant, and the access and assistance available on that occasion. Distinguish interaction behavior, performance on the immediate task against its criterion, confidence, later retention and decision quality when interpreting evidence.
 
 Social XAI work examines joint question formation, incremental explanation and adaptation. Liao and colleagues and Schmude and colleagues examine ways to recover a user’s task beyond a prepared question bank. Fichtel and colleagues’ 2025 study found more co-constructive behavior under its prompting conditions. It did not find a significant mean advantage on its objective understanding measure.
 

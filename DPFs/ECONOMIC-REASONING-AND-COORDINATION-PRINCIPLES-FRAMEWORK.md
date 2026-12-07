@@ -1110,7 +1110,7 @@ A long-lived rule may no longer serve its users, and a new one may create fresh 
 
 ### ECO.9:7 - Conformance Checklist
 
-Which question about the rule has been answered? Establish an entitlement from the applicable terms and the facts on which it depends. A report on use needs evidence about the people and period covered. A claim that the rule changed an outcome needs a comparison with what would otherwise have happened. For a proposed change, can participants supply the learning, resources, authority and transition work it needs? If the proposal is a trial, do the stakes, remaining uncertainty and available capacity justify it? State the supported finding or how the parties can respond if a premise fails.
+Which question about the rule has been answered? Establish an entitlement from the applicable terms and the facts on which it depends. A report on use needs evidence about which holders used the right and during which period. A claim that the rule changed an outcome needs a comparison with what would otherwise have happened. For a proposed change, can participants supply the learning, resources, authority and transition work it needs? If the proposal is a trial, do the stakes, remaining uncertainty and available capacity justify it? State the supported finding or how the parties can respond if a premise fails.
 
 ### ECO.9:8 - Common Anti-Patterns and How to Avoid Them
 

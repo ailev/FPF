@@ -194,7 +194,7 @@ Community Management addresses useful participation, relationships and joint con
 
 Implementation support addresses a practice in its actual setting. Development and self-development can begin before a problem or method is settled and can continue after success with a new worthwhile challenge. Leadership can help participants obtain the needed contributions. Agreement, learning an established method or improving a current result does not by itself establish open-ended development: growth of knowledge or methods that makes further worthwhile problems attainable. C.40.OD explains that developmental connection. Likewise, independent continuation of a cultural practice requires its own explanation and evidence under C.36 and C.36.RP; one successful group episode is insufficient.
 
-B.5.SD helps participants construct a connected answer from what they know about the subject. The leadership contribution is to bring the people and their grounds together for the decision they face. A direct explanation can suffice. An objection or a changed premise merits discussion when it can alter the answer or the grounds the recipient needs. PSDA.12 and PSDA.13 help arrange representation, protected channels, consent, confidentiality and faithful return. Agreements and technical judgements each require the relevant authority or expertise.
+B.5.SD helps participants construct a connected answer from what they know about the subject. The leadership contribution is to bring the participants and their grounds together for the decision they face. A direct explanation can suffice. An objection or a changed premise merits discussion when it can alter the answer or the grounds the recipient needs. PSDA.12 and PSDA.13 help arrange representation, protected channels, consent, confidentiality and faithful return. Agreements and technical judgements each require the relevant authority or expertise.
 
 
 ## LDR.Reference:4 - Authority, cost and sufficient ordinary work
@@ -734,7 +734,7 @@ Follow the products and means that the proposed decision would change. A specifi
 
 Different findings need different responses. A participant may have misunderstood the proposed scope; explain it. The proposal may duplicate an existing report; find the report's receiver and determine whether the duplication is needed. A claimed benefit may lack technical grounds; obtain the subject construction through B.5.SD. An actual loss may need compensation, a different option or refusal. Do not rename all these findings “resistance.”
 
-Explain why the proposed arrangement works under its conditions and what remains uncertain. The people who will produce and receive the result are often the best source of a missing operational dependency. Include an external provider or later receiver when their work is material.
+Explain why the proposed arrangement works under its conditions and what remains uncertain. The agents that will produce and use the result can often identify a missing operational dependency. Include an external provider or later receiver when their work is material.
 
 Discuss what must be done before negotiating titles as rewards. At the same time, recover competence, authority and resources as soon as they affect feasibility. A proposed first use may be impossible because the specialist belongs to another organization. That fact cannot wait until after everyone has approved the technical concept.
 

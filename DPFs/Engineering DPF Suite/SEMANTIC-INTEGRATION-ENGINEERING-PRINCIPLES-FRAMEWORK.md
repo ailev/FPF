@@ -687,7 +687,7 @@ Reopen when a source change alters a relied-on meaning, scheme, edition, effecti
 
 **Use this when** an integration needs to express a meaning or answer a question and the adequacy of its available models is unsettled. For example, a source describes an inspection requirement, while the receiving query needs to distinguish that requirement from an observation of a particular configured feature.
 
-Start with the question the model must help answer. Use its required distinctions and any examples needed to identify them. A contract or governing definition may settle the meaning. When local practice leaves open a difference that changes the answer, find the evidence or the people who can resolve it. The first useful result can be confirmation that an existing model is sufficient, with its applicable edition and use conditions.
+Start with the question the model must help answer. Use its required distinctions and any examples needed to identify them. A contract or governing definition may settle the meaning. When local practice leaves open a difference that changes the answer, obtain a distinguishing record or ask a participant who can substantiate which meaning is in use. The first useful result can be confirmation that an existing model is sufficient, with its applicable edition and use conditions.
 
 The object is the semantic model for that use: its concepts, relation meanings, constraints, and relevant commitments. The practical gain is a model whose distinctions can guide correspondence and mapping work. A stronger claim, such as adequacy for additional questions or valid inference in a formal language, needs evidence for those additional conditions.
 
