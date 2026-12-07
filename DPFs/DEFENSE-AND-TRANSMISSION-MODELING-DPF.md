@@ -1518,7 +1518,7 @@ When a numerical model is warranted, vary the corresponding parameters or operat
 
 #### DTM.8:4.4 - Check implementation across the method vertical
 
-Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of this order, what can be obtained from earlier work, and which other obligations need the same people or means. Use C.32.MWA where several contributions must operate together.
+Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of this order, what can be obtained from earlier work, and which other obligations call on the same performers or resources. Use C.32.MWA where several contributions must operate together.
 
 For example, “exclude an unreliable procedure” requires an available way to distinguish it under relevant conditions, authority to change admission, and an alternative means to continue needed work. A hypothetical perfect distinction is a model assumption, not an implemented capability.
 

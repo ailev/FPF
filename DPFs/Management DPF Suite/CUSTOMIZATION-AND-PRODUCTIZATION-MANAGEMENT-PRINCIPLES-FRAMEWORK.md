@@ -94,7 +94,7 @@ The intended practitioner can investigate the customer's work, recover the suppo
 
 CUST brings two directions of work together under a name used here for that combination. **Customization** develops a fitting result from a supported basis under actual customer conditions. **Productization** develops a sufficiently defined, repeatable offering or reusable contribution from variable work. The second direction can produce an assisted service, a delivery method or a restricted family; it need not produce a standalone artifact or remove every specialist.
 
-**Management** identifies the question of making commitments, contributions, resources and revisions fit together. The work requires no particular department. One person may perform compatible contributions, and a small team may use the full Method.
+**Management** identifies the question of making commitments, contributions, resources and revisions fit together. The work requires no particular department. Compatible contributions can share a performer. Even a small team may use the full Method.
 
 | Neighboring field or label | Contribution retained | Boundary of CUST |
 | --- | --- | --- |
@@ -365,7 +365,7 @@ Before an irreversible promise, identify who can contribute and decide the follo
 
 Identify who holds authority for each decision, what inputs they need, when the next decision is due and which conditions they cannot waive on their own. Whoever makes the customer promise needs the combined answer, even when others supplied its parts.
 
-One competent person may supply several contributions. Keep the distinctions visible in the decision itself: “I can implement this locally; I have not committed the product team to support it.” Seek independent judgement when incentives, uncertainty or consequences make self-approval unreliable, or when applicable professional conditions require it. The independence may concern one consequential evidence claim rather than every small change. Reconsider bundled responsibilities when workload, value at risk or disagreement makes the arrangement ineffective.
+One qualified provider may supply several contributions. Keep the distinctions visible in the decision itself: “I can implement this locally; I have not committed the product team to support it.” Seek independent judgement when incentives, uncertainty or consequences make self-approval unreliable, or when applicable professional conditions require it. The independence may concern one consequential evidence claim rather than every small change. Reconsider bundled responsibilities when workload, value at risk or disagreement makes the arrangement ineffective.
 
 When actual positions, assignments or enabling relations must change, use [OCE.5 — Define Organization Positions](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce5---define-organization-positions) and [OCE.6 — Establish Holder Assignments and Enabling Relations for Organization Change](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce6---establish-holder-assignments-and-enabling-relations-for-organization-change). Use the resulting arrangement here once the required decision rights, capability, time and access are in place. If a required authority or resource is absent, narrow or defer the dependent promise while preserving independent permitted work.
 
@@ -1124,7 +1124,7 @@ Name the support intended to remain available. An assisted service can be repeat
 
 #### CUST.6:4.2 - Reconstruct the successful work, including invisible contributions
 
-For a reconstruction of the first delivery, trace its performance from preparation to the use in question. Recover inputs, decisions, corrections, acceptance and exceptions from the people and records that can establish them. For a commission to construct the next delivery method, start with the result and the choices of means left open. The first delivery can reveal hidden work. Another qualified method can also meet the order when the earlier performance is unknown.
+For a reconstruction of the first delivery, trace its performance from preparation to the use in question. Recover inputs, decisions, corrections, acceptance and exceptions from the participants, records or other evidence that can establish them. For a commission to construct the next delivery method, start with the result and the choices of means left open. The first delivery can reveal hidden work. Another qualified method can also meet the order when the earlier performance is unknown.
 
 Trace the difficult joins. A technically installed tool may still need interpreted inputs, a trained operator, an agreed acceptance example or a recovery route. Include receiving work: the customer may need to produce a monthly file, retain a local administrator or change a workflow.
 
@@ -1206,7 +1206,7 @@ If an operation appears to depend on the original expert, establish why. A skill
 
 ### CUST.6:8 - Common Anti-Patterns and How to Avoid Them
 
-**Pack completeness proves repeatability.** For a promise of future delivery, establish that the method can be used with the people and support available on the promised terms. For a claim of completed transfer or use, establish the corresponding action.
+**Pack completeness proves repeatability.** For a promise of future delivery, establish that the assigned performers can use the method with the support available on the promised terms. For a claim of completed transfer or use, establish the corresponding action.
 
 **The author is available if needed.** Make that contribution explicit, bounded and funded, or remove the dependency.
 

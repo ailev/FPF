@@ -1516,7 +1516,7 @@ The next coordinator cannot open the raw field source. The handoff therefore inc
 ### OPS.4:7 - Conformance Checklist
 
 - [ ] The account begins from named participants, decisions/actions, horizons, and useful stops.
-- [ ] Each relied-on view identifies the subject and meaning of its claims. For a claim about a whole, its population, time and construction support the conclusion. Individual subjects, commitments and relations are recoverable by the people whose decisions depend on them.
+- [ ] Each relied-on view identifies the subject and meaning of its claims. For a claim about a whole, its population, time and construction support the conclusion. Individual subjects, commitments and relations are recoverable by those whose decisions depend on them.
 - [ ] Each current claim states content, scheme, time/horizon, conditions, evidence/provenance, uncertainty, and receiving action.
 - [ ] Observation, prediction, plan, record, decision, and world-state claims remain distinct.
 - [ ] Disagreements, missing observations, stale evidence, and specialist returns remain visible with their decision reach.
@@ -2234,7 +2234,7 @@ If the service needs protection, identify what must be protected and a quantity 
 
 For the selected arrangement, state the shortage or disturbance, the consequence of failure, who replenishes it, what consumes it, and which signal calls for replenishment or another response. A customer's commitment has its own parties and conditions; it does not automatically put the item in a protective buffer.
 
-Work backward from the next shortage: when must replenishment become eligible, how long do recognition, request, authorization, supply and receiving checks take, and what other work uses the same people or resources? Choose a trigger that leaves that whole response available. For continuing service, also recover the quantity supplied per request, the earliest permitted next request, any overlap limit and the supplier’s capacity. Follow successive consumption and replenishment events: the available eligible load must cover consumption until the next replenishment is eligible for use, and replenishment must sustain the required pace. More initial stock can cover a finite gap but cannot correct a continuing supply deficit. Distinguish material ordered, delivered and actually ready. A late-response signal needs a permitted alternative, such as different supply, protected capacity or an explicit service revision.
+Work backward from the next shortage: when must replenishment become eligible, how long do recognition, request, authorization, supply and receiving checks take, and what other work needs the same performers or resources? Choose a trigger that leaves that whole response available. For continuing service, also recover the quantity supplied per request, the earliest permitted next request, any overlap limit and the supplier’s capacity. Follow successive consumption and replenishment events: the available eligible load must cover consumption until the next replenishment is eligible for use, and replenishment must sustain the required pace. More initial stock can cover a finite gap but cannot correct a continuing supply deficit. Distinguish material ordered, delivered and actually ready. A late-response signal needs a permitted alternative, such as different supply, protected capacity or an explicit service revision.
 
 #### OPS.8:4.4 - Compare policies by their operating mechanism
 
@@ -3452,7 +3452,7 @@ The elementary cases need time intervals, arithmetic and a dependency diagram or
 
 ### OPS.10.2:2 - Problem
 
-A dependency diagram can allow work to proceed in parallel while the same person must perform both branches. A resource total can fit a day while a continuous operation fits none of its open windows. A priority rule can produce a late plan even though another order meets the deadline.
+A dependency diagram can allow work to proceed in parallel while both branches require the same operator’s uninterrupted attention. A resource total can fit a day while a continuous operation fits none of its open windows. A priority rule can produce a late plan even though another order meets the deadline.
 
 A second error arises after a plan has been obtained. Its apparent spare time is spent independently by several participants, or a once-critical sequence continues to determine priorities after resource access has changed. The practitioner needs a construction that connects the proposed times, their feasibility, the reserve being used and the conditions requiring revision.
 
@@ -3942,7 +3942,7 @@ Separate the route from the resources used along it. For each consequential oper
 
 Recover joins and returns. Two component outputs may both be needed before acceptance; a correction may revisit a resource already assigned to new work. A release rule must then account for unfinished obligations as well as newly admitted cases.
 
-Represent the relevant network of transformations and conditions. Distinguish an input or result passed to another operation, a resource used by several operations, and a condition that enables an operation. Label those relations in a diagram or state them in a table. An arrow without a stated meaning can hide whether a result is needed, a person is occupied or someone must authorize the action. A route may branch, join or return; it need not be one predetermined sequence.
+Represent the relevant network of transformations and conditions. Distinguish an input or result passed to another operation, a resource used by several operations, and a condition that enables an operation. Label those relations in a diagram or state them in a table. An arrow without a stated meaning can hide whether a result is needed, a shared resource is occupied or the action awaits authorization. A route may branch, join or return; it need not be one predetermined sequence.
 
 Connect that network to the commitments and authority on which it relies. Identify who can request, promise, declare completion and accept the relevant result. Those acts can themselves take time and consume resources. Their organizational meaning and their resource demand answer different questions. Counting a person's existing assignments establishes demand on that person; it does not establish or redesign the person's authority.
 
@@ -4042,7 +4042,7 @@ The model needs the external review step, its working calendar and the team's re
 
 #### OPS.11.1:5.4 - Change a report route while retaining its acceptance authority
 
-A laboratory has promised an accepted report. Its operator produces an analysis record; a qualified reviewer examines that record and can require correction. Only the reviewer's acceptance makes the report available for the promised use. The same person may hold both roles if the applicable rules allow it; their occupied intervals must then be reconciled as one person's demand.
+A laboratory has promised an accepted report. Its operator produces an analysis record; a qualified reviewer examines that record and can require correction. Only the reviewer's acceptance makes the report available for the promised use. If the rules allow one agent to hold both roles, account for both assignments against the capacity actually available to that agent.
 
 The solid arrows below pass named work products. The dotted links state conditions supplied by commitments, authority or resources; they do not pass the report or prescribe a sequence.
 
@@ -4702,7 +4702,7 @@ For each alternative, identify the future payments and receipts that the choice 
 
 Inspect avoidability. A historical payment is not saved by declining future work. An allocated share of rent may remain unchanged, whereas an additional contracted shift or per-use charge can be avoidable. A cost that is fixed this week can become avoidable at a later renewal, so use the period over which the decision can affect that payment.
 
-Identify the alternative used for this comparison and whether the people making the choice can actually take it. To measure the change from the current plan, follow the work and cash flows that plan would produce. To estimate opportunity cost, identify the best attainable use the choice forecloses. If the current plan leaves a resource idle while another profitable order is available, the two questions have different answers. Count any foregone contribution once. A cash comparison that already includes lost receipts and avoided costs incorporates that effect.
+Identify the alternative used for this comparison and whether the decision maker can actually obtain it. To measure the change from the current plan, follow the work and cash flows that plan would produce. To estimate opportunity cost, identify the best attainable use the choice forecloses. If the current plan leaves a resource idle while another profitable order is available, the two questions have different answers. Count any foregone contribution once. A cash comparison that already includes lost receipts and avoided costs incorporates that effect.
 
 Connect receipts to demand, delivered service, acceptance and payment conditions. Consider adverse cases that could affect the choice or the conditions on which it rests, such as repeat work, delayed acceptance, nonpayment or a lost resource window. A claimed receipt needs its stated basis even when its arithmetic is simple.
 

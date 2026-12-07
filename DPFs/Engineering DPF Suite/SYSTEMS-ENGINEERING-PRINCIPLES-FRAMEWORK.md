@@ -188,7 +188,7 @@ The following selected examples show how an engineering answer depends on result
 - **Start with:** SYSE.1 to establish the project system and SYSE.2 for its intended use. If both are understood, begin with the first missing result.
 - **Stop or return:** Return the recommendation to the release authority when it can decide. Reopen only the conclusions affected by a changed configuration, use, source or observation.
 
-To advise on a release, start with the use someone wants to authorize and the configuration that will be used. Follow its requirements to the units and interfaces on which they depend. For each result you intend to rely on, establish what was tested and under which conditions. A component limit can settle a system requirement if the installation preserves the relation that makes the limit decisive. When several acceptable components must work together, examine the connection that could defeat their combined use. Return the supported options and their conditions to the person who can authorize that use.
+To advise on a release, start with the proposed use and the configuration that will be used. Follow its requirements to the units and interfaces on which they depend. For each result you intend to rely on, establish what was tested and under which conditions. A component limit can settle a system requirement if the installation preserves the relation that makes the limit decisive. When several acceptable components must work together, examine the connection that could defeat their combined use. Return the supported options and their conditions to the release authority.
 
 In [APP-SYSE-01](#syseapplication1---app-syse-01--navigation-walkthrough-release-a-vibration-control-change-for-a-district-heating-pump-station), the station's configuration PS17-C42 combines a pump-train modification and software changes. SYSE.16 identifies the surrounding heating arrangement; SYSE.17 finds the systems that may bear consequences, including connected users and maintainers. Their results let SYSE.2 describe the proposed operating use and the station arrangement that could support it.
 
@@ -6391,7 +6391,7 @@ lawful `ChoiceResult`: choose an arrangement or retained tie-set now, reject the
 reroute to a named unresolved question.
 
 Locate a probe at a consequence that can change the decision. Describe the observations it can discriminate,
-the continuation under each, its people, means, access, authority, cost, elapsed time, and stopping limit. A
+the continuation under each, its performers, means, access, authority, cost, elapsed time, and stopping limit. A
 probe whose possible observations leave the same next action unchanged adds no decision value for this
 question. A probe can also be inappropriate when its result would arrive after the last useful commitment.
 Use the `C.11` choice inputs rather than treating this observation alone as a complete worth calculation.
@@ -6982,7 +6982,7 @@ Use these six working questions to classify the first gap:
 | Which prior change makes the transformer or means available? | Open one recursive realization branch for that System, capability, Method, tool, or platform contribution. |
 | Does the proposed architecture still have an admissible realization? | If no branch remains, name the `C.32` candidate, architecture decision, or linked use-and-system concept that the failure requires the practitioner to reopen. |
 
-When a branch is unsupported, identify the decision it prevents. When each branch appears supported, try them together: can the same people, means, permissions and inputs be used when each dependent operation needs them? A discrepancy between branches can determine the next action even when neither has an internal gap. Use a sufficient existing arrangement when it resolves that question.
+When a branch is unsupported, identify the decision it prevents. When each branch appears supported, try them together: can the available performers, equipment, permissions and inputs support the operations together at the times each needs them? A discrepancy between branches can determine the next action even when neither has an internal gap. Use a sufficient existing arrangement when it resolves that question.
 
 #### SYSE.3:4.4 - Recurse only when the next action depends on it
 
@@ -13729,9 +13729,9 @@ Break a large change into increments that leave the mainline usable under its ex
 
 For one increment, take a current mainline base, construct the intended combined change, and run the relevant fast feedback against that combination. Resolve any incompatibilities in that combination before integration. When another change advances the mainline, update the candidate combination and re-establish the affected feedback. A merge queue is one possible implementation: it serializes or rebuilds candidate combinations against the current mainline state they are intended to join.
 
-After integration, establish the build and feedback results for the resulting shared revision through the authoritative path. Reuse qualified evidence for that same combination and run the missing checks. Associate its produced artifact with that combined revision and its own results. An earlier artifact from the branch can be reused only when it is the same qualified subject under the needed conditions. The team must be able to find the current mainline result and its unresolved checks without reconstructing several private branch histories.
+After integration, establish the build and feedback results for the resulting shared revision through the authoritative path. Reuse qualified evidence for that same combination and run the missing checks. Associate its produced artifact with that combined revision and its own results. An earlier artifact from the branch can be reused only when it is the same qualified subject under the needed conditions. Those who rely on the mainline must be able to find its current result and unresolved checks without reconstructing several private branch histories.
 
-When the integration breaks, protect other development from treating the broken state as a usable base. Make restoration the immediate shared task. If a narrow repair can promptly restore the intended combination, integrate and check it. Otherwise the authorized team can withdraw the offending change and verify the resulting mainline. Withdrawing source changes does not undo an already executed external effect or data migration; those returns have their own state boundary. Keep the failed observation and unresolved business conflict so that a later attempt does not repeat it.
+When the integration breaks, protect other development from treating the broken state as a usable base. Make restoration the immediate shared task. If a narrow repair can promptly restore the intended combination, integrate and check it. Otherwise whoever is authorized to withdraw the offending change can do so and verify the resulting mainline. Withdrawing source changes does not undo an already executed external effect or data migration; those returns have their own state boundary. Keep the failed observation and unresolved business conflict so that a later attempt does not repeat it.
 
 Choose integration frequency and feedback latency together. If a team accumulates several days of interacting changes because every run takes hours, asking for more merges alone creates a queue of unresolved combinations. First find the constraining feedback and improve its execution, split a genuinely independent check, or redesign the change so that each smaller increment remains useful. Slow necessary evidence can run separately while its affected release claim stays open. The sought gain is a short interval to a trustworthy combined result, not a mandated merge count.
 

@@ -192,7 +192,7 @@ For the decision at hand, ask who may promise the service, who can supply the pe
 
 ### Management.Reference:3.3 - Product management across the product's life
 
-Product management connects decisions about a continuing product or product family: whom it serves, what useful difference it offers, how it can be provided, and whether to continue, change, expand or end it. A product can include software, a physical item, human service and their support. Its professional unity comes from these decisions constraining the same continuing offer and the people who depend on it.
+Product management connects decisions about a continuing product or product family: whom it serves, what useful difference it offers, how it can be provided, and whether to continue, change, expand or end it. A product can include software, a physical item, human service and their support. Its professional unity comes from these decisions constraining the same continuing offer and those who depend on it.
 
 This makes product management broader than one development project. Research can change which product should exist. An operating limitation can change the offer. An installed cohort can impose obligations after new sales stop. Product management carries these consequences into product decisions while obtaining the subject contributions needed to justify them. It need not absorb the whole disciplines of engineering, marketing, finance or operations, and its holder's authority depends on the actual organizational arrangement.
 

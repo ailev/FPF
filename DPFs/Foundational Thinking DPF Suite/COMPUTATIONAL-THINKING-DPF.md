@@ -3140,7 +3140,7 @@ A new data variant and a new operation create a possible intersection that neith
 
 | Force | What must be reconciled |
 | --- | --- |
-| Independent contribution and shared meaning | Contributors can avoid editing one another's modules, but someone must understand both sides of each required new intersection. |
+| Independent contribution and shared meaning | Contributors can edit their modules independently. Each new intersection still needs a definition that works for both modules. |
 | Openness and coverage | A receiving application needs known behavior for its admitted inputs; future contributions can introduce cases outside that promise. |
 | Reuse and recursive reach | An old handler should remain reusable when a new form occurs below it, while recursive calls must reach the assembled implementation. |
 | Early checking and late composition | Static interfaces can expose missing capabilities before execution; late selection permits further combinations and introduces visibility and loading conditions. |
@@ -3258,7 +3258,7 @@ When effects, failures or concurrent replacement matter, use the observations an
 
 #### CMP.15:4.7 - Bound the cost and retain the simplest adequate composition
 
-Count the work that the architecture moves as well as the work it removes. Independent authors avoid editing a central list, but someone still writes or derives the required intersections, connects dependencies, diagnoses rejected compositions and supports the result. A generic derivation can reduce the number of bodies; its applicability and exception handling still have a cost.
+Count the work that the architecture moves as well as the work it removes. Independent authors avoid editing a central list, but each required intersection still has to be written or derived. Allow for connecting dependencies, diagnosing rejected compositions and supporting the result. A generic derivation can reduce the number of bodies; its applicability and exception handling still have a cost.
 
 For an exact-key table with `H` supplied bodies and `Q` required pairs, assembly and coverage checking take expected order `H + Q` dictionary operations and order `H` table storage. Each recursive dispatch adds an expected constant-time lookup under the hash-table assumptions. Count the bodies separately: free-variable analysis copies or unions sets, and evaluation may copy environments. With `N` visited nodes and at most `K` names in intermediate sets, straightforward set operations can cost order `N K`, rather than merely `N`. Large-integer arithmetic and representation conversion have their own costs.
 

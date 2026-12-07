@@ -166,7 +166,7 @@ Other questions use different connections. [MNT.12](#mnt12---maintain-maintenanc
 
 **Constituent actions in ongoing work.** During a repair, a diagnostic observation may constitute part of locating the fault, and fault location may be part of restoring the equipment's required functioning. The relevant skills lie at several grains: handling the instrument, interpreting the reading under the operating conditions and coordinating the intervention with the maintained service. If the service must remain available through standby equipment, a diagnostic action that would disable that standby changes the whole arrangement. [MNT.15](#mnt15---reconcile-simultaneous-maintenance-operation-and-support-work) compares the affected commitments; B.1.5.EW helps expose the connection. Completed diagnosis leaves the repair, functioning and hand-back questions with their own Methods.
 
-To design a maintenance method, decide which operations it needs and how one result becomes usable by another. A specialist may supply a finding from earlier work, or the order may require a separate inspection now. Establish what the agreement requires before assigning the work. To explain a completed restoration, follow the performances, the configuration on which each acted and the result the next performer actually used. A method description supports a claim about the intended arrangement. A dated record can establish an act even when the person using that record had no part in the inspection.
+To design a maintenance method, decide which operations it needs and how one result becomes usable by another. A specialist may supply a finding from earlier work, or the order may require a separate inspection now. Establish what the agreement requires before assigning the work. To explain a completed restoration, follow the performances, the configuration on which each acted and the result the next performer actually used. A method description supports a claim about the intended arrangement. A dated record can establish an act even when its recipient took no part in the inspection.
 
 ## MNT.Reference:3 - What the principal objects mean in practice
 
@@ -308,7 +308,7 @@ For a small noncritical fan with an unambiguous tag, known function and a curren
 
 ### MNT.1:6 - Bias-Annotation
 
-Equipment registers favour named, owned assets. Shared utilities, contractor access, operators and people affected by loss of service can be less visible. Follow the consequence and the allocation of control when it changes the question, even if the relevant party has no row in the maintenance database.
+Equipment registers favour named, owned assets. Shared utilities, contractor access, operators and other parties affected by loss of service can be less visible. Follow the consequence and the allocation of control when it changes the question, even if the relevant party has no row in the maintenance database.
 
 ### MNT.1:7 - Conformance Checklist
 
@@ -1254,7 +1254,7 @@ Obtain certification or independent returns when the equipment, contract, rule o
 
 Resolve remaining limitations through the applicable decision. Some defects or unfinished work permit a defined restricted use; others prevent the intended operation. The restriction must be technically supported, permitted and practically maintainable by the receiving operation. If no such basis exists, return the unmet condition rather than relabelling the state as temporary permission.
 
-Transfer control so that maintenance and operation know who controls the next state change. Communicate the configuration and conditions that change the receiver's action, using the existing hand-back arrangement. One person may hold both responsibilities, but the evidence and decisions remain distinguishable.
+Transfer control so that maintenance and operation know who controls the next state change. Communicate the configuration and conditions that change the receiver's action, using the existing hand-back arrangement. If the same agent holds both responsibilities, identify which decision it makes in each role and the evidence for that decision.
 
 Determine which event makes each release effective under the governing terms. An authorized standing decision may permit a specified duty once its recorded conditions hold. Another handover may require receipt of a certificate or a fresh decision by a named authority. For a service shared by several receivers, determine whether a single authorized representative can act for all or whether distinct decisions are required. Establish each event needed for the claim by the relevant deadline. To report that service actually resumed, obtain evidence of operation in the released state.
 

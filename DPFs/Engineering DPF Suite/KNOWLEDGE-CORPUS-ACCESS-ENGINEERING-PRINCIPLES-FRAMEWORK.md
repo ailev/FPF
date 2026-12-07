@@ -258,7 +258,7 @@ Frequent similar requests reward preparation; rare novel requests reward flexibl
 
 Ask who will use the result, for which action, with which resources and under whose authority. Read an agreed request or procedure, or observe or reconstruct an episode when what happened matters. Identify a difference that would change the action or the grounds the recipient needs. For example, today's retry advice follows the governing edition and destination configuration. An explanation of an old incident may need the edition then available. When designing for a class of requests, vary those circumstances over the promised uses. Work back from the differing actions to the source units, relationships and reader support that must be available in each. One governing rule can settle several uses when its conditions hold throughout.
 
-Separate the contribution supplied by access from the later domain operation. An access system may return a governing clause and comparison evidence; a qualified domain engineer still approves an equipment change. If the user expects the system to perform that approval, the arrangement needs the relevant capability and authority, not merely a better source link. For each result, establish whether a person, software or a coordinated combination will supply it.
+Separate the contribution supplied by access from the later domain operation. An access system may return a governing clause and comparison evidence; a qualified domain engineer still approves an equipment change. If the user expects the system to perform that approval, the arrangement needs the relevant capability and authority, not merely a better source link. For each result, identify its provider and any contributors whose capability or authority it relies on.
 
 #### KCAE.USE:4.2 - Establish the source and authority boundary
 
@@ -889,7 +889,7 @@ A.3.1.DR, A.3.1.QM, C.32.MWA.PP and A.3.1.FT supply recovery, qualification, arc
 
 ### KCAE.COMPOSE:12 - Relations
 
-KCAE.ASSESS supplies qualified contributions. KCAE.SEARCH can find a source or an alternative already documented in the corpus. When the work needs a new observation or a grant of permission, obtain it from someone able to make the observation or grant that permission. KCAE.DELIVER carries the selected whole to its recipient. KCAE.MEMORY retains conditional links; KCAE.CHANGE reopens dependent links. C.39 supplies the general construction and repair of connected contributions. E.11.PUR governs coordination when the contributions are FPF patterns; CMP.4 supports computational search where its exclusions can be justified.
+KCAE.ASSESS supplies qualified contributions. KCAE.SEARCH can find a source or an alternative already documented in the corpus. When the work needs a new observation, find a source able to make it. When it needs permission, obtain the decision from the party empowered to grant it. KCAE.DELIVER carries the selected whole to its recipient. KCAE.MEMORY retains conditional links; KCAE.CHANGE reopens dependent links. C.39 supplies the general construction and repair of connected contributions. E.11.PUR governs coordination when the contributions are FPF patterns; CMP.4 supports computational search where its exclusions can be justified.
 
 ### KCAE.COMPOSE:End
 
@@ -900,7 +900,7 @@ KCAE.ASSESS supplies qualified contributions. KCAE.SEARCH can find a source or a
 
 ### KCAE.DELIVER:1 - Problem frame
 
-**Use this when** a found contribution must cross to another person, model call, tool or later occasion, and its source conditions may not survive that crossing. A brief search excerpt is enough to choose what to open; it may be insufficient to use the method safely or explain its result.
+**Use this when** a found contribution must reach another recipient or remain usable on a later occasion, and its source conditions may not survive that crossing. A brief search excerpt is enough to choose what to open; it may be insufficient to use the method safely or explain its result.
 
 Give the reader the material, context and access needed for the intended contribution. When the reader already has and understands a sufficient source, use it directly without building a packet. Do not require exhaustive source delivery when a bounded result with recoverable grounds meets the receiving use.
 
@@ -1182,7 +1182,7 @@ Before a delayed suggestion is released, check that it still concerns the same e
 
 #### KCAE.ENCOUNTER:4.5 - Test the complete encounter and adjust its burden
 
-For a proposed arrangement, trace an authorized occasion to the intended recipient under the conditions that could change its use. At a handover, establish who can raise the question, whether the information can reach the person in time, how the person can use it and what the agreement permits if the meeting is missed. Inspect silence, unavailable sources, withdrawn permission and retry or recovery behaviour where these affect the promise. A procedure and its operating conditions can establish what should happen. For a claim about an actual encounter, inspect evidence of its occurrence, delivery or effects as required. Perform a newly commissioned trial under the agreed conditions.
+For a proposed arrangement, trace an authorized occasion to the intended recipient under the conditions that could change its use. At a handover, establish who can raise the question, whether the intended recipient can receive and use the information in time, and what the agreement permits if the handover fails. Inspect silence, unavailable sources, withdrawn permission and retry or recovery behaviour where these affect the promise. A procedure and its operating conditions can establish what should happen. For a claim about an actual encounter, inspect evidence of its occurrence, delivery or effects as required. Perform a newly commissioned trial under the agreed conditions.
 
 Measure the work imposed by false suggestions and by obtaining missing facts. Preserve dismissed or unhelpful suggestions only to the extent justified by the retention policy and improvement use. If the same suggestion has become familiar, reduce or remove it. If the cue is understood but the action remains unavailable, obtain support or an appropriate learning method; repeated notices do not supply capability.
 

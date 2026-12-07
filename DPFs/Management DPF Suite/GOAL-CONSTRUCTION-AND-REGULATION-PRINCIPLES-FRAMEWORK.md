@@ -484,7 +484,7 @@ Combine demands at the times the means must be available. Include preparation, c
 
 #### GOALS.3:4.3 - Compare complete alternatives
 
-Compare the incumbent continuation with changes in scope, sequence, method, provider, support or commitment. Trace what each preserves, what it displaces and where it moves burden or risk. For a known set of contributions, a schedule that meets every deadline can establish feasibility. To offer a choice for future work, determine who may choose what and when, what combinations their rights allow, and which information reaches the person allocating the work in time. Show how that person can meet the promised result across those combinations. Keep binding conditions in force and compare remaining preferences through the decision owner's judgement. Use a weighted score only where the trade-offs and evidence justify it.
+Compare the incumbent continuation with changes in scope, sequence, method, provider, support or commitment. Trace what each preserves, what it displaces and where it moves burden or risk. For a known set of contributions, a schedule that meets every deadline can establish feasibility. To offer a choice for future work, determine who may choose what and when, what combinations their rights allow, and what information reaches the allocator before the work must be assigned. Show how the available allocation decisions can deliver the promise across those combinations. Keep binding conditions in force and compare remaining preferences through the decision owner's judgement. Use a weighted score only where the trade-offs and evidence justify it.
 
 A limited agenda follows from this comparison. Select a small enough active set for the needed contributions to fit, rather than adopting a universal goal count. An unchosen worthwhile aim can remain a future option with a reason to reconsider. If a short inquiry could change the priority, compare its attainable benefit and full cost through C.11.DUA. Use an adequate present answer when further inquiry would not change the choice.
 
@@ -618,7 +618,7 @@ Visible targets can focus attention away from people who bear the cost or from o
 
 ### GOALS.4:7 - Conformance Checklist
 
-- Does the observation establish the commissioned result? Where action is still needed, can the person responsible receive and use the observation in time?
+- Does the observation establish the commissioned result? Where action is still needed, can the agent responsible receive and use the observation in time to act?
 - When an explanation is needed, does the evidence distinguish the grounds that matter to it or to the ensuing action?
 - Where a choice of continuation remains, what distinguishes the feasible courses under current conditions, other goals and outstanding commitments?
 - Is a pause, completion, cancellation or revised promise reported with its actual meaning?

@@ -1298,7 +1298,7 @@ or MDPE.1 to clarify it. A commission for one work can be completed by its direc
 
 #### MDPE.21:2.2 - Recover the current reproduction architecture
 
-For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances share people or equipment, check the conditions under which they must work together. Trace the conditions for reuse when the question concerns recurrence.
+For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances rely on the same performers, providers or equipment, check when and under what conditions the shared contribution is available. Trace the conditions for reuse when the question concerns recurrence.
 
 | Architecture concern | Practical question |
 | --- | --- |
@@ -1551,7 +1551,7 @@ Ask which whole carried or would carry the capability, responsibility or other p
 
 ### MDPE.24:2 - Solution
 
-Begin with the recipient's use. Identifying what organized a practice at a particular time and deciding how to organize it for the next season can lead to different choices of whole. For the historical question, identify the period and the relations that made the practice possible then. For a project, work back from what performers, teachers, organizers or audiences must be able to do. Compare the arrangements still open, including continued use of an existing organization where it can meet the need. Identify the people, commitments, repertoire or teaching relations each arrangement depends on and what would make the choice between them matter. A model can group different arrangements for a decision they all support. Preserve the distinction when it changes the choice or the reason for it.
+Begin with the recipient's use. Identifying what organized a practice at a particular time and deciding how to organize it for the next season can lead to different choices of whole. For the historical question, identify the period and the relations that made the practice possible then. For a project, work back from what performers, teachers, organizers or audiences must be able to do. Compare the arrangements still open, including continued use of an existing organization where it can meet the need. Identify the performers and other providers, commitments, repertoire or teaching relations each arrangement depends on and what would make the choice between them matter. A model can group different arrangements for a decision they all support. Preserve the distinction when it changes the choice or the reason for it.
 
 When the question is whether a different whole formed, identify the earlier whole and compare two explanations.
 
@@ -5511,7 +5511,7 @@ Assess the answer against the source result and evidence it uses. A filmed perfo
 
 | Benefit | Cost or caution |
 | --- | --- |
-| Shared labels no longer decide receiving use. | The team must identify the actual bearer, relation, and changed condition. |
+| Shared labels no longer decide receiving use. | Identify the actual bearer, relation, and changed condition before relying on the shared label. |
 | Useful source and receiving alternatives can both survive through branching. | Branches add maintenance, description, teaching, and comparison cost. |
 | Established domain practice can supply an adaptation, design or lesson directly. | Use MDPE.6 where a question remains about applying the result under changed conditions. |
 | A well-chosen observation can prevent a costly mistake. | Obtaining it takes time and can displace work. Reuse an adequate existing result. |
