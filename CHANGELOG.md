@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 10 December 2026
+
+**Work omitted from estimates and items lost at handover.** To decide what to change in the next estimate, recover which work was foreseeable when the estimate was made and how much time it allowed. A late log entry can cover an omission, a new request, a dependency first discovered during the job or work already allowed for. To check a handover, start from the items promised and compare them with what the recipient can use. A file lost before arrival can escape two checks that both start from the incoming folder. The revised Operations Management sections develop these applications from the D0 residency guide. [Work missing from an estimate](https://fpf.tools/OPS.22:4.3) · [Checking a handover](https://fpf.tools/OPS.11.1:4.4)
+
 ## 8 December 2026
 
 **Learning a method, choosing the next problem, and passing that practice on.** When a participant works on a question set by a mentor, the result can show what they learned to do. To establish their initiative after a success, follow how they noticed a new possibility, framed a worthwhile question and began work on it. To understand a culture of development, look at what another participant or team takes up in its own work. A finite commission can close when its recipient has the promised answer or capability. The worked cases now follow the project lead who questions an estimate, the planner who frames the next inquiry, and the mathematician who begins work on a new conjecture. [Develop a capability with support](https://fpf.tools/C.40.JD:4.5) · [Continue after a result](https://fpf.tools/C.40.NP:4.2) · [A planner's next question](https://fpf.tools/Library.Reference:9.4.6) · [Mathematical inquiry](https://fpf.tools/MATH.23:4.6)
