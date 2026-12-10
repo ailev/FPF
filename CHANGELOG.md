@@ -4,6 +4,10 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 10 December 2026
 
+The library now gives a reader four ways to recover a distinction that matters to a decision. When a field uses “is a” in two senses, try the wording with an individual and establish what the source classifies in [C.3:5](https://fpf.tools/C.3:5). For communication across professions, choose whose terms to use, when to translate and when to teach the distinction for future exchanges in [A.2.9:4](https://fpf.tools/A.2.9:4).
+
+When several jobs are called urgent, recover the priority used in practice from a collision where both jobs could actually proceed in [OPS.7:4.1](https://fpf.tools/OPS.7:4.1). To examine a leader’s own blind spots, compare what informed a decision with the signals available at the time. Choose comparable episodes independently of the alarms the leader remembers when the question concerns a recurring habit. [LDR.1:4.4](https://fpf.tools/LDR.1:4.4)
+
 **Work omitted from estimates and items lost at handover.** To decide what to change in the next estimate, recover which work was foreseeable when the estimate was made and how much time it allowed. A late log entry can cover an omission, a new request, a dependency first discovered during the job or work already allowed for. To check a handover, start from the items promised and compare them with what the recipient can use. A file lost before arrival can escape two checks that both start from the incoming folder. The revised Operations Management sections develop these applications from the D0 residency guide. [Work missing from an estimate](https://fpf.tools/OPS.22:4.3) · [Checking a handover](https://fpf.tools/OPS.11.1:4.4)
 
 ## 8 December 2026
