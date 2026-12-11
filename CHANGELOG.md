@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 11 December 2026
+
+When several methods work in their own settings, an author can now use [C.39:4.3.3](https://fpf.tools/C.39:4.3.3) to build a common account, recover earlier results and derive a choice for a changed situation. If the account loses a sound recommendation, compare a local exception with a change to the common relation in a case where the two lead to different actions. [E.4.CM:4.8](https://fpf.tools/E.4.CM:4.8) applies the method to the construction of synthesis methods themselves. A [published case in FPF.Reference:16.8.2](https://fpf.tools/FPF.Reference:16.8.2) follows the authors who revised a qualitative synthesis method when one starting model no longer covered the question.
+
 ## 10 December 2026
 
 The library now gives a reader four ways to recover a distinction that matters to a decision. When a field uses “is a” in two senses, try the wording with an individual and establish what the source classifies in [C.3:5](https://fpf.tools/C.3:5). For communication across professions, choose whose terms to use, when to translate and when to teach the distinction for future exchanges in [A.2.9:4](https://fpf.tools/A.2.9:4).
