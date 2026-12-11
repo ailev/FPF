@@ -554,7 +554,7 @@ A later comparison, representation or rehearsal can use a smaller account that p
 
 Choose which relation matters to the question and then how to encode it. A tool’s data format can otherwise hide a relation the activity needs. Revisit the selection if representation reveals an ambiguity or a better observation changes which units can be distinguished.
 
-A phrase, a continuous action and a local articulation can constrain one another. Where their interaction matters, preserve those relations across the different durations or levels of the activity.
+A phrase, a continuous action and a local articulation can constrain one another. A tap may fall within a phrase while the dancer’s weight is still shifting. If the response is to the transfer of weight, could the partner feel it in time to respond by the intended beat of the phrase? Compare when the transfer became perceptible with that beat and the time the response takes. Use the timing of the tap when the cue is its sound.
 
 ### RHY.2:11 - SoTA-Echoing
 

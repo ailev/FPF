@@ -18,7 +18,7 @@ Use the practical entries to locate a problem, the Architectural Reference to se
 | [NSTD.Reference:1](#nstdreference1---problem-frame-and-shared-difficulty) | Problem frame and shared difficulty | Architectural explanation |  |
 | [NSTD.Reference:2](#nstdreference2---solution-and-connected-use) | Solution and connected use | Architectural explanation |  |
 | [NSTD.Reference:3](#nstdreference3---shared-distinctions-and-conditions) | Shared distinctions and conditions | Architectural explanation |  |
-| [NSTD.Reference:4](#nstdreference4---architectural-rationale-forces-and-performance-across-levels) | Architectural Rationale, forces and performance across levels | Architectural explanation |  |
+| [NSTD.Reference:4](#nstdreference4---how-narrative-choices-affect-what-the-reader-can-understand) | How narrative choices affect what the reader can understand | Architectural explanation |  |
 | [NSTD.Reference:5](#nstdreference5---evaluation-typical-failures-and-consequences) | Evaluation, typical failures and consequences | Architectural explanation |  |
 | [NSTD.Reference:6](#nstdreference6---source-synthesis-coverage-and-relations) | Source synthesis, coverage and relations | Architectural explanation |  |
 | [NSTD.Reference:7.1](#nstdreference71---case-a---fpf-learning-route-probe-with-seminar-carrier) | Case A — Place a distinction before learners need it | Worked seminar design | Choose what the opening slides must establish for a later exercise. |
@@ -224,7 +224,7 @@ A displayed sequence may show one route through a branching or constrained struc
 
 Voice and focalization concern the presentation. The writer, listener and organizational participant have roles in actual work. When attributing an act, authority or responsibility, establish the participant and any relevant assignment. Use the precise system-role or Work description where attribution depends on it.
 
-## NSTD.Reference:4 - Architectural Rationale, forces and performance across levels
+## NSTD.Reference:4 - How narrative choices affect what the reader can understand
 
 Changing order can expose or obscure a causal gap. Changing viewpoint can reveal one participant’s knowledge while concealing another’s. Suspense may hold attention while delaying a prerequisite. Compare the intended use, selected relations, expression and what the reader could or did recover. Return a missing cause to the factual evidence or fictional construction it needs.
 
@@ -1191,6 +1191,7 @@ Examine how a connector works in its sentence before choosing a repair.
 | "had to" | Which condition makes the action necessary, and under which alternatives? | Name that condition or replace necessity with the supported choice. |
 | "wanted" or "decided" | Whose motive or decision is asserted, and is it factual, fictional or interpretive? | Clarify the participant and grounds. Use `NSTD.4` when viewpoint or attribution causes the ambiguity. |
 | "shows that" | What does the observation, argument or example establish? | Match the conclusion to its grounds. Use `A.10` when the connection to the evidence needs recovery or must be reproducible. |
+
 A proof may be presented as a sequence of questions and inferences, and an architecture choice as a comparison of trade-offs. If you invent a scene of discovery to illustrate a proof, distinguish the imagined events from the premises and inferences that establish the result.
 
 Derive the reconstruction from the reader’s job. The task may supply a kind of connection and still leave the reader to identify which events it connects or what supports it. Leave open whichever of these choices the reader is to make. Name the connection itself when the job is to explain one already identified. Each question below leaves some work to the reader. Choose its wording according to which connection the reader is to identify or explain.
@@ -1847,6 +1848,7 @@ Select the further question by the reader’s use.
 | Care about a problem | Does the device clarify the stakes and available choices? | Examine a relevant affected-party or manipulation concern through `D.1`–`D.5`. |
 | Believe a claim | Are belief and confidence appropriate to its grounds? | Inspect the source; use `A.10` when the source-to-use account is implicit or must remain replayable, and `B.3` for an actual named assurance claim. |
 | Decide or act | Does the account preserve the conditions and alternatives needed for that choice? | Use the method for the actual decision if a decision is required. Its holder needs the relevant authority. |
+
 When readers leave early, their responses or access conditions can help locate the difficulty. A different opening, example, rhythm or viewpoint may help. When they become overconfident, check whether the account omits a condition, presents a hypothesis as settled or overlooks another source of the belief. Change the passage if its contribution to the problem is established.
 
 Artistic language can carry atmosphere, felt experience or expression. A memorial may chiefly need that quality. A technical explanation may depend on a condition its metaphor obscures. Examine language-state facets when they help settle the relevant difficulty.

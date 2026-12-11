@@ -59,7 +59,7 @@ When a proposed action or evidence demand has unclear value or feasibility, use 
 
 Apply these moves within the current work. Reuse the established receiving use and sound results while their conditions hold. After an interruption or a changed assignment, recover that connection before choosing the next local move.
 
-When writing an FPF pattern, use [E.8, FPF Authoring Conventions](FPF-Spec.md#e802---what-this-buys) while choosing the practitioner’s question, the contribution and its reach. The initial incident can suggest a subject. The initiating need and the domain grounds determine whether the proposed explanation answers it. For an independent admission or refresh review of that pattern, [E.19:4.1](FPF-Spec.md#e1941---define-the-reviewed-pattern-or-subset) takes the reviewer back to the terms of the original commission before using the author’s proposed checks.
+When writing an FPF pattern, use [E.8, FPF Authoring Conventions](FPF-Spec.md#e802---what-this-buys) while choosing the practitioner’s question, the contribution and its reach. For a reusable method derive the operation and its reach from the work and the properties of its subject before relying on a demonstration. Which choices supplied by a worked case would the next practitioner have to make? Use [C.39.GA](https://fpf.tools/C.39.GA:4) when the grounds for that choice are missing. The initiating need and the domain grounds determine whether the proposed explanation answers it. For an independent admission or refresh review of that pattern, [E.19:4.1](FPF-Spec.md#e1941---define-the-reviewed-pattern-or-subset) takes the reviewer back to the terms of the original commission before using the author’s proposed checks.
 
 ## Choose what to read
 

@@ -395,7 +395,7 @@ tool, automation, facility, or provider contribution is needed. Buying a tool or
 establish that engineers can perform the Work.
 
 Independently governed constituent Systems require another distinction. Their authority, operation,
-configuration, or evolution can remain partly independent even when a higher-level use depends on them.
+configuration, or evolution can remain partly independent even when a use of the encompassing system depends on their working together.
 Use `SYSE.18` to coordinate commitments, interfaces, configurations, decisions, and evidence while respecting
 those limits on the integrating project's control.
 
@@ -1593,7 +1593,7 @@ Use separate grounds for preferences, representation or operating scenarios when
    delay, displacement, and downside. Compare what each proposed observation and the combined inquiry could contribute with the resources they would require in the available decision window. Retain the residual and reopen condition that matter to the receiver.
    Reopen the account when a new bearer, changed configuration
    or use, conflicting value claim, failed premise, or required missing authority could change the decision. If
-   discovery reveals that the operating situation or the requirements of those affected are insufficiently understood,
+   discovery leaves open how the system will be used or which conditions those affected need or are entitled to,
    reconsider broader elicitation or scenario work against that missing result and its attainable contribution.
 
 Discovery, design, trial, specialist inquiry, and consequence observation can overlap and reopen one another.
@@ -1677,10 +1677,10 @@ deferring the irreversible geometry choice; operating approval remains a separat
 Suppose the only qualified engineer has 45 minutes before the decision. A proposed 30-minute geometry walkthrough
 is attainable only if access, preparation, and interpretation also fit that window. If entry requires a
 70-minute induction, withdraw that proposal and return the qualified account already available. A larger inquiry
-is warranted only for a result the receiving decision needs: for example, elicitation if footpath-priority
-requirements remain unsettled, or scenario development if replenishment and crossing arrangements are not yet
-defined. Those results may expose further bearers and revise the layout alternatives; they do not replace the
-missing physical-clearance evidence. If an existing qualified geometry and access account settles the
+is warranted only when it can help settle the choice. Discuss priority if it is still open whether and when pedestrians
+have priority. Develop the scenario if replenishment and crossing arrangements are still to be
+defined. These inquiries may change which layouts the team considers. To settle clearance, obtain the
+missing physical evidence. If an existing qualified geometry and access account settles the
 narrow choice, use it directly.
 
 For a service example, consider a proposed single reception desk with one clerk. Two departments may each submit a different eight-minute request at opening, both due fifteen minutes later. Each request fits on its own. If both can be due together, their sixteen minutes of work exceed the fifteen available. That permitted case rules out the service guarantee for this design without identifying which request would finish late. With at most one request during the whole interval and at least eight minutes of service available after its arrival, the desk can meet the deadline. A record of a particular day's work would answer which requests actually arrived and when they finished.
@@ -1760,7 +1760,7 @@ list may omit those who bear its effects. Three approaches answer different miss
 | --- | --- | --- |
 | Use an adequate existing account | Its bearers, configuration, use, horizon, and evidence answer the current decision. | Reuse the qualified answer. Its scope must still fit the choice; a familiar participant list alone is insufficient. |
 | Bounded consequence discovery in this pattern | A possible omitted bearer or consequence could change a named engineering choice, while enough is known about the alternative and use to trace that consequence. | Return supported occurrences, modal paths, and a decision contribution or explicit gap. Accept residual uncertainty without claiming complete preferences, representation, or operating scenarios. |
-| Broader stakeholder elicitation and operational-scenario development | Requirements, conflicting expectations, agreement, or the way an operation would work are themselves missing inputs. | Develop those inputs and revisit the consequence account. The broader work can expose alternatives and consequences that a narrow trace misses; its access, participant effort, and delay must be justified for the receiving decision. |
+| Broader stakeholder elicitation and operational-scenario development | Needs, conflicting expectations, agreement, or the way an operation would work are themselves missing inputs. | Develop those inputs and revisit the consequence account. The broader work can expose alternatives and consequences that a narrow trace misses; its access, participant effort, and delay must be justified for the receiving decision. |
 
 NASA's [Stakeholder Expectations Definition](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/),
 especially §§4.1.1.2.1–4.1.1.2.4, connects stakeholder identification and elicitation with expectations, agreement,
@@ -2435,9 +2435,9 @@ The crew's pickup request must name H31. Acceptance requires H31 to be active an
 be before 10:00 on the agreed reservation time basis. Accepted pickup changes the assignment from held to
 collected; the hold is no longer available for expiry release. At or after the deadline, pickup under H31
 is refused even if the expiry worker has not run. **Release expired hold** checks that H31 is still active
-and its deadline has passed before releasing it. The group has now exposed a concurrency requirement:
-pickup and expiry must be decided against compatible authoritative state and time conditions. It records
-that requirement for the software design.
+and its deadline has passed before releasing it. The chosen policy for the hold has a consequence for concurrent decisions.
+Pickup and expiry decisions about the same hold need a consistent account of its state and the time. The group records
+that condition with the policy on which it depends so the software designers can revisit both together.
 
 | Challenge | Expected behaviour in the proposed model | Consequence for design |
 | --- | --- | --- |
@@ -9144,7 +9144,7 @@ not answer the physical tooling or stock constraint.
 | claim-kind collapse | Architecture characteristics, holder capability, change-Work results, joint arrangements, and causal contribution are all assigned to one *evolvability bearer*. | Classify the claim first; identify the subject and evidence required by that claim kind. |
 | system-of-interest-only bias | All change difficulty is attributed to the architecture of the project system-of-interest. | Inspect family, builder, platform, Method, Agent, Work, and cross-structure constraints for the named change family. |
 | single-score bias | Lead time, option reach, evidence reuse, rollback, defects, and cost collapse into one evolvability number. | Use one characteristic where sufficient or a `C.25` quality bundle with visible coordinates and windows; keep Work results and resources under their own subjects. |
-| modularity dogma | More modules and interfaces are assumed to mean easier evolution. | Name the change family, coupling affected, interface cost, cross-level conflict, performance loss, and evidence needed. |
+| modularity dogma | More modules and interfaces are assumed to mean easier evolution. | Name the change family, the coupling affected, the interface cost, any performance loss and the evidence needed. What becomes impracticable when the interface changes, and why? |
 | software-transfer bias | Feature flags, CI/CD, fitness functions, or microservices are copied into physical engineering unchanged. | Preserve material configuration, manufacturing, integration, specialist, safety, assurance, release, and service constraints. |
 | platform halo | A new engineering platform is assumed to improve product outcomes. | Compare its finite contribution to representative changes of the project system-of-interest and displaced provider burden. |
 | automation and AI bias | Variant generation or code change is treated as autonomous whole-project evolution. | Identify the performing Agents, assignments, Work, review, authority, evidence, and release decisions. |
@@ -9187,7 +9187,7 @@ Apply all ten conditions, within the scope each one states.
 The project gains a practical answer to *where should we invest so that the named later changes become reachable
 and affordable?* Redesign of the project system-of-interest, family architecture, builder reconfiguration,
 platform Work, Method change, and separately justified capability or organization work can be compared while
-keeping their subjects and relation types distinct. Genuine cross-level conflicts remain visible. Possible-future benefits do not enter
+keeping their subjects and relation types distinct. Can the processor board, as part of controller `C17`, handle the extra interface load while `C17` still responds in time? Does test rig `R4`, an external service provider, have time both to support installed controllers and to qualify the change? Possible-future benefits do not enter
 the current baseline.
 
 The cost is a more disciplined claim and architecture account. There may be no single evolvability number, and
@@ -12029,7 +12029,7 @@ construction, not a comparative field study.
 
 | Source | Retained contribution and use here | Limit or difference |
 | --- | --- | --- |
-| Current FPF A.3.1, A.15.1, A.22, B.1.5, C.27.TA, C.30.STRAT, C.32.MWA, C.32.MLAO and C.36 | Method and Work identity, temporal and constituent relations, selected structures, architecture synthesis, moved burdens and cultural continuation. | C.32.MWA supplies the general account; this pattern develops the engineering construction and the assessment or bounded choice that depends on it. |
+| Current FPF A.3.1, A.15.1, A.22, B.1.5, C.27.TA, C.30.ILC, C.30.STRAT, C.32.MWA, C.32.MLAO and C.36 | Method and Work identity, temporal and constituent relations, selected structures, architecture synthesis, locating a remaining architectural conflict, developing alternatives and cultural continuation. | C.32.MWA supplies the general account; this pattern develops the engineering construction and the assessment or bounded choice that depends on it. |
 | Dependency and Structure Modeling community: [building a DSM](https://dsmweb.org/building-and-creating-a-dsm/), [sequencing](https://dsmweb.org/sequencing-a-dsm/) and [tearing](https://dsmweb.org/tearing-a-dsm/) | Recover direct input dependencies with their explanations, identify coupled groups, and expose provisional assumptions used to begin an iteration. These supply the dependency and cycle treatment in :4.1.1 and :4.1.3. | These established Methods expose real dependencies and starting assumptions. Their application still needs the case's engineering, resource and authority qualifications. |
 | [DORA Continuous Integration](https://dora.dev/capabilities/continuous-integration/), “How to implement CI”, “Objections” and “Common pitfalls” | Frequent integration, repeatable builds, feedback and repair belong together; the useful result includes review, integration and testing. This informs the distinction between early local completion and usable whole results. | A software contribution with implementation prerequisites; no universal cadence or physical-test substitution is transferred. |
 | [DORA Platform Engineering](https://dora.dev/capabilities/platform-engineering/), updated 12 January 2026, implementation and impact sections | User-journey construction, an initially limited platform, extensibility and task feedback make qualified service support a substantive alternative. They inform :4.1.3 and its return to SYSE.12. | Practitioner guidance already concerns end-to-end use. The pattern adds case-specific engineering compatibility and support comparison. |
@@ -12056,8 +12056,8 @@ qualification or burden. Source publication status alone does not establish a ch
 - `A.3.1` governs Method identity, multiple-parent classification, participation in several whole Methods,
   refinement, and replacement. `B.1.5` governs any claimed Method composition.
 - `A.15.1`, `F.6`, and `C.27.TA` govern performed Work, attribution when needed, and direct temporal claims.
-- `A.22`, `C.30`, `C.30.STRAT`, `C.32.MWA`, and `C.32.MLAO` govern selected structures, architecture claims,
-  level or stack claims, several-structure synthesis, and moved burdens.
+- Use `A.22` and `C.30` to identify structures and architecture claims, `C.30.STRAT` to interpret a level or stack label and `C.32.MWA` to relate the structures.
+  When a design choice improves one result at the expense of another across scales or uses, `C.30.ILC` locates the remaining conflict. Use `C.32.MLAO` when the decision calls for alternative designs to reduce it.
 - `C.11` governs the bounded choice after alternatives are available; `C.18` governs alternative generation and
   `C.24` later implementation sequencing when those questions are current.
 - `C.2.1`, `C.29`, and the applicable model-use, evidence, configuration, and assurance patterns govern the

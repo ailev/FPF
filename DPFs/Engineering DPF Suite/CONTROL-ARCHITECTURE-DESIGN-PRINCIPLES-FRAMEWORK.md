@@ -226,7 +226,7 @@ An engineer asked to increase speed can start at CAD.3. Hold the implementation 
 
 An engineer moving the same software onto shared computing hardware starts at CAD.4. A model of independent task execution is no longer the implementation premise. Establish the shared scheduling and communication behavior; if it changes the admitted timing, return that timing to CAD.2. A new hardware name alone does not require every control theorem to be reproved, but an unbounded delay removes the old timing-dependent conclusion.
 
-An engineer with a simple controller meeting the requirement can stop before any of these expansions. That controller is the baseline if alternatives are compared. Conversely, a proven lower law does not justify stopping when the upper layer can issue commands outside its qualified envelope.
+An engineer with a simple controller that already serves the intended use can stop before any of these expansions. That controller is the baseline if alternatives are compared. In a layered design, a guarantee for the tracking loop applies only to commands within that loop’s qualified range. Check what the planner can issue.
 
 #### CAD.Reference:4.5.1 - Keep a qualified loop and govern its commands
 

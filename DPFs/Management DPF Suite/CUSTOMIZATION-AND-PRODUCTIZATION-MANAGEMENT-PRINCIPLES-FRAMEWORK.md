@@ -18,7 +18,7 @@ Search by the working question or required result. CUST identifiers are stable p
 | --- | --- |
 | [Customization and Productization Management Principles Framework Readme](#customization-and-productization-management-principles-framework-readme) | Enter through a delivery, change or growth question. |
 | [Customization and Productization Management Principles Framework Architectural Reference](#customization-and-productization-management-principles-framework-architectural-reference) | Understand the field, Method connections, worked applications, sources and limits. |
-| [CUST.Reference:6 - Learn from Practice without Confusing the Result Levels](#custreference6---learn-from-practice-without-confusing-the-result-levels) | Distinguish a coherent customer path from a discipline's correction of its general knowledge. |
+| [CUST.Reference:6 - When Should a Customer Case Change the General Method?](#custreference6---when-should-a-customer-case-change-the-general-method) | Distinguish a coherent customer path from a discipline's correction of its general knowledge. |
 | [CUST.Reference:10 - Sources and Synthesis](#custreference10---sources-and-synthesis) | Return to the contributions and their qualified source limits. |
 | [CUST.Reference:11 - Supplying Methods and Reader Returns](#custreference11---supplying-methods-and-reader-returns) | Obtain a missing complete professional contribution. |
 | [Customization and Productization Management Working Reminder](#customization-and-productization-management-working-reminder) | Retain the consequential questions after learning the Methods. |
@@ -181,7 +181,7 @@ CUST.7 compares the common preparation, facilitation, equipment, travel, coordin
 
 If a new remote platform replaces the old access route, CUST.8 constructs an attainable transition for current participants or preserves a bounded alternative. A more efficient provider workflow cannot by itself justify making the promised activity inaccessible to them.
 
-## CUST.Reference:6 - Learn from Practice without Confusing the Result Levels
+## CUST.Reference:6 - When Should a Customer Case Change the General Method?
 
 The field combines knowledge about customization and productization with practices that can correct that knowledge. Its recurring claims include the dependence of local results on their conditions; the relation between family invariants and variation; the work and support needed for repetition; the effect of volume, variety and time on burden; and the consequences of common changes for current obligations.
 

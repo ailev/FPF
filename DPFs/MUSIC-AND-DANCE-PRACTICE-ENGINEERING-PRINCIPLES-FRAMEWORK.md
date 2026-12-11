@@ -251,7 +251,7 @@ The following views distinguish relations that can affect the decision.
 
 A first–then account can express the order of actions or which result enables a later move. A list, the orientation of a
 drawing, earlier training or developing the means to perform a later task does not establish a constituent
-relation within ongoing work. Use `MDPE.14` when a conflict depends on a part–whole relation, scale order,
+relation within ongoing work. Use `MDPE.14` when a conflict depends on a part–whole relation, a further ordering such as duration,
 simultaneous work, a slower constraint or a representation that helps locally but compromises another result.
 
 **Constituent actions in ongoing work.** Identify how the constituent actions enable or limit the whole performance. In a constructed dance case, the dancer can recall the figure and maintain strength and static axis control, but loses balance during rotation. The observation locates the loss of balance during rotation. To choose a remedy, establish what the dancer can already do in the relevant conditions. For example, a late partner cue can disrupt a turn whose muscular coordination is available. When the observations identify a coordination the dancer needs to develop, use MDPE.10 to develop and test it. MDPE.17 asks whether another performer can reproduce the Method. If developing that coordination is the task, obtain the necessary instruction and practice conditions, vary the combinations and return to the whole figure. An account of the earlier rotation can use the observation already available. B.1.5.EW helps identify those connections. Use MDPE.14 if a conflict between results remains. A description can persist after a practice becomes unreproducible, and one success by a dancer does not establish retention across the population.
@@ -683,7 +683,7 @@ For MDPE.16 and MDPE.20, the applicable assurance and currentness criteria were 
 | --- | --- | --- | --- |
 | `A.1`, `A.2`, `A.2.1`, `A.3.1`, `A.3.2`, `A.15.1` and `C.2.1` | Distinguish Systems, Agents, Methods, MethodDescriptions, Work, results, assignments and epistemes across the `MDPE.*` patterns. | These distinctions determine what each method addresses, the kind of result it supplies and how its examples can be used. | Recheck the MDPE claims that rely on a changed distinction for the use in question. |
 | `A.10`, `B.3.3`, `B.3.4`, `C.11`, `C.28` and `G.11` | Qualify evidence and assurance for the receiving use, compare bounded choices, distinguish observation from causal contribution and assess currentness. | MDPE.16 and MDPE.20 can rely on sufficient existing evidence of availability or a qualified forecast. Examine rights, calibration, configuration and promised-use conditions for the occasion in question. | Recheck the receiving relation when its claim, use or relied-on premise changes. Communicate the conditions governing the recipient’s use. |
-| `A.22`, `C.30`, `C.32.MWA`, `C.32.MLAO` and `C.36` | Describe several architectures, identify conflicts among structures and holon positions, develop changes to reduce a conflict where needed, and distinguish cultural generation, enactment, recognition, selection, transmission, retention and loss. | `MDPE.13`, `.14`, `.17`, `.19`, `.20`, `.21`, `.22` and `.24` connect findings about these different relations. | Recheck the architectural or cultural conclusion that relies on the changed FPF distinction. |
+| `A.22`, `C.30`, `C.30.ILC`, `C.32.MWA`, `C.32.MLAO` and `C.36` | Trace how the contributions of parts combine and how a change affects each use. Locate any remaining conflict and develop alternatives when needed. Distinguish cultural generation, enactment, recognition, selection, transmission, retention and loss. | `MDPE.13`, `.14`, `.17`, `.19`, `.20`, `.21`, `.22` and `.24` connect findings about these different relations. | Recheck the architectural or cultural conclusion that relies on the changed FPF distinction. |
 | `E.23.CDI`, including `E.23.CDI:4.2.1` | Develop a named holder's capability and test representative transfer in `MDPE.10` and `.23`; keep the result distinct from the later performance in `MDPE.5`. In Application:5.3, reconstruct the missing connection from the receiving performance, distinguish learning from provision, and retain the help still needed. | An incomplete explanation, unavailable Method, missing learner contribution and insufficient assistance call for different work. An unsupported ability or transfer claim returns to the applicable development Method and evidence. | Recheck when the holder, receiving demand or relied-on capability result changes. |
 | `C.36.P`, `C.39`, `A.2.2` and `C.2.8` | Recover the subject of a claim in Application:5.2, construct a missing way to obtain a contribution in MDPE.25, and distinguish what can be recovered about an explanation, its operations and their relations from what a learner can perform in Application:5.3. | Core supplies general claim recovery and Method development. Use relevant sources for music or dance technique and stylistic distinctions, and evidence from the performer for demonstrated capability. | Reconsider the affected construction, recovery or learning claim when its subject, receiving result or relied-on explanation changes. |
 | `E.24.PUB` | Distinguish publication of a claim-bearing episteme, such as an accompanying programme note, from the performance and recording in `MDPE.5`. | For a master released for listening, use the music or distribution method. To treat audio as a claim-bearing work, establish what claims the work conveys and the applicable publication conditions. | Recheck the relied-on publication result when its edition, audience, use or availability changes. |
@@ -808,7 +808,7 @@ Identify the work and method relevant to the question. For a proposal, describe 
 - who performs the Work, which other participants support it, and which material or descriptions are used;
 - a reusable Method from its MethodDescription and from dated Work;
 - performance Work from engineering or inquiry Work that changes or studies the practice;
-- simultaneous contribution at several composition scales from a temporal or logical unfolding inside one Method;
+- which actions constitute the Work, which overlap in time and which sequences or alternatives the Method allows;
 - capability-development Work from later Work in which capability is exercised; and
 - enabling or build-the-builder Work from the performance it later enables.
 
@@ -1313,9 +1313,9 @@ For a historical question, trace the performance to the conditions that made it 
 
 In one dance, bodily coordination, a response to a partner, execution of a figure, use of a
 style and participation in an event can coincide. Some of these actions also constitute a
-contribution to a continuing practice. In music, fingering, phrasing, ensemble coordination,
-presentation and contribution to a repertoire can likewise operate at different scales in
-one performance. Establish the relevant part–whole relation where the claim depends on it.
+contribution to a continuing practice. In music, playing a phrase can form part of an ensemble performance.
+To establish how that phrase entered the ensemble’s repertoire, trace who retained it and
+how others came to perform it again. Distinguish that history from the composition of any one performance.
 
 Use a suitable systems engineering result when a question concerns an instrument, venue, school, platform, archive
 or other engineered system. When changing or assessing a composition,
@@ -1590,7 +1590,7 @@ as constituents, customers or other participants. Establish which relations form
 a festival, an existing producer might organize one edition. A continuing series organization
 may have different operations, commitments and an identity that persists between editions.
 
-Changing the scale of a description can reveal a pattern in many lower-level states.
+Grouping accounts of several festivals can reveal a recurring pattern. What, if anything, connects those festivals into a continuing organization?
 To identify a whole, establish the actual constituents, the relations through which
 they compose it, the other construction conditions in `A.1` and the criterion for
 its proposed kind. A macrovariable or a different view can guide that investigation.
@@ -1612,9 +1612,9 @@ a repertoire through teacher turnover does require evidence of that continuity.
 | Memory | A repertoire, teaching lineage, curriculum, archive, instrument setup or handover can support recovery of material or the practice after turnover. For a claim about actual recovery, identify who used it, in what work, and what was recovered. |
 | Transitions | Identify the candidate’s states and what changed between them. Use individual performances or publications as evidence where they bear on that change. |
 | Recognition and selection | Variants, teachers, performers, works, or Methods are amplified, suppressed, retained, or dropped through relations that obtain at the candidate boundary. |
-| Downward effect | The candidate changes what performers train, what creators make, what teachers teach, what partners expect, or what events and media present. |
+| Influence on participants | Which arrangements change what performers train, creators make, teachers teach, partners expect or events and media present? How do they reach the participants affected? |
 | Persistence and identity | The candidate remains identifiable across turnover of individual Agents, artifacts, events, venues, or trends under a stated reidentification rule. |
-| Temporal scale | Compare the duration of the candidate’s states or memory with the lower-level work relevant to the claim. Establish the times on which a conclusion about persistence depends. |
+| Temporal scale | How long does the relevant arrangement, commitment or memory persist in the whole compared with the work that depends on it? For example, what evidence connects the same teaching practice across successive teaching assignments? |
 | Larger-assembly compatibility | Identify a rule by which a larger scene, discipline, organization or cultural ecology could integrate the candidate. Establish whether its boundary, interfaces and identity can satisfy that rule. |
 
 If an assignment is offered as evidence of continuity, use `A.2.1` to identify its kind, the relation it
@@ -1783,7 +1783,7 @@ dynamic property defeats none of them.
 | Consequence of the distinction | A named scene or a worked example supplies the project boundary in advance. | Derive the boundary from what the recipient will do. For a design, compare how allowed arrangements could sustain the required practice. For an account of an existing organization, establish which relations held in the period. The grounds for recommending a design may be sufficient before anyone implements it. |
 | Prior identity where the claim concerns a transition | Novelty obscures an existing subject, or a first recognition is dated as a formation. | With a grounded prior whole, test whether its identity rule accommodates the changes. For a first recognition, date the evidence of construction. Establish when the organization formed from evidence about its formation. |
 | Candidate identified under its kind | A label, diagram, archive or aggregate value is treated as establishing a whole. | Apply the six A.1 conditions to this candidate and the separate criterion for its admitted kind. |
-| Part–whole, scale, and coarse-graining stay distinct | A representation operation substitutes for world-side construction. | Identify the whole and the constituents relevant to the decision. For that subject, compare what a detailed and a coarser account each allow at the same question. For a historical claim, establish which relations actually held. For a design, show which relations would have to hold, who could secure them and what they would enable. |
+| Composition, duration and the distinctions retained in a model stay distinct | A representation operation substitutes for world-side construction. | Identify the whole and the constituents relevant to the decision. For that subject, compare what a detailed and a coarser account each allow at the same question. For a historical claim, establish which relations actually held. For a design, show which relations would have to hold, who could secure them and what they would enable. |
 | Music-and-Dance relations change the test | Generic emergence language hides the field problem. | Use suitable observations of repertoire, performance, teaching, embodied memory, recognition, selection, circulation or local production as the claim requires. |
 | Grounds for a claimed effect on local work | Influence is inferred from publicity or correlation alone. | Identify the relation and compare work under conditions that can distinguish its contribution from other changes. |
 | Continuity through the specified turnover | A single event or artifact is taken to establish a continuing organization. | Use its identity rule and evidence across the relevant turnover. State any remaining uncertainty about persistence and retain the other findings. |
@@ -2929,10 +2929,10 @@ Select the smallest performing whole whose construction and coordination support
 relations that actually compose the whole, or specify the required composition for a design. Identify venues, services, archives,
 audiences, platforms and other participants separately where they supply an external condition or receive the performance.
 
-Several relations can operate at once. During partnered dance, bodily control, weight transfer,
-partner communication, figure execution, musical timing, floor navigation and social participation
-can matter at different scales in one passage. Rehearsal can address them in sequence. Use
-their simultaneous organization to understand the joint performance. Use constructive relations to establish which participants belong to the performing whole.
+Several relations can operate at once. Transferring weight can be part of turning.
+That same transfer can cue a partner while both dancers keep time and avoid other couples.
+Rehearsing these contributions separately leaves open whether the pair can combine them on the floor.
+To establish who belongs to the performing whole, identify how the participants constitute it.
 
 ### MDPE.3:2 - Solution
 
@@ -6566,7 +6566,7 @@ Identify the practical relation behind each name. For example,
 
 A school, festival, platform, camera or algorithm may contribute to several arrangements. When
 a project concerns a scene, ecology or niche, identify the participants, systems and relations
-in that setting. A claim about a cultural level requires evidence of that wider organization.
+in that setting. If the claim is that these participants form a larger cultural whole, establish what holds them together (MDPE.24).
 
 When a formal assignment matters, use `A.2.1` to identify the assignment, its holder, the
 kind of relation the assignment establishes, the local role, relevant participants and scope. For attribution of particular work to a
@@ -6806,7 +6806,7 @@ When checking those conclusions, consider whether
 - the claims about visibility and practice match what official, scholarly, press or platform sources establish,
 - the appraisal accounts for lost alternatives and burdens shifted to others,
 - the observation period covers the claimed outcome or retention interval, and
-- a claim about a new scene, level, attractor or larger cultural whole has evidence of the particular organization, level or pattern of change being claimed.
+- a claim about a new scene or larger cultural whole identifies its constituents and their organizing relations, and a claimed pattern of change such as convergence on an attractor has evidence over the relevant period.
 
 ### MDPE.22:6 - Common Failures and Repairs
 
@@ -6910,7 +6910,7 @@ or widely reported case for the claims its content and authority actually suppor
 
 Use this pattern when a change has improved or could improve one result while putting another at risk, or
 when evidence about an earlier performance, judging arrangement or event reveals that conflict. Identify the relation connecting the two.
-The relevant relation may concern a part and whole, an order of scales, overlapping work, a slower constraint
+The relevant relation may concern a part and whole, a further ordering such as duration, overlapping work, a slower constraint
 or use of a representation. If several criteria merely apply to one subject, use ordinary comparison.
 
 Typical situations include:
@@ -6935,7 +6935,7 @@ Ask which conflict the account must establish.
 
 Existing evidence can establish a conflict, a past choice or grounds for a present recommendation. For a prospective conflict, establish that the demands can meet in a performance covered by the proposed arrangement. For a reported conflict, establish which conditions came together in that performance, including a possible departure from the agreed rules. Separate observations can each be sound and come from incompatible settings. A common bound or a conclusion that holds in every case consistent with the records can answer a threshold question. Give a recommendation when selecting a response belongs to the commission.
 
-For a conflict across declared scopes, `C.30.ILC` can identify the remaining incompatibility
+For an architectural conflict of the kind described in §3.3, `C.30.ILC` can identify the remaining incompatibility
 and `C.32.MLAO` can develop responses when needed. Use a sufficient result from
 choreography, partnering, instrumental practice, rehearsal, production, judging, safety,
 platform or engineering work directly. Continue here when the remaining account, comparison or
@@ -6944,7 +6944,7 @@ choice depends on the relations, criteria, limits or uses specific to music or d
 Use the more direct route in these situations.
 
 - For the order of steps in one method or occurrence, use the direct method or `A.22.CGUS`.
-- For several criteria applied to one subject, use ordinary comparison unless a part–whole, scale, overlap, slower-constraint or
+- For several criteria applied to one subject, use ordinary comparison unless a part–whole, duration, extent, overlap, slower-constraint or
   representation relation changes the finding or choice.
 - For a question about supporting provision, such as a venue, archive, platform or recurring access, use `MDPE.22`.
 - To identify or configure the performing whole, use `MDPE.3`.
@@ -6962,15 +6962,15 @@ Each branch identifies a different relation.
 
 | Branch | Relation that must be stated | Typical Music-or-Dance use |
 | --- | --- | --- |
-| **cross-holon** | A named part–whole relation connects a movement, phrase, performer, instrument, event part, Method part, or Work part to a named whole. | A phrase becomes more spectacular while partner coordination or the whole performance deteriorates. |
-| **cross-scale** | A declared spatial, temporal, organizational, population, or other scale order connects the compared subjects. | A change helps one performance grain while a larger or slower scale result crosses a limit. |
+| **part and whole** | Identify the kind of holon, a constituent and the whole to which it belongs. These give two scales of composition. | Performing a more spectacular turn as part of a dance may make it harder for the pair to keep time through the rest of the dance. |
+| **a further comparison** | What varies, and how are the values ordered? For a change in duration, establish how time spent on the part affects the duration of the whole, including pauses and overlaps. Spatial extent and group size have their own relations to the whole. | The dancers add five seconds of suspension to a phrase within its own allowance. The set had three seconds to spare. With no overlap and everything else unchanged, the set now runs two seconds over. |
 | **simultaneous Work** | Work occurrences or parts overlap in a particular interval, or a proposed arrangement requires them at the same time. Overlap establishes neither parthood nor scale. | Phrase Work, partner sensing, floorcraft, audience-facing performance, and event participation compete for attention or space. |
 | **slower constraint** | A teaching, repertoire, judging, platform, event, or institutional arrangement changes more slowly and constrains current Work through a named relation. | A judging system or recommender changes which variants performers prepare or present. |
 | **representation use** | A representation makes particular features available to a recipient and may obscure others important to the intended use. | A camera view, score, sensor or metric may show one partner’s displacement while leaving the contact that guided it uncertain. |
 
-A case can involve several branches. Establish the relation for each. A vertical drawing,
-page position or simultaneous action does not establish an order of scales. Identify
-the variable and its ordering, such as events within phrases within sets over progressively longer intervals.
+A case can involve several branches. Which phrases make up this set? How long did each last?
+The first question concerns composition. The second requires durations. The order of rows on a page
+or the fact that two activities coincide settles neither question.
 
 Keep three additional distinctions visible:
 
@@ -7064,7 +7064,7 @@ Establish what each account concerns. A question about one phrase can sometimes 
 | --- | --- |
 | Which movement, method step or part of the work changed or would change? | Identify its larger whole and the part–whole relation that was assumed or established. |
 | Which work overlapped or would have to overlap? | Identify the occurrences or proposed tasks, their common interval, participants, equipment and outcomes that must coexist. |
-| Which scale order matters? | Name the variable and the ordering relation. When the case concerns only co-occurrence or parthood, use the corresponding branch. |
+| Which further ordering, if any, matters? | Name the variable, the comparison and its grounds. |
 | Which slower arrangement constrains current Work? | Name the judging, teaching, platform, repertoire, event, or institutional relation and the current Work it constrains. |
 | How does the representation affect the inquiry or choice? | Identify the subject represented, distinctions available or hidden and the use to which the representation was or will be put. |
 
@@ -7189,7 +7189,7 @@ question while leaving wider artistic progress, cultural selection or retention 
 
 ### MDPE.14:4 - Worked Cases
 
-#### MDPE.14:4.1 - Dense-floor social Dance uses cross-holon and simultaneous-Work branches
+#### MDPE.14:4.1 - A phrase within a performance on a crowded floor
 
 This constructed teaching application concerns an Urban Kiz pair. It is informed by current direct swing-floor
 guidance, but it does not report an observed Urban Kiz population. The World Swing Dance Council guidance says
@@ -7197,9 +7197,9 @@ to adapt slot size, choreography, and footwork to available space and shifting d
 and place partner well-being above display. The source supports the floorcraft and partner-use relations; it does
 not supply this project's observations or a universal partner-Dance Method.
 
-The pair considers enlarging and accelerating a turn–steps–counter-turn phrase. The phrase is a part of the
-performance Work, while rhythmic interpretation, partner sensing, floorcraft, audience-facing display, and party
-participation obtain together. This is a cross-holon and simultaneous-Work case; no scale claim is needed.
+The pair considers enlarging and accelerating a turn–steps–counter-turn phrase. Performing that phrase
+is part of the pair’s work of dancing together. During it they must read each other’s cues, keep time,
+respond to the music and stay within the available space. A clearer cue can still carry them too close to another pair.
 
 The pair compares three alternatives:
 
@@ -7313,14 +7313,14 @@ Check whether the account answers the questions that apply to its purpose.
 
 1. Which Music-or-Dance results conflict in the bounded situation?
 2. Which conflict branch applies, and what relation supports it?
-3. If the conflict crosses declared scopes, what conflict remains under `C.30.ILC`, and does a comparison need architecture candidates from `C.32.MLAO`? Otherwise, which participants and structures account for the local conflict?
+3. Does the arrangement of the whole or family couple gains and losses across scales of composition or other scopes (§3.3)? If so, where does the conflict remain under `C.30.ILC`? Do we need alternative designs from `C.32.MLAO`? Otherwise, which participants and relations account for the difficulty?
 4. Which music or dance relations, criteria, protected limits and observations affect the account? If options are needed, which ones differ in a consequential way?
 5. What does an available comparison establish? For a recommendation, choice, rejection or proposed inquiry, what supports that response? For an earlier choice, what decision does the evidence establish, and what, if anything, does it show about the reason?
 6. If implementation is wanted, who has the capability and permission to carry it out by a suitable method? What could change a finding or a decision enough to warrant revisiting it?
 
 Assure the result by checking that:
 
-- cross-scale is used only with a stated scale order;
+- the part and whole are identified when the claim relies on composition, and any further ordering has grounds of its own;
 - part–whole, Work overlap, slower constraint, representation use, and Method unfolding remain different;
 - actual and possible-future Work are not mixed;
 - observed difference, association, design hypothesis, and causal contribution are not collapsed;
@@ -7352,7 +7352,7 @@ Assure the result by checking that:
 A practitioner can use the result in several ways.
 
 - assess a local improvement against the wider performance relations it affects,
-- identify the part–whole, scale, overlap, constraint or representation relation that changes an explanation or decision,
+- identify the part–whole, duration, extent, overlap, constraint or representation relation that changes an explanation or decision,
 - choose separate variants where a compromise would damage both uses,
 - account for distinctions lost by a representation or metric, and
 - coordinate artistic, bodily, technical, event, platform and cultural requirements through the methods suited to
@@ -7374,7 +7374,7 @@ Costs and limits:
 #### MDPE.14:8.1 - What current FPF already supplies
 
 
-Use `C.30.ILC` to identify a conflict that remains across levels or declared scopes. When new architecture candidates are
+Use `C.30.ILC` when the arrangement makes one gain come at the expense of another result across scales of composition or other named scopes. When new architecture candidates are
 needed, `C.32.MLAO` relates them to the structures they preserve, lose or change, burdens they create and the time and
 conditions for revisiting them. `C.32.MWA` distinguishes views organized by different relations. Use `A.19.CPM` for a formal
 comparison of admitted profiles under a stated comparator, `C.11` for a bounded choice and `C.28` for a causal contribution.
@@ -7408,7 +7408,7 @@ platform metric can establish the particular fact its evidence covers. For a cla
 
 | Related result | Use here |
 | --- | --- |
-| `C.30.ILC` and `C.32.MLAO` | Supply residual triage for an architecture conflict across declared scopes and, after that triage, the residual-reducing candidate frame when needed. The local overlap and representation branches use them only if that cross-scope relation is established. |
+| `C.30.ILC` and `C.32.MLAO` | Supply residual triage for an architecture conflict across scales of composition or other declared scopes and, after that triage, the residual-reducing candidate frame when needed. The local overlap and representation branches use them only if the architectural connection is established. |
 | `C.32.MWA`, `A.22`, and `A.22.CGUS` | Keep non-isomorphic selected structures and first–then Method unfoldings distinct from simultaneous practice architecture. |
 | `A.19.CPM` and `C.11` | Compare admitted profiles under a specified comparator when that form of comparison is required. Use `C.11` for a choice within the relevant authority. |
 | `MDPE.8` | Supplies the bounded development focus when its named subject, live alternatives or uncertainty, affected Systems, or current decision changes the conflict. The focus does not decide the conflict. |

@@ -4,6 +4,18 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 11 December 2026
 
+[Build and revise a methodological synthesis](https://fpf.tools/C.39.SMS) starts from a few schools of thought or from a practice that has spread. Discover what your initial choice of sources could hide, develop principles that recover earlier achievements and use them to derive a new way of working. The pattern explains how several long mantras can draw on the same principle and when to reopen the synthesis. [C.39:4.3.3](https://fpf.tools/C.39:4.3.3) remains the shorter route when you already know which contributions to use.
+
+[C.30.ILC](https://fpf.tools/C.30.ILC) now explains how to find what couples a local gain to a loss elsewhere. Trace how parts contribute to a whole and where each contribution is used. Ask what can still be achieved together under the present arrangement. A different local choice may suffice. When the connection itself prevents the desired combination, [C.32.MLAO](https://fpf.tools/C.32.MLAO) helps develop alternatives. See the applications in [engineering design](https://fpf.tools/SYSE.23), [operations](https://fpf.tools/OPS.19) and [joint performance](https://fpf.tools/MDPE.14).
+
+[E.7](https://fpf.tools/E.7) asks authors to explain why a method works across its stated range, including the choices a worked case can hide. [E.10](https://fpf.tools/E.10:0.2b.1) and [C.39.SA](https://fpf.tools/C.39.SA) distinguish what someone asked for, what the work calls for, what the designer proposes and what a recipient has agreed to accept.
+
+[C.39](https://fpf.tools/C.39:4) and [E.4.CM](https://fpf.tools/E.4.CM:5.4) distinguish two reasons to revisit a method when a new use calls for greater accuracy. If the evidence leaves the matter open, improve the estimate or obtain the missing evidence. If the method cannot achieve the accuracy needed, change the method for that use. Other uses can continue on grounds that still hold.
+
+[C.23](https://fpf.tools/C.23:4.2) explains how to decide whether a method family can be used when several conditions apply together. A restriction can come from the policy itself even when the evidence meets every stated threshold. The selector looks for a permitted use that respects all the restrictions at once.
+
+Tables in Core now keep all the alternatives in their cells. In [F.18](https://fpf.tools/F.18:9) the reader can see how to check that a worked example identifies its subject and assigns it the relevant type in the same claim. The tables on [missing links in an argument](https://fpf.tools/NSTD.3:4) and [what readers can do with an account](https://fpf.tools/NSTD.5:4) now display separately from the explanations that follow them.
+
 When several methods work in their own settings, an author can now use [C.39:4.3.3](https://fpf.tools/C.39:4.3.3) to build a common account, recover earlier results and derive a choice for a changed situation. If the account loses a sound recommendation, compare a local exception with a change to the common relation in a case where the two lead to different actions. [E.4.CM:4.8](https://fpf.tools/E.4.CM:4.8) applies the method to the construction of synthesis methods themselves. A [published case in FPF.Reference:16.8.2](https://fpf.tools/FPF.Reference:16.8.2) follows the authors who revised a qualitative synthesis method when one starting model no longer covered the question.
 
 ## 10 December 2026
