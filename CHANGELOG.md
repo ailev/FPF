@@ -4,7 +4,9 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 13 December 2026
 
-**How can you devise a method when you have yet to find even its first operation?** The [new passage in C.39](https://fpf.tools/C.39:4.3.4) starts one choice earlier than comparing proposed methods. Use what would justify accepting a result to work out which changes to make together. When several attempts run into the same limit, look for what every operation preserves, then check whether combining the operations can break that limit. This works in thought and in action, with or without a written description.
+**Which methods of thought and action can you devise, and which can you carry out?** [C.39](https://fpf.tools/C.39:4.3.4) takes a question from algorithm design into work on physical objects. Given the operations you can perform, what family of methods can you build? When the same obstacle defeats them all, use what would justify accepting the result to invent a different operation. Check what the performer can actually change, learn and repeat. You can do this for yourself, before you have a description.
+
+**When building a methodological synthesis**, [C.39.SMS](https://fpf.tools/C.39.SMS:4.1) already asks who supplied what the schools take for granted. Now try taking away one of their starting operations. Use C.39 to look for a way to construct it or to obtain the result without it. Check [which tasks the revised methods cover](https://fpf.tools/C.39.SA:4.2). If the performer has to choose among them, can they tell in time which one to use?
 
 **Have you changed how you reason?** [C.39](https://fpf.tools/C.39:5.5) contrasts two ways of developing a method for the same question. Try changing how you generate and justify alternatives while keeping the expression fixed, then try the reverse. [A.6.3.RT.OE](https://fpf.tools/A.6.3.RT.OE:4.1) helps you recover which choices an expression leaves open. [A.3.1](https://fpf.tools/A.3.1:4.5) and [C.2.P.DR](https://fpf.tools/C.2.P.DR:4.5) distinguish the method, the meaning of the expression and evidence of how someone came to choose that method.
 
