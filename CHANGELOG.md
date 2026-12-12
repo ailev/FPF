@@ -4,6 +4,8 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 12 December 2026
 
+**Choosing names in a methodological synthesis.** A familiar expression can suggest the wrong operation even to a practitioner who knows how to perform the right one. [Build the common account across schools](https://fpf.tools/C.39.SMS:4.2), then [try a different name, a different view or a change to the ontology](https://fpf.tools/F.18:4.3.2). You can now distinguish what to reword, what to teach and what to reconsider in the synthesis itself.
+
 [Building a methodological synthesis](https://fpf.tools/C.39.SMS:4.1) now asks who made the choices that every school takes for granted. You can trace a choice back through descriptions and practice, then decide which methods to include when a different agent will have to choose. [The Core reference](https://fpf.tools/FPF.Reference:16.5) shows where to start.
 
 [Two views of a transformation network](https://fpf.tools/E.18.NET:4.7) let you follow a result from the system that produced it to the one that used it, and from the method applied to the method it helped someone develop. [C.39.SMS](https://fpf.tools/C.39.SMS:4.6) uses this distinction to explain how to revise the method of synthesis itself.

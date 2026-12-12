@@ -142,6 +142,8 @@ The system-thinking long mantra is one instance. FPF A.1.STM connects the system
 
 A technical team may need to choose several names together. The [naming mantra (F.18:4.3.1)](FPF-Spec.md#f18431---try-the-names-in-the-reasoning-they-must-carry) starts from what a reader must decide, joins a general relation to a disciplinary subject and a local condition in that decision, and tests what changing the situation or only its description would do to the inference.
 
+When [building a synthesis](FPF-Spec.md#c39sms42---build-the-common-ontology-around-the-choices), ask what practitioners will follow and which operation the name will suggest to them. [Try changing the name, the view or the ontology](FPF-Spec.md#f18432---when-to-change-the-name-the-view-or-the-ontology). Find out whether practitioners recognize when to use an operation they can perform when asked directly.
+
 [B.5.PI:4.2.1](https://fpf.tools/B.5.PI) explains how to use a suitable mantra to look for consequential problems that are not yet felt. Choose it by the work and its needed result, apply the supplying Method's actual connections to a current or possible case, and turn an unsupported connection into an inquiry. A noticed difficulty can reconstruct those same grounds through examination of what the work should enable. STM develops that transition for a systemic project question; other inquiries retain their own subjects. Neither a prompt nor a blank answer alone establishes an actual problem.
 
 Other developed accounts retain different subjects and justification orders. The following examples show full reasoning already developed in the Library.
