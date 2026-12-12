@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 12 December 2026
+
+[Building a methodological synthesis](https://fpf.tools/C.39.SMS:4.1) now asks who made the choices that every school takes for granted. You can trace a choice back through descriptions and practice, then decide which methods to include when a different agent will have to choose. [The Core reference](https://fpf.tools/FPF.Reference:16.5) shows where to start.
+
+[Two views of a transformation network](https://fpf.tools/E.18.NET:4.7) let you follow a result from the system that produced it to the one that used it, and from the method applied to the method it helped someone develop. [C.39.SMS](https://fpf.tools/C.39.SMS:4.6) uses this distinction to explain how to revise the method of synthesis itself.
+
+When you examine a method or a piece of work, [ask what the action contributes to](https://fpf.tools/Library.Reference:9.1.12). [B.1.5](https://fpf.tools/B.1.5:4.1) helps you establish which operations belong to a method. [E.18.3](https://fpf.tools/E.18.3:4.2a) shows how to locate a position inside nested networks.
+
+[Introducing an example](https://fpf.tools/E.7:4.1) starts with the question it helps answer. [E.8](https://fpf.tools/E.8:4.2.1.3) shows how to connect the case to the method. [F.19](https://fpf.tools/F.19:4.3.1) helps you check whether readers can tell where the example begins, what to carry over and where the general argument resumes.
+
 ## 11 December 2026
 
 [Build and revise a methodological synthesis](https://fpf.tools/C.39.SMS) starts from a few schools of thought or from a practice that has spread. Discover what your initial choice of sources could hide, develop principles that recover earlier achievements and use them to derive a new way of working. The pattern explains how several long mantras can draw on the same principle and when to reopen the synthesis. [C.39:4.3.3](https://fpf.tools/C.39:4.3.3) remains the shorter route when you already know which contributions to use.
