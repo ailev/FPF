@@ -24,7 +24,7 @@ This framework has its own publication in the [FPF Library DPF catalogue](https:
 | ECO.Reference:2 | [Problem and forces - Locally sound contributions can fail together](#ecoreference2---problem-and-forces---locally-sound-contributions-can-fail-together) |  |
 | ECO.Reference:3 | [Solution - Connect calculation, exchange and economic arrangements](#ecoreference3---solution---connect-calculation-exchange-and-economic-arrangements) |  |
 | ECO.Reference:3.1 | [Calculation rests on economic relationships](#ecoreference31---calculation-rests-on-economic-relationships) |  |
-| ECO.Reference:3.2 | [Methods are enacted within a vertical](#ecoreference32---methods-are-enacted-within-a-vertical) |  |
+| ECO.Reference:3.2 | [What does each action contribute to the work as a whole?](#ecoreference32---what-does-each-action-contribute-to-the-work-as-a-whole) |  |
 | ECO.Reference:4 | [Archetypal grounding - From a proposed service to a viable arrangement](#ecoreference4---archetypal-grounding---from-a-proposed-service-to-a-viable-arrangement) |  |
 | ECO.Reference:5 | [Consequences and limits](#ecoreference5---consequences-and-limits) |  |
 | ECO.Reference:6 | [Common failures and useful returns](#ecoreference6---common-failures-and-useful-returns) |  |
@@ -53,7 +53,7 @@ This framework has its own publication in the [FPF Library DPF catalogue](https:
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [ECO.7 - Coordinate Use and Renewal of a Shared Resource](#eco7---coordinate-use-and-renewal-of-a-shared-resource) | Stable | shared resource; renewal; access; collective rules. Can separate uses and contributions preserve the resource? | Physical and operating resource account; ECO.8 or ECO.9 when wider coordination or a change of rule is needed. |
-| 2 | [ECO.8 - Join Direct Cooperation with a Wider Economic Order](#eco8---join-direct-cooperation-with-a-wider-economic-order) | Stable | direct cooperation; extended order; Method vertical. Which coordination mechanism fits each relation? | The actual cooperation and exchange relations; ECO.7 for a shared constraint. |
+| 2 | [ECO.8 - Join Direct Cooperation with a Wider Economic Order](#eco8---join-direct-cooperation-with-a-wider-economic-order) | Stable | direct cooperation; extended order; contribution to the whole. Which coordination mechanism fits each relation? | The actual cooperation and exchange relations; ECO.7 for a shared constraint. |
 | 3 | [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](#eco9---decide-whether-and-how-to-change-economic-rules-through-their-working-practices) | Stable | institutional change; cultural evolution; capability. Should this rule be retained or changed, and what working contribution is needed? | Current practice and a question about retaining or changing it; C.36 cultural continuation; HCD/MDPE capability. |
 
 ## Part IV - Efficiency and demand
@@ -168,9 +168,11 @@ Begin with the choice that someone will make. Follow each alternative to the hol
 
 Hayek explains why a participant can adjust to a price change while the cause of the price change is still open. Use ECO.2 to examine the local response. Use ECO.3 to develop a new exchange if the available alternatives do not meet the parties’ plans.
 
-### ECO.Reference:3.2 - Methods are enacted within a vertical
+### ECO.Reference:3.2 - What does each action contribute to the work as a whole?
 
-A service developer checking a supplier’s delivery condition can be comparing supply routes and constructing a feasible service arrangement through the same action. The larger service requirement determines which delivery condition matters. The ability to establish that condition limits what the larger development effort can conclude.
+When choosing how to coordinate work, ask which actions make up the work, which use a result supplied by others and which depend on an agreement. The same action can contribute to several decisions. Identify what each decision depends on before assigning the work.
+
+For example, a service developer checking a supplier’s delivery condition can be comparing supply routes and constructing a feasible service arrangement through the same action. The larger service requirement determines which delivery condition matters. The ability to establish that condition limits what the larger development effort can conclude.
 
 Suppose a manager can compute a financial total but cannot establish whether a number is an internal allocation credit or an obtainable price. The arithmetic is usable under the stated inputs. Before relying on the total for a supply choice, establish what the number means, obtain a qualified interpretation or change that part of the comparison. If its meaning remains open, report the limit. Learning to make the distinction is a further option if the manager needs it.
 

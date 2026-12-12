@@ -56,7 +56,7 @@ Use this Suite when a worthwhile direction, an accepted promise, available means
 
 Management's engineering contribution can concern an organization or another established system directly: practitioners arrange and change the Work, authority, resources and commitments through which it can function. In a product undertaking, the created system and its receiving use remain grounds for choosing and providing that work. The manager's immediate subject and the project's system-of-interest have different roles in this reasoning; section 3.5 develops their connection.
 
-A changed allocation that establishes effective access or a new work commitment changes the system's state even if its organization chart remains the same. A voluntary community or temporary collaboration requires its own account of the system and whole, if any, that is being changed. System-level design, realization and qualification therefore remain relevant to ongoing management as well as to reorganization.
+A changed allocation that establishes effective access or a new work commitment changes the system's state even if its organization chart remains the same. A voluntary community or temporary collaboration requires its own account of the system and whole, if any, that is being changed. Managers therefore design, realize and assess changes to the system as a whole both during routine operations and when reorganizing.
 
 OCE develops the deliberate construction of organizational relations and capability. Other management fields have their own work, and a management task can use an existing organization. The Management Suite describes this organizational specialization. The Engineering edition refers readers to it here.
 

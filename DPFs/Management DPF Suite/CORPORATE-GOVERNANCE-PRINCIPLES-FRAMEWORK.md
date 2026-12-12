@@ -25,7 +25,7 @@ The framework belongs to the [Management DPF Suite](https://github.com/ailev/FPF
 | CGOV.Reference:1 | [Problem frame - Governing a corporation through particular acts](#cgovreference1---problem-frame---governing-a-corporation-through-particular-acts) |  |
 | CGOV.Reference:2 | [Problem and forces - Joining competent contributions into an effective act](#cgovreference2---problem-and-forces---joining-competent-contributions-into-an-effective-act) |  |
 | CGOV.Reference:3 | [Solution - Choose the receiving result and connect the necessary methods](#cgovreference3---solution---choose-the-receiving-result-and-connect-the-necessary-methods) |  |
-| CGOV.Reference:3.1 | [A vertical of work being performed](#cgovreference31---a-vertical-of-work-being-performed) |  |
+| CGOV.Reference:3.1 | [How actions combine in a corporate decision](#cgovreference31---how-actions-combine-in-a-corporate-decision) |  |
 | CGOV.Reference:4 | [Archetypal grounding - A bounded pilot commitment](#cgovreference4---archetypal-grounding---a-bounded-pilot-commitment) |  |
 | CGOV.Reference:5 | [Bias, limitations and consequences](#cgovreference5---bias-limitations-and-consequences) |  |
 | CGOV.Reference:6 | [Questions for use and recurrent failures](#cgovreference6---questions-for-use-and-recurrent-failures) |  |
@@ -67,7 +67,7 @@ The framework belongs to the [Management DPF Suite](https://github.com/ailev/FPF
 | 2 | [CGOV.13 - Monitor Corporate Performance and Require an Account](#cgov13---monitor-corporate-performance-and-require-an-account) | Stable | performance; undertaking; accountability; denominator; response. What happened, who must account, and what response is permitted? | CGOV.3 and CGOV.11 for powers and undertakings; OCE.13 when organization-change comparison is needed. |
 | 3 | [CGOV.14 - Decide Whether and How to Change Corporate Governing Instruments and Arrangements](#cgov14---decide-whether-and-how-to-change-corporate-governing-instruments-and-arrangements) | Stable | constitution; amendment; adoption; registration; effectivity. Which acts make the proposed arrangement effective and usable? | CGOV.3 and CGOV.11 for powers and corporate acts; OCE.14 for a substantive arrangement revision. |
 | 4 | [CGOV.15 - Decide Whether and How to Change Corporate-Governance Methods](#cgov15---decide-whether-and-how-to-change-corporate-governance-methods) | Stable | method change; preparation; alternatives; variant; reuse. Which way of governing can meet the conditions of this class of matters, and what should be retained or changed? | C.32.MWA.PP when architectural alternatives need comparison; A.3.1.MV for variants; FPF C.11.DUA for optional inquiry. |
-| 5 | [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) | Stable | constituent work; encompassing work; vertical; capability; simultaneous enactment. Why can a competent local action fail its contribution to the whole? | FPF B.1.5.EW for constituent/encompassing enactment; relevant corporate decision or operating method. |
+| 5 | [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) | Stable | constituent work; encompassing work; capability; simultaneous enactment. Why can a competent local action fail its contribution to the whole? | FPF B.1.5.EW for constituent/encompassing enactment; relevant corporate decision or operating method. |
 | 6 | [CGOV.17 - Deliberately Continue and Change Corporate-Governance Culture](#cgov17---deliberately-continue-and-change-corporate-governance-culture) | Stable | culture; succession; transmission; access; assistance; receiving work; retention. How can participants obtain and use the governing method? | FPF C.36 and C.36.RP for cultural relations and continuation; CGOV.16 for a missing constituent contribution. |
 
 # Corporate Governance Principles Framework Readme
@@ -114,7 +114,7 @@ A new director can interpret a forecast when given the papers, but a portal chan
 
 Change the case: the papers now arrive on time, but the director treats income conditional on an unconfirmed customer renewal as secured. An explanation can be repeated, yet the relevant assumption is missed in a different proposal. The next move changes to targeted explanation and practice with varied proposals, using permitted specialist help. The receiving test is whether the director can use that dependency in the board's deliberation. Repeating the example establishes a narrower result.
 
-This use has a vertical as well as a sequence. Identifying an assumption can be part of explaining a forecast while that explanation is part of deliberation on a corporate decision. The board's question determines which assumption matters; the director's ability to interpret it limits the contribution to the whole. Specialist analysis can help, while the director retains the participation and judgement required by the governing rules. [CGOV.16](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) explains how to recover this connection.
+Ask which actions contribute to the decision while it is being made and which supply results from earlier work. For example, identifying an assumption can be part of explaining a forecast while that explanation is part of deliberation on a corporate decision. The board's question determines which assumption matters; the director's ability to interpret it limits the contribution to the whole. Specialist analysis can help, while the director retains the participation and judgement required by the governing rules. [CGOV.16](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) explains how to recover this connection.
 
 If the existing preparation method repeatedly hides assumptions until commitment, [CGOV.15](#cgov15---decide-whether-and-how-to-change-corporate-governance-methods) helps change the operations within the available powers. [CGOV.14](#cgov14---decide-whether-and-how-to-change-corporate-governing-instruments-and-arrangements) enters only when the change also requires an instrument or arrangement to be made effective. Use [CGOV.17](#cgov17---deliberately-continue-and-change-corporate-governance-culture) to follow how participants obtain, use and retain the method across succession. A better description, a training event, performed participation and long-term retention are different possible results.
 
@@ -157,9 +157,11 @@ Keep the result's kind visible through the connection. An account of authority i
 
 Results also have different recipients. Shareholders may have information and contest rights while a board retains a decision power. An executive may provide analysis and carry out an authorized undertaking. Professional conclusions retain their scope when supplied to the board. [CGOV.4](#cgov4---design-board-and-executive-contributions), [CGOV.8](#cgov8---provide-corporate-information-under-applicable-rights-and-duties), [CGOV.11](#cgov11---make-and-record-a-corporate-decision) and [CGOV.12](#cgov12---protect-corporate-minority-holders-rights-and-enable-contest-or-exit) explain the corresponding work.
 
-### CGOV.Reference:3.1 - A vertical of work being performed
+### CGOV.Reference:3.1 - How actions combine in a corporate decision
 
-Consider voting arithmetic, determination of a resolution's outcome and the corporate decision. In a counted-vote procedure, the arithmetic contributes to applying the governing decision rule while that procedure is part of making the corporate decision. The encompassing rule determines who counts and which denominator applies.
+To determine how a corporate body made a decision, identify the procedure it used and the actions by which its members carried it out. Check how the rule for the whole decision governs those actions.
+
+For example, consider how counting votes contributes to deciding a resolution. In a counted-vote procedure, the arithmetic contributes to applying the governing decision rule while that procedure is part of making the corporate decision. The encompassing rule determines who counts and which denominator applies.
 
 In a constructed case, four eligible directors participate: two vote in favour, one against and one abstains. The first rule excludes abstentions from votes cast and requires more than half of those votes; two of three is sufficient. Under a rule requiring more than half of all four eligible participants, two is insufficient. Correct arithmetic using the first rule would answer the second question incorrectly. The condition of the encompassing work changes the constituent operation.
 
@@ -2287,7 +2289,7 @@ If the director hears the amendment but cannot interpret a material assumption, 
 
 ### CGOV.16:6 - Bias-Annotation
 
-An organizational hierarchy can suggest that a reporting line establishes which Method includes another. They are different relations. This pattern follows performed actions and their organizing conditions; it does not infer a Method vertical from seniority.
+An organizational hierarchy can suggest that a reporting line establishes which Method includes another. They are different relations. This pattern follows actions and the circumstances in which they were performed. To establish that one method is part of another, identify the operation it contributes (B.1.5).
 
 The worked examples emphasize decisions because their participation and counting conditions reveal the connection clearly. Disclosure, control and the exercise of shareholder rights can raise the same kind of question, but identify which operations perform parts of the disclosure, control or exercise of the right in question.
 
@@ -2305,7 +2307,7 @@ The worked examples emphasize decisions because their participation and counting
 
 | Anti-pattern | What fails | Useful correction |
 | --- | --- | --- |
-| The vertical is a list of departments. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
+| Treating the reporting structure as the composition of the work. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
 | A correct constituent is assumed to establish the whole. | Eligibility, interpretation or coordination conditions can still fail. | Carry the whole's conditions into the constituent operation. |
 | Training covers each operation only in isolation. | The performer cannot coordinate them under the real governing conditions. | Practise or obtain the contribution within the needed combination. |
 | Every diagnosed failure triggers governance redesign. | A local execution or capability repair is displaced by a larger project. | Select the smallest supported correction that restores the required performance. |
@@ -2326,7 +2328,7 @@ Corporate rights, participation rules and conditions for an institutional act to
 
 The [UK private-company model articles](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares) make participation, quorum and conflict conditions distinguishable from counting. They provide a concrete institutional anchor; the examples use their own supplied rules.
 
-The [IIA Three Lines statement](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) distinguishes interacting governance, management and assurance contributions. This helps avoid treating their organizational arrangement as one Method vertical. The analysis of constituent and encompassing work draws on B.1.5.EW.
+The [IIA Three Lines statement](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) distinguishes interacting governance, management and assurance contributions. Use that account to locate responsibility. Establish separately how the methods fit together. The analysis of constituent and encompassing work draws on B.1.5.EW.
 
 ### CGOV.16:12 - Relations
 

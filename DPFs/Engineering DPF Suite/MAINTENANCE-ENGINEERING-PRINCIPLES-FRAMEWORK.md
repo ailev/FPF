@@ -318,7 +318,7 @@ An adequate existing answer closes this identification task. These questions do 
 
 ### MNT.1:8 - Common Anti-Patterns and How to Avoid Them
 
-“Fix asset 204” leaves the required service unstated. Recover what the unit must contribute before treating a component-level success as the answer. Conversely, expanding a bearing question into an enterprise-wide asset study postpones the useful result; include only answer-changing dependencies.
+For example, “Fix asset 204” leaves the service unstated. Ask what the unit contributes to that service and how to check the contribution after repairing a component. Conversely, expanding a bearing question into an enterprise-wide asset study postpones the useful result; include only answer-changing dependencies.
 
 A requester's urgency can also be mistaken for operating authority. Return the recommendation to that requester while obtaining any required intervention decision from the party authorized to make it.
 
@@ -522,7 +522,7 @@ Establish a qualified failure account for the receiving question. The result con
 
 ### MNT.3:2 - Problem
 
-Observation, diagnosis and consequence are easily collapsed. A high vibration value is an observation under particular measurement conditions. A damaged bearing is a condition claim. A lubrication mechanism is a causal explanation. Loss of district-heating service is a possible System-level consequence. Each claim needs evidence for the inference it makes.
+Observation, diagnosis and consequence are easily collapsed. A high vibration value is an observation under particular measurement conditions. A damaged bearing is a condition claim. A lubrication mechanism is a causal explanation. If the heating network depends on that unit and has no substitute, loss of service is a possible consequence for the system as a whole. Each claim needs evidence for the inference it makes.
 
 Maintenance history adds another ambiguity: a removed component may have failed, been replaced preventively or been removed because another fault was suspected. Counting all removals as failures can change a policy for the wrong reason.
 

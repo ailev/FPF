@@ -524,7 +524,7 @@ The comparison can favor visible billable work over maintenance, care, recovery 
 
 **Focus by hiding BAU:** keep a short change agenda while preserving the full decision-changing workload and service conditions.
 
-**Alignment by cascading numbers:** translate direction through the receiving contribution and verify the horizontal dependencies.
+**Alignment by cascading numbers:** identify what each team contributes and check which results the other teams need from it.
 
 **Borrowed capacity counted repeatedly:** compare simultaneous demands and the dates at which each result is needed. Re-sequence only when those dates permit it.
 
@@ -538,7 +538,7 @@ The set, rather than the individual target, is the right comparison object when 
 
 ### GOALS.3:11 - SoTA-Echoing
 
-Doerr's alignment cases, cross-functional resource guide and accounts of late dependencies motivate concrete horizontal agreement. The alternative of purely top-down numerical cascading is retained only where it accurately represents contributions. OPS.19 and LDR.2 supply stronger present methods for shared work and complete proposals. New evidence about the actual dependency or capacity reopens the arrangement without requiring another organization-wide goal-setting exercise.
+Doerr's alignment cases, cross-functional resource guide and accounts of late dependencies motivate agreements between the teams that supply and use each result. The alternative of purely top-down numerical cascading is retained only where it accurately represents contributions. OPS.19 and LDR.2 supply stronger present methods for shared work and complete proposals. New evidence about the actual dependency or capacity reopens the arrangement without requiring another organization-wide goal-setting exercise.
 
 ### GOALS.3:12 - Relations
 
@@ -752,7 +752,7 @@ The practice can overrepresent participants who write persuasive objectives or c
 
 **No failures because targets keep moving:** allow justified revisions while preserving the earlier basis and affected commitments.
 
-**Individual-only alignment:** retain horizontal contribution agreements and joint capacity even where individual goals are useful.
+**Individual-only alignment:** agree what teams supply to one another and check their combined capacity even where individual goals are useful.
 
 ### GOALS.5:9 - Consequences
 
@@ -1185,7 +1185,7 @@ The practitioner synthesis is John Doerr, *Measure What Matters* (Portfolio/Peng
 | Focus and limited priorities; chapters 4–6 and Resource 1 | GOALS.3 and GOALS.5 retain a focused change agenda while accounting for current service and full demand. | Deciding how a different organization joins strategic direction and local initiative. |
 | Objectives and collectively adequate KRs; Resource 1, tracking and stretch cases | GOALS.2 tests both useful purpose and evidence of achievement; outputs retain their actual role. | A KR proposal appears successful while the recipient result can remain absent. |
 | Committed and aspirational work; chapters 12–14 and Resource 1 | GOALS.1 and GOALS.5 separate modes, forecasts and downstream reliance. | Adapting stretch where some contributions must be dependable. |
-| Cross-team alignment; chapters 7–9, 17 and Resource 1 | GOALS.3 and GOALS.5 obtain horizontal contributions and reconcile shared capacity. | Numerical cascading hides how one team uses another's result. |
+| Cross-team alignment; chapters 7–9, 17 and Resource 1 | GOALS.3 and GOALS.5 identify what teams contribute to one another and reconcile their use of shared capacity. | Numerical cascading hides how one team uses another's result. |
 | Tracking, adaptation, scoring and reflection; chapter 10 and Resource 1 | GOALS.4 interprets evidence and distinguishes completion, changed means, revision and retirement. | A local scoring or carryover convention changes what is claimed. |
 | CFR and personnel separation; chapter 15 and Resource 3 | GOALS.8 connects help, recognition and qualified personnel uses. | A conversation, score or learning observation is given a new consequence. |
 | Acquisition, participation and continuing use; chapters 16–21 and Resources 2, 4 and 5 | GOALS.9 develops the capability and support needed for actual use. | A rollout or first facilitated result is being generalized to sustained practice. |

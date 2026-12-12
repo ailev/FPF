@@ -1925,7 +1925,7 @@ claim—for example, an interaction, control relation, affected System, or sourc
 
 Authority constrains who may change a System; it does not draw the System boundary. Ownership can matter to a
 decision without establishing containment. A containing whole matters when its actual or proposed proper-part
-relations and whole-level consequences change the use or concept. Distinguish supported actual relations from
+relations and their consequences for the whole change the use or concept. Distinguish supported actual relations from
 proposed relations and qualified predictions; a future whole need not already exist for its proposed
 arrangement to affect the concept.
 
@@ -17049,8 +17049,8 @@ When applying a case to your own commission, start with the result your recipien
 
 `DistrictHeating-PumpStation-17` must receive changed vibration-control configuration `PS17-C42`. The change
 combines a physical pump-train modification, control-software changes, updated operating limits, and a trialled
-AI-assisted analysis Method. District heating must continue. A component test can pass while station-level
-functioning or a downstream condition still fails, and an earlier source can change during release preparation.
+AI-assisted analysis Method. District heating must continue. A component can pass its test while the station as a whole
+fails to deliver the service or a user receives too little heat, and an earlier source can change during release preparation.
 
 
 ### SYSE.Application:1.1 - 1. Recover the subject, use, and consequences

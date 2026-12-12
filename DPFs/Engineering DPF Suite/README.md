@@ -33,7 +33,7 @@ A faster operation can still produce an unneeded result, repeat an error or leav
 | How do we keep a system fit for use or restore it after a failure? | [Maintenance Engineering and Management](https://fpf.tools/MNT). |
 | How do we make a changing body of knowledge usable in work? | [Knowledge-Corpus Access Engineering](https://fpf.tools/KCAE). |
 | How can systems exchange usable meaning when their sources disagree or change? | [Semantic Integration Engineering](https://fpf.tools/SIE). |
-| Which methods does a service require, and which actions constituted a particular performance? | [Method composition and the work performed (Engineering.Reference:25.1)](ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference251---what-must-be-available-through-the-method-vertical): a worked explanation with links to the full methods. |
+| Which methods does a service require, and which actions constituted a particular performance? | [Method composition and the work performed (Engineering.Reference:25.1)](ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference251---which-parts-of-a-method-must-work-together): a worked explanation with links to the full methods. |
 | How do we change an AI agent's execution procedure and test it in work? | [Construct and revise the procedure (SYSE.47)](https://fpf.tools/SYSE.47), then use [representative work to test the agent and its support (SYSE.46)](https://fpf.tools/SYSE.46) when that evidence is needed. |
 
 The [Engineering Architectural Reference](ENGINEERING-DPF-SUITE-REFERENCE.md) helps when the question spans several contributions. It explains their connections and leads to full methods; a known sufficient pattern can be used directly.

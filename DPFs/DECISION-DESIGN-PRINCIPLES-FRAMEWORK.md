@@ -146,7 +146,7 @@ Now suppose qualified arrangement and security results cover all three direction
 
 For later use of advice about probing AI configuration A, a viable `PSDA.15` arrangement identifies who can report a material change, who can interpret it and how the committee can receive its consequence in time. If observations concern configuration B while the evaluation still covers only A, withhold advice to extend or deploy B until the necessary premises are available. Keep the earlier advice about A and the independent internal-development claim. The notice does not decide the operating fallback or revoke a permission.
 
-A human development case needs different evidence. An engineer considering evidence review or interface coordination may have lawful access to review material while evidence of independent capability and transfer remains missing. Coordination practice and feedback may also be unavailable. Keep the opportunities conditional. Course attendance can establish participation, and an organization-level comparison may describe an arrangement. Neither establishes those individual capabilities.
+A human development case needs different evidence. An engineer considering evidence review or interface coordination may have lawful access to review material while evidence of independent capability and transfer remains missing. Coordination practice and feedback may also be unavailable. Keep the opportunities conditional. Course attendance can establish participation, and a comparison of organizations may describe how each is arranged. Neither establishes those individual capabilities.
 
 ### PSDA-ENTRY-03 — Find what is wrong when the report is on time
 
@@ -1163,7 +1163,7 @@ Use a Method within the scope its supported premises permit. If a deadline arriv
 | Required use | The subject, receiving question, needed result, and current selection conditions. |
 | Method under consideration | The reusable action, participants, preconditions, intended result and bounds. Identify the selected Method if the task included a choice and one was made. |
 | Fit and comparative grounds | What the candidate can supply, what remains open and, where alternatives were compared, the difference in result or cost that matters. |
-| Combination, if needed | Identified part Methods, real dependence or overlap, joins and adapters, whole-level conditions, permitted variation, and failure routes. |
+| Combination, if needed | Identified part Methods, real dependence or overlap, joins and adapters, conditions for the combined method, permitted variation, and failure routes. |
 | Reliance limits | What the available sources or trials establish and any further premises the intended use requires. |
 | Reopen basis | A changed result need, participant access, evidence, scope, resource, or failed join that would alter the selection. |
 
@@ -3895,7 +3895,7 @@ State the correspondence the conclusion relies on. For example, establish which 
 
 Where the interaction is unclear, examine how the conditions of the whole affect the selected action and how the action contributes to the inquiry. Use available evidence of the operation. If a contribution is missing, consider obtaining it or rehearsing the combination under the time, access and cost conditions in §4.3. Stop when the supported finding and its limits answer the question.
 
-Use the direct FPF pattern when a stronger relation claim matters: `A.3.1` for Method identity, `B.1.5` for Method composition, and the applicable Work or authority pattern for those distinct claims. A Method stack requires explained constituent connections, not a count of activities. If a changed whole no longer supports its old identity, reidentify it rather than preserving a convenient label.
+Use the direct FPF pattern when a stronger relation claim matters: `A.3.1` for Method identity, `B.1.5` for Method composition, and the applicable Work or authority pattern for those distinct claims. To describe a method at several scales, show what each submethod contributes and how the method combines those contributions. If a changed whole no longer supports its old identity, reidentify it rather than preserving a convenient label.
 
 #### PSDA.17:4.3 - Locate an interaction and its consequences
 
@@ -4035,7 +4035,7 @@ Coordination can cost time and can delay or narrow the result. Separate roles ne
 
 Method choice and faithful facilitation do not by themselves settle whether their enactment can satisfy several conditions at once. The same adequate inquiry Method may fail under one allocation of attention or one result-closing rule and remain usable under another. Conversely, an apparent scheduling change can replace a Method's essential confirmation or evidence condition.
 
-The pattern therefore starts at one threatened result, recovers selected relationships, and compares arrangements through their consequences. A constituent can perform part of ongoing inquiry while other work overlaps it or supplies a later result. Recovering that vertical connection can locate a missing ability or semantic join that a different timetable would leave unresolved. This distinguishes structural interference from an ordinary claim disagreement and avoids reopening the entire engagement after each correction.
+The pattern therefore starts at one threatened result, recovers selected relationships, and compares arrangements through their consequences. A constituent can perform part of ongoing inquiry while other work overlaps it or supplies a later result. Identifying which action does which part of the inquiry can reveal a missing skill or a difference in what the participants mean. A new timetable alone would leave either difficulty in place. This distinguishes structural interference from an ordinary claim disagreement and avoids reopening the entire engagement after each correction.
 
 Retain a simple sequence when it preserves the required work. Report a material interaction when it changes the conclusion or the grounds for it. A proposed arrangement can identify how to handle that interaction. To claim it worked, use evidence from the stated operating conditions.
 
