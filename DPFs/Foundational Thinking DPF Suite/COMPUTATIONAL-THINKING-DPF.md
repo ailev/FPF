@@ -2216,6 +2216,10 @@ When summaries are combined, state the algebra the procedure needs. An associati
 
 For dynamic storage, include growth and rebuilding. Doubling an array's capacity gives occasional linear copying and bounded total copying over a sequence of appends. The resulting amortized append cost does not claim constant worst-case latency for every individual append. A latency requirement can select incremental rebuilding or another representation.
 
+**What comes with the change?** Look for the first update that might undo a conclusion you have stored. What fact would tell you whether to reverse it? If the update supplies that fact, derive the new answer from it and what you keep. If it only names the item that changed, ask where the old contribution will come from. Try keeping just enough to retrieve or reconstruct it. If you can also change the update operation, design both sides together. Compare the cost of obtaining and sending that information with the cost of keeping it or reading the source again.
+
+To test a proposed saving, take two possible inputs that you plan to store alike. Can a sequence of identical update messages, valid for both, force different answers? If so, distinguish them in storage or obtain further information. CMP.11:4.2–4.3 turns such a conflict into a bound. For a finite deterministic model with exact answers and operation availability to preserve, MATH.2:4.3.1 constructs the coarsest sufficient partition.
+
 #### CMP.10:4.4 - Count the complete computation under an explicit cost model
 
 Compare construction and conversion, the intended reads and updates, reconstruction or output, and peak storage. A useful first comparison is `construction cost + sum of operation costs` for the workload. Keep several resource dimensions separate when no accepted trade-off combines them.
@@ -2262,6 +2266,19 @@ A traversal that marks each vertex once scans its outgoing edges in `O(n+m)` acc
 
 Now attach numeric weights. If zero is used both for an absent edge and for an existing zero-weight edge, those two states become indistinguishable. For edges `0→1` with weight 0, `1→2` with weight 2 and `0→2` with weight 5, treating zero as absence deletes a path of cost 2 and leaves the apparent direct cost 5. Repair the representation with a separate presence indication or an absent value outside the admitted weights. Changing the shortest-path algorithm cannot recover an edge already discarded by its input representation.
 
+#### CMP.10:5.3 - What a deletion has to tell you
+
+**Example of deriving storage from a possible reversal.** We want the list of all methods that work on every task currently in a collection. A row records which methods work on one task. Rows can be added or removed without changing any other row. Updates are valid and we cannot reread the source.
+
+With additions alone, start with every method and cross out those that fail each new task. Adding a row cannot bring a method back. With deletions, ask what would put a method back on the list. Removing its **last** failing task would. This gives two different designs.
+
+* When deletion supplies the old row, keep a count for each method of the active tasks it fails. Increment on adding a failing row, decrement on removing one. A zero count means the method qualifies. With at most `n` active tasks and `m` methods, the counters take `m · ceil(log₂(n+1))` bits. Someone must be able to supply that old row. Count that work and the transfer as well as our storage.
+* When deletion supplies only the task ID, a count of one fails to tell us which deletion will bring the method back. In fact, let the initial `n` tasks and `m` methods have known names, and let any yes/no table be possible. Take two different tables. Keep one row on which they differ and delete all other tasks by ID in the same order. The remaining list reveals that row, so it must differ between the two tables. This works for any pair of different tables. Even before the first deletion a fixed-length store needs at least `n · m` bits to distinguish the `2^(n·m)` tables.
+
+The bound concerns the initial table. Keeping track of which tasks are still present or checking updates can take further work. Asking for only one usable method, restricting the possible tables or allowing another source lookup changes the argument.
+
+**Return to the design choice.** Identify the update that can reverse the answer, derive the information it needs, then decide where that information will still be available. Charging both ends of the update can reverse a preference suggested by local storage alone.
+
 ### CMP.10:6 - Bias-Annotation
 
 The examples derive the structure from mixed prefix operations or graph access. They assume a sequential computation and state their elementary costs; shared or unusual physical realizations require their corresponding conditions.
@@ -2302,6 +2319,8 @@ The method therefore places operation design and resource comparison together. I
 Which representation serves a required mix of operations? **Adopt** the interface-to-implementation comparison in Morin's [*Open Data Structures*, chapters 2](https://opendatastructures.org/newhtml/ods/latex/arrays.html) and [12](https://opendatastructures.org/newhtml/ods/latex/graphs.html), for :4.1–4.5 and :5.2. It compares concrete operations rather than ranking structures by familiarity or compactness. Direct arrays or matrices remain serious alternatives to more elaborate indexing when their workload is favorable. Additional summaries deliberately trade maintenance and storage for cheaper queries; :5.1 derives a balanced aggregate construction with those obligations. A changed query/update mix or required identity reopens the comparison.
 
 When memory transfers dominate, **adapt** the external-memory and cache-oblivious analysis developed in [Demaine's survey](https://people.csail.mit.edu/edemaine/papers/BRICS2002/paper.pdf), in :4.4. Its competing cost model exposes a limit of equal-cost memory accesses. A blocked or recursive layout can reduce transfers while adding construction complexity; choose it only when that saving matters for the receiving work. The historical survey supplies the analysis distinction, not a current hardware performance ranking. A changed memory hierarchy, data layout or measured bottleneck can reverse the practical selection without invalidating the abstract operation argument.
+
+For §4.3 **adapt** [Liu, *Efficiency by Incrementalization*](https://www3.cs.stonybrook.edu/~liu/papers/IncEff-HOSC00.pdf) on deriving a new result from an earlier computation and the change to its input. [*Making aggregate views self-maintainable*](https://www.sciencedirect.com/science/article/abs/pii/S0169023X99000166) asks what auxiliary information lets an update proceed without consulting the source. Section 5.3 works out what changes when a deletion carries different information. The memory bound follows from the stated input family and allowed deletions.
 
 ### CMP.10:12 - Relations
 

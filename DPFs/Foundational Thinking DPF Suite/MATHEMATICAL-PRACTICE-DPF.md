@@ -1053,6 +1053,20 @@ Use an algebraic argument for a general claim, or exhaustive checking when the s
 
 If the test fails, keep the distinguishing information in the objects or narrow the operation/question being claimed. For a finite partition, split the failing class using the exposed distinction and retest the affected operations. This is a local repair.
 
+##### MATH.2:4.3.1 - Find the coarsest classes that preserve answers after every change
+
+Use this when you want to know **what you have to remember now to keep answering correctly later**. Take a finite set of states and a finite list of named operations. Each operation is either unavailable at a state or has a unique successor there. You know the starting state, which can be any of these states. After that you learn only the names of the operations performed. At every point you need the exact answers to the questions you specified and the set of operations available next.
+
+1. Group states together exactly when they give the same answers and allow the same operations.
+2. For each available operation in each group, find which groups its successors belong to. If they fall in several groups, split the original group by the destination of that operation. States with the same destination group stay together in this split.
+3. Recheck operations leading into a group you split, including operations from the group itself. Repeat until each operation available to a group leads to just one group. Each split increases the number of groups and there are only finitely many states.
+
+**Why a group now suffices.** Its members have the same answers and available operations. Given the name of the next operation, you know the next group. Repeating this argument covers every finite continuation.
+
+**Why every split was necessary.** For states separated at the start, an answer or availability already differs. For states separated later, take the operation that sent them to different groups. Follow it by the sequence that distinguishes those successors, which an earlier split supplied. Keeping the reason for each split therefore lets you produce a sequence that exposes the loss if you merge any two distinct final groups. A procedure that remembered the same thing in both starting states would receive exactly the same operation names up to that point and have to give different answers or report different availability.
+
+Thus the number of groups is the least number of distinct memory states for this task. Preparing the groups can cost more than keeping the original states. If observations arrive with the changes, use whatever they tell you in the comparison. If the task is to select any one satisfactory action, several different answers may all work. In that case ask whether a common action works throughout a group (MMP.8:4.4). The minimality argument above relies on preserving all specified answers and availability.
+
 #### MATH.2:4.4 - Define the quotient operation and show that it is well defined
 
 When the conditions hold, form `A/~`, the set of classes, and define the inherited operation by:
@@ -1107,6 +1121,10 @@ The proposed location-only relation identifies `V0~V1`. Output comparison alone 
 Refine the relation to retain permission. The two states are now in different classes, and the inherited transition is available only on the class containing `V1`. In MATH.1's route case, this retains the permitted `q;r` of cost 6 and excludes the apparent `p;r` of cost 3.
 
 A convention that declares a class enabled whenever any representative is enabled would answer a different question: a transition is possible from some member. To execute it from the actual state, that convention still needs a suitable member or an enabling step. The present construction preserves the availability of the given operation at the represented state.
+
+**Example of a split that reaches an earlier decision.** Extend this location example with two states at the same earlier location, `U0` and `U1`. From them the only operation is `enter`, taking `U0` to `V0` and `U1` to `V1`. At V the only possible operation is `r` from `V1` to T. No operation is available at T. We want the location and the operations available now and after each move.
+
+At U both answers agree. At V availability separates the states immediately. Working back through `enter` splits U as well. Forgetting which U state we started in would lose the answer to “Can I use `r`?” just one move later. In general the operation that exposes a loss may be several moves away. Each split tells you how to carry that reason back one move.
 
 #### MATH.2:5.3 - Identifying words changes the question they answer
 
@@ -1179,6 +1197,8 @@ Test the proposed identification. Broader search for an optimal quotient, automa
 The serious alternative is an equivalence relation chosen only by a shared property. It costs less to state, but the absolute-value example cannot support the required addition. The compatibility argument adds work where the quotient operation is claimed and resolves that ambiguity.
 
 **Adapt** the construction to the partial-operation use by preserving domain membership as well as output classes. The alternative existential convention permits an operation when some class member permits it. That is useful for a possible-transition question but loses availability at the represented state. The permission case selects the stronger convention and places its added condition in :4.3. The cited total-algebra passage does not supply this partial-operation convention.
+
+For §4.3.1 **adapt** Moore's partition refinement as presented by [Berstel, Boasson, Carton and Fagnot, §4](https://arxiv.org/pdf/1010.5318#page=6). Start from the required answers and the availability of each partial operation. Carry the reason for each split back to an earlier choice. Compare [Sakcak et al., Definition 5](https://lavalle.pl/papers/SakTimWeiLav23.pdf#page=10) on minimal sufficient refinement for transitions. The exact memory claim here uses deterministic transitions and no further observations beyond the operation names. A different observation or a choice among acceptable actions reopens it.
 
 **Adopt** the composition consequences of imposed path equations from Fong and Spivak's [*Seven Sketches in Compositionality*](https://arxiv.org/pdf/1803.05316), §3.2.2, pp.84-85, in :5.3. Reopen the choice if the receiving question accepts a weaker bound or set of possibilities at lower cost, or a new operation distinguishes members of an existing class.
 

@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 13 December 2026
+
+**How can you devise a method when you have yet to find even its first operation?** The [new passage in C.39](https://fpf.tools/C.39:4.3.4) starts one choice earlier than comparing proposed methods. Use what would justify accepting a result to work out which changes to make together. When several attempts run into the same limit, look for what every operation preserves, then check whether combining the operations can break that limit. This works in thought and in action, with or without a written description.
+
+**Have you changed how you reason?** [C.39](https://fpf.tools/C.39:5.5) contrasts two ways of developing a method for the same question. Try changing how you generate and justify alternatives while keeping the expression fixed, then try the reverse. [A.6.3.RT.OE](https://fpf.tools/A.6.3.RT.OE:4.1) helps you recover which choices an expression leaves open. [A.3.1](https://fpf.tools/A.3.1:4.5) and [C.2.P.DR](https://fpf.tools/C.2.P.DR:4.5) distinguish the method, the meaning of the expression and evidence of how someone came to choose that method.
+
+**How much do you have to remember?** [Library.Reference](https://fpf.tools/Library.Reference:4.3) brings together two different questions. If one satisfactory action will do, look for a choice that works in every situation you will still find indistinguishable. You can also change what you do now to make the next choice possible. If you need exact answers after every change, [MATH.2](https://fpf.tools/MATH.2:4.3.1) extends the check of a single change to a way of finding the fewest memory states for a finite deterministic model. [CMP.10](https://fpf.tools/CMP.10:5.3) shows how changing the information supplied with an update changes what you need to store.
+
+The [catalogue](Readme.md) now counts all 410 Core patterns, including the previously published [C.39.SMS](https://fpf.tools/C.39.SMS).
+
 ## 12 December 2026
 
 **How do actions combine, and where do their results go?** [Identify what belongs to the whole](https://fpf.tools/B.1.2:4.4), then [trace what passes between performers](https://fpf.tools/E.18.NET:4.7). The revised guidance on [engineering](https://fpf.tools/library/DPFs/Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE#Engineering.Reference:25.1), [corporate decisions](https://fpf.tools/CGOV.Reference:3.1) and [strategy](https://fpf.tools/STR.8:4) separates the operations a method includes, the work agents actually did and the results they obtained from others. You can now ask which relation a proposed change would affect without having to infer it from the direction of a diagram.
