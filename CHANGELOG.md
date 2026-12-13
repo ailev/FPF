@@ -4,6 +4,8 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 13 December 2026
 
+**How can I change the way I invent methods?** If you keep repeating the same work with every design change, [C.39](https://fpf.tools/C.39:4.3.4) shows how to choose a different way to reason about the choices you still have. Find out which decisions you can make before committing to any one design.
+
 **Which methods might I overlook?** [C.39](https://fpf.tools/C.39:4.3.4) helps you predict what you might miss when your usual approach is still available and you can no longer count on what made it work. Use the same comparison to decide what to practise, what to show in a description and what you can arrange for the equipment to do.
 
 **How can the question I ask limit the methods I invent?** Which replacements would you accept or dismiss without checking? [B.5.QD](https://fpf.tools/B.5.QD:4.2) shows how to uncover an assumption behind that choice and put it to the test. [C.39](https://fpf.tools/C.39:4.3.4) helps you devise methods you might have overlooked. If you switch methods midway, find out what the first has already contributed.
