@@ -4,6 +4,10 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 13 December 2026
 
+**Which methods might I overlook?** [C.39](https://fpf.tools/C.39:4.3.4) helps you predict what you might miss when your usual approach is still available and you can no longer count on what made it work. Use the same comparison to decide what to practise, what to show in a description and what you can arrange for the equipment to do.
+
+**How can the question I ask limit the methods I invent?** Which replacements would you accept or dismiss without checking? [B.5.QD](https://fpf.tools/B.5.QD:4.2) shows how to uncover an assumption behind that choice and put it to the test. [C.39](https://fpf.tools/C.39:4.3.4) helps you devise methods you might have overlooked. If you switch methods midway, find out what the first has already contributed.
+
 **Which methods of thought and action can you devise, and which can you carry out?** [C.39](https://fpf.tools/C.39:4.3.4) takes a question from algorithm design into work on physical objects. Given the operations you can perform, what family of methods can you build? When the same obstacle defeats them all, use what would justify accepting the result to invent a different operation. Check what the performer can actually change, learn and repeat. You can do this for yourself, before you have a description.
 
 **Why do I keep coming up with the same kinds of methods?** A familiar way to justify a method can limit both what you invent and what you accept. [C.39](https://fpf.tools/C.39:4.3.4) shows how to reconsider both choices before you know of a successful alternative, and how to judge whether a new way to develop methods is worth the effort. [The worked example](https://fpf.tools/C.39:5.5) compares two ways to judge the same proposal.
