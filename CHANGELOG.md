@@ -4,6 +4,8 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 13 December 2026
 
+**Who has to know when to act?** [C.39](https://fpf.tools/C.39:4.3.4) shows how to design an action that can take effect at the right time even when you cannot tell when that is. [A.6.3.RT.OE](https://fpf.tools/A.6.3.RT.OE:4.1) helps you spot a change of method when rewriting an explanation gives the performer an extra decision.
+
 **How can repeated setbacks help me invent a method?** [C.39](https://fpf.tools/C.39:4.3.4) shows how to find out why the difficulty can keep coming back. Use the reason to devise an action that changes what you can do, what you can learn or both. [Library.Reference](https://fpf.tools/Library.Reference:4.3) links this choice to the way you develop methods.
 
 **How can I change the way I invent methods?** If you keep repeating the same work with every design change, [C.39](https://fpf.tools/C.39:4.3.4) shows how to choose a different way to reason about the choices you still have. Find out which decisions you can make before committing to any one design.
