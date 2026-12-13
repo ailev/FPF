@@ -2378,6 +2378,8 @@ Include preprocessing and advice where they depend on the input. If preprocessin
 
 State whether the bound concerns worst-case or expected cost, deterministic or randomized computation, and exact or error-tolerant answers. For randomization, say whether the error guarantee holds on every input and which randomness is available. These quantifiers determine the argument.
 
+Distinguish three promises about the number of observations. Will the new procedure use fewer on average? Will it lower the largest count? Will it save observations on some inputs without using more on **any** input? For the last question, start with what the current procedure uses on each input ([MMP.8:4.3](https://fpf.tools/MMP.8:4.3)).
+
 #### CMP.11:4.2 - Construct alternatives that the available observations have not separated
 
 A transcript is the sequence of replies, messages and observations available to the procedure at its next choice. Consider the admitted inputs consistent with that transcript. For an exact value, two such inputs with different values prevent a deterministic procedure from returning a correct value on both. For a choice among several acceptable outputs, a single output returned at this point must be acceptable on every input still possible.
@@ -2393,12 +2395,28 @@ An unused reply pattern entails no obligation to return an answer for the stated
 Use the form that fits the access:
 
 - **Adversary:** for every allowed deterministic query strategy limited to the proposed budget, exhibit a reachable stopping point, or follow its queries until it uses up the budget, with no common acceptable output for the remaining inputs. Two inputs requiring different exact values are sufficient. Failure of a particular querying strategy establishes a limit for that strategy.
-- **Counting:** if each observation has at most b possible replies, q observations have at most `b^q` transcripts. If N input classes require mutually different outputs, then `b^q≥N`, giving `q≥log_b N` for a worst-case depth bound.
+- **Counting:** for inputs with the same initial information, a deterministic procedure making at most q observations with at most b replies each has at most `b^q` completed transcripts. If N of those inputs need mutually different answers and `b ≥ 2`, then `q ≥ log_b N`.
 - **State or message collision:** with fewer than N distinguishable retained states or messages, two of N necessary input classes collide. A shared continuation then forces an error.
 
 Establish that each constructed transcript is consistent with at least one admitted input. An adversary that combines incompatible answers proves nothing about the admitted inputs. A counting argument needs output-distinct classes, not merely many syntactically different inputs.
 
 When an algorithm already provides an upper bound in the same model, compare the two. Matching orders of growth can establish asymptotic optimality for that model. A gap locates remaining room for a better construction or a stronger argument; it is not itself proof that the current algorithm is improvable.
+
+**Can I save a question on one input without asking more on another?** Suppose you need to identify exactly which of a finite set of inputs you have. The procedure is deterministic. Each test gives a reliable yes or no, determined by the input and the tests performed so far.
+
+First group the inputs by what you already know when you start counting. Work within one group at a time. From then on, the only clues you get are the replies to the tests you count. Count each test once.
+
+Give each input a limit on the number of questions. To try to improve on a procedure, start with its actual counts. Lower one positive count by one and leave the others unchanged. Can any procedure meet all these limits? If this fails, restore the old counts and try lowering another. Any improvement that saves questions somewhere without costing more elsewhere will meet at least one of these sets of limits.
+
+**Why does stopping early matter?** Imagine all strings of yes/no replies as long as the largest limit. If a procedure that meets the limits stops after d replies, every string with that beginning leads to the same answer. No other input in the group can use any of those strings. Stopping there takes up a fraction `1/2^d` of all the strings. To finish within k questions on a given input, allow at least `1/2^k` for it. If these fractions add up to more than one, no choice of yes/no questions can meet the limits. This is the binary Kraft inequality applied to the limits.
+
+When the fractions for the old counts already sum to one, **saving a question on any one input means asking at least one more on another**. You can see this directly when, at every question the old procedure asks, both replies are still possible among the inputs that fit all earlier replies. Follow any string until the procedure stops. Each successive reply still fits some input, so the completed sequences account for every string. If instead a reply was predictable, check whether you can omit that test. Performing it might still make a later observation possible.
+
+**Derive questions from the limits.** If you can test membership in any subset in one question and the fractions sum to at most one, you can construct a procedure. Take the inputs in order of increasing limit. For each input, assign a string of k bits, where k is its limit. Choose one that starts with none of the strings already assigned. Each earlier assignment excludes a whole number of k-bit strings, and the remaining fraction is at least `1/2^k`, so at least one string is still free. For each bit position in turn, ask whether the unknown input belongs to the group with a 1 in that position. Keep the matching group and repeat until only one input remains.
+
+**Can the performer make those observations?** With a restricted choice of tests, work out what each test would leave to do. Each reply has half the strings available when you ask a question. Add the fractions for the inputs giving that reply. If either sum exceeds one half, try a different test.
+
+For a test that fits, reduce each remaining limit by one. Repeat the check separately for each possible reply, using the tests available after that reply. Stop when only one input remains. If a limit reaches zero with two or more inputs still possible, or no test works, go back and try another choice. To rule out all procedures, account for every allowed choice. To devise a new test, find where the available choices fail. Which groups would fit on each side there? Check how you could finish in each group (§5.4).
 
 #### CMP.11:4.4 - Handle randomization and average cost with their own argument
 
@@ -2450,6 +2468,16 @@ One agent has an n-bit string x and sends one fixed-length binary message to ano
 
 If a one-sided error is allowed, fix the two inputs independently of the public random choices. In each of k rounds the agents share a fresh uniform n-bit mask with independent fair bits. The sender transmits the parity of x on the selected positions. The receiver compares it with the parity of y on those positions. A mismatch certifies inequality. For a fixed unequal pair, condition on all mask bits except one where the strings differ. The remaining fair bit makes the parities agree with probability 1/2. Equal strings always pass. An unequal pair passes all k independent rounds with probability `2^-k`. This protocol uses k message bits, kn shared random bits and local parity computations. If inputs may be chosen after seeing the masks, the per-pair bound no longer follows. If sending x itself fits the budget, the agents can obtain an exact answer without random choices.
 
+#### CMP.11:5.4 - Improve the worst case or protect each case?
+
+For example, exactly one of four records A, B, C and D has changed. The task is to identify it. The initial report leaves all four possible. A query checks one record for change. Check A, then B, then C, stopping at the first yes. Three negative replies identify D. The counts by changed record are `1, 2, 3, 3`.
+
+Can we save a query on any record without spending an extra query on another? The fractions in §4.3 add up to `1/2 + 1/4 + 1/8 + 1/8 = 1`. Even unrestricted yes/no queries cannot deliver that improvement.
+
+Now aim to finish in two queries for every record. The four fractions are each `1/4`. Every possible first check of a single record leaves three records after a no. Their combined `3/4` exceeds the half available. This tells us what to build. A first query must separate two pairs. If a change index can report whether either A or B changed, check A after a yes and C after a no. All counts become two. The worst count falls from three to two, but A now takes two queries instead of one.
+
+Suppose instead that the initial report already tells you which pair contains the changed record. Now one query suffices within each pair. Count the work of preparing that report when comparing total costs. For a claim about time saved, include the time spent maintaining the index and answering each kind of query (§4.1).
+
 ### CMP.11:6 - Bias-Annotation
 
 The word “impossible” can obscure the condition that makes a lower bound true. Each example states an access model and then changes a premise to construct a different result. These are algorithmic limits; interpreting a computed object as a subject property and realizing operations physically remain separate questions.
@@ -2457,7 +2485,7 @@ The word “impossible” can obscure the condition that makes a lower bound tru
 ### CMP.11:7 - Conformance Checklist
 
 - Inputs, promises, observations, preprocessing and required outputs are specified.
-- The cost and error claim has explicit worst-case, expected or probabilistic quantifiers.
+- Specify the cost and error guarantees, including what is bounded on every run and what is averaged over a stated distribution. Distinguish a common observation limit from a separate limit for each input.
 - For an information lower bound, identify a reachable set of replies where the procedure must answer and the compatible inputs have no common acceptable output. A cost bound for computing or writing a known answer needs its own argument. A lower bound for every allowed procedure covers the choices it can make before it must answer. An ambiguous intermediate reply alone leaves it free to ask another permitted question.
 - The adversary, counting or collision argument covers adaptive behavior allowed by the model.
 - Randomized claims use an argument valid for randomization and the stated cost convention.
@@ -2488,6 +2516,8 @@ The access model belongs in the claim because it determines the observations ava
 ### CMP.11:11 - SoTA-Echoing
 
 How can a performance limit cover procedures not yet invented? **Adopt** the decision-tree construction in [Morin's comparison-sorting analysis](https://opendatastructures.org/newhtml/ods/latex/sorting.html), in :4.2–4.3 and :5.2. It overcomes the limit of timing or analyzing only the current algorithm by counting distinctions every comparison procedure must make. Direct performance analysis remains the cheaper sufficient method when the question concerns only that implementation. A new access primitive, key promise or output requirement reopens the universal comparison claim.
+
+**Adapt** [Gallager’s treatment of the Kraft inequality and its converse, Theorem 2.3.1](https://ocw.mit.edu/courses/6-450-principles-of-digital-communications-i-fall-2006/5fd6b5c839a76dd0c52d8480c3dad224_book_2.pdf#page=8) to different query limits on individual cases (§4.3). A completed reply sequence serves as a codeword. [Filmus and Mehalel](https://arxiv.org/abs/2106.01737) ask which sets of questions suffice to minimize an expected count. Here we check the questions a performer can ask against a separate limit for each case. The code construction alone settles feasibility when arbitrary subset queries are available. Restricted access calls for the additional test in §4.3.
 
 For randomized access, **adopt** the explicit separation of deterministic, zero-error, bounded-error and expected-cost models in [Blais's *Randomized Complexity*, query-complexity treatment](https://cs.uwaterloo.ca/~eblais/cs860/w25/queryseparations), for :4.1 and :4.4. The coupled proof in :5.1 supplies its own bound rather than transferring a deterministic adversary unchanged. A direct coupling is lighter than a general minimax argument when it settles the limit; an input-distribution or stronger information method is useful when the simple pair does not. Changed promises, error or cost quantifiers reopen that selection.
 

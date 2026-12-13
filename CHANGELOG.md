@@ -4,6 +4,8 @@ Each dated entry explains what changed for readers of FPF Library and links to t
 
 ## 13 December 2026
 
+**Can I save a question on one case without asking more on another?** For exact identification by yes/no tests, [CMP.11](https://fpf.tools/CMP.11:4.3) now goes beyond a single upper limit on the number of questions. Use the limit for each input to rule out an improvement or work out what a new test would have to distinguish.
+
 **What does a synthesis add if the technique is already known?** [C.39.SMS](https://fpf.tools/C.39.SMS:4.4) shows how to look for earlier work by the operation you have just devised. Compare what the earlier methods and the synthesis each help you work out before you know which technique to use.
 
 **Who has to know when to act?** [C.39](https://fpf.tools/C.39:4.3.4) shows how to design an action that can take effect at the right time even when you cannot tell when that is. [A.6.3.RT.OE](https://fpf.tools/A.6.3.RT.OE:4.1) helps you spot a change of method when rewriting an explanation gives the performer an extra decision.
