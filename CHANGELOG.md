@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — What will we know when we have to choose?
+
+[Design a check](https://fpf.tools/SYSE.4:4.2) by asking where a failure in use would become visible. Would the check itself change what you see? What work will you still be able to do when you get the result? [An example from production planning](https://fpf.tools/SYSE.4:5.2) shows how an inspection can make an information delay disappear.
+
+To [choose engineering methods](https://fpf.tools/SYSE.15:4.1), find the first operation that would differ. What can the performer learn by then? When several configurations could still look the same, what can the performer do that will work for all of them? [Work back from the delivery time](https://fpf.tools/SYSE.20:4.1.4) to find out what to prepare before a report comes in. Allow for the time it takes to learn of an event. Which choices can wait? If asked to choose among feasible plans, report what the agreed rule settles and which choices remain open.
+
+[Trace who chose the method](https://fpf.tools/SYSE.21:4.1.1) by finding out what the assignment settled and which operations practitioners could vary. If a choice passes to the performer, [work out what the new assignment calls for](https://fpf.tools/SYSE.21:4.1.5). To [decide whether to continue a practice](https://fpf.tools/SYSE.21:5.1), identify what the teams will keep even if they stop using it. Compare what they can do on the next job.
+
 ## 14 December 2026 — Which choices can we leave to the operator?
 
 A release can name a group of units or let the operator choose which ones to use together. [Trace the connections and shared services](https://fpf.tools/SYSE.13:4.1) that could make one grouping work and another fail. For [shared support](https://fpf.tools/SYSE.12:4.1), ask what becomes available again when one job finishes and what counts against a quota for the whole period. To [decide how much choice to offer](https://fpf.tools/SYSE.14:4.1), check the combinations the operator would be free to select and how to put any restriction into effect.
