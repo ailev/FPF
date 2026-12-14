@@ -3587,7 +3587,7 @@ Use a `PSDA.15` result when its evidence affects the assessment or decision unde
 
 Distinguish a missing input, a failure to enact the stated Method, a support or capability problem, and a defect in the reusable way itself. A practice cannot repair absent stakeholder access simply by adding another modelling technique. Conversely, more training cannot repair a Method rule that systematically excludes the required correction.
 
-Use C.39.RP when the offered repertoire and its missing contributions need construction, C.39.RQ when the situated requirements for a Method need to be made explicit, and C.11.MV when a Method option's worth is the unresolved comparison. Use the corresponding general operations for those questions. The professional question here is which formulation, modelling, participation or return contribution can be offered under the actual engagement conditions, with the subject evidence and interpretation limits below.
+Use C.39.RP when the offered repertoire and its missing contributions need construction, C.39.RQ to derive the criteria for using a Method in this situation, and C.11.MV when a Method option's worth is the unresolved comparison. Use the corresponding general operations for those questions. The professional question here is which formulation, modelling, participation or return contribution can be offered under the actual engagement conditions, with the subject evidence and interpretation limits below.
 
 #### PSDA.16:4.2 - Recover candidate ways of working and their contribution boundaries
 
