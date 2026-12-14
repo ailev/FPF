@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — How do I keep track of an argument with several uses for one result?
+
+[Work back from a decision to its grounds, then follow the result to the other questions that depend on it](https://fpf.tools/C.39.QR:4.6). A change can call for checking several decisions even when only one answer changes. [Explain the connections](https://fpf.tools/A.6.3.NAR:4.3.1) so the order of the account leaves the performer free to choose among the available ways of working. [Check the wording at the next use](https://fpf.tools/F.19:4.3.1), including across a figure or a section break.
+
+[Choose the right help with remembering](https://fpf.tools/A.15.8:4.2.1). Recalling what happened, recognizing an occasion to act and recovering the right intention can call for different help. Try the occasion before giving a direct reminder, and check what happens after the intention has been fulfilled.
+
 ## 14 December 2026 — What will we know when we have to choose?
 
 [Design a check](https://fpf.tools/SYSE.4:4.2) by asking where a failure in use would become visible. Would the check itself change what you see? What work will you still be able to do when you get the result? [An example from production planning](https://fpf.tools/SYSE.4:5.2) shows how an inspection can make an information delay disappear.
