@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — Which choices can we leave to the operator?
+
+A release can name a group of units or let the operator choose which ones to use together. [Trace the connections and shared services](https://fpf.tools/SYSE.13:4.1) that could make one grouping work and another fail. For [shared support](https://fpf.tools/SYSE.12:4.1), ask what becomes available again when one job finishes and what counts against a quota for the whole period. To [decide how much choice to offer](https://fpf.tools/SYSE.14:4.1), check the combinations the operator would be free to select and how to put any restriction into effect.
+
+When a source changes, [reconsider those choices](https://fpf.tools/SYSE.19:4.1.3). The list of eligible units can stay the same even when one combination loses support. The [worked example](https://fpf.tools/SYSE.19:5.4) shows how to keep the other combinations available and identify any service still owed under the agreement. A change of address alone can also call for action. [Check who agreed to do what on republication](https://fpf.tools/SYSE.19:4.1).
+
+For a report on what happened after release, [distinguish the configuration in use from the work performed](https://fpf.tools/SYSE.14:4.1). For example, finding the old version running can leave open whether an update was tried and then reversed.
+
 ## 14 December 2026 — Which work can the project entrust to others?
 
 Start with what the team will still need to do after delivery, including later changes. [Compare the complete arrangements](https://fpf.tools/SYSE.24:4.6). You can identify which ones qualify even if the project has yet to decide how much to pay for an earlier result. To [choose what to investigate first](https://fpf.tools/SYSE.3:4.3), compare the cost and duration of each check and what the team could still do in time after each possible outcome. During integration, [work back from the time users need service again](https://fpf.tools/SYSE.11:4.1.1) to find the last opportunity to start recovery if a promised report never arrives.

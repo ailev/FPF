@@ -93,9 +93,9 @@ Search the Keywords & Search Queries column for the difficulty, subject or resul
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 19 | [SYSE.13 - Establish Configuration Identity, Variants, and Effectivity](#syse13---establish-configuration-identity-variants-and-effectivity) |  Stable  | *Keywords:* configuration identity, unit, variant, version, baseline, effectivity, installed state, bill of material. *Queries:* "Which actual or proposed configuration does this claim concern?" "For which units, conditions, and intervals does the evidence apply?" Use an existing configuration basis when it identifies the subject, conditions and interval with enough evidence for the decision. Find what the claim depends on and what could differ between units or over time. Check which records cover each difference and reconcile the descriptions where necessary. | SYSE.6; FPF A.22, C.2.1, C.27.TA |
-| 20 | [SYSE.14 - Make a Release Decision for Named Engineering Work or Use](#syse14---make-a-release-decision-for-named-engineering-work-or-use) |  Stable  | *Keywords:* engineering change, release, release for build, release to service, configuration, permission, evidence continuity. *Queries:* "Which configuration may we release, for which work or use?" "May we supply an alternative that serves the same purpose?" Check what the recipient can use and what the parties have agreed to deliver. Apply an existing decision within its authority, scope and permissions. For a new decision, identify who can authorize release and which evidence justifies releasing, restricting or withholding it. | SYSE.13, SYSE.19; FPF C.11, A.10, B.3 |
-| 21 | [SYSE.19 - Revalidate Engineering Decisions When a Relied-on Source Changes](#syse19---revalidate-engineering-decisions-when-a-relied-on-source-changes) | Stable | *Keywords:* source change, supplier revision, standard, research correction, relied-on premise, impact analysis, revalidation. *Queries:* "Which engineering decisions relied on the claim that changed?" "Does the change affect current use, configuration, or release evidence?" Compare the claims and check what the agreement or procedure calls for on republication. If only the address changed and no other action is due, update the reference. Trace material changes to the engineering uses that depend on them, preserve earlier editions and decisions, and revalidate the affected answers when needed. | SYSE.7, SYSE.10; FPF C.2.1, A.10, G.11 |
+| 19 | [SYSE.13 - Establish Configuration Identity, Variants, and Effectivity](#syse13---establish-configuration-identity-variants-and-effectivity) |  Stable  | *Keywords:* configuration identity, unit, variant, version, baseline, effectivity, installed state, bill of material. *Queries:* "Which actual or proposed configuration does this claim concern?" "For which units, conditions, and intervals does the evidence apply?" Use an existing configuration basis when it identifies the subject, conditions and interval with enough evidence for the decision. Find what the claim depends on and what could differ between units or over time. For joint use, identify the combinations the records need to distinguish. Check which records cover each difference and reconcile the descriptions where necessary. | SYSE.6; FPF A.22, C.2.1, C.27.TA |
+| 20 | [SYSE.14 - Make a Release Decision for Named Engineering Work or Use](#syse14---make-a-release-decision-for-named-engineering-work-or-use) |  Stable  | *Keywords:* engineering change, release, release for build, release to service, configuration, permission, evidence continuity. *Queries:* "Which configuration may we release, for which work or use?" "May we supply an alternative that serves the same purpose?" Check what the recipient can use and what the parties have agreed to deliver. Which units will the recipient be free to use together? Apply an existing decision within its authority, scope and permissions. For a new decision, identify who can authorize release and which evidence justifies releasing, restricting or withholding it. | SYSE.13, SYSE.19; FPF C.11, A.10, B.3 |
+| 21 | [SYSE.19 - Revalidate Engineering Decisions When a Relied-on Source Changes](#syse19---revalidate-engineering-decisions-when-a-relied-on-source-changes) | Stable | *Keywords:* source change, supplier revision, standard, research correction, relied-on premise, impact analysis, revalidation. *Queries:* "Which engineering decisions relied on the claim that changed?" "Does the change affect current use, configuration, or release evidence?" Compare the claims. Find out whose agreements or procedures call for action on republication. If only the address changed and no other action is due, update the reference. Trace material changes to the uses that depend on them, including combinations of units. Preserve the earlier editions and decisions as history. Revalidate the affected conclusions when needed. | SYSE.7, SYSE.10; FPF C.2.1, A.10, G.11 |
 
 **Part V - Assurance, Method and Work Architecture, Repertoire, and Cultural Continuation**
 
@@ -614,7 +614,7 @@ Use the following questions where a connection remains open. The worked applicat
 - **Is each needed result available with an applicable basis for this decision?** A usable MethodDescription tells
   the practitioner how to obtain a result. A supplied observation, model conclusion or permission must have
   its own applicable basis. Use `SYSE.9` for a missing professional contribution; keep independent work moving.
-- **Can these contributions be obtained together?** Check interfaces, permissions, retained state, resources and deadlines across the whole undertaking. For each shared resource, combine the demands on it when they occur, including support, rework and changeover. Allow for work on independent resources.
+- **Can these contributions be obtained together?** Check interfaces, permissions, retained state, resources and deadlines across the whole undertaking. For each shared resource, check what becomes available again when a task ends and what it uses up. Compare simultaneous demand with the capacity available then and cumulative use with the allowance for the relevant period. Include support, rework and changeover. Allow for work on independent resources.
 - **Which choices have to agree?** For example, suppose three systems have to use one common interface edition. The first supports 1 and 2, the second 2 and 3, the third 1 and 3. Every pair can agree, each on a different edition. None serves all three. If the third gains support for edition 2, the parties can now choose 2 together. To let them select independently, establish how the systems will work together even when the selections differ, or agree on what each party may choose.
 - **Whose result improves, and who bears the remaining burden or consequence?** At whole-SYSE scope, use
   `SYSE.16` and `SYSE.17` for the relevant surrounding and affected Systems. At Platform scope, include failed,
@@ -7401,7 +7401,7 @@ Start with what the practitioners need to produce, once or repeatedly. Who will 
    assignments when relevant, Methods, temporal extents, results, actual transformations, resulting configuration,
    and evidence. A decision record does not change the platform. When the current arrangement is retained,
    continue to the readiness or use assessment that the receiving decision needs without creating development Work.
-8. **Assess readiness before use.** Work through the planned tasks with the access, permissions, provider support and capacity available when each will need them. For a shared resource, find which demands can coincide and whether work can wait or move. If the team relies on a fallback, can it detect the loss, switch and finish in time? Use an adequate current assessment or give the supported answer with its evidence date, period of validity, limits and reasons to stop.
+8. **Assess readiness before use.** Work through the planned tasks with the access, permissions, provider support and capacity available when each will need them. For a shared resource, find which demands can coincide. What becomes available to the next team when the first finishes? For example, ending a test may free the rig immediately while the hours already used count against a monthly allowance. Check both limits where they apply. Would moving the work to another time help? If the team relies on a fallback, can it detect the loss, switch and finish in time? Use an adequate current assessment or give the supported answer with its evidence date, period of validity, limits and reasons to stop.
 9. **Assess observed use for a later decision.** Use an adequate existing assessment or identify what work took place and how the platform, practitioners and providers contributed. Distinguish evidence that a resource was available from evidence of its use. When a provider returns a result, establish which platform it used if the decision depends on that claim. To assess total effort, include the work that moved between the team and the provider. Seek further observations of delay, error, rework, recovery, evidence continuity or the engineering result where they could affect the decision or a separate obligation calls for them. Keep this assessment distinct from readiness.
 10. **Return and reopen locally.** Supply only the supported claims needed by each receiving decision—for
     example, capability, condition, participation, provision, use, failure, or platform-change claims. Reconsider only
@@ -7511,7 +7511,7 @@ best available cases establish, what kind of evidence they provide and where its
       or participation.
 - [ ] Capability holders and envelopes are supported, and each direct relation states its participants and
       conditions.
-- [ ] For a design or retention decision, the comparison includes the credible alternatives that could change it and records authority and accepted losses. For an assessment of one or several work families, the evidence covers the separate or combined practitioner results requested. Where work must be repeated, check the help available on those occasions. For shared support, check which teams can use one result and whether the provider can perform the remaining work in time, including during recovery.
+- [ ] For a design or retention decision, the comparison includes the credible alternatives that could change it and records authority and accepted losses. For an assessment of one or several work families, the evidence covers the separate or combined practitioner results requested. Where work must be repeated, check the help available on those occasions. For shared support, check which teams can use one result and whether the provider can perform the remaining work in time, including during recovery. Account for overlapping demands and any limit on total use over the period.
 - [ ] Platform-development Work, actual transformation, resulting configuration, and evidence remain distinct.
 - [ ] A readiness assessment uses only evidence available before practitioner Work.
 - [ ] A later use assessment identifies actual participation or provision and cannot justify the earlier reliance
@@ -8725,6 +8725,8 @@ Use [the record-and-time explanation](#syse1344---use-a-record-for-one-configura
 
 **Decide what can be inferred for another unit.** Take the reason the result held for the first unit. Which parts of that reason follow from the shared design and which depended on how that unit was built, fitted, set up or used? For the second unit, check the common premises once against the applicable design and establish its membership and conformity where needed. For the remaining premises, look for evidence about that unit or grounds covering the whole group. If a difference defeats the argument, identify the affected claim and obtain or qualify only the missing part. An agreed inspection of each unit remains due on the agreed terms.
 
+**What identifies a group in use?** A decision can depend on how units are connected or what they share. Trace each unit to the equipment and services it will use. Which units need the same support at the same time? Which draw on one allowance even if they run in sequence? Include other work that competes for the same support over the period that matters to each limit. Could the same list of units describe two arrangements that differ on the property at issue? If so, identify the connection, assignment or timing that distinguishes them. When the operator can choose the arrangement later, identify the combinations that the release decision will need to cover in `SYSE.14:4.1`. A rule identifying the relevant combinations can suffice.
+
 Identification, design, realization, integration, observation, and change Work may overlap. Receiving Work can
 rely only on claims whose bearer and effectivity are known for that use.
 
@@ -8736,7 +8738,7 @@ rely only on claims whose bearer and effectivity are known for that use.
 | subjects and item boundaries | The actual or intended subjects the decision concerns, the items that need separate identities, the reasons for those boundaries and any required part–whole or structure claims. |
 | identifiers and mappings | Entries and their bearers, assigning or maintaining Agents, applicable rules or assignments and effective intervals. For a mapping used in the decision, give its direction, evidence, what it preserves or loses and its use limits. |
 | variants, units, software, and descriptions | Identify the variant descriptions, actual-unit realization claims, software packages, installed realizations and description editions relevant to the decision. State any unresolved claim about their correspondence. |
-| configuration and effectivity | For a claim about an actual configuration, give the relevant constituents, relations, characteristic values, evidence and interval. Identify the subjects and conditions to which each description or proposed change applies. |
+| configuration and effectivity | For a claim about an actual configuration, give the relevant constituents, relations, characteristic values, evidence and interval. Identify the subjects, relevant combinations and conditions to which each description or proposed change applies. |
 | reference and collisions | Any comparison baseline and its purpose. For any collision, distinguish incompatible elements, contradictory claims, unsupported or lossy mappings, missing evidence and harmless naming differences, as applicable. |
 | maintenance and return | Agents and authority for revision, receiving Work, reliance limits, any blockers, and conditions for reconsidering the affected claims. |
 
@@ -8837,7 +8839,7 @@ epistemic status when broad field evidence is unavailable.
 ### SYSE.13:7 - Conformance Checklist
 
 - [ ] The configuration basis covers the receiving decisions and the differences that could change them.
-- [ ] Item boundaries and identifiers resolve the subjects the work must distinguish. For a family or lot, establish which claims follow from shared properties and which premises need evidence for each unit. Check the membership and operating conditions on which that conclusion depends.
+- [ ] Item boundaries and identifiers resolve the subjects the work must distinguish. For a family or lot, establish which claims follow from shared properties and which premises need evidence for each unit. Check the membership and operating conditions on which that conclusion depends. For joint use, the configuration basis distinguishes the arrangements whose differences can affect the decision.
 - [ ] A conclusion using a description, package, installation or observation has the correspondence it needs to the configuration in question.
 - [ ] Each load-bearing effectivity claim names the units or lots, sites, intervals, and conditions required by
       the use.
@@ -8948,7 +8950,7 @@ Use this pattern when a workflow calls an engineering change *approved*, *releas
 the receiving Agent cannot tell which work or use may follow for the release subject and any affected units, who has
 authority, what the evidence supports or which conditions apply.
 
-Begin with what the release would let its recipients do. Identify the descriptions, packages or actual Systems, configurations and next uses covered by the decision. A unit may qualify for a trial, several units for separate service, or an assembly for joint operation. Establish which of these the release must authorize.
+Begin with what the release would let its recipients do. Identify the descriptions, packages or actual Systems, configurations and next uses covered by the decision. A unit may qualify for a trial, several units for separate service, or an assembly for joint operation. Establish which of these the release must authorize. Will the deciding Agent name the units now or leave the recipient a choice later?
 
 The first useful result is a **bounded engineering release decision**. It states the disposition for the named Work or use, the release subject
 and its applicable conditions, any units or intended configurations covered, the supporting evidence and authority, any scope withheld, and
@@ -9043,7 +9045,11 @@ may justify a checked addition without a new standing workflow.
 
 #### SYSE.14:4.1 - Perform the Move
 
-1. **Bound the release question.** Identify the subject, use, effective interval and deciding authority. Which parts of the requested outcome can the recipient use separately? If units will operate together, check their interfaces, shared support and joint permissions. For a smaller release, find out whether the authority may release that subset and what each party still owes under any agreement. The options may include release, trial, withholding, rejection or obtaining a missing result.
+1. **Bound the release question.** Identify the subject, use, effective interval and deciding authority. Which parts of the requested outcome can the recipient use separately? For a smaller release, find out whether the authority may release that subset and what each party still owes under any agreement. The options may include release, trial, withholding, rejection or obtaining a missing result.
+
+   **Who will choose which units to use together?** Check the interfaces, shared support and permissions for any group already specified. If the project may select one group now, it can settle feasibility by identifying one combination that meets all the conditions for the service. For a choice left to the recipient, ask what combinations the proposed release would allow. Check the same dependencies for every combination the recipient could select, including any overlap during changeover. A common argument can cover many combinations. Use `SYSE.6:4.1` when the design needs to change.
+
+   If a combination fails, trace which interaction, resource or permission limits its use. Can the recipient still obtain the service by choosing among the groups that work? Consider fixing a group, limiting a choice or changing the support. Who can check or enforce the restriction? What will tell them which units would run together before they start one or switch between them? Check that the parties can put the restriction into effect and that the proposed use has the necessary permissions. If the restriction reduces the promised service, check the terms of the agreement. Who can accept the reduction? Obtain any consent needed before counting the narrower service as fulfilment.
 2. **Establish the configuration and effectivity.** Use a compatible `SYSE.13` result or qualified direct sources for the descriptions,
    configurations, units, sites, intervals and conditions relevant to this release. When a necessary correspondence
    is missing, identify it and the release decision it prevents.
@@ -9066,7 +9072,9 @@ may justify a checked addition without a new standing workflow.
 8. **State and return the release decision.** Name the selected disposition, subject, effectivity, conditions, evidence, authority and
    any required permissions. State the permitted next Work, any unresolved risks or withheld scope, and what would reopen the decision.
    Apply each acceptance rule to the matter it governs. For example, if the terms permit return when a document is missing at the deadline, the authorized party can then choose whether to return the item. Other terms can prescribe a return. To judge a claim that the item will perform throughout a stated range, ask whether any operating situation within that range can produce a failure. Establishing one such possibility refutes the guarantee. To report an actual failure, establish what happened to the item. For a narrower use, check every applicable technical condition and permission and determine who can agree to that use.
-9. **Connect later realization.** Establish the configuration and properties on which the next use depends. A recipient who can open the released archive and verify its contents may have enough evidence for that use while the identity of its installer remains unknown. An account of implementation or integration as performed Work also needs the performing Agent, dated Work, Method and actual transformation. Update the descriptions and notify the recipients affected by what was established.
+9. **Connect later realization.** Establish the configuration and properties on which the next use depends. To report implementation or integration Work, establish who did what, when and by what Method (`A.15.1`). State what is known about the resulting configuration. To report a change, establish what happened to the same subject before, during and after the intervention. To credit the change to that Work, show how the Work brought it about (`A.3.4:4.2.4`). Keep any records the agreement or procedure calls for. Update the descriptions and notify affected recipients.
+
+   **Example of deciding what to verify.** A reviewer who can open the release archive and verify its contents can establish that the files needed for review are available. If the choice of operating instructions depends on the version running on a unit, check that version. The operator can identify it even when the installation record omits the installer’s name, provided the unit reliably reports its running version. Suppose the old version is running. The installer could have stopped before activating the new version or activated it and then restored the old one. To report a rollback, look for evidence of both switches on that unit. Let the claim at issue guide the checks.
 
 A release for realization can occur before implementation; release to service can depend on later implementation
 and observation; emergency containment Work can precede a full technical choice under its own authority. The case
@@ -9077,12 +9085,12 @@ must state which dependencies and timing apply.
 | Field | Required content |
 | --- | --- |
 | release question | Release subject and kind, deciding Agent, receiving Work or use, current options, interval, and conditions. |
-| configuration and effectivity | The relevant descriptions, configurations, supporting evidence and the subjects and conditions covered. For an existing System, identify the actual units, constituents, obtaining relations and characteristic values on which the decision relies. For release before realization, identify the intended configurations to which the description or package will apply. |
+| configuration and effectivity | The relevant descriptions, configurations, supporting evidence and the subjects and conditions covered. Where the recipient can select units later, give the permitted combinations or the rule for choosing them. For an existing System, identify the actual units, constituents, obtaining relations and characteristic values on which the decision relies. For release before realization, identify the intended configurations to which the description or package will apply. |
 | trigger, candidates, and consequences | Trigger with epistemic status; viable candidates; affected Systems, interfaces, Work, obligations, downstream consequences, reversibility, and retained alternatives. |
 | Agents, authority, and permissions | Deciding and receiving Agents and the relation that grants authority for this decision. For any required permission, identify its grantor, holder, subject, scope and interval. State the relevant assignments, including the performer of any assigned later Work, and any conflicts of interest or abstention conditions. |
 | evidence and choice | Evidence for each claim, with provenance and limits; comparison basis; selected disposition; accepted losses; any material uncertainty; the judgement or limitation from a live inquiry alternative when needed by this decision or its recipient. |
 | decision and continuation | Released, narrowed, trial-only, withheld, rejected or probe-again result; next Work allowed by the governing rules and permissions; any withheld scope or blockers; and the conditions for withdrawal or reconsideration. |
-| later realization, when relevant | Observed configuration and properties, affected descriptions, recipients and known gaps. For a claim about performed implementation or integration, include the performing Agent, dated Work, Method and actual transformation. |
+| later realization, when relevant | Observed configuration and properties, affected descriptions, recipients and known gaps. For performed implementation or integration Work, give the performing Agent, dated Work and Method. For a change, identify the actual transformation and its evidence. When attributing it to that Work, include the grounds for the connection. |
 
 The result may be carried, for example, by an issue record, release note, model view, linked engineering
 records, or generated report. The decision keeps its identity and grounds across those carriers; authority,
@@ -9091,7 +9099,7 @@ permission, performed Work, and actual configuration remain separately establish
 #### SYSE.14:4.3 - What Changes in Practice
 
 Engineers stop treating *approved*, *merged*, *passed*, and *released* as interchangeable completion signals.
-They can recommend a supported subset, establish whether it may be released separately and obtain the evidence and permissions applicable to that use.
+They can recommend a supported subset, establish whether it may be released separately and obtain the evidence and permissions applicable to that use. They can also establish which choices the recipient can make within that release later.
 
 The receiving Agent can tell whether to perform the named Work, use the released configuration, obtain a
 missing result, or stop. On later implementation or operating evidence, the authorized deciding Agent may narrow
@@ -9099,7 +9107,7 @@ or supersede the release decision; the earlier decision and performed Work retai
 
 ### SYSE.14:5 - Worked Case: Cold-Start Protection for Ten Pump Controllers
 
-This example shows how the intended use and the terms of release determine which units the board can consider. A pump operator requested monitored service with a cold-start protection change on ten controllers. The operator can use them separately and wants three running the changed package first. The manufacturer's board may release a subset. If the operator had asked only for three cold-capable units, the board would first check the independently qualified existing configurations identified in `SYSE.19:5.2`.
+This example shows how the intended use and the terms of release determine which units the board can consider. A pump operator requested monitored service with a cold-start protection change on ten controllers. The operator can use them separately and wants three running the changed package first. The manufacturer's board may release a subset. If the operator had allowed the manufacturer to choose three cold-capable units without specifying the package, the board would first check the independently qualified existing configurations identified in `SYSE.19:5.2`.
 
 Start with the four groups from `SYSE.13`. The preparation in `SYSE.19:5.2–5.3` supplies further evidence about the installed package, calibration and chamber tests for the proposed service interval.
 
@@ -9137,7 +9145,9 @@ The board releases S006–S008 to monitored service for that range and interval.
 
 Now vary the terms. Suppose the order permits the board to return an individual unit if it lacks an applicable calibration certificate by noon. S005 still has none at noon. The board may return it or wait for the certificate. The board still has no grounds to release S005 for service. To assess the separate claim that S005 meets the protected response throughout the operating range, check the response at temperatures within the range. One reliable observation of a failure there refutes that claim. Neither finding changes the decision on S006–S008 while its grounds hold.
 
-The engineer adds the service decision to the existing change account and links the unit evidence and separate
+**Example of leaving a choice to the operator.** Vary the monitoring arrangement and the request. The operator will select two of S006–S008 before the shift and run just that pair throughout. Each unit needs its own recorder inputs for the whole shift, five for S006, four for S007 and three for S008. Suppose the provider reports nine free inputs on the shared recorder. Each input can carry one signal from any unit. The two most demanding units need five plus four inputs. On those figures every pair fits. Suppose the board may grant the operator this choice, the separate permission covers any pair and all other service checks hold for each pairing. Under the stated preference for monitored service, the board releases any one pair for the shift and leaves selection to the operator. The board has relied on the capacity of the shared recorder as well as the three unit results. `SYSE.19:5.4` follows that reliance when the provider corrects the figure.
+
+For the original release of S006–S008, the engineer adds the service decision to the existing change account and links the unit evidence and separate
 permission. For this single subset release, the team chooses that checked addition over configuring a workflow
 to maintain the same connections automatically. It accepts manual revalidation after an affected record changes.
 Recurring releases could justify the maintained workflow; either approach needs the same choice, evidence and
@@ -9163,7 +9173,7 @@ field evidence is unavailable, give any expert judgement and its epistemic statu
 
 ### SYSE.14:7 - Conformance Checklist
 
-- [ ] The deciding authority covers the proposed use, including any joint operation. The decision accounts for the intended use and any agreed delivery. A narrower decision identifies the authority for it, the work it permits and what remains outstanding. Any substitution has the agreement needed for that use.
+- [ ] The deciding authority covers the proposed use, including any joint operation. The decision accounts for the intended use and any agreed delivery. A narrower decision identifies the authority for it, the work it permits and what remains outstanding. Any substitution has the agreement needed for that use. If recipients can choose later, the evidence and permissions cover the combinations available to them and they can apply any restrictions in time.
 - [ ] The configuration basis covers the release subject, its applicable conditions and the same next-use decision, including the actual units when the release concerns them.
 - [ ] The decision uses each approval or completion status only for what it establishes. Any required permission,
       claimed installation or resulting configuration has its own support.
@@ -9173,8 +9183,7 @@ field evidence is unavailable, give any expert judgement and its epistemic statu
 - [ ] The comparison basis, selected disposition, retained alternatives, acceptable losses and any material
       uncertainty are recoverable. Any live inquiry alternative is resolved sufficiently for the choice, with
       the judgement or limitation needed by the decision or its recipient; inactive inquiry adds no entry.
-- [ ] Any claimed implementation identifies the performing Agent, dated Work, Method, actual transformation,
-      resulting configuration, and evidence.
+- [ ] A claim about the resulting configuration has evidence for that state. Include the installation records called for by the agreement or procedure. For a report of implementation or integration Work, identify the performing Agent, dated Work and Method. State what is known about the outcome and what remains to be checked. Identify any actual transformation claimed and the evidence for it. If the account credits that Work with the change, explain how the Work brought it about.
 - [ ] The disposition identifies its grounds, whether a technical limit was exceeded, a required acceptance condition was unmet, or a narrower use qualifies. It states the permitted next Work and conditions for withdrawal or reconsideration.
 
 ### SYSE.14:8 - Common Failures and Repairs
@@ -9186,10 +9195,10 @@ These errors can change which action is permitted next.
 | Request equals decision | Keep the request as a trigger and compare viable change options. |
 | Signed form supplies authority | Identify the deciding Agent and the authority relation for this decision. |
 | Gate pass equals release | Use the gate result as one premise and state the release subject, kind, and effectivity separately. |
-| Release equals implementation | Identify performed Work and actual transformation, or state that they remain future. |
+| Release equals implementation | Check what Work took place and what changed. Establish the connection where the decision depends on it. Identify what remains to be done. |
 | Updated status equals actual configuration | Obtain evidence about the identified units and keep the status as a claim. |
 | Apply one software pipeline to every engineered System | Identify the approvals and assurance the applicable rules call for. Choose any additional review and automation in light of the consequences and reversibility of this use. When the question is acceptance by a creator, apply those criteria to the activity or use that creator is accepting. |
-| All units inherit one release | Name supported units and conditions; narrow or withhold the rest. |
+| All units inherit one release | Name the units and combinations supported for this use. Restrict or withhold the rest. |
 | A changed source reopens everything | Trace the changed claim and reconsider only the affected decisions. |
 
 ### SYSE.14:9 - Consequences
@@ -9281,7 +9290,7 @@ Begin with the predecessor and later source epistemes. Compare their claims and 
 Trace material differences to the decisions and Work results that rely on them, including implicit premises. Revalidate an affected use when needed. A
 new file or edition label is a reason to inspect the source.
 
-The first useful result is a **bounded source-change impact decision**. Identify the engineering use the current evidence supports and any limit or obstacle the recipient needs to know. A corrected reference can settle a change of publication address. First check whether the agreement or procedure for this use calls for any action on republication. For a changed claim decide which uses to preserve, narrow, reopen or withdraw. Select discretionary checks for the decision at hand. Distinguish any further work selected, the work actually performed, the evidence returned and the decision taken.
+The first useful result is a **bounded source-change impact decision**. Identify the engineering use the current evidence supports and any limit or obstacle the recipient needs to know. A corrected reference can settle a change of publication address. Check which parties the question covers and whether their agreements or procedures call for action on republication. For a changed claim decide which uses to preserve, narrow, reopen or withdraw. Select discretionary checks for the decision at hand. Distinguish any further work selected, the work actually performed, the evidence returned and the decision taken.
 
 Use `SYSE.14` for an engineering release decision and `SYSE.13` when configuration identity or effectivity is the question. Use `SYSE.7`
 to coordinate descriptions needed by one decision and to maintain their connections while the work continues to rely on them. Use `SYSE.10`
@@ -9291,7 +9300,7 @@ This method assumes the engineering claims can be interpreted and a suitable spe
 calibration or test Method obtained when needed. Compare the reasoning before and after the source change.
 If an inference has lost support, work out what would restore it for the receiving decision
 and obtain the result when warranted. A laboratory technique needs its own professional basis; release requires the applicable authority. If the relying
-decisions are unknown, use `A.10.1:4.3–A.10.1:4.4` to discover them.
+decisions for a change in the claim, its applicability or access to it are unknown, use `A.10.1:4.3–A.10.1:4.4` to discover them.
 
 
 #### SYSE.19:0.1 - Terms and Distinctions
@@ -9306,7 +9315,7 @@ decisions are unknown, use `A.10.1:4.3–A.10.1:4.4` to discover them.
 | direct reliance | A named engineering decision or Work result whose justification or content depends on a source claim as a premise under stated conditions. A citation or link is discovery evidence until the receiving content confirms that dependence. |
 | affected reach | The set of decisions reached through direct-reliance relations whose engineering action can change because of the material claim change. |
 | revalidation Work | Work that rechecks an affected claim or decision under the current configuration, conditions, Method, evidence needs, and authority. |
-| decision disposition | For this decision, select one of `preserve`, `narrow`, `reopen`, `supersede`, `withdraw reliance` or `blocked`. |
+| decision disposition | For the decision and use in question, select one of `preserve`, `narrow`, `reopen`, `supersede`, `withdraw reliance` or `blocked`. |
 
 The source episteme, its publication, the claim-change observation, planned revalidation, performed Work, returned
 evidence, and engineering decision have separate identities. An Agent performs revalidation Work. Equipment,
@@ -9360,7 +9369,9 @@ whether the affected engineering decisions remain usable.
 2. **Identify the source epistemes.** Recover the predecessor and later claim-bearing epistemes, their applicability,
    provenance, and publication or carrier facts when those facts matter. Establish an edition relation only when
    its predicate obtains; otherwise treat the later source as a replacement candidate or record an identity gap.
-3. **What changed, and what does that change call for?** Compare the claims, their scope, assumptions, limits, evidence and any instructions for performing the method. Identify changes to publication, format or access separately. Check the wording of any applicable agreement or procedure. Does it call for action on every new edition or republication, on a change in meaning, or only when a particular use is affected? If meaning, applicability and access for this use are intact, correct the reference as needed and finish any action due for this change. If a comparison is still open, identify the fact you lack and which use depends on it.
+3. **What changed, and what does that change call for?** Compare the claims, their scope, assumptions, limits, evidence and any instructions for performing the method. Identify changes to publication, format or access separately. Check each applicable agreement or procedure. Does it call for action on every new edition or republication, on a change in meaning, or only when a particular use is affected? If meaning, applicability and access for this use are intact, correct the reference as needed and finish any action due for this change. If a comparison is still open, identify the fact you lack and which use depends on it.
+
+   **Who has to act on publication itself?** For a question about one known agreement, use its terms. For a wider inquiry, start with the recipients and providers the project needs to cover. Check the distribution records against the agreements and procedures in force. Who should have received the publication? Who actually received it? A distribution list can omit an intended recipient. For each action due, identify who is responsible, what triggers the action and when it falls due. Report any gaps in coverage. This inquiry can finish even while engineers are still tracing a changed technical claim.
 4. **Recover direct reliance.** For each material claim, inspect candidate receiving content found by means such
    as search, citations, traces, or AI assistance. State the decision or Work result and the direct premise or
    evidence-use relation that connects it to the claim.
@@ -9374,7 +9385,7 @@ whether the affected engineering decisions remain usable.
    or supply missing permission.
 7. **Perform and qualify selected Work.** Identify performed Work and returned evidence separately. State
    what the result supports for the current configuration and what remains unknown.
-8. **Decide separately for each affected engineering decision.** Assign one disposition from section 0.1 and state its reason, evidence
+8. **Decide separately for each affected engineering decision.** Identify the use or choice the decision covered. Assign one disposition from section 0.1 to that decision and state its reason, evidence
    and applicable interval. Name next Work only when selected for this use. If a check result bears on the
    decision, the authorized Agent uses it as a premise, including when it defeats the proposed use.
 9. **Supply the result and preserve history.** Give the recipient that will use the conclusion the supported use, relevant
@@ -9451,6 +9462,8 @@ confirmation. A joint decision requiring several conditions cannot inherit a pos
 the resolved conditions. The propagation boundary is where the receiving engineering conclusion is supported,
 not the end of a graph query or the boundary between departments.
 
+**What could the recipient choose before the correction?** A decision can cover a range of combinations. Recheck the reason they were all usable, even when each unit still qualifies separately. For a shared service, check what limits the provider. Compare simultaneous demand with the capacity available then. For a quota, add up use over the period it covers, including other work charged to the same quota. Compare each limit with the greatest demand the proposed choices and timing can place on it, if you can establish that demand directly. If a limit can be exceeded, find which groups and schedules still meet all the limits together. If only the upper bound exceeds capacity, ask whether any permitted use could demand more than the provider can supply (§4.1.4). Where the evidence leaves this open, identify the affected combinations. Check the recipient's intended use against the remaining choices. An engineering conclusion for one group can stand while the grounds for offering a free choice have changed.
+
 ##### SYSE.19:4.1.4 - Construct the missing revalidation from its required result
 
 Start with the conclusion now needed and work backward to the missing support. Then follow a proposed way
@@ -9488,9 +9501,7 @@ First compare what the evidence supports with what the project needs. For a narr
 For additional work, identify the performers, capability, equipment, specimens, access and authority that make
 the proposed result obtainable. Include preparation, coordination, execution, interpretation, delivery and
 displaced work in the burden. Check joint use of a laboratory or specialist across the selected activities;
-individually timely estimates do not establish a timely programme. Select work when an attainable outcome can
-change the decision or meet a necessary evidence condition within the relevant horizon. Keep a delay or stop
-when no available option supports the required use. Cost cannot turn a missing premise into evidence.
+individually timely estimates do not establish a timely programme. Keep the checks due under the applicable procedure or agreement. Before ordering a discretionary check, ask which answers would change the decision or restore a missing premise in time. Weigh that gain against the cost, delay and other work displaced (`C.11.DUA:4`). For a narrower use, establish the grounds for relying on it. If no supported use meets the need, defer or stop under the applicable authority.
 
 Give each performer the claim, configuration and conditions needing support, and the contribution expected from that work. Before
 relying on the return, establish what Method, configuration and conditions were actually used and what the
@@ -9506,7 +9517,7 @@ including the joint conditions in section 4.1.3. Use the dispositions in section
 | Disposition | Engineering consequence |
 | --- | --- |
 | `preserve` | The same decision remains supported for its declared use, with the current basis identified. |
-| `narrow` | Support remains only for a stated subset of units, conditions or time; give the receiver that limit. |
+| `narrow` | Support remains only for a stated subset of units, combinations, conditions or time. Give the recipient that limit. |
 | `reopen` | A premise requires a new decision; state what remains unresolved and what continuation is currently warranted. |
 | `supersede` | A new qualified result or decision replaces the old one for the named use and effective conditions. |
 | `withdraw reliance` | The old basis is no longer to be used for this claim; identify any separately supported continuation. |
@@ -9534,11 +9545,11 @@ Record only the content needed by the receiving decisions in their existing resu
 | Result position | Content when needed by this receiving decision |
 | --- | --- |
 | receiving decision | Engineering decision, any relied-on Work result, current configuration and use, relevant interval, deciding Agent, and action that may change. |
-| source comparison | Predecessor and later or replacement epistemes; material claim changes; publication or carrier changes; source-access and identity gaps. |
-| direct reliance | Every affected decision or Work result, the source claim on which it depends, and the premise or evidence-use relation that establishes the dependence. |
+| source comparison | Predecessor and later or replacement epistemes; material claim changes; publication or carrier changes; source-access and identity gaps. For action due on publication, identify the parties, applicable terms, trigger, timing and any gaps in coverage. |
+| direct reliance | For each decision or Work result affected by a change in content, applicability or access, identify the source claim it relied on and the premise or use of evidence that connects them. |
 | affected reach | Actual-use bases and unresolved candidates that affect the conclusion; equivalent irrelevant mentions may share one exclusion reason. Retain discovery coverage and the last action-changing decision. |
 | revalidation | For selected revalidation, identify the plan, performer, Method, configuration, conditions, evidence needed, authority, cost and stop. When Work has been performed, identify what was done, under which conditions, and the results returned. |
-| decision dispositions | One disposition from section 0.1 for each affected decision, with reason, evidence and interval; next Work only when selected. |
+| decision dispositions | One disposition from section 0.1 for each affected decision, with reason, evidence, interval and the uses or combinations it covers. Include next Work only when selected. |
 | continuation | Material gaps and historical source/decision references; a receiving Agent or reopen condition when the actual continuation needs one. |
 
 For example, a compact table, linked decision note, model query result, or generated report may present this
@@ -9593,7 +9604,7 @@ receiver in this question; the entire controller documentation is not reopened.
 
 #### SYSE.19:5.2 - Construct and choose the revalidation
 
-Today's eight-hour preparation window serves tomorrow's decision on three cold-capable controllers running the changed package. That package requires IO-B. `S006`–`S008` have verified installations of that package. `S009` and `S010` also have IO-B and TS-2, but the database status alone leaves their installations unconfirmed. `S005` has IO-B but lacks current calibration evidence and is unavailable for this preparation window. `S001`–`S004` use IO-A and a different sensor with an independently qualified basis. They remain candidates for an order accepting their existing function. If the actual order permits any three cold-capable units, first check whether those existing qualifications already answer it.
+Today's eight-hour preparation window serves tomorrow's decision on three cold-capable controllers running the changed package. That package requires IO-B. `S006`–`S008` have verified installations of that package. `S009` and `S010` also have IO-B and TS-2, but the database status alone leaves their installations unconfirmed. `S005` has IO-B but lacks current calibration evidence and is unavailable for this preparation window. `S001`–`S004` use IO-A and a different sensor with an independently qualified basis. They remain candidates for an order accepting their existing function. If the order lets the manufacturer select three cold-capable units without specifying the package, first check whether three of those existing installations could meet the order.
 
 What would suffice for each installed TS-2? With the other contribution bounded by `0.4 °C`, a sensor bound of at most `1.5 − 0.4 = 1.1 °C` across the intended range would settle the error question by the project's addition rule. The engineer compares ways to obtain that evidence before tomorrow's decision.
 
@@ -9627,10 +9638,7 @@ bounds are `0.8`, `0.9` and `0.8 °C`; adding the unchanged `0.4 °C` controller
 `1.2`, `1.3` and `1.2 °C`. Each is at most `1.5 °C`. The chamber results support the declared configured
 cold-start behaviour. The unit-specific conclusions remain limited by C3's covered interval and use period.
 
-The impact decision preserves the independent interface and warm-use conclusions; supersedes the old
-cold-range model input and test justification for `S006`–`S008`; and preserves those three units' engineering
-eligibility on the new basis. `S009` and `S010` still lack the needed calibration evidence, so their cold-use
-release premises remain reopened. The earlier results for `S001`–`S004` remain usable on their different basis.
+The independent interface and warm-use conclusions stand. For `S006`–`S008` the new bounds replace the old cold-range model input and test justification. The three units still qualify on that basis. For `S005`, `S009` and `S010` the team still needs current calibration evidence and confirmation of the installed configuration before it can establish eligibility for this cold use. The earlier results for `S001`–`S004` remain usable on their different basis.
 
 The impact engineer supplies these unit and condition limits to the authorized release holder through `SYSE.14`.
 That holder decides release, with any required permission grounded separately. If a warm-only
@@ -9646,9 +9654,15 @@ limit. This outer bound leaves `S007`'s compliance open. For `S006` and `S008` t
 
 The engineer reports that the available bound does not qualify a third unit. Possible responses include qualifying the unit with
 adequate existing or new evidence, obtaining a qualified alternative unit, repairing and qualifying the controller contribution,
-or asking the parties entitled to do so to agree a narrower order. Evidence for two units leaves deployment authority open. If the deadline arrives without grounds for a third unit and the order still calls for three together, withhold the batch. Preserve the sensor results and the two adequate unit bounds.
+or asking the parties entitled to do so to agree a narrower order. If the deadline arrives without grounds for a third unit, the board cannot justify releasing the batch of three. If separate release is allowed and the operator can use two, the board can consider those two under the applicable permissions. Where the parties agreed to delivery as a batch of three, obtain their agreement before substituting a smaller delivery. Preserve the sensor results and the two adequate unit bounds.
 
-**Example of a change in publication alone.** The supplier republishes E3 at another address in a new layout. The team verifies that the same claims still apply and the users can reach them. If the project calls only for current references, updating the link finishes the work. Suppose instead that the parties agreed to have the recipient confirm access on each republication. Obtain that confirmation too. In both cases the original calibration still applies.
+**Example of a restriction on combinations.** Return to the pair selection in `SYSE.14:5`, with the controller results from §5.3. The operator can choose any two of S006, S007 and S008 for a shift. They need five, four and three recorder inputs respectively. Before selection, the recorder provider corrects the specification. A reference signal occupies one of the nine inputs throughout the shift. Only eight are free. The recorder is unchanged. Which part of the release needs review?
+
+S006 and S007 together need nine inputs. S006 and S008 need eight, S007 and S008 seven. The engineer can still support a choice of two if one is S008. All three units remain candidates. Removing any one unit from the list would lose at least one usable pair. Keeping the list alone would still let the operator pick the pair that cannot be monitored.
+
+Suppose either remaining pair serves the operator, the board can narrow the release before the shift and the existing permission covers the two remaining pairs. The board replaces the unrestricted choice with the rule to include S008. The operator confirms the rule and checks the pair against it before startup. If the provider had also undertaken to support any pair, it would still owe that service. It could supply the missing capacity or agree new terms with the operator. When revising a release, trace what choices the recipient can actually exercise under the revised terms.
+
+**Example of a change in publication alone.** The supplier republishes E3 at another address in a new layout. Its calibration claims still apply. The project needs to know what to do at both sites. The distribution list names only the first site. Its engineers can reach the new address and their procedure calls only for current references. Updating the link finishes their task. The service agreement also covers a second site. On each republication the supplier has agreed to send that site the new address and the site has agreed to confirm access. The supplier sends the address and receives confirmation from the second site. Both sites can retain their calibration results. Checking only the distribution list would have missed the work due under the agreement.
 
 **Unlike case: a withdrawn research result.** A design comparison cites two reviews based on the same withdrawn
 experiment. Counting them as independent support does not preserve the decision. Determine what the
@@ -9672,8 +9686,8 @@ claim or decision, and authority remains with the Agent who holds it.
 
 - [ ] The predecessor and later or replacement source epistemes are identified.
 - [ ] The relation between the sources is established for this comparison: apply `C.2.1` when they are editions of the same episteme, identify a replacement when supported, or state the identity gap.
-- [ ] The comparison distinguishes changes in claims from changes in publication or access. Any action due on republication has been identified even where the engineering conclusion stands.
-- [ ] Every affected use names the source claim, receiving decision or Work result, and direct-reliance relation.
+- [ ] The comparison distinguishes changes in claims from changes in publication or access. For the parties covered by the question, identify any action due on publication, even where the engineering conclusion stands. State where coverage is uncertain.
+- [ ] For changes to claims, applicability or access, each affected engineering use names the source claim, receiving decision or Work result, and direct-reliance relation.
 - [ ] A searched frame distinguishes dependent, irrelevant and unresolved uses; equivalent irrelevant mentions can
       be grouped. Actual-use support and coverage justify any no-impact claim. Stop tracing a branch once the changed premise can no longer affect a receiving conclusion.
 - [ ] Any prescribed revalidation is accounted for. Further discretionary Work warrants its complete burden for this use. Its plan identifies the performer, Method, configuration, conditions, evidence
@@ -9681,7 +9695,7 @@ claim or decision, and authority remains with the Agent who holds it.
 - [ ] Where a material claim change affects an engineering argument, its consequences have been examined in that argument. If revalidation is proposed,
       the chosen work can supply the required contribution for its range and whole-use conditions.
 - [ ] Surviving observations, revised interpretations and replacement decisions remain distinct; coupled changes
-      are considered together when their combined effect can alter the receiving decision.
+      are considered together when their combined effect can alter the receiving decision. Check which combinations the revised evidence still supports and how the recipient can respect any narrower limit.
 - [ ] The impact decision has its own grounds. Keep any claims about performed Work, evidence, permission, assurance and a release decision distinct, and identify the grounds for each claim the
       receiver relies on.
 - [ ] Historical source editions and decisions remain recoverable for their original uses and intervals.
