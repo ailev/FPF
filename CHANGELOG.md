@@ -2,6 +2,15 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — What can we decide in advance and what must we observe first?
+
+**Design the division of decisions.** The [previous edition](https://github.com/ailev/FPF/commit/c99c545ccf1c7bf3533be1189b6a61bf9458befa) connected observation, choice and action. Start with the result you want to secure and ask which actions could still deliver it in time. For a guarantee, look for an action that works in every situation still possible when you have to choose. Where the actions conflict, [C.43](https://fpf.tools/C.43:4.2) shows how to find the information that would let you choose. [C.32.LCA](https://fpf.tools/C.32.LCA:4.4) helps decide whether each participant can pick a compatible action with the information available locally. Compare the cost and delay of deciding together with what it takes to keep local rules effective.
+
+* **When does a measurement pay?** A paid test can improve the expected score while putting a guaranteed minimum out of reach. [C.43:5.1](https://fpf.tools/C.43:5.1) works through both decisions.
+* **How can we tell what a controller actually does?** Two arrangements can give the same commands. [C.43:5.3](https://fpf.tools/C.43:5.3) uses a sensorimotor example to show where to look for evidence of the proposed internal feedback.
+* **How does the timing of one function affect another?** [Library.Reference:6.3](https://fpf.tools/Library.Reference:6.3) and [CAD.4:5.1](https://fpf.tools/CAD.4:5.1) show why more frequent commands can increase or decrease actuator demand, depending on how the planner specifies motion.
+* **Who can change the rule for local action?** [Library.Reference:6.5.3](https://fpf.tools/Library.Reference:6.5.3) connects Boyd’s account of initiative, Deming’s study of a proposed change and Goldratt’s focus on the constraint. The [worked example](https://fpf.tools/Library.Reference:6.5.5) follows a team from changing its own decisions to needing an agreement about shared capacity.
+
 ## 14 December 2026 — What can several schools teach us together?
 
 **Build and test a shared argument.** The [earlier edition of 14 December](https://github.com/ailev/FPF/commit/5252ef583c4ce2710f8a01c4f5e87fa05887258b) explained how to discover missing schools and derive methods from their achievements. The revised [method of synthesis](https://fpf.tools/C.39.SMS:4.2) shows how to establish what the schools are reasoning about. Use the Library’s [ontics](https://fpf.tools/E.24:4) to recognize the same subject or establish what connects different subjects. Recover the foundations of the shared principle and the knowledge each discipline supplies. Where rules disagree, compare the decisions they support and the consequences of following each.
