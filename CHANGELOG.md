@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — Can the proposed design support the intended use?
+
+**Could everyone keep their promises and still leave the user unable to finish?** Work back from the intended use to what each participant needs and when. [SYSE.16](https://fpf.tools/SYSE.16:4.1) separates the adequacy of an agreement from the ability to fulfil it. [SYSE.17](https://fpf.tools/SYSE.17:4.1) follows the effects of a response on other Systems. [SYSE.2](https://fpf.tools/SYSE.2:4.3) helps revise the design when simultaneous uses compete for the same resources.
+
+**Who can make the choice in time?** In a shared account of the work, participants can see events that some of them would learn about too late to act. [SYSE.54](https://fpf.tools/SYSE.54:4.3) helps them test a proposed rule using what each could know at the time. For a family of designs, [SYSE.22](https://fpf.tools/SYSE.22:4.1.4) asks whether the team can select a suitable variant before it has to commit. Its [worked example](https://fpf.tools/SYSE.22:5.1) explains how far a test result for one variant applies to another.
+
 ## 14 December 2026 — Who gets to choose a way of working?
 
 **How does a practice spread?** To decide where to intervene, trace which variants reach participants, how recipients adapt those variants and which ones they can choose in their work. [C.36](https://fpf.tools/C.36:4) and the [Library Reference](https://fpf.tools/Library.Reference:9.3.1) follow the result of that choice into the next round of learning and selection. Wider circulation can help when a useful variant rarely reaches the participants who need it. If they see it and keep changing it, find out what the change does for them before intervening.
