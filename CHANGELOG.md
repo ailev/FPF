@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — Which work can the project entrust to others?
+
+Start with what the team will still need to do after delivery, including later changes. [Compare the complete arrangements](https://fpf.tools/SYSE.24:4.6). You can identify which ones qualify even if the project has yet to decide how much to pay for an earlier result. To [choose what to investigate first](https://fpf.tools/SYSE.3:4.3), compare the cost and duration of each check and what the team could still do in time after each possible outcome. During integration, [work back from the time users need service again](https://fpf.tools/SYSE.11:4.1.1) to find the last opportunity to start recovery if a promised report never arrives.
+
+When several teams depend on a provider, [find out which can use one result](https://fpf.tools/SYSE.12:4.1) and how much work still falls due at once. [Derive terms the participants could negotiate](https://fpf.tools/SYSE.18:4.1.2) when alternatives shift work between them. While the [choice of product is open](https://fpf.tools/SYSE.22:4.1.6), ask which later changes the project would need under each option. If the aim is to save repeated work, [work out when the investment would repay its cost](https://fpf.tools/SYSE.23:4.1.5). A team that has to limit extra work even in a quiet year can choose differently from one seeking the lowest average effort. If the aim is to keep a future change possible, identify what would rule it out and the cost of keeping that option open.
+
 ## 14 December 2026 — Which design choices can teams make independently?
 
 When each team meets its limits but the system fails in use, [compare ways the parts could work together](https://fpf.tools/SYSE.5:4.1.1). Hold one team's choice fixed and vary the others. [Does the failure depend on the combination?](https://fpf.tools/SYSE.6:4.1) If it persists whatever the others choose, reconsider that part or the design. If some combinations work, compare setting limits for each team, selecting parts together and changing how they interact. [Check the evidence](https://fpf.tools/SYSE.7:4.1) for the combinations the teams can choose. Include changes between them when service has to continue. For example, [two settings can work well together](https://fpf.tools/SYSE.6:5) and still leave a gap in supervision if the teams install them in the wrong order.
