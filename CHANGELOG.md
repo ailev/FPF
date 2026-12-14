@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — Who gets to choose a way of working?
+
+**How does a practice spread?** To decide where to intervene, trace which variants reach participants, how recipients adapt those variants and which ones they can choose in their work. [C.36](https://fpf.tools/C.36:4) and the [Library Reference](https://fpf.tools/Library.Reference:9.3.1) follow the result of that choice into the next round of learning and selection. Wider circulation can help when a useful variant rarely reaches the participants who need it. If they see it and keep changing it, find out what the change does for them before intervening.
+
+**What did the explanation leave for its user to work out?** [EXD.3](https://fpf.tools/EXD.3:4.2) helps an author notice an inference that a reviewer made using knowledge the intended reader may lack. Decide when to change the wording, when to teach a useful way of reasoning and when to recover a missing premise. When shortening a task, check who still makes the choice and where its consequences matter. The [Library Reference](https://fpf.tools/Library.Reference:7.3) shows how a translation can silently settle a choice and how to [change viewpoints](https://fpf.tools/Library.Reference:7.3.1) when improving a flow of work.
+
 ## 14 December 2026 — What can we decide in advance and what must we observe first?
 
 **Design the division of decisions.** The [previous edition](https://github.com/ailev/FPF/commit/c99c545ccf1c7bf3533be1189b6a61bf9458befa) connected observation, choice and action. Start with the result you want to secure and ask which actions could still deliver it in time. For a guarantee, look for an action that works in every situation still possible when you have to choose. Where the actions conflict, [C.43](https://fpf.tools/C.43:4.2) shows how to find the information that would let you choose. [C.32.LCA](https://fpf.tools/C.32.LCA:4.4) helps decide whether each participant can pick a compatible action with the information available locally. Compare the cost and delay of deciding together with what it takes to keep local rules effective.
