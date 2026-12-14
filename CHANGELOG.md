@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — Which design choices can teams make independently?
+
+When each team meets its limits but the system fails in use, [compare ways the parts could work together](https://fpf.tools/SYSE.5:4.1.1). Hold one team's choice fixed and vary the others. [Does the failure depend on the combination?](https://fpf.tools/SYSE.6:4.1) If it persists whatever the others choose, reconsider that part or the design. If some combinations work, compare setting limits for each team, selecting parts together and changing how they interact. [Check the evidence](https://fpf.tools/SYSE.7:4.1) for the combinations the teams can choose. Include changes between them when service has to continue. For example, [two settings can work well together](https://fpf.tools/SYSE.6:5) and still leave a gap in supervision if the teams install them in the wrong order.
+
+The same question applies when the project depends on a provider or a specialist. If a review slips, [find out what has to wait](https://fpf.tools/SYSE.8:4.4) before changing the payment schedule. If a specialist can assess only part of the proposed operation, [ask what that assessment would let the project decide](https://fpf.tools/SYSE.9:4.1). For a restricted release, [establish why the findings apply to future operation](https://fpf.tools/SYSE.10:4.1.1) and how the team can stay within that range while delivering the promised result.
+
 ## 14 December 2026 — Can the proposed design support the intended use?
 
 **Could everyone keep their promises and still leave the user unable to finish?** Work back from the intended use to what each participant needs and when. [SYSE.16](https://fpf.tools/SYSE.16:4.1) separates the adequacy of an agreement from the ability to fulfil it. [SYSE.17](https://fpf.tools/SYSE.17:4.1) follows the effects of a response on other Systems. [SYSE.2](https://fpf.tools/SYSE.2:4.3) helps revise the design when simultaneous uses compete for the same resources.
