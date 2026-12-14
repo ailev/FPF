@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 14 December 2026 — What can several schools teach us together?
+
+**Build and test a shared argument.** The [earlier edition of 14 December](https://github.com/ailev/FPF/commit/5252ef583c4ce2710f8a01c4f5e87fa05887258b) explained how to discover missing schools and derive methods from their achievements. The revised [method of synthesis](https://fpf.tools/C.39.SMS:4.2) shows how to establish what the schools are reasoning about. Use the Library’s [ontics](https://fpf.tools/E.24:4) to recognize the same subject or establish what connects different subjects. Recover the foundations of the shared principle and the knowledge each discipline supplies. Where rules disagree, compare the decisions they support and the consequences of following each.
+
+* **Judge the gain you actually need.** [C.39](https://fpf.tools/C.39:4.3.3) and [F.0.2](https://fpf.tools/F.0.2:4.6) distinguish combining available results for one job from deriving a method across tasks. You can now [test a more compact explanation](https://fpf.tools/C.39.SMS:4.4) even when every individual decision was already known. A claim that the synthesis enables a previously unavailable choice calls for a further comparison with the best earlier combination.
+* **Reconsider who can make a choice.** Compare how you generate and justify alternatives when working on your own. When moving a choice to another agent, consider the tasks and information the agent will have after the change. The [worked comparison](https://fpf.tools/C.39.SMS:5.2) shows what carries from control design to choosing a technique in a community and where each field needs its own evidence.
+* **Check whether methods can work together before implementation.** [A.6.F](https://fpf.tools/A.6.F:4.3) now directs you to the functional view for inputs, outputs and ports. If a school calls a method a function, recover how it works. If it gives a signature, check what that declaration settles. A [functional grouping](https://fpf.tools/Library.Reference:6.2) can survive a change of method while the arrangement loses its way to start. When investigating actual operation, [A.3.4](https://fpf.tools/A.3.4:4.1) shows how to distinguish several reports of one change from several changes and when to investigate which work caused it.
+
 ## 14 December 2026
 
 **How can I tell what a method has to achieve before choosing it?** The previous edition often made the choice clear in a worked example. The revised passages show how to make it with your own evidence, and what to reconsider when the situation changes. Compared with [13 December](https://github.com/ailev/FPF/commit/69df9e4bd94a70c5f8a8b01779f13821beaf8edd), look for these changes.
