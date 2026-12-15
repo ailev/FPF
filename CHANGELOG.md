@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What should I find out before putting things right?
+
+An intervention may restore service, reveal a fault or erase the only evidence of it. [Work out what the response could still tell you](https://fpf.tools/C.28.CM:4.6.1) before deciding what to inspect. In [measurement](https://fpf.tools/C.16.RM:5.1), changing the apparatus can make it impossible to tell how much of an earlier reading came from the instrument’s offset.
+
+[Plan the investigation and the maintenance together](https://fpf.tools/MNT.3:4.1). See how long you can [wait for a report](https://fpf.tools/MNT.6:4) and [what a later investigator can still learn](https://fpf.tools/MNT.12:4). The [Library Reference](https://fpf.tools/Library.Reference:1.1.6) shows how to prove which inspections you can leave out and how a report that arrives after the work can change that answer.
+
 ## 15 December 2026 — What can an earlier test still tell you?
 
 A change in use can leave some results intact. [Work back from an earlier verdict](https://fpf.tools/C.41.UA:4.1) to see what it settles now. If the link between two logs is missing, [reconstruct what they establish together](https://fpf.tools/SIE.5:4.1.1). A correction to one entry can affect [a decision about other units](https://fpf.tools/SIE.11:4.1).
