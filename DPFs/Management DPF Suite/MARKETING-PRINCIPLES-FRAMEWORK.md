@@ -2073,7 +2073,11 @@ Observe performance where a difference changes action. A provider's delayed inpu
 
 For a design, return the connected route, its feasibility grounds and any decisions still needed for use. For a comparison, also return what distinguishes the routes under the requested criteria. For an operating promise, return what the parties are committed and able to supply, how the customer can obtain help and how the work continues. Communicate changes to those responsible for the offer and the work. Keep a condition visible for as long as another contribution relies on it. When a team's task finishes, identify which obligations remain under the applicable terms, who must fulfil them and which receiving contributions depend on them. Include obligations retained by the supplying team as well as those of receiving teams.
 
-Review the arrangement when the provider, the customer’s intended use, the conditions of access or delivery, support capability or relevant demand changes. Reuse current sufficient confirmations. A recurring mismatch can reopen the service construction or the commercial model through MKT.9/13. Return to MKT.14 when a change in the opportunities, joint work or commitments with selected customer organisations calls for a sustained programme or for revising one. The result remains an account of supported contributions, not a claim that the entire customer's outcome is under provider control.
+Review the arrangement when the provider, the customer’s intended use, access, delivery, acceptance criteria, support capability or relevant demand changes. If the customer asks for a different result, recover the terms for the orders in question. Can the customer already choose this option? If a change of terms is needed, who can agree to it, what have they agreed to and when does it take effect? Keep track of what each party still owes on the orders already placed.
+
+**What can we still promise?** Work back from what will now count as acceptable. Who will do the work, and what will let the customer tell whether the result is acceptable? When will they need each contribution? Reuse each confirmation that still covers the work and the occasion. When a change affects several contributors, check that they can meet the revised terms together (§§4.2–4.5). Obtain a fresh answer for any contribution the previous confirmation no longer covers. A provider can be ready to supply a change while the customer is still considering it. The parties can also have agreed to a change that the provider cannot yet deliver.
+
+A recurring mismatch can reopen the service construction or the commercial model through MKT.9/13. Return to MKT.14 when a change in the opportunities, joint work or commitments with selected customer organisations calls for a sustained programme or for revising one. State which contributions the provider can support and which parts of the customer’s outcome depend on others.
 
 ### MKT.11:5 - Archetypal Grounding
 
@@ -2092,6 +2096,12 @@ If the qualified substitute becomes unavailable, the trial's dependent promise m
 #### MKT.11:5.2 - Permission governed by the customer's organisation
 
 A reporting trial needs a sample supplied under the customer's access rules. The provider can supply a session and mapping assistance, but it cannot grant the customer organisation's permission. It obtains a precise return from the relevant authority, keeps the trial conditional while permission is pending and arranges a later session if the condition becomes effective. The customer's payment or the salesperson's commitment cannot substitute for that separate contribution.
+
+Now suppose permission has been granted for that sample. The original agreement covers a demonstration. The customer proposes a new test for accepting the work. A designated employee would generate the report from that sample with only the usual manual for guidance. Under the agreed terms, changing the test takes both parties’ approval. Until they agree, the demonstration is still due.
+
+Suppose the permission covers both activities during the booked session. The provider can rely on it for that session. Does the employee have an account, the manual and time to try? If a separate session is needed, check whether the permission covers it before promising that date. The access decision remains with the customer’s organisation.
+
+If the new test takes effect, check how the employee worked and compare the report with the agreed result (MKT.6:4.3–4.4). A correct report after a colleague supplied the next step would settle the question about the report’s contents. It would leave open whether the employee could produce it with just the manual.
 
 #### MKT.11:5.3 - A local seller makes the urgent offer possible
 

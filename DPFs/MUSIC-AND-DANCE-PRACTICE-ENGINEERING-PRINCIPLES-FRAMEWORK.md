@@ -1311,11 +1311,13 @@ For a historical question, trace the performance to the conditions that made it 
 | Memory and recurrence | Which embodied capability, repertoire, archive, curriculum, instrument setting, venue practice, or recurring event makes later recovery possible? |
 | Supporting environment | Which schools, ensembles, venues, platforms, instruments, software, providers, archives, or event series enable or constrain the other relations? |
 
-In one dance, bodily coordination, a response to a partner, execution of a figure, use of a
-style and participation in an event can coincide. Some of these actions also constitute a
-contribution to a continuing practice. In music, playing a phrase can form part of an ensemble performance.
-To establish how that phrase entered the ensemble’s repertoire, trace who retained it and
-how others came to perform it again. Distinguish that history from the composition of any one performance.
+**What would have to happen again?** Separate the actions that make up one performance from the way performers keep a practice going. An action can contribute to both. For example, in one dance, bodily coordination, a response to a partner, execution of a figure, use of a style and participation in an event can coincide. A partner who picks up the response and uses it elsewhere can help the practice spread.
+
+For a musical example, suppose an ensemble plays a phrase in response to a cue. A recording may show where the phrase fits in that performance. To explain how it entered the repertoire, trace who selected or repeated the phrase. Who kept it available, by what means and for whom? Could the original players bring it back without teaching anyone else?
+
+If the aim is for substitutes to enter on cue, find out what they use to recognize the cue and when they come in. Two players could learn from the same recording without learning from each other. A substitute could also play the phrase at a rehearsed time. Vary the timing of the cue in rehearsal. Does the entry follow it? That test can distinguish ways of playing. For the history of transmission, trace which sources each player used. To judge what a particular source contributed to learning, use a comparison that separates the effect of that source from prior skill and other help ([MDPE.17:3.5](#mdpe1735---establish-what-the-receiver-did)).
+
+When the performers change, keep the evidence for what the original group can reproduce. Check which parts of its practice the new performers can recover and which need further support.
 
 Use a suitable systems engineering result when a question concerns an instrument, venue, school, platform, archive
 or other engineered system. When changing or assessing a composition,

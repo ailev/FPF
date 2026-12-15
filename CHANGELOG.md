@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What can I still use from earlier work?
+
+[Keep the answer fixed and change how you obtained it](https://fpf.tools/Library.Reference:1.1.5). Would you make the same decision? Then keep the work fixed and change the question. For example, two readings agree. To [check for a calibration error](https://fpf.tools/Library.Reference:1.2), find out whether the comparison could have revealed a shared offset. You may already have the evidence, or the means to obtain it.
+
+The earlier conclusion in the [process improvement example](https://fpf.tools/Library.Reference:6.5.3.1) ruled out too much. In that model, at least 4.55% of units fall outside the limits when the operator chooses the setting independently of the disturbance. If the operator can measure and cancel one of two independent components of equal variance before it affects the output, the figure falls to 0.47%. Using the same mix of settings with readings from unrelated runs gives 10.25%. Check which observation informed each choice.
+
+When someone else takes over, [what have you already decided for them](https://fpf.tools/Library.Reference:4.3)? To [trace how performers learned a phrase](https://fpf.tools/MDPE.21:2.2), follow the sources they used. Knowing who kept it in the repertoire can leave that question open. When a customer [asks to change an acceptance test](https://fpf.tools/MKT.11:4.6), establish which terms apply to existing orders. [Specify the help allowed during the test](https://fpf.tools/MKT.11:5.2) before interpreting a successful result.
+
 ## 15 December 2026 — What can I start while I wait for a decision?
 
 The previous edition asked which work could go ahead without a reply. [Try each possible reply](https://fpf.tools/OPS.19:4.6) and work back from delivery. What would you have to start now? What would you have to leave available for someone else? The new print shop example shows when the dispatcher can send a list in advance and leave the next choice to the operator.
