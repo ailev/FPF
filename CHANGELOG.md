@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — Which choices can we keep open?
+
+[Find and use a synthesis](https://fpf.tools/Library.Reference:1.1.2) from a difficulty in your work, a familiar school or a general method. [Try to assemble a failure from parts of earlier successes](https://fpf.tools/C.39:4.3.4). [Decide what to settle together](https://fpf.tools/C.32.LCA:4.4) and which choices can wait. [Trace what happens when partners change](https://fpf.tools/C.36:4) even if each learned their part. [Find the first missing inference](https://fpf.tools/C.39.SMS:4.5) when the methods are available but you still have to work out how to connect their results.
+
 ## 15 December 2026 — What can users still choose after an update?
 
 [Follow a decision from one participant to the next](https://fpf.tools/C.43:4.3). What can the second participant tell about the first action? [Check whether each participant can choose a setting](https://fpf.tools/SYSE.53:4.5) using what they know in time, even when all the versions work together in pairwise tests. [Try the return to earlier software](https://fpf.tools/SYSE.34:4.6) with old and new records mixed. [Decide what to keep](https://fpf.tools/Engineering.Reference:24.3) when users will choose their question later. [Test whether an agent returns to unfinished work](https://fpf.tools/Engineering.Reference:24.10) when the archive still works but the reminder has gone.

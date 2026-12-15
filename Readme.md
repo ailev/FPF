@@ -51,6 +51,8 @@ The **[control mantra (FPF C.43)](https://fpf.tools/C.43)** connects assessment 
 
 A mantra presents logical dependencies in an order useful for explanation and recall. The present problem determines the order of thinking and work. The [Library's account of connected reasoning (Library.Reference:1.1)](FPF-LIBRARY-REFERENCE.md#libraryreference11---long-mantras-and-connected-reasoning) leads to developed connections in several fields. Read the full account to understand and adapt the method; use the short formula to recall it.
 
+**[Find and use a synthesis from the question you face](FPF-LIBRARY-REFERENCE.md#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face).** Start from a difficulty, a familiar school or a method you have already tried. For example, when partners change, how can you keep several ways of working without allowing their choices to conflict? Follow the same decision through control, cultural evolution and a change in how you reason.
+
 ## From a useful result to further development
 
 The Library is developing as a **methodology of open-ended development**. A result can make a previously unattainable problem approachable; working on that problem can expand both your capabilities and your ways of developing them. The aim is to keep that continuation possible, without a predetermined final level. This includes noticing limitations that have not yet become explicit problems, using existing knowledge, constructing missing methods, and passing useful capabilities and knowledge to others.
@@ -75,7 +77,7 @@ Recent editions and what they change for readers are recorded in the [FPF Librar
 
 ## What is available
 
-**FPF Core** contains 412 patterns in 20.023 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 412 patterns in 20.039 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
