@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — Which question should I ask first?
+
+[Find a long mantra and the reasoning it recalls](https://fpf.tools/Library.Reference:1.1). [Work out what to remember and what you can recover later](https://fpf.tools/C.39:4.3.4.1). [Follow a change of team](https://fpf.tools/Library.Reference:1.1.3) from the system’s use to the choice of evidence and back. When preparing a synthesis, [check whether the reminder lets practitioners find the question for themselves](https://fpf.tools/C.39.SMS:4.5.1).
+
 ## 15 December 2026 — Which choices can we keep open?
 
 [Find and use a synthesis](https://fpf.tools/Library.Reference:1.1.2) from a difficulty in your work, a familiar school or a general method. [Try to assemble a failure from parts of earlier successes](https://fpf.tools/C.39:4.3.4). [Decide what to settle together](https://fpf.tools/C.32.LCA:4.4) and which choices can wait. [Trace what happens when partners change](https://fpf.tools/C.36:4) even if each learned their part. [Find the first missing inference](https://fpf.tools/C.39.SMS:4.5) when the methods are available but you still have to work out how to connect their results.
