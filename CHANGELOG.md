@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What needs my attention while I can still do both jobs?
+
+[Engineer attention control for work with multiple demands](https://fpf.tools/C.44). Find out how a person, an AI agent or a team can tell where to look before knowing the answer. Work back from what has to succeed together. Decide when to protect ongoing work, change who observes it, give a reminder or leave it alone. [Check what the help displaced](https://fpf.tools/C.44:4.6), including work nobody thought to mention. [The two lines of reasoning](https://fpf.tools/C.44:4) cover arranging the work and doing it.
+
+[Changing branch or changing relation?](https://fpf.tools/A.6.3.RT.OE:4.3.1) See which assumptions to drop and what to keep. [Whose tomorrow?](https://fpf.tools/C.27.RTA:4.2) Recover the date when a report runs into someone else’s comments. [What did the agent expect its own action to cause?](https://fpf.tools/C.27.RTA:4.5) Check whether a forecast affected preparation, the response to the same feedback or both.
+
 ## 15 December 2026 — How can I notice a change in reasoning before anyone points it out?
 
 [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5) helps you decide which differences to follow as you think. What could look the same here yet change the answer or how I obtain it? Find the first point where carrying on as before would lose a choice, lead to a different conclusion or miss the method you are trying to learn. [The term sheet](https://fpf.tools/Library.Reference:7.3.2) distinguishes a change of grade, a change of branch and a change of relation. See when a reader can follow a jump without an extra cue and when a small shift needs marking.
