@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — When should I change how I reason?
+
+[Before trying again](https://fpf.tools/C.39:4.3.4), suppose the attempt succeeds. What would you still be unable to decide? Start with the choices you made separately. Find which of them have to hold together. Use that restriction to rule out whole families of designs, then try building one that meets it. [Two worked examples](https://fpf.tools/Library.Reference:7.3.3) show what changes when you learn the question later or can change what a device tells you.
+
+[If you change how you observe](https://fpf.tools/C.39:4.3.5), check whether you can still finish the job. Going back to all available actions can rescue a design. You can also establish which changes preserve every guarantee for a single remaining choice.
+
+[When an explanation gets easier to use](https://fpf.tools/EXD.3:4.2), find out whether the author helped you see the choice or made it for you. Before teaching the same operation in another language, [check what the learner can already carry over](https://fpf.tools/HCD.6.1:4.4). Estimate the time needed by [one person](https://fpf.tools/HCD.2:4.4) from what they can do already. To compare programmes for [an audience](https://fpf.tools/HCD.28:4.5), include learners who stopped early.
+
 ## 15 December 2026 — Who chooses what to do on a platform?
 
 [Testing self-service](https://fpf.tools/SYSE.25:4.4). Users can follow a written instruction and finish without calling a specialist. If users also need to know when to choose that operation, see what they do before the advice appears.
