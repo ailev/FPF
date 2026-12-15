@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — Who chooses what to do on a platform?
+
+[Testing self-service](https://fpf.tools/SYSE.25:4.4). Users can follow a written instruction and finish without calling a specialist. If users also need to know when to choose that operation, see what they do before the advice appears.
+
+[Choosing a default](https://fpf.tools/SYSE.26:4.2). Find out which uses the provider can distinguish in time. Test a proposed setting across all the uses that still look alike. If no setting covers them all, find out whether the provider needs more information or a change in what the service can supply.
+
 ## 15 December 2026 — What needs my attention while I can still do both jobs?
 
 [Engineer attention control for work with multiple demands](https://fpf.tools/C.44). Find out how a person, an AI agent or a team can tell where to look before knowing the answer. Work back from what has to succeed together. Decide when to protect ongoing work, change who observes it, give a reminder or leave it alone. [Check what the help displaced](https://fpf.tools/C.44:4.6), including work nobody thought to mention. [The two lines of reasoning](https://fpf.tools/C.44:4) cover arranging the work and doing it.

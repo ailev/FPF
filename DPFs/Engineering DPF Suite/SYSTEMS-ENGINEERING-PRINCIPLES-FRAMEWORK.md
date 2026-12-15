@@ -11758,7 +11758,12 @@ Keep the implementation increment coherent. For example, to trace a tested packa
 
 Retain current provision when the comparison supports it. Choose a bounded repair when evidence already distinguishes it and its conditions can be met. Choose a probe when its attainable result could change the choice enough to justify its cost and delay; use C.11.DUA when that comparison is unresolved. Specify what the probe will hold comparable, what it observes, and how its possible outcomes change the next action.
 
-Choose a representative attempt, compare two repaired interactions or exercise a costly failure. Try to make the proposed explanation fail. For example, if the change is meant to let practitioners proceed unaided, give them an attempt in which they must choose the operation themselves. If a guide supplies that choice, the trial has exercised an assisted service. Find out whether that service is itself a useful option and what keeping the assistance available would cost.
+Choose a representative attempt, compare two repaired interactions or exercise a costly failure. Try to make the proposed explanation fail.
+
+- **Can users complete the work through self-service?** Identify the part they should be able to finish without individual help from the provider. Keep the instructions and tools they will have. Check whether users obtain a usable result and whether anyone at the provider has to intervene in that case, even behind the interface.
+- **Can users choose the operation themselves?** Find where the choice arises. What has a guide, a default or a helper already decided? To test the user’s choice, keep the evidence and tools available there and observe what the user does before supplying the answer. Include a case that calls for a different operation ([SYSE.46:4.2](#syse4642---construct-representative-contrasts)).
+
+Instructions can specify the operation and still allow self-service. A user can also choose an operation and need a specialist to perform it. If the offer promises both, check that users can choose and finish in the same attempt. Compare the benefit of any assistance with the cost of keeping it available.
 
 Identify who can authorize the trial or change. If the decision has to wait, say which information, capability or permission is missing and who could supply it. Continue work that can proceed independently.
 
@@ -11790,6 +11795,8 @@ If the comparison removes identity confusion but slow or unreliable feedback rem
 
 Suppose the team tries six pairs of matched attempts. In two pairs the first transfer fails on both routes. The existing route needs two manual checks to identify the tested packages. The repaired route returns the identity in all six attempts, including both failures, without a new manual check by the provider. Where the transfer failed, the developer can now locate the tested package and retry its transfer under the existing recovery procedure. Rebuilding could produce different bytes. Count both failed transfers even though identification succeeded.
 
+Here is a separate example of testing the developer’s choice. Try two transfers with missing acknowledgements. The receiving service lets developers inspect its record for each transfer. In one case it confirms that the transfer failed before taking effect. In the other it confirms receipt of the tested package. Under the recovery procedure the developer can retry the first transfer and avoid repeating the second. A screen that prescribes the right action in each case could support self-service in both. To see whether developers can work out which action to take, let them consult the records before showing that advice.
+
 To decide whether to retain this local repair, the provision owner compares twelve planned attempts over the next quarter. The following bounded estimates cover preparation, use, producer/consumer identity maintenance, assistance and recovery. For the repair, the estimate also covers keeping the manual route available and using it for the anticipated failures. Unchanged build and testing Work is equally supported in both arrangements. The provider's available windows can meet the task deadlines; the eight-hour allowance below is additional to its protected commitments.
 
 | Local arrangement | Practitioner effort | Provider effort and provision |
@@ -11817,6 +11824,7 @@ Frequent users, articulate experts and platform maintainers can dominate observa
 - Failed, abandoned and unsupported attempts are visible where they can change the choice.
 - Waiting, work, error and transferred support burden are not collapsed into one favorable number.
 - For each proposed improvement the team can explain how the result would change, what else has to work with it and what observation would overturn that explanation.
+- For a self-service claim, which work can users finish without individual help? If users are also to select an operation, what evidence shows who made the choice?
 - The comparison covers attainable repairs, existing commitments and the resources available for the same work. Use SYSE.24 to compare complete ways to obtain the result.
 - The decision identifies what to retain, change or test, who can authorize it and when to reconsider. Where a choice remains open, the team can identify what would settle it.
 
@@ -11916,7 +11924,17 @@ Build a feasible interaction around the choices users and providers are meant to
 
 Compare these forms for the same supported task. Ask which decisions users must understand, how often assistance is needed, what happens under a legitimate variant, and what support must remain available. A documented procedure can be the thinnest sufficient path when its users can follow it and its providers can support it. An automated wrapper may be thinner in the user interface while moving considerable integration and recovery work into the provider. Include that work in the comparison.
 
-Choose what to hide by asking which decisions the user needs to make. Suppose two legitimate uses give the provider the same request. Could they need different settings to give a usable result? If so, find out whether the provider can derive the setting from the available configuration. Otherwise ask the user for the distinction, or arrange qualified assistance. For example, different operating ranges can call for different measurement procedures. If the instrument model allows both ranges, ask which range the measurement has to cover. Offer a default when its applicability is known and identify the route for other uses. If users combine the capabilities differently, explain which checks on the whole result they will need to repeat and what support they can obtain.
+**Which settings can the provider choose?** Leave the user the decisions their work calls for. For each choice entrusted to the provider, start with what the provider will know when the setting has to be fixed. Given the request and the available configuration records, which supported uses are still possible? To guarantee a usable result, find one setting the provider can select in time that works for all those uses. Check the remaining choices in turn with the information each participant will have then (§4.1, [C.43:4.2](https://fpf.tools/C.43:4.2)).
+
+If a use has no suitable setting, more information about which use is intended cannot fix that. Change what the service can supply or revisit its limits and commitments.
+
+If each use has a suitable setting but none works for all, try one candidate. Which uses rule it out? What could the user, a configuration record or a specialist tell the provider in time to distinguish those uses from the rest? For each possible reply, check whether one setting covers the uses still possible. If a reply leaves too many possibilities for one setting, repeat the comparison while there is time. Include the case where no reply arrives in time.
+
+For example, a laboratory has to reserve one fixture for a test. The request identifies the instrument. The requester knows which of three operating ranges applies. The laboratory can reserve any available fixture qualified for that range. Only fixtures 1 and 2 qualify for range A, 2 and 3 for B, and 1 and 3 for C. All three are available. Each pair of ranges shares a fixture, yet any fixed choice fails for one range.
+
+Fixture 3 works for B and C. Only A would rule it out. The laboratory can ask “Is the test in range A?” For a “yes”, reserve fixture 1. For a “no”, reserve fixture 3. If no answer arrives, the laboratory still lacks grounds for either reservation.
+
+Use this comparison to decide what the interface needs to ask. Offer a default only for uses it covers. If users may choose another setting, show them how. When users combine capabilities, explain which checks on the whole result they will need to repeat and what support they can obtain.
 
 Use SYSE.28 to place a check or safeguard where it can protect the action that depends on it. Find out which operation has to wait if the check is unavailable and what work can continue. To change the rule or who may grant an exception, return to the authority responsible for it.
 
@@ -11985,7 +12003,7 @@ The final description states that qualification is for obtaining and using the p
 
 For a physical example of preserving the user’s choice after interruption, consider a destructive test. A request names component configuration C4, the intended operating range and the measurement needed for an engineering decision. The returned booking confirms a slot. To use a later measurement the engineer needs to know which specimen was tested, the setup and the applicable measurement qualification. If the test report is missing, ask the operator what happened to the specimen and whether a result can be recovered. Establish whether another specimen could answer the same question and who can authorize its use before consuming one.
 
-In both examples, choose what to return by asking which actions the user can still take. If two outcomes call for different actions, give the user a way to tell them apart or provide assistance that can resolve the difference.
+In both examples, choose what to return by asking which actions the user can still take. Apply §4.2 from the user’s side. What can the user tell in time from the reply and their own records? Can they choose an action that lets them finish in every case still possible? If the answer depends on what happened, make that difference visible in time or provide assistance that can resolve it.
 
 
 
@@ -11995,7 +12013,8 @@ Evidence from frequent expert users can hide the difficulties of infrequent user
 
 ### SYSE.26:7 - Conformance Checklist
 
-- The design identifies who supplies the inputs, which choices remain with users and which settings the provider can derive. The design shows how long users will have the results they need together and whether the task can finish in that time.
+- Who supplies the inputs and who makes each choice? Where the provider promises a suitable setting, check it against every supported use still possible at the time of choice. What could the user do with each reply?
+- The design shows how long users will have the results they need together and whether the task can finish in that time.
 - Users can distinguish acceptance, progress, intermediate completion and a usable returned result.
 - Users can tell an invalid input from a legitimate use outside the offer or a failure to deliver an agreed service. Each has a workable response or an identified gap.
 - The recovery procedure accounts for partial effects, earlier success and uncertainty before a retry or cancellation.
