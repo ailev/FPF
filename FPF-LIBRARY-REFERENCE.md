@@ -66,6 +66,7 @@ This Reference explains how that language is organized and why its boundaries ma
     - [Which structural coordinates do I need to track?](#libraryreference732---which-structural-coordinates-do-i-need-to-track)
     - [How can I combine ways of thinking and learn when to switch?](#libraryreference733---how-can-i-combine-ways-of-thinking-and-learn-when-to-switch)
     - [How will the reader know how to reason here?](#libraryreference734---how-will-the-reader-know-how-to-reason-here)
+    - [What should I keep from an unsuccessful attempt?](#libraryreference735---what-should-i-keep-from-an-unsuccessful-attempt)
 - [A worked connection across the Library](#libraryreference8---a-worked-connection-across-the-library)
   - [Different contributions to one useful result](#libraryreference81---different-contributions-to-one-useful-result)
   - [What a changed condition sends back](#libraryreference82---what-a-changed-condition-sends-back)
@@ -172,6 +173,7 @@ When [building a synthesis](FPF-Spec.md#c39sms42---build-the-common-ontology-aro
 | Question | What connects the answers | Where to work it out |
 | --- | --- | --- |
 | When should I change how I am thinking, even before I have a solution? | Suppose my attempt succeeds. What could I do with the result? What would I still be unable to decide? Find the choice hidden in several attempts, derive what it must achieve and use that to build another method. | [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) and [§7.3.3](https://fpf.tools/Library.Reference:7.3.3). |
+| What should I keep from an unsuccessful attempt? | What can I build on? Where does it work already? Which cases cannot all be handled the same way? What could I find out in time to choose between methods? What would I need to recover if my purpose changed? | [C.39:4.3.4.2](https://fpf.tools/C.39:4.3.4.2), [CMP.4:4.3.1](https://fpf.tools/CMP.4:4.3.1) and [§7.3.5](https://fpf.tools/Library.Reference:7.3.5). |
 | How can I keep my place when several relations matter at once? | Which differences affect my conclusion? What am I following now? At a change of direction or subject, what can I still use? What should take me back to an unfinished question? | [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5), [expressing and recovering a line of reasoning](https://fpf.tools/A.6.3.RT.OE:4.3.1) and [where a reader needs a signal](https://fpf.tools/A.6.3.NAR:4.3.1). |
 | How can a practice spread and still work as participants change? | Trace what reaches each participant, what each reproduces or changes and who can choose. Which choices fit when they work together? What becomes available for the next participants to learn or change? | [Cultural evolution and cultural-evolution engineering (C.36:4)](https://fpf.tools/C.36:4) and [the shared repertoire (§9.3.1)](https://fpf.tools/Library.Reference:9.3.1). |
 | Which results from several schools can I use and revise together? | Recover the subject each school works on. Find a dependence one leaves fixed and another can vary. Derive their recommendations and find which would change together. | [Build and revise a methodological synthesis (C.39.SMS:4.3–4.5)](https://fpf.tools/C.39.SMS:4.3). Where earlier methods suffice, [find the entry to the missing contribution](https://fpf.tools/C.39.SMS:4.5). |
@@ -440,6 +442,7 @@ A physical account constrains admissible model relations. Mathematical construct
 * **Can I choose one action that will work?** [MMP.8:4.4](https://fpf.tools/MMP.8:4.4) constructs a choice for each observation. [CMP.11:4.2](https://fpf.tools/CMP.11:4.2) tests whether the proposed means can distinguish cases that need different responses. If they cannot, consider changing the earlier action or observation.
 * **Can I use fewer observations?** If you need to identify the input exactly, decide which cases can take more questions. [CMP.11:4.3](https://fpf.tools/CMP.11:4.3) helps you work out which groups a yes/no test would have to distinguish, or show why saving a question on one case would cost another case more.
 * **Can I keep giving exact answers as things change?** [A.3.3.PI:4.2](https://fpf.tools/A.3.3.PI:4.2) helps you find what a prediction has lost. For a finite set of states and deterministic operations, [MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1) finds the fewest groups that preserve those answers and the available operations when only operation names arrive. [CMP.10:4.3](https://fpf.tools/CMP.10:4.3) helps you choose what to store and what to obtain with each update.
+* **Can I build the operation I need?** [§7.3.5](https://fpf.tools/Library.Reference:7.3.5) shows how to decide what to change when a record lets you calculate exactly what you want to happen but you still need a way to bring it about.
 
 The ability to act can survive a loss of information that defeats prediction. Establish which result the work calls for before paying to recover everything.
 
@@ -1533,6 +1536,55 @@ The judgement concerns the relation between the presentation, its use and an abi
 | `UTS.Explanation.ReasoningPrerequisite`, edition `2026-12-15` | **Reasoning prerequisite of a presentation**. In teaching, ask *What does this explanation assume I already know how to work out?* Cite the relation above when choosing a presentation, relating passages or deciding what to teach before the point of use. |
 
 The interpretation above is the reference scheme for `SenseCell.Explanation.ReasoningPrerequisite.2026-12-15`. The initial naming decision `NC.Explanation.ReasoningPrerequisite` uses *prerequisite* in the sense of preparation available before use ([EXD.1:4.2](https://fpf.tools/EXD.1:4.2)). *Representational competence* can name a person's capability. *Reading difficulty* can arise even when the reader has the relevant ability. To show that an additional prerequisite actually bars access, establish what the intended reader can do with the available help and where they cannot proceed. *Paradigm* suggests more than the single operation we can often establish here. Reconsider the name if it leads authors to exclude a reader without checking the available ways of reasoning, or to mistake an intended learning outcome for prior preparation.
+
+#### Library.Reference:7.3.5 - What should I keep from an unsuccessful attempt?
+
+*Could I build on what I got? Could I use this method just where it works? What would I need to learn in order to choose it? If the whole approach fails, what defeats every attempt?*
+
+When I work alone, even a note to myself can settle the wrong question. Marking each attempt “failed” tells me which ones to set aside as finished solutions. It leaves me little to think with. Before choosing a better record I can ask **what I want to do with the failures**. I can try to construct an operation by extending them. I can also look for something every operation would leave unchanged and ask whether that rules out the result I need. The second inquiry can tell me what to try building next.
+
+**Example of inventing a method.** A revolving display can start at any of six positions numbered 0 through 5. The drive can advance it one position at a time in numerical order, wrapping from 5 to 0. I have time for at most two advances before opening. Any of 1, 2, 4 and 5 will do. I can fit a reader that sees a mark at the starting position once, before the first move. I can choose the mark at each position. It is the only information I can get about the start. Reading is reliable and takes no time away from moving. With no reading I have to use the same number of advances for every start. Can I guarantee a suitable display without a reader? If I need one, how few distinct marks will do?
+
+**Building by trials.** Start by leaving the display alone. Where does that fail? Only at 0 and 3. Try one advance from each of those positions. Both work. Now I know a question worth asking before moving. “Is the display at 0 or 3?” Mark those positions A and the rest B. Advance once on A, stay on B. This constructs a solution with two marks. I have yet to show why I need both.
+
+**Reasoning from what cannot change.** Imagine starting with a copy of the display at every position. Give them all the same command. They still occupy all six positions. Every further common command preserves that fact. So long as I cannot distinguish starts, some copy will show 0 at opening. Even a longer series of advances would fail. I need a way to give different commands. I can now go back to construction and look for a difference between starts that would let me do so. Together the arguments give the minimum.
+
+**Keeping the task and changing the record.** Write the final position as `end(i,k) = (i+k) mod 6`, the remainder after dividing the start plus the number of advances by six. Keep each start beside its results.
+
+| Start | Stay | Advance once | Advance twice |
+| ---: | ---: | ---: | ---: |
+| 0 | 0 | 1 | 2 |
+| 1 | 1 | 2 | 3 |
+| 2 | 2 | 3 | 4 |
+| 3 | 3 | 4 | 5 |
+| 4 | 4 | 5 | 0 |
+| 5 | 5 | 0 | 1 |
+
+To **construct**, take the first column of results and go across its failing rows to find a command that serves both. To **prove the limit**, read down a column. Its entries are all six positions. Adding one modulo six just permutes them. I can change the way I reason without changing the table. I could also carry out either argument in words. The table has done the arithmetic for these moves. I still have to choose which relation to follow and what to infer from it.
+
+**Changing the observations on offer.** Suppose instead that I can fit only two standard detectors. One reports only even or odd. The other reports only whether the start is in the first half (0, 1, 2) or the second. Each reading is exact and available once at the start. Neither reduces the time for advances. The detectors have the same positive cost. Do I need both?
+
+Look down each column for failures. Staying fails at 0 and 3, one advance at 2 and 5, two advances at 1 and 4. Take one start from each pair. Those three starts together defeat every command, although any two share a command that works. There are eight such triples. A detector worth trying must split at least one of them. I can settle the choice without listing all eight.
+
+* The first detector leaves 0, 2 and 4 together. No command works for all three.
+* The second leaves 0, 1 and 2 together. Again every command fails somewhere.
+* Together they leave four groups. Advance twice for either pair (0 and 2, or 3 and 5). Stay for the single starts 1 and 4. Both detectors are necessary and together they suffice.
+
+**Changing the purpose.** Now only positions 1 and 4 will do. Read across the same rows again. Starts 0 and 3 need one advance, 1 and 4 need none, 2 and 5 need two. Each start has just one acceptable command within two advances. In the original design I can keep A and its command. I need a third mark C at 2 and 5. Of the four positions marked B, at most two can keep the same mark because they now need different commands in pairs. Two replacements are enough.
+
+**Changing the information available.** In the detector design, 0 and 2 still look alike and now need different commands. Suppose a third detector reports only whether the start belongs to {0, 3}. It splits both remaining pairs. I still need the old detectors. Without the parity reading, 1 and 2 look alike. Without the second detector, 2 and 4 look alike.
+
+Now change what the third detector reports. If it gives the remainder after dividing the start by three, it tells me whether the start belongs to {0, 3} **and** tells me whether the other starts need zero or two advances. That detector alone suffices.
+
+**Changing the time available.** Return to the three yes-or-no detectors. If reading all three leaves time for only one advance, even knowing the start perfectly cannot get me from 2 to a suitable position in time.
+
+**Returning to my earlier work.** Suppose I kept the marks, command counts and the fact that the original design worked at every start. Could I have derived the new commands from that alone? A drive stepping the other way would also have passed the original test. From 0 it would now need two steps instead of one. I need to recover the direction. A drawing of the drive can suffice if it still applies and I have time to work out the effects again. The old table already gives them.
+
+If the change comes as a surprise, I can recover that fact without ever having intended to revisit it. If I was already waiting for the final choice of positions, I have another problem. While fitting the display I have to remember to check the choice before fixing the marks in place. I can put the check where I release the layout for printing. A timely reminder alone cannot tell me which way the drive turns.
+
+**Back to developing a method.** What I treat as an object of thought changes with the inquiry. In construction I extend a partial method and find where its effects will serve. In a proof by an invariant I consider a whole family at once and seek a property preserved by every permitted operation. A failure common to the family can lead me to change what I observe or what I can do. To learn whether either way of reasoning is habitual, I need to see which one I reach for in other problems before anyone suggests it ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)).
+
+[Selecting observations](https://fpf.tools/C.39:4.3.4.2) lets me use a proved impossibility to reduce the work of trying combinations. [Constructing programs](https://fpf.tools/CMP.4:4.3.1) shows when I can safely drop an attempt while still looking for a solution. [Remembering and acting in time](https://fpf.tools/A.15.8:4.2.1) helps me decide what to keep, what I can recover and when to arrange a reminder.
 
 ## Library.Reference:8 - A worked connection across the Library
 

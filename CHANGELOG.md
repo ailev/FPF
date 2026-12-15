@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What should I keep from an unsuccessful attempt?
+
+When you are inventing a method, two attempts that failed in exactly the same cases can still be worth developing in different ways. [CMP.4](https://fpf.tools/CMP.4:4.3.1) shows how to find an instruction sequence that reveals the difference. [C.39](https://fpf.tools/C.39:4.3.4.2) uses a proof that one course cannot serve all cases to help you choose what to observe. The [Library Reference](https://fpf.tools/Library.Reference:7.3.5) follows the work from the first failure through a change of purpose and a return to your own notes.
+
 ## 15 December 2026 — What does my explanation assume the reader can work out?
 
 [Choose a way of reasoning before you write or revise](https://fpf.tools/Library.Reference:7.3.4). Find what a reader would have to learn just to follow the proposed account. Try another way to reach the conclusion and check that it still covers the difficult cases. [Explanation design](https://fpf.tools/EXD.3:4.1.1) shows how to build the alternative. [Narrative](https://fpf.tools/NSTD.3:4) follows the reader across separately written passages. [Human capability development](https://fpf.tools/HCD.6.1:4.4) helps you decide which operation deserves practice and what the learner can already choose.
