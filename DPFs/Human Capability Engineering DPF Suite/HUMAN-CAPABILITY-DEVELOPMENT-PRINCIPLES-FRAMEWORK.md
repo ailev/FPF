@@ -3182,6 +3182,12 @@ When the question concerns independent action, preserve the learner’s response
 
 If support belongs to the task, preserve the supported first response and the help received. If safety or another material consequence requires the provider to interrupt, retain the last safe action and the reason for stopping. Distinguish the help planned, permitted, available, received and used where the conclusion depends on it.
 
+**Does the preparation already give away the choice?** Start one step before the response. What could the learner have chosen from the material as first presented? Compare it with what they would get on the job. Look for work already done in selecting, ordering or grouping that material. If the learner is meant to do that work, give them access to the underlying facts and leave that choice open. If the job normally supplies the selection, judge the learner’s use of it.
+
+For example, a teacher wants to find out whether a planner notices a conflict between jobs. A calendar showing every booking gives the planner times to compare. A calendar filtered to just the two competing bookings can point out which pair to inspect before the teacher says a word. The filtered view can still be useful for learning how to resolve the conflict. To observe recognition, use fresh schedules with the usual access to the bookings. Include one in which the jobs can proceed together and one in which they compete for the same time. Leave the planner to find which bookings matter (HCD.12:4.2).
+
+When you return to an earlier attempt, recover the material the learner could see **then**. A view you can recreate today may include later changes. Use available evidence about what the learner saw and did. If you can establish only that a hint was available, leave open whether the learner used it.
+
 #### HCD.9:4.3 - Observe the Changeable Action
 
 Compare the attempt with the criterion and its evidence. Locate the smallest relevant action that helps explain the observed success or difficulty, such as selecting a source, checking a configuration, calculating, requesting help, refusing unsafe work or adapting a decision. State any uncertainty that remains and preserve plausible alternatives when the observation cannot distinguish them.
@@ -3192,7 +3198,7 @@ An error may concern access, support, arithmetic, domain knowledge, fatigue or a
 
 Make the feedback usable for this learner and attempt. Include the following information where it is needed.
 
-- the requirement or criterion and the observed part of the attempt;
+- the criterion for the work, its basis and what the learner actually did;
 - what remains useful and should be preserved;
 - any error, uncertainty, missing check, or unsupported relation that needs attention, or the grounds for retaining the action;
 - the smallest cue, question, example, explanation, or correction information suitable for the learner and task;
@@ -3200,6 +3206,8 @@ Make the feedback usable for this learner and attempt. Include the following inf
 - the provider, channel, timing, support boundary, and any consequence or escalation.
 
 Choose feedback timing from the purpose, risk and error. Intervene at once if continuing would be unsafe, disclose protected data, cause irreversible harm or rehearse a critical error. In a safe task, allow enough of the first response to reveal the learner’s reasoning when that observation matters.
+
+**What if you also have to finish the job?** Agree in advance how to recognize the point beyond which waiting would cost the result. If you will be occupied elsewhere, arrange how you will notice it in time. A reminder to the coach can preserve the opportunity to intervene without directing the learner’s attention to the answer. Allow for time to see what the learner has done and act on it (C.44:4.1–4.2). If the work cannot wait for that, secure the result and use another occasion for the part of the attempt you could not observe. Keep any mandated checks in force.
 
 A demonstration, replay, marked interval, changed model or partner response can make the relevant difference accessible. The learner can show its use through a new action, perceptual choice or adjustment. Require words when explaining is part of the target or needed to settle the question. Keep the subject criterion even when a competent performance has no complete verbal description.
 

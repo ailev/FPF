@@ -282,6 +282,8 @@ A practical way to expose ambiguity is to ask: “If this attempt reveals that t
 
 Agree what information the helper receives, how it will be used and who will receive the result. Where support and evaluation coincide, explain that relationship before inviting candour. A useful arrangement may separate confidential problem-solving from a formal assessment, share only agreed task evidence, or use another qualified performer. Explain what can remain confidential and what the applicable rules require you to disclose.
 
+**Can you use the same evidence for a new decision?** Try to answer the new question from what actually happened, including who chose the work, who could see the relevant facts and what the helper had already supplied. Where a different allocation of work would give the same record, look for evidence from the point where the actions would have differed. Check whether that evidence is available for this use and who can make the new decision. If that person could authorize a new attempt, what choice would the participant still have to make in it?
+
 For voluntary participation, establish consent from the participant’s applicable agreement. Membership and the sponsor’s enthusiasm do not establish it. For an employee or contracted provider, distinguish an existing obligation from optional participation. Use the governing rule to settle a question of rights, or obtain the missing decision from its holder.
 
 #### IS.1:4.4 - Agree a support undertaking that fits the receiving work
@@ -289,6 +291,8 @@ For voluntary participation, establish consent from the participant’s applicab
 Choose a result that meets the undertaking the parties can agree to. If they agree to start with part of the work, establish what it supplies and who remains responsible for the rest. For a failed source lookup, this might mean establishing where it failed, agreeing on a permitted repair and making the repaired route available to the reviewer on the next case. A meeting is useful where it supplies the needed contribution.
 
 Establish which inputs and contributions a feasible undertaking needs. Look for a smaller arrangement when it would help the recipient make a choice or meet a constraint. Check that they can be supplied together at the relevant time. If they cannot, compare changing the first result, rescheduling, obtaining another supplier, using a qualified incumbent or stopping.
+
+**Try the agreement with the helper doing the job perfectly.** What would the recipient still have to do, and what would they still have a chance to do? Reconsider the allocation if the helper would remove the very opportunity someone undertook to provide. When delivery and an attempt are both promised, find out how long the recipient can try while a qualified person can still finish in time. OCE.18:4.2 shows how to work out the timing. Obtain agreement to any change in who may act, the time reserved or the result promised. A feasible arrangement becomes an undertaking through the parties’ actual terms or decisions.
 
 Agree the reach of the undertaking. When a first attempt is useful, agree what it can settle and what commitments extend beyond it. A short engagement can end with a repaired condition. An inquiry can return a qualified question or an established finding, with a decision available when needed. A larger implementation promise needs a workable support strategy and provision. Use IS.3 where either remains open.
 
@@ -312,9 +316,11 @@ The parties rewrite the request:
 
 > For the next two eligible packages, make the current source available, make the challenge recipient and response clear, and observe whether the analysts can complete the check under those conditions. The support practitioner arranges and examines this attempt. The source owner repairs access. The manager authorizes the protected review interval. The technical lead retains the source-validity judgement and release authority.
 
-If the attempt identifies a missing recognition or comparison operation that the analyst needs to learn, the practitioner gives that later-work requirement to a qualified learning provider. For these two packages, examine whether the analysts have access and time for the check, whether a challenge reaches the technical lead, and how the lead responds.
+If the attempt identifies a missing recognition or comparison operation that the analyst needs to learn, tell a qualified learning provider what the analyst will need to recognize or compare in later work. For these two packages, examine whether the analysts have access and time for the check, whether a challenge reaches the technical lead, and how the lead responds.
 
 The manager also asks for individual rankings from these observations. The helper explains what the two-package attempt can establish about support conditions. Comparing analysts would require a suitable assessment and legitimate use of the information. The manager can obtain those or retain the original purpose.
+
+Suppose the manager now wants to assign one analyst to find outdated sources without the lead pointing them out. The two new packages both cite current editions. Who discovered a problem and when? If the lead supplied both replacements before the analysts saw the packages, the final citations tell us little about who would have noticed an outdated source. An analyst who checked whether the replacements support the claims may have made a different, valuable judgement. Look for evidence that the analyst spotted the problem before anyone singled out the reference. If necessary, use a fresh package with the usual sources. Let the analyst decide which references to question. Establish who may use the observations and who may assign the work. A finding that access was restored can stand even when independent recognition is still in doubt.
 
 #### IS.1:5.2 - Make a review practice workable without acquiring the specialty
 

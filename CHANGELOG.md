@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — How long can I let someone try and still deliver on time?
+
+The preceding edition showed why getting help and learning to do the job can call for different arrangements. The [forecasting example](https://fpf.tools/Library.Reference:9.3.2.1) now follows both through a change in available hours. [Check what the helper agreed to do](https://fpf.tools/IS.1:4.4), then [work back from the deadline](https://fpf.tools/OCE.18:4.2). A colleague can sometimes prepare without giving away the answer. Late access to the records or a shared terminal can rule that out.
+
+Before assigning similar work, [check what the person noticed before a hint](https://fpf.tools/HCD.9:4.2). Even a calendar filter can pick out the conflict for them. If you want to use an earlier assessment for a new decision, [check what the evidence establishes and who may use it](https://fpf.tools/IS.1:4.3). When an AI assistant answers correctly, [try giving the same message two readings](https://fpf.tools/Library.Reference:9.3.4) to see what the wording leaves open.
+
 ## 15 December 2026 — What should I find out before putting things right?
 
 An intervention may restore service, reveal a fault or erase the only evidence of it. [Work out what the response could still tell you](https://fpf.tools/C.28.CM:4.6.1) before deciding what to inspect. In [measurement](https://fpf.tools/C.16.RM:5.1), changing the apparatus can make it impossible to tell how much of an earlier reading came from the instrument’s offset.
