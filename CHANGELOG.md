@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What does my explanation assume the reader can work out?
+
+[Choose a way of reasoning before you write or revise](https://fpf.tools/Library.Reference:7.3.4). Find what a reader would have to learn just to follow the proposed account. Try another way to reach the conclusion and check that it still covers the difficult cases. [Explanation design](https://fpf.tools/EXD.3:4.1.1) shows how to build the alternative. [Narrative](https://fpf.tools/NSTD.3:4) follows the reader across separately written passages. [Human capability development](https://fpf.tools/HCD.6.1:4.4) helps you decide which operation deserves practice and what the learner can already choose.
+
 ## 15 December 2026 — Which question should I ask first?
 
 [Find a long mantra and the reasoning it recalls](https://fpf.tools/Library.Reference:1.1). [Work out what to remember and what you can recover later](https://fpf.tools/C.39:4.3.4.1). [Follow a change of team](https://fpf.tools/Library.Reference:1.1.3) from the system’s use to the choice of evidence and back. When preparing a synthesis, [check whether the reminder lets practitioners find the question for themselves](https://fpf.tools/C.39.SMS:4.5.1).

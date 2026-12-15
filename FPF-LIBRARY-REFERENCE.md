@@ -65,6 +65,7 @@ This Reference explains how that language is organized and why its boundaries ma
     - [When should I follow a case or watch a section of the flow?](#libraryreference731---when-should-i-follow-a-case-or-watch-a-section-of-the-flow)
     - [Which structural coordinates do I need to track?](#libraryreference732---which-structural-coordinates-do-i-need-to-track)
     - [How can I combine ways of thinking and learn when to switch?](#libraryreference733---how-can-i-combine-ways-of-thinking-and-learn-when-to-switch)
+    - [How will the reader know how to reason here?](#libraryreference734---how-will-the-reader-know-how-to-reason-here)
 - [A worked connection across the Library](#libraryreference8---a-worked-connection-across-the-library)
   - [Different contributions to one useful result](#libraryreference81---different-contributions-to-one-useful-result)
   - [What a changed condition sends back](#libraryreference82---what-a-changed-condition-sends-back)
@@ -1479,6 +1480,59 @@ If I have to use an existing device, [MMP.8:4.4](https://fpf.tools/MMP.8:4.4) he
 **What still needs practice?** Go back to the point where someone first identified which decision had to serve several uses. Did I make that discovery, or did the wording or diagram give it to me? Try another task with the ordinary means available, before anyone identifies the decision. If I can find it and derive the restriction in familiar language, I can try just learning to read and write the other expression. If I can do the work only once the decision is pointed out, practise finding it while there is still time to change it. If I can explain the restriction but cannot build a method, find what operation or information is missing. If the evidence arrives too late, try delaying the choice or arranging to obtain the evidence earlier.
 
 [EXD.3:4.2](https://fpf.tools/EXD.3:4.2) helps separate what a change of expression revealed from what the author worked out for me. For human learning, [HCD.6.1:4.4](https://fpf.tools/HCD.6.1:4.4) helps test the learner's choice, [HCD.10:4.5](https://fpf.tools/HCD.10:4.5) helps decide which practice can be skipped and [HCD.2:4.4](https://fpf.tools/HCD.2:4.4) compares time for that person. For a learning product, compare designs for the intended audience ([HCD.28:4.5](https://fpf.tools/HCD.28:4.5)). For an AI agent, ask [what it can now execute](https://fpf.tools/Library.Reference:9.3.4).
+
+#### Library.Reference:7.3.4 - How will the reader know how to reason here?
+
+*What can I already do with the subject? What would I have to learn just to use this explanation? Could I arrive at the same decision another way? What would I lose?*
+
+The specialist who supplies a conclusion, the author who explains it and the person who has to reach it next time can reason quite differently. I can occupy all three roles when I write a note to myself. To design a new account, first work through the question the recipient faces, with the means available to that person. To improve an existing one, try to do this from the beginning of the account. Look for the first point where you needed knowledge of how the answer would turn out.
+
+**Which way of reasoning will carry the explanation?** Ask what the recipient can start with, how they can produce alternatives, what would justify accepting one and how they could tell when to stop. Put a second way beside it if the first asks for a skill you cannot count on. Keep the facts available at each decision and the choices the reader is to make. [EXD.3:4.1.1](https://fpf.tools/EXD.3:4.1.1) shows how to find the operation that would have to change.
+
+A useful way to develop the second account is to turn a reason for rejecting one proposal into a way of finding another. Ask how far the same objection reaches. Which proposal is the first one it would let through? If a different objection defeats that proposal, what could you rule out next? To prove you missed nothing, account for everything you passed over. When several alternatives have no such order, a reason to reject one may tell you nothing about the rest.
+
+**Example of choosing before writing.** We are preparing a short guide for coordinators. They can read each team's calendar and explain a refusal. We have no grounds for assuming they can construct an intersection of several sets of intervals. The guide should let them find the earliest instant at which all teams can authorize a handover, or explain why there is none. For both approaches use a fixed, finite group with at least one team. Their calendars cover the same closed period. Each calendar lists finitely many windows including their endpoints. There may be breaks or even no openings. Only simultaneous availability matters.
+
+* A specialist can form each team's set of possible times, intersect the sets and take the least member if the intersection is nonempty. The shorter “Combine everyone's availability and find the earliest common time” leaves the method open. It could also introduce the guide below.
+* If each team can offer a time, the writer could ask for each team's earliest offer and take the latest of those times. Nothing earlier could work. If a team has gone off duty by then, the writer has a lower bound and still needs a way to continue. A single common opening in a worked example could hide this difficulty.
+
+**A short guide for the coordinators in this example**
+
+> **When can everyone authorize the handover?**
+>
+> You need every team in a finite group at one instant. Their availability alone decides whether a time works. Use complete calendars and the same clock for the whole group. Agree on a period with a beginning and an end, both included. For each team list only the available windows within that period. Each list is finite and may be empty. Both ends of each window count. Handover takes no time in this problem. Treat the calendars as fixed for the comparison.
+>
+> **Find the first time worth trying.** Start at the beginning of the agreed period. If everyone is available then, you have your answer.
+>
+> **Use a refusal.** Choose any team that is unavailable at the time you are trying. If it has no later opening in the agreed period, no time remains that can work for everyone. Otherwise move to that team's next opening. Check all the teams there, including those that accepted the previous time. Keep going until all accept or a team has no opening left.
+>
+> **Why can you skip the intervening times?** The team that made you move would refuse every one of them. Each move takes you to a strictly later opening. There are only finitely many. So the first time everyone accepts is the earliest possible one. If you run out of openings, the refusals together explain why the handover cannot take place in the agreed period.
+>
+> **Example of why you must check again.** Our period runs from 9:00 to 15:00. One team offers 9:00 to 10:00 and 13:00 to 15:00. A second offers 11:00 to 14:00. We start at 9:00. The second team takes us to 11:00. The first now takes us to 13:00. Both accept. If the second team's window ended at noon instead, it would have no opening left when we reached 13:00.
+>
+> **Back to your calendars.** When a team rules out a time, find out how long its refusal lasts. Keep the team and the stretch of time it ruled out if you will need to explain the result. If the teams have to work together for a while, first establish which *start times* each calendar permits for the full duration.
+
+**Back to designing an explanation.** In the first approach the reader reasons about sets of times and constructs their intersection. In the guide the reader searches in time order, eliminating intervals. We chose this mode of reasoning because the coordinators already know how to read a refusal from one calendar. Now they can use it to generate a new proposal. The proof uses the same time for everyone and covers every skipped time. It explains why *any* team that objects will do. A script that names the team to ask at each step would do this choosing for the reader. If the coordinator needs all the common windows, stopping at the first success leaves that job unfinished.
+
+**Was it a change of language or of reasoning?** In this example, consider two further changes. Describe the intersection in words or write it with symbols. Either version can ask for the same construction. Draw the calendars or read their entries aloud. Either way I can try successive openings instead. I can discover this second method while thinking alone. I can also discover that my own note, “move on when busy”, has lost the reason why I may skip a time. If I need to reconsider a refusal later, I will want the calendar and the grounds for that refusal. If I meant to check again when the schedule changed, I also need to notice the change in time (§7.3.3).
+
+**How do I apply this comparison in other fields?** Compare the first operations the two accounts make available, the new proposals they let the practitioner construct and the grounds for stopping. That comparison gives you a way to choose an account or decide which operation to teach. To identify a person's habitual paradigm of thinking, investigate which operations and grounds they use on different tasks while alternatives are still open ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)).
+
+**Follow the reader through the whole text.** What did each part actually leave available at the first decision that uses several of them? [NSTD.3:4](https://fpf.tools/NSTD.3:4) helps to find an extra inference created by combining the parts. [NSTD.7:4](https://fpf.tools/NSTD.7:4) applies that question when a generator drafts separate passages. For a lesson, follow the choice into the [exercise the learner actually receives](https://fpf.tools/NSTD.8:4.1). Its title can give away a decision the explanation left open. [HCD.6.1:4.4](https://fpf.tools/HCD.6.1:4.4) helps you tell what a learner can already do, what a display or a hint supplies and which way of reasoning deserves separate practice.
+
+##### Library.Reference:7.3.4.1 - A reasoning prerequisite of a presentation
+
+**Which ability does this account assume?** Name the operation, the part of the account that relies on it and the work the recipient is to do with the help then available. For example, “The specialist's instruction to construct the entire intersection assumes I can combine sets of time windows to find every common window. I can read each calendar separately.” The same person may be able to find the first joint opening by following refusals. In general, show a second adequate way to do the work before calling the prerequisite an extra one introduced by the presentation.
+
+The judgement concerns the relation between the presentation, its use and an ability. Changing the recipient can change whether they have that ability. Keeping the recipient and changing the purpose can change which ability the account assumes. Requiring the reader to learn an operation later leaves the question of what they can use at entry open.
+
+**Term entry for explanation design, narrative and teaching.** In these uses apply the same interpretation. Fix the question, what the reader must work out, the point of use and the resources already available. Consider a way through the account that would justify the result at the promised scope. Name the ability the reader must bring to that way of reasoning. If another adequate route through the same presentation needs no such ability, limit the claim to the first route. [EXD.3:4.1.1](https://fpf.tools/EXD.3:4.1.1) gives the test.
+
+| UTS entry | Name and use |
+| --- | --- |
+| `UTS.Explanation.ReasoningPrerequisite`, edition `2026-12-15` | **Reasoning prerequisite of a presentation**. In teaching, ask *What does this explanation assume I already know how to work out?* Cite the relation above when choosing a presentation, relating passages or deciding what to teach before the point of use. |
+
+The interpretation above is the reference scheme for `SenseCell.Explanation.ReasoningPrerequisite.2026-12-15`. The initial naming decision `NC.Explanation.ReasoningPrerequisite` uses *prerequisite* in the sense of preparation available before use ([EXD.1:4.2](https://fpf.tools/EXD.1:4.2)). *Representational competence* can name a person's capability. *Reading difficulty* can arise even when the reader has the relevant ability. To show that an additional prerequisite actually bars access, establish what the intended reader can do with the available help and where they cannot proceed. *Paradigm* suggests more than the single operation we can often establish here. Reconsider the name if it leads authors to exclude a reader without checking the available ways of reasoning, or to mistake an intended learning outcome for prior preparation.
 
 ## Library.Reference:8 - A worked connection across the Library
 
