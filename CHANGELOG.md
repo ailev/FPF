@@ -2,6 +2,22 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — How can I notice a change in reasoning before anyone points it out?
+
+[Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5) helps you decide which differences to follow as you think. What could look the same here yet change the answer or how I obtain it? Find the first point where carrying on as before would lose a choice, lead to a different conclusion or miss the method you are trying to learn. [The term sheet](https://fpf.tools/Library.Reference:7.3.2) distinguishes a change of grade, a change of branch and a change of relation. See when a reader can follow a jump without an extra cue and when a small shift needs marking.
+
+[Can I recover how to reach the answer?](https://fpf.tools/A.6.3.RT.OE:4.3.1) Even when you recover a whole diagram, you can miss where to start, whose choices to compare and which way to follow the links. Learn when to show the turn, when another view of the same material helps and when to recover missing evidence. [Check the whole path](https://fpf.tools/C.39:4.3.5) when each step looks right but depends on a different assumption.
+
+[Find a choice hidden in an instruction](https://fpf.tools/F.19:4.3.1). Recover how to make it before introducing an example. Check the explanation against the original problem for missing connections and unintended restrictions. [The approvals example](https://fpf.tools/A.6.3.NAR:4.3.1) corrects the earlier account. Either order can work even when a shared resource prevents overlap.
+
+[Relate the Timing of Work across a System and Its Creators](https://fpf.tools/C.27.RTA:4) connects the effect in use to what a creator can still do. When do you actually have to commit to one alternative? Sometimes you can start work before you know which alternative to take. To prepare for a future choice, work back from the intended effect to the latest useful observation. Then check whether the people who can act will actually have the evidence and the means in time.
+
+[Return Results to the Original Question](https://fpf.tools/C.39.QR:4.6) now helps you find where part of a request went missing. Even a plan carried out perfectly can leave out work the recipient needs. [Choose help with remembering](https://fpf.tools/A.15.8:4.2.1) when a timely return or recall of the earlier decision is the difficulty.
+
+[What does the response show?](https://fpf.tools/C.2.8:4.5) A correct answer can leave open which dependency the reader understood. Find the first choice where two readings would lead to different work, then check what the reader had grounds to do.
+
+[Which time are we discussing?](https://fpf.tools/C.39:4.3.5) Follow the system in use, the work of its creators or the development of their methods, even when the periods overlap. [Check what you remember and when you need to act](https://fpf.tools/A.15.8:4.2.1). Distinguish a change of mind from a correction to the [plan](https://fpf.tools/A.15.2:4).
+
 ## 15 December 2026 — How do I keep track of an argument with several uses for one result?
 
 [Work back from a decision to its grounds, then follow the result to the other questions that depend on it](https://fpf.tools/C.39.QR:4.6). A change can call for checking several decisions even when only one answer changes. [Explain the connections](https://fpf.tools/A.6.3.NAR:4.3.1) so the order of the account leaves the performer free to choose among the available ways of working. [Check the wording at the next use](https://fpf.tools/F.19:4.3.1), including across a figure or a section break.
