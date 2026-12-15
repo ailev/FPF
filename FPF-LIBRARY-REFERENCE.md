@@ -21,6 +21,7 @@ This Reference explains how that language is organized and why its boundaries ma
     - [Find and use a synthesis from the question you face](#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face)
     - [Which question should I ask first?](#libraryreference113---which-question-should-i-ask-first)
     - [Which decisions do I need to revisit together?](#libraryreference114---which-decisions-do-i-need-to-revisit-together)
+    - [What can I still learn from an earlier test?](#libraryreference115---what-can-i-still-learn-from-an-earlier-test)
   - [Holonic thinking across different kinds of whole](#libraryreference12---holonic-thinking-across-different-kinds-of-whole)
     - [Related forms of thinking retain their questions](#libraryreference121---related-forms-of-thinking-retain-their-questions)
     - [Use and translate the terms through their subject](#libraryreference122---use-and-translate-the-terms-through-their-subject)
@@ -291,6 +292,35 @@ Consider two proposals. The archive proposes to tell the second person only whet
 **Back to choosing what to revisit.** In your own work, hold the promised result fixed while changing who can learn what. Restore their information and change the promise. Then look for a choice that satisfies the new promise with the new information. Two separate successes can depend on incompatible arrangements. [C.39.SMS:4.6](https://fpf.tools/C.39.SMS:4.6) follows this question across methods.
 
 A change to a test's meaning can reach everyone who relied on the tested property. A change to one customer's use can leave the test result intact. Follow the claim to its uses ([SIE.11:4.1](https://fpf.tools/SIE.11:4.1)). Work back from the unit in service and the time that matters to the decision ([SYSE.13:4.4](https://fpf.tools/SYSE.13:4.4)). For deployed software, check which configuration the running process actually loaded ([SYSE.41:4.1](https://fpf.tools/SYSE.41:4.1)). If you intend to revisit a decision, arrange a reminder where you can still change it. If a new question arises later, what evidence would let you recover what actually happened? A record adequate for an earlier choice may leave that question open ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
+
+#### Library.Reference:1.1.5 - What can I still learn from an earlier test?
+
+*What decision am I making now? What did the test establish then? What else could have produced the answer I kept? Would that difference change my decision? What can I recover, what must I still do, and when will I lose the chance?*
+
+**Start with a question that has just occurred to you.** You may have had no reason to ask it at the time. Identify the unit, the occasion and what the test could distinguish. Work back from a recorded verdict through the rule that produced it ([C.41.UA:4.1](https://fpf.tools/C.41.UA:4.1)). Then try using the underlying observations for today's decision. When the answer depends on which test concerns which unit, compare the accounts the records support together ([SIE.5:4.1.1](https://fpf.tools/SIE.5:4.1.1)).
+
+**What should I keep if I can still choose?** Suppose I know which questions might come up. Try keeping just the old answer. Hold fixed what the person consulting the record will also know then. What could vary without changing the old answer? If two cases look the same at the time of use and call for different answers to the same question, the record has to distinguish them.
+
+For a finite list of questions you have to answer from the record alone, start with the cases giving one old answer. Split them whenever a later question gives different answers. Continue until each group gives one answer to every question. Keep enough to identify the group. Repeat for each old answer. The old answer will tell you how to interpret the extra information. If you can keep the observations themselves, compare the effort and the range of questions you could answer.
+
+**Example of a change in what we ask.** Return to the drives in §1.1.3. Suppose I now know which drive was installed. Its report says it passed. Here the technician compared a measured torque at one speed with a limit of 50 N·m. A reading at or above the limit passed. The comparison and attribution are reliable. I now want to know whether the recorded reading reached 60 N·m. Readings of 52 and 63 would both have earned the mark. They give different answers. Can I get the original reading? Had I asked about 40 N·m instead, the old pass would have settled it. Neither answer tells me what the drive can deliver at another speed.
+
+**Now change when I ask, still in the example.** Go back to the test station. It is still possible to read each measurement. I am preparing reports before I know which drive will be installed or which of those three limits will apply. Only the limit will change, with the test speed and the meaning of the reading fixed. I can keep the readings if permitted. Suppose instead that each report keeps the old pass or fail and has space for one more yes or no. For a given drive and test, only these two marks will tell me anything about the reading. I can recover the drive identity, the test speed and the rule for interpreting the marks. Can I make that enough?
+
+| Earlier comparison at 50 N·m | What that leaves open | Extra question to answer while I have the reading |
+| --- | --- | --- |
+| Failed | Below 40, or at least 40 but below 50 | Did it reach 40 N·m? |
+| Passed | At least 50 but below 60, or at least 60 | Did it reach 60 N·m? |
+
+At the later decision I can now answer any of the three questions for a drive whose report I have. Each drive could have given a reading in any of the four ranges. Any two ranges differ on at least one answer, so each report must allow four different combinations of marks (§7.3.3). Asking just the extra question about 60 for every drive would lose a distinction among failures. When I read a report, the old verdict tells me which question the second mark answers. Both marks have to refer to the same test. A later question about 55 could split one range again.
+
+**When do I return?** Suppose I intend to review the result when the customer chooses a limit at 16:00. The test station clears the readings at noon. Preparing and checking the extra marks takes ten minutes at the station while the readings are available. From 11:45 to noon I have to help a colleague elsewhere. If I do both jobs myself, I have to start the ten minutes by 11:35. A reminder at 11:50 would reach me before the readings disappear and still leave me unable to do both jobs.
+
+Suppose I see the readings at 11:30 when I sign the reports. I can put the comparison there and check that the intended recipient can recover both answers. For the review I arrange to receive the customer's decision where I am working. When it arrives I still have to notice it, recover which unit and limit now apply and use the right report. If the customer has changed the speed as well, I have to revisit the engineering argument.
+
+**Return to your own work.** Separate the last opportunity to secure evidence from the last opportunity to use it. If these are different occasions, arrange for each contribution where it can still be made ([C.27.RTA:4.4](https://fpf.tools/C.27.RTA:4.4)). Try the return during the competing work. What did the agent notice and remember, what did a service supply, and did both jobs get done? [C.44:4.3](https://fpf.tools/C.44:4.3) helps choose the support. A previously unplanned question can be answered from a surviving trace. A planned return can fail even when the trace is complete ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
+
+Finally, follow the changed premise to the decision. A new interpretation can call for another calculation on the old reading. A change to the unit can call for other evidence. An agreement may call for a witnessed run even when the technical answer is known. Establish what can be shared before scheduling separate work ([SYSE.19:4.1.2](https://fpf.tools/SYSE.19:4.1.2), [C.2.6:4.1.1](https://fpf.tools/C.2.6:4.1.1), [MNT.15:4](https://fpf.tools/MNT.15:4)).
 
 ### Library.Reference:1.2 - Holonic thinking across different kinds of whole
 

@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What can an earlier test still tell you?
+
+A change in use can leave some results intact. [Work back from an earlier verdict](https://fpf.tools/C.41.UA:4.1) to see what it settles now. If the link between two logs is missing, [reconstruct what they establish together](https://fpf.tools/SIE.5:4.1.1). A correction to one entry can affect [a decision about other units](https://fpf.tools/SIE.11:4.1).
+
+[Identify the comparison that matters](https://fpf.tools/SYSE.19:5.4) before repeating a test. Check what an [independent assessment](https://fpf.tools/C.2.6:4.1.1) would detect and [which operations several jobs can share](https://fpf.tools/MNT.15:4). For a service, distinguish [the result for the whole period](https://fpf.tools/SYSE.36:4.6) from the result for one user. A change in routing can expose [an untested interaction](https://fpf.tools/SYSE.41:4.4) between unchanged processes.
+
+The [Library Reference](https://fpf.tools/Library.Reference:1.1.5) shows how to preserve a useful answer before the readings disappear and arrange a return to the decision during other work.
+
 ## 15 December 2026 — Which guarantees survive a change of instruments?
 
 Replacing an instrument can tell each participant more about the situation in some cases and still cost the team a guarantee. [C.32.LCA](https://fpf.tools/C.32.LCA:4.4.1) shows how to compare two arrangements for a whole class of jobs and find a lost capability. It also shows how to work out what one participant must tell another to keep a choice open. [C.43](https://fpf.tools/C.43:4.3) brings the comparison back to what each participant can know in time. [C.39](https://fpf.tools/C.39:4.3.5) connects it to the case of one decision maker.
