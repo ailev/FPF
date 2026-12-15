@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What can users still choose after an update?
+
+[Follow a decision from one participant to the next](https://fpf.tools/C.43:4.3). What can the second participant tell about the first action? [Check whether each participant can choose a setting](https://fpf.tools/SYSE.53:4.5) using what they know in time, even when all the versions work together in pairwise tests. [Try the return to earlier software](https://fpf.tools/SYSE.34:4.6) with old and new records mixed. [Decide what to keep](https://fpf.tools/Engineering.Reference:24.3) when users will choose their question later. [Test whether an agent returns to unfinished work](https://fpf.tools/Engineering.Reference:24.10) when the archive still works but the reminder has gone.
+
 ## 15 December 2026 — When should I change how I reason?
 
 [Before trying again](https://fpf.tools/C.39:4.3.4), suppose the attempt succeeds. What would you still be unable to decide? Start with the choices you made separately. Find which of them have to hold together. Use that restriction to rule out whole families of designs, then try building one that meets it. [Two worked examples](https://fpf.tools/Library.Reference:7.3.3) show what changes when you learn the question later or can change what a device tells you.
