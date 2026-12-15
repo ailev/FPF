@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — What can I start while I wait for a decision?
+
+The previous edition asked which work could go ahead without a reply. [Try each possible reply](https://fpf.tools/OPS.19:4.6) and work back from delivery. What would you have to start now? What would you have to leave available for someone else? The new print shop example shows when the dispatcher can send a list in advance and leave the next choice to the operator.
+
+[Check who has authority to act](https://fpf.tools/C.43:4.3) and [when that authority applies](https://fpf.tools/C.32.LCA:5.2). For example, an editor receives a change at 15:25 and approves the extra cost at 15:35. A 15:30 cutoff allows this if it applies to receipt of the request. If it applies to approval, the editor needs the request earlier or a faster way to approve it.
+
+When revisiting a schedule, [find the first operation that needs the result](https://fpf.tools/OPS.10.2:4.2). The earlier calculation in OPS.10.2 assumed the result was needed at the start of the next job. If only the last hour of a review needs the evidence, you can [allow more time to supply it](https://fpf.tools/OPS.10.2:5.1) without delaying delivery. If someone has to interrupt another job, [allow time to recognize the call and obtain any further permission](https://fpf.tools/OPS.8.2:4.3). [Decide what will bring them back to the unfinished work](https://fpf.tools/OPS.8.2:4.5) while there is still time.
+
 ## 15 December 2026 — How long can I let someone try and still deliver on time?
 
 The preceding edition showed why getting help and learning to do the job can call for different arrangements. The [forecasting example](https://fpf.tools/Library.Reference:9.3.2.1) now follows both through a change in available hours. [Check what the helper agreed to do](https://fpf.tools/IS.1:4.4), then [work back from the deadline](https://fpf.tools/OCE.18:4.2). A colleague can sometimes prepare without giving away the answer. Late access to the records or a shared terminal can rule that out.

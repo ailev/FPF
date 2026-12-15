@@ -2611,12 +2611,12 @@ Recover the protected service → choose an auxiliary unit → construct its int
 
 Name the protected work, the event that can call the resource, and the condition that counts as ready. Readiness includes the capability, access, configuration and inputs needed for the next protected action. Moving a person back to a workstation may precede readiness if the person still needs a handover or must reconstruct the situation.
 
-Distinguish two common requirements:
+**When does the service need to be ready?** The answer changes how you assess an interval.
 
-- Be ready by a known time, with no earlier call included in the selected protection.
-- Be ready within a stated delay after a call that can arrive while auxiliary work is running.
+- For a fixed start, work back from the time the resource has to be ready.
+- For a response within a stated delay, identify the event that starts the clock. If an agreement sets that delay, use the event it specifies. When could a call come during the auxiliary work?
 
-A job that fits the first requirement may fail the second. Also retain the amount and duration of protected service needed after the return; a prompt start alone may not satisfy the commitment.
+Work that fits before a fixed start can still leave the team unable to respond to an earlier call. In either case, check how much service the team can sustain after the return and for how long.
 
 Separate capacity needed for this protection from capacity left over after it. An idle interval does not establish either amount. If several services rely on the same reserve, retain their relevant joint demand through OPS.10.1. Use OPS.12 to identify the human demands, recovery and relief conditions the allocation must preserve. Establish actual capability and availability from evidence for this work and period.
 
@@ -2641,17 +2641,17 @@ Retain effects outside the suspended activity. Stopping an AI computation does n
 
 #### OPS.8.2:4.3 - Construct the return to protected work
 
-Starting from a possible call, follow the actual operations until the protected resource is ready. Include detection, remaining work before a permissible interruption, preservation or disposal of auxiliary work, resource release, movement or handover, and restoration of the protected configuration or context.
+For a call, follow the actual operations from the event that starts the clock until the resource is ready. For a fixed start, work back from readiness to find when to initiate the return. How long does it take to detect a call or notice the time and recognize that the work has to stop? Is the performer already authorized to interrupt the work? Include any time still needed to secure that decision, reach a stopping point, preserve or discard unfinished work, release the resource, move or hand it over and restore the protected configuration or context.
 
-For a simple serial return with immediately available supporting resources, the elapsed time is:
+For a simple serial return with the supporting resources immediately available, add the times of the operations that apply.
 
-**return delay = detection delay + remaining time to interruption + release time + transfer time + protected-work restoration time.**
+**Return delay = detection and recognition time + time to obtain any further authorization + time to reach a permissible interruption + time to save or discard work and release the resource + transfer time + time to restore readiness.**
 
-Use each duration once. For example, a stop procedure that already saves and releases the auxiliary state does not need a second saving allowance.
+Count each duration once. For example, if stopping already saves the work and releases the resource, the time to stop covers both.
 
 Where operations can overlap or must wait for a performer, tool or access window, construct their precedence and resource placement through OPS.10.2. Adding durations alone then does not determine the return time. End the schedule when the protected work is ready to start. Include any restoration still required after a pause or transfer.
 
-Compare the resulting readiness with the protected requirement. For an anytime-call claim, cover the states in which the auxiliary work may be interrupted, including its longest indivisible segment and consequential calls during setup. For a known-time requirement, place completion and restoration before that time. Keep the information available when each decision must be made; an arrangement cannot choose the right auxiliary start using a later call's timing.
+Will the resource be ready in time for the protected work (§4.1)? If a call can come at any time, check how long the return can take from each stage of the auxiliary work, including setup and the longest segment that cannot be interrupted. For a fixed start, allow enough time to finish or interrupt the auxiliary work and restore the resource by that start. Use the information each participant can have at the time of the decision. For example, in a replay, choose when to start the auxiliary work before looking up when the next call came.
 
 Use a bound, a finite set of scenarios or a joint probability model according to the service question. A typical transition time does not establish a maximum or a percentile. OPS.10.1 supplies the corresponding uncertain-capacity comparison. If a material duration remains unknown, retain what the comparison does establish and decide whether obtaining a better estimate could justify or change the choice enough to warrant the work.
 
@@ -2669,11 +2669,23 @@ Choose the simplest adequate arrangement. The choice may favor a short useful un
 
 #### OPS.8.2:4.5 - Operate the start, recall and resumption conditions
 
-Before starting, establish that the protected service is covered under the selected conditions, the auxiliary unit can use the interval, and the recall or finish signal will reach the performer or controller in time. The existing queue and work instructions can carry the arrangement.
+Before starting the auxiliary work, check that it can occupy the interval while the protected service remains available when needed. The existing queue and work instructions can carry the arrangement.
 
-On recall, execute the selected interruption and restoration, then start the protected action when its inputs are ready. If the supporting resource or restoration condition has changed, apply an available authorized alternative or refer a proposed change of commitment to the party entitled to decide it. Base the new timing on conditions that can actually be provided.
+**How will you know when to stop?** Work back from readiness through the return in §4.3. For a fixed start, find the last usable stopping point and how the performer will recognize it in time. For a call, how much time is left to recognize it? What will the performer or controller be able to tell by then? Include a late or missing message if that can happen.
 
-When protected work permits auxiliary resumption, recover its actual state and any changes that occurred during the interruption. Continue from a still-valid checkpoint, revise the plan, restart or discard the unit according to the chosen arrangement. Preserve already incurred work and effects in that decision.
+**Could you begin before you know?** What preparation is allowed in every case the performer still has to consider? Try it in the schedule. When the performer can tell the cases apart, is there time to finish in each one? If no reply comes, what action is still allowed and protects the service in every case that remains possible? If the actions have to differ before the performer can tell the cases apart, find out who can distinguish them and whether they can decide or inform the performer in time (C.43:4.3, 5.2).
+
+Check who may release the resource. A standing rule can let the performer interrupt the work on recognizing the occasion. If someone else decides, include the time to reach that person, obtain the decision and communicate it to the performer. Check the return again with that delay (C.32.LCA:4.7–4.8).
+
+Establish in advance how late a change can still help and who may authorize it. If a resource or the work needed to restore it has changed, check the time again. Use an authorized alternative that still fits. If the service itself would have to change, take that question to whoever can decide it.
+
+If you plan to resume, decide before you leave what will bring you back in time. Count any time spent setting up a reminder or leaving a note in §4.3. The note might tell you where you stopped even if nothing prompts you to open it.
+
+On recall, carry out the selected interruption and restoration. Start the protected action when its inputs are ready.
+
+**When can you resume the auxiliary work?** Once the protected service can spare the resource again, find out where the auxiliary work stopped and what has changed since. Continue from a still-valid checkpoint, revise the plan, restart or discard the unit as the applicable rules or agreements allow. Account for work already done and any effects it has had.
+
+**What happened during the interruption?** This question can arise later even for work nobody planned to resume. Look for evidence of what the earlier action set in motion. For example, a saved plan can show what someone intended to send. To establish what the recipient actually received, follow the message to them ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
 
 Reopen the arrangement when call timing, service demand, resource access, capability, auxiliary stopping behavior, restoration or repeated interruption costs change. Stop elaborating once the operation has a usable choice under the conditions it needs to protect.
 
@@ -2681,27 +2693,31 @@ Reopen the arrangement when call timing, service demand, resource access, capabi
 
 #### OPS.8.2:5.1 - Practice during an operator's reserve interval
 
-An already-qualified operator has a 45-minute interval during which a call can require a return to protected service within five minutes. Once back, the operator and required equipment can sustain that service. A proposed practice exercise uses an independent training setup and can be stopped at short points.
+**Example of working back from a response time.** An already-qualified operator has a 45-minute interval in which to practise. Whenever a service call comes during that interval, the operator has five minutes from the call to be ready at the protected workstation. Once back, the operator and equipment can sustain the service. The exercise uses a separate training setup and has frequent stopping points. The operator may stop on recognizing a service call.
 
 The constructed timing assumptions are maximum durations under this arrangement:
 
 | Return operation | Minutes |
 | --- | ---: |
-| Detect the call | 1 |
+| Detect and recognize the service call | 1 |
 | Reach a stopping point and leave the needed resumption note | 1 |
 | Move to the protected workstation | 1 |
 | Recover its current situation and prepare the next action | 2 |
 | Total, with these operations serial and no additional waiting | 5 |
 
-This exercise fits the stated response requirement. The calculation does not establish its learning value; its practice and feedback still need to serve the selected development question.
+With these bounds the operator can be ready within five minutes of the call. To judge the exercise's learning value, check what the operator can learn through the practice and feedback (§4.4).
+
+**Could the operator tell when to leave?** Suppose a warning and a recall sound alike. Under the standing rule the operator continues practising on a warning and can interrupt the exercise only on a recall. If the operator can tell which it is by reading a message within the first minute, the timing stands. Now suppose the operator can first tell the messages apart three minutes after the call. Suppose the remaining four minutes of work can begin only after recognition and all four are needed on this call. The operator will be ready after seven minutes. The dispatcher could label the two messages at the outset. Check whether the operator can notice and use that distinction within the first minute while practising.
+
+**What could the operator do while waiting?** In a different exercise, the operator records progress at a regular pause. Suppose that minute of work also prepares the resumption note, costs no practice time beyond the scheduled pause and leaves only the move and workstation preparation after a recall. Suppose the signal sounds at the start of the first minute. The pause occupies the second. If the operator learns which message it is by the end of that pause, the three remaining minutes suffice. If the operator has to wait until then to begin the note and needs the full four minutes in sequence, the response takes six minutes in all. Check where a call can fall relative to the pauses before promising this result for the whole interval.
 
 A live lesson with a 25-minute segment that cannot be left can exceed the entire five-minute allowance before transfer or restoration begins. Its fit within the 45-minute interval does not make it suitable for this anytime-call protection.
 
-Now suppose an allowed call requires the full minute to detect the call, one minute to stop and leave the resumption note, one minute to move and five minutes to restore the workstation, in the stated serial order. This response takes eight minutes and misses the five-minute requirement. If eight is only the sum of separate upper bounds, establish which delays can occur together before rejecting the exercise. Preparing a faster handover changes the arrangement. Include its time and cost when comparing that option with another activity or keeping the reserve free.
+**What if the return itself takes longer?** Suppose a call takes one minute to recognize, followed by one minute to stop and leave the resumption note, one minute to move and five minutes to restore the workstation. This return takes eight minutes and misses the deadline. If eight is only the sum of separate upper bounds, establish which delays can occur together before rejecting the exercise. Preparing a faster handover changes the arrangement. Include its time and cost when comparing that option with another activity or keeping the reserve free.
 
 #### OPS.8.2:5.2 - A free machine but an unavailable setter
 
-A machine must be ready for its protected job at 09:30. There is no earlier-call requirement in this case. An auxiliary trial needs five minutes of setup by a setter, twenty minutes of unattended machine time and five minutes of restoration by that setter. The setter is available from 09:00 to 09:20 and then from 09:40. The protected job's operator is available at 09:30.
+A machine must be ready for its protected job at 09:30. Readiness for an earlier call is unnecessary here. An auxiliary trial needs five minutes of setup by a setter, twenty minutes of unattended machine time and five minutes of restoration by that setter. The setter is available from 09:00 to 09:20 and then from 09:40. The protected job's operator is available at 09:30.
 
 The durations total thirty minutes. Setup at 09:00–09:05 and running at 09:05–09:25 leave restoration waiting until 09:40–09:45. The trial does not fit the protected start.
 
@@ -2715,13 +2731,13 @@ A protected computation needs an accelerator and its memory. A background job us
 
 A “suspend on arrival” rule therefore fails to provide the needed resource even if the suspension command is immediate. For example, Slurm's generic-resource documentation states that resources allocated to a suspended job remain unavailable to other jobs. Use a release mechanism supported by the actual application and scheduler, such as checkpointing followed by termination and later restart.
 
-For a constructed alternative, allow one minute to receive the call, checkpoint and terminate; one minute to release and clean up the allocation; and one minute to load the protected computation. With those serial bounds and resources available, the three-minute return fits a three-minute start requirement. The protected computation's subsequent capacity needs are also assumed to fit.
+Suppose the protected computation has to start within three minutes of the call. For example, allow one minute to receive the call, checkpoint the background job and terminate it. Allow another minute to release and clean up the allocation and a third to load the protected computation. With those serial bounds and resources available, the computation can start on time. The protected computation's subsequent capacity needs are also assumed to fit.
 
 Additional cleanup waiting can take the return past the deadline. A permitted run requiring the full three minutes of work plus that wait rules out the three-minute guarantee. When the separate maxima need not coincide, use a supported joint bound or examine the timing that remains possible. Include the cost of restarting the auxiliary computation and the consequences of any external actions already taken.
 
 ### OPS.8.2:6 - Bias-Annotation
 
-A utilization display makes idle time conspicuous while the protection it supplies may be invisible. Conversely, a label such as “reserve” can discourage useful work even when its full return fits the service requirement.
+A utilization display makes idle time conspicuous while the protection it supplies may be invisible. Conversely, a label such as “reserve” can discourage useful work even when the resource can return to service in time and sustain the work that follows.
 
 A successful short return can hide later costs. Repeated interruption may waste auxiliary progress, exhaust a person or occupy supporting resources. Assess the protected service and the auxiliary result over the relevant interval, including the costs of interruptions.
 
@@ -2729,12 +2745,12 @@ A successful short return can hide later costs. Repeated interruption may waste 
 
 ### OPS.8.2:7 - Conformance Checklist
 
-- The protected work has a recognizable readiness condition, response or start requirement, and sufficient continuing service.
+- The plan identifies what counts as ready, when readiness is due and how much continuing service the resource can provide.
 - The auxiliary unit has a usable completion, interruption, transfer or abandonment mechanism.
 - The return includes consequential resource release, supporting calendars and restoration.
 - The claimed protection covers the relevant call times and auxiliary states under the selected bound, scenario or probability model.
 - Auxiliary benefit is compared with transition, restart and continuing-service costs.
-- The decision to suspend or resume accounts for commitments already made and external effects already produced.
+- The person or controller who interrupts the work can recognize the occasion and has authority to act in time. Suspension and resumption account for existing commitments and effects already produced.
 - A changed return condition can change the start or recall decision.
 
 ### OPS.8.2:8 - Common Anti-Patterns and How to Avoid Them
@@ -3478,7 +3494,7 @@ Recover the recipient’s result and deadline and the operations needed to deliv
 
 State the result that must be available, its deadline and its waiting origin. An internal completion can precede transport, approval or receiving acceptance. Include those operations when the promise needs them.
 
-Separate hard requirements from preferences. "Meet all three dates" asks for feasibility. "Finish the last order as early as possible" minimizes the last completion. "Obtain the first result sooner" can prefer a different order. If competing recipients cannot all receive their earliest possible result, OPS.7 supplies the priority and commitment choice.
+What limits on timing come from the work itself or from access to its resources? Which dates has the team agreed to meet, and what would it like to improve? “Meet all three dates” asks for feasibility. “Finish the last order as early as possible” asks for the earliest completion of all the orders. “Obtain the first result sooner” can favor a different order. If competing recipients cannot all receive their earliest possible result, use OPS.7 to decide priority and what to promise.
 
 For each remaining operation, recover its readiness event, required predecessors, duration or bounded scenario, eligible resources, and whether it can be interrupted. Include setups, transfers and known return work when they consume relevant time. Retain completed operations and work already under way as facts; estimate only their remaining requirements.
 
@@ -3490,7 +3506,9 @@ Keep the finite work list at the detail the decision needs. If a task requires a
 
 #### OPS.10.2:4.2 - Construct precedence, occupation and calendar conditions
 
-A precedence relation states which event must occur before another operation may begin. For a continuous operation i of duration p_i, finish f_i equals start s_i plus p_i. A finish-to-start relation from i to j with required delay l requires s_j >= f_i + l. At a join, every required predecessor must satisfy its relation. An actual partial handover can use an earlier event, provided the downstream work can use that partial result.
+**Which event has to wait?** Find the part of the work that uses the earlier result. What could begin without it? What could continue, and what could finish? For each dependency, name the two events and the minimum delay between them. A partial handover can move the first event earlier if the recipient can use what arrives. Now consider the receiving work. A decision needed to release a result can leave its preparation open.
+
+For an uninterrupted operation i with start s_i and duration p_i, its finish is f_i = s_i + p_i. A finish-to-start link with delay l puts the bound s_j ≥ f_i + l on the next start. A finish-to-finish link puts f_j ≥ f_i + l on the finish instead. With zero delay the linked events can coincide. Use the actual events also when the earlier one is a start. At a join, satisfy each incoming bound. If part of the receiving work needs the result earlier, link to that part.
 
 Resource sharing adds a different condition. Two operations requiring the same exclusive resource cannot occupy it at the same time. Their order is a choice unless the operation already fixes it. For a pool, check how many eligible members are needed simultaneously; one free but unqualified person does not supply the required capability.
 
@@ -3510,11 +3528,11 @@ MMP.10 supplies the joint formulation. Keep the operational reason for a conditi
 
 #### OPS.10.2:4.3 - Place the work and distinguish the resulting conclusions
 
-For a small case, start with operations whose required predecessors have been placed. Choose an eligible operation, find its earliest jointly available placement after readiness, reserve the required intervals, and continue. Several reservations may be made within one long machine operation when its attendance phases allow other work.
+For a small case with finish-to-start links, start with operations whose predecessors have been placed. Choose an eligible operation, find its earliest jointly available placement after readiness, reserve the intervals it uses and continue. Several reservations may fit within one long machine operation when its attendance phases allow other work.
 
 At a resource conflict, compare the competing orders. A near deadline or a long downstream continuation can guide the first attempt. Preserve alternatives when that first attempt fails or gives an inadequate result. Inserting work into a gap, leaving a resource temporarily idle, or changing an uncommitted order can permit a schedule that a simple dispatch rule misses.
 
-Once the relevant orders are fixed, calculate the earliest times consistent with them. With continuous availability and finish-to-start relations, each start is the maximum of its readiness and predecessor finishes plus their required intervening delays. Chosen resource-order relations also contribute predecessors. For partial attendance, connect the occupied phases, not the finish of an unrelated unattended phase. With calendars, move each proposed occupation to the next jointly permitted window and propagate the resulting finish.
+With a fixed order and continuous availability, work forward through the event bounds. For finish-to-start links, take the latest of the operation's own ready time and each predecessor's finish plus its delay. For a finish-to-finish link, subtract the receiving operation's fixed duration from the bound on its finish to obtain a bound on its start. When the earlier event is a start, count the delay from that start. For fixed durations, no interruptions and an acyclic order, the latest of the applicable lower bounds gives the earliest start. Include any chosen resource order. For partial attendance, connect the occupied phases. With calendars, find a window that fits and carry the new times forward.
 
 Check the complete candidate against every required operation, precedence, occupation, calendar and completion event. A feasible assignment is a witness that the modeled work fits; the participants must still have the stated access and capability.
 
@@ -3537,7 +3555,9 @@ Stop when a suitable plan or sufficient obstruction answers the decision. Contin
 
 First state the event against which reserve is measured. If the proposed final completion is C and its deadline is D, D-C is the plan's final margin. A negative value shows that this plan misses the deadline; it does not by itself exclude another plan.
 
-For a precedence network with fixed durations, continuous calendars and no binding resource contention, calculate early starts forward and latest starts backward. Start the backward pass from the selected final time T, retaining any earlier hard intermediate deadlines. For each successor, subtract the required intervening delay from that successor's latest start. The earliest of those bounds and any deadline on the operation gives its latest finish; subtract its duration to obtain its latest start. Latest start minus early start is its total float relative to those targets. Free float is the delay that leaves the successors' early starts unchanged, including their required intervening delays.
+For an acyclic network with fixed durations, continuous availability and no resource conflicts, use the early starts from §4.3. Work back from the selected final time T, retaining any earlier deadlines. **Which event on the receiving job sets the limit?** For a finish-to-start link, subtract the intervening delay from the successor's latest start. For a finish-to-finish link, subtract it from the successor's latest finish. Either gives a latest permissible finish for the preceding operation. If the link constrains its start instead, apply the bound to that start. Use the tightest of the applicable bounds, converting a finish to a start by subtracting the operation's duration.
+
+Latest start minus early start is the total float relative to those targets. For free float, ask how far you can delay the operation without moving any successor's early start. Retain the delays between the linked events and include delivery as a final event where appropriate.
 
 When only the final event governs this calculation, setting T to the earliest final completion identifies zero-float paths controlling that completion. An earlier intermediate deadline can instead give zero float to work protecting that intermediate event; identify which event the result concerns. Using a later final deadline adds delivery margin where other commitments permit it, so an operation on the longest precedence path can have positive deadline float. Several longest paths can exist. Serial operations may draw on the same margin, so their individual floats are not independent allowances to add together.
 
@@ -3575,7 +3595,7 @@ Recompute completion times, feasible postponement windows and protected reserve.
 
 #### OPS.10.2:5.1 - A deliverable with a join and shared deadline margin
 
-A report needs preparation P, taking four hours, and evidence extraction E, taking two. Different people can perform them concurrently from time zero. Review V takes three hours after both finish; release R takes one hour after review. These resources are independently available, durations are known, and release completes delivery. The deadline is hour ten.
+**Example of finding the last moment to supply evidence.** A report needs preparation P, taking four hours, and evidence extraction E, taking two. Different people can perform them concurrently from time zero. Review V takes three hours and can start only after both finish. Release R takes one hour after review. These resources are independently available, durations are known, and release completes delivery. The deadline is hour ten.
 
 | Operation | Predecessors | Earliest interval | Latest start for delivery at 10 | Total float |
 | --- | --- | --- | ---: | ---: |
@@ -3590,7 +3610,9 @@ P, V and R each have two hours of total float against ten, but they share those 
 
 To preserve one hour before the external deadline, use an internal delivery target of nine. The latest starts become P at one, E at three, V at five and R at eight. They jointly give one feasible deferred plan with the intended final reserve.
 
-Return to execution of the earliest-start plan. At hour two, preparation is found to need three further hours instead of two. E is already complete. Continue P to five, then V at 5-8 and R at 8-9. The new final margin is one hour. The changed estimate requires replanning the remaining preparation and its successors; E's completed result remains available.
+**When does the reviewer need the evidence?** Keep the ten-hour deadline, three uninterrupted hours of review and the one-hour release. Change only the point at which review needs the extract. Suppose the reviewer can perform the whole review without the extract but may sign off only once it is attached. Attachment and sign-off take no additional time. The reviewer signs at the end of the three hours. Review can still run from hour six to hour nine. The extract can arrive at nine, so extraction can start at seven. If only the last hour of review uses the evidence, the extract has to arrive by eight and extraction can start at six. When the whole review depends on the evidence, the original latest start of four applies. All three arrangements give the same earliest delivery at eight. That date alone cannot tell you how long extraction can wait.
+
+**Return to the original plan**, with both inputs needed at the start of review. At hour two, preparation is found to need three further hours instead of two. E is already complete. Continue P to five, then V at 5-8 and R at 8-9. The new final margin is one hour. The changed estimate requires replanning the remaining preparation and its successors; E's completed result remains available.
 
 #### OPS.10.2:5.2 - A failed short-task priority is not an impossible deadline
 
@@ -3645,7 +3667,7 @@ The examples assume that named people and machines are interchangeable only wher
 ### OPS.10.2:7 - Conformance Checklist
 
 - The completion event, waiting origin, deadlines and any optimization preference are explicit.
-- Required operations, precedence and partial resource occupations describe the work being planned.
+- Each dependency links the events that actually constrain one another. The plan includes the remaining operations and the intervals in which each resource is occupied.
 - Resource sharing, capability, calendars and interruption conditions are jointly respected.
 - A claimed feasible result includes an executable assignment of the required work.
 - An impossibility or optimality conclusion has the necessary bound or complete-search basis.
@@ -3680,7 +3702,9 @@ The operating construction supplies phase occupations, appointments, available w
 
 ### OPS.10.2:11 - SoTA-Echoing
 
-For the question "Can this finite work meet its dates with shared resources?", adopt explicit interval feasibility and sequence choices. The [OR-Tools Job Shop account, variables and constraints](https://developers.google.com/optimization/scheduling/job_shop) supplies precedence and exclusive-resource alternatives; its [CP-SAT result definitions](https://developers.google.com/optimization/cp/cp_solver#cp-sat_return_values) distinguish a feasible answer, a proven optimum, proven infeasibility and an unresolved stop. Adapt these constructions in :4.2-4.3 to operating attendance phases and recipient deadlines. A precedence-only forward pass is cheaper and sufficient when resources do not bind. In :5.2 it cannot choose the specialist order, so explicit resource choices earn their added effort. Reconsider the formulation or search method when problem size or new operating constraints make its cost or representation inadequate.
+For the question "Can this finite work meet its dates with shared resources?", adopt explicit interval feasibility and sequence choices. The [OR-Tools Job Shop account, variables and constraints](https://developers.google.com/optimization/scheduling/job_shop) supplies precedence and exclusive-resource alternatives; its [CP-SAT result definitions](https://developers.google.com/optimization/cp/cp_solver#cp-sat_return_values) distinguish a feasible answer, a proven optimum, proven infeasibility and an unresolved stop. Adapt these constructions in :4.2-4.3 to operating attendance phases and recipient deadlines. For an acyclic network of fixed durations and minimum delays with continuous availability, a forward pass suffices for earliest completion when resources do not bind. In :5.2 it cannot choose the specialist order, so explicit resource choices earn their added effort. Reconsider the formulation or search method when problem size or new operating constraints make its cost or representation inadequate.
+
+[Oracle Primavera P6, *About Relationships*](https://docs.oracle.com/cd/F88966_01/English/User_Guides/p6_eppm_user/6616.htm) distinguishes links between starts and finishes and the delay on a link. In §§4.2–4.4 use the event that actually depends on the other work. A finish-to-start account suffices when the whole receiving operation has to wait. In §5.1 that choice can misstate how late the evidence may arrive even when it predicts the right delivery date. Revisit the link when a handover, approval or use changes.
 
 For calendar feasibility, adopt the explicit distinction between elapsed interval and working duration in [IBM's Scheduling Tutorial, chapter 4](https://ibmdecisionoptimization.github.io/tutorials/html/Scheduling_Tutorial.html#Chapter-4.-Adding-calendars-to-the-house-building-problem). Its example permits suspension during days off and explains separate restrictions on starts, ends and occupied extent. Adapt :4.2 and :4.4 to choose the rule from the operation: :5.4 requires a whole uninterrupted occupation. Combining open hours would answer a different permitted-work question. The extra interval check is small and decides the example. Establish whether this test may pause from its operating conditions. Reopen when interruption, attendance or calendar rules change.
 
@@ -6197,7 +6221,19 @@ Identify which operating policies can change within current authority and which 
 
 Use `C.11` for the bounded choice when the chooser, option set, rule, evidence, and authority are present. A coordination proposal, model optimum, or majority preference does not supply missing authority. A clinical, safety, legal, financial, employment, or release result remains with its professional owner.
 
-When a required result is unavailable, decide only what can proceed without it and return the blocked remainder. Name the missing input and the decision that depends on it.
+**What can start while you wait?** Name the missing result and the decision that needs it. For each answer still possible, work back from the promised delivery to find what the team would have to start, finish or keep available before it learns the answer (OPS.10.2:4.2–4.4). Try to fit those preparations and reservations into one plan. What work can serve several purposes? Where would two jobs need the same resource at once? Can each participant choose and carry out their part with the information and authority they will have at the time? Can they still keep their promises after each possible reply ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4))?
+
+**Example of choosing the first job.** In a variation on the [print shop in Library.Reference §6.5.5](https://fpf.tools/Library.Reference:6.5.5), six orders, A through F, are ready. The shop has one finishing station and each order takes one uninterrupted hour on it. All are due in four hours. The dispatcher can choose the sequence. Handover takes no time. A contractor has agreed to collect two untouched orders at the end of the first hour and finish them on time. The shop has promised to keep every pair on an agreed list available for the contractor to choose at pickup.
+
+The shop needs all four hours for the orders it keeps. Which order can the dispatcher start now? Set aside every order in a listed pair. Suppose the list contains A and B together, and C and D together. Start E or F. Knowing one order that is sure to stay is enough for the first choice. At pickup the dispatcher sees which pair leaves. Three orders remain for three hours.
+
+Now add the pair E and F to the list. Starting any order would take away a choice the shop promised to keep open. Waiting would cost an hour the shop cannot spare. What would let the dispatcher start? With these three pairs, the shop and contractor could agree to remove one pair from the list. If the change takes effect and the dispatcher learns which pair was removed by the start of the shift, either of those two orders can go first. The contractor still has two choices at pickup. Under a different agreement the contractor could choose from the pairs left intact after the first order starts. Then the dispatcher could start any order and two intact pairs would remain.
+
+**Who needs to know, and when?** Ask separately when the other party has to act and when someone on your team needs to know the outcome. For example, return to the two pairs, A with B and C with D. Suppose collection takes place on time. The dispatcher can release E and F in either order without knowing which pair left.
+
+Suppose only the dispatcher may select the next order and has to send the operator a single order number. By the start of the third hour the dispatcher has to learn which pair remains and get the next instruction to the operator. Now let the operator skip orders already collected. The dispatcher can issue the list E, F, A, B, C, D before the shift. The operator can see which orders remain and choose the third one at the station.
+
+If a reply might be late or never come, what could the team still do without it? Work back from the last time an alternative could still help. Who may authorize it? When would that person have to learn that the team is still waiting? Arrange how to return to the pending decision while the other work goes on (OPS.8.2:4.5). Start only what this check supports. Take any remaining conflict to whoever can resolve it, stating what is at risk and by when.
 
 #### OPS.19:4.7 - Return the operating decision and its conditions
 
