@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — Which guarantees survive a change of instruments?
+
+Replacing an instrument can tell each participant more about the situation in some cases and still cost the team a guarantee. [C.32.LCA](https://fpf.tools/C.32.LCA:4.4.1) shows how to compare two arrangements for a whole class of jobs and find a lost capability. It also shows how to work out what one participant must tell another to keep a choice open. [C.43](https://fpf.tools/C.43:4.3) brings the comparison back to what each participant can know in time. [C.39](https://fpf.tools/C.39:4.3.5) connects it to the case of one decision maker.
+
+[How to revise a synthesis](https://fpf.tools/C.39.SMS:4.6) and the [Library Reference](https://fpf.tools/Library.Reference:1.1.4) show how two changes that work separately can defeat each other. Work out which decisions you can keep and who would need to know more before accepting both changes.
+
 ## 15 December 2026 — What should I keep from an unsuccessful attempt?
 
 When you are inventing a method, two attempts that failed in exactly the same cases can still be worth developing in different ways. [CMP.4](https://fpf.tools/CMP.4:4.3.1) shows how to find an instruction sequence that reveals the difference. [C.39](https://fpf.tools/C.39:4.3.4.2) uses a proof that one course cannot serve all cases to help you choose what to observe. The [Library Reference](https://fpf.tools/Library.Reference:7.3.5) follows the work from the first failure through a change of purpose and a return to your own notes.

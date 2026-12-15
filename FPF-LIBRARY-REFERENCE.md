@@ -20,6 +20,7 @@ This Reference explains how that language is organized and why its boundaries ma
     - [Rhythmic coordination across different practices](#libraryreference111---rhythmic-coordination-across-different-practices)
     - [Find and use a synthesis from the question you face](#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face)
     - [Which question should I ask first?](#libraryreference113---which-question-should-i-ask-first)
+    - [Which decisions do I need to revisit together?](#libraryreference114---which-decisions-do-i-need-to-revisit-together)
   - [Holonic thinking across different kinds of whole](#libraryreference12---holonic-thinking-across-different-kinds-of-whole)
     - [Related forms of thinking retain their questions](#libraryreference121---related-forms-of-thinking-retain-their-questions)
     - [Use and translate the terms through their subject](#libraryreference122---use-and-translate-the-terms-through-their-subject)
@@ -168,7 +169,7 @@ When [building a synthesis](FPF-Spec.md#c39sms42---build-the-common-ontology-aro
 | What can the continuing operation deliver? | Start with the result under consideration, commitments already in force and the choices each party may make. Relate the required work, readiness and feasible order to shared capacity, financial means and people's working conditions. For an account of delivery, establish what happened and which outcomes met the terms. | [OPS.23](DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops23---connect-operational-reasoning--the-operational-mantra) gives the operational mantra. OPS.Reference:8–OPS.Reference:11 explain its place among the operating Methods. |
 | **Methodological synthesis.** What question ties the schools together, and whose work might that question exclude? | Which achievement can each school explain? What could one vary that another takes as given? Derive the decisions together, then recover the questions practitioners can use to reach and revise them. | [The synthesis author's mantra](https://fpf.tools/C.39.SMS:4) and [constructing the practitioners’ mantras](https://fpf.tools/C.39.SMS:4.5). |
 
-**Which lines of reasoning do I need to connect?** The questions below lead into several accounts. Each row identifies a decision that can require their joint use. [§1.1.2](#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face) shows how to enter from a familiar school or from something you have already tried. [§1.1.3](#libraryreference113---which-question-should-i-ask-first) shows how to choose an order of inquiry.
+**Which lines of reasoning do I need to connect?** The questions below lead into several accounts. Each row identifies a decision that can require their joint use. [§1.1.2](#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face) shows how to enter from a familiar school or from something you have already tried. [§1.1.3](#libraryreference113---which-question-should-i-ask-first) shows how to choose an order of inquiry. [§1.1.4](#libraryreference114---which-decisions-do-i-need-to-revisit-together) follows a change in what several people can know and what they can promise together.
 
 | Question | What connects the answers | Where to work it out |
 | --- | --- | --- |
@@ -261,6 +262,35 @@ Why can no choice of two reports guarantee an answer in the last two rows? Take 
 **Back to independent reasoning.** When I see the right evidence already laid out, I ask what selected it. Could I have made that selection before seeing the evidence? Who picked the heading, prepared the display or saved the note I am using? Even a note of my own may preserve a choice I would have to make afresh on another job. Keep the help that belongs to the work. To find out whether I can choose the evidence, give me access to the sources under the intended constraints and leave the selection to me. A demonstration can show the choice first. A later task can leave it open ([HCD.12](https://fpf.tools/HCD.12)).
 
 **If I return during another job**, I may have to remember both that a question is due and what would settle it. What could I still recover of a past decision if the need to explain it arose only now? For an earlier intention, what will bring me back while I can still act? A signal can tell me when to ask and leave me to work out what to ask. Test the two separately. Include what happened to the other job ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1), [C.44:4.4](https://fpf.tools/C.44:4.4)). A sentence in a mantra can recall the connection. Whether the agent will notice the occasion and use the connection in time is a question about that agent at work.
+
+#### Library.Reference:1.1.4 - Which decisions do I need to revisit together?
+
+When you change a method, find the first choice someone could have to make differently. What could they establish in time? What did they count on another participant doing? What must they now achieve together? An argument about a whole class of jobs can spare you repeating the work for each one. A change that loses that argument may still leave your particular job possible.
+
+**Example of two changes that work separately.** Return to the four drives in [§1.1.3](#libraryreference113---which-question-should-i-ask-first). Call them 1 to 4. Drive 1 has 2 as its designated spare and vice versa. Drives 3 and 4 form the other pair. The technician used to mark the pair containing the installed drive. Now two people place the order. Each submits one request for one report. They submit at the same time. They can agree on rules beforehand, but cannot exchange their marks before ordering. The team will see both reports and the register entry in time to answer. As before, each report answers only for the named drive.
+
+Consider two proposals. The archive proposes to tell the second person only whether the installed number is odd or even. The customer can extend the question to the spare. Should we accept both?
+
+| Installed drive | First person sees | Second person used to see | Second person would see instead |
+| --- | --- | --- | --- |
+| 1 | Pair {1, 2} | Pair {1, 2} | Odd |
+| 2 | Pair {1, 2} | Pair {1, 2} | Even |
+| 3 | Pair {3, 4} | Pair {3, 4} | Odd |
+| 4 | Pair {3, 4} | Pair {3, 4} | Even |
+
+**Change only the marks.** Can the team still get the installed drive's result? Start with a choice still open. Let the first person request 1 on seeing {1, 2}. Then who will cover drive 2? The second person must request 2 on Even. That leaves the first person to cover 4 on seeing the other pair. This in turn leaves 3 to the second person on Odd. Check the four rows. Each order includes the installed drive. We obtained a new way of working even though the second person can no longer tell the pair.
+
+**Change only the job.** The customer now wants the test results of both the installed drive and its spare. With the former marks, let the first person request the lower number in the pair and the second request the higher. They get both reports every time.
+
+**Put the changes together.** Keep the second person's new mark fixed at Odd. For drive 1 the order must contain both 1 and 2. For drive 3 it must contain both 3 and 4. There is no report the second person could request in both cases. The first person's knowledge cannot help unless it can change what the second person orders. Jointly the two marks identify the installed drive exactly. Nobody who can still change both requests has that information.
+
+**What must the designer restore in this example?** The second person has to distinguish the two pairs before ordering. One timely indication of the pair is enough. It could come from the archive, the technician or the first person if communication becomes possible. Alternatively, give both requests to the first person with authority and time to submit them. The latter arrangement changes who decides. An agreement to keep separate control over the two requests would rule it out.
+
+**What could we have predicted before the customer asked?** Try to supply the former marks to the old rules. The second person cannot convert Odd to a pair. No change to the first person's rule repairs this. The old marks themselves suggest a job that would be lost. Ask each person to name the pair before ordering. This is the construction in [C.32.LCA:4.4.1](https://fpf.tools/C.32.LCA:4.4.1). To decide about the actual order we still needed the argument about the two disjoint sets of reports. In the other direction, putting the pair on the second person's display restores both old inputs for every job within the comparison.
+
+**Back to choosing what to revisit.** In your own work, hold the promised result fixed while changing who can learn what. Restore their information and change the promise. Then look for a choice that satisfies the new promise with the new information. Two separate successes can depend on incompatible arrangements. [C.39.SMS:4.6](https://fpf.tools/C.39.SMS:4.6) follows this question across methods.
+
+A change to a test's meaning can reach everyone who relied on the tested property. A change to one customer's use can leave the test result intact. Follow the claim to its uses ([SIE.11:4.1](https://fpf.tools/SIE.11:4.1)). Work back from the unit in service and the time that matters to the decision ([SYSE.13:4.4](https://fpf.tools/SYSE.13:4.4)). For deployed software, check which configuration the running process actually loaded ([SYSE.41:4.1](https://fpf.tools/SYSE.41:4.1)). If you intend to revisit a decision, arrange a reminder where you can still change it. If a new question arises later, what evidence would let you recover what actually happened? A record adequate for an earlier choice may leave that question open ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
 
 ### Library.Reference:1.2 - Holonic thinking across different kinds of whole
 
