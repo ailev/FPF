@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — What do I need now, and what can I recover later?
+
+You can still ask a question, but by the time the reply arrives you may have lost the notes that helped you choose it. Can you change the question so the reply will still settle the matter? Which earlier distinction do you need only long enough to make that choice? [Library.Reference:4.3](https://fpf.tools/Library.Reference:4.3) · [C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)
+
+**Choose what to keep.** For example, suppose a laboratory replies with a single letter. The same letter can mean success for one inquiry and failure for another. Work back from the evidence you will have to the question to ask and the record to keep. Change which field comes first, which part of a chart you can see, or how long you can wait. [A.6.3.RT.OE:4.5](https://fpf.tools/A.6.3.RT.OE:4.5)
+
+**Can a shorter note do the job?** If the later evidence is beyond your control, find which observations need different marks now. If several actions would work, you may be able to group the observations in more than one way. Even a code with more distinct marks can lose a distinction a simpler code preserves. [C.29.1:4.4](https://fpf.tools/C.29.1:4.4) · [NOT.5:4.5](https://fpf.tools/NOT.5:4.5) · [MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)
+
+**Where should I pause in telling the story?** For example, pause before revealing what an editor learned later. Let the reader choose what to check in the archive. If your summary gives away the comparison you want the reader to make, go back to the evidence from which you made it. [NSTD.3:4](https://fpf.tools/NSTD.3:4)
+
 ## 16 December 2026 — What have we ruled out when we say “we can’t”?
 
 What could someone show you that would make you withdraw the claim? Try the same reply against a shorter version of your sentence. For example, a way to finish by noon if a delivery comes early can overturn “We can’t finish by noon.” It leaves “We can’t guarantee noon” open. [F.19:4.3.1](https://fpf.tools/F.19:4.3.1) · [C.39.QR:4.1.1](https://fpf.tools/C.39.QR:4.1.1)

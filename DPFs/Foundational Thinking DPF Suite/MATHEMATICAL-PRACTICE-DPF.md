@@ -1067,6 +1067,31 @@ Use this when you want to know **what you have to remember now to keep answering
 
 Thus the number of groups is the least number of distinct memory states for this task. Preparing the groups can cost more than keeping the original states. If observations arrive with the changes, use whatever they tell you in the comparison. If the task is to select any one satisfactory action, several different answers may all work. In that case ask whether a common action works throughout a group (MMP.8:4.4). The minimality argument above relies on preserving all specified answers and availability.
 
+**Is there a coarsest partition when I only need one workable response?** Suppose a sender sees one of finitely many records. They can send any one mark determined by the record. A recipient with only that mark and an agreed rule must select a response. Start with a nonempty set of workable responses for each record. If one record has none, even sending it in full would not solve the problem.
+
+A partition is sufficient if every group has a response that works for all its records. Ask two questions. How few groups will do? Is there a sufficient partition I could recover from **every** sufficient partition just by merging groups?
+
+For the first question, find the smallest set of responses that together cover all records. For a finite list, try single responses, then pairs, and so on. Stop at the first size that works. If you found a cover another way, rule out every smaller selection before claiming a minimum. Assign each record to one selected response that works for it. Conversely, any sufficient partition gives a cover with at most one selected response per group. Thus the minimum number of groups equals the minimum number of responses covering all records ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). A minimum alone does not settle the second question.
+
+1. Join two records whenever some response works for both. A partition grouping just this pair and leaving all other records separate would be sufficient.
+2. A coarsest sufficient partition would have to keep every joined pair together. Follow the joins. The entire connected component would have to stay together.
+3. Look for **one** response that works throughout each component. If any component has none, no coarsest sufficient partition exists. Otherwise the components give it. Each group of any sufficient partition lies within a component because its members share a response.
+
+**Example of the difference between having the fewest groups and being coarsest.** Four records allow these responses. The recipient must choose just one.
+
+| Record | Allowed responses |
+| --- | --- |
+| 1 | a |
+| 2 | a, b |
+| 3 | b, c |
+| 4 | c |
+
+Records 1 and 4 force a and c. With just two groups, 2 must join 1 and 3 must join 4. This is the only partition with two groups that works. Yet I can also put 2 and 3 together and use b, leaving 1 and 4 separate. Given that middle group's mark I cannot tell which of the two marks I would have received in the unique minimum. The chain connects all four records and no response works for all four.
+
+**Back to the assumptions.** If I must recover **every** permitted response, different lists must stay distinct ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4)). If a response is a way to finish later, include how to interpret each later observation. Check that the recipient can still follow the selected rule. Losing the mark can put earlier choices back together. A rule for each group in isolation might then be impossible to follow ([A.6.3.RT.OE:4.5](https://fpf.tools/A.6.3.RT.OE:4.5)). With restrictions on what can be sent, test which partitions can actually be made. Even step 1 relied on freedom to group just one pair.
+
+**Which pairs did you join?** Here a link means that one response works for both records. In [C.29.1:4.4](https://fpf.tools/C.29.1:4.4) a link means that two observations need **different** marks for an exact answer given a later report. If several responses are acceptable, each pair of records can share a response without any one response working for all of them. Check each proposed group as a whole.
+
 #### MATH.2:4.4 - Define the quotient operation and show that it is well defined
 
 When the conditions hold, form `A/~`, the set of classes, and define the inherited operation by:
@@ -1199,6 +1224,8 @@ The serious alternative is an equivalence relation chosen only by a shared prope
 **Adapt** the construction to the partial-operation use by preserving domain membership as well as output classes. The alternative existential convention permits an operation when some class member permits it. That is useful for a possible-transition question but loses availability at the represented state. The permission case selects the stronger convention and places its added condition in :4.3. The cited total-algebra passage does not supply this partial-operation convention.
 
 For §4.3.1 **adapt** Moore's partition refinement as presented by [Berstel, Boasson, Carton and Fagnot, §4](https://arxiv.org/pdf/1010.5318#page=6). Start from the required answers and the availability of each partial operation. Carry the reason for each split back to an earlier choice. Compare [Sakcak et al., Definition 5](https://lavalle.pl/papers/SakTimWeiLav23.pdf#page=10) on minimal sufficient refinement for transitions. The exact memory claim here uses deterministic transitions and no further observations beyond the operation names. A different observation or a choice among acceptable actions reopens it.
+
+For the choice of one workable response, compare [Tomar, Rungger and Zamani, §6.2](https://arxiv.org/pdf/1706.05242#page=20). A controller can use one input throughout an element of an invariant cover. [Basu, Seo and Varshney, pp. 4–5](https://arxiv.org/pdf/2204.02586#page=4) group inputs allowing a common approximation for each item of side information. **Adapt** the shared-response test in §4.3.1 to compare covers with partitions under unrestricted marking. The connected-component argument asks a further question about recovering one partition from all others. It gives no data rate for repeated control or for coding blocks.
 
 **Adopt** the composition consequences of imposed path equations from Fong and Spivak's [*Seven Sketches in Compositionality*](https://arxiv.org/pdf/1803.05316), §3.2.2, pp.84-85, in :5.3. Reopen the choice if the receiving question accepts a weaker bound or set of possibilities at lower cost, or a new operation distinguishes members of an existing class.
 
