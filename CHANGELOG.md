@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — What can we promise while the customer is still deciding?
+
+The preceding edition of 16 December already let you test a proposed promise alongside earlier ones. Start a step earlier when the customer will choose after you have begun work.
+
+* **Build the offers.** For each preparation, decide what you can do in response to each message that could arrive in time. Include the possibility of still waiting. Derive the options you can keep open under that plan. If the whole selection is impossible, use the conflicts to find other selections. You may find several lists you cannot extend, even of different lengths. [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) · [Library.Reference:4.2](https://fpf.tools/Library.Reference:4.2)
+* **Quote what you can supply.** In the test bench example, a code that leaves the exact measurement range unknown can still tell the supplier which module to reserve. See what happens when that code can arrive late. For simultaneous offers, derive the second customer’s options from the choices the first can still make. Check again before reassigning the means to deliver. [CUST.4:5](https://fpf.tools/CUST.4:5) · [OPS.13:4.4](https://fpf.tools/OPS.13:4.4) · [OPS.13:4.5](https://fpf.tools/OPS.13:4.5)
+* **Check what the customer actually got.** Distinguish the ability to honour a guarantee from the undertaking itself. Whose choice was it, and when did it end? Even a completed order can leave a separate promise unfulfilled if the provider had already made another option unavailable. [A.6.C:4.3](https://fpf.tools/A.6.C:4.3) · [A.2.3:4.1.1](https://fpf.tools/A.2.3:4.1.1) · [F.12:4](https://fpf.tools/F.12:4) · [Library.Reference:9.3.6](https://fpf.tools/Library.Reference:9.3.6)
+
 ## 16 December 2026 — The system passed the test. Will it still serve its users?
 
 The preceding edition of 16 December showed [what to keep for later decisions](https://fpf.tools/Library.Reference:1.1.5). Now start with the work that has changed, even when nobody has asked for a change to the system. The drive test in the same section shows why the same message from the customer can lead to three different decisions.

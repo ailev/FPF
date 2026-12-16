@@ -834,6 +834,8 @@ Use defaults and recommendations as explained assistance, not hidden commitments
 
 The result can be a selected combination, a recommendation or an account of the full range the customer can choose, with fit grounds and remaining conditions. If no combination fits, say what fails and return the substantive difference. An option the form will accept still needs qualified fit and provision. A recommendation can name one fitting member. If customers retain the right to choose later, identify what supply choices must remain possible until their decision arrives.
 
+**Build the selection before quoting it.** Allow for the work and resources other orders may still take, including choices that remain with earlier customers. Which new variants could you still supply from the same preparation if the customer ordered just one? Try another preparation. Keep the preparations with their lists, even when the lists overlap. To offer their combined range, establish how to supply it from one preparation (§4.4). If an earlier choice is still open on this very order, retain it in every proposal that leaves the agreement in force.
+
 #### CUST.4:4.3 - Place common work and customer-dependent work
 
 For each consequential activity, establish which customer information or commitment its performer must have before committing to it. In a sequential production route this can locate a customer order decoupling point. Independent branches can have different decision times. Determine where they must rejoin and what the customer is still free to choose at each point.
@@ -852,6 +854,10 @@ Late calibration can become the bottleneck. Early software preparation can avoid
 #### CUST.4:4.4 - Construct the complete chosen route
 
 Follow the selected member from preparation to acceptance. Name the customer-dependent input, its supplier and required arrival time. Join it to the operation that consumes it. Resolve what happens if it is late, ambiguous or unusable. If the customer may still choose between members, follow each live choice back to the provider’s first irreversible commitment. At that moment the provider needs an action that works for all choices still indistinguishable to it, or timely information and authority to distinguish them. The same comparison applies to combinations of rights held by different customers.
+
+**When only part of the order will be known in time**, ask what the customer has settled, what the supplier will learn before each reservation, purchase or change of equipment, and which decisions can still be reversed. For each possible message, which variants could the supplier still have to deliver? Include any changes the customer may still make. Find one action that leaves a way to finish for every variant in that group. Consider what could still be due if no message has arrived by the deadline.
+
+To construct a different offer, reverse the question. Pick a response for each situation the supplier can distinguish in time. Keep a variant on the list only if the plan works for every message possible for that variant, including any permitted delay. Change the responses or preparation and compare the resulting offers (C.39:4.3.4).
 
 Obtain an operating-capacity result through [OPS.10 — Qualify Operating Capacity Under Variability](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops10---qualify-operating-capacity-under-variability) when variability or a shared resource can defeat the timing. Check the relevant demand mix, waiting, variability, resource availability and supported operating conditions. An average utilization figure alone cannot settle the timing. Revise the differentiation point or promise if they do not fit. Under OPS.13, distinguish an appointment already agreed, a forecast of demand and an undertaking to meet every permitted call. Two branches that call equally often may alternate or call together. Their separate frequencies leave the coincidence of calls open.
 
@@ -873,13 +879,21 @@ Return a mismatch to CUST.3 when it challenges the promise for a member the fami
 
 ### CUST.4:5 - Archetypal Grounding
 
-A test-bench supplier can stock complete benches, stock a common base and install measurement modules after the order, or build everything after the order. The customer needs a qualified measurement range and a delivery date, not a catalogue of every internal component.
+For example, a test-bench supplier can stock complete benches, stock a common base and install measurement modules after the order, or build everything after the order. The customer needs a qualified measurement range and a delivery date, not a catalogue of every internal component.
 
 The supplier first excludes module combinations whose joint accuracy is unqualified. It then compares two supported choices: a stocked complete bench available sooner, and a base with later calibration providing the requested range. The latter saves speculative variant preparation only if a calibration slot and the required module are available. A queue at calibration can make the apparently leaner arrangement miss the promise.
 
 The selected route reserves the module and calibration resource, obtains the customer's range confirmation before final work and states the acceptance evidence. If the customer changes the range afterward, the route returns to fit and resource qualification rather than silently substituting a module. If the provider must reserve a range-specific module before the customer has to confirm the range, two individually feasible routes can leave the offer unfulfillable. An available common module, a reversible reservation or an agreed earlier choice can make the offered selection feasible.
 
-In an analytical service, private hosting is not “inventory” in the same physical sense. The common deployment tooling may be prepared early, but identity, access and data interpretation must be resolved with the customer. The relevant postponement question concerns dependency and timing, not stock cost copied from manufacturing.
+**How much can the supplier offer with partial information?** In this example the customer makes a binding choice of one measurement range, A, B or C, before noon. The supplier has reserved the base and a calibration slot. At noon it has to reserve one module and cannot switch later. One module covers A and B, the other B and C. Either is available, and all the other work fits the promised time. The supplier will learn the exact choice in time for calibration. By noon it receives only a code for that choice. A gives code 1, C gives code 2 and B can give either.
+
+Reserve the first module on 1 and the second on 2. A and C each get the only module that works for them. Both responses work for B. The supplier can offer all three ranges even though it cannot identify B from the code.
+
+Now suppose the code can be late for any range and there is no other way to tell them apart by noon. What should the supplier reserve if it is still waiting? Either module loses one range. Reserve the first module if the offer lets the customer choose A or B. Reserve the second for a choice between B and C. Neither offer can include a third range. With A and C on the same list, the supplier might happen to reserve the right module. With no code by noon, neither reservation lets the supplier guarantee delivery whichever range the customer chose. If all three were already promised, arrange a remedy or seek an agreed change under OPS.13:4.4.
+
+For another example, consider private hosting in an analytical service. The common deployment tooling may be prepared early, but identity, access and data interpretation must be resolved with the customer. Estimate the cost of delaying access or deployment from the service arrangements themselves. The cost of holding physical stock in manufacturing offers little guidance here.
+
+In either setting, decide what to postpone by finding which work depends on the customer's choice and how much time remains to do it once the provider knows enough to decide that part of the work.
 
 ### CUST.4:6 - Bias-Annotation
 
