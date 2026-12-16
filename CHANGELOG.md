@@ -2,6 +2,20 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — Which steps can I change and still deliver what I promised?
+
+[Using FPF Library](USING-FPF.md) now takes you from a familiar procedure to a test of your proposed changes. Who will need what each step provides, and when? Try the changes together. For example, a team might be able to discard either of two copies because it can retrieve the other one. Removing both could leave the team unable to reconstruct a decision. [Check who relies on the result](https://fpf.tools/C.36.MC:4.5) and [what the agreement allows](https://fpf.tools/C.39.RQ:4.1) separately. A new way to protect the result may still need someone’s approval.
+
+**When can someone else take over?** The [workload comparison](https://fpf.tools/C.32.MWA.PP:4.7) now shows how to find the part you could transfer and account for the work each person would still have to do. Find the [first operation that needs the other person’s result](https://fpf.tools/A.6.3.NAR:4.3.1). Work back from its deadline. In the [release example](https://fpf.tools/C.32.MWA.PP:5.3), a signature can arrive before the meeting but too late to check. The team works back from the last chance to reserve a later meeting to decide when to check for a delay.
+
+**Which choices were open?** The [research example](https://fpf.tools/RMP.10:5.2) corrects an inference from a team’s decision to wait. They might have been free to proceed. Check which rule applied and whether an exception was available. In [the same example](https://fpf.tools/RMP.11:5.2), sharing the preparation could make it possible to meet a deadline. That gives the team a reason to try the change even though it cannot yet predict whether fewer releases will need to be reopened.
+
+**What gets lost in a shorter account?** [Continue the reasoning from the short version](https://fpf.tools/C.39:4.3.5). Could you justify a different choice without noticing the change? A record of the choice can leave out [why the other options were rejected](https://fpf.tools/A.6.3.RT.OE:4.3.1). The [revised explanation in EXD.3](https://fpf.tools/EXD.3:4.1.1) shows how a clue can be enough to choose an arrangement even when you cannot identify the exact situation.
+
+**How can I teach someone to make the choice?** The worked examples now show how to [find which whole matters](https://fpf.tools/C.39.SA:4.3) and [what you can infer when the units you count change](https://fpf.tools/E.7:4.1). When editing, [restore the question that led you to choose a particular test](https://fpf.tools/F.19:4.3.1.1). The [guide to shared calendars](https://fpf.tools/Library.Reference:7.3.4) develops a way to find a new proposal from one team’s refusal. To learn what someone would try independently, give them the calendars before showing them the guide.
+
+**Could I do it without a reminder?** Being able to retrieve a decision on request gives little evidence that I will remember to revisit it while doing something else. When [testing a reminder](https://fpf.tools/Library.Reference:7.3.3), keep the time needed to obtain the facts comparable. A reminder can save time by supplying a fact or even telling me what to choose.
+
 ## 15 December 2026 — What can I still use from earlier work?
 
 [Keep the answer fixed and change how you obtained it](https://fpf.tools/Library.Reference:1.1.5). Would you make the same decision? Then keep the work fixed and change the question. For example, two readings agree. To [check for a calibration error](https://fpf.tools/Library.Reference:1.2), find out whether the comparison could have revealed a shared offset. You may already have the evidence, or the means to obtain it.
