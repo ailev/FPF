@@ -2571,6 +2571,8 @@ A complete identification algorithm can also return an obstruction; check its cl
 
 When a point is not identified, use the assumptions to bound the requested quantity. Optimize it over compatible models, or derive an inequality valid for all of them. One compatible example establishes possibility; it does not establish a bound. If a bound is claimed sharp, show that compatible models attain or approach its endpoints. A bound that already settles the receiving question needs no complete reconstruction of unknown mechanisms.
 
+**What did the two models disagree about?** With two different effects in hand, complete the sentence “If I knew the effect, I could now decide whether …”. Ask that question of both models. If they give different answers, the same pair establishes ambiguity for this question too. If they agree, try to make their common answer fail. Which parts of the calculation did the observations fix? How far could the other parts move while preserving the observations and the causal assumptions? If even the most favourable value allowed by a bound would fall short, you can rule out reaching the target. To show it can be reached, exhibit a compatible construction or give another existence argument.
+
 A prior or added restriction may select among compatible answers; state which assumption selects the answer.
 
 #### MMP.15:4.6 - Return the sufficient result and propagate consequential changes
@@ -2640,6 +2642,20 @@ using a further independent random draw. Every probability lies between zero and
 Under $do(A=a)$, $U$ remains fair. Model I gives $\mu_0=0.35,\mu_1=0.65$; Model II gives $\mu_0=0.25,\mu_1=0.75$. Their effects are 0.30 and 0.50. Both satisfy the revised account, which permits the listed influences without requiring every permitted influence to be nonzero. Model II was excluded by the original no-direct-effect premise.
 
 The two models prove that the revised assumptions and available law do not identify the average effect. These are ambiguity witnesses, not discovered service mechanisms. More precise estimation of the same law cannot distinguish them. A substantive restriction might; further evidence is chosen by its value for the use.
+
+**Still in this example, what can we say about improvement?** An operator asks whether the gain exceeds 40 percentage points. The two models disagree, so the available information leaves that question open. Both predict a gain. Can we at least conclude that the command helps on average?
+
+Start with the half of the population that received command 1. Among them the success probability is $0.25(0.30)+0.75(0.90)=0.75$. Under command 1 that half therefore contributes $0.375$ to the population mean by consistency. The contribution from the other half lies between zero and $0.5$. Likewise, the half that received command 0 had success probability $0.75(0.10)+0.25(0.70)=0.25$. Under command 0 it contributes $0.125$ to the population mean. Thus
+
+$$
+0.375\leq\mu_1\leq0.875,\qquad
+0.125\leq\mu_0\leq0.625,\qquad
+-0.25\leq\Delta\leq0.75.
+$$
+
+**Can one model attain the two extremes needed for the lower bound together?** Keep $U$, the command selection and the retry mechanism as above. Keep Model II's completion probabilities whenever $A=U$. For $A\ne U$ set completion to zero if $A=1$ and to one if $A=0$. The observational command rule never gives $A\ne U$. These changes therefore preserve the entire observed law, including retries. Under intervention they give $\mu_1=0.375$ and $\mu_0=0.625$. Interchange zero and one on just those assignments. Now $\mu_1=0.875$ and $\mu_0=0.125$, attaining the upper bound. These constructions use the permission for completion to depend on both command and load in the revised account.
+
+**Return to the question.** The command could lower average success by 25 percentage points even though both initial models predict improvement. We can also rule out a gain above 75 points. To decide what one comparison settles, apply the proposed conclusion to each model. If the answers differ, the observations leave that question open. To establish an answer that holds throughout the class, find what constrains even the models you have yet to construct.
 
 #### MMP.15:5.3 - Transfer an experiment to another mixture of sites
 
@@ -2738,6 +2754,8 @@ The governing question is whether the available laws and defensible causal assum
 **Historical completeness anchor.** Shpitser and Pearl, *Identification of Joint Interventional Distributions in Recursive Semi-Markovian Causal Models* (AAAI 2006, UCLA report R-327), Figure 3 and the soundness/completeness argument, supply an algorithm that can return an expression or a graphical obstruction in its specified model class. This supports :4.3 and :4.5: failure of adjustment is not the general stopping rule, and a negative algorithmic result requires the matching completeness conditions. Check the model class before using such a result for a cyclic or selected model. [Source](https://ftp.cs.ucla.edu/pub/stat_ser/r327.pdf).
 
 **Several available laws rather than an invented joint law.** Tikka, Hyttinen and Karvanen, *Causal Effect Identification from Multiple Incomplete Data Sources: A General Search-based Approach* (2021; arXiv v5, 27 August 2021), §§2–3.4, develops do-search by retaining known distributions and deriving new ones with justified rules. This is adopted in :4.2–:4.3 when one adjustment formula or one complete observational law does not fit the information actually available. Its broader search costs more than a sufficient specialized derivation; its negative output has only the completeness scope established for the problem being solved. [Read version](https://arxiv.org/html/1902.01073v5).
+
+**What can still be decided under ambiguity?** [Imai, *Partial Identification*, slide 3](https://imai.fas.harvard.edu/teaching/files/bounds.pdf#page=3) separates the observed contribution to each intervention mean from the unknown response of the remaining population. We use that argument in :5.2 and construct the endpoints under the extra restrictions on the retry mechanism. [Duarte et al., *An Automated Approach to Causal Inference in Discrete Settings*](https://arxiv.org/abs/2109.13471) give a way to optimize over compatible processes when shared restrictions make separate bounds too loose. For a threshold question, a pair crossing the threshold or an outer bound that settles it can save that work.
 
 **Current extension of a familiar sufficient criterion.** Wu and Robeva, *Generalization of Pearl's Front-Door Criterion* (arXiv v1, 16 April 2026), §3, gives weaker sufficient graphical conditions for the same front-door functional and worked derivations outside the classical criterion. This reinforces the broader derivation route in :4.3 instead of rejecting an effect merely because a familiar criterion fails. The simple case in :5.2 needs only the classical sufficient conditions. The newer result concerns a particular functional in its stated graphical setting; it neither removes the need for subject justification nor supplies a complete test for every causal target. [Read version](https://arxiv.org/html/2604.15288v1).
 

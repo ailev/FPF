@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — What have we ruled out when we say “we can’t”?
+
+What could someone show you that would make you withdraw the claim? Try the same reply against a shorter version of your sentence. For example, a way to finish by noon if a delivery comes early can overturn “We can’t finish by noon.” It leaves “We can’t guarantee noon” open. [F.19:4.3.1](https://fpf.tools/F.19:4.3.1) · [C.39.QR:4.1.1](https://fpf.tools/C.39.QR:4.1.1)
+
+**Build the argument.** To rule out a guarantee, find what would defeat each available method. The obstacle can vary with the method. When will two cases settle the question? How much of the argument will a short record preserve if someone asks a different question? [C.39:4.3.5](https://fpf.tools/C.39:4.3.5) · [A.6.3.RT.OE:4.5](https://fpf.tools/A.6.3.RT.OE:4.5)
+
+**Find what you can still decide.** For example, two models fit the same observations and predict different gains from a change of command. Both predict improvement. Could performance actually get worse? Derive the limits and check whether each can be reached. [MMP.15:4.5](https://fpf.tools/MMP.15:4.5) · [MMP.15:5.2](https://fpf.tools/MMP.15:5.2)
+
+**Recover the choice behind the words.** Before asking for more information, could you do the job without settling the question you had in mind? Try this on your own notes or help someone discover which comparison matters. [Library.Reference:7.3.3](https://fpf.tools/Library.Reference:7.3.3) · [EXD.3:4.1.1](https://fpf.tools/EXD.3:4.1.1)
+
 ## 16 December 2026 — What can we promise while the customer is still deciding?
 
 The preceding edition of 16 December already let you test a proposed promise alongside earlier ones. Start a step earlier when the customer will choose after you have begun work.
