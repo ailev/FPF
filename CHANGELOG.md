@@ -2,6 +2,18 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — What can I tell from the record, and what will I need in time to act?
+
+**What should I keep?** The [previous edition](https://github.com/ailev/FPF/tree/07202077edcab313f0f4e8643e0c6d3b1c7a3109) showed how to [test a summary](https://fpf.tools/C.29.1:4.4) by finding two cases with different answers that looked alike in the report. The same section now shows how to find extra observations that settle the question and when to stop looking. For example, a yes or no tells you whether you can [reserve one more item](https://fpf.tools/C.29.1:5.1) now. If you have to keep answering after each reservation and learn only that another item has been reserved, you need to distinguish every possible number of items still available. For a question about past work, see [what records that are hard to match can still establish](https://fpf.tools/SIE.5:4.1.1) before asking for a complete history.
+
+**What could each participant do?** [Check a proposed replacement](https://fpf.tools/Library.Reference:7.3.2) for the job at hand. Then ask which other options you would lose. The [comparison of ways to observe](https://fpf.tools/C.39:4.3.5) now follows the information available to each participant. A reader who sees all the reports can overlook [a message the participants might need to exchange](https://fpf.tools/A.6.3.RT.OE:4.3.1). The [calendar example](https://fpf.tools/Library.Reference:7.3.4) shows what one team can tell another without sharing its whole schedule.
+
+**When could the work proceed?** [Compare the order you observed with the orders the agreement permits](https://fpf.tools/A.6.3.NAR:4.3.1). Check when each result and each shared resource is needed. The [notification example](https://fpf.tools/EXD.3:5) now lets you compare finding the first opportunity in a complete record with noticing it while doing another job. Could you act in time and still finish both?
+
+**What did I choose for the reader?** [Find a step hidden in an instruction](https://fpf.tools/F.19:4.3.1). If the reader needs to learn how to choose it, [show how to find it](https://fpf.tools/E.7:4.1). When a first proposal fails, the [revised explanation](https://fpf.tools/EXD.3:4.1.1) shows how to find an alternative even if you passed it over when considering each situation on its own.
+
+[Using FPF Library](USING-FPF.md) now explains when to consult a specified edition and when the purpose of the inquiry determines who must perform the work. The guide used to ask for a list of every passage used. It now asks you to consider what the recipient will do with the references. Cite the sections the recipient needs to check a claim, learn a method or continue the work. Keep all references called for by the assignment or applicable rules.
+
 ## 16 December 2026 — Which steps can I change and still deliver what I promised?
 
 [Using FPF Library](USING-FPF.md) now takes you from a familiar procedure to a test of your proposed changes. Who will need what each step provides, and when? Try the changes together. For example, a team might be able to discard either of two copies because it can retrieve the other one. Removing both could leave the team unable to reconstruct a decision. [Check who relies on the result](https://fpf.tools/C.36.MC:4.5) and [what the agreement allows](https://fpf.tools/C.39.RQ:4.1) separately. A new way to protect the result may still need someone’s approval.
