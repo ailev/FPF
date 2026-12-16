@@ -2,6 +2,20 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — The system passed the test. Will it still serve its users?
+
+The preceding edition of 16 December showed [what to keep for later decisions](https://fpf.tools/Library.Reference:1.1.5). Now start with the work that has changed, even when nobody has asked for a change to the system. The drive test in the same section shows why the same message from the customer can lead to three different decisions.
+
+**Who made the result possible?** [Compare the work people needed to do with the recorded attempts](https://fpf.tools/SYSE.2:4.1). Find out who did extra work to keep the service running. In the [example of a change in briefing time](https://fpf.tools/Engineering.Reference:23.3), the driver has the right instruction and the test passes. Will the screen alone be enough for tomorrow’s briefing?
+
+**What should change?** [Check what the test overlooks](https://fpf.tools/SYSE.19:4.1.2). A unit can serve its users even when the rule used to select it could admit unsuitable alternatives. [Compare the decisions the rules would change](https://fpf.tools/SYSE.2:4.6). If a customer proposes a new limit, [find out what sets it](https://fpf.tools/C.39.QR:4.5). You may need a fact about the order, a choice the customer can make or a change to the agreement.
+
+**When can the team still act?** When [authorizing a use](https://fpf.tools/SYSE.14:4.1), identify who can detect a change, who can authorize a response and who can carry it out. Work back from when that response has to take effect. In a review, distinguish the evidence available at the time from what the deciding agent used.
+
+**What if only the basis for the decision changes?** The [audit example](https://fpf.tools/C.39.QR:5.3) now lets you vary the threshold and the population sampled separately. A different threshold can change the action authorized by the same evidence. A sample drawn from just one office can leave a decision about all offices open.
+
+**Two corrections.** To [refute a claim about every permitted design](https://fpf.tools/C.39.QR:4.3), the design that fails has to be permitted. The earlier wording asked only whether it was feasible. After a breach of an agreement, [check what the terms leave in force](https://fpf.tools/C.39.QR:4.1.1). The earlier text assumed that the obligation continued.
+
 ## 16 December 2026 — What can I tell from the record, and what will I need in time to act?
 
 **What should I keep?** The [previous edition](https://github.com/ailev/FPF/tree/07202077edcab313f0f4e8643e0c6d3b1c7a3109) showed how to [test a summary](https://fpf.tools/C.29.1:4.4) by finding two cases with different answers that looked alike in the report. The same section now shows how to find extra observations that settle the question and when to stop looking. For example, a yes or no tells you whether you can [reserve one more item](https://fpf.tools/C.29.1:5.1) now. If you have to keep answering after each reservation and learn only that another item has been reserved, you need to distinguish every possible number of items still available. For a question about past work, see [what records that are hard to match can still establish](https://fpf.tools/SIE.5:4.1.1) before asking for a complete history.

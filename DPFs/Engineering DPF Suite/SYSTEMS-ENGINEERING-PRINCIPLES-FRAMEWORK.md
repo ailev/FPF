@@ -1765,6 +1765,10 @@ failed claim.
 
 Find out who or what depends on the result. Follow the work that produces it and the work that uses it. Use a reliable account, observe the work or ask the participants to show you. What can the recipient do when the work succeeds? What happens when it fails? A request may name a device or feature. The work itself can reveal a different need, including one nobody has put into words. Describe a situation in which the difference would be observable. Identify what the parties have already agreed, who has undertaken what and which rules apply to this use.
 
+**Could the reported result stay the same while the work changes?** Start with the recipients’ work. Where would you expect them to use the system? Compare those occasions with the records of use. Did somebody use the system without leaving a record, find another way, give up before the first recorded step or cease to need the result? Find out which explanation fits before counting a missing entry as a failure. If you can see only recorded attempts, limit your conclusion to the attempts they cover.
+
+When the work succeeds, follow the result back from the recipient. Who supplied each contribution, by what means and in time for which decision? Compare that with how the design was supposed to work. Someone may now be doing extra work to keep the result unchanged. Check whether that help made a difference and whether it will be available for the next use. Where competing explanations would lead to different changes, use `A.3.1.MI:4.5` to find an observation that could distinguish them.
+
 Take the immediate engineering subject and its receiving purpose from the project-system choice account, or identify that bounded subject directly when no SoI question remains. For a creator, retain the product-use grounds while developing the creator's own use and System concepts. If that choice is
 needed but no compatible `SYSE.1` account is available for the same subject and decision, use a qualified direct
 source for the focus claim or record the missing project-focus result and stop only the linked claim
@@ -1914,8 +1918,10 @@ Reopen the affected linked claims when:
 - the use claim and concept claim no longer support each other;
 - a candidate architecture lacks a feasible bearer or hides a harmful effect;
 - realization evidence defeats an interface, resource, placement, or capability assumption;
-- operating observation changes a condition or effect; or
+- an observation in use calls an assumed contribution, condition or effect into question; or
 - a specialist result changes permission, feasibility, harm, value, or the participating Work arrangement.
+
+**Which decisions relied on the assumption you now doubt?** A change in the way people work can call for a different design, a different way of using the same system or a change to what the parties agree to supply. Follow the assumption into the tests and decisions that relied on it (`SYSE.19:4.1.2–4.1.3`). If today's unit still works, would the same test also pass an unsuitable one? Could it exclude a suitable alternative? Compare the units the old and proposed rules would select differently. Who would gain or lose by the change (`C.11.DUA:4.3`)? For a test that might miss the difference, check the criterion and the means of applying it separately (`C.41.QC:4.1–4.2`).
 
 Return to `SYSE.1` when the failed claim changes the immediate engineering subject or the product and use grounds. Distinguish those returns: a changed local scope can preserve the product SoI.
 
@@ -9074,6 +9080,12 @@ may justify a checked addition without a new standing workflow.
 8. **State and return the release decision.** Name the selected disposition, subject, effectivity, conditions, evidence, authority and
    any required permissions. State the permitted next Work, any unresolved risks or withheld scope, and what would reopen the decision.
    Apply each acceptance rule to the matter it governs. For example, if the terms permit return when a document is missing at the deadline, the authorized party can then choose whether to return the item. Other terms can prescribe a return. To judge a claim that the item will perform throughout a stated range, ask whether any operating situation within that range can produce a failure. Establishing one such possibility refutes the guarantee. To report an actual failure, establish what happened to the item. For a narrower use, check every applicable technical condition and permission and determine who can agree to that use.
+
+   **What could change before the next use?** Which assumption, if false, would change what the recipient could do under this release? Who or what could detect the change? Who could authorize a response and who could carry it out? Work back from when a restriction, extra support or a fresh decision would have to take effect. Allow time to notice the change, pass on the information, check it and act. If the first sign would come too late, look for an earlier one. For each choice, identify the Agent who makes it. Which situations could they distinguish in time? Try a response they could use in all the situations that would still look the same to them. Check the responses together, including any messages they depend on. Can each participant still do the other work that must continue (`C.44:4.4`)?
+
+   **What supported the earlier release?** Recover the terms and permissions in force then. What evidence could the deciding Agent obtain and use in time (`C.27.RTA:4.3`)? What did that Agent actually rely on? Follow the evidence from the source to the decision. A report available at the source may have reached the Agent too late. Receipt in time still leaves the question of use. Look for the reason given at the time or a trace of how the Agent reached the decision.
+
+   Now consider what you have learned since. If the service succeeded, check how the recipient obtained the result (`SYSE.2:4.1`). Which findings change what you would authorize now? Which also tell you what happened earlier?
 9. **Connect later realization.** Establish the configuration and properties on which the next use depends. To report implementation or integration Work, establish who did what, when and by what Method (`A.15.1`). State what is known about the resulting configuration. To report a change, establish what happened to the same subject before, during and after the intervention. To credit the change to that Work, show how the Work brought it about (`A.3.4:4.2.4`). Keep any records the agreement or procedure calls for. Update the descriptions and notify affected recipients.
 
    **Example of deciding what to verify.** A reviewer who can open the release archive and verify its contents can establish that the files needed for review are available. If the choice of operating instructions depends on the version running on a unit, check that version. The operator can identify it even when the installation record omits the installer’s name, provided the unit reliably reports its running version. Suppose the old version is running. The installer could have stopped before activating the new version or activated it and then restored the old one. To report a rollback, look for evidence of both switches on that unit. Let the claim at issue guide the checks.
@@ -9288,7 +9300,9 @@ Use this pattern when a later edition or replacement may change an engineering s
 a model, a use scenario, a supplier’s specification, an agreement, a standard, a MethodDescription or a research result—and the project needs to find which
 decisions depend on it. Determine which uses remain supported, which need further Work, and which must be limited or stopped.
 
-Begin with the predecessor and later source epistemes. Compare their claims and applicability for the engineering use.
+A change in the work can come to light before anyone revises a request or a specification. Observe what the recipients do, where they succeed or get stuck and what outcome they rely on (`SYSE.2:4.1`). In that case the new evidence comes from an account of the work. Which assumption behind the decision does it call into question? The intended outcome may be the same even though the circumstances have changed.
+
+Compare the claims in the two sources and the circumstances in which each claim applies to the engineering decision.
 Trace material differences to the decisions and Work results that rely on them, including implicit premises. Revalidate an affected use when needed. A
 new file or edition label is a reason to inspect the source.
 
@@ -9413,7 +9427,7 @@ places where changing them would alter the inference.
 For a quantitative claim, reconstruct the governing calculation or constraint. For a qualitative claim,
 recover the mechanism or argument connecting the evidence to the conclusion. A test report can support
 observed behaviour on a specimen without supporting every produced unit or future operating condition.
-Ask where a limit comes from. A predicted load guides the calculations to repeat. A term in an agreement tells you what the parties will accept. Whether the unit actually stays inside the limit is a further claim, with its own evidence. An earlier approval can identify the decision taken while leaving a technical premise in doubt.
+Ask where a limit comes from. A predicted load guides the calculations to repeat. An agreement can specify a test, prescribe a consequence of the result or leave someone a choice. Which of these did the decision depend on? Whether the unit actually stays inside the limit and what the parties did on receiving the result each need evidence. An earlier approval can identify the decision taken while leaving a technical premise in doubt.
 
 The deciding engineer can use this account to see whether a connection holds or where it fails. If the original reason
 cannot be recovered, identify the agent responsible for the design or assurance claim and the
@@ -9435,8 +9449,13 @@ Several changes call for different responses:
   the supported range, the old inference is unavailable; failure of the system is not thereby observed.
 - A withdrawn experiment or disputed model assumption can weaken the evidence without providing an opposite
   numerical answer. Look for independent support and check whether it shares the disputed basis.
-- A revised account of intended use can change a prediction about performance. Check the prediction against what the user needs to accomplish. An acceptance limit can also change while the use stays the same. Identify who can change it and reassess the units it covers from the date it takes effect. A measurement can remain valid under both editions yet meet only one limit.
+- A change in use can leave the unit and its test result untouched. What was the test meant to establish? What did the result actually show? Compare the use assumed in the design with the revised scenario or with what you observed. Could a unit pass the agreed test and still be unsuitable for the work? Could a unit serve that use and fail the test? Check what the user could do if the system provided the intended contribution and whether the system could deliver it in time (`SYSE.2:4.3`). Keep the conclusion about the original test within its scope.
+- An acceptance limit can change while the use stays the same. Recover the rule for setting the limit. If it depends on the service for which the unit was ordered, establish that service. If a party can choose within a range, check who chose, under what authority and for which units. In either case the limit can vary under unchanged terms. For a proposal outside those terms, check whether an authorized exception applies. If the rule itself has to change, establish who can make the change, whether it took effect and which units and dates it covers. The same valid measurement can satisfy one limit and miss the other. If the result is the same under every limit still possible, you can settle that comparison even while the choice of limit remains open.
 - A revised calibration or test procedure can change the evidence to obtain. Establish whether its use is prescribed for these units or whether the new procedure is an alternative. Inspect earlier conclusions that relied on the changed operation.
+
+**What would you change?** If a unit that passes could still fail in use, find the difference the test overlooks. Does it affect the proposed unit? If so, compare changing the design with changing how the work is done (`SYSE.2:4.4`). If a suitable unit would fail the test, find out what else the test protects before proposing a different criterion. A revised scenario can expose a risk before a unit exists. What observation in service would tell you whether the predicted difficulty arose?
+
+For each proposal, whose decision would make it effective? Check who can change the design, who controls the operating arrangements and who can alter the terms of acceptance (`A.11.OP:4.4`). If several parties have to act, can they agree and supply the changes in time (`SYSE.18:4.1.2`)? While a change awaits agreement, which parts of the proposal can you put into effect under the terms in force?
 
 **What can we recover from just the old verdict?** Work backwards through the old rule. Establish which observations could have produced that verdict and what might have affected it besides the measured property. A refusal for missing paperwork can tell you little about performance. Apply the revised calculation or rule to the range still possible. If it gives different answers, work out which distinction between the original observations would change the decision. A retained bound or another part of the same report may settle this. To use a past result for a changed system, also establish how the relevant property carries over to that system.
 
@@ -9537,10 +9556,7 @@ make the restriction effective. Use `SYSE.13` for the affected configuration/eff
 for a required engineering release decision. Do not demand those later operations when a compatible reference
 repair or direct engineering answer already finishes the question.
 
-When a relied-on source, use assumption, agreed condition, configuration, operating condition, evidence qualification or available support
-changes, reconsider the inferences it affects. Retain the other qualified results. When more work is needed,
-select the action that addresses the changed premise: this may mean repeating a test under its valid Method, changing
-the Method, or revising its description.
+Follow a change in the source, use, agreement, configuration, operating conditions, quality of evidence or available support to the inferences it affects. Retain the other supported results. If the decision has to wait, what could the engineer lose by waiting? When is the last chance to secure the evidence? When is the last chance to act on it? How will the engineer learn of the change during other work and still have time for both jobs? If the question first arises later, use §4.1.2 to find out what can still be recovered. Further work can involve repeating a test by a valid method, changing the method or revising its description.
 
 #### SYSE.19:4.2 - Record the Result
 
