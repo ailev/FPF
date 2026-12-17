@@ -2,6 +2,18 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — What did the agent still have to work out?
+
+[Compared with the preceding 17 December edition](https://github.com/ailev/FPF/tree/234a2d8c4a7a2ad7978f1417b04cf598d775adf4).
+
+**Developing a method from my own notes.** The earlier [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) showed how to choose signals when a signal would be my only clue. What if I will learn something else before I act? Try building rules for using that later evidence. A single mark can tell me which rule to use even when several actions are still possible. The new comparison shows how to work out which observations can share a mark. It also shows why the answer can change when the writer gets a list earlier, even if the recipient gets exactly the same list at the same time as before.
+
+**Explaining how to make the choice.** The reader may be preparing instructions for another agent. [F.19:4.3](https://fpf.tools/F.19:4.3) follows a choice through a rewrite. For example, telling the agent which reports conflict can skip the hardest part of finding a conflict. [EXD.3:4.1.1](https://fpf.tools/EXD.3:4.1.1) compares two ways to invent a question. Try candidate questions or first work out which cases admit a common action. A question that separates every pair needing different actions can still fail a larger group.
+
+**Designing help that leaves work to do.** An agent can need help to finish at all. [C.44:4.6](https://fpf.tools/C.44:4.6) now works back from what the agent must still discover and what the helper can tell in time. Test the same arrangement against both needs. [Two rehearsals](https://fpf.tools/C.44:5) show why an identical reminder can reveal the answer and how to supply a rule while leaving the evidence to the agent.
+
+**Interpreting a successful attempt.** A reminder may give away the decision only together with something the recipient already knows. What comes first on screen may embody a decision the agent made much earlier. [EXD.6:4.3](https://fpf.tools/EXD.6:4.3) and [SYSE.46:4.2](https://fpf.tools/SYSE.46:4.2) show what to vary. Before reusing an earlier observation, [C.39.QR:4.3](https://fpf.tools/C.39.QR:4.3) and [§4.6](https://fpf.tools/C.39.QR:4.6) help distinguish evidence of developing a rule, selecting it and applying it.
+
 ## 17 December 2026 — Can I revise a decision from the note that explains it?
 
 [Compared with the earlier 17 December edition](https://github.com/ailev/FPF/tree/117c47cf344d2732f9777404fcb5ed0bb5a3c598).
