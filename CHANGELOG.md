@@ -2,6 +2,18 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — What did the agent decide along the way?
+
+[Compared with the preceding 17 December edition](https://github.com/ailev/FPF/tree/874245d73b53fce6b8256f1e8fd29a2689dc8610).
+
+**Follow the choices, including your own.** Who chose the comparison? Who drew the conclusion? Who had the authority to act on it? [Using FPF](USING-FPF.md) and [E.8:4.2.3](https://fpf.tools/E.8:4.2.3) now take you back to what reached the agent before **each** choice. A suggestion can arrive after the agent has selected the evidence and before it has interpreted the evidence. [Library.Reference §7.3.2](FPF-LIBRARY-REFERENCE.md#libraryreference732---which-structural-coordinates-do-i-need-to-track) and [§9.3.4](FPF-LIBRARY-REFERENCE.md#libraryreference934---ai-acquisition-requires-a-change-in-available-execution) show how a question, a table or another agent can supply part of the reasoning. When checking your own work, you may find that you drew the table to express a connection you had already discovered. A new attempt can show what you can do now. For the origin of the earlier idea, look for evidence from that occasion.
+
+**Work out what would distinguish two explanations.** Changing one fact can change the answer under both rules. [C.39:4.3.5](https://fpf.tools/C.39:4.3.5) shows how to construct a case from the difference you expect. What would support the first conclusion? What would defeat it under the other rule? Could both things happen together? For example, in [F.19:4.3.1](https://fpf.tools/F.19:4.3.1) opposite verdicts on the same revision can both be accurate if they concern different test runs. To see how someone chooses which reports to group, keep the run identifiers available and leave the grouping to them.
+
+**Revisit commitments when the evidence changes.** For example, in [SYSE.22 §5](https://fpf.tools/SYSE.22:5), a measurement on one configuration can settle the timing question for two. If the manufacturer promised a separate run for each, the second run can still be due. Conversely, a promised run that comes after a design decision cannot inform that decision. [SYSE.2 §4.3](https://fpf.tools/SYSE.2:4.3) and [SYSE.54 §5](https://fpf.tools/SYSE.54:5) show how to check which earlier orders or bookings a proposal would cover, what else must be provided and who could agree to a change. Keep those commitments in view when comparing designs or investing in the means to develop later variants.
+
+**Read a shortlist before acting on it.** The example in [C.11 §4.2.1a](https://fpf.tools/C.11:4.2.1a) shows how a tie and a trade-off can occur in the same set. Even when a comparison is uncertain, the requested set can be settled. If you use the [short record](https://fpf.tools/C.11:4.2.5), the suggested name is now `retainedOptions`. For an earlier `retainedTieSet`, check the rule and the grounds before treating any pair as tied. When the job requires one choice, carry the missing fact, priority or decision to whoever can settle it. See [A.15.6](https://fpf.tools/A.15.6), [A.15.7](https://fpf.tools/A.15.7) and [C.19.2](https://fpf.tools/C.19.2) for the return to work.
+
 ## 17 December 2026 — What did I work out when I prepared my own reminder?
 
 [Compared with the preceding 17 December edition](https://github.com/ailev/FPF/tree/9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49).

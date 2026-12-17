@@ -32713,23 +32713,23 @@ When the result needs a reference, identify its C.2.1 episteme through all three
 
 This aboutness choice lets one chooser revise the selected problem. Authority, commitment, budget ownership, Agent status, and performed Work remain neighboring claims under their own governors; none changes the `EntityOfConcern` merely by appearing in the decision record. The applicable decision procedure and mandate determine whether that chooser’s decision binds others. When outcomes depend on what participants understood, agreed or did, use A.1.STM:4.1 and evidence of the relevant participants’ contributions. Compare their accounts when differences in what they take the project system or its use to be could affect their work.
 
-The minimally useful result carries the full C.11 choice discipline through five connected content groups:
+When the rule supports a project-focus decision, give the grounds and result in five connected groups:
 
 1. the observed situation, sought outside difference, and available bounded problem options in the current `OptionSet`;
 2. affected entities and interests, materially relevant alternatives, and one comparison basis: a `PreferenceOrder` or `EvaluativeMeasure`, plus the current `BeliefState` and `OutcomeModel` and any decision-relevant dependence layer;
-3. the selected option's direct-subject disposition: one System, Method, capability, Work, episteme, population, relation, arrangement, or other admitted subject when that choice changes the decision, or an unresolved-subject disposition;
+3. each selected option's direct-subject disposition: one System, Method, capability, Work, episteme, population, relation, arrangement, or other admitted subject when that choice changes the decision, or an unresolved-subject disposition;
 4. the identified `DecisionSubject` and `DecisionSubjectGranularity`, one `ChoiceRule`, and, when an inquiry alternative is live under C.11, its probe-worthiness account using `ProbeActionSet`, `ProbeBudget`, `CostToProbe`, and the applicable `ValueOfInformation` or `ValueOfComputation`; and
 5. one `ChoiceResult`—`choose now`, `reject current set`, `probe again`, or `reroute`—with the receiving decision or use and any limitation needed to interpret it. Name the next question when further work remains, and retain an evidence horizon, material uncertainty or reopen condition when the decision or its recipient needs it.
 
 Keep any inquiry limitation or reason needed by the decision or its recipient in the same result; inactive inquiry adds no placeholder or omission account.
 
-Apply the C.11 `ChoiceRule` to the available basis. `choose now` may retain a lawful tie-set, or select a bounded problem whose option leaves its later direct subject unresolved and names the next question. `reject current set` applies when the rule excludes every current option. `probe again` requires a named feasible probe within the remaining budget whose expected decision-changing contribution justifies its cost; `reroute` applies when the question changes.
+Apply `C.11:4.2.4` to the current options. If the task accepts a set, `choose now` can retain several options. State what the comparison establishes about ties and incomparability and what remains uncertain. Choosing a problem can still leave its direct subject open. In that case name the next question. Use `reject current set` when the rule excludes every option.
 
-Close as `choose now` only when no feasible next probe is expected to change the survivor relation enough to justify its cost; close as `reject current set` only when no such probe is expected to rescue an option. In both cases retain C.11's stable-current-set and local-choice conditions.
+Before choosing or rejecting, check that the current set is stable enough for the local choice. Could a feasible optional inquiry improve the decision or what the recipient could justifiably do with it? If the expected gain warrants the cost, use `probe again` and name the inquiry that fits the remaining budget. Use `reroute` when the question changes.
 
-If the facts needed for a lawful result remain unavailable and no such probe or reroute is warranted, leave that premise and the unfinished comparison unresolved; this is not a fifth `ChoiceResult`. If the current set needs reframing, return to option formation at the start of this branch.
+If none of these results is warranted, return the comparison so far. For example, the team may have all the facts it needs to choose one project but lack agreement on which benefit takes priority. Identify the alternatives, the missing fact, priority or decision and who can settle it. The comparison remains open. If the set itself needs reframing, return to option formation.
 
-Stop when the lawful `ChoiceResult` and the reason it is lawful are recoverable. Changing the selected problem, `OptionSet`, comparison or acceptance basis, direct-subject disposition, `ChoiceRule`, `ChoiceResult`, or receiving decision changes the identity-bearing claim content and therefore identifies another episteme even when the chooser remains the same. Another supporting item, evaluation, or publication does not reidentify the focus episteme unless claim content, `EntityOfConcern`, or effective scheme also changes.
+Record a `ChoiceResult` only when the rule supports it. Show why it follows. Changing the selected problem, `OptionSet`, comparison or acceptance basis, direct-subject disposition, `ChoiceRule`, `ChoiceResult`, or receiving decision changes the identity-bearing claim content and therefore identifies another episteme even when the chooser remains the same. Another supporting item, evaluation, or publication does not reidentify the focus episteme unless claim content, `EntityOfConcern`, or effective scheme also changes.
 
 Call a later focus episteme another edition only when a C.2.1 `EpistemeEditionRelation` obtains under the named **project-focus continuation rule**: the later episteme uses the earlier one as its revision source; preserves the `DecisionSubject` as `EntityOfConcern`, the receiving-use lineage, and the scheme features that keep the decision interpretable; records every deliberately changed focus-defining claim or permitted scheme feature; and is not a fork, translation, retargeting, or independent reconstruction.
 
@@ -33231,7 +33231,7 @@ Reading this pattern, consulting a MethodDescription, following a plan, or recei
 | --- | --- | --- |
 | The domain Method already requires one action | Follow the Method or its selected description. | The required action and its existing stop; no steering or decision wrapper. |
 | One familiar live cue points to one response and a quick consequence check passes | Use the recognition branch in this pattern. | The decision, its live cue, any performer condition and any stop or feedback condition needed for the continuation. |
-| Several admissible actions remain and comparison can change the choice | Use `C.11`; add `A.19` kernels only when their comparison or selection result matters. | A `ChoiceResult` under the applicable constraints. Return a fixed action here for performer and feedback; keep any retained tie-set explicit, and follow a `reject current set`, `probe again`, or `reroute` result to its stated next question. |
+| Several admissible actions remain and comparison can change the choice | Use `C.11`. Add `A.19` kernels only when their comparison or selection result matters. | For an action selected under the applicable constraints, return here to establish the performer and feedback. If the task accepts a set, distinguish ties, incomparability and uncertain comparisons and identify who may choose an action. If a single choice is still open, state what would settle it and who can decide. Follow any next question named in the `ChoiceResult`. |
 | Adequate action candidates need to be developed | Use a subject-specific generation Method; use `C.18` only for an open-ended archive/front question. | New candidates or a failure to generate; no premature choice. |
 | The action is fixed but calls to tools or services must be planned | Use `C.24`. | A call plan and checkpoint return; the call plan is not the underlying choice. |
 | A changed condition or missing required support defeats an action-guiding claim | Keep the other qualified information; compare feasible, worthwhile refresh with a supported narrower action, the named safe fallback or stopping under §4.2. | Qualified information supports the selected continuation, with the affected limit stated. Age or a missing administrative time field alone does not invalidate an applicable claim. |
@@ -59993,7 +59993,7 @@ Apply the `ChoiceRule` to the available `OptionSet`. A completed comparison yiel
 
 6. **Apply the `ChoiceRule` and report what it supports.**
    A completed comparison has one result form: `choose now`, `reject current set`, `probe again`, or `reroute because this is no longer local choice`. An open comparison can still inform the holder under §4.2.4.
-   For `choose now`, give the option or retained set and its grounds. State whether the alternatives in a retained set are equally preferred or incomparable, and which further decision, if any, remains.
+   For `choose now`, give the option or retained set and its grounds. For a set, identify ties and incomparable alternatives under the rule. Which choice, if any, still has to be made before acting?
    If the result is `reject current set`, name the reason no current option survives under the present basis and, when more work follows, the neighboring question that now takes over.
    If the result is `probe again`, name the next probe and the exact comparison defect it is supposed to repair.
    State the conditions under which the result follows from the rule. If another person or system must adopt the recommendation, the result can go to them now.
@@ -60048,7 +60048,13 @@ The following are not admissible in this `C.11` body:
 - treating unresolved cross-scale or cross-collectivity conflict as a settled local ranking before the aggregation question has been resolved;
 - using a record's form as a substitute for a stated comparison doctrine.
 
-A partial order can leave alternatives incomparable. Equal preference means that the rule treats two alternatives as tied. If the receiving task accepts a set, the `retainedTieSet` field can list the retained alternatives and state which of these conditions holds. If the task needs one course, identify the applicable tie-break or the decision still needed.
+**What does keeping several options mean?** Ask what the recipient needs to decide. The rule may treat two options as equally good. It may also leave them incomparable, even with complete information. When some facts are missing, check whether learning them could change either conclusion. Report any uncertainty that matters to the requested result.
+
+For example, a team asks for all the undominated bids. A bid beats another if it improves on price or delivery time and does at least as well on the other measure. The team treats the same price and delivery time as a tie. It has set no priority between a lower price and earlier delivery. Two bids cost 100 each and promise delivery in three days. A third costs 120 and promises delivery in two. These are the only bids and all qualify. The first two tie. Each costs less than the third but takes longer, so each is incomparable with it. The requested set contains all three. If the team instead needs to place one order, breaking the tie between the first two would still leave the choice between price and speed.
+
+Now suppose the team knows only that the third bid either matches the first two or offers delivery in two days for 120. All three bids stay in the requested set either way. The team can report the set now. If the third bid matches, all three tie. Otherwise the third remains incomparable with the first two.
+
+In general, establish which options the rule retains and why. When the recipient requires one course, identify the applicable priority, tie-break or decision still needed. A set can settle a request for alternatives while leaving a purchase or other action undecided.
 
 ##### C.11:4.2.2 - Probe-worthiness rule
 
@@ -60086,7 +60092,7 @@ A fifth soft result such as "keep thinking", "stay with the current view", or "t
 
 For `choose now`, the emitted `ChoiceResult` should show:
 
-- the selected option or retained tie-set and the comparison basis supporting it;
+- the selected option or the retained set when the task accepts one, with the comparison basis and grounds for retaining them. Distinguish ties, incomparability and uncertainty about the comparison;
 - the outcome of a live inquiry comparison or a limitation needed by the decision or its recipient, when applicable.
 
 For `reject current set`, the emitted `ChoiceResult` should show:
@@ -60111,7 +60117,7 @@ For `reroute`, the emitted `ChoiceResult` should show:
 The comparison may close as `choose now` only when all of the following are true together:
 
 - the current `OptionSet` is stable enough that no further options are being invented for this comparison;
-- the common basis and rule identify an eligible preferred option, or a set that the receiving task accepts. State whether the retained alternatives tie or remain incomparable;
+- the common basis and rule identify an eligible preferred option or a set that the receiving task accepts. Identify established ties and incomparable pairs. Where facts remain open, say which comparisons depend on them and whether they could change the requested set or its use;
 - no feasible optional probe offers enough expected improvement in the selection or its warranted use to justify its full cost, and the selection meets the applicable prerequisites;
 - the record still concerns local choice rather than pool policy, selector-result declaration, publication availability, or enactment.
 
@@ -60168,12 +60174,12 @@ ProbeDecisionValue(  # conditional as described above
 )
 ChoiceResult(
   choiceDisposition = choose_now | reject_current_set | probe_again | reroute,
-  selectedOption or retainedTieSet or rejectedCurrentSet or nextProbe or rerouteOwner,
+  selectedOption or retainedOptions or rejectedCurrentSet or nextProbe or rerouteOwner,
   grounds for this disposition under the current rule
 )
 ```
 
-Exact syntax is unnecessary. The chooser, options, shared comparison basis, `ChoiceRule` and `ChoiceResult` are required. Inquiry content is required only under the stated condition; an absent block requires no placeholder or omission explanation.
+Exact syntax is unnecessary. The chooser, options, shared comparison basis, `ChoiceRule` and `ChoiceResult` are required. Inquiry content is required only under the stated condition; an absent block requires no placeholder or omission explanation. Use `retainedOptions` when the task accepts that set. Say which comparisons are settled and how. If one option is required and no result is warranted, give the comparison so far, what is still needed and who can settle it (§4.2.4). If an existing record uses `retainedTieSet`, check its rule and grounds before treating any pair as tied. The field name alone cannot settle how the alternatives compare.
 
 Use branch language only when it changes the comparison being performed.
 
@@ -60200,7 +60206,7 @@ In this baseline, the options are being compared as evidence about what conseque
 
 Typical choice results are:
 
-- `choose now` because the current shared `BeliefState` and `OutcomeModel` already make one option or tie-set survive, and no still-feasible probe is worth its cost;
+- `choose now` because the shared `BeliefState` and `OutcomeModel` support a selected option or the requested set under the rule and no feasible optional probe is worth its cost;
 - `probe again` because one further observation, measurement, or comparison pass could still change the ranking without requiring a heavier causal, subjunctive, or context-order repair;
 - `reroute` because the current decision question is no longer comparing one fixed `OptionSet`, but has become search, pool policy, selector-result declaration, publication-availability, or enactment work.
 
@@ -60378,19 +60384,19 @@ A `C.11` decision record is complete only when it states:
 - what comparison doctrine currently governs the case: one explicit `ChoiceRule`;
 - when an inquiry alternative is live, an account of its feasibility, cost and possible contribution to the choice; when a decision or later use needs a retained inquiry limitation or reason, that minimum content in the same decision result.
 - what the current comparison concludes: one emitted `ChoiceResult` that says choose now, reject the current set, probe again, or reroute.
-  That result must name either the selected option, the retained tie-set, the rejected current set, or the next probe or reroute named by value.
+  That result must name either the selected option, the set of retained options, the rejected current set, or the next probe or reroute named by value.
 
 The result is usable when `ChoiceResult` follows from the stated comparison basis, `ChoiceRule` and any applicable probe decision value.
 
 A `C.11` pass is finished enough for practical use when all three conditions hold:
 
-- the current comparison basis is explicit enough to explain the stated `ChoiceResult`: why an option or tie-set survives, no current option survives, or probing or rerouting is needed;
+- the current comparison basis is explicit enough to explain the stated `ChoiceResult`: why the rule supports the selected option or set, no current option survives, or probing or rerouting is needed;
 - any live inquiry alternative has been resolved sufficiently to support the choice, and the result retains any inquiry reason or limitation needed by this decision or its recipient;
 - the next question is explicit: `choose now`, `reject current set`, `probe again`, or `reroute`.
 
 An inactive inquiry item adds no placeholder or omission account to this tuple or finish condition.
 
-If the current rule leaves alternatives tied or incomparable, report which and what that means for the receiving task. A result that retains several eligible options can supply a request for a set. Choosing one of them requires a rule or a decision by the designated chooser.
+For a retained set, distinguish ties, incomparability and comparisons the evidence leaves open. Does the set answer the question the recipient asked? If a required single choice remains open, give the alternatives, what would settle the choice and who can make it (§4.2.4).
 
 If those conditions are missing, retain the unfinished comparison and identify the premise or decision still needed.
 
@@ -60451,7 +60457,7 @@ This pattern is intentionally biased toward `Prag` and `Onto/Epist` discipline.
 
 It prefers a clear decision-theory EntityOfConcern, an explicit neighboring-question split, and a minimal mathematical floor over a less constrained notion of rationality that allows more variation in its formulation.
 
-That bias can feel too strict when the chooser, option set, or dependence structure is still changing. Address this by keeping the unfinished state explicit, rather than broadening the pattern into a general rationality account: retain a tie-set, a `probe again` result, or state the neighboring subject pattern that governs the question.
+When the chooser, option set or dependence structure is still changing, say which comparison remains open and why. A set of alternatives can be the requested result. Use `probe again` when a further inquiry meets §4.2.4, and name the neighbouring question when the work has moved beyond local choice.
 
 The family map also remains plural: causal, success-first, active-inference, and quantum-like repairs stay visible without being overpromoted into one default doctrine.
 
@@ -60471,7 +60477,7 @@ The family map also remains plural: causal, success-first, active-inference, and
 | `CC-C11.10` | Use `ProbeBudget` for inquiry while the choice or reliance on it can still change. Apply the relevant information or computation value. Once the choice and its use are settled, resources for performing the chosen work belong to execution planning. | Identifies which decision the inquiry informs. |
 | `CC-C11.11` | When the question shifts to declaring selector-facing set content, use `G.5`. For presentation or availability of an existing result, use `E.17` for its publication face and source return, and `E.24.PUB` for the publication occurrence and availability. | Preserves the boundary among local choice, selector-result declaration, and publication availability. |
 | `CC-C11.12` | When a further dependence layer or neighboring family is used, the comparison **SHALL** state the limitation it addresses and the resulting change in the comparison. | Prevents branch-name citation from replacing use-time doctrine. |
-| `CC-C11.13` | The result **SHALL** justify `choose now`, `reject current set`, `probe again` or `reroute` under the closure conditions; an unresolved comparison **SHALL** remain explicit. | Prevents the decision record from ending without a justified choice result. |
+| `CC-C11.13` | The result **SHALL** justify `choose now`, `reject current set`, `probe again` or `reroute` under the closure conditions. For a retained set, the grounds **SHALL** distinguish ties, incomparability and uncertainty about either and show why the set answers the request. An unresolved comparison **SHALL** remain explicit. | Prevents the decision record from ending without a justified choice result. |
 | `CC-C11.14` | The decision record **SHALL** make the chooser, option set, comparison basis, `ChoiceRule`, conditionally required inquiry content and `ChoiceResult` recoverable. Each result branch **SHALL** retain the content specified in §4.2.3. An inactive inquiry item creates no placeholder or omission record. | Keeps the pattern usable as one working decision record rather than one doctrinal memo. |
 | `CC-C11.15` | If a `ChoiceResult` is supported by a causal effect, counterfactual comparison, causal policy, or off-policy causal evaluation claim, it **SHALL** carry `ChoiceResult.causalUseSpec?` with the target rung, claim kind, relevant support-component refs, support-result ref when consumed, supported use, and unsupported use. | Prevents decision-theory vocabulary from certifying causal-use support. |
 
@@ -60504,7 +60510,7 @@ A result is usable when its recipient can recover the choice and the grounds on 
 | Keeps active-inference and quantum-like repairs visible without letting them silently replace the whole core. | Those lines stay load-bearing only when they change the actual `ChoiceResult`, unfinished state, or reroute logic; heavier formal packages still remain outside this body. |
 | Gives the recipient the choice and its basis. | A decision record must distinguish the reason to select an option from the reason to stop investigating it. |
 | Makes downstream work cleaner because search, pool policy, publication, and enactment can receive one explicit output instead of one blurred upstream "decision happened" claim. | Reroutes now require one named next subject pattern and one reusable part of the record instead of one vague upstream claim that deliberation happened somewhere. |
-| Keeps an unfinished comparison explicit through a tie-set or `probe again` result instead of forcing an unsupported winner. | Some outcomes will look less decisive because they state that the comparison is unfinished. |
+| Can settle a request for a set while preserving ties and trade-offs. | Choosing one member for use may require a further priority or an authorized decision. |
 
 ### C.11:10 - Rationale
 
@@ -65489,12 +65495,12 @@ When a participant questions an existing or proposed guarantee or a restriction 
 
 Apply `C.11` to the current comparison. If the evidence or the holder’s priorities leave a requested choice open, return the supported comparison, the outstanding question and who can settle it. A completed `ChoiceResult` has one of four forms:
 
-- `choose now` names one selected option or a retained tie-set;
+- `choose now` names the selected option or a set the task accepts, distinguishing ties from incomparability;
 - `reject current set` returns to a named candidate-generation pattern or closes with no current application;
 - `probe again` retains one probe and its epistemic budget because it can still change the choice;
 - `reroute` names the neighboring question and its subject pattern.
 
-These four dispositions form the complete current `C.11` result set. “Configure the rich basis”, “adapt again”, and “use a lighter method” are option or plan contents, not extra choice-result values. A tie is not a hidden winner.
+These four dispositions cover the current `C.11` results. “Configure the rich basis”, “adapt again” and “use a lighter method” describe options or plans. When several ways remain, establish which one to use before relying on a particular application.
 
 #### C.19.2:4.4 - Perform the bounded application
 
@@ -88840,7 +88846,7 @@ To compare ways of answering an intermediate question, hold it fixed across atte
 
 **What part did the expression play?** When you work from a description, recover what it says ([A.6.3.RT.OE:4.1](https://fpf.tools/A.6.3.RT.OE:4.1)). Which operations went into producing the description? Which did its author expect you to supply? What did you actually do? You may be working from an earlier note of your own. Look for evidence on each occasion. If a sign helped, who selected the place for it and what had they already worked out?
 
-**How did the author arrive at those words?** Try to produce the same expression by two different lines of reasoning. In each, what did you take as given, what did you operate on, and what let you stop? Change a fact on which only one of the arguments relies. What would the author now have to reconsider on each account? Look for the first difference in drafts, earlier work or an actual revision. A convincing reconstruction can explain how the words could have arisen. To say how they did arise, you need evidence that distinguishes the accounts. Then check separately which operations someone using the expression can recover.
+**How did the author arrive at those words?** Try to produce the same expression by two different lines of reasoning. In each, what did you take as given, what did you operate on, and what let you stop? If only one argument relies on a particular fact, try changing it. If that does not separate the arguments or both use the same facts, look for a combination they would interpret differently (§4.3.5). What would the author now have to reconsider on each account? Look for the first difference in drafts, earlier work or an actual revision. A convincing reconstruction can explain how the words could have arisen. To say how they did arise, you need evidence that distinguishes the accounts. Then check separately which operations someone using the expression can recover.
 
 Keep the task, the information available to the performer and the intended quality of the result fixed. Express the method another way. Which operation became easier to notice or perform? Try a different name or view ([F.18:4.3.2](https://fpf.tools/F.18:4.3.2)). Then, where possible, keep the expression and change how you generate and justify methods. Could your old approach have produced the new design with a fact you can now see? What would it have taken to discover that fact before you knew the answer?
 
@@ -88911,7 +88917,7 @@ What exactly will you learn from each observation? Take its full answer as avail
 
 **Where am I in this argument? What can I still use here, and where do I have to think differently?** A change of part, model or range of cases can change which inferences you can make. You can miss that change in your own thinking, in a diagram or when reading an ordinary sentence. Use this method to find it and decide what would make it apparent. If the question, the relevant distinctions and how to proceed are already clear, proceed directly.
 
-**What is there to track?** In *reasoning with several structural coordinates*, your answer or the way you obtain it depends on values on two or more scales taken together. Identify the subject, characteristic and scale of each value. Several relations can matter without any scales. In that case follow the relations directly. Can you change the conclusion, the operation or its justification by changing one position while leaving the others fixed? Where the positions depend on one another, find which combinations are possible and how the dependence affects the answer. You can rely on several coordinates without noticing when their values change. *Tracking* them helps you notice, explain and recover those changes. You can also track a difficult change within a single order.
+**What is there to track?** In *reasoning with several structural coordinates*, your answer or the way you obtain it depends on values on two or more scales taken together. Identify the subject, characteristic and scale of each value. Several relations can matter without any scales. In that case follow the relations directly. Can you change the conclusion, the operation or its justification by changing one position while leaving the others fixed? Check which combinations are possible. Even when the positions can vary independently, the effect of changing one can depend on the others. You can rely on several coordinates without noticing when their values change. *Tracking* them helps you notice, explain and recover those changes. You can also track a difficult change within a single order.
 
 **Mantra.** *What am I following, from where, and to answer what question? What could look the same here yet change the answer or how I obtain it? Find the distinction. Follow what changes and keep what still holds. Where could I carry on as before and go wrong? Show the turn there. On returning, what can I bring back?* [Terms and comparisons](https://fpf.tools/Library.Reference:7.3.2).
 
@@ -89106,6 +89112,8 @@ Here the same timing claim connects a comparison of statements to an investigati
 3. **Test the extent of the claim.** If one dependable method suffices, check that the *same* method will work throughout the remaining possibilities, with the information available when each choice is due. If you promise to show the available alternatives, keeping one such method can lose the answer. Recover the alternatives and the constraints on combining them. A method for each situation may still leave no way to tell which one to use in time.
 
 4. **Separate the tests.** Change the expression while keeping the subject, choices and available information fixed. Then restore the expression, change one relation in the work and supply the new fact when it would become available. Which conclusions now need revision? If the wording itself supplies the new fact, you changed the content too. For evidence about readers, let them work before asking about the particular change. Distinguish a missing fact, an unnoticed occasion and an operation the reader still needs to learn.
+
+   **Which changes would distinguish two ways of reasoning?** Take a conclusion one way could support. What would have to hold for that argument to succeed? What would make the other give a different answer or leave the question open? Try to satisfy both conditions in the same situation. Changing one fact at a time from the same starting point can miss a difference that takes several changes together. One possible case suffices to show that the two ways can diverge. Try the reverse direction if the first attempt fails or both directions matter for the question. To establish how an agent actually reached an answer, look for evidence of the operations they used on that occasion (§4.3.4).
 
 **When too many relations compete for attention**, follow one through the whole argument. Keep the positions of unfinished questions. Follow another from the original problem. Revisit the operations and inferences that use both, including any return to an earlier one. Compare what you can reconstruct from the account alone. Reread the transitions introduced in your own repair, including a new example or counterexample.
 
@@ -106647,9 +106655,15 @@ Judge the connected passage as prose for its intended reader: can they tell what
 
 The intended user is the agent that uses the pattern. Write for the work it supports, such as organising thought, investigating a question, changing a system, publishing a description or reviewing a result. One agent may apply the pattern while another performs the work it describes.
 
-**Check which system the claim concerns.** Try the operation with a different performer. What capabilities, access or authority does it require? Use the action or role in the general instruction. A person, a technical system or a division can work as an engineer. Then hold the work result fixed and vary the system to which a decision or a capability is attributed. If the attribution changes what the evidence establishes, name that system and the conditions that matter.
+**Check which system the claim concerns.** Try the operation with a different performer. What capabilities, access or authority does it require? Use the action or role in the general instruction. For example, an engineering role may be open to a person, a technical system or a division.
 
-A robot can measure a part against a tolerance. If the contract assigns acceptance to the customer’s inspection unit, that unit decides whether to accept it. The same accepted part could follow from a judgement supplied by a vendor or from the unit’s own interpretation. To judge the trainee’s ability, identify which interpretations the trainee made with the aids available in the intended work. A suitable earlier performance can suffice. Seek a further performance when the available evidence leaves that judgement open.
+To check a claim about a decision or a capability, hold the result fixed. Could the same result have come from another agent’s judgement? If that would change what the evidence establishes, identify the agent whose contribution matters and the conditions under which it was made.
+
+**Example of separating the authority to decide from the ability to judge.** A robot measures the diameter of a part. Under the contract, the customer’s inspection unit decides whether to accept the part. The unit accepts it. It could have relied on the supplier’s report that the diameter was within tolerance. An inspector in the unit could also have compared the reading with the limits on the drawing. The decision alone leaves open who made that comparison and whose judgement the unit used.
+
+Now suppose we want to know what a trainee in the unit can do. Look at the job as it reached the trainee. A form with the applicable limits already filled in lets the trainee compare the reading with those limits. To find out whether the trainee can select the limits, look for work in which the trainee had to choose among limits on the drawing. Which limits did the trainee use, how did they find them and what help did they have?
+
+**Back to writing a pattern.** Distinguish who may decide, who supplied the judgement and whose capability is in question. Show how to establish what help reached the agent before each choice and what the agent decided. To judge capability, an earlier performance under comparable conditions can suffice. If the evidence leaves that ability in doubt, examine another performance that leaves the relevant choice open. To attribute a past decision, look for evidence from that occasion.
 
 The pattern’s sections explain the described subject, the user's action and result, costs, and grounded boundaries that change use. Public architectural explanation belongs here when it helps the reader understand, select, combine, or adapt the Methods.
 
@@ -138294,6 +138308,14 @@ Read from the opening question to the decision, instruction or conclusion. What 
 For example, an engineer writes “We can't guarantee completion by noon.” I shorten it to “We can't finish by noon.” Suppose an early delivery would let us finish by noon, and a late one would defeat every available plan. These are the two possible arrival times. Showing how we can finish by noon with the early delivery overturns my rewrite. To overturn the engineer's conclusion I would need a plan that copes with either delivery. With those facts I can write “We can finish by noon if the delivery comes early. If it comes late, none of our available plans can meet the deadline.”
 
 **Back to the wording.** Keep the choice or uncertainty on which the conclusion turns. If the grounds establish only that the plans tried so far failed, say how far the inquiry got. To teach someone to settle the question, show how to find what a successful reply would have to cover ([C.39.QR:4.1.1](https://fpf.tools/C.39.QR:4.1.1)).
+
+**Could two readings agree in the example and lead to different actions elsewhere?** What would make a reader act on one reading and hold back on the other? Work out what each reading requires for that result. Could those facts hold together? See [C.39:4.3.5](https://fpf.tools/C.39:4.3.5).
+
+For example, return to the test reports in §4.3. Each test run has one final verdict. The same revision can pass one run and fail another. Two reports both say that the same run passed. Should I flag a conflict? Whether I group by run or by revision, I find none. Change one report to “failed” and both groupings give a conflict. Start again with two passes and change just the run number on one report. Neither grouping gives a conflict.
+
+When would grouping by revision give a false alarm? The reports would need to give opposite verdicts on the same revision. For both reports to be right, they would also have to concern different runs. “Flag opposite verdicts reported for the same revision” could now lead me to challenge two accurate reports. “Flag opposite verdicts reported for the same run” keeps the intended rule.
+
+**Return to the assignment.** When the performer needs the rule, give it. To find out how they choose a grouping, leave the run identifiers and other evidence available. The words “Find conflicting reports” leave the grouping open. “Group by run” settles it. Check what the heading, selection and arrangement of the reports already suggest. Either grouping gives the right answers in the first three cases. The fourth case distinguishes the two rules. To find out how the performer actually decided, examine their work.
 
 **Find an example before anyone has labelled it.** For a passage that teaches a general method, cover up each new instruction in turn. Do the same where an assertion introduces an object as if the reader had already identified it. Could you tell which object to inspect, which relation to use and what to do from the preceding account? Uncover the words. What has the writer silently chosen? Try another instance to which the method applies. If the passage assumes something peculiar to one instance, find the earliest words that depend on it, including the verb or the definite noun inside a command.
 
