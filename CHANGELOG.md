@@ -2,6 +2,18 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — Can I revise a decision from the note that explains it?
+
+[Compared with the earlier 17 December edition](https://github.com/ailev/FPF/tree/117c47cf344d2732f9777404fcb5ed0bb5a3c598).
+
+**What will I need later?** The earlier guide showed how to explain each step that ruled out a time. What if the calendar changes? Two situations can fit every step of my argument and call for different decisions after the same change. [Library.Reference §7.3.4](https://fpf.tools/Library.Reference:7.3.4) shows how to work out which detail I must keep and when a timely question can replace it. The earliest time I can safely promise may be later than the first time the teams could actually meet.
+
+**Who thought of asking?** [EXD.3](https://fpf.tools/EXD.3:4.2) now follows the reader into a revision. Check whether the information available to that reader allows a choice that works in every situation still possible. [EXD.6](https://fpf.tools/EXD.6:4.3) shows how even the timing of help can reveal when to reconsider. To study the agent’s own choice, look for evidence of what was still open, what had reached the agent and what they actually tried before the hint. After instruction, try a different task to see what the agent can do now.
+
+**What if the guide changed too?** [Library.Reference §11](https://fpf.tools/Library.Reference:11) connects a changed instruction to what each recipient actually uses. [Using FPF Library](USING-FPF.md#search-and-read) explains how to keep a passage intact when reading it in parts.
+
+**Can I contribute a case?** The [guide to proposing a change](Readme.md#understand-check-or-extend-a-contribution) now connects a difficulty in use with open research questions. It explains how to distinguish a proposal from a method you can already apply.
+
 ## 17 December 2026 — Who thought of asking that question?
 
 [Compared with the 16 December edition](https://github.com/ailev/FPF/tree/627369164f4146035489c3687837f2a439311797).

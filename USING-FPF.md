@@ -28,7 +28,7 @@ A whole-document reference can use its declared DocID or full title within the i
 
 First look for the declared document among the files available to you. Match its DocID and title, then search for the exact heading address and read the relevant section with its conditions. A GitHub hyperlink can help open a carrier, but its hostname and path are not required to identify the contribution. If local files are unavailable, search by the publication set, document title or DocID, and full local address through the web or an available search, fpf.tools or MCP interface. Check which publications and retrieval functions the available interface exposes.
 
-Check that the returned text belongs to the intended document and contains the requested target. Keep the complete local address with any extracted fragment and restore any publication-set, document or edition context that will no longer accompany it. A search hit, similarly named pattern or newer edition is not a substitute for an unresolved target or a requested exact edition. State that limit and continue only work whose needed basis is available.
+Check that the returned text belongs to the intended document and contains the requested target. Keep the complete local address with any extracted fragment and restore any publication-set, document or edition context that will no longer accompany it. A search hit, similarly named pattern or newer edition is not a substitute for an unresolved target or a requested exact edition. State that limit and continue only work whose needed basis is available. If a passage takes several requests, [stay with one edition](#search-and-read).
 
 ## Distinguish a source from material to apply
 
@@ -172,4 +172,8 @@ Here `-U` enables multiline search; `(?m)` makes `^` and `$` match line starts a
 
 For other searches, `-F` treats the query as literal text, `-i` ignores case, and `-C 2` includes neighbouring lines. `--no-ignore` searches files even in a Git-ignored folder; `-g '*.md'` selects Markdown files.
 
-If the tool truncates a long result, read the selected text in successive line ranges with the available file reader. Folder search already covers separate publications; no combined file is needed.
+If the tool truncates a long result, read the selected text in successive line ranges with the available file reader. For an unchanged file, just continue where you left off.
+
+If the source can change between requests, keep to one edition and check that the parts follow one another without gaps or repeats through the end of the selected passage. An insertion can shift the text even when the line numbers look consecutive. If the edition changes, retrieve the missing text from the original edition. If the assignment permits switching editions, you can instead read the whole passage again in the chosen edition. See [KCAE.DELIVER:4.3](DPFs/Engineering%20DPF%20Suite/KNOWLEDGE-CORPUS-ACCESS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#kcaedeliver43---read-complete-bounded-units-through-a-pinned-sequence).
+
+Folder search already covers separate publications. You can search them without combining the files.

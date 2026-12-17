@@ -126,6 +126,12 @@ For a precise reference, retain the complete PatternID or section address and en
 
 For an [issue or proposed improvement](https://github.com/ailev/FPF/issues), identify the publication and passage, the working situation, what failed or remains unavailable, and the change you propose. Use the relevant Architectural Reference to understand the current design. The broader FPF ecosystem can include independently authored DPFs, local frameworks (LPFs), guides, tools and services; this repository publishes FPF Library.
 
+**Which research question could your case help answer?** The [MIM research programmes](https://github.com/MimEcoSys/mim-strategy) describe proposals for the Library in Russian. For example, an agent can now revise a decision. What changed? The agent may have devised a new way to generate and test alternatives. A tool may have made a familiar operation easier. Even with the same tools and method, the agent may have spotted the occasion to act or received a reply in time. MIMDEV57 §8.7 considers how to distinguish explanations like these. MIMDEV58 §13 asks how to compare assistance with what the agent can do independently.
+
+When you report a case, link the proposal or earlier discussion if you know it. What changed, what stayed the same and which observation would help distinguish the explanations?
+
+For any proposal, look separately for a decision by the Library editors and a commitment from those who would do the work and provide the resources. A published proposal alone leaves both questions open. To see what you can use, look up the change in the [changelog](CHANGELOG.md) and check the method in the edition you have.
+
 ## Author, status and reuse
 
 **Anatoly Levenchuk, with AI-agent assistance.** The publications are usable and continuously revised: an “eternal alpha.” Cite the publication, edition and pattern when their identity matters.
