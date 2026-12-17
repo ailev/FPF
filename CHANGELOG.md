@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — What still works when the grounds for a choice change?
+
+Compared with [“What did the agent decide along the way?”](https://github.com/ailev/FPF/blob/f64c92223b37ee139d019bbc8ee24884ce461028/CHANGELOG.md) earlier on 17 December.
+
+**Decide what to prepare and what to remember.** Counting messages by the instructions you need can work when you can exchange the marks and their meanings without changing the job. What if making the mark changes which action will work? [C.39 §4.3.4](https://fpf.tools/C.39:4.3.4) now shows how to try each physical mark with one rule for finishing. Keep a preparation only if that rule works for every outcome it can produce. For example, fitting one of two guides to suit a part’s orientation lets you finish with a left press every time. You need both kinds of guide, yet you can ignore their labels. Revisit a count based on messages alone if the marks change the job. Where you can ask questions later, check [§4.3.4.1](https://fpf.tools/C.39:4.3.4.1) for what the answers let you do.
+
+**Find a disagreement while the answers still match.** If two passages seem to define one relation, imagine that they diverge. Which would you use to correct the other? Who can approve a revision, and when would it take effect? [E.4.PFAD §4.3](https://fpf.tools/E.4.PFAD:4.3) leads to this comparison in [E.4.PFR §3.1](https://fpf.tools/E.4.PFR:3.1). Earlier instructions in E.4 and E.18.1 could lead you to skip that passage unless you needed a separate record. You can use the comparison when choosing the first patterns for a framework. As before, add a record only if a maintenance task needs one.
+
+**Check the next use of a corrected answer.** [E.9 §4.1](https://fpf.tools/E.9:4.1) expands the advice on revisiting decisions. Follow a changed premise to the instructions and examples that relied on it, even when the answer stayed the same. For example, in [§5.1](https://fpf.tools/E.9:5.1) a supplier confirms the date in one ambiguous row. The same characters in the next row can still mean either date. Keep the confirmed result and check what would justify the instruction for other rows.
+
 ## 17 December 2026 — What did the agent decide along the way?
 
 [Compared with the preceding 17 December edition](https://github.com/ailev/FPF/tree/874245d73b53fce6b8256f1e8fd29a2689dc8610).
