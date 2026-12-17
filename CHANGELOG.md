@@ -2,6 +2,20 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — Who thought of asking that question?
+
+[Compared with the 16 December edition](https://github.com/ailev/FPF/tree/627369164f4146035489c3687837f2a439311797).
+
+**Inventing a method.** You need one design that works. What could you learn by asking whether every design you can generate would work? If you can explain why a whole family must fail, you can change what you generate. You still need grounds for accepting the design you build. [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) now follows that question back to its origin. Did you pose it while working on your own, or did the assignment already suggest it? [The cutting example](https://fpf.tools/C.39:5.5) shows how the same calculation can tell you different things about the maker’s reasoning. [Library.Reference:7.3.3](https://fpf.tools/Library.Reference:7.3.3) connects that distinction with what to try on a fresh task.
+
+**Who directed attention?** The guidance on [control](https://fpf.tools/C.43:4.5.1) and the [questions for arranging the work](https://fpf.tools/C.44:4) apply to the agent making the choice. [C.44:4.6](https://fpf.tools/C.44:4.6) already distinguished evidence about a person, an AI agent and a team. It now shows how a service can supply a question while leaving the agent to invent the repair. To test whether the agent can select the check, keep access to the evidence and vary the suggestion.
+
+**Choosing examples for learning.** Earlier guidance asked what one task supplies to the next. [HCD.28:4.3.1](https://fpf.tools/HCD.28:4.3.1) now helps you decide whether to continue the same case, carry just the result or give learners a chance to recognize the method elsewhere. Vary the setting and the decisive relation separately. Compare what the cases let learners discover, which combinations are missing and what a learner can do with help and later without it. Start from [HCD.6.1:4.4](https://fpf.tools/HCD.6.1:4.4) when the choice must remain the learner’s. The contents of the Library Reference also lead directly to [the reasoning a presentation asks of its reader](https://fpf.tools/Library.Reference:7.3.4.1).
+
+**Qualifying a review for repair.** A sound reason to reject a submission can still leave the author unable to fix it in one pass. [C.41.QC:4.2](https://fpf.tools/C.41.QC:4.2) now asks you to change which faults a single correction removes while keeping the visible failures and verdict the same. Check what the recipient can correct from the findings. If a finding is missing, [A.10:4.6b](https://fpf.tools/A.10:4.6b) helps you decide what the report can establish about detection, transmission and the effect of the repair.
+
+**Recovering the omitted comparison.** A worked case can settle a choice for you. A general instruction can also hide a difference that matters. [C.39.GA:4](https://fpf.tools/C.39.GA:4) shows how to detect both losses. Revised examples distinguish [a test on familiar inputs from grounds for transfer](https://fpf.tools/C.23:4.3), [matching headings from reusing the same viewpoints](https://fpf.tools/E.17.1:5), [an order chosen for a demonstration from a required sequence of work](https://fpf.tools/E.10.MOVE:5.1) and [a requirement on a system from a description of a method](https://fpf.tools/A.6.F:5).
+
 ## 16 December 2026 — What do I need now, and what can I recover later?
 
 You can still ask a question, but by the time the reply arrives you may have lost the notes that helped you choose it. Can you change the question so the reply will still settle the matter? Which earlier distinction do you need only long enough to make that choice? [Library.Reference:4.3](https://fpf.tools/Library.Reference:4.3) · [C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)
