@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — What did I work out when I prepared my own reminder?
+
+[Compared with the preceding 17 December edition](https://github.com/ailev/FPF/tree/9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49).
+
+**Before evidence disappears.** A timely reminder can still come too late to answer the question it raises. [A.15.11:4.1](https://fpf.tools/A.15.11:4.1) now shows how to decide what to do while the original evidence is available. Try each question in turn. Can you answer it from what you plan to keep and what you will learn later? For example, [the export in §5.2](https://fpf.tools/A.15.11:5.2) drops the distinction between a bound and a measured value. If I know which pair of samples will be reviewed, I can record one count. If either of two pairs may be chosen later, I need enough information for both counts. Revisit where you put the reminder and what the recipient can still do there.
+
+**Who devised the check?** The earlier [C.44:4.6](https://fpf.tools/C.44:4.6) distinguished an agent choosing what to check from an agent following a suggestion. The same agent may have worked out that suggestion earlier. To observe the design, change what the next operation will erase and start before the agent decides what to save. [A.15.11:4.5](https://fpf.tools/A.15.11:4.5) separates devising a question, selecting it and arranging when it will appear. A later success with the reminder can tell you how well the arrangement works.
+
+**When practice gives away the answer.** In [HCD.6:5.3](https://fpf.tools/HCD.6:5.3) a learner could dismiss the first report and then work from the available hours alone. That shortcut would have produced all the expected answers in the earlier exercise. Keep the sequence for teaching. To assess recognition, [hold the learner’s prior experience and place in the sequence fixed](https://fpf.tools/HCD.6:4.3) and vary which report arrives there. [HCD.11:5.1](https://fpf.tools/HCD.11:5.1) shows what the learner compared before help arrived. [HCD.12:5.1](https://fpf.tools/HCD.12:5.1) limits the conclusion about transfer to the work observed. Use [HCD.14:5.2](https://fpf.tools/HCD.14:5.2) to decide whether to keep a change in practice when the order itself may have supplied the choice.
+
 ## 17 December 2026 — What did the agent still have to work out?
 
 [Compared with the preceding 17 December edition](https://github.com/ailev/FPF/tree/234a2d8c4a7a2ad7978f1417b04cf598d775adf4).

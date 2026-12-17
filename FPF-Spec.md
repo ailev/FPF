@@ -34509,13 +34509,17 @@ Use what is already known before spending effort on the arrangement. Stop when t
 
 #### A.15.11:4.1 - Choose the work and the possible contribution
 
-Start from work someone does. State what could improve: a choice, a result, the range of situations the performer can handle, or the effort required. Identify who can arrange the opportunity and who would encounter it. The same person can prepare a cue for their own future work.
+Start with the work. Could the performer make a better choice, improve the result, handle a wider range of situations or save effort? Identify who can arrange the opportunity and who would encounter it. The same agent can prepare a cue and use it later.
 
 Identify how the selected action contributes to the encompassing work. When the proposed improvement depends on cooperating methods, recover the larger method and the constituent methods that make the action possible; they may be performed together in the same action. Use B.1.5.EW when that connection is unclear. Judge the improvement under the conditions of the encompassing work, including any missing capabilities or resources on which it depends.
 
 When no question has yet been raised, B.5.PI uses an ordinary work occasion to compare a result with its use and develop a question or retain an early cue. Arrange that opportunity without presupposing a particular error.
 
 When the useful contribution is uncertain, examine a small, permitted sample of the work with a relevant practitioner or source. Ask what an available alternative could make possible. C.40 and C.40.CD supply constructive inquiry where the question or method itself needs development. Do not install a standing prompt merely because a topic sounds relevant.
+
+**What can I leave until the cue appears?** Ask this when preparing a cue for your own work. Imagine that you notice it in time and follow it. What will you need to find out then? If the original evidence will still be available in time, a pointer may suffice. If that evidence might disappear, try the method on two cases that would then look alike. Where they call for different conclusions, find the last opportunity to tell them apart. You could make the comparison then, preserve evidence for later use or arrange to get it elsewhere.
+
+If several questions could come up, try answering each from what you propose to keep and what you will learn by then. If two cases still look alike but require different answers to one of the questions, change what you preserve or find out which question will matter before you lose the distinction. If neither is possible, identify which answers you cannot promise. [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) shows how to build a rule when several responses could work. Place the cue where you can still use the result (§4.3).
 
 #### A.15.11:4.2 - Explain the relevance relation
 
@@ -34561,9 +34565,9 @@ When a trial can change the arrangement decision and its result is not already a
 
 Include a condition that defeats the proposed match when a plausible false recommendation could change the outcome.
 
-Keep the intended aids available. If a coach adds an explanation during the trial, that explanation becomes part of what enabled the result. If an AI assistant receives additional context, its success applies to that context.
+Keep the intended aids available. If a coach adds an explanation during the trial, that explanation becomes part of what enabled the result. If an AI assistant receives additional context, its success applies to that context. To claim use without those aids, examine that different configuration separately.
 
-To claim use without those aids, examine that different configuration separately.
+**Did the performer devise the cue?** A service can display a question the recipient worked out earlier. If the origin matters, follow the question back to the work that prompted it. What did the performer notice then? Which questions did they consider and who selected this one? Who chose when it would appear? An earlier choice can be independent even when the later response relies on help. To assess the ability to devise such help, start while the choice of what to preserve is still open. To assess use of an existing aid, start with the aid available.
 
 Use E.23.CAE when distinguishing recognition, access, adaptation and capability change would alter the remedy. A bounded practical repair can proceed without a complete causal diagnosis. If the arrangement fails, locate the failure: no encounter, unclear relation, unavailable instruction, missing capability, inappropriate method or excessive burden.
 
@@ -34613,6 +34617,16 @@ If the documentation instead says that values below 5 are absent from the datase
 
 The assistant's access to this question is part of the configured work. This case establishes neither parameter learning nor recognition without the provided question.
 
+**Example of preparing my own cue before evidence disappears.** Suppose I can inspect the original reports now. For each of three samples A, B and C the result is either “below 5” or exactly 5. The export I will use later shows 5 for both and I will lose access to the originals. At review I will be asked how many results in a specified pair were reported as bounds. I can have the review tool remind me to check. What would let me answer?
+
+If I know the pair now, I can record its count. Suppose the reviewer will choose between A with B and B with C later. Could I keep just the total for all three? Compare two possibilities. In one, only A was below 5. In the other, only C was. The total is one in both, yet the count for A and B changes from one to zero.
+
+I could keep each sample's original mark or compute both pair counts now and label them. The counts alone can leave open which samples carried the marks. With one bound in each pair, B alone could have carried it, or A and C could each have carried one. If I also need the overall total, I must preserve that distinction too. If instead I can reopen the originals at review, a link to them may suffice.
+
+Beside the export command I put the question “Which answers could I still give from the exported file alone?” When the pair counts suffice, I save them with the batch identifier and have the review tool open the counts for that batch. I check the link on a batch where a different pair would give a different answer.
+
+**Back to arranging the encounter.** Find where a useful question would first become unanswerable. Make the method available before that loss to whoever can still prevent it. A later cue can direct the recipient to the evidence saved then. Check that they can tell which question it answers.
+
 #### A.15.11:5.3 - A teacher distinguishes noticing from movement capability
 
 During a familiar dance figure, a learner remembers the sequence and follows the rhythm in a simpler version, but loses balance during a turn. At an agreed pause, the teacher asks the learner to compare the two versions and identify where continuing the figure becomes difficult.
@@ -34649,6 +34663,7 @@ For a consequential use, inspect the arrangement and the resulting work:
 - Is the cue encountered through the intended means, with the needed access and authority?
 - Does the next operation have its necessary capabilities and supports, or does the result identify what is missing?
 - Were any extra explanations or aids retained in the claim about what worked?
+- If the performer prepared the cue, what did they work out then and what did they still have to discover when they used it?
 - Does the comparison include the cue's burden and its effect on the encompassing task?
 - Can a useful dismissal, revision or removal count as success?
 - When a checklist carries the cue, can the user inspect its condition and continue when it is unmet, unknown or insufficient for the receiving use?
@@ -34690,6 +34705,8 @@ These bounded tasks do not prescribe an example quota or establish transfer to a
 **Adapt cue placement and cost comparison.** Tsai and Gilbert's [Strategic reminder setting for time-based intentions](https://doi.org/10.3758/s13421-025-01708-x) (2025) examines short laboratory intentions, reminder effort and cue visibility. It informs §§4.3 and 4.6: an external cue changes both the remembering task and the ongoing work. The alternative is using the support already available.
 
 These experiments concern known intentions and cannot establish discovery of an unnoticed method. Use their contribution after identifying a candidate occasion; do not generalize their brief delays or participant exclusions into everyday guarantees.
+
+**Distinguish generating a cue from choosing one.** Participants in [Tullis and Fraundorf’s experiments](https://doi.org/10.3758/s13421-021-01245-3) (2022) generated several cues for a target. They recalled targets better with cues they selected than with cues observers chose from their suggestions. In §4.5 ask what the performer could choose from and who selected the cue. These results concern human recall. Whether the performer will notice a use for a method and how an AI agent would select a question require their own evidence.
 
 **Adopt separate questions about immediate assistance and later use.** Teo and colleagues' [AI Assistants Overassist](https://arxiv.org/html/2607.21306v1) (2026 preprint), §§3.1–3.5, separates intervention timing, immediate results and performance on a related problem under different retained contexts. It informs §4.5 and the comparison with no intervention in §4.6. A supplied answer may be the right immediate contribution, while development requires a different comparison.
 
@@ -98481,7 +98498,13 @@ Recover the functional layers from the contributions and the connections among t
 
 **Who selected what to attend to?** For example, suppose an AI agent asks to see the original order just before changing a delivery date. A service may already have put “check the original order” in the material passed to the agent. Or the agent may have requested the order after finding two different dates. A log of the request alone fits both accounts. Compare what reached the agent before the request and what it did with the reply. If a service selects the question and the agent uses the answer to devise a repair, credit each contribution where it occurred.
 
-To assess the combined arrangement, try the work with the service in place. To assess independent selection, leave access to the order available while withholding the suggested check on a comparable occasion. If the same aid also grants access, removing it changes both questions at once. A difference between attempts calls for an explanation. Establish what changed in the agent, its working materials or its support before concluding that it learned a new skill.
+In the same example, who arranged for the service to show that prompt? The agent might have noticed that on revision the system replaces the original delivery date. The agent might then have asked the service to display the instruction and link to the original order before each revision. Or a designer might have supplied that rule. The same prompt, request and correct repair fit both accounts. To establish who devised the safeguard, go back to the choice of what to keep, when to show it and why. [A.15.11:4.1](https://fpf.tools/A.15.11:4.1) shows how to work this out before the evidence changes.
+
+**Which choice do you want to observe?** To assess the combined arrangement, try the work with the service in place. To observe a fresh choice of what to check, leave access to the original order available while withholding the suggested check on a comparable occasion. If the aid also grants access, removing it changes both questions at once.
+
+To observe how the agent designs a safeguard, start earlier. For example, keep the need to justify a revised date. In one system the original order will remain accessible. In another, revision will erase the only copy unless the agent preserves it first. Leave the means of doing so available. Which loss does the agent anticipate? What does it arrange before revising the date? The same reminder to check the original after revision could work in the first system and come too late in the second.
+
+Return to the claim about the agent. A difference between attempts calls for an explanation. Establish what changed in the agent, its working materials or its support before concluding that it learned a new skill.
 
 **What can the performer tell before doing the work you want to observe?** Try skipping that operation. From the rule for offering help, what can the performer infer from which cases get help, what arrives and when? To use silence to rule out an event, the performer must know that the event would have produced a signal they would have noticed by now. Combine these clues with what the performer already knows. Which part of the choice or conclusion could they settle without that operation? A correct answer alone leaves open how they settled that part.
 
