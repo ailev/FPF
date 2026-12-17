@@ -2,6 +2,18 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — Which trial could tell the explanations apart?
+
+Compared with [“What still works when the grounds for a choice change?”](https://github.com/ailev/FPF/blob/37fc64b6a9a5d589534f78e78d557942091e8970/CHANGELOG.md) earlier on 17 December.
+
+**Choose the task and what to record together.** One performance can already suggest a reusable method. [A.3.1.MR §4.2](https://fpf.tools/A.3.1.MR:4.2) shows when the timing of an action could distinguish two explanations. If you need a trial, [A.3.1.WT §4.1.1](https://fpf.tools/A.3.1.WT:4.1.1) now shows how to build one. Keep the cue that matters to one explanation fixed and vary the cue that matters to another. Could the observer still receive the same record under both?
+
+For example, in the [comparison of temperature readings](https://fpf.tools/A.3.1.WT:4.4), two pairs suffice to distinguish three rules if you can see each decision. If you receive only the number of passes, you need at least three pairs. If the first rejection ends the trial, no sequence of mixed-unit pairs guarantees an answer. Check what survives a stop before adding more tasks. To establish which shortcuts were allowed, consult the [procedure the team adopted](https://fpf.tools/A.3.1.MV:4.4). The observed choices alone can fit several procedures ([C.11.MV §4.4](https://fpf.tools/C.11.MV:4.4)).
+
+**Leave the choice you want to assess open.** The earlier example in [E.23.CDI §5](https://fpf.tools/E.23.CDI:5) supplied a rhythm that separates two rules. Try the revised example with a third rule. If the developer has to invent the test, keep the proposed rhythm for comparison after the attempt. If the developer must also notice the need for a test, even asking for one gives that choice away ([§4.2](https://fpf.tools/E.23.CDI:4.2)).
+
+**Decide how long the choice of performer can wait.** The entry on steering work now lets you settle the action while leaving the assignment open. In [A.15.7 §4.2](https://fpf.tools/A.15.7:4.2), work back from the last possible start. Check who will know enough to choose before any booking or access deadline. If that information will arrive too late, revisit the arrangement while you can still change it.
+
 ## 17 December 2026 — What still works when the grounds for a choice change?
 
 Compared with [“What did the agent decide along the way?”](https://github.com/ailev/FPF/blob/f64c92223b37ee139d019bbc8ee24884ce461028/CHANGELOG.md) earlier on 17 December.
