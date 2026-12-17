@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 18 December 2026 — Will the current recipient still choose correctly?
+
+Compared with “What did the next performer inherit?” earlier on 18 December.
+
+**Before changing delivery, test the rule in use.** Previously you could check whether the new observations would let the recipient make a suitable choice. Now [B.1.5.RS §4.3](https://fpf.tools/B.1.5.RS:4.3) also shows how to proceed when several rules fit the earlier work. Find an input on which their consequences differ, or see whether one permitted change to the input would work with all of them. In the [print shop](https://fpf.tools/B.1.5.RS:5.4), faster delivery can cause a failed proof to go to press. [C.43 §4.2](https://fpf.tools/C.43:4.2) and [C.32.LCA §4.4.1](https://fpf.tools/C.32.LCA:4.4.1) connect that test to the design of control.
+
+**What did the recipient know in time?** Earlier you could establish that a warning arrived too late. Now check whether the recipient acted on its absence ([A.15 §4](https://fpf.tools/A.15:4), [C.27.RTA §4.3](https://fpf.tools/C.27.RTA:4.3)). For a missing test report, [A.15.9 §4.1](https://fpf.tools/A.15.9:4.1) compares what was actually sent with what arrived. In [SYSE.37 §5](https://fpf.tools/SYSE.37:5), the same two early reports allow opposite answers about the need to call an engineer. Check which intervals they cover and how long the team can wait for a matching report.
+
+**Which earlier refusal deserves another look?** In [B.5.2.1 §10](https://fpf.tools/B.5.2.1:10) the earlier example passed up a three-hour test. Now suppose it fits the hour. What should we measure to distinguish the rival explanations? [C.40.OD §4.9](https://fpf.tools/C.40.OD:4.9) shows how to take a new capability back to the point where the search stopped.
+
 ## 18 December 2026 — What did the next performer inherit?
 
 Compared with [“Who chose what to compare?”](https://github.com/ailev/FPF/blob/10656c5925b6c2de9eb42b08277776786b24484e/CHANGELOG.md) on 17 December.
