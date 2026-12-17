@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 18 December 2026 — What can the next developer try after a rejection?
+
+Compared with “Will the current recipient still choose correctly?” earlier on 18 December.
+
+**Which findings will the next developer need?** The longest of two response times can settle whether both requests meet a revised limit. Which request should the developer speed up? [C.18 §4.1](https://fpf.tools/C.18:4.1) shows how to test a proposed summary before discarding the individual results. In [Systems Engineering](https://fpf.tools/SYSE.22:5), the timing of a report determines whether the team can choose the right build for its only remaining test. The [Engineering Reference](https://fpf.tools/Engineering.Reference:21.4) connects that choice to reopening development when the requirement changes.
+
+**Can the search produce the alternatives we want?** Reserving trials for assemblies helps only if someone can make assemblies. [C.19 §4.4](https://fpf.tools/C.19:4.4) distinguishes the requested change from the settings actually used. Follow [C.40 §4.12](https://fpf.tools/C.40:4.12) to construct and test variants and [C.17 §10](https://fpf.tools/C.17:10) to judge the differences they exhibit.
+
+**What could we do before the missing input arrives?** [C.29.3 §5.1](https://fpf.tools/C.29.3:5.1) shows how to calculate a first motor command that leaves a feasible second command for either wheel size. A later report can make the same guarantee impossible. Distinguish the calculation, the commands the controller issued and the distance the vehicle travelled.
+
 ## 18 December 2026 — Will the current recipient still choose correctly?
 
 Compared with “What did the next performer inherit?” earlier on 18 December.
