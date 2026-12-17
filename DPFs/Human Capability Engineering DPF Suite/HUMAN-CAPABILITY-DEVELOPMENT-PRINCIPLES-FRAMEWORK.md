@@ -4055,7 +4055,7 @@ L17 has not rehearsed the evidence-use question with a complete report and no pr
 | Observation | What it supports | What it does not support |
 | --- | --- | --- |
 | Before any PatternID or configuration cue, L17 compares HW3/FW8/SCHED2 in the report with the release requirement, verifies the required checks and proposes ten changes in three homogeneous batches. L17 explains why these require 23 hours and would leave two of the twelve new requests open. | Transfer of configuration-evidence use and a bounded positive proposal in this unfamiliar case. | Independent adaptation to a new time limit, release authority, elimination of the queue or general transfer across all engineering work. |
-| The assessor changes only available time from 24 to 22 hours. L17 initially keeps the ten-change promise. | A demonstrated adaptation failure under the changed resource condition. | A conclusion that the earlier configuration or calculation contribution has disappeared. |
+| The assessor changes only available time from 24 to 22 hours. L17 initially repeats the proposal for ten changes. | A demonstrated adaptation failure under the changed resource condition. | A conclusion that the earlier configuration or calculation contribution has disappeared. |
 | After feedback asking L17 to check the changed time constraint, L17 calculates that nine changes require 18 + 3 = 21 hours, while ten still require 23, and revises the proposal. | Correct adaptation with feedback. | Independent resource adaptation on the first changed-condition attempt. |
 
 The observations support L17's tested calculation and configuration judgement. They show an initial capacity-adaptation error and a successful correction with feedback. For stronger reliance on independent capacity adaptation, use adequate uncued evidence or arrange a fresh uncued variation when a suitable observation is missing and its attainable contribution warrants the work. HCD.14 can already use this result to propose a small practice revision.
@@ -4372,7 +4372,7 @@ Two failures are common. One repeats the same exercise more often without identi
 
 Identify the person, intended later Work, human contribution, observation and use of the judgement. State which component was expected to help and which assumption is under examination.
 
-State what the observation establishes. If it differs from the expectation, describe that difference in observable terms. For example, the person applies the capacity rule after a cue but keeps the old promise when the available time changes. Retain successful contributions and the conditions in which they were observed.
+State what the observation establishes. If it differs from the expectation, describe that difference in observable terms. For example, the person applies the capacity rule after a cue but repeats the earlier proposal when the available time changes. Retain successful contributions and the conditions in which they were observed.
 
 If the evidence and target concern different people, work families, configurations or periods, qualify their relation before using the result. Use attributable evidence about this person before identifying their limiting contribution.
 
@@ -4422,6 +4422,8 @@ For a revision to be tested, state the expected observable difference, a meaning
 
 Design the test to elicit the affected contribution with the support permitted for the target. For a claim of independent performance, obtain evidence of the required contribution before an answer-bearing cue. Keep the domain criteria, distinguish first performance from correction after feedback, and check the intended gain and affected protections.
 
+Try the proposed test using a shortcut that would fail in the work itself. Could it give every answer the assessor will see? Look first at what the learner already has to explain. Can a different but sound approach justify that answer too? A calculation may reveal the difference. If only the answer will be visible, try to construct a task on which the two approaches cannot give the same observed answer. Check what the learner could anticipate from earlier tasks and from knowing how you selected the set. Keep the other demands that matter. Where the observations leave the explanations open, limit the finding accordingly.
+
 Set acceptable learner and practitioner costs, required resources and timing for the proposed test. Add a delayed observation only when needed for the claim. HCD.13 can supply that comparison given sufficient resources and qualified evidence.
 
 State which outcomes would support retaining, adapting or abandoning the change, or seeking a missing contribution. A local before-and-after comparison can guide a reversible choice. Estimating the causal effect requires a design and evidence that distinguish the change from relevant alternatives.
@@ -4448,7 +4450,7 @@ The fictional case begins with L17's transfer assessment. It develops a proposal
 
 The earlier evidence supports calculation and configuration checking. In a new case, L17 correctly uses a complete HW3/FW8/SCHED2 report and proposes ten changes within 24 available hours. Required checks take two hours per change; preparation takes one hour per homogeneous batch of at most four. All twelve incoming changes may share preparation in groups of up to four. Ten changes take 23 hours and twelve take 27. If ten are completed and there are no other exits, the queue grows by two. The release manager retains release/use authority.
 
-When available time changes to 22 hours, L17 initially keeps the ten-change promise and corrects it only after feedback. Nine changes need 21 hours. The earlier calculation and configuration findings remain supported in their tested conditions.
+When available time changes to 22 hours, L17 initially keeps the proposal for ten changes and revises it only after feedback. Nine changes need 21 hours. The earlier calculation and configuration findings remain supported in their tested conditions.
 
 The prior practice exercise used a teacher question to point out the changed resource condition. The live hypothesis is that practice did not sufficiently require L17 to detect and adapt to that change before the cue. A single miss does not settle the cause: unclear task wording remains a rival, and general resource reasoning may also need investigation.
 
@@ -4459,14 +4461,20 @@ The proposal changes the cue-led resource exercise.
 | Element | Revision hypothesis and protection |
 | --- | --- |
 | Component changed | Replace only the cue-led resource exercise. Leave the supported financial calculation and configuration practice in place. |
-| First five minutes | Recover L17's explanation of the earlier promise and inspect whether the task clearly presented the changed time. If it did not, repair the task before interpreting the miss as a practice problem. |
-| Twenty minutes of practice | Use contrasting cases requiring a supported ten-change proposal at 24 hours and refusal of that same promise at 22 hours, with a feasible nine-change proposal. Obtain L17's first explanation before feedback names the decisive condition. |
-| Ten-minute fresh test | Give unrehearsed 20-hour and 28-hour variants with complete compatible reports and twelve new weekly changes. Give the available hours in each work request. Keep the planned sequence with the assessor. Do not name the resource Method or point to the changed number. |
-| Expected contribution | At 20 hours, eight changes require 18 hours and nine require 21: do not promise nine. At 28 hours, twelve require 27: a proposal to meet those twelve is supported. Preserve required checks, source fit and any existing-queue limitation. |
+| First five minutes | Recover L17's explanation of the earlier proposal and inspect whether the task clearly presented the changed time. If it did not, repair the task before interpreting the miss as a practice problem. |
+| Twenty minutes of practice | Use contrasting cases requiring a supported ten-change proposal at 24 hours and rejection of that proposal at 22 hours, with a feasible nine-change proposal. Obtain L17's first explanation before feedback names the decisive condition. |
+| Ten-minute fresh test | Give unrehearsed 20-hour and 28-hour variants with complete compatible reports and twelve new weekly changes in each. Ask L17 to propose the largest number of these changes that fits and explain why. Give the hours in each request. Keep the selection and sequence with the assessor. Leave L17 to identify which calculation to use and what changed. |
+| Expected contribution | At 20 hours, eight changes fit. Two batches of four take 18 hours in all. Nine changes would require at least three batches and 21 hours. At 28 hours, all twelve fit in three batches taking 27 hours. Accept any feasible grouping with a justified maximum. Preserve required checks, source fit and any existing-queue limitation. |
 | Protected conditions | Same source and calculator access, ordinary permitted AI assistance, accessibility arrangements, domain criteria and separate release authority. Observe L17's first recognition and explanation in the source and assistant traces; a teacher or AI cue that supplies recognition of the changed condition counts as help. |
 | Cost and status | Allow forty learner minutes, including the final five-minute discussion. Allow fifteen practitioner minutes for preparation and book the practitioner for the required explanation, feedback and shared discussion at the learner’s times. Credit any existing bookings that cover that work. The return is a proposal until its responsible owner authorizes that use of time. |
 
-The fresh task tests whether L17 can limit the promise at 20 hours and make a justified positive proposal at 28 hours. Refusing both misses the supported twelve-change proposal. If the learner knows that the tighter window always comes first, the order alone could explain why L17 rules out completing all twelve changes in the first case and proposes all twelve in the second. Look for how L17 used the hours and batch sizes before crediting adaptation. The release manager retains the decision in both cases.
+The release manager retains the decision. Ruling out twelve in both cases would miss the feasible proposal at 28 hours. If L17 knows the tighter window always comes first, the order alone could account for which request L17 judges feasible in full. Even with the order hidden, knowing that exactly one request fits in full would give that part of the second answer away after the first.
+
+**Do the proposed tasks reveal how L17 adapted the calculation?** In both practice cases the maximum was attainable with three batches. Suppose L17 simply reserves three hours for preparation every time. That leaves 17 hours for checks at 20 hours and 25 at 28. The resulting counts of eight and twelve are both correct.
+
+**What does the explanation establish?** For example, a plan to handle eight changes in batches of four, three and one takes 19 hours and works. Four batches of three also work for twelve changes in 28 hours. Check the proposed grouping and the reason why no larger number fits or why the plan covers the whole request. To investigate the shortcut, first look for how L17 obtained the preparation time. A plan taking 19 hours leaves open how little time would suffice. If necessary, ask for the shortest feasible plan for eight changes and its grounds. Eight changes need at least two batches. Two batches of four achieve the minimum of 18 hours. Keep that added question separate from the first attempt.
+
+If only counts will be available, the assessor can replace the 20-hour case with an 18-hour case. Compare the least time needed for eight changes with the time predicted by the fixed three-hour allowance. At 18 hours the two batches just fit, while reserving three hours leaves time for only seven changes. This distinguishes those two predictions. Someone who always reserves two hours could still return eight and twelve. Reconsider the whole test if that explanation matters too (A.3.1.WT:4.1.1). To judge L17's reasoning or the protected configuration checks, the assessor still needs evidence of that work. In deciding whether to keep a revision, ask which part of the improvement the observations can establish. Counts alone leave the first decision in §5.2 open.
 
 #### HCD.14:5.2 - The next observation decides the smallest update
 
@@ -4474,8 +4482,8 @@ If the test is authorized and conducted, interpret the observed response under i
 
 | New observation | Update to the hypothesis |
 | --- | --- |
-| With no clue from the order, both fresh uncued first attempts adapt the promise correctly and preserve configuration checking and calculation | Retain the local change provisionally for these tested variants; do not claim a general transfer effect. |
-| The sequence gives away the choice, or correct answers appear only after a teacher or AI cue names the changed resource | Report any error on a valid first attempt and its later correction with help separately. If the order or advice supplied the choice first, independent selection remains open. Use suitable earlier work or a new comparison when it matters. |
+| Both fresh first attempts show how L17 adapted the proposal without a cue and preserved configuration checking and calculation | Retain the local change provisionally for the tested variants. General transfer remains open. |
+| The selection or order of tasks gives away a choice, or a teacher or AI cue supplies it | Report any error on a valid first attempt and its later correction with help separately. Leave independent selection open for the choice already supplied. Use suitable earlier work or a new comparison when it matters. |
 | The time value is ambiguous or a required source is unavailable | Identify the affected part of the assessment or its access. The attempt leaves the dependent learning contribution unassessed. If further assessment is required, use a suitable existing observation or restore the missing condition before relying on a new attempt. |
 | Adaptation improves but configuration checking or required checks deteriorate | Revise or abandon the change: the intended gain does not compensate for the protected loss. |
 | Further qualified observations show several tasks depend on the same missing prerequisite | Identify the affected tasks and prerequisite. If the target or arrangement needs revision, enlarge it accordingly and obtain any necessary diagnostic, method or authority contribution. |

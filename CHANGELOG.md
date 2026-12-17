@@ -2,6 +2,24 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 17 December 2026 — Who chose what to compare?
+
+Compared with [“Which trial could tell the explanations apart?”](https://github.com/ailev/FPF/blob/d25aa11b8f2f357b96ad4d185b8dc5dca48a1577/CHANGELOG.md) earlier on 17 December.
+
+**Find out which part of a judgement the assignment has already supplied.** In the earlier trial design you could vary the evidence to distinguish two explanations of a correct answer. Now try doing the assignment from the material you plan to give the investigator. Did you already pick out the discrepancy in choosing the reports? [A.15.9 §4.1](https://fpf.tools/A.15.9:4.1) shows when to change that selection and when to keep a prescribed method.
+
+For a blind assessment, withhold the earlier verdict until the assessor has reached a judgement. An assessor who knows the verdict can still be asked to reach a conclusion on independent grounds. To review the first assessor’s reasoning, the reviewer needs the argument itself. If the investigator must also propose explanations independently, obtain those before offering yours ([A.3.1.MI §4.5](https://fpf.tools/A.3.1.MI:4.5)).
+
+For example, two reports show that controller version 3 passed with sensor A and version 2 passed with B. [PSDA.Application §4.2](https://fpf.tools/PSDA.Application:4.2) asks what a reviewer can infer about version 3 with B. Would the reviewer have looked for that combination? In the [revised exercise](https://fpf.tools/PSDA.Application:4.5), start with another release question and access to the permitted sources. Let the reviewer decide which reports to use and whether to request specialist help. Before drawing a conclusion about the reviewer’s own choice, check what the usual index or checklist has already singled out. Use [C.40.DC §4.3](https://fpf.tools/C.40.DC:4.3) to decide whether to develop the agent’s ability, improve access or arrange for another contributor to do part of the work.
+
+**Check what a record lets you infer.** A summary can establish that a common date exists while leaving you unable to name one. [A.15.9 §5.1](https://fpf.tools/A.15.9:5.1) shows how to vary the calendars behind the same summary to find the missing information. For a record of a learner’s performance, try the proposed test yourself with a shortcut that would fail in the work ([HCD.14 §4.4](https://fpf.tools/HCD.14:4.4)). Could it give every answer you will see?
+
+For example, the earlier [capacity exercise](https://fpf.tools/HCD.14:5.1) used 20 and 28 hours. A fixed three-hour allowance for preparation gives the correct counts in both cases. At 18 hours it predicts seven changes where eight fit. If you can observe the learner’s explanation, use it. If you receive only counts, choose a task that separates the predictions and check which other explanations survive.
+
+**Separate the work already due from the benefit of doing more.** A.15.9 already distinguished a check you owe from one you can decline. You can now work out what to cost when only the timing is optional. Before stopping, ask what the agreement would still require if you knew the answer now ([C.40.OI §4.6](https://fpf.tools/C.40.OI:4.6)). For example, in [OCE.16 §5](https://fpf.tools/OCE.16:5) the agreement requires confirmation by Wednesday. Bringing that same check forward could free a specialist for Thursday if the support owner can also release the reservation by Tuesday noon. Weigh the benefit of freeing the time against the extra cost of bringing the work forward.
+
+When reviewing a pending request, include the work already due in both alternatives. Keep the decision with whoever has authority to make it.
+
 ## 17 December 2026 — Which trial could tell the explanations apart?
 
 Compared with [“What still works when the grounds for a choice change?”](https://github.com/ailev/FPF/blob/37fc64b6a9a5d589534f78e78d557942091e8970/CHANGELOG.md) earlier on 17 December.
