@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 18 December 2026 — Where did an alternative disappear?
+
+Suppose a program passes every trial, or a reviewer keeps choosing the same design. Which trials reached the checker? Which designs reached the reviewer? Since [the preceding edition](https://github.com/ailev/FPF/tree/d8641197ceb8b8db69f2997d4dc42d988239904f), you can follow that question from a missing alternative to a change in how you generate, select and test the next ones.
+
+* Start with [FPF.Reference §8](https://fpf.tools/FPF.Reference:8) and [A.0 §4.3](https://fpf.tools/A.0:4.3). A proposal that passes on its own can disappear among others. When only the first arrival in each group survives, [C.40 §4.2.2](https://fpf.tools/C.40:4.2.2) lets you construct an allowed order that hides every trial revealing a given fault, or show why no such order exists. [A.1.1 §5.1](https://fpf.tools/A.1.1:5.1) shows how to test the generator and the checker separately.
+* When you remove assistance, the performer may lose access to the evidence along with the supplied answer. [A.1.SCR §4.6](https://fpf.tools/A.1.SCR:4.6) and [A.2.2 §2.1](https://fpf.tools/A.2.2:2.1) show how to test the choice while keeping the evidence available. [C.44 §4.2](https://fpf.tools/C.44:4.2) shows when even continuous observation of the same signals would leave a decision unresolved.
+* Even a list of every previous solution can leave the next developer unable to put a new one together. [C.40.OP §4.4](https://fpf.tools/C.40.OP:4.4), [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1) and [A.1.RI §5.1](https://fpf.tools/A.1.RI:5.1) show when to recover individual pairings and how to construct a different assignment.
+
 ## 18 December 2026 — What will you still be able to work out from a shorter record?
 
 This entry and the next two describe changes since [“How can a proof of failure help you design a different method?”](https://github.com/ailev/FPF/tree/61422ebbcebd40e5d5b9b37b3e800fb8c12d4802) earlier on 18 December.
