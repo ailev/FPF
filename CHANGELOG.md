@@ -2,6 +2,15 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 18 December 2026 — What will you still be able to decide after the tests end?
+
+[The previous edition](https://github.com/ailev/FPF/tree/12caced4ae51329986b94c598d22a15078b1d7b0) showed how to arrange tests when every check has to pass and the equipment stops at the first failure. What if a proposal can qualify in several ways, or the next developer will have to judge it from totals alone?
+
+* **Choose the test you can still run.** In [B.5.RR §4.3.1](https://fpf.tools/B.5.RR:4.3.1), find each set of premises that suffices for your conclusion and would cease to suffice if you removed any member. Which losses would leave you without an argument? [C.39.MC §4.4.1](https://fpf.tools/C.39.MC:4.4.1) now uses those alternatives. Ask which future test results would suffice under the most and least favourable assumptions about the old results you lack. If the answers differ, find out whether the difference can arise and which test could expose it.
+* **Choose what to count.** Before discarding individual results, use [C.29.1 §4.4.1](https://fpf.tools/C.29.1:4.4.1) to design the groups whose totals will settle the later decisions. Overlapping groups can reduce the number of totals you need. They can also leave you unable to test a threshold for the combined group.
+* **Check a service after the admission rule changes.** Start where the promise first applies. A provider’s register can omit requests the provider should have seen. [F.12 §6.1](https://fpf.tools/F.12:6.1) separates judging past service, applying a new rule to past outcomes and predicting what a different service would do. [A.2.6 §7.6](https://fpf.tools/A.2.6:7.6) now covers losing some conditions while gaining others. If eligibility is uncertain, [F.12 §6.2](https://fpf.tools/F.12:6.2) shows when one enquiry can settle whether the promised share was reached, even if the number of missed cases remains unknown.
+* **Follow an open case through a handover.** [A.2.3 §4.3](https://fpf.tools/A.2.3:4.3) distinguishes a request made on someone’s behalf from the delivery. Check [when a qualification must hold](https://fpf.tools/A.2.5:4.5) and [what a substitution establishes](https://fpf.tools/A.2.7:4.2). Work out [who still owes a response](https://fpf.tools/A.2.8:4.3), [who exercised a grant](https://fpf.tools/A.2.8.PER:4.5) and [whether an approval covers the replacement](https://fpf.tools/A.2.9:5.2). The same report of success can leave open who noticed the gap, who devised the new check and who applied it.
+
 ## 18 December 2026 — Which choices will survive a change of tools?
 
 [The previous edition](https://github.com/ailev/FPF/tree/9a4d6ede5dd2a1e18979707795e796083f9a6096) showed how an alternative could disappear during selection. A replacement tool can give the same answer today and still cost someone the chance to reconsider it tomorrow. Before choosing the tool, work back from the decisions each participant must still be able to make.
