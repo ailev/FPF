@@ -2,6 +2,47 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 18 December 2026 — What will you still be able to work out from a shorter record?
+
+This entry and the next two describe changes since [“How can a proof of failure help you design a different method?”](https://github.com/ailev/FPF/tree/61422ebbcebd40e5d5b9b37b3e800fb8c12d4802) earlier on 18 December.
+
+You could already work out which observations a single note must distinguish. Two notes you can each write from the full history may fail in succession. [C.39 §4.3.4.1](https://fpf.tools/C.39:4.3.4.1) and [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) show how to design successive updates together and decide when you can afford to erase a distinction.
+
+* You can now turn the question around. Which alternatives should you keep, and which trials might you need to repeat when you develop a new alternative? [C.40 §4.2](https://fpf.tools/C.40:4.2) and [C.40.OP §4.4.1](https://fpf.tools/C.40.OP:4.4.1) show when grouped results suffice and how to construct a selection that would pass a shortened test but fail the full one.
+* Can you rely on a single reminder channel? [C.44 §4.5](https://fpf.tools/C.44:4.5) adds a way to find a channel that always delivers on time or to establish when two can cover each other. As in [the comparison of observers](https://fpf.tools/FPF.Reference:16.10.1), count interruptions separately. Cheaper computing can help an observer combine requests or find more occasions when a call is worthwhile.
+* Before attributing a missed contradiction to lack of skill, try changing a claim the reviewer could not see. [FPF.Reference §19](https://fpf.tools/FPF.Reference:19) now uses the report review in §16.1 to separate access to the whole report, an independent choice of what to check and a correction supplied by someone else.
+
+## 18 December 2026 — Which decisions can you still make when you replace an observer?
+
+A replacement can preserve enough information to explain a finished job while leaving you unable to make an earlier commitment. [C.32.LCA §4.4.2](https://fpf.tools/C.32.LCA:4.4.2) shows how to detect a choice that would require knowledge of a later report. [C.43 §4.3](https://fpf.tools/C.43:4.3) connects that test to the way an intervention changes subsequent observations.
+
+* [C.44 §4.5](https://fpf.tools/C.44:4.5) shows when a more capable observer can combine several reminders and when the work they prompt will conflict. [A.15.8 §4.2.1](https://fpf.tools/A.15.8:4.2.1) helps when a reminder arrives in time to prepare but too early to act.
+* In systems engineering, [SYSE.49 §4.4](https://fpf.tools/SYSE.49:4.4) tests whether the evaluation program can supply the answer credited to the performer. [SYSE.46 §4.3](https://fpf.tools/SYSE.46:4.3) distinguishes receiving a message from having the option to request one. [SYSE.52 §4.4](https://fpf.tools/SYSE.52:4.4) tests whether all the commitments due at the same event reach the performer.
+
+## 18 December 2026 — What can the next developer change when the job changes?
+
+Compared with [“How can a proof of failure help you design a different method?”](https://github.com/ailev/FPF/tree/61422ebbcebd40e5d5b9b37b3e800fb8c12d4802) earlier on 18 December.
+
+**Where did a promising design disappear?** [C.40 §4.2](https://fpf.tools/C.40:4.2) already let you test generation and acceptance separately. Submit a suitable design directly to the checker. Even if the checker rejects it, find out whether the program could have proposed it. The new [C.40 §4.2.1](https://fpf.tools/C.40:4.2.1) shows how to work out which rules must change. Check who can change those rules and whether the performer would have the information needed to apply them in time.
+
+**Which alternatives should you keep?** Before dropping an alternative, ask which failures could disable all its cheaper rivals while leaving it usable. For example, two cheap tests can both depend on one service. [C.40.OP §5.4](https://fpf.tools/C.40.OP:5.4) shows which alternatives to keep for different outages. [C.19.1 §5](https://fpf.tools/C.19.1:5) compares the best attainable scores with a longer list, a better report and both together. Neither change alone improves the score in this case. Work out what additional computation could achieve with the proposals and information actually available. When a search stops at the first pass, assess the risk of accepting an error over the whole series of attempts.
+
+**Which test should come next?** [FPF.Reference §4](https://fpf.tools/FPF.Reference:4) shows how to derive a test from the decision and when an old reading can save you the cost of a new one. For example, suppose the question changes from “Was the observed position at least 3?” to “Was it at least 4?” A position exactly at 3 settles both questions. A record that says only “at least 3” leaves the new question open. Check the original reading before booking another test.
+
+**What could a new service hide?** When the service shows only offers it considers suitable, [B.5.QD §4.2.1](https://fpf.tools/B.5.QD:4.2.1) helps you choose which pairing of offer and request to test. Even if the service sends every design that passed a test, can you tell which of those designs are current? For example, a drawing that failed may have superseded one that passed. [C.29.1 §4.3.1](https://fpf.tools/C.29.1:4.3.1) shows when you can filter first. If you need the best alternatives among those that pass a stricter test, a former loser can become a winner.
+
+**What can you learn from earlier trials?** Two rules can explain the same sequence of trials and select different prototypes when a revised score arrives before the next choice ([FPF.Reference §16.7.2](https://fpf.tools/FPF.Reference:16.7.2)). [C.40 §4.8.2](https://fpf.tools/C.40:4.8.2) shows how to compare rules even when a score is missing. If the requirement changes, what could the next developer build from a design you rejected? A test log can say why it failed and omit what the developer would need to alter it. Keep the means to make and test that change if the opportunity is worth the cost. While the evidence is still available, use [C.39.MC §4.4.1](https://fpf.tools/C.39.MC:4.4.1) to decide which further tests could matter after revision.
+
+**Who did what through a tool?** The [Core Readme](FPF-Spec.md#when-several-transformation-flows-form-one-network) follows a result from its production into the work that used it. For example, which executable did the team produce when it built the compiler? Check which executable actually ran when the team built the application. To establish who used an answer in a decision, check when each participant received it and what they did with it before deciding ([FPF.Reference §16.9.9.3](https://fpf.tools/FPF.Reference:16.9.9.3)).
+
+**What could the recipient do in time?** [A.15.7 §5.5](https://fpf.tools/A.15.7:5.5) shows how removing an offer nobody took can break a working choice rule. [C.32.MWA.PP §4.7.2](https://fpf.tools/C.32.MWA.PP:4.7.2) shows which jobs to do before a request arrives.
+
+**Can the successor do it again?** Check who gets to choose the result of an operation. For example, a corrected recording can still meet a tighter tolerance even when a service allowed to choose the correction could supply an unsuitable one next time. [FPF.Reference §16.6](https://fpf.tools/FPF.Reference:16.6) shows how to change the request.
+
+**What should travel with the result?** When several specialists contribute, [C.39.SMS §4.3.1](https://fpf.tools/C.39.SMS:4.3.1) shows which distinctions their reports must preserve together. [FPF.Reference §16.5.5.3](https://fpf.tools/FPF.Reference:16.5.5.3) shows when keeping the original pairs of bounds lets you prove a tighter limit from two new overall bounds for the same measurement.
+
+**Returning to your own work?** [FPF.Reference §1.1](https://fpf.tools/FPF.Reference:1.1) asks what your notes preserve. Did you record one decision, a rule for choosing or the reason for that rule? Try using that record after the question changes. To find out what the developer chose independently, compare the first proposal with the instructions, examples and notes already available before that attempt.
+
 ## 18 December 2026 — How can a proof of failure help you design a different method?
 
 Compared with [“What can the next developer try after a rejection?”](https://github.com/ailev/FPF/tree/0bc3f5ed4d35d80c3ac7b88b132107e11d0580d0) earlier on 18 December.
