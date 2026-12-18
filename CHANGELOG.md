@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 18 December 2026 — What can we predict, what can we choose and what actually happened?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/7b200a95be34d7ebd2d726c5a8b85ddc70c77139) explained how to distinguish candidate methods by testing them. This edition shows how to design the observations those tests and later decisions depend on. Two models can predict the same success rate for every action chosen in advance and disagree as soon as the controller acts on a reading. [FPF.Reference §16.10](https://fpf.tools/FPF.Reference:16.10) works through a change in when to observe, why it works and when the next developer will have to revise the rule.
+
+* **Compare response rules.** Follow a rule through the readings available at each choice ([A.3.3 §4.4.1](https://fpf.tools/A.3.3:4.4.1)). For one decision, [A.3.3.PI §4.2.1](https://fpf.tools/A.3.3.PI:4.2.1) shows when changing one response at a time lets you forecast the effects of all combinations. Use the same calculation to find where two forecasts can differ most.
+* **Decide what to measure and when.** [A.3.3.CC §4.3.1](https://fpf.tools/A.3.3.CC:4.3.1) shows how to select measurements when one configuration can give several combinations of readings. [A.3.3.TR §4.3.2](https://fpf.tools/A.3.3.TR:4.3.2) examines what can change between readings and when the need to act without the last reply rules out every polling order.
+* **Recover the earlier change.** Work out which histories of the subject and the instrument fit the observations together. [A.3.4 §4.1.1](https://fpf.tools/A.3.4:4.1.1) shows how a later test can resolve the question even after the subject has returned to its starting position. If two systems issued identical commands, use [A.3.4.P §4.4.1](https://fpf.tools/A.3.4.P:4.4.1) to establish what you can say about the command that took effect.
+
 ## 18 December 2026 — Who chose the method, and what can the next developer change?
 
 The preceding edition showed how to preserve test results for a later decision. This update takes up a difficulty that can survive even a complete record of the tests. Who chose which alternatives to test? What could the next developer still try?
