@@ -2,6 +2,13 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 19 December 2026 — When can we retire a check someone else takes over?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/7658ac5bc85e90b4114b2299c9a494568fb8f6c5) asks which inputs to keep for the next design. A change in who screens proposals can lose one even when both the old and the new procedures work.
+
+* **Follow proposals already in progress.** [C.27.RTA §4.4](https://fpf.tools/C.27.RTA:4.4) shows when to start the clock. A generator may already have cleared a drawing it has yet to send. [C.40 §4.2.1](https://fpf.tools/C.40:4.2.1) derives when to start the new check and how long to keep the old one. Use the same calculation to avoid gaps when the duty to keep copies moves. Counting each submission once may still require matching the archives.
+* **Reconsider a rejection when the requirement changes.** [A.10.1 §4.5](https://fpf.tools/A.10.1:4.5) connects the review of decisions that relied on the requirement to [what the original observations establish](https://fpf.tools/A.6.0:4.10.1). When each trial must match one expected answer, compare the list of failures with the list of trials whose expected answers changed. A trial on just one list now fails. [C.40 §4.2.1](https://fpf.tools/C.40:4.2.1) shows when the two counts alone settle rejection and what else to ask for before ordering another trial.
+
 ## 19 December 2026 — Can we build the best design from the best parts?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/72295283c3f4e07e875ea8a6a43a5bdacda36ede) helps you reconsider a rejected candidate when its rivals or the tests change. Before deleting one, ask what the next developer might build with it.
