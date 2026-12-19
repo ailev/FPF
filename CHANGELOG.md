@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 19 December 2026 — Can we build the best design from the best parts?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/72295283c3f4e07e875ea8a6a43a5bdacda36ede) helps you reconsider a rejected candidate when its rivals or the tests change. Before deleting one, ask what the next developer might build with it.
+
+* **Look for work the next operation can reuse.** For example, a slower test can leave a stand ready for the next test. If that is their only interaction and the tests run back to back, saving one minute on the first test costs four overall when you give up five minutes of shared setup. [A.6.F §4.7](https://fpf.tools/A.6.F:4.7) shows what you need to derive a single duration for the pair. With the second test fixed, [B.1.5.RS §4.3](https://fpf.tools/B.1.5.RS:4.3) gives the replacement calculation, including a wait between tests. If you can choose both, another pair may win.
+* **Check what survives selection.** [C.18 §4.4.3](https://fpf.tools/C.18:4.4.3) shows how to find a loss when you keep only the leading inputs. Do you need the best time or every design that achieves it? A part can still be useful when it fails the test for a finished product. If each output can be built from at most *k* inputs, any failure to preserve the full front can be exhibited on at most *k* + 1 inputs. This assumes finite sets, fixed dominance orders, free choice of input sets and no loss of attainable outputs when you add inputs. [C.29.1 §4.3.1](https://fpf.tools/C.29.1:4.3.1) shows why pairs suffice to check whether selecting the leaders and filtering by eligibility give the same result in either order on every subset.
+* **Check the timing before buying more access.** When must you secure the inputs? When must you choose the first operation? Take the two possible customer requests in [C.18 §4.4.3](https://fpf.tools/C.18:4.4.3). With notice before ordering, you need access to two tests. With notice after ordering but before you choose the first test, you need all four to guarantee the fastest plan. With notice during the first test, even four leave an unavoidable one-minute delay in the worst case. Revisit the notice period as well as the supply agreement.
+
 ## 19 December 2026 — What can the next developer decide from a test report?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/ea3cbd5afb25c5ada228d681f100360628e20070) lets you revisit a selection when its conditions change. Suppose a service now sends you only its verdict. Which questions can you still answer yourself?
