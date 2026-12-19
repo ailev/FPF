@@ -2,6 +2,15 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 19 December 2026 — What can the next developer decide from a test report?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/ea3cbd5afb25c5ada228d681f100360628e20070) lets you revisit a selection when its conditions change. Suppose a service now sends you only its verdict. Which questions can you still answer yourself?
+
+* **Recover the comparison.** A specification and a previous release can give the same expected answers. Find out which one the evaluator used, who chose that test and what the recipient did with the result ([A.6.RCD §4.5a](https://fpf.tools/A.6.RCD:4.5a), [A.6.P.WMR §4.7](https://fpf.tools/A.6.P.WMR:4.7)). For example, if the certified error bound exceeded 8 ms, it also exceeds 6 ms. A pass at 8 ms leaves the decision at 6 ms open. When a colleague asks you to repeat “our trials”, do you need yesterday’s set or the trials your team runs today? See [A.6.P.RI §4.6](https://fpf.tools/A.6.P.RI:4.6).
+* **Choose the next test.** Two rules can explain the same history. If they predict different choices, which observation could tell them apart? [FPF.Reference §16.7.2](https://fpf.tools/FPF.Reference:16.7.2) follows the choice of a prototype. [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) shows how to tell when the available trials suffice and how many tests you may need. With the same number of possible answer patterns, each test might halve the possibilities or rule out only one.
+* **Prepare for a withdrawal.** Did the task leave or did its report go missing? [A.6.3.RT.OE §4.5](https://fpf.tools/A.6.3.RT.OE:4.5) gives bounds from a failure count. If a laboratory can withdraw all its records together, find the shortest list from which you can still produce enough evidence ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)).
+* **Decide before a supplier replies.** You may already know that two tests select the same nondominated designs. You can sometimes name a design that will be on the front before you know the full set. [C.18 §4.4.2](https://fpf.tools/C.18:4.4.2) derives both conclusions. To see which alternatives could become cheapest after a service fails, check which disruptions can disable all cheaper rivals while sparing that alternative ([C.40.OP §4.4.1](https://fpf.tools/C.40.OP:4.4.1)).
+
 ## 19 December 2026 — Which trials still count when the selection changes?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/67309ac30d90ed0d9e525a61580df609ea57032f) asked what you could establish from a new report. Now change the test, the alternatives offered or the evidence you can still use. Which earlier decisions must you revisit? Follow one selection from the test bench to a new generator in [FPF.Reference §16.7.2](https://fpf.tools/FPF.Reference:16.7.2).
