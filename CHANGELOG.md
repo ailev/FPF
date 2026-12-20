@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — What could we still do when the reading arrived?
+
+A later measurement can settle whether a limit held earlier. Could the operator have relied on it at the time? [Start with the decision](https://fpf.tools/Library.Reference:1.1.6).
+
+- [Find how far each observation reaches](https://fpf.tools/C.27:3.5). Check consistency, cover the interval and tell when two different histories fit the readings. [Recover the simpler sampling rule](https://fpf.tools/C.39.SMS:4.2) and see what it loses.
+- [Distinguish freshness from usefulness](https://fpf.tools/C.27.TA:4.5). [Find the last opportunity to act](https://fpf.tools/C.27.RTA:4.4.1), the reports worth keeping for that judgement and where to resume testing if the work changes.
+- [Time the next check](https://fpf.tools/C.44:4.5). Detecting a change after it happens and acting before it could happen require different evidence.
+
 ## 20 December 2026 — Why did reversing the checks change the results?
 
 In the [preceding edition](https://github.com/ailev/FPF/tree/899ac396996f34a3e426567a17772e8a9bb269ad) you could put checks in an order that preserves both observations and the means to act. What if **both orders work, yet they give different results**?

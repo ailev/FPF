@@ -363,9 +363,9 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.26.1 | **Probe-Coupled Boundary Interaction** | Stable | *Keywords:* probe-coupled boundary, passive read, dashboard as instrument, workshop as state-changing interaction, API read, survey, bridge result, export loss, evidence window. *Queries:* "Why did reversing the checks change the results?", "When does a dashboard, workshop, metric, or API read change what it reports?", "How do I stop treating a boundary interaction as a passive read?", "When should a probe-coupled case apply evidence or assurance patterns?" | **Builds on:** C.26, A.6, A.6.B, A.6.P, A.10, B.3, C.16, F.9, A.15. **Coordinates with:** C.26.2, C.26.3. |
 | C.26.2 | **Enacted Distributed State Evidence** | Stable | Establish what distributed participants accomplished together by tracing their contributions and connections in the relevant period. A single record can carry the evidence the claim needs. *Queries:* "Did the next participant use the result?", "What observation connects these participants' work?", "What would distinguish coordination from parallel responses?", "Which claim about the collective does the available evidence support?" | **Builds on:** C.26, A.15, A.10, B.3, F.9, C.16. **Coordinates with:** C.26.1, C.26.3. |
 | C.26.3 | **Viability-Envelope Boundary Regulation** | Stable | *Keywords:* viability envelope, homeostasis, allostasis, boundary regulation, sensor/probe/actuator split, metric-induced distortion, service viability, quality bundle, failure mode. *Queries:* "Can we afford to find out?", "When is viability more than one green metric?", "How do boundary probes or metrics change a viability envelope?", "When does a service split or support load need envelope regulation?" | **Builds on:** C.26, C.25, U.Dynamics, A.6, A.15, C.16, A.10, B.3, A.3, A.19, C.18, C.19. **Coordinates with:** C.26.1, C.26.2. |
-| C.27 | **Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change** | Stable | *Keywords:* temporal claim adequacy, temporal claim, state reading, rate reading, temporal trend, rate-change, intervention-sensitive temporal change, effort window, resistance/inertia, rhythm/cadence, throughput, recovery, braking, coasting, stabilization, dynamic benchmark. *Queries:* "When does a speed, rhythm, throughput, or recovery claim need temporal adequacy?", "How do I separate state, rate, and intervention-sensitive rate-change?", "When is faster improvement not enough for benchmark, quality, viability, or QL claims?" | **Builds on:** C.16, A.3.3, B.1.4, B.1.6. **Coordinates with:** C.27.TA, A.3.4, C.18.1, C.19, C.22.1, C.24, C.25, C.26, C.26.3, G.9, A.10, B.3. |
-| C.27.TA | **Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness** | Stable | *Keywords:* temporal aspect, time window, freshness, currentness, rhythm, cadence, validity window, recovery timing. *Queries:* "Which time relation matters for this claim or object?", "How do I state freshness, rhythm, latency, or validity window without turning it into evidence, work, or dynamics law?" | **Builds on:** A.3.4, A.3.3, C.27, E.24. **Coordinates with:** A.10, B.3, A.15.1, A.15.2, A.20, A.21, C.16, C.29, E.18, G.11. |
-| C.27.RTA | **Relate the Timing of Work across a System and Its Creators** | Stable | *Keywords:* system in use, creator network, operating time, creation and development time, methodological time, temporal reference, anticipation, delayed observation, prospective memory. *Queries:* "What could I have known in time to decide?", "When must a new capability be ready to make a difference in use?" | **Builds on:** C.27.TA, A.6.P.RI, A.15.8. **Coordinates with:** A.1.STM, A.22.CGUS, C.39, C.43, E.18.NET. |
+| C.27 | **Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change** | Stable | *Keywords:* temporal claim adequacy, temporal claim, state reading, rate reading, temporal trend, rate-change, intervention-sensitive temporal change, effort window, resistance/inertia, rhythm/cadence, throughput, recovery, braking, coasting, stabilization, dynamic benchmark. *Queries:* "Did the limit hold between readings?", "When does a speed, rhythm, throughput, or recovery claim need temporal adequacy?", "How do I separate state, rate, and intervention-sensitive rate-change?", "When is faster improvement not enough for benchmark, quality, viability, or QL claims?" | **Builds on:** C.16, A.3.3, B.1.4, B.1.6. **Coordinates with:** C.27.TA, C.27.RTA, C.16.IR, A.3.4, C.18.1, C.19, C.22.1, C.24, C.25, C.26, C.26.3, G.9, A.10, B.3. |
+| C.27.TA | **Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness** | Stable | *Keywords:* temporal aspect, time window, freshness, currentness, rhythm, cadence, validity window, recovery timing. *Queries:* "Which report is freshest and which one still helps?", "Which time relation matters for this claim or object?", "How do I state freshness, rhythm, latency, or validity window without turning it into evidence, work, or dynamics law?" | **Builds on:** A.3.4, A.3.3, C.27, E.24. **Coordinates with:** A.10, B.3, A.15.1, A.15.2, A.20, A.21, C.16, C.29, E.18, G.11. |
+| C.27.RTA | **Relate the Timing of Work across a System and Its Creators** | Stable | *Keywords:* system in use, creator network, operating time, creation and development time, methodological time, temporal reference, anticipation, delayed observation, prospective memory. *Queries:* "How long can we still wait for a report?", "What could I have known in time to decide?", "When must a new capability be ready to make a difference in use?" | **Builds on:** C.27.TA, A.6.P.RI, A.15.8. **Coordinates with:** A.1.STM, A.22.CGUS, C.27, C.29.1, C.39, C.43, C.44, E.18.NET. |
 | C.28 | **CausalUse-CAL: Causal-Use Questions, Identification, and Realizability** | Stable | *Keywords:* causal-use question, causality ladder, association, intervention, counterfactual, Pearl Causal Hierarchy, Structural Causal Model, causal diagram, causal estimand, identification, counterfactual sampling realizability, causal support components, CausalUseSupportResult, target trial, causal fairness, off-policy causal evaluation, causal-RL evaluation. *Queries:* "Can I say this caused that?", "Is this intervention claim supported?", "What evidence supports a counterfactual claim?", "When does a fairness metric need causal support?", "Is simulation enough for a counterfactual claim?", "Which pattern handles causal benchmark parity?", "When does the current question call for association, measurement, temporal analysis, QL modeling or an ordinary description rather than a causal claim?" | **Builds on:** A.10, B.3, C.11, C.19, C.24, C.26, C.27, D.5, G.5, G.9. **Coordinates with:** A.2.4, A.3.2, A.6, A.15, C.16, G.11. |
 | C.28.CM | **Construct and Challenge a Causal Model** | Stable | Start with the outcome to explain or change. Choose variables and mechanisms that can distinguish the competing accounts at the scales the question requires. Compare their consequences under observation, recording, selection and intervention. Use an existing model where it already answers the question. *Queries:* "Which differences among parts could change this account of the whole?", "Which observation or change would distinguish these explanations?" | **Coordinates with:** B.5.FM, B.5.2, C.16, C.27, C.28, C.28.MR, C.29, C.11.DUA and A.15.9. |
 | C.28.MR | **Derive an Intervention Consequence by Mechanism Replacement** | Stable | Use when a causal model is available and a changed mechanism must be followed to its consequence. Replace the targeted equation, retain the other mechanisms and input law, and derive a value, distribution, contrast or useful bound. *Queries:* "What follows if this rule is replaced?", "Which equations stay in place while their output values change?", "Is the intervention outcome determined when the baseline is not?", "What later feedback must be represented?" | **Coordinates with:** C.28, A.3.3.TR, B.5.MPC, B.5.RR and C.29.1. |
@@ -71402,19 +71402,11 @@ Apply these source contributions:
 
 ### C.27:0 - Use This When
 
-Use this pattern when you need to establish what a claim about speed, rhythm, throughput, recovery, convergence, rollout, adoption, braking, coasting, redirection or stabilization supports. The assessment can answer a request to explain a temporal pattern or inform what someone will do.
+**What did you measure? What happened in between? What could you change?** Use this assessment when a claim about speed, rhythm, throughput, recovery, convergence, rollout or adoption matters to an explanation or a choice.
 
-The practical question is:
+A state or rate reading can settle the question. For a limit that must hold throughout a period, try to fit an excursion between observations (§3.5). For an intervention, establish the input, the time it has to work, resistance or cost and the grounds for the predicted change. The result may favour braking, pausing, stabilizing, redirecting or coasting. State any limit on use or condition for reconsideration that matters.
 
-> Are we only reading a state, only reading a rate, or claiming that an intervention changes a rate, rhythm, recovery, or regime?
-
-If the claim is only a state or rate reading and that answers the receiving question, stop. For an intervention-sensitive claim, recover the proposed input, relevant time, resistance or cost, and grounds for the predicted change. Return the supported use and any material limitation; add a reopening condition when later reliance needs it.
-
-**What this buys.** The practitioner distinguishes a trend from an intervention model. Braking, pausing, stabilizing, redirecting, coasting, widening, narrowing, or slowing rollout remain available when acceleration would be the wrong move.
-
-**Primary working object.** The temporal claim whose adequacy matters to the conclusion, explanation or action the recipient needs. Recover its content and subject from the available plan, report, model, observation or other account. An exact C.2.1 episteme or `ClaimAddress` is needed when the receiving use relies on that independently referable identity. Here `ClaimAddress` means exact edition plus intrinsic claim identity declared by that edition's ClaimGraph.
-
-When an adequacy assertion is independently identified under C.2.1, its EntityOfConcern is the source episteme or addressed claim, not the reference used to designate it. An ordinary assessment can state its conclusion directly. Publication under E.24.PUB is separate from that claim and identity.
+Recover **the claim and its subject** from the plan, report, model or observation. Where its exact identity matters, identify the C.2.1 episteme or use a `ClaimAddress` (edition and intrinsic claim identity in its ClaimGraph). For a separately identified adequacy assertion, the EntityOfConcern is that episteme or addressed claim. The reference designates it. E.24.PUB covers its publication.
 
 **First useful move.** Recover what is claimed to change over time, for which subject and conditions. Use `C.27.TA` when its temporal meaning needs clarification, then classify the claim:
 
@@ -71428,47 +71420,24 @@ Dyn0, Dyn1, and Dyn2 classify authored claims. They do not classify Systems, tea
 
 **Not this pattern when.**
 
-- The temporal wording is ordinary explanation and changes no practical use.
-- The result needed is only a positive temporal-aspect claim. Use C.27.TA.
-- To reconstruct what someone could have known in time to choose or to prepare for a future choice, use [C.27.RTA](https://fpf.tools/C.27.RTA:4).
-- The question is measurement construction or comparability. Use C.16.
-- The question is a transition law, simulation, prediction, or control model. Use A.3.3.
-- The question is a bounded transformation. Use A.3.4.
-- The question is planned or performed Work. Use A.15.2, A.15.1, and F.6 as applicable.
-- The question is causal use, benchmark parity, a promise, assurance, value, harm, viability, scaling, adaptation, search health, publication, or residual QL. Use the direct pattern for that question; keep C.27 only if a separate temporal-claim adequacy question remains.
-- The reader has only a cue such as braking difficulty, rhythm mismatch, demand accumulation, divergent event traces, or more activity without better results. Keep the cue through A.16, A.16.1, B.4.1, or B.5.2.0 until a temporal claim can be stated.
+- Stop if the temporal wording changes no practical use. To state a temporal property use C.27.TA. To recover what someone could know or prepare in time use [C.27.RTA](https://fpf.tools/C.27.RTA:4).
+- For measurement or comparability use C.16. A.3.3 handles dynamics, prediction, simulation and control models, A.3.4 bounded transformations, A.15.2 and A.15.1 planned and performed Work, F.6 attribution.
+- For a different question use §5 to find its method. Keep any remaining question about temporal adequacy here. If all you have is a cue such as braking difficulty, mismatched rhythms, queue growth, divergent traces or more activity with no apparent gain, use A.16, A.16.1, B.4.1 or B.5.2.0 until you can state the claim.
 
 ### C.27:1 - Problem
 
-The recurring failure is:
+> We measured the rate. Do we know how to change it?
 
-> An author measures or names a rate and then assumes that this is enough to know how to change that rate.
+The count of cases awaiting review can fall when someone removes duplicates. More reviews can mean more rework. Adding reviewers, data, tokens, calls or model capacity may have little effect on a shared bottleneck. A local gain can vanish across the whole service.
 
-Typical consequences include:
-
-- a past slope is used as a future control law;
-- visible throughput rises while hidden queues, rework, quality loss, service demand, or burnout worsen;
-- a local rate change is projected across scale without an aggregation relation or bearer continuity;
-- rhythm is used without an identified bearer, temporal reference, window, or supported use;
-- a planning assumption substitutes for the grounds needed for causal proof, benchmark superiority, a release gate, a public promise, or an assurance claim;
-- more reviewers, data, tokens, tool calls, model capacity, or parallelism is assumed to produce linear improvement;
-- slowing, braking, pausing, or recovery is treated as failure merely because speed is the implicit value;
-- probe, frame, token, dashboard, or active-sensing language activates QL before ordinary patterns have carried their questions.
-
-C.27 repairs one authored-claim failure. It is not a dynamics model, a measurement calculus, or a physics analogy promoted into FPF ontology.
-
-
-Faster is not automatically better. A temporally adequate claim is not automatically valuable, safe, legal, ethical, feasible, promised, or assured. Direct value, quality, harm, promise, legal, safety, and assurance patterns carry those claims.
+Even a genuine trend leaves open the effect of a change, how long it will last and whether we want it. A forecast used to explore a plan needs more support before it can carry a promise. Sometimes slowing down protects the work.
 
 ### C.27:2 - Forces
 
-1. **Cheap recognition versus costly overformalization.** Keep the state, rate and intervention-sensitive distinction easy to recover. Use C.27 when a temporal distinction can change what the recipient may conclude, explain or do.
-2. **Effort profiles versus derivative words.** Interventions can be impulses, scheduled pushes, feedback policies, adaptive regimes, brakes, pauses, coasting periods, or redirections. The useful question is what input occurs over which window.
-3. **Domain-specific resistance.** Lag, queue pressure, habit, coordination cost, technical debt, service demand, physical inertia, or another domain-local resistance can matter. None becomes a new mass or force kind.
-4. **Temporal meaning and coupling.** Preserve the temporal claim's bearer, predicate and timing under C.27.TA; add an exact separate reference when needed. Cross-bearer phase, synchronization, coupling or entrainment appears only when the receiving use relies on that relation.
-5. **Readable practice versus hidden claim inflation.** Ordinary actor and practice wording should stay readable. Exact System, assignment, authority, Work, causal, benchmark, promise, and assurance details appear only when the current claim relies on them.
-6. **Preservation versus copied neighboring schemas.** Rare uses need trigger questions, but C.27 should cite the result of C.16, C.28, G.9, C.26.3, or another direct pattern instead of reproducing its schema.
-7. **Value neutrality versus acceleration bias.** C.27 must allow acceleration, deceleration, braking, redirecting, coasting, pausing, stabilizing, recovering, sustaining, widening, and narrowing without deciding which is valuable.
+- A snapshot can be cheap to interpret. Establishing a property over time can require a model of what the instrument missed.
+- An impulse, a schedule, a feedback rule and a pause change the work differently. Lag, coordination cost, queue pressure, habit, service demand, technical debt or physical inertia can matter. Use the resistance that operates in the subject.
+- Use ordinary actor and practice wording while the reference is clear. Recover exact identities, coupled rhythms and other results where the inference needs them. Cite the contributions once (§5).
+- Judge how the course can change separately from which direction or speed is desirable.
 
 ### C.27:3 - Solution
 
@@ -71476,11 +71445,10 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 
 1. Recover the temporal claim from the available account, keeping its subject, quantity or condition and relevant time explicit. Cite an exact episteme or ClaimAddress when that identity is consumed by the use.
 2. Resolve what the timing means: a dated observation, elapsed duration, order, recurring cadence, validity condition or another temporal property. Use `C.27.TA` if this is unclear; a separate temporal-aspect artifact is unnecessary when the claim already states it adequately.
-3. Classify the claim as Dyn0, Dyn1 or Dyn2. For timing specified by a proposed schedule, derive the interval from the scheduled events. To establish when the events occurred, use observations that cover them. Two dated counts of the same stock under the same counting rule can establish its net change. If duplicate entries were removed between counts, establish how much of the recorded change came from the correction before crediting it to completed work. The same endpoints can follow a steady decline or a rise followed by a sharper fall. To judge the path between them, use records or a supported model of the intervening period. To attribute a change to an action, compare what the relevant quantity would do under that action and under its alternative.
+3. Classify the claim as Dyn0, Dyn1 or Dyn2. For timing specified by a proposed schedule, derive the interval from the scheduled events. To establish when the events occurred, use observations that cover them. Two dated counts of the same stock under the same counting rule can establish its net change. If duplicate entries were removed between counts, establish how much of the recorded change came from the correction before crediting it to completed work. The same endpoints can follow a steady decline or a rise followed by a sharper fall. To check the path between them, try §3.5. To attribute a change to an action, compare what the relevant quantity would do under that action and under its alternative.
 4. For Dyn0 or Dyn1, return an adequately grounded snapshot, duration or rate when that answers the question. An agreed start and finish time can settle whether one completed case met its deadline. When a shared window or end-to-end guarantee must be derived from the activities, use C.27.TA to relate their timings and handovers to the time promised for the whole. Use C.16 when the measurement is still in question.
 5. For Dyn2, connect the proposed input to the claimed temporal effect. Recover the baseline, relevant window and resistance or cost; identify whether the basis is observation, a planning assumption, a model consequence or a causal result. Reuse adequate grounds. When the effect is the unresolved causal question, use C.28 and its construction or mechanism-replacement method as needed.
-6. Return the supported conclusion and only the neighboring result on which it depends. Unknown resistance or another missing premise can justify a narrower or unresolved result.
-7. Add more detail only when it can resolve a remaining receiving question; an incomplete form is not itself a reason to open a larger profile.
+6. Return the supported conclusion. If resistance or another premise is unknown, narrow the result or keep the question open. Stop when the remaining detail cannot change the answer.
 
 #### C.27:3.1 - A Sufficient Dyn2 Account
 
@@ -71504,20 +71472,11 @@ unsupportedUse?:
 reopenTrigger?:
 ~~~
 
-When an independently identified C.27 adequacy episteme uses this record, its EntityOfConcern is the source episteme or addressed claim denoted by `sourceTemporalClaimRef`.
+When this card identifies a separate assessment, `sourceTemporalClaimRef` designates the claim or episteme assessed (§0). Identify the temporal claim under C.27.TA in `positiveTemporalAspectClaimRef`. In ordinary prose state its content directly.
 
-- `positiveTemporalAspectClaimRef` identifies the temporal claim used by that reference-bearing account. Ordinary prose may instead state the temporal aspect directly, keeping its meaning under C.27.TA.
-- move names the claimed temporal change, for example accelerate, brake, coast, recover, stabilize, widen, narrow, or a domain-local move.
-- claimedInterventionOrInput says what is claimed to affect the temporal behavior. It does not assert performed Work, authority, capability, or causal effect.
-- interventionWindow is omitted when the C.27.TA window is enough. Add it only when the input occurs over a different interval.
-- resistanceOrCost names the relevant lag, constraint, stored work, queue pressure, coordination cost, residue, or another domain-local obstacle. Unknown is an acceptable local answer.
-- reasonForReading names one exact evidence relation, measurement result, model assumption, planning assumption, diagnostic judgement, or direct neighboring result. These alternatives do not become one generic evidence kind.
-- supportedUse states the result's practical reach; unsupportedUse names a live overreach only when it needs to be excluded explicitly.
-- reopenTrigger is included when continued reliance needs a condition for revision, new evidence or another direct result.
+Name the proposed change (the move) and the input expected to bring it about. Keep actual Work, authority, capability and effect separate. Reuse one window where it suffices. Split sampling, baseline, intervention, rhythm, follow-up and validity when they differ consequentially. Give the intervention window if it differs from the temporal claim's window.
 
-One local window may stand for claim, sampling, intervention, rhythm, and validity when the difference changes neither the claim nor the receiving action. Split them when, for example, evidence is sampled over a different interval, input precedes the observed outcome, comparison needs a baseline, follow-up occurs later, or validity expires sooner than the trace.
-
-Unknown resistance can support a local diagnosis or planning discussion. It cannot support durable acceleration, causal, benchmark, promise-like, gate, or assurance use without the direct evidence or assumption boundary required for that use.
+Identify resistance such as lag, stored work, queue pressure, coordination cost or residue. “Unknown” can support a local diagnosis. Forecasting sustained acceleration or making a stronger claim (§5) needs its own grounds. Give the actual basis in `reasonForReading` — an evidence relation, measurement result, model or planning assumption, diagnostic judgement or result from another method. State the supported use. Rule out a plausible misuse if it would change a decision now. Give a reason to reopen when later reliance depends on it.
 
 #### C.27:3.2 - Readable Actor and Intervention Boundary
 
@@ -71556,9 +71515,27 @@ activeNeighborResults:
     contributionToThisUse:
 ~~~
 
-When the profile is used to identify an adequacy episteme, its EntityOfConcern is the source episteme or addressed claim denoted by `sourceTemporalClaimRef`. The profile's references preserve the direct results it consumes; they are not substituted for those results.
+Identify the assessment's subject as in §3.1. In `activeNeighborResults` give each result's own kind, reference and contribution. Keep a measurement, causal conclusion, parity assessment, operating envelope, Work occurrence, evidence relation or assurance claim identifiable as such (§5).
 
-Each activeNeighborResults entry names the result kind supplied by its direct pattern. Do not replace a C.16 measurement result, C.28 causal-use result, G.9 parity result, C.26.3 envelope-regulation claim, Work occurrence, evidence relation, or assurance claim with a generic C.27 field.
+#### C.27:3.5 - Did the limit hold between readings?
+
+**How far can each reading carry the claim?** Which quantity had to stay within which limit and over what period? A device that records a peak can answer a question that spot readings leave open. Check its response to a short excursion. For spot readings, find what limits the change between them. A slope fitted to the readings needs separate grounds before you can use it as a speed limit.
+
+Suppose an error must stay at or below `B`. It can change in either direction by at most `Lh` in any elapsed time `h`, with `L > 0`. Take a finite record. Each reading at time `s` places the error in a closed range `[l,u]` ([C.16.IR](https://fpf.tools/C.16.IR:4)). Use the same time reference, units and subject throughout. If the reference signal jumps, check both sides and use the rate bound only where it holds.
+
+**First check that the readings fit together.** Start with the first range. At the next reading, extend the surviving range down and up by `L` times the elapsed time and intersect it with the new range. Repeat in time order. An empty intersection calls for checking the records and the model. Otherwise each surviving value can be reached from some earlier one by a straight segment. With simultaneous readings take their intersection. This test suffices for consistency when those ranges and the rate bound are the only restrictions on the curve. For a nonnegative error keep the ranges nonnegative. With a common unknown calibration offset, for instance, check that one offset works throughout.
+
+**Mark the time each reading covers.** Use each report’s own upper end `u` here. Intersections check consistency. A tighter bound derived from several reports needs its premises whenever you use it. At time `t` the error is at most `u + L|t − s|`. For every reading with `u ≤ B`, mark the interval
+
+`[s − R, s + R]     where R = (B − u)/L.`
+
+If the marks cover the required period, the limit held. Include both ends. Sort the intervals by their starts and extend the covered stretch until you finish or find a gap. Consistency and coverage take two linear scans after sorting the readings and the marks in their respective orders. For exact rational data compare endpoints by multiplication if division would round away a gap. With zero possible change, intersect all the ranges once and use that constant range everywhere.
+
+**What does a gap mean?** For a nonempty finite record under just these restrictions, follow the lowest of the upper bounds `u + L|t − s|` at each instant. This curve obeys the rate bound because none of the individual bounds changes faster. At each reading its own bound keeps the curve at or below the upper end. The curve stays above or at the lower end because it dominates every compatible history, and the first check found that one exists. So it is itself possible and exceeds the limit in every gap. Where every reading was taken in the required period and every lower end is at most `B`, clipping this curve at `B` also fits. Then the same readings allow both outcomes. A lower end above `B` inside the period already proves a breach. If the equipment imposes further restrictions, check the proposed curves against them before concluding that both are possible.
+
+**Example.** A printer checks the alignment of two colours. The absolute error can change by at most one micrometre per second. The limit is 10 micrometres. Exact readings of 6 and 8, six seconds apart, cover four seconds from the left and two from the right. The limit held throughout. Using only the larger reading and the distance to the nearest sample gives 11 and leaves the question open. Change the last reading to 9. A straight rise from 6 to 9 fits. So does a rise at unit speed to 10.5 at 4.5 seconds followed by a fall at unit speed to 9.
+
+**Back to the work.** A later observation can settle what happened earlier. To find out how long the operator could justify continuing at the time, keep only reports usable by the choice and allow for how long it takes to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)).
 
 ### C.27:4 - Archetypal Grounding
 
@@ -71599,33 +71576,9 @@ If the measured first-sprint reduction is 20, there is progress, but the uniform
 
 Source claim: “Slowing rollout for two weeks will keep CheckoutSystem-1 inside its usable envelope.”
 
-The temporal claim states the reduced rollout cadence and two-week window. The C.26.3 account states the envelope and identifies CheckoutSystem-1 through its A.1 System identity. This example uses separate exact references because the temporal assessment consumes both claims.
+Apply §3.1 to the proposed change of setting. Use the exact slow-rollout claim as `sourceTemporalClaimRef`, its two-week cadence claim under C.27.TA as `positiveTemporalAspectClaimRef` and the separate C.26.3 envelope claim for this A.1 System. The proposal delays feature availability. Service demand can continue.
 
-~~~text
-sourceTemporalClaimRef:
-  exact ClaimAddress to the slow-rollout claim
-positiveTemporalAspectClaimRef:
-  exact C.27.TA claim that states CheckoutSystem-1's reduced rollout
-  cadence during the two-week window
-move:
-  brake the rollout
-claimedInterventionOrInput:
-  proposed rollout-setting change
-interventionWindow:
-  two weeks
-resistanceOrCost:
-  slower feature availability and continuing service demand
-reasonForReading:
-  proposed cadence and the bounds from the C.26.3 envelope account
-supportedUse:
-  compare the two-week rollout scenario against the stated bounds
-unsupportedUse:
-  selection on the claim that slowing rollout will preserve viability
-reopenTrigger:
-  changed envelope bounds, disturbance, service demand, or rollout result
-~~~
-
-Knowing the bounds identifies what to check. To select the slower cadence on the ground that it will preserve viability, establish how it affects the constrained quantities over the two weeks, including effects that could defeat the proposal. A C.26.3 account that already supports that intervention consequence can supply the basis. Where the effect remains uncertain, the team can compare scenarios or consider a bounded trial under its own risk and authority conditions.
+The proposal and bounds let the team compare scenarios. To choose this one on the grounds that it preserves viability, establish what the slower rollout does to the constrained quantities **throughout** those weeks, including effects that could defeat it. A C.26.3 analysis can already supply this result. For spot checks try §3.5. Reconsider if demand, disturbances, bounds or the rollout change. If the effect is still uncertain, a limited trial needs its own authority and risk decision.
 
 #### C.27:4.3 - Practice Rhythm
 
@@ -71633,55 +71586,33 @@ Source claim: “Daily twenty-minute drills stabilize the learner's task rhythm.
 
 The plan for LearnerSystem-1 prescribes one twenty-minute drill daily for four weeks. The instructor wants to know whether the learner starts comparable work sessions at more regular intervals. The drill schedule and the observed starts of those work sessions concern different activities. Choose the events whose spacing matters, an observation period and a measure of regularity suitable for the work. The same weekly count can describe evenly spaced starts or a cluster. Look for dated starts of comparable sessions and, if unaided initiation matters, what triggered them. A timetable can answer a separate question about the practice the instructor prescribed.
 
-~~~text
-sourceTemporalClaimRef:
-  exact ClaimAddress to the stabilization claim
-positiveTemporalAspectClaimRef:
-  exact C.27.TA claim about the daily drill cadence prescribed for LearnerSystem-1
-move:
-  stabilize
-claimedInterventionOrInput:
-  scheduled daily drills
-interventionWindow:
-  four weeks
-resistanceOrCost:
-  fatigue, attention drift, task novelty, or habit formation
-reasonForReading:
-  the draft schedule for planned time, records of who practised, when, for how long and with what help, and dated starts of comparable work sessions for observed work rhythm
-supportedUse:
-  organize the proposed drills and compare regularity where session observations cover the comparison
-unsupportedUse:
-  attribution of a change in work rhythm to the drills from their schedule alone
-reopenTrigger:
-  retention falls, task family changes, or the rhythm proxy stops matching performance
-~~~
+Here `positiveTemporalAspectClaimRef` identifies the claim about prescribed daily drills. For a claim about their effect, consider which conditions could change it, such as fatigue, attention drift, novelty or habit formation. Reopen if retention falls, tasks change or the proxy ceases to track performance.
 
 Comparable records before and during the scheduled period can establish a change in the observed spacing even if every drill was cancelled. To assess the effect of doing the drills, establish which drills took place and for how long. Compare the observed rhythm with what the learner’s work schedule and other conditions support in the absence of those drills. A new duty roster could itself fix session starts. The draft schedule alone gives 560 minutes of proposed practice over 28 days. To repeat the practice, establish what the learner did, which cues or feedback an instructor or device supplied and whether that help will be available. If a reminder prompted each work session, the observations show the rhythm under that condition. To judge whether the learner starts sessions unaided, use evidence that distinguishes the learner’s own initiation from a prompted start.
 
 #### C.27:4.4 - Compact Case Bank
 
-| Case | What C.27 preserves | Direct next pattern or stop |
+| Question or claim | Where the inference turns | Use |
 | --- | --- | --- |
-| “Backlog is 120 items today.” | Dyn0 snapshot | stop; C.16 only when the measurement construction matters |
-| “Backlog fell by 20 items per week.” | Dyn1 rate | return the supported rate when asked for it; use C.16 if the measurement needs examination |
-| “Each review takes at most two days. Can the applicant expect a reply within two days?” | durations, their start and end events, and whether the reviews can overlap | Use C.27.TA:5.4. Two successive reviews can consume four days before any additional handover delay. For concurrent reviews, check when both can start and when their results can be used together. |
-| “More tool calls will speed debugging.” | outcome rate, System actor only when Work is claimed, input, resistance, evaluation evidence, stop or replan, and unsupported reasoning-quality inference | C.24, A.15.1, F.6, evaluation, and evidence as applicable |
-| “Method A improves faster than Method B.” | Dyn1 versus Dyn2 comparison, baseline and other windows, effort parity, hidden costs, and no causal or universal superiority | G.9 and C.16; C.28 only for causal use |
-| Equal final scores | adaptation window, effort parity, rework, validity, and recovery may still differ | G.9 |
-| “Velocity improved after becoming the target.” | measure, target pressure, actual Work change, gaming or selection, causal claim if any, and proxy divergence remain separate | C.16, E.13, C.28 when causal; C.26 only for residual QL |
-| “Team throughput rose, so the organization became agile.” | source and target bearers, aggregation, bearer continuity, mix shift, and transfer boundary | aggregation and evidence patterns; C.18.1 when a scale variable is claimed |
-| “Adoption continues after incentives stop.” | coasting basis, window, evidence or assumption, supported use, and reopen | planning, evidence, or assurance when current |
-| “The old rollout policy improved recovery, so the new policy will too.” | behavior policy differs from proposed policy; overlap, uncertainty, and transfer risk are current | evaluation or control pattern |
-| “The process sped up” across orders, invoices, shipments, and tickets | object bearers, event traces, interactions, queue effects, and aggregation cannot collapse into one scalar | object-centric process evidence and aggregation patterns |
-| “The team's release rhythm became smoother after review moved earlier.” | exact team release-cycle bearer, release and review windows, event-log, queue or rework evidence, transfer delay or queue pressure, and local method use; no organization-agility or promise inference | C.27.TA, C.16 or evidence, and the direct method pattern |
-| “The new playbook shortened incident recovery.” | detection-to-mitigation or mitigation-to-recovery interval, incident mix, dependency and coordination resistance, local use, no guarantee or causal proof | C.28, promise, service, and assurance only when their uses are current |
-| “The shortlist arrived faster, so search improved.” | faster narrowing can reduce novelty, diversity, frontier coverage, or search health | C.17, C.18, and C.19 |
-| “More data, reviewers, tokens, calls, or capacity doubles improvement.” | scale variable, scale window, probes, elasticity, and parity are missing | C.18.1 and G.9 |
-| “Release velocity rose while service demand and recovery time worsened.” | acceleration, braking, recovery, hidden cost, and unsupported improvement claim remain visible | C.26.3, C.25, and direct harm, safety, or assurance patterns |
-| “We can halve review time for this regulated release.” | temporal action and window do not establish safety, legality, quality, or release permission | direct legal, quality, safety, gate, and assurance patterns |
-| “The process is agile.” | recover the local head before treating agility as a temporal claim | A.6.P first; C.27 only if braking, redirection, or rate change is current |
-| “This chapter accelerates orientation.” | ordinary explanatory prose | no C.27 record unless used for a decision, comparison, promise, or intervention claim |
-| Dashboard, probe, token, or active-sensing wording | ordinary measurement and use questions remain primary | C.16, planning, evidence, control; C.26 only for a residual QL cue |
+| “120 items today.” “Down 20 a week.” | Dyn0 state or Dyn1 rate. Stop if sufficient. | C.16 for measurement |
+| Two reviews take at most two days each. Will the applicant hear back within two days? | Successive reviews can take four days plus handover. For overlap check starts and when both results can be used. | C.27.TA §5.4 |
+| Will more calls speed debugging? | Who uses which answer, with what resistance? What improves, when do we replan and what would show better reasoning? | C.24, A.15.1, F.6 and evaluation |
+| Does A improve faster than B? | Separate trend and intervention, match baselines, effort and windows. Check hidden costs before generalizing. | G.9, C.16, C.28 for cause |
+| Equal final scores | How long to adapt, at what cost in effort, rework, recovery and validity? | G.9 |
+| Velocity rose after becoming the target | Separate changed work, gaming, selection and proxy divergence. | C.16, E.13, C.28 for cause |
+| Does higher team throughput imply organizational agility? | Check aggregation, mix and continuity across bearers. What licenses the transfer (§5)? Every team can raise output yet be unable to switch products. | C.18.1 for a scale variable |
+| Adoption after incentives stop | Identify what sustains it, how long and what would defeat it. | §3.3 |
+| Transfer a recovery policy | Where do the old and proposed policies overlap? Which responses remain untried? | Evaluation or control |
+| Faster processing of orders, invoices, shipments and tickets | Trace interactions and queues before combining rates. | Object-centric evidence |
+| Earlier reviews and smoother releases | Match the team's release and review windows. Check transfer delay, queue pressure and rework. | C.27.TA, C.16 and local method |
+| Did the playbook shorten recovery? | From detection to mitigation or mitigation to recovery? Check incident mix and coordination costs. | C.28, service and assurance |
+| Shortlist arrived earlier | Faster narrowing can lose novelty, diversity or frontier coverage. | C.17–C.19 |
+| Will twice the resources double the improvement? | Identify the variable, range, probes, elasticity and parity. | C.18.1, G.9 |
+| More releases but worse recovery and higher demand | Check hidden cost and whether to brake. | C.26.3, C.25, harm and safety |
+| Can we halve review time for a regulated release? | Time saved leaves the grounds for release open. | Legal, quality, safety and gate requirements |
+| “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
+| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to decide, compare, promise or intervene. | §0 |
+| Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |
 
 ### C.27:5 - Optional Boundary-Trigger Reference
 
@@ -71725,27 +71656,15 @@ Skip this section for ordinary local diagnosis and planning. It is a trigger-and
 
 #### C.27:5.1 - Pattern-Use Notes
 
-- A local resistance value of unknown is allowed. It blocks stronger use without the direct evidence or assumption boundary required for that use.
-- A historical trend does not supply a control horizon, update rule, constraints, or stability.
-- Evidence from policy A does not carry policy B merely because both policies concern the same rate.
-- Equal final scores do not erase unequal adaptation windows, effort, rework, validity, or recovery.
-- Scalar throughput does not describe a whole multi-object work cycle when interactions and aggregation change the result.
-- Metric improvement does not establish System improvement.
-- A temporal metric does not become value merely by publication or target use.
-- Measurement as action does not make QL relevant by itself.
-- A causal, benchmark, promise, gate or assurance conclusion retains the direct grounds required for that use. Cite the neighboring result only when the temporal assessment relies on it.
+Unknown resistance can support a diagnosis. Before relying on a trend to intervene, supply the horizon, update rule, constraints and any required stability argument. A comparison may still need equal effort and follow-up. If the measure has become a target, check what changed in the work and what changed only in the measure. Use the destination above for any stronger conclusion.
 
 ### C.27:6 - Bias-Annotation
 
-Lenses: **Onto**, **Prag**, **Epist**, **Arch**, **Gov**.
-
-- **Onto:** source claim, described subject, temporal-aspect claim, adequacy claim, direct relation, publication occurrence, form, and carrier remain distinct.
-- **Prag:** state and rate readings remain sufficient when they answer the question; Dyn2 adds only the explanation needed for its receiving use.
-- **Epist:** evidence, measurement, model assumption, planning assumption, diagnostic judgement, and causal result are not interchangeable.
-- **Arch:** C.27 keeps temporal-claim adequacy and cites the direct pattern for every other question.
-- **Gov:** a local card does not widen into a budget, gate, benchmark, promise, assurance, or public claim without the direct result required for that use.
-
-Plain speed, acceleration, effort, inertia, rhythm, agility, process, practice, service, and tool-call wording may help recognition. In a technical claim, recover the rate, temporal window, input or Work, resistance, exact bearer, and direct relation.
+- **Onto.** Distinguish the description, its subject, the timing claim, its assessment and any direct relation, even when ordinary words suggest the same referent.
+- **Prag.** Stop at an adequate state or rate. For a change recover the input, window, resistance and grounds.
+- **Epist.** Check whether an estimate became a fact or an association became a cause in the telling.
+- **Arch.** Use §5 for the separate results. Publication can change access while preserving the claim.
+- **Gov.** Budget, permission, comparison, promise, public reliance and assurance each need their own grounds.
 
 ### C.27:7 - Conformance Checklist
 
@@ -71787,43 +71706,21 @@ Plain speed, acceleration, effort, inertia, rhythm, agility, process, practice, 
 
 ### C.27:9 - Consequences and Reopen Conditions
 
-C.27 makes intervention-sensitive temporal claims inspectable. An adequate state or rate reading can remain sufficient; a stronger forecast needs its temporal and effect grounds.
+A snapshot or trend can support its original use even after the case for changing the work fails. Keep the assumptions that would change that judgement.
 
-Refresh follows the receiving use:
+Reconsider when the bearer, rhythm, coupling, clock, proxy or a window for sampling, comparison, effort, follow-up or validity changes. Check changed staffing, tools, assignments, authority, capacity, queues and demand against the claimed resistance. Overshoot, oscillation, stalling, hidden queues, rework, burnout, quality loss and new service or safety demands can expose a missed constraint. Check the evidence again before extending claims about coasting, braking, recovery or stabilization.
 
-- include a reopening condition when later reliance depends on it;
-- a transferred claim may need a validity interval, current evidence or another stated condition;
-- G.11 carries refresh orchestration, and B.3.4 carries evidence decay and epistemic debt.
-
-Reopen when, for example:
-
-- a claim, sampling, intervention, baseline, follow-up, or validity window changes;
-- a rhythm bearer, temporal reference, rhythm window, proxy, or coupling changes;
-- effort, resource, actual System actor, assignment, authority, or availability changes;
-- resistance changes because tooling, work mix, queue topology, constraints, or service demand changed;
-- a measure becomes a target, gate, dashboard, incentive, or public comparison;
-- cross-scale transfer is attempted;
-- results reverse, overshoot, oscillate, stall, or become unstable;
-- hidden queues, rework, burnout, quality loss, service demand, safety demand, or coordination debt appear;
-- the use changes from local diagnosis or planning to benchmark, causal, assurance, promise-like, publication, gate, or formal-model use;
-- a coasting, braking, recovery, or stabilization claim outlives its evidence or assumption.
+Reopen the relevant question in §5 on a change of scale, target, audience, model or use. A transferred claim may need a new validity interval or fresh evidence (B.3.4 on decay and epistemic debt, G.11 on refresh).
 
 ### C.27:10 - Rationale
 
-The source contribution is the shift from “what is the speed?” to “what effort or input, over which windows, changes rate, rhythm, direction, or stability against what resistance and cost?”
-
-C.27 adopts:
-
-- the state, rate, and intervention-sensitive rate-change distinction;
-- effort profiles over time rather than one acceleration word;
-- braking, redirection, coasting, recovery, stabilization, and rhythm as legitimate working questions;
-- interval-sensitive practice transfer, including the error introduced by copying static poses or rate words without the timing and effort pattern.
-
-C.27 uses physical vocabulary only for the temporal property or dependency claimed. Choose calculus, control modeling or another subject method when its operation is needed to answer that question.
+To transfer a practice, can you recover its timing and effort from a sequence of poses? To reproduce a recovery, can you infer the input from the slope? Both questions require the dependency between what someone does and the course of change. That is the step from Dyn1 to Dyn2. Keep the physical interpretation where it applies. Use calculus, control modelling or another subject method when its operations are needed.
 
 ### C.27:11 - SoTA-Echoing
 
-The source set below is the June 2026 basis for C.27's claim-adequacy rules. Reopen the source use when newer work changes one of the named obligations.
+**From readings to a limit.** [Hong, Ghoukasian and Kratsios, Appendix B](https://arxiv.org/pdf/2609.03129#page=31) use the McShane and Whitney bounds in Lipschitz regression. Section 3.5 uses the upper envelope construction with bounded reading errors. To guarantee a ceiling we need the greatest admissible error, even when the best estimate is much lower. The rate constraint needs grounds in the actual process.
+
+The following sources informed the June 2026 account of changes in rate and rhythm. Revisit them when the use or the available methods change.
 
 | Source line | Lesson retained in C.27 | Boundary |
 | --- | --- | --- |
@@ -71851,23 +71748,9 @@ Source references:
 
 ### C.27:12 - Relations
 
-| Direct pattern | C.27 consumes or states | That pattern keeps |
-| --- | --- | --- |
-| C.27.TA | the positive temporal aspect, with an exact episteme or ClaimAddress when required | bearer, predicate, temporal reference, applicable extent or condition, coupling, currentness |
-| C.2.1 and A.7 | source and adequacy-claim identities when consumed | episteme identity, EntityOfConcern, ClaimGraph, description and described-object separation |
-| C.16 | exact measurement result when relied on | characteristic, scale, unit, construction, sampling, comparability, evidence |
-| A.3.3 and A.3.4 | boundary that a temporal claim needs dynamics or concerns a transformation | transition law, model, simulation, prediction, control, transformed object and relation |
-| A.15.2, A.15.1, F.6, and A.2.1 | planned input, actual System actor, assignment when relied on, and performed Work reference | plan, Work identity, actor, assignment, authority and attribution |
-| C.28 | exact causal-use result when temporal wording is used causally | intervention, comparator, timing, outcome, estimand, assumptions, rival causes, identification and evidence design |
-| G.9 | dynamic comparison question | parity plan and report, baseline, freshness, comparator, budget and evidence pins |
-| C.18.1, C.22.1, C.17, C.18, and C.19 | temporal question in scaling, adaptation, creativity, open search, or pool policy | scale, task-family, novelty, archive, frontier and search-health claims |
-| C.26.3 | the envelope-regulation claim used by braking, recovery, cadence or stabilization; exact separate reference when required | bearer, protected claim, envelope, disturbance, probes, interventions, cost and failure mode |
-| E.13, promise, service, value, quality, harm, and assurance patterns | temporal action and bounded supported or unsupported use | value, proxy, promise, acceptance, quality, harm, safety, legal, ethical and assurance claims |
-| A.10, G.6, B.3, B.3.4, G.10, G.11, and G.12 | the temporal reading that relies on evidence or currentness | evidence paths, provenance, assurance, decay, shipping, refresh, series and publication pins |
-| E.17 and E.24.PUB | only the publication distinction that changes use | source-backed face, publication occurrence, form, carrier, audience and availability |
-| C.26 | only that a residual QL cue remains after ordinary patterns | probe, frame, order, export and coarsening discipline |
-
-Recover the temporal claim and its grounds, return the smallest adequate assessment, and use a direct neighboring result only for a remaining question. Stop when that answers the receiving use.
+- **C.27.TA** states the temporal property of the bearer. **C.27.RTA** reconstructs timely access and action. For the identity of the source and the assessment see **C.2.1** and **A.7**.
+- **C.16.IR** constrains the values compatible with an observation. **A.3.3** supplies a law of change when one is needed. **A.3.4** identifies the transformation. **C.43** connects the decision to a possible effect.
+- For the direct results on which a use depends see §5. Include only their relevant contribution (§3.4).
 
 ### C.27:End
 
@@ -71879,14 +71762,7 @@ Recover the temporal claim and its grounds, return the smallest adequate assessm
 
 ### C.27.TA:0 - Use This When
 
-Use this pattern when a project needs to state a positive temporal-aspect claim about one object or claim—for example, its time window, cadence, freshness, recovery timing, or currentness.
-
-Use it when the working question is:
-
-- which time window, interval, duration, latency, cadence, rhythm, synchronization, currentness, freshness, validity window, recovery timing, stabilization timing, trajectory, effort over time, inertia, or refresh condition matters;
-- which bearer has that temporal property: system, episteme, work plan, work occurrence, claim, source, benchmark, architecture-selected structure, method description, publication, or project-world object;
-- which temporal reference makes the statement reviewable: calendar time, clock time, event order, cycle, sprint, epoch, release train, sampling interval, follow-up interval, or domain-local timing reference; and
-- whether the property is merely stated, measured, used in a temporal claim, used in a transformation claim, or used in a work, evidence, or decision relation.
+**What is timed, against what reference and over what extent?** Use this pattern to state a temporal property of a system, claim, episteme, work plan, occurrence, source, benchmark, selected structure, method description, publication or another object. Choose a clock, event order, cycle or local reference that lets the recipient tell whether the rule holds. An order can matter even when dates are unknown.
 
 **Primary EntityOfConcern.** The `EntityOfConcern` is the independently identified bearer or claim being qualified. A temporal label such as *cadence*, *freshness*, or *recovery timing* is a predicate or qualifier in the ClaimGraph; it is not a second entity.
 
@@ -71898,48 +71774,19 @@ When the claim depends on another direct relation, cite that relation's declarat
 
 **First result.** A practitioner can state the timing claim: “CheckoutSystem-1 released at least once in each reporting week of R14.” This gives a colleague a criterion to apply. To report that it was met, check the release events against those weeks as in section 5.1.
 
-Open the fuller statement only when the receiving use also depends on measurement, a scheme or scope, a selected Structure, a source or use boundary, currentness, reopen conditions, coupling, another direct relation, or an explicit rule citation or blocked overread.
-
-**What goes wrong if missed.** A cadence has no bearer, a currentness claim has no reference date, or a recovery estimate omits its starting event. Readers then cannot tell which temporal claim could support the receiving action.
-
-**What this buys.** A practitioner can state one positive temporal-aspect claim before selecting `C.27`, `A.3.4`, `A.3.3`, `A.15.2`, `A.15.1`, `C.16`, `C.28`, `G.9`, or the relevant evidence, source, gate, or assurance pattern for the receiving use.
-
-**Not this pattern when.**
-
-- If the question is adequacy or supported use of an authored temporal claim, use `C.27`.
-- If the question is bounded transformation under conditions, use `A.3.4`.
-- If the question is a state-space and transition-law episteme, use `A.3.3`.
-- If the question is work planning or dated work, use `A.15.2` or `A.15.1`.
-- If the question is measurement construction, rate construction, scale, score, or metric comparability, use `C.16` and related characterization patterns.
-- If the question is causal use of an intervention or policy, use `C.28`.
-- If a fact could be current yet arrive too late for action, [C.27.RTA](https://fpf.tools/C.27.RTA:4.4) relates the opportunity to act to the time needed to obtain and use the evidence.
-- If the temporal phrase is ordinary prose and no practical use changes, do not introduce a C.27.TA statement.
+Use the full statement only for references or qualifications on which the conclusion depends (§4.2). For the methods that use it see §4.3. For a fact that might arrive too late to guide action, use [C.27.RTA](https://fpf.tools/C.27.RTA:4.4). Stop at ordinary wording when the timing makes no practical difference.
 
 ### C.27.TA:1 - Problem Frame
 
-Distinguish two concerns. One concern is temporal-claim adequacy: whether an authored claim about speed, rhythm, rate-change, recovery, or stabilization can carry a named use. The other concern is positive temporal subject matter: windows, duration, cadence, synchronization, freshness, currentness, inertia, effort over time, recovery, stabilization, and trajectory as aspects of objects or claims.
-
-C.27.TA addresses the second concern. It lets a practitioner state what temporal aspect is in play without immediately opening an adequacy card, a dynamics model, a work plan, a causal-use record, or a transformation statement.
+“The crew will check weekly” gives the intended cadence. “Weekly checks suffice to detect loss of alignment” also depends on what could happen between checks. Which recurrence rule (§4.4)? One check in each calendar week permits a gap of thirteen days (§5.1). An eight-day loss can go unseen. Compare the longest gap with how long the event remains visible (C.44 §4.5). To infer alignment throughout from spot readings, use C.27 §3.5.
 
 ### C.27.TA:2 - Problem
 
-Common failures:
-
-1. **Cadence and rhythm lack a bearer or timing.** A text says "release cadence" or "team rhythm" without naming the bearer, timing reference, or the extent to which the claim applies.
-2. **Freshness lacks a reference date or use condition.** A source, benchmark, dashboard, or claim is called current without a reference date or the conditions that make it current for the intended use.
-3. **Recovery and stabilization hide their interval.** A claim says "recover faster" or "stabilize" without saying after which disturbance, over what duration, and for which bearer.
-4. **Effort and inertia lack a subject or course of change.** A text speaks about momentum, residue, stored work, adaptation cost, or resistance without linking it to the relevant object and course of change.
-5. **Transformation statements leave timing implicit.** A transformation statement names a change but leaves timing and ordering implicit, so method, mechanism, work, evidence, and temporal claims get tangled.
+A cadence can lack a bearer, a freshness claim a reference date and a recovery estimate a starting event. Effort, inertia and residue can refer to different objects. A deadline for a transformation can leave open how to achieve it.
 
 ### C.27.TA:3 - Forces
 
-| Force | Tension |
-| --- | --- |
-| Positive temporal subject vs claim adequacy | Some temporal aspects merely need to be named; others become authored temporal claims whose adequacy must be judged by C.27. |
-| Bearer and interval | Interpreting a rhythm, latency, recovery time, or validity window requires its bearer and temporal reference. |
-| Local timing vs durable use | A local work note may need one interval; a public claim, benchmark, source use, or assurance relation may need currentness and refresh discipline elsewhere. |
-| Transformation and dynamics pressure | A temporal aspect can time a transformation or dynamics model without becoming the transformation or the dynamics episteme. |
-| Measurement pressure | Some temporal aspects require measurement construction; others only need a named temporal reference. |
+The same word can call for a simple calendar reference in one task and a measured duration in another. A local note can suffice today while a later use needs the conditions for renewal. State the timing before deciding what else to model.
 
 ### C.27.TA:4 - Solution
 
@@ -71947,23 +71794,7 @@ Common failures:
 
 A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Its temporal reference and extent must make that property interpretable: these may be a dated interval, a duration from an event, or a relation among recurring event types. For example, "each approval follows its corresponding review" specifies relative order without selecting a calendar window. A separate adequacy judgement under `C.27` is needed only when its answer could change the receiving use.
 
-Typical temporal predicates and qualifiers include:
-
-- `timeWindow`;
-- `duration`;
-- `latency`;
-- `freshness`;
-- `currentness`;
-- `validityWindow`;
-- `cadence`;
-- `rhythm`;
-- `synchronization`;
-- `trajectory`;
-- `recoveryTiming`;
-- `stabilizationTiming`;
-- `effortOverTime`;
-- `inertiaOrResidue`;
-- `refreshOrReopenCondition`.
+Typical predicates and qualifiers include `timeWindow`, `duration`, `latency`, `freshness`, `currentness`, `validityWindow`, `cadence`, `rhythm`, `synchronization`, `trajectory`, `recoveryTiming`, `stabilizationTiming`, `effortOverTime`, `inertiaOrResidue` and `refreshOrReopenCondition`.
 
 
 
@@ -72040,9 +71871,11 @@ A plain "release cadence" or "workshop rhythm" may remain ordinary prose. It nee
 
 #### C.27.TA:4.5 - Currentness, Freshness, And Validity Window
 
-A currentness or freshness claim identifies the bearer, the property asserted, and the reference time or edition for the intended use. State a validity interval when the claim promises or establishes validity over that interval. "The registry entry was current when checked on 3 June" establishes no later validity period. A source, benchmark, model, dashboard, or claim may be fresh enough for one use and stale for another.
+**Which report is freshest?** A delay can reverse the order. Suppose an observation made at noon arrives at 12:08. One made at 12:03 arrived at 12:05. At 12:09 the latest arrival concerns the older observation. If updates were generated at observation, the freshest received update is six minutes old.
 
-Add a source-use boundary, currentness condition, refresh condition, or reopen condition only when the receiving use changes when that value changes. Use the direct source, evidence, benchmark, assurance, or refresh pattern for the separate provenance, parity, assurance, or refresh-work claim.
+**Which report still supports the decision?** Fix what it must establish and until when. In [C.27 §3.5](https://fpf.tools/C.27:3.5), suppose the noon reading leaves twelve minutes of cover. The later, less precise reading leaves seven minutes from 12:03. At 12:09 the older one still covers three minutes ahead. The newer one covers only one. To act on either, check when it became usable by the person or device choosing and how long the action takes (C.27.RTA §4.4.1).
+
+Return to the intended use. A registry entry confirmed on 3 June may need a validity rule or a fresh check for 4 June. Name a source, edition, validity period, condition for review or refresh when the conclusion depends on it. Establish provenance, benchmark parity or actual updating separately.
 
 #### C.27.TA:4.6 - Recovery, Stabilization, Inertia, And Effort Over Time
 
@@ -72068,7 +71901,7 @@ Identify what each report needs to be current about for the comparison, the rele
 
 For an architectural change, distinguish the time allowed for recovery from the evidence that recovery occurred. In a pump station each maintenance team can meet its own service target by taking its pump offline on demand. Overlapping outages can leave the station short of capacity. The operations service expects a new rule for authorizing outages to reduce the hours of lost capacity by the end of the next two release cycles.
 
-C.27.TA states the expected recovery timing for the selected structure discussed by the C.30 architecture claim, under the release-cycle reference and window. Use A.22 and the applicable architecture pattern to identify that structure independently; the claim episteme is not its proxy. Use A.3.4 for the proposed structure transformation and evidence/result patterns for any observed effect.
+Identify the arrangement in the station independently of its description (A.22, C.30). Apply §4.2 to the timing of the expected reduction. A.3.4 concerns the change itself. The following example keeps the questions separate.
 
 ```text
 TemporalAspectStatementClaimContent:
@@ -72098,15 +71931,7 @@ If the agreement instead gives each reviewer two days from receipt, assess the t
 
 ### C.27.TA:6 - Bias-Annotation
 
-Lenses: **Onto**, **Prag**, **Epist**, **Arch**, **Gov**.
-
-Distortions to watch for:
-
-- **unqualified rhythm:** rhythm or cadence appears without its bearer, timing reference or the extent needed to interpret the claim;
-- **freshness-as-permission:** currentness is treated as permission, evidence, or gate passage;
-- **time-as-transformation:** timing language is treated as the transformation relation;
-- **temporal aspect mistaken for dynamics:** a temporal aspect is treated as a state-space or transition-law episteme;
-- **temporal aspect mistaken for measurement:** a temporal aspect is treated as a completed measurement construction.
+**Onto, Prag, Epist, Arch, Gov.** A rhythm can lose its bearer or reference in retelling. A date can be mistaken for permission or evidence. An interval can be mistaken for a measurement, transformation or law of change. Recover the missing relation before drawing the stronger conclusion.
 
 ### C.27.TA:7 - Conformance Checklist
 
@@ -72136,6 +71961,7 @@ Distortions to watch for:
 
 | Source family | Contribution to C.27.TA | FPF decision |
 | --- | --- | --- |
+| [Yates et al., *Age of Information*](https://arxiv.org/abs/2007.08564) and [Liška et al., *Report Actionability Lifetime*](https://doi.org/10.3390/computation14120331) | The age of the freshest update uses its generation time. How long a report helps depends on uncertainty, change and the decision. | Keep both questions in §4.5. For a guarantee derive the time from supported bounds. A distribution of lifetimes answers a different question. |
 | Control and model-predictive practice | Horizons, constraints, update intervals, and feedback timing are distinct from the controlled object and the control law. | Express temporal aspects as predicates or qualifiers in claim content; use `A.3.3`, evidence, and control-related patterns for models and control claims. |
 | David Deutsch and Chiara Marletto, "Constructor theory of time" (`arXiv:2505.08692v3`). | A task or transformation specification need not itself specify duration or the internal course of performance; duration and dynamics can be recovered through timer and clock relations among attributes. Reopen this row if a later version changes the task/duration/timer/clock separation used here. | Require C.27.TA temporal aspects to name bearer and temporal reference. Use `A.3.4` for the transformation, `A.3.3` for dynamics episteme, and C.27 for an unresolved temporal-adequacy question that changes the receiving use. |
 | Dynamic treatment regimes and policy evaluation | Intervention timing, follow-up interval, policy window, and outcome window must be separated before causal or policy claims are made. | Use C.27.TA for temporal windows; use `C.28` and evidence patterns for causal-use and policy claims. |
@@ -72144,11 +71970,7 @@ Distortions to watch for:
 
 ### C.27.TA:10 - Consequences
 
-- C.27 addresses adequacy and supported use of authored temporal claims.
-- A.3.4 identifies the transformation; C.27.TA states its temporal aspect.
-- A.3.3 stays the dynamics episteme pattern.
-- Use the direct patterns for work planning, actual work, source currentness, benchmark parity, and evidence use.
-- Users gain one positive temporal-aspect claim before adequacy, dynamics, causal, benchmark, or assurance patterns are needed.
+Once the interval is clear, the parties can agree on the timing and still disagree on whether it was met or can be repeated. §4.3 locates the further results they may need.
 
 ### C.27.TA:11 - Relations
 
@@ -72257,6 +72079,32 @@ If the task allows risk, compare the consequences of the alternatives under unce
 
 **When a method changes during use,** follow one item through the affected operations. When does each participant settle which rule applies to it? For example, an author starts checking references as the editor stops. Who checks a manuscript that the author cleared yesterday and will submit tomorrow? Count from the decision that put it under the old rule. C.40:4.2.1 derives how long to keep a check that someone else takes over.
 
+##### C.27.RTA:4.4.1 - How long can we still wait for a report?
+
+**Start with the action you can still take without the next report.** What must hold until it takes effect? How late can you start? A report may let you wait longer. Count it from the first time this participant can actually use it, including any work of interpretation. If it never comes, what will bring the earlier decision back to attention?
+
+For example, suppose an error must remain at or below `B` and can change at most `L` units per unit of time, with `L > 0` ([C.27 §3.5](https://fpf.tools/C.27:3.5)). A reading at `s` with upper end `u ≤ B` supports the limit up to `D = s + (B − u)/L`. Suppose the report first becomes usable at `r ≥ s`. A stop takes `a` time units from commitment to effect. The same bound on change holds until the stop takes effect. When can this report alone establish that the limit will hold from commitment through stopping?
+
+`r ≤ time of commitment ≤ D − a.`
+
+The whole interval can disappear in transit. Count equality only where the evidence can be used and the effect achieved at the respective boundaries. Check available command times, resources and authority. To claim continuous compliance since an earlier start, check the elapsed part separately.
+
+**Which report matters?** From the finite set of reports usable at the choice, take the latest `D` among those with their own `u ≤ B`. If there are none, these reports give no such guarantee. A precise older reading may reach further than a newer one. With compatible readings, the rate bound and no other information about the curve, this is exact. Beyond that time every available upper bound exceeds the limit and the upper curve in C.27 §3.5 attains their minimum. If silence itself reveals something, include it first (§4.3). If stopping changes the possible rates, derive the bound for that operation.
+
+**How many reports must you keep?** To show from the record that the operator could always justify the time needed to stop, mark the intervals above. For a claim about the process alone, mark both sides of each measurement as in C.27 §3.5. Keep only the period or slots at issue.
+
+For either question, start at the left end of the period. Among intervals covering it keep one reaching furthest right. From the end you reached, repeat until you finish or cannot extend. For separate decision slots, restart at the first uncovered slot. This takes the fewest reports when each costs the same and each contributes one fixed closed interval. At each step an interval in an optimal completion must extend the covered stretch. Replace it with the one chosen here. Earlier decisions are already covered and the replacement reaches at least as far.
+
+To withstand any `k` individual report losses require `k + 1` covers per position ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Drop empty intervals. If no interval can cover the next position, the record is insufficient. This counts records for the specified inference. Count each report only for what it can establish on its own. If the bound used other reports, would it still be available in time? Check that the survivors keep their meaning and their times of use. A shared failure can remove more than one. Review the design separately before dropping actual observations.
+
+**Return to the printer in C.27 §3.5.** At second zero the operator knows the reading of 6. It covers through second 4. A stop takes one second, so the operator must commit by second 3 unless something extends the cover. The reading of 8 at second 6 on a run that continued can establish afterwards that the whole six seconds met the limit. It cannot justify waiting at second 3.
+
+Now suppose the team developing the inspection method adds a reading at second 2. If it gives 4, it covers through second 8. Usable at second 3, it lets the operator postpone the stop until second 7. Usable just after second 3, it misses that choice. The team can move the measurement earlier, shorten the transfer or put the decision where the reading is available. Recalculate the reach of any changed reading.
+
+**Make the choice executable.** For instance, the operator can arm a timer at the start to issue the stop at second 3. Postpone it only if a consistent report extends the cover and the timer can accept the change in time. If the two operations coincide, which takes precedence? A missing report leaves the stop in place. A contradiction calls the bound itself into question. Verify the timer, the actual braking and the protection achieved.
+
+**What can a successor reuse?** Start from the choices, including those with no message. Which reading applied when? Who could use it, on what grounds and when? Which decision actually followed? Try changing the delay. Which choices would the same reports still support? If the limit changes, a pass mark can hide the difference between two readings. Even the exact peak for the run can settle a revised verdict while leaving the earlier choice open. Who can change what the instrument sends before the originals disappear? Check the handover on a run already in progress (§4.4). Who chose the rule, who computed the bound and which report influenced the command ([C.26.2 §4.3.1](https://fpf.tools/C.26.2:4.3.1))? A revised rule may stop the press before the next measurement. At that first difference derive the new observations and later choices under the revised work. The old record may lack an entire trial. To test the new rule, arrange a way of observing that branch or give a model for it.
+
 #### C.27.RTA:4.5 - Decide what to prepare and what to remember
 
 You may need to imagine possible futures, forecast which are likely, prepare for an event or remember to act on an earlier decision. Try changing one of these contributions while keeping the others available.
@@ -72305,7 +72153,7 @@ Knowing the outcome can make an earlier clue appear decisive. Where possible, re
 ### C.27.RTA:7 - Conformance Checklist
 
 1. Which work and which participant does each time concern? Where does the point of reference change?
-2. What had happened, what was accessible, what was understood and what was learned later?
+2. What had happened, what was accessible, what was understood and what was learned later? If a reading supported waiting, how far did it reach after allowing for the time to act?
 3. For each relevant opportunity, what choice was feasible on the evidence then available? What supports its reach across the possible cases? If the participants decide separately, can their rules work together in every case?
 4. What will bring the participant back in time, what should be recovered and what would end or revise that intention?
 5. If a prediction matters, how could you distinguish its contribution from a fixed response to the command? What changes in preparation or in the response to the same feedback? What changes after a surprise?
@@ -90593,7 +90441,9 @@ For a claim that an agent can carry out that method, establish what the agent ca
 
 **Example of using two ontics to decide what carries over.** A control engineer wants to reuse a tracking guarantee. Recover the claim using the episteme ontic. Fix the reference trajectory, error measure, units and interval. A low time average of absolute error permits brief large excursions. A limit on the peak over the run bounds every excursion. What if we have only samples? For `n` exact readings of absolute error, the mean `m` and peak `M` satisfy `m ≤ M ≤ n m`. One reading could account for the whole sum `n m`. Even zero at every sample leaves the peak between samples open.
 
-**What sampling interval suffices?** Suppose absolute error changes by at most `Lt` units in any `t` seconds. If the nearest sample is always within `δ` seconds, the error never exceeds `M + Lδ`. Sample both ends of the interval. Inside each gap the nearest sample is at most half that gap away. For a limit `B > M` and `L > 0`, gaps of at most `2(B − M)/L` suffice. To plan ahead, substitute a justified upper bound on the sampled peak. A jump in the reference can invalidate the rate bound. Apply it separately where it holds, checking both sides of the jump.
+**What sampling interval suffices?** Suppose absolute error changes by at most `Lt` units in any `t` seconds. A sample at most `δ` seconds away gives a bound of `M + Lδ`. Sample both ends. For a limit `B > M` and `L > 0`, gaps of at most `2(B − M)/L` suffice because the nearest sample is at most half a gap away. To plan ahead justify the bound on the sampled peak. Check both sides of any jump in the reference that breaks the rate bound.
+
+**Change the use.** [How far does each reading reach](https://fpf.tools/C.27:3.5)? Keep the individual margins to recover a guarantee lost by substituting the single peak. Now require the operator to act *during* the run. The right-hand sample may still be in the future. Recover the interval for a choice from the same margin, the report's availability and the time to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). Which part would have to change to let the operator wait longer?
 
 **Which controllers inherit the guarantee?** Suppose it holds for every controller of the original kind under the stated conditions. For the proposed subkind, show that its membership criterion entails the original one under the same interpretation (E.24.UK:4.2.3, C.3.1:4.1). On a closed finite domain you can instead check every member. Reopen that argument before adding a controller outside it. Check the load, sensing and rate assumptions separately. A faster controller of the original kind may violate the rate bound. A change of error measure calls for a fresh look at the claim.
 
@@ -100291,9 +100141,15 @@ Distinguish the change, the check, arrival of evidence, recognition, effect of t
 
 - **At regular intervals**, keep the frequency and shift the checks within the cycle. Could a change appear and disappear between them? Could the chance to act expire first? Trace which messages are combined, delayed, dropped or repeated. A terminal might show one notice on reopening whether one or five checks found the change. Faster checks can then cost more without advancing contact. Equal counts can also reach different decisions. If announcing the schedule affects preparation, vary the announcement separately.
 - **On an event**, identify who detects it and the capacity to handle several arrivals. A change in another job can prompt contact without telling you how the current job is going.
-- **When choosing the next check**, ask how long you can safely proceed on present evidence and which unexpected change would justify interrupting sooner. Establish how that change could be noticed between checks.
+- **When choosing the next check**, how long can you proceed on present evidence? Which unexpected changes would call for earlier contact? Who could detect them between checks, and how?
 
-**Can a retry make you miss the next occasion?** Take consecutive actual reads of one source at times a and b. One change can start at any instant t in `(a, b]` and stays visible for P time units, including the endpoint. Only a read can reveal it. Each read detects the change if then visible, including one starting at that instant. Until detection the change cannot affect the schedule. The first detection starts the response. For detection at b the effect always occurs at f, allowing for delivery and execution. The work requires that effect within W of onset.
+**Must you act before a limit could be crossed?** In [C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1) each report supports decisions in one interval. Say the observation covers the next `R` seconds. It takes `d` seconds to make it usable and `a` more for an action to take effect. The interval starts `d` seconds after the observation and ends `a` seconds before the cover expires. With the same reach and fixed delays, suppose both endpoints permit action. Successive intervals touch or overlap exactly when the time `h` between observations satisfies
+
+`h + d + a ≤ R.`
+
+This tests continuous availability of that justification between reports. At equality, could the new report change a command due on that very tick? Check the first and last opportunities separately. With varying reach, follow the furthest expiry among usable reports. Allow for the attention the checks themselves take. If a new report can give less cover or never arrive, arrange to recover the intention and act under the old bound while you still can. Faster checks alone cannot close a gap when `d + a ≥ R` and `h > 0`.
+
+**Can a retry make you miss the next occasion?** Now the change has to occur before you can detect it. Measure times afresh. Take consecutive actual reads of one source at times a and b. One change can start at any instant t in `(a, b]` and stays visible for P time units, including the endpoint. Only a read can reveal it. Each read detects the change if then visible, including one starting at that instant. Until detection the change cannot affect the schedule. The first detection starts the response. For detection at b the effect always occurs at f, allowing for delivery and execution. The work requires that effect within W of onset.
 
 The read at b detects a change exactly when `b − t ≤ P`. As t approaches a from above, `b − t` approaches `b − a`. Thus detection is guaranteed for every onset exactly when `b − a ≤ P`. With that guarantee the wait for the effect is `f − t`, which can likewise approach `f − a`. Every onset therefore gets a timely response if and only if `f − a ≤ W`. Apply both bounds to every possible gap, including a check postponed or lost to a retry. If checks stop while a change can still occur, this route loses the guarantee. Who else could detect it?
 
