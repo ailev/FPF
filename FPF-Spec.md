@@ -338,7 +338,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.13 | **Constructional Mereology (Compose‑CAL)** | Stable | *Keywords:* mereology, part-whole, composition, sum, set, slice, construction account. *Queries:* "How can I show how already identified constituents and relations assemble a whole, form a collection, distinguish an aspect, or delimit a measured portion?", "What is Compose-CAL?". | **Builds on:** A.14 and direct part-relation patterns. **Coordinates with:** C.2.1. **Is used by:** A.1, B.3.5, and subject patterns needing a compact construction account. |
 | **Cluster C.IV – Composite & Macro‑Scale** | | | | |
 | C.14 | **System-of-Systems and Infrastructure Calculus (M-Sys-CAL)** | Planned | *Keywords:* system-of-systems, infrastructure, inter-system dependency, service network, infrastructure boundary, operational coupling. *Queries:* "How to model a complex infrastructure such as a power grid?", "Which cross-system dependency changes the claim?", "When is this a system-of-systems rather than one system?" | **Builds on:** planned C.1, B.2.2, A.22, C.30, B.1.6. **Coordinates with:** C.30.ILC, planned C.5, D.2, G.6, B.3. |
-| C.16 | **Measurement & Metrics Characterization (MM‑CHR)** | Stable | *Keywords:* measurand, measurement subject, Characteristic, Scale, Level/Coordinate, Unit, Scale order, measurement-model construction, indication-producing procedure, method, model, calibration, dated measurement work, actual bindings, input/output quantities, uncertainty, measurement result, C.2.1 result episteme, comparability, provenance, bounded later use. *Queries:* "Which quantity of the part or whole would settle this decision?", "How do I construct a measurement relation and find what an indication can resolve?", "How do I recover a complete measurement chain from a reading, score, rating, sensor indication, dashboard value, or claimed comparison?", "How do I distinguish emitted output, indication, actual subject state, measurement result, result episteme, diagnosis, criterion verdict, and decision?", "When should ambiguous measurement wording go first to C.16.P, comparison or selection go to A.19, and provenance go to A.10 or G.6?" | **Builds on:** A.17, A.18; uses A.15.1 for dated work, A.6.1 for actual bindings and C.2.1 for the result episteme. **Coordinates with:** C.16.P, A.19, C.28, A.10, G.6, G.11, B.3, G.4, C.11, C.29. **Used by:** patterns that consume typed measurement-result epistemes, including G.4 and B.1.6. |
+| C.16 | **Measurement & Metrics Characterization (MM‑CHR)** | Stable | *Keywords:* measurand, measurement subject, Characteristic, Scale, Level/Coordinate, Unit, Scale order, measurement-model construction, indication-producing procedure, method, model, calibration, dated measurement work, actual bindings, input/output quantities, uncertainty, measurement result, C.2.1 result episteme, comparability, provenance, bounded later use. *Queries:* "Can a test tell me what was true before it changed the subject?", "Which quantity of the part or whole would settle this decision?", "How do I construct a measurement relation and find what an indication can resolve?", "How do I recover a complete measurement chain from a reading, score, rating, sensor indication, dashboard value, or claimed comparison?", "How do I distinguish emitted output, indication, actual subject state, measurement result, result episteme, diagnosis, criterion verdict, and decision?", "When should ambiguous measurement wording go first to C.16.P, comparison or selection go to A.19, and provenance go to A.10 or G.6?" | **Builds on:** A.17, A.18; uses A.15.1 for dated work, A.6.1 for actual bindings and C.2.1 for the result episteme. **Coordinates with:** C.16.P, A.19, C.28, A.10, G.6, G.11, B.3, G.4, C.11, C.29. **Used by:** patterns that consume typed measurement-result epistemes, including G.4 and B.1.6. |
 | C.16.MR | **Construct a Measurement Relation** | Stable | Use when an indication or proposed procedure lacks a suitable relation to the property being sought. Follow how the indication is produced, combine the subject and instrument relations, retain consequential influences and obtain a conditional result or a missing contribution. *Queries:* "Does the instrument change the value I want?", "How do calibration and interaction combine?", "Which effect needs a correction?", "What can this count or response mean?" | **Coordinates with:** C.16, A.3.3, B.5.RC, B.5.FM, B.5.MPC.R, C.29.2 and C.11.DUA. |
 | C.16.IR | **Determine What a Measurement Indication Can Resolve** | Stable | Use when an available measurement relation leaves the interpretation of an indication unresolved. Construct jointly compatible cases, preserve branches and distinguish feasible values from outer bounds; return the value, comparison or ambiguity that matters to the question. *Queries:* "Can different values give this reading?", "Does this bound settle my threshold?", "What do two readings determine together?", "What changes when reading error is restored?" | **Coordinates with:** C.16, C.16.MR, C.29.1, C.29.2, A.3.3.PI, B.5.MPC.R and C.11.DUA. |
 | C.16.RM | **Repair a Measurement Model or Arrangement** | Stable | Use when an existing measurement disagrees with an expectation or cannot settle the needed distinction. Compare changes to models, apparatus and calculation; retain the wanted quantity, reinterpret usable observations and test the repaired contribution. *Queries:* "Should I change the model or the setup?", "Can I remove an influence instead of estimating it?", "Can the earlier readings still be used?", "Does a computation test support this physical claim?" | **Coordinates with:** C.16, C.16.MR, C.16.IR, B.5.MPC.R, B.5.RR, C.29.2, C.28 and C.11.DUA. |
@@ -62430,13 +62430,11 @@ Start writing before every choice is settled: identify the wanted distinction, p
 
 ##### C.16:5.3.1 - Construct the measurement relation
 
-1. **Start with what is being measured and why.** Specify the subject, Characteristic, conditions and required range of interpretation under §§5.1-5.2. Separate what is already known from values the proposed measurement must resolve.
-2. **Follow how the indication is produced.** Describe the procedure connecting the subject to the indication. Recover the measurement principle, applicable calibration relation, or combination of both that connects the quantities. Include intermediate conversions when they change the answer. Physical laws, assessment models and instrument-specific relations come from the relevant subject knowledge; B.5:4.2 helps recover their construction.
-3. **Include influential conditions.** Consider how the apparatus interacts with the subject, what it samples or averages, and its resolution and operating range. Include an influence when its omission could change the interpretation needed for this use. Explain a correction through the relation that gives its direction and magnitude. Retain an unknown influential quantity as unknown, using available bounds or distributions when justified.
-4. **Determine what the relation resolves.** With actual or proposed indications, derive the compatible sought values and their uncertainty under §5.4. If different sought values can produce the same indication, identify that ambiguity. Work a small case or limiting case to expose an omitted influence, inconsistent units or a failed inversion. C.16.IR constructs the joint cases and distinguishes feasible alternatives from bounds that may include unattainable values.
-5. **Choose the useful return.** Supply the interpreted value, interval or conditional result when it answers the question. Otherwise identify which change could resolve the remaining ambiguity: refine the relation, change the measurement arrangement, obtain an applicable calibration or narrow the conclusion. Choose further observation by the distinction it can resolve and the work it demands, using C.11.DUA when that choice needs deliberation. C.16.RM compares changes to models, arrangements and calculation, then carries the selected repair through the interpretation while retaining the wanted quantity.
-
-When an observed discrepancy matters, compare its plausible sources in the subject account, measurement relation and actual arrangement. Change the contribution that can alter the answer; sometimes removing an unwanted influence from the arrangement is more useful than modeling it in greater detail. A model-development result states the relation and what it would establish. A claim about a performed measurement also identifies the work and obtained result under §§5.3-5.5.
+1. **What do you need to know?** Fix subject, Characteristic, conditions, range and intended use (§§5.1–5.2). Which values are known? Which must the procedure resolve?
+2. **How does the indication arise?** Connect the measuring principle, calibration and any conversions that matter. Use subject knowledge for physical laws, response models and instrument relations. [C.16.MR §4](https://fpf.tools/C.16.MR:4) develops the relation. B.5 §4.2 helps recover its construction.
+3. **What could change the answer?** Include relevant interactions, sampling, averaging, resolution and operating limits. Derive each correction with its sign and magnitude. Keep unknown influences, with justified bounds or distributions where available.
+4. **What was true when?** If the test changes the subject, [work back to the requested state](https://fpf.tools/C.16.IR:4.2). Which readings could still settle the question about it? Which could only tell us about the changed subject? Establish compatible values and uncertainty (§5.4). Try a small or limiting case to expose missing influences, unit errors or a lost solution.
+5. **What would help?** Return a sufficient value, interval or conditional result. If several answers fit, [find an observation that separates them](https://fpf.tools/C.16.IR:4.5). If a reading conflicts with an expectation, compare explanations in the subject, model, calculation and arrangement. Consider a better relation or calibration, removing an influence or narrowing the claim. [What must you record before the change](https://fpf.tools/C.16.RM:4.3)? Compare gain and work (C.11.DUA). Claiming an actual measurement requires the work and result in §§5.3–5.5.
 
 Instrument resolution describes how small a change in the measured quantity can produce a perceptible change in indication. Extra display digits alone establish neither that capability nor a smaller uncertainty in the result. When comparing two measurement models, hold the question, subject and conditions fixed or establish how the observations bear on the same quantity. Apply B.5.MR:4.2 if the claim is that the second model strictly refines the first. A change of instrument may supply new evidence for that comparison.
 
@@ -62561,21 +62559,15 @@ The carrier, dashboard, ledger, criterion clause, and evidence path may represen
 
 #### C.16:8.3.1 - A voltmeter changes the voltage it reads
 
-The sought quantity is the open-circuit voltage E of a source. Model the source as an ideal voltage E in series with resistance R_s; the connected voltmeter has input resistance R_m. The meter closes the circuit. Ohm's law gives current I=E/(R_s+R_m), and the indication is V=I R_m. The measurement relation is therefore E=V(1+R_s/R_m).
+A voltmeter of resistance Rm > 0 closes a circuit through a source of open-circuit voltage E and internal resistance Rs ≥ 0. It reads the terminal voltage V exactly. From the common current V/Rm we get E = V(1 + Rs/Rm). With equal resistances of 1 MΩ, 5 V at the terminals means 10 V open circuit.
 
-For E=10 V and R_s=R_m=1 megohm, the indication is 5 V. The known resistance ratio recovers the open-circuit value as 10 V. The difference comes from the measurement interaction.
-
-If both E and R_s are unknown, one indication leaves several pairs compatible with it. For V=5 V, R_m=1 megohm and an available bound 0.8≤R_s≤1.2 megohm, the conditional voltage interval is 9≤E≤11 V. That interval may answer the question. When a narrower answer is needed, a second indication with a different known input resistance supplies another equation, provided the source stays unchanged and the circuit model still applies. Repeating the original arrangement supplies the same relation and leaves this ambiguity.
-
-These calculations use an ideal circuit. For an obtained measurement result, include uncertainty in the indications and resistances and any model inadequacy that affects the use.
+If we know only that Rs is between 0.8 and 1.2 MΩ, the same indication gives 9 to 11 V. Repeating it under unchanged ideal conditions leaves that range. A [different load](https://fpf.tools/C.16.IR:5.1) gives a second equation. What must stay the same between readings? For an actual result include relevant uncertainties in indications, resistances and the model.
 
 #### C.16:8.3.2 - Interpreting an assessment of independent performance
 
-The sought quantity p is the fraction of a population able to perform a specified action independently under stated conditions. An applicable assessment calibration supplies a, the probability of a positive test when the capability is present, and b, the probability when it is absent. Partitioning the population by that capability gives the expected positive fraction q=ap+b(1-p).
+For a specified action, population, time and working conditions, let p be the fraction able to perform independently. Suppose an assessment gives a positive response with probability s for those able and f for the others. The expected positive fraction is q = s·p + f·(1 − p). If s = f it tells us nothing about p. With s = 0.9 and f = 0.1 an observed fraction 0.7 gives an estimate of 0.75, subject to sampling and calibration uncertainty.
 
-With a=0.9 and b=0.1, the relation is q=0.1+0.8p. An observed positive fraction 0.7 gives the estimate p=0.75 under this model. Sampling uncertainty, uncertainty in the calibrated rates and their applicability determine how precisely that estimate can be used. When a=b, the expected positive fraction is independent of p, so this test supplies no such distinction.
-
-Now allow hints during the assessment. The earlier a and b may no longer describe the procedure. With the changed rates unknown, the positive fraction alone no longer determines p. If the independent-performance claim is still needed, return to that performance condition or obtain a calibration applicable to the changed procedure. The model explains which inference is available; it uses the subject's account of the capability and its assessment.
+**Now give a hint.** It may change the response rates, teach the way to do the work, or both. To estimate the fraction capable **before** the hint, [check which capability the rates refer to](https://fpf.tools/C.16.MR:5.2). A new attempt without help can show what someone does **now**. To find out who chose the method in the original attempt, [recover what each participant saw and did](https://fpf.tools/C.44:4.6).
 
 ### C.16:12 - Carry a reading into a calculation and revise its basis
 
@@ -62759,13 +62751,11 @@ Name the receiving question. Estimating a value, deciding whether it exceeds a l
 
 #### C.16.MR:4.2 - Follow the production of the indication
 
-Trace the procedure from the subject through the interactions, transformations and sampling that produce the indication. For each consequential stage, identify the relation supplied by the physical principle, known operation, applicable calibration or response model.
+Trace the interactions, transformations and sampling that lead to the indication. Use a supplied law, operation, conversion or calibration where it applies. Recover a missing construction (B.5.RC), develop a first model (B.5.FM) or identify the empirical relation still needed.
 
-Start with relations already available for the actual or proposed arrangement. A supplied conversion can be enough. When it is missing, derive it from the subject account or identify the empirical relation that must be learned. B.5.RC helps recover a construction from an unfamiliar description; B.5.FM helps formulate the first model.
+**What changed on the way?** Separate a change in the subject from the response to its resulting state. In §5.1 both equations use the same current. In §5.2 use the fraction able after help in the response equation only if its rates refer to ability then. A calibration against the original property can cover both stages at once.
 
-Retain an intermediate value when another relation uses it or when it exposes a consequential interaction. In the voltmeter example, current connects the source equation to the meter indication. Eliminate that current only after the relations use the same current and conditions.
-
-For a statistical procedure, describe how response probabilities depend on the sought property and relevant conditions. The expected response and one realized sample are separate inputs to inference. Learning or transporting the response model requires the subject's estimation and applicability work.
+For a statistical procedure distinguish the expected response from a realized sample. Establish how the probabilities depend on the property and conditions. Estimating or transferring them calls for the relevant subject methods.
 
 #### C.16.MR:4.3 - Include the influences needed by the question
 
@@ -62801,42 +62791,43 @@ Reopen the affected part when the target conditions, measuring procedure, calibr
 
 #### C.16.MR:5.1 - Recover an open-circuit voltage from a loaded indication
 
-The sought value is a source's open-circuit voltage E. The supplied ideal circuit represents the source by E in series with resistance Rs. Connecting a voltmeter of input resistance Rm completes the circuit. Assume positive resistances, a stable source and a meter whose indication equals its terminal voltage.
-
-The common current I satisfies
+An ideal source of voltage E in series with resistance Rs ≥ 0 drives a voltmeter of input resistance Rm > 0. It reads the terminal voltage V exactly. For their common current I,
 
     E = I*Rs + I*Rm
     V = I*Rm
-
-Eliminating I gives
-
     V = E*Rm/(Rs+Rm)
     E = V*(1+Rs/Rm)
 
-For Rs=Rm=1 megohm and V=5 volts, the inferred open-circuit voltage is 10 volts. Substitution returns I=5 microamperes and the original 5-volt indication. The two voltage drops explain both the sign and magnitude of the correction.
+For Rs = Rm = 1 MΩ and V = 5 V we get I = 5 µA and E = 10 V. Substitution gives 5 V across each resistance. For terminal voltage we already had the answer.
 
-If the desired quantity were instead the connected terminal voltage, V would already be the value in this ideal model. The measurement question determines which result is needed.
+Can we ignore loading? The correction E − V = V·Rs/Rm is at most 0.005 V at 5 V if Rs/Rm ≤ 0.001. It tends to zero as Rm increases with E and Rs fixed. Compare it with the required accuracy and other uncertainties.
 
-As Rm becomes large relative to Rs, loading becomes small and V approaches E. For a use that needs only a bound on this effect, E-V=V\*Rs/Rm supplies it. If Rs/Rm is at most 0.001 and V is 5 volts, the loading correction is at most 0.005 volts. Whether that is negligible depends on the receiving question and the other uncertainties.
-
-If Rs is unknown, the same relation can expose an unresolved contribution. With V=5 volts, Rm=1 megohm and Rs between 0.8 and 1.2 megohms, E lies between 9 and 11 volts under the ideal assumptions. The interval may be enough. A performed measurement additionally accounts for indication and resistance uncertainty and relevant model inadequacy.
+Even with unknown Rs, a bound may suffice. With V = 5 V, Rm = 1 MΩ and 0.8 ≤ Rs ≤ 1.2 MΩ, the ideal model gives 9 ≤ E ≤ 11 V. For an actual measurement include uncertainty in readings, resistances and model adequacy.
 
 #### C.16.MR:5.2 - Build the relation for an assessment of independent performance
 
-The sought quantity p is the fraction of a stated population able to perform a specified action independently under specified conditions. An applicable assessment account supplies s, the probability of a positive response when that capability is present, and f, the probability when it is absent.
+**When could they do it?** Fix the action, population, working conditions and time. Let p be the fraction able to perform independently then. Suppose the probabilities of a positive response among those able and unable are s and f respectively. Splitting the population gives the expected positive fraction
 
-Partition the population by the capability. The probability of a positive response is
+    q = s*p + f*(1-p) = f + (s-f)*p.
 
-    q = s*p + f*(1-p)
-      = f + (s-f)*p
+Thus p = (q − f)/(s − f) when s differs from f. At equality the expected fraction cannot distinguish any two values of p. The expected q must lie between the rates. For s = 0.9 and f = 0.1 a sample positive fraction of 0.7 gives the estimate 0.75. Account for sampling, rate uncertainty and applicability. A sample fraction can fall outside the expected range. Reconsider the estimate if it gives an impossible fraction.
 
-For s=0.9 and f=0.1, q=0.1+0.8\*p. A sample positive fraction of 0.7 gives the estimate p=0.75 obtained by substituting the sample fraction. Its use also depends on sampling uncertainty, uncertainty in s and f and whether those rates apply to this population and procedure. The formula describes the expected response; the sample proportion estimates it.
+**Suppose help was given.** If the rates for this procedure were calibrated against ability **before** help, the same calculation already addresses the earlier question. If calibrated against ability **after** help, it addresses the later one. With unknown rates a change in responses alone need not mean a change in ability.
 
-If s=f, q is independent of p and the test does not distinguish the two conditions through this response. The failure is visible in the constructed relation. Further estimates of that same marginal positive rate cannot identify p through this relation.
+**How much could have changed?** Follow the same population. Of those initially unable, let a fraction g gain the ability. Of those initially able, let a fraction d lose it. Add those who gained to those who retained it.
 
-Now change the procedure by offering hints. The earlier rates may cease to apply. Recover rates for the changed procedure or restore independent performance if that remains the target. The subject's capability and assessment Methods establish those conditions; the general construction shows where they enter the inference.
+    p_after = g*(1-p_before) + (1-d)*p_before
+    p_before = (p_after-g)/(1-d-g)    if d+g differs from 1.
 
-This population estimate does not identify which individual holders have the capability. That different question requires an individual assessment account.
+Use actual fractions of gains and losses with whole counts. An empty group contributes zero. With transition probabilities these equations concern the **expected** later fraction. One observed count generally cannot determine that expectation. If the same g and d apply to all starting fractions compared and g + d = 1, all give g. This later fraction alone cannot distinguish them.
+
+**How much difference survives?** With fixed g and d, a difference Δ between earlier fractions becomes (1 − d − g)Δ. Substitute into the response equation with fixed rates for the later assessment. The difference in expected responses is (s − f)(1 − d − g)Δ. If an estimate of each expected fraction has a guaranteed error at most ε, the ranges are disjoint when |(s − f)(1 − d − g)Δ| > 2ε.
+
+For example, three of four can now do the work. Nobody lost the ability and at most half the initially unable **actually gained** it. Thus p_before ≤ 0.75 and 0.75 ≤ p_before + (1 − p_before)/2, so p_before ≥ 0.5. Three with no gain or two with one gain fit. At least half could do it before help. We cannot tell whether at least two thirds could.
+
+A learning probability of 1/2 supplies no such bound. Even four beginners learning independently could produce three successes. With uncertain inputs carry their joint limits through the calculation ([C.16.IR §4](https://fpf.tools/C.16.IR:4)).
+
+Three in four leaves open which three. Individual assessment needs individual evidence. The fractions alone establish neither first choices nor causes.
 
 #### C.16.MR:5.3 - Interpret a wrapping event counter
 
@@ -62897,15 +62888,15 @@ Physical interaction, mathematical expression and computational readout particip
 
 ### C.16.MR:11 - SoTA-Echoing
 
-The working question is to connect an indication to the property needed by the task. The selected construction follows the indication-producing procedure and includes its consequential interactions and transformations. An alternative is to reuse a supplied direct calibration or conversion. That alternative saves derivation when it already applies to the current arrangement and range. The present Method is needed when a changed interaction, procedure or target leaves that relation incomplete.
-
-The voltmeter case exhibits the trade-off. Reading V directly is sufficient for the connected terminal voltage in the ideal model. Recovering the open-circuit value adds the source resistance and loading relation; it changes the answer from 5 to 10 volts in the worked case. At a sufficiently small resistance ratio, an available loading bound can justify the simpler use. More detail is valuable through that changed interpretation.
+Use a direct calibration when it already connects the indication to the requested property over the needed range. In §5.1 the indicated 5 V answers the terminal question directly. Reconstructing the circuit gives 10 V open circuit and shows when a simpler bound suffices. In §5.2 a new procedure can change what even a perfectly calibrated result refers to.
 
 [GUM-6:2020, §§7, 9-10](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) develops measurement models from a principle, empirical information and effects of implementation. **Adapt:** :4.2-:4.4 combine those contributions, locate an influence where it acts, and retain unknown effects when no useful correction is available. The guide concerns quantity measurement; the assessment and counter constructions here use their separately stated response and operation models.
 
 [Dounas-Frazer and Lewandowski (2018), §2](https://arxiv.org/pdf/1805.10334), distinguishes the investigated phenomenon, measuring equipment and their models. **Adapt:** :4.1-:4.2 recover the measurement contribution, while :4.5 preserves the separate model and arrangement repairs. The source studies experimental physics education.
 
-The common procedure is a methodological synthesis. The worked cases are constructed under their stated conditions. Reopen the construction choice when a supplied calibration achieves the same interpretation with less work, or when a newly consequential interaction or response condition defeats the existing relation. Detailed uncertainty propagation, calibration design and model identification remain substantial specialized Methods.
+For §5.2 adapt the [Rogan–Gladen correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/) for a binary classification and the distinction between [performance and learning in knowledge tracing](https://www.educationaldatamining.org/edm2024/proceedings/2024.EDM-long-papers.2/index.html). Here a population balance allows losses too. It supplies no training rates.
+
+Reopen this synthesis when an available calibration saves work or another interaction changes the inference. Use the relevant specialist methods for calibration, uncertainty propagation and model identification.
 
 ### C.16.MR:12 - Relations
 
@@ -62972,7 +62963,11 @@ State whether the receiving question needs a point value, an interval, a thresho
 
 #### C.16.IR:4.2 - Construct the jointly compatible cases
 
-Substitute the obtained indication into the relation. Combine that condition with the admitted domains and available information about influences. For repeated or multiple readings, state which subject values and parameters are shared and which may change between them.
+Substitute the indication into the relation. Include the domains, calibration and error conditions. For multiple readings identify what is shared, what can change and what constrains the change.
+
+**Was that the original state?** [Work back](https://fpf.tools/C.16.MR:4.2) through the observation and the change to the subject. Which states could have yielded this indication? Which earlier states could have led to those? Carry shared unknowns through both steps. If a calibration already relates this reading to the original state, use it directly.
+
+For example, weighing a dry residue can settle a question about the wet sample. Suppose the only change was loss of water. Then the original mass was at least the dry mass. If the recovered water accounts for the entire loss, add its mass back. If only the residue survives, two initial water contents could leave it in the same state. Even a perfect new weighing of that residue cannot distinguish them. A replacement sample needs its own relation to the original.
 
 With bounded error, include the unknown error in its stated range. If a relation gives an ideal indication f(x,z), x is the sought value, z contains influential unknowns and r is the reported reading, a common model is:
 
@@ -62990,7 +62985,7 @@ A probability model supplies a different additional contribution. Values inside 
 
 #### C.16.IR:4.3 - Obtain values or bounds without losing alternatives
 
-Choose the lightest adequate computation. Solve a small equation, eliminate an influential variable, enumerate a finite domain, or obtain a bound. A numerical formulation can use C.29.2 when its construction is nontrivial.
+Try elimination, a direct bound or a small finite calculation. Estimate the work before enumerating cases (§5.3). For a harder numerical formulation see C.29.2.
 
 During elimination, preserve the conditions of each operation. Dividing by an unknown expression can discard its zero case. Squaring an equation can admit additional roots. Test the retained cases in the original relation and domains. Finding one root establishes a possible case; uniqueness requires an argument covering the admitted domain or a sufficient justified restriction.
 
@@ -63000,12 +62995,7 @@ For example, take the pump in C.2.P §4.1.3. The outlet and inlet gauges read 4 
 
 Return to the quantity needed. Other influences may stay unknown when every compatible case gives the same answer. In §5.1 two zero readings settle the voltage while leaving internal resistance open.
 
-When a complete solution is costly, distinguish two computational results:
-
-- A **feasible example** is one case that satisfies the original relations and conditions. Two such cases can establish a consequential ambiguity.
-- An **outer bound** contains every compatible sought value but can also contain values that no case realizes. If the whole bound satisfies an inequality, that inequality holds for every compatible value. A bound spanning both sides of a threshold alone does not establish that both outcomes are possible.
-
-For example, let an ideal indication obey r = x² with x ≥ 0, and let r = 9. A computation that has retained only the outer bound 0 ≤ x ≤ 4 leaves values on both sides of the threshold x = 2. The original relation, however, admits only x = 3. Thus x > 2 is resolved, and no feasible witness with x ≤ 2 exists. The coarse bound left the calculation unfinished; it did not establish ambiguity in the indication.
+**If a full solution costs too much**, distinguish a feasible example satisfying all conditions from an outer bound containing every solution. Two feasible cases can prove ambiguity. A bound entirely on one side of a threshold can settle it. A bound straddling it may just leave the calculation unfinished. For example, if x ≥ 0 and x² = 9, the bound 0 ≤ x ≤ 4 straddles 2 but only x = 3 fits.
 
 Use a validated enclosure method when the conclusion depends on retaining every solution through numerical calculation. Ordinary sampling can discover a counterexample but can miss another branch. When computation has not established existence, completeness or a needed bound, retain that limitation in the answer instead of interpreting solver termination as the missing result.
 
@@ -63023,39 +63013,26 @@ A point result under ideal data can broaden when input uncertainty is restored. 
 
 Return the value, range or comparison with the conditions that support it. Stop when it is sufficient for the intended use. A lower bound can be more useful than an unnecessarily precise estimate.
 
-When two compatible cases give different answers, choose a further observation or relation by what it could distinguish. In :5.3 another counter with a different modulus distinguishes possibilities that repeating the same remainder preserves. When the remaining obstacle is an unfinished calculation, first see whether solving the existing relations or tightening a bound will settle the decision.
-
-Use C.11.DUA when the value and effort of reducing the ambiguity need comparison. It can be reasonable to act with the remaining uncertainty or leave the question unresolved. B.5.MPC.R coordinates a needed revision across the physical, mathematical and computational contributions.
+[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? In §4.2 we might need to retain the water now. If a bound is inconclusive, try tightening it. If two answers fit, seek an observation that separates them. In §5.3 both counters had to cover the same events. Use C.11.DUA to weigh the gain against the work. Consider acting under uncertainty or leaving the question open. B.5.MPC.R connects physical, mathematical and computational revisions.
 
 ### C.16.IR:5 - Archetypal Grounding
 
 #### C.16.IR:5.1 - One source, two loads and an unidentified influence
 
-Suppose a source has unknown open-circuit voltage E ≥ 0 and finite internal resistance Rs ≥ 0. An ideal meter of known input resistance Rm > 0 reads the connected voltage:
+Was the open-circuit voltage E at most 8 V? For E ≥ 0, finite internal resistance Rs ≥ 0 and meter resistance Rm > 0 the [ideal model](https://fpf.tools/C.16.MR:5.1) gives V = E·Rm/(Rs + Rm). A reading of 5 V at 1 MΩ gives E = 5 V·(1 + Rs/(1 MΩ)). Thus E ≥ 5 V. Both 5 V at Rs = 0 and 10 V at Rs = 1 MΩ fit.
 
-`V = E*Rm/(Rs + Rm).`
+**Change the load.** Repeating an ideal reading adds nothing if conditions stay fixed. Increasing meter resistance raises a positive reading when Rs > 0 and leaves it unchanged when Rs = 0. At 3 MΩ suppose we read 7.5 V. If E and Rs stayed fixed,
 
-The relation and passive-source assumptions are supplied. The question is whether E is at most 8 V.
+    V1*(1 + Rs/R1) = V2*(1 + Rs/R2)
+    Rs = (V2 - V1)/(V1/R1 - V2/R2)   for a nonzero denominator.
 
-A reading of 5 V with Rm = 1 MΩ gives:
+This gives Rs = 1 MΩ and E = 10 V, ruling out E ≤ 8 V. Substitution returns both readings. If the denominator vanishes, return to the original equations. For two zero readings E = 0 and any allowed Rs fits.
 
-`E = 5 V*(1 + Rs/(1 MΩ)).`
+**Can we still answer about the first moment if E changed?** Keep only Rs fixed. Write r for Rs in MΩ. In volts the two equations give E₁ = 5 + 5r and E₂ = 7.5 + 2.5r. Subtract. The drop d = E₁ − E₂, in volts, is −2.5 + 2.5r. Eliminating r gives
 
-Rs = 0 and E = 5 V fit the reading; Rs = 1 MΩ and E = 10 V also fit it. The threshold question is unresolved. The reading does establish E ≥ 5 V under the stated domain.
+    E₁ = 10 V + 2d.
 
-What else could distinguish the 5 V and 10 V sources? Under this ideal model another reading with the same meter leaves exactly the same possibilities. Its input resistance is something we can vary: changing the load changes the voltage drop when the source has internal resistance. Choose a second known load and work out what the two readings can establish together. Here a meter with Rm = 3 MΩ reads 7.5 V. Assume E and Rs stayed unchanged between the readings and both meters obey the given model. The equations then share those two unknowns. Express E from each equation and equate:
-
-`V1*(1 + Rs/R1) = V2*(1 + Rs/R2).`
-
-Hence, when the denominator is nonzero,
-
-`Rs = (V2 - V1)/(V1/R1 - V2/R2).`
-
-The supplied readings give Rs = 1 MΩ and E = 10 V. Substitution recovers both 5 V and 7.5 V. The answer to E ≤ 8 V is now no.
-
-The inference depends on the shared-source condition. If E changes between readings, replacing it with E1 and E2 leaves the original inference unsupported. A second number is useful through the relation connecting its measurement to the first.
-
-For two zero readings under the same model, E = 0 follows while Rs can be any finite nonnegative value. A zero denominator in the derived formula is a reason to return to the original equations. Full recovery of Rs is unnecessary for this voltage result.
+If the voltage could only fall or stay level, E₁ ≥ 10 V still settles the question. If it could rise by 1 V, r = 0.6 gives 8 and 9 V. With no change, r = 1 gives 10 V twice. Both fit the indications but give opposite answers. With changing Rs the elimination itself needs revision.
 
 #### C.16.IR:5.2 - A saturated reading can settle one threshold
 
@@ -63069,15 +63046,9 @@ The reading still settles y ≥ 8. It no longer settles y ≥ 10, since y = 9.8 
 
 #### C.16.IR:5.3 - Combining counter remainders
 
-A device starts at zero, increments once per event and stores N modulo 16. No reset or missed event occurs. A supplied count bound is 0 ≤ N < 100. The stored value 5 permits:
+A counter starting at zero advances once per event, without misses or resets. It records N modulo 16. A reading of 5 with 0 ≤ N < 100 gives N = 5 + 16k for integers k from 0 to 5. Thus N < 90, but 21 and 37 give different answers to N < 30.
 
-`N in {5,21,37,53,69,85}.`
-
-These six values come from `N = 5 + 16*k` with an integer k in the range allowed by the bound. They all satisfy the original operation. The reading settles N < 90, while N < 30 remains unresolved; 21 and 37 are witnesses.
-
-Suppose a second counter starts at the same event boundary, counts the same events, and stores N modulo 17. It reports 4. Test the six candidates against this second relation: only N = 21 remains. The physical event correspondence and initialization make the mathematical intersection appropriate.
-
-If the supplied bound is relaxed to N < 300, both 21 and 293 satisfy the two remainders. The earlier uniqueness conclusion therefore depended on the bound. If the counters cover different event intervals, use separate counts and recover the relation between them before combining their readings.
+A second counter starting at zero over **the same events** reports 4 modulo 17. Since 16 is one less than 17, we need 5 − k to leave remainder 4. Hence k = 1 + 17j and N = 21 + 272j for integral j. Only 21 fits. With N < 300, 293 fits too. A counter installed later needs a relation between its own interval and the earlier one.
 
 ### C.16.IR:6 - Bias-Annotation
 
@@ -63124,7 +63095,7 @@ The same reasoning connects physical measurement, mathematical inverse relations
 
 **Practice question.** What does an indication determine when an available relation has influential unknowns, lost distinctions or consequential input uncertainty?
 
-**Selected answer and alternative.** Adopt a question-relative compatible-set calculation or sufficient bound when those features can change the answer. The alternative is direct use of a suitable calibrated analysis function, or a justified estimate with its uncertainty. Keep that cheaper route when it settles the same question. In :5.1, using one loaded reading as E returns the wrong target; two elementary compatible cases expose the loss at comparable effort. In :5.2, a threshold result needs less work than a point estimate. The selected method trades a convenient single output for the alternatives needed by the decision.
+Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. In §5.1 a 5 V reading gives the open-circuit voltage for one source and hides 10 V for the other. Even for changing voltage a bound on the change can suffice. In §5.2 testing a threshold can cost less than estimating a point.
 
 **Measurement-model contribution.** [JCGM GUM-6:2020, §11.4 and §§13.5–13.6](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) distinguishes calibration and analysis functions, permits directly estimating an analysis function, and retains implicit measurement models under a stated local-uniqueness assumption. **Adapt** that direction distinction in :4.1–4.3. When uniqueness is unavailable, :4.4 returns the alternatives needed by the question. The document supplies quantitative measurement-model practice.
 
@@ -63211,7 +63182,7 @@ Follow the target-to-indication relation far enough to identify the consequentia
 
 The table locates choices; the domain Method supplies the physical law or diagnosis that makes one choice appropriate. A common influence can cross several rows. For example, a change in illumination can alter both the subject response and the detector response.
 
-For a suspected computational fault, run a supplied or constructed input whose answer follows from the intended relation. Compare intermediate values, units and branch choices until the divergence is located. A successful calculation on that input checks implementation of the relation. Compare the relation with the actual subject separately when its adequacy is in question.
+Suspect a computational fault? Derive what the calculation should return. Compare units, intermediate results and branch conditions on the affected input. Use a separate known-answer case if you need to isolate or exercise an operation. Test the adequacy of the underlying relation separately.
 
 #### C.16.RM:4.3 - Compare changes by their predicted contribution
 
@@ -63223,7 +63194,22 @@ Prefer an available comparison or a small reversible change when it can settle t
 
 The needed conclusion sets the reach of diagnosis. Replacing a defective assembly and obtaining the required response may restore the measurement without identifying which internal component failed. Retain the unresolved cause if later reliability, maintenance or causal explanation depends on it. Use C.28 when the required result is a causal attribution.
 
-**Will the comparison still be possible after the change?** Imagine taking the new readings. Could two different old errors give those same readings? If the present value suffices, you may be able to proceed. To correct an earlier result, first find what relates the two measurements. Look for an unchanged reference, a retained reading or a comparison you can still make with both arrangements. Work out which earlier results it would let you correct. If you need a comparison under the old conditions, secure it while they still hold. To find out why a reading changed, account for effects on both the subject and the instrument ([C.28.CM:4.6.1](https://fpf.tools/C.28.CM:4.6.1)).
+**What will be lost when we put things right?** Work back from the intended use. Could two different original states leave identical evidence after the change? Include surviving traces elsewhere. [What would even a perfect later observation fail to distinguish](https://fpf.tools/C.28.CM:4.6.1)? Look for an unchanged reference, an earlier reading or a comparison still possible with both arrangements. Check [which changes still permit an answer](https://fpf.tools/C.16.IR:4.2). To explain why an indication changed, include effects on both subject and instrument.
+
+**What must we keep now?** Separate the contribution about to disappear from whatever we can still establish later. For each possible later finding, what does the recipient need to know about that contribution? Can the first observer tell, and can the recipient get the record in time?
+
+For example, did at least seven of ten parts arrive clean? Eight are about to be washed. The other two are sealed in another container until later. Suppose we can inspect the first eight now. Only our message about them will survive. The last two will stay as received. Every combination is possible. Send just [how many clean parts we still need](https://fpf.tools/C.29.1:4.4).
+
+| Clean among the first eight | What to tell the next inspector |
+|---|---|
+| 0–4 | Already impossible |
+| 5 | Need both |
+| 6 | Need at least one |
+| 7–8 | Already enough |
+
+Send one message. To see why we need four possibilities, take any two rows. The smaller number of clean parts still needed, possibly zero, gives opposite answers. Stop at seven clean or four dirty. Even after six clean and one dirty we need the eighth inspection. A shorter record can still take as much work to obtain.
+
+If the first inspection was missed, a wash that erases every trace of dirt leaves the same parts clean however many arrived dirty. A replacement part needs a separate basis for any claim about this shipment. If the recipient may need to locate the dirt or change the threshold, reconsider what to keep before washing.
 
 #### C.16.RM:4.4 - Carry the selected repair through the measurement
 
@@ -63239,17 +63225,13 @@ A planned change supports a conditional result. Once performed, use the resultin
 
 #### C.16.RM:4.5 - Test the repaired contribution at the needed scope
 
-Choose a comparison capable of exposing the defect the repair addresses. For computation, compare with an independently obtained result for the same mathematical input. For an omitted influence, use a relevant reference condition, intervention or already available contrast. For a claimed operating range, include the range boundary or change of behavior on which the claim depends.
+Choose a comparison capable of exposing the defect. For computation check the same mathematical input independently. For an omitted influence use a reference condition, intervention or existing contrast. Hold other influences fixed or account for them. For an arrangement change establish what actually happened to the subject and the instrument.
 
-Read the result through the repaired measurement relation. Propagate the uncertainty that could change the receiving answer, and use C.16.IR when compatible alternatives or an outer bound require interpretation. A closer numerical match can still leave a consequential ambiguity.
-
-When the comparison leaves the needed answer unresolved, return to the remaining contribution. A further repair may be justified, or the useful result may be a narrower claim, a changed use or a stop. Do not expand a successful local comparison into a wider range claim without the corresponding basis.
+Interpret the result with the revised relation and propagate consequential uncertainty (C.16.IR). A closer match can still leave competing answers. For a range claim include the critical boundary or change of behaviour. Which cases does this settle? If too little is resolved, revisit the remaining influence, narrow the claim, change the use by agreement or stop.
 
 #### C.16.RM:4.6 - Return the usable result
 
-Give the corrected value or comparison, the conditions under which it applies and the consequence for the receiving work. Keep the reason for a changed interpretation where another user could otherwise continue using the old one.
-
-Stop when the result is adequate for that use. Further investigation may have value for another question, such as broader operating conditions or the origin of the fault; it is a separate continuation whose gain should be clear.
+Give the supported value or comparison, applicable conditions and consequences. Tell anyone who could still rely on the old interpretation why it changed. Stop once this use is covered. Justify further investigation of a wider range or the origin of a fault by what that work could change.
 
 ### C.16.RM:5 - Archetypal Grounding
 
@@ -63291,39 +63273,23 @@ Now suppose fitting the shield also resets the offset to zero. If the beam is st
 
 #### C.16.RM:5.2 - Reduce loading enough to settle the question
 
-A source has open-circuit voltage E and internal resistance Rs between 0.8 and 1.2 MΩ. A meter with input resistance Rm reads:
+**Is the open-circuit voltage E at most 10.5 V?** With internal resistance 0.8 to 1.2 MΩ, the [ideal reading](https://fpf.tools/C.16.MR:5.1) of 5 V at 1 MΩ gives 9 to 11 V. We could tighten the resistance bound or reduce the loading.
 
-`V = E*Rm/(Rs + Rm), hence E = V*(1 + Rs/Rm).`
+Suppose a 100 MΩ meter in range reads 9.9 V. With the same model and resistance limits,
 
-With Rm = 1 MΩ and an ideal reading V = 5 V, the compatible bound is 9 ≤ E ≤ 11 V. It leaves the question E ≤ 10.5 V unresolved.
+    9.9(1 + 0.8/100) ≤ E ≤ 9.9(1 + 1.2/100).
 
-One option is to bound Rs more closely and correct the first reading. Another is to reduce loading in a new measurement. Use a meter with Rm = 100 MΩ. Suppose the same passive-source law and resistance range hold at the new reading. If its ideal indication is 9.9 V, the open-circuit voltage **at that reading** satisfies:
+Thus 9.9792 ≤ E ≤ 10.0188 V. With a reading error bounded by ±0.1 V, the bounds become 9.8 × 1.008 = 9.8784 V and 10.0 × 1.012 = 10.12 V. The second reading settles the question **at its own time**. For a limit of 10.1 V the error matters.
 
-`9.9*(1 + 0.8/100) ≤ E ≤ 9.9*(1 + 1.2/100),`
-
-so 9.9792 ≤ E ≤ 10.0188 V. The new reading alone settles E ≤ 10.5 V at that time without determining Rs. To answer the question about the earlier time as well, establish that E stayed the same or bound its change tightly enough for the threshold. If both E and Rs stayed the same, the two ideal readings can also be solved jointly by C.16.IR:5.1.
-
-Restore a supplied reading-error bound of ±0.1 V for the new meter. The positive factors give:
-
-`9.8*1.008 ≤ E ≤ 10.0*1.012,`
-
-or 9.8784 ≤ E ≤ 10.12 V at the new reading. The threshold is still met. For a lower threshold the stated reading error could change the decision. The conclusion depends on the meter's operating range and the loading model.
+**Back to the first moment.** Even if the source changed, proof that the voltage fell by at most 0.38 V since then gives the required upper bound of 10.5 V. Without any link, the first reading still allows 11 V. If voltage and resistance both stayed fixed, use [both readings together](https://fpf.tools/C.16.IR:5.1).
 
 #### C.16.RM:5.3 - Recompute a rate from retained observations
 
-A flow logger records cumulative pulses and elapsed timestamps in milliseconds. The supplied calibration is one pulse per litre, with no missed pulses or resets in the interval. The receiving question concerns average volume flow over that interval.
+A flow logger counts one pulse per litre. At two pulse events it shows 120 pulses at 10,000 ms and 180 at 40,000 ms. With no misses or resets, 60 litres passed in 30 seconds. The program reports an average of 0.002 L/s. Inspect the calculation. Here it divides 60 by 30,000 and labels the quotient L/s.
 
-Both endpoint timestamps are taken at pulse events. The retained endpoints are 120 pulses at 10,000 ms and 180 pulses at 40,000 ms. A program subtracts the timestamps, divides the count difference by 30,000 and labels its output 0.002 L/s.
+With N pulses in t milliseconds (t > 0), N/t gives L/ms. In L/s the rate is N/(t/1000) = 1000N/t. Either conversion gives 2 L/s here. Keep fractional seconds. For 1000 < t < 2000 ms, truncating to one second overstates any positive rate.
 
-The pulse difference represents 60 L. The timestamp difference represents 30 s. Evaluating the intended relation gives:
-
-`average flow = 60 L / 30 s = 2 L/s.`
-
-The program's division obtained 0.002 L/ms and then attached the wrong time unit. Convert milliseconds to seconds before division, or convert the resulting rate afterward. Both repairs give 2 L/s. Recompute other affected intervals from their retained counts and timestamps.
-
-A reference input of 10 pulses over 2,000 ms should give 5 L/s. A program result of 0.005 L/s reproduces the conversion fault; 5 L/s confirms this operation for that input. This calculation checks the implementation. Whether the actual instrument counted every litre and its clock tracked elapsed time requires the relevant calibration and observation when those premises are disputed.
-
-The useful result is a repaired average rate from existing observations. Repeating the physical flow measurement is unnecessary for the identified unit-conversion fault while those observations and their calibration remain usable.
+Recompute affected intervals from the retained counts and times. There is no need to repeat the flow to fix this conversion. Whether the meter counted each litre and the clock kept time still depends on their calibration and performance.
 
 ### C.16.RM:6 - Bias-Annotation
 
@@ -63336,7 +63302,7 @@ The method favors a repair sufficient for the receiving use. A fault investigati
 - **CC-C16.RM-1 - Comparable question.** The wanted quantity, actual indication, expectation and relevant conditions support the comparison being made.
 - **CC-C16.RM-2 - Repair location.** The proposed change acts on a contribution capable of altering the unresolved answer.
 - **CC-C16.RM-3 - Choice basis.** Available comparisons, domain relations or proportionate further inquiry support the selected repair.
-- **CC-C16.RM-4 - Target continuity.** The revised arrangement retains the intended target or a stated relation to the accepted changed use.
+- **CC-C16.RM-4 - Target continuity.** Does the change preserve the intended target or support the agreed new use? For a claim about an earlier state, what still relates the evidence to that state?
 - **CC-C16.RM-5 - Dependent results.** Changed models, computations, calibration and observations are carried through the affected interpretation.
 - **CC-C16.RM-6 - Adequate test.** The comparison can expose the addressed defect and supports the range or result claimed.
 - **CC-C16.RM-7 - Useful completion.** The returned result and remaining uncertainty answer the receiving question or state the consequential limitation.
@@ -75037,7 +75003,7 @@ If g exists, both source answers equal g of the same receiving value. Conversely
 
 First try to express q in terms of the retained variables. If the unwanted variables disappear, the expression gives you g. Otherwise try to find two allowed cases with the same summary and different answers. One such pair rules out g. Ruling out all such pairs proves that g exists. A partial search that finds none leaves the question open.
 
-**What extra information would suffice?** Within each summary value, separate the cases by their answers to q. Cases with different answers must be distinguishable. Those with the same answer may stay together. A yes or no question needs at most two groups. What fact would separate them?
+**What extra information would suffice?** For each summary value, separate cases with different answers to q. Those with the same answer may stay together. If the writer knows the answer, a yes or no question needs at most two marks. What could the writer actually learn before making the mark?
 
 If the inputs are still available, try keeping the answer itself. With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding, require at least one compatible history and agreement among all that fit. For a guarantee, check every possible finding, including silence if a reading can be missing.
 
@@ -75085,6 +75051,14 @@ Halving takes at most `⌈log₂ n⌉` evaluations for *n* ≥ 1. Add two for th
 3. Give the observations marks that separate every such pair. To read back, use any row matching the mark and report. Steps 1 and 2 exclude disagreement. If no row fits, check the record and assumptions.
 
 Join observations that step 2 separates by an edge. Valid marks are exactly **proper colourings** of this graph. With freely assignable marks the minimum number is the chromatic number. A colouring establishes an upper bound. A lower bound must exclude every smaller colouring. For example, five pairwise adjacent observations need five different marks.
+
+**Can we skip the graph?** Suppose the only later reports are integers from 0 to n, all possible after each earlier observation. For one fixed yes-or-no question, suppose a yes stays yes as the report increases. Record the smallest report giving yes. Write 0 for always yes and n + 1 for never. If two minima differ, the smaller is a possible report requiring opposite answers. So exactly as many marks as distinct minima suffice and are necessary.
+
+For example, suppose at least k items must pass. Of the h items inspected before we lose access, exactly `a` passed. Later we will learn how many of the n others passed. Write
+
+    min(n + 1, max(0, k − a)).
+
+For integer k and all counts from 0 to h possible, subtract the mark at h from the mark at 0 and add one. This counts all the marks since they fall by at most one per step. [A test that changes the items](https://fpf.tools/C.16.RM:4.3) can require more than two marks even for one fixed question. If some combinations are impossible, check the separating reports again.
 
 For a worked example with a later source note see [NOT.5:4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
 
@@ -100591,9 +100565,11 @@ For a person, examine perception, recall, learning and action with the support a
 
 Who set up the prompt? A designer may have supplied it. Or the agent may have noticed that revision overwrites the date and asked for a reminder and a link to the original before each revision. The same prompt, request and repair fit both accounts. Recover who decided what to keep, when to show it and why ([A.15.11:4.1](https://fpf.tools/A.15.11:4.1)).
 
-Test the combination with the service present. For a fresh choice on a comparable occasion, withhold the suggestion but keep access to the order. Removing a prompt that doubles as the only link could take away both. To observe design, start earlier. Require justification of the revised date. In one system the original remains accessible. In another, revision erases the only copy unless the agent saves it first. Provide the means. Which loss does the agent anticipate and prevent? A reminder after revision can come too late.
+Test the combination with the service present. For a fresh choice, withhold the suggestion but keep access to the order. Removing a prompt that doubles as the only link could take away both. To observe design, start earlier. Require justification of the revised date. In one system the original remains accessible. In another, revision erases the only copy unless the agent saves it first. Provide the means. Which loss does the agent anticipate and prevent?
 
-**Return to the claim.** Before crediting a new skill, establish what changed in the performer, working material or support.
+**Before offering the first hint**, record the original request, means available and any independent attempt if the question concerns that occasion. Giving a reason to look at the dates can teach the very distinction we want to observe. If the hint came first, which earlier record could still show who noticed the problem? If help was essential, give it and leave the unobserved choice open.
+
+**To assess later independent performance**, try a new comparable case with the usual means and no suggestion. Vary the decisive feature so that a memorized answer or delay can fail. Did the agent learn, keep a note, consult another service or change its method? For an AI agent check what reached its context, including retrieved material. A fresh session can test dependence on that context. It cannot recreate a lost first choice. [What if only rates of success survive](https://fpf.tools/C.16:8.3.2)?
 
 **What can the performer tell without doing the work you want to observe?** Try skipping it. Given the rule for offering help, what do its selection, content and timing reveal in combination with prior knowledge? Include silence when the performer knows a signal would have reached their attention by now. What could they settle already? A correct answer leaves open how they settled it.
 
@@ -100617,7 +100593,7 @@ Suppose the sender can distinguish a finite set of circumstances, send any one a
 
 To credit a choice, find who selected the rule, who chose an inspection and who used the evidence. When several sources supply the same fact, look for evidence both of consulting a particular source and of using what it supplied. What would the competing ways of reasoning construct or rule out differently along the way (C.39:4.3.4)?
 
-**Keep, change or withdraw the aid.** Compare gains with displaced work, including maintenance. Account for which cases received help. Preferential use in difficult cases can make useful help look harmful. When unsupported performance matters, test again with the usual means and vary the decisive feature so a memorized answer or delay can fail. On replacement, transfer outstanding matters and retire obsolete triggers. Stop redesigning when the needed combination works and remaining uncertainty cannot change the use. Reopen when a loss, new capability or changed task affects the choice.
+**Keep, change or withdraw the aid.** Compare gains with displaced work and maintenance. Preferential help on difficult cases can make useful help look harmful. On replacement, transfer outstanding matters and retire obsolete triggers. Stop redesigning when the required combination works and remaining uncertainty cannot affect use. Reopen when a loss, new capability or changed task affects the choice.
 
 ### C.44:5 - Archetypal Grounding
 

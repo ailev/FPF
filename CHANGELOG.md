@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — What was true before the test?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/48c2259603b168ac033890b9268e996570e8228f) helps you choose a test by what you can still do afterwards. [What if the test changes the very thing you want to measure](https://fpf.tools/Library.Reference:1.1.6)?
+
+* A [hint](https://fpf.tools/C.16:8.3.2) can change an answer or teach a method. [Bound the fraction who could already do the work](https://fpf.tools/C.16.MR:5.2). [Find out who chose the method](https://fpf.tools/C.44:4.6) while the unaided attempt is still observable.
+* [Work back through the change](https://fpf.tools/C.16.IR:4.2). Two readings of a [changing voltage](https://fpf.tools/C.16.IR:5.1) can still settle a question about the first moment, even when neither gives the original value.
+* [What should the inspector record before washing the parts](https://fpf.tools/C.16.RM:4.3)? When someone else will see the rest of the batch, [calculate the fewest distinct messages](https://fpf.tools/C.29.1:4.4) needed to answer a single yes or no question.
+
 ## 20 December 2026 — What can we still do after the test?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/166b04736f760725f4d95c82e80434f0702da4b2) helps you reconsider a verdict. Before commissioning a new test, [try the next action](https://fpf.tools/Library.Reference:1.1.5). Two tests can reveal exactly the same thing and leave you with different choices.

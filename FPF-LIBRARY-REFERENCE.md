@@ -408,6 +408,10 @@ Finally, follow the changed premise to the decision. A new interpretation can ca
 
 **Do I also have to explain the past?** Which facts about the original event are we trying to establish? Identifying the faults and explaining their origin can take different evidence. Try answering the agreed question from what would survive each proposed remedy. Where different answers would leave the same evidence, work back to a time when you could still tell them apart. Could you take a reading, keep an item or change the order of the work? A remedy that would be adequate for restoration alone can cost you that opportunity ([C.28.CM:4.6.1](https://fpf.tools/C.28.CM:4.6.1)).
 
+**Did the test itself change what I wanted to measure?** A later reading may be accurate. [How much could the original value differ](https://fpf.tools/C.16.IR:5.1)? If part of a batch is about to change, [what should I record now](https://fpf.tools/C.16.RM:4.3) for the inspector who will see the rest? [Why might one yes-or-no question need a choice of four messages](https://fpf.tools/C.29.1:4.4)?
+
+The same difficulty arises when [a hint teaches an operation](https://fpf.tools/C.44:4.6). Can I find out who chose the method before help arrived? If I only have an assessment of the group, [whose ability at what time can I estimate](https://fpf.tools/C.16.MR:5.2)?
+
 **Example of what we can promise by a deadline.** A publisher has six minutes to send a package. It failed a check because the contents list, the index or both were out of date. The check passes exactly when both documents are current. A replacement always supplies a current document and erases the old one. Nothing else changes.
 
 One person can replace both documents together in four minutes or either one in three. After each replacement the check immediately reports pass or fail for the package. An individual inspection takes two minutes and tells us exactly whether that document is current. The publisher can keep every inspection and check result. There is no other evidence. The operations run one at a time. Sending the package and reporting the original errors take no additional time.
