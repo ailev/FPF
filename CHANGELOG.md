@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Would changing the first choice help?
+
+A repair team is considering a change to its routing rule. Can we assess its effect before collecting each dispatcher's proposal? [Start with the earlier tests](https://fpf.tools/Library.Reference:1.1.5).
+
+- [Derive the effect of reversing a binary choice](https://fpf.tools/C.28:4.10.1). With more routes, [bound the gain of one rule over another](https://fpf.tools/C.28:4.10.2) and locate the missing comparison.
+- [Check what asking for a choice changes](https://fpf.tools/C.28.CM:5.3). [Trace open connections without listing paths](https://fpf.tools/C.28.CM:4.4), including selection into a report.
+- [Recompute the next proposal](https://fpf.tools/C.28.MR:4.3) when an earlier change alters what the search learns.
+
 ## 20 December 2026 — What could we still do when the reading arrived?
 
 A later measurement can settle whether a limit held earlier. Could the operator have relied on it at the time? [Start with the decision](https://fpf.tools/Library.Reference:1.1.6).
