@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — What could every successful check have missed?
+
+How can a developer discover a choice the old method concealed, even when nobody has proposed an alternative?
+
+* [Develop a question](https://fpf.tools/B.5.QD:4.2) by changing a contribution while preserving every finding. For [overlapping intervals](https://fpf.tools/B.5.QD:5.3), find both a change that escapes observation and an edit that cannot be made. Can we edit every interval whose sum we can find? Compare the groups of boundaries in the two drawings.
+* [Construct another explanation of a delay](https://fpf.tools/B.5.2:15.1) before choosing the next measurement. [Find a restriction on generation](https://fpf.tools/C.40:4.2) even when every proposal passes.
+* [Choose what to teach](https://fpf.tools/C.39.SMS:4.6) when someone can check a supplied answer but cannot yet build one. [Start from an earlier success](https://fpf.tools/Library.Reference:7.2).
+
 ## 20 December 2026 — Which argument can we revise once for several uses?
 
 - [Find the common step in two different arguments](https://fpf.tools/C.39.SMS:4.3.2). Two changes can remove two permissions but disable a construction only once. [When will one revision actually save work](https://fpf.tools/C.39.SMS:4.6)?
