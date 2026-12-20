@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Who needs to learn to build the model?
+
+Everyone can use the model today. Who could still answer the question after the next change? Sometimes teaching two groups saves work even though teaching either one alone would add to it.
+
+* [Try a familiar derivation before teaching a new way of thinking](https://fpf.tools/Library.Reference:7.3.3). An audio editor changes what has to be measured.
+* [Decide what to supply and whom to teach](https://fpf.tools/C.39.SMS:4.6.1). Work out which groups could share each model and when its preparation can be omitted.
+* [Find out which choices specialists can make independently](https://fpf.tools/C.22.1:9). Agreeing on one working design may leave them less freedom than they need.
+
 ## 20 December 2026 — How could I measure something my method never reports?
 
 An editor can ask for a different worked example for each place in a lesson. Can the editor discover which operations the examples show together, using just yes or no answers about whole selections?
