@@ -67599,37 +67599,39 @@ With separate pass totals for the same holders, [C.2.2:4.3.1](https://fpf.tools/
 
 ### C.22.1:9 - Worked moment
 
-**Changing the search itself.** Suppose a customer chooses a pair of materials. Exactly one material in stock is bad. Any material could be bad on any order. The customer sends one reliable message determined solely by the pair. Before choosing the test the technician knows only the agreed procedure, the list of possible orders and that message. The technician can then reliably test a separate sample of one material. The customer discloses the pair after the test. Knowing the pair, test and result, the technician must supply a good member of the pair.
+**Example of changing the search itself.** A customer requests a pair of materials. Exactly one material in stock is bad, possibly any one on each occasion. Before choosing a test the technician knows only the procedure, possible pairs and one reliable message determined by the pair. They can test a separate sample of one material reliably. The customer then names the pair. Supply a good member.
 
-To guarantee this, the test must concern a member of the pair. If a material outside the pair tests good, either member could be bad. With a member of the pair, supply it if good and the other if bad. All pairs sharing a message must therefore have a material in common.
+Test a member. Supply it if good, the other otherwise. Testing outside could return “good” with either member bad. So every pair sharing a message must contain the test material.
 
-For orders AB, AC and BC the early reply can be yes or no. Ask whether the pair contains A. Test A if it does and B otherwise. A service that generates only yes-or-no questions can find this solution.
+**For AB, AC and BC**, ask whether A occurs. Test A if yes, B otherwise. A generator limited to yes-or-no questions suffices.
 
-**Now allow three replies.** The old question still works. Suppose the technician wants to test A for AB, C for AC and B for BC. Can the successor design the question? Before the pair is disclosed, each reply must lead to one test. Two replies cannot select three different tests.
+**Now allow three replies.** The old solution still works. Can the successor now build every assignment of tests? In pair order three successful designs use
 
-Work backwards. Choose a member to test for each pair. Group the pairs by the test chosen and send its name. This generates every deterministic test assignment possible here, up to how the replies are worded. The minimum number of replies for an assignment equals the number of distinct tests it uses. If the generator can propose only yes-or-no questions, change how it forms questions or use another generator. An evaluator that still rejects three replies must change too.
+`B C B`, `A A B` and `A C C`.
 
-**When must even the old solution change?** Return to supplying any good member of the pair. The technician is free to choose the tests again. Add DE. Keeping the three assignments just requested would require a fourth reply. The three original pairs share no material, so they need at least two tests to choose from. DE needs a third. The customer can send the first member of the list A, B, D that belongs to the pair. The technician still makes one test. Can they receive all three replies and perform the indicated test?
+Try keeping each repeated choice (C.39.SMS §4.3.4). **A C B** needs three replies because each reply selects one test. To generate any deterministic assignment, choose a member per pair, group pairs by that test and send its name. This attains the minimum reply count, the number of distinct tests. Change a generator limited to two replies and any evaluator still rejecting three.
 
-**Could the same technician cover all four orders?** Suppose each material requires its own test fixture. In earlier trials the supplier knew the order and fitted two fixtures, including the one needed for that order. The technician succeeded every time. Now suppose the fixtures must be fixed in place before anyone knows the order. Two cannot suffice, even with the right question. Fit A, B and D if the bench permits it. Otherwise try changing the terms. Could the technician obtain and fit the indicated fixture after the message in time for the test?
+**What if this still fails?** Suppose the generator always chooses the higher member in one strict ranking. All three designs are possible with `B>C>A`, `A>B>C` or `C>A>B`. Any two comparison results fit some ranking. A C B would require `A>B>C>A`. Inspect proposals before filtering. If the ranking binds, try letting specialists name tests independently. If the generator already emits it, find who stops it (§7.1, C.40 §4.2.1).
 
-**Which restriction matters?** Change what the customer can report in the four-order problem. Suppose the customer knows which material is bad and can say whether the first member of the pair in alphabetical order is good. One bit now suffices. Once the pair is disclosed, supply the first member if the answer was yes and the other otherwise. This works even without the test result.
+**When must even the old solution change?** Add DE. Keeping A C B takes four replies now. Free to choose again, we need two test options for AB, AC, BC since no material is common to all three, and another for DE. Send the first applicable name from A, B, D. Can the technician receive it and perform that test?
 
-**Whose choices must the code allow?** Return to messages determined by the pair alone. One specialist per pair chooses either test independently. Agree on the code **after** seeing their choices, before the order. Count distinct tests for that design. How many replies suffice for **every** design? Mark both materials in each pair’s row ([C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1)). For AB, AC, BC and DE four replies naming the tests suffice. A, C, B, D require four.
+Suppose each test needs its own fixture. Knowing the pair, a supplier always managed with two fixtures by fitting the right one. Fixing them before anyone knows the pair takes at least three. Fit A, B, D if possible or check whether the message leaves time to fit the indicated fixture.
 
-**Keep every mark.** Now a lead sets one strict ranking. Everyone picks the higher member. A, C, B would put A above B above C above A.
+**Change what the customer can report.** If they know the bad material, one bit suffices even without testing. Is the alphabetically first member good? On disclosure supply it if yes, the other otherwise.
 
-How many replies cover **all rankings** if we can adapt the code to each? In any finite list join materials paired together. In each connected component the lowest never wins. Rank any one lowest there, then repeatedly add a neighbour of those ranked, above them. Every addition wins a pair. Subtract the number of components from the number of materials. Here ABC and DE give three replies. Under either rule, fixing **fixtures** before anyone chooses still takes all five. Each could win.
+**Back to messages determined by the pair.** One specialist per pair chooses either test. Agree on the code after their choices but before the request. How many replies suffice for **every** design? Mark both tests in each pair’s row, one column per test. Independent choices need four. A C B D uses four and naming the tests suffices (C.39.SMS §4.6.1).
 
-**Back to the acquisition claim.** Supplying the assignment of a test to each pair would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
+Under one ranking, join paired materials. In each connected component the lowest never wins. Start with any one lowest and repeatedly rank a neighbour above those ranked. Each addition wins a pair. The maximum across rankings thus equals materials minus components, here three. Fixing fixtures before the specialists choose takes all five under either rule. Each could win.
 
-**Comparing costs of adaptation.** In a different example, two research setups, A and B, adapt to the same catalyst-search family. The declared threshold is at least 80 accepted predictions out of the same 100 held-out cases under a fixed validation rule. Both start with the same training corpus and no prior exposure to those held-out cases. Time starts when adaptation begins; the budget counts all adaptation and evaluation calls. The rule checks threshold attainment at the end of each round.
+**Back to acquisition.** Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
 
-A first passes a scheduled check after 2 hours and 120 calls, B after 6 hours and 480 calls. Both finish at 85/100. The histories show what each setup spent by its first observed pass. The records alone give neither the least cost nor a budget that guarantees another pass. Suppose the supplier chose the starting configuration for A to suit this task. Could A reach the threshold in 120 calls without that help? Start before that choice and count the calls needed to make it as well. Apply the same budget boundary to B before comparing them. To conclude that either acquired the capability during adaptation, establish how it performed beforehand under comparable conditions. A failed check followed by a pass brackets the observed change at the declared checkpoints.
+**Comparing adaptation costs.** In a different example, setups A and B adapt to one catalyst-search family. Require at least 80 accepted predictions on the same 100 held-out cases under a fixed rule at round end. Both start with the same corpus, neither previously exposed to these cases. Count time from starting adaptation and all adaptation and evaluation calls.
 
-Now test both setups on an adjacent family, using the same 100 cases from that family before and after adaptation. A goes from 60 passes to 70. Between 10 and 40 cases now pass that previously failed. At least ten are needed for the gain, and only forty previously failed. Both limits are possible from these totals alone. Keep all sixty previous passes or only thirty. B stays at 60, consistent with gaining and losing as many as forty. To find which cases changed, match the individual results ([C.2.2:4.3](https://fpf.tools/C.2.2:4.3)). To assess what caused the change, account for repeat testing, other training and assistance (§8). Retention beyond the run and a repeatable new solution class remain untested.
+A first passes after 2 hours and 120 calls, B after 6 hours and 480 calls. Both finish at 85/100. These are observed costs to first pass. Neither minimum cost nor a budget guaranteeing another pass follows. Could A do it in 120 calls without a supplier choosing its configuration for this task? Start before that choice and count its calls too, for both setups. To infer acquisition, establish prior performance under comparable conditions. A failure followed by a pass brackets the observed change between checks.
 
-If A’s prior exposure proves different, reopen the equal-exposure comparison. Keep the observed histories. Choosing a setup requires the selector’s rule.
+**Transfer?** Use the same 100 cases of an adjacent family before and after. A rises from 60 to 70 passes. At least ten former failures now pass and at most all forty. Either fits. Retain sixty or thirty earlier successes respectively. B stays at 60 yet might have gained and lost forty. Match individual results (C.2.2:4.3). For causes account for repeated testing, other training and help (§8). Retention beyond the run and a repeatable new solution class remain untested.
+
+If A had different prior exposure, reopen that comparison. Keep the observed histories. Choosing a setup requires the selector’s rule.
 
 ### C.22.1:10 - Consequences
 
@@ -90536,19 +90538,19 @@ These inquiries can lead into one another. To propose a principle, state how cha
 
 ##### C.39.SMS:4.3.1 - Which cases must the specialists distinguish together?
 
-**What does each specialist treat as given?** Find the first decision that needs both contributions. Fix one's proposal and derive what the other must achieve. Try the other's actual alternatives and derive what the first could now change. One arrangement that works throughout can settle feasibility. When proposals depend on each other, recover the rule connecting the choices.
+**What does each specialist treat as given?** Find the first decision that needs both contributions. Fix one specialist’s proposal. What must the other achieve? Try the other's alternatives. What could the first now change? One arrangement that works throughout can settle feasibility. What connects their choices?
 
-**Could the same two reports call for different decisions?** Match one specialist's results to the other's differently. Do the separate reports still hold? Does the subject allow both matches? If the joint conclusion changes, who can still tell them apart? Find a common way to identify cases (§4.2). Sometimes a single distinction when qualifying a method suffices. If an agent must choose differently, establish how it can tell in time.
+**Could the same reports call for different decisions?** Match their results differently. Do both reports hold? Does the subject allow both matches? If the conclusion changes, who can still tell them apart? Identify cases across practices (§4.2). A distinction at qualification may suffice. An agent who must choose differently needs to tell in time.
 
-**Which distinction matters?** Before asking for finer reports, combine the new information with earlier distinctions still valid for the same subjects and occasions. Derive what each specialist can promise for a group as a whole. If the promises fall short, try the cases separately. Where that works, separate just the cases whose combination defeated the argument. Test each new group **as a whole**. If even one case defeats the argument on its own, what could each change given the other's contribution? Would a tighter argument suffice, or must the work change too?
+**Which distinction matters?** Combine new information with earlier distinctions still valid for those cases. What can each specialist promise for a whole group? If too little, try cases separately. Where that works, separate just the cases whose combination defeated the argument. Test each new group **as a whole**. If even one case fails alone, what could each change given the other's contribution? Would a tighter argument suffice or must the work change?
 
-For example, two teams must finish successive operations by a deadline. How much time can the second take given the first team's method? What could the first do to accommodate the second's preferred method? Their longest times may occur on different occasions. C.29.1 §4.5.1 derives how few groups suffice. FPF.Reference §§16.5.4–16.5.5 take the argument from response times to measurement.
+For example, two teams must finish successive operations by a deadline. Their longest times may occur on different occasions. How much time can the second take given the first team's method? What could the first change to allow the second's preferred method? C.29.1 §4.5.1 derives how few groups suffice. FPF.Reference §§16.5.4–16.5.5 take this from response times to measurement.
 
-**Can I get the missing observation by changing how I use the other method?** Start with a case that would overturn my conclusion. What else could produce the same response? Use an operation the other specialist can already perform to exclude those alternatives. Check both ways. Could a different case still give that response? Could my intervention prevent the very case I want to detect?
+**Can another method yield the missing observation?** Start with a case that would overturn my conclusion. What else could give that response? Use an operation the other specialist can perform to exclude those alternatives. Could one still remain? Could my intervention prevent the very case I seek?
 
-For example, I need to know whether passing A implies passing B. I would look for an A without B. My colleague can select different examples for a list of requirements but can ask only for features present. What can I require elsewhere on the list to leave **no B** available for my A? C.29.PO §4.2.3 derives the test. C.29.1 §4.4.1.3 uses the same operation to discover what a description of the collection must preserve.
+For example, does passing A imply passing B? Seek an A without B. My colleague can select different examples for a list of requirements but can request only features present. What can I require elsewhere to leave **no B** available for A? C.29.PO §4.2.3 derives the test. C.29.1 §4.4.1.3 uses it to discover what a description must preserve.
 
-**What can the next developer now change?** Try a new requirement. Which pairings can still be justified? Which rejected combinations deserve another try? A classification can outlive its grounds. Recheck it when a contributor changes the method. To find out who proposed, established or used the distinction, compare the choices open before anyone supplied the classification or the revealing question with those left to the developer afterwards.
+**What can a successor change?** Try a new requirement. Even for the old one, recheck the classification if either method changes. Which pairings still hold? Which rejects deserve another try? To tell who proposed, established or used a distinction, compare choices before and after someone supplied the classification or the revealing question.
 
 ##### C.39.SMS:4.3.2 - Where are we doing the same reasoning twice?
 
@@ -90583,6 +90585,24 @@ Start with any matching. From **all unused rows**, follow unpicked marks to colu
 **When no such path remains**, take the unreached rows and reached columns. Every mark in a reached row leads to a reached column, even the pick by which we entered that row. Each pick has both ends reached or neither. Every unused row was reached and no free column was. So we took one end per pick and nothing else. We have a maximum bipartite matching and a minimum cover.
 
 **Back to the synthesis.** What makes a mark possible in each practice? Which marks must be possible together? Which need only be possible separately? After a change try the old picks and look for a mark outside the cover. If both still work, both sizes stand. Can a change of rule leave every mark in place but invalidate one use of the answer?
+
+##### C.39.SMS:4.3.4 - Which choices can we put together?
+
+**What could I ask for that nobody has tried?** Take working designs for the same conditions. Where can I replace one choice by its counterpart in another design, keeping all others? If this always works, build any finite combination one change at a time.
+
+**Could every pair work and the combination fail?** Take three designs. Keep each choice made by at least two at the same position. Leave the rest open. Can we complete the design? Any two choices kept already worked together. Each occurred in at least two designs, so one had both. If completion is impossible, checking just the pairs among the requested choices misses the conflict.
+
+**Which three?** Find two that agree somewhere. Seek a third that breaks at least one agreement. Where the first two differ, it must match the first in one place and the second in another. Otherwise one of the three already meets the request. Skip combinations already achieved under these conditions.
+
+For example, start from three test designs (C.22.1 §9). See what the developer tries before suggesting a combination. Follow the proposal through generation and selection (C.40 §4.2.1). Who can change the rule before losing access? A failed search can leave feasibility open. To establish a loss, show the combination was possible before.
+
+**When do pairs suffice?** Fix finitely many positions and at least one feasible design. If **every** triple permits completion as above, any individually feasible choices at distinct positions can coexist whenever each pair occurs together in some design.
+
+Order the n requested choices. Get one witness design per pair. For each consecutive block of length three or more, shortest first, combine witnesses for the block without its first choice, the block without its last and the pair of ends. Each choice occurs at least twice. This takes at most `(n−1)(n−2)/2` completions for n ≥ 2.
+
+**How do we find a completion?** With at most two options per position the repeated choices fill the design. With more, suppose we have the exact finite lists of feasible options and pairs and have proved the triple property. Fill each open position with any option compatible with every choice so far. One exists by feasibility so far. The existence proof above guarantees an extension after each addition.
+
+**Back to the method.** Derive the triple property from how designs are made or find a triple that breaks it (C.40 §4.2.3). One direct construction may cost less. Can we still perform the changes?
 
 #### C.39.SMS:4.4 - Establish the gain and its reach
 
@@ -90769,9 +90789,9 @@ The connection gives the designer an additional choice. A change of plan that le
 
 The same argument now identifies when agents need more information to make a guaranteed choice independently, given the actions open to them. Control theory supplies the effects of commands. Practitioners must establish what each technique can achieve on the tasks in question. To explain how a community came to retain or lose the ability to choose, investigate actual opportunities to choose, transmission and selection across the population (C.36). The argument about independent choice can identify which part of the practice to investigate.
 
-**Continue the example with several practitioners.** Suppose two pairs of teams coordinate in different ways. Each pair works well together. Can the teams exchange partners freely? Keep what each team learned fixed and change which teams can be paired. [C.36:4](https://fpf.tools/C.36:4) shows how to recover the combinations the practice can produce. For a combination that fails, which local choices would we have to forbid, and which useful collaborations would we lose? [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) gives that argument. If success depends on identifying the partner’s choice, change when that information arrives. [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) lets the designer derive what can remain open until then. If one participant now chooses for the others, return to the practice. Where will the others still get to learn that choice?
+**Can teams exchange partners?** Suppose two pairs of teams each coordinate well in their own way. Keep what each team learned fixed. Change the allowed pairings (C.36:4). Which local choices must we forbid to avoid failures? What useful collaborations would we lose (C.39:4.3.4)? If one team needs to know its partner’s choice, vary when it learns it. What can stay open until then (C.32.LCA:4.4)? If one now chooses for both, where can the other learn to choose?
 
-**Back to synthesis.** The inference worth sharing here concerns which combinations remain possible after a change. The history of who acquired what and the means of coordinating action supply different premises. A new account of who taught the teams can revise the history without changing which actions work together. A new way to combine contributions can change the design before anyone has adopted it. Keep both ways into the reasoning.
+**Back to synthesis.** Both inquiries ask which combinations remain possible after a change. The history of learning and the means of coordination give different premises. Discovering who taught the teams may leave joint action unchanged. A new way to combine contributions can change the design before anyone adopts it.
 
 **Example of the limit of synthesis.** An operations manager can supply a strategist with the feasible combinations of commitments. If this is all the strategist needs from operations, that transfer finishes the contribution. The grounds for valuing one future above another still belong to strategy (OPS.23:4, STR.18:4). Use a shared result directly when each specialist can make the remaining choices independently (§4.5).
 
@@ -90820,6 +90840,8 @@ Incer and colleagues, [*Hypercontracts*](https://doi.org/10.1007/s10703-025-0047
 In [Derex and Boyd's experiment on cultural accumulation](https://pubmed.ncbi.nlm.nih.gov/26929364/), patterns of contact affected the diversity of solutions and what participants could develop. For a proposed intervention under C.36, investigate both how different variants could persist and who could bring them together. The consequences of changing contact depend on the practice and on how the variants can contribute to one another.
 
 For the equality between the largest matching and the smallest cover in §4.3.3 see [Zenklusen, Theorem 3.8 and its construction](https://ethz.ch/content/dam/ethz/special-interest/math/operations-research/ifor-dam/documents/Zenklusen/script_netIntOpt/script_netIntOpt.pdf#page=36). The equality is for unit costs.
+
+For §4.3.4 compare [*Constraint Networks*, Example 2.3.16 and Definition 2.3.17](https://ics.uci.edu/~dechter/courses/ics-276/spring-19/reading/chapter2-constraints.pdf#page=21) on keeping the pair description valid when positions are hidden and [Puppe and Slinko, Proposition 2.2](https://arxiv.org/pdf/1507.08219#page=9) on combining orders by majority. We use the overlap to construct a new request even before we know the constraint.
 
 When assessing independent invention, leave the choice open. When teaching, a demonstration may help. In [Glogger-Frey, Treier and Renkl’s study with pre-service teachers](https://link.springer.com/article/10.1007/s11251-022-09577-6), studying a worked solution before instruction gave better transfer scores than trying to invent a solution at that stage. Choose how to teach on evidence for the learner and the task.
 
@@ -93529,47 +93551,51 @@ Could you still detect the fault with two checks? If the selector knows the actu
 
 ##### C.40:4.2.3 - Which selections can the successor still make?
 
-After we replace a service, will the next developer be able to obtain **every selection we could make**, each on request? Compare the same finite cases under §4.2.1, one at a time, with no shared limit. In each arrangement establish the inputs if reached, the answers at fixed steps and the rows the developer may set independently, all at once if needed. A row pairs a step with an input distinguishable there. These distinctions may change at handover.
+After replacing a service, can a developer still obtain **each old selection on request**? Use the same finite cases under §4.2.1. For each arrangement recover fixed answers and independently editable rows (step, distinguishable input). A step may see different distinctions after transfer.
 
-**Describe the old choices.** Let every editable row pass. Call the cases that get through `P`. For each editable row `r`, mark the group `D(r)` in `P` that it alone would stop. Refusing at rows `R` delivers exactly
+**Let every editable row pass.** Call the survivors `P`. For each editable row r find the group `D(r)` in P it alone would stop. Refusing at rows R delivers exactly
 
 `P ∖ ⋃{D(r) for r in R}`.
 
-A member of `P` in any such group stops at the first applicable refusal. Outside their union it passes every step.
+Each loss occurs at the first applicable refusal.
 
-**Test the replacement.** Derive rules to deliver `P`, then a separate set of rules for `P ∖ D(r)` for each old group. For each target let the new editable rows pass just the inputs needed by its members. Check the result for exact agreement. Every successful rule must pass at least those inputs. No other rule can rescue a member blocked at a fixed step or exclude a surviving outsider.
+**Test the replacement** on P and on each old single refusal in turn. Pass just the editable rows needed by the target cases. Check exact agreement. Every successful rule must pass these rows. No rule can rescue a target blocked at a fixed step or stop a surviving outsider while passing all targets.
 
-One failure identifies a lost selection. If all succeed, combine the new rules for `P` and the desired single refusals by passing a row exactly when all those rules pass it. A case then gets through exactly when it belongs to every target, as required by the formula. Reverse the comparison to test equality. This proof needs stable inputs and freedom to combine changes. For instance, permission to change just one row could allow either of two exclusions separately and prevent their combination.
+If all succeed, combine the rules for P and the desired refusals. Pass each row exactly when all those rules pass it. This intersects the selections as required. Test both directions for equality. Inputs must stay fixed if reached. Permission for just one edit could preserve either refusal alone and lose their combination.
 
-**Back to the handover. How much must we keep?** For selections alone, keep `P` and take distinct nonempty groups in increasing size. Drop a group if smaller retained groups contained in it cover it. Their union replaces it even in the test above. Every remaining group is indispensable in any list generating exactly these losses by union. Otherwise it would be a union of proper subsets, each itself built from smaller original groups.
+**What to keep.** For selections alone retain P and scan distinct nonempty groups smallest first. Drop any covered by smaller retained groups contained in it. Their union replaces it even in the test. Each remaining group is indispensable to generate exactly these losses by union. Otherwise proper subsets would generate it, each built from smaller original groups. Even n singletons give `2ⁿ` selections.
 
-For example, `n` independent groups of one proposal each give `2ⁿ` selections.
+**Can pairs tell us which choices go together?** For each case x in P that an editable row can stop, compare the groups containing it. Is there one contained in all the others? If so, we must lose at least that group to stop x and can lose exactly that. If this holds throughout, combine these refusals. Individually possible decisions conflict only if one would keep a case another must lose.
 
-If permissions can change, retain the rules and distinctions by step. A redundant group may become indispensable when another step is frozen (B.2.3:5.2). For an actual refusal return to §4.2.1.
+**How to find the missing question.** If x has no least group, take two distinct groups minimal by inclusion among those containing x. Pass all of P, then try each refusal alone. Combine these three selections as in C.39.SMS §4.3.4. The repeated decisions would lose just the intersection. Stopping x needs a group containing x inside that intersection, impossible by minimality. Find which inputs would have to become distinguishable (§4.2.4).
 
-**Which permissions must we secure now?** Suppose the developer learns the requested selection before setting the rules. Take `P` and each retained group's target in turn. Forbid all cases outside that target. Use §4.2.1 with known rules in the new arrangement to make the permission lists. An impossible target rules out the transfer. Otherwise take all the lists together. Access to at least one step on every list suffices by the same intersection argument. Each target is an old choice, so missing even one list loses a choice. This works when access lets the developer set every row of that step independently or leave it alone.
+**Before surrendering access**, secure the means to realize the selections. A redundant group can become indispensable when a step freezes (B.2.3 §5.2). Who can test a change and still cancel it when the answer arrives (C.27.RTA §4.4.1)? Hold irreversible decisions fixed and derive the choices again. For an actual refusal use §4.2.1.
+
+**Which permissions suffice?** Suppose we learn the target before setting the rules. Each permission lets us set every row of one step independently or leave it alone. Take P and each retained group's target in turn. Require the target and forbid all cases outside it. Collect the lists in §4.2.1 using the new rules. An impossible target defeats transfer. Otherwise meet every list. Each is necessary for an old selection. Together they suffice by intersection.
 
 ##### C.40:4.2.4 - Which findings can share a signal for the next attempt?
 
-A reviewer finds that the last run missed a fault. What must reach the generator and the checker before they select the next proposals? Can a single “revise” signal cover every finding?
+A reviewer finds a missed fault. Can the same “revise” signal serve several findings?
 
-Take one round under §4.2.1. For each possible finding, work out which proposals to keep in the next round, which to bar and which are optional. Treat these requirements as one report. Use the same cases and local inputs across reports. Before the next selection, the reviewer sends the same signal to all `k` editable steps. Each can use its own rule for that signal. No other clue to the report reaches them. All other steps keep known rules.
+For one round under §4.2.1 let each report specify what must pass, must stop or may do either. Keep cases and local inputs fixed. Before selection all k editable steps learn only the common signal about the report. Each can set its own rule per signal. Other steps keep known rules.
 
-**Try one signal for a group of reports.** Pool their requirements. Mark every editable row needed by any required case. At editable steps pass just the marked rows. As in §4.2.3, this works unless a fixed step blocks a required case or a forbidden case gets through. A failure with one report alone calls for a change in the arrangement or the requirements. Even sending that report in full would fail.
+**Pool reports sharing a signal.** As in §4.2.3 pass just the editable rows needed by any required case. If this fails for one report alone, even full disclosure fails. Change the arrangement or the requirements.
 
-**Which reports must we separate?** A fixed refusal takes just one report to show. For a forbidden case that gets through, keep one report forbidding it. At each editable step keep one report that forced the forbidden case’s row to pass. These `k + 1` or fewer reports already conflict. Some may still share a signal, but the entire group cannot.
+**How many reports force a conflict?** One can expose a fixed refusal. For a forbidden case getting through, keep one report forbidding it and at each editable step one requiring passage at its input. These `k + 1` or fewer reports cannot all share a signal.
 
-For example, a service proposes tests. Only two steps can stop them. The generator filters by input, the checker by source of the expected answer. Each report imposes just one requirement on the next run.
+For example, only the generator (by input) and checker (by source of the expected answer) can stop tests. Try the two minimal refusals in §4.2.3 for a boundary test against the previous release. Each would also lose a test the other saves. This suggests three reports.
 
 1. Keep the boundary test against the specification.
 2. Keep the interior test against the previous release.
 3. Exclude the boundary test against the previous release.
 
-Any two can share a signal. For 1 and 2, pass everything. For 1 and 3, exclude the previous release. For 2 and 3, exclude the boundary. Try merging all three. Report 1 forces the boundary through the generator and 2 forces the previous release through the checker. The test forbidden by 3 gets through. Two signals suffice. Group 1 and 2 together and on 3 alone exclude the boundary. Even the generator alone can do that if the checker passes everything. With just that generator editable, 1 and 3 can no longer share a signal.
+For 1 and 2 pass all, for 1 and 3 exclude the previous release, for 2 and 3 exclude the boundary. Together 1 forces the boundary through and 2 the previous release, defeating 3. Two signals suffice. Pass all on 1 or 2 and exclude the boundary on 3. Even the generator alone can do that if the checker passes all, though then 1 and 3 cannot share.
 
-**Why the bound can be reached.** At each of `k` steps let the filter see just one feature of a proposal, a different feature at each step. One report forbids the all-zero proposal. Each of `k` other reports requires a proposal with zero at just its own step and ones elsewhere. Together they force every zero to pass. Omit one required proposal and its step can bar zero. Omit the prohibition and all can pass.
+**Change what the generator sees.** Return to two editable steps. Let the generator also see the answer source. It can now stop just the forbidden test. All three reports can share one signal. Every pair could already share. Restore the original inputs for what follows.
 
-**Back to design.** For a fixed grouping, collect the permission lists of §4.2.1 for each group's pooled requirements. Meet all lists. Rules can differ between groups. For the fewest signals with fixed access, try one, then two and so on. Assign reports one by one. A failed group cannot improve by adding reports. Try another assignment. Exclude all assignments at one count before increasing it.
+**Why the bound is sharp.** Let each of k steps see its own bit. Forbid all zeros in one report. Each of k other reports requires a proposal with zero only at its step. Together they force every zero through. Omit one requirement and its step can bar zero. Omit the prohibition and pass all.
+
+**Back to design.** Meet the permission lists (§4.2.1) for every group's pooled requirements. To minimize signals with fixed access try one, then two and so on. Assign reports one by one. Adding reports cannot repair a failure. Exhaust the remaining assignments at one count before increasing it.
 
 **Which facts and permissions should we obtain together?** Before handover, choose which facts to receive and which steps to be able to change. For a finite set of reports, suppose each available fact has a known value for each report. The values we buy form the common signal. All editable steps receive them in time. Without permission each step uses its known rule. The offers are independent, with fixed nonnegative fees paid once.
 
@@ -94044,9 +94070,13 @@ From B we can obtain the very same child by changing the report format alone. No
 * Even that many checks can be necessary. Suppose all positions must use the same parent, so only the parents pass. Begin with each position in a separate group. On a mixed proposal report a pair drawn from different parents and join its groups. While at least three groups remain, avoid joining the two groups containing the specified positions. If a group is split by the proposal, report a pair within it. Otherwise, choose a third group and a specified group taking different parents. Such a pair exists on every mixed proposal with intact groups while at least three groups remain. With only two groups left, report any violated pair. Until the specified positions are joined, requiring agreement only within each current group would explain every reply and allow the requested child. Each reply reduces the group count by at most one.
 * If checks reveal only pass or fail, the exact bound is `2^(d − 2)`. That is how many mixtures meet the two choices. Compare a rule admitting only the parents with one also admitting just one untested mixture meeting the two choices. To obtain the latter, require the positions taken from B in that mixture to agree on a parent. Require the same within the remaining positions. Taking B in the second group forces B in the first. These are pair restrictions, and only that mixture distinguishes the rules.
 
-The counts assume reliable checks, no other clues and the checker free to name any violated pair. Compare the cost of getting a reason with the checks it can save. If a failure depends on three choices together, a pair in that failure need not justify an arrow. For example, the first two changes together may require a third while each works on its own. Keep that joint condition when building the next child.
+The counts assume reliable checks, no other clues and freedom to name any violated pair. Compare the cost of reasons with the checks saved.
 
-**Can we keep developing methods after losing the checker?** The same parents and parts remain available under fixed restrictions. Suppose we have only the passing mixtures and one named pair per failure. Pick a part `i` from B. Which others must come with it?
+**What if nobody told us the rule changed?** Take two passing mixtures. Combine them first with A, then with B, keeping repeated choices (C.39.SMS §4.3.4). With A we get the intersection of their sets of replacements from B. With B we get the union. If pairs suffice, both pass. Conversely, if both operations always preserve compatibility, so does taking the majority at each position. Take the union of the three pairwise intersections. Pairs then suffice by C.39.SMS §4.3.4.
+
+For example, changes 1 and 2 pass separately. Try their union while you can still get a reason. If together they require 3, keep that joint condition. Neither change alone warrants an arrow to 3.
+
+**Can we keep developing methods after losing the checker?** The same parents and parts remain available under fixed restrictions known to be pairwise. Suppose we have only the passing mixtures and one named pair per failure. Pick a part `i` from B. Which others must come with it?
 
 * Mark `i` and follow the confirmed arrows, marking each part you reach. Every marked part must go with it.
 * Start a separate list with all `d` parts. Look through the passing mixtures that take `i` from B, including B itself. Cross off a part as soon as you see it taken from A. Only parts left on the list could be compulsory. Each marked part must still be listed. Otherwise check the evidence.
@@ -94054,7 +94084,7 @@ The counts assume reliable checks, no other clues and the checker free to name a
 
 Before access ends, ask the checker about the marked parts alone, taking A elsewhere. A pass crosses off every unmarked part. A refusal supplies another arrow and forces another mark. Repeat until the list and marks agree. Even starting with just `i`, at most `d − 1` checks suffice, since taking all of B is already known to work.
 
-**If access ends early**, can we still make the requested mixture? Under just the fixed pairwise prohibitions, sets of parts taken from B in passing mixtures are closed under intersection and union. Each requirement “if we take this part, take that one too” survives both operations. For each required B part intersect the recorded passes that use it. Take the union of those intersections. It supplies a passing mixture if it avoids every position reserved for A. If a confirmed path forces a reserved position, the request is impossible. Between these results the records may leave it open.
+**If access ends early**, use closure under intersection and union above while the pair rule holds. For each required B part intersect the recorded passes using it. Unite the results. This works if it avoids every position reserved for A. A confirmed path to a reserved position from a required one proves impossibility. Otherwise the record may leave the question open.
 
 **Return to the test method.** With either report format allowed, suppose further restrictions may be hidden. Three refusals established that writer and runner require each other, and the runner requires B’s settings service. The three together passed with A’s report. Could changing just the service from A work? It might in turn require B’s runner. Test the service alone. A pass permits the two stages above. On a refusal the service must require the writer or runner, since it already worked with A’s report. From A all three must then change together. The same finished method was available in either case. After handover, who can still obtain the requirement? Copying the program’s own answers as the standard would hide the error (§4.2.1).
 

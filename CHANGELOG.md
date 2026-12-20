@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Can every pair work and the combination fail?
+
+A successor can repeat every earlier success and still lose a way of constructing a method. [Find a combination to try](https://fpf.tools/C.39.SMS:4.3.4) from the choices that recur in three working designs. Derive when pairwise checks suffice and how to build the whole from their witnesses.
+
+* [Use earlier test designs](https://fpf.tools/C.22.1:9) to question a common ranking before anyone tells you to look for it.
+* [Find which exclusions always go together](https://fpf.tools/C.40:4.2.3). [Change what the generator can distinguish](https://fpf.tools/C.40:4.2.4) and see which findings can now share a response.
+* [Combine two successful mixtures with each parent](https://fpf.tools/C.40:4.11.1) to test the rule for inheriting parts of a method.
+
 ## 20 December 2026 — What else can we build from a limit?
 
 A search that cannot find another pair can still tell us which tests force separate scales. [Use the two results together](https://fpf.tools/C.39.SMS:4.3.3).
