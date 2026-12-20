@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 21 December 2026 — What can we learn once across schools?
+
+Several schools can contribute to a method while leaving you to learn each explanation separately. What could you derive in each school's own terms from one account?
+
+* [Build a common vocabulary](https://fpf.tools/F.0.2:4.6) around the distinctions, relations and operations the schools use. [Derive the methods](https://fpf.tools/C.39:4.3.3) and identify the premises each field still supplies.
+* [Apply synthesis to the methods of synthesis](https://fpf.tools/C.39.SMS:5.1). A distinction missing from your categories calls for a different repair from evidence excluded by the question itself.
+* [Recover how knowledge accumulates in a search](https://fpf.tools/C.40:4.2). Rival explanations suggest which variations to keep. A new way to vary a design can make a new question answerable and change what to select.
+
 ## 20 December 2026 — Which designs does the generator still rule out?
 
 After a requirement lapses, the search may keep excluding designs that would now pass. Even a record of every previous answer can hide a second reason for the same restriction.
