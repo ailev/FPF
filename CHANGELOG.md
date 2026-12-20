@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Who qualifies under a revised rule?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/c555ea81b045cde099fed2e0d3afa51ea69c8281) helps you change a test behind a verdict. Before applying it to the old list, [ask who might never have reached the test](https://fpf.tools/Library.Reference:1.1.5).
+
+* If you relied on [one kind including another](https://fpf.tools/C.3.1:5), check both new entrants and lost qualifications. When dropping a requirement, distinguish [what an earlier refusal tells you](https://fpf.tools/C.3.4:5) from [what went untested](https://fpf.tools/C.3.A:7).
+* [Counts by circuit and by model](https://fpf.tools/C.3.2:7) can settle how many pumps qualify without telling you which ones. You can now [choose individual readings in advance](https://fpf.tools/C.29.1:4.4.1.1) or find what is certain from the totals you have. Need the records themselves? [Find the cheapest batches that cover every possible case](https://fpf.tools/C.3.3:7.2).
+* Two designs tied under the old rule. [Can you still make the next change from either](https://fpf.tools/C.40:4.12.1)? If the old selection left no way forward, [recover another parent, allow intermediate designs or change the generator](https://fpf.tools/C.40:5.15).
+
 ## 20 December 2026 — Can I change the method behind a verdict?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/631f489d828ed509af44cec8033530b307c05e19) helps you reconsider a conclusion after handover. Suppose you also need to change **how you reach it**. [Start with what survived the handover](https://fpf.tools/Library.Reference:1.1.5).

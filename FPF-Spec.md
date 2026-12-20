@@ -319,12 +319,12 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.2.8 | **`ExtractableStructuralInformation` — Structure This Reader Can Recover** | Stable | *Keywords:* extractable structure, reader preparation, bounded observer, structural information, epiplexity, description comparison, reading budget. *Queries:* "How much selected structure can this reader recover?", "Can they recover the connections together?", "How does structural amount differ from explicit articulation or reading effort?" | **Builds on:** A.17, A.18, C.2.1, C.16. **Coordinates with:** C.2.4, C.29, C.33, A.6.3.NAR, E.17.EFP; A.2.2 and E.23.CDI when recovered Method structure must be used or acquired. |
 | C.2.P.DR | **Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)** | Stable | What can a developer safely change on the strength of a query plan, solver file or dashboard? Does a graph path prescribe work or an evidence path grant permission? Has anyone performed the operations listed in the table? Separate the expression, the object or relation, any representation use and the disputed inference. What would justify skipping a search branch after priorities change? Keep claims about a method description, a plan and a performed change distinct. | **Builds on:** C.2.P, E.10, E.10.ARCH, F.19, C.29, C.2.1, A.3.1, A.3.2, A.3.4. **Coordinates with:** E.18, E.18.1, A.10, E.17, A.6.1, E.20, A.15.1, A.15.2, C.16, A.19, A.21, C.18. |
 | C.3 | **Kinds, Intent and Extent, and Typed Reasoning** | Stable | *Keywords:* admitted U.Kind individual, membership distinction, KindSignature, admissibility, true/false/unknown judgment, optional extension, SubkindOf preorder, distinct-kind KindBridge. *Queries:* "What must count as one member for this use?", "What makes this the same kind?", "Is this candidate applicable before I judge it?", "Did the kind definition change, or only its locality, declaration, scheme, or slice?" | **Builds on:** A.1, A.2.6, C.2.1, E.24.UK. **Coordinates with:** C.3.1, C.3.2, C.3.3, F.9. |
-| C.3.1 | **Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)** | Stable | *Keywords:* kind identity, membership criterion, continuity, U.SubkindOf direct relation, criterion entailment, closed finite domain, preorder, classification equivalence, participant-determined occurrence. *Queries:* "What makes this subkind relation obtain?", "Can the subkind relation hold in both directions while the kinds remain distinct?", "Does this declaration change preserve the same kind?" | **Builds on:** A.1, A.2.6, A.6.REL, C.2.1, E.24.UK. **Prerequisite for:** C.3.2, C.3.3. |
-| C.3.2 | **Kind Intent, Membership Judgment, and Extension** | Stable | Governs one `KindSignature`, a pre-judgment `admissible` \| `not-applicable` result, a `true` \| `false` \| `unknown` judgment only for an admissible candidate, and an optional extension for a named set-consuming use. Evidentiary use alone creates no criterion condition, while a directly criterion-bearing episteme, status, relation, or publication occurrence remains under its own pattern. *Queries:* "May this candidate be judged here?", "What directly makes it count?", "Can I settle the total without identifying every member?", "How do I keep support, judgment, guard, and extension separate?" | **Builds on:** C.3, C.3.1, A.6.0, C.2.1, A.2.6. **Coordinates with:** C.3.3, C.3.4, C.29, A.14, E.24.UK. |
-| C.3.3 | **`KindBridge` and `CL^k` — Correspondence between Distinct Kinds** | Stable | Compares kind identity first. Same-kind reuse needs no bridge; a candidate-bearing use requires a fresh receiving judgment. For independently identified distinct kinds, governs one obtaining directional `KindBridge`, its separate assertion, preservation/loss, and R-only `CL^k` consequence. *Queries:* "Are these two distinct kinds?", "What exact correspondence obtains?", "Was receiving classification evaluated afresh?" | **Builds on:** C.3.1, C.3.2, C.2.1, A.2.6, C.2.2. **Coordinates with:** A.6.REL, F.9. |
-| C.3.4 | **KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind** | Stable | Declares one constrained or differently named use of an existing kind, checks applicability before its three-valued result, and compares kind identity before any cross-local bridge. *Queries:* "How do I tailor this use without cloning a kind?", "Is the request not applicable or merely unknown?", "Does locality change require a bridge, or does the same kind continue?" | **Builds on:** C.3.1, C.3.2, C.2.1. **Coordinates with:** C.3.3, A.2.6, F.9, C.3.A. |
-| C.3.5 | **`KindAT` — Intentional Abstraction Facet for Kinds (K0…K3)** | Stable | *Keywords:* KindAT, K0-K3, editorial facet, declaration planning, assurance planning. *Queries:* "Which intentional abstraction stance does this exact local kind use?", "Where should declaration or assurance effort go without gating on abstraction?" | **Builds on:** C.3, C.3.1, C.3.2, C.3.3, C.3.4, A.2.6, C.2.2, C.2.3. **Used by:** C.3.A only as an explicit non-input to guards. |
-| C.3.A | **Typed Guard Macros for Kinds + USM (Annex)** | Stable | *Keywords:* declaration compatibility, exact candidate judgment, true/false/unknown, guard refusal, regulatory, assurance, ESG, Method-Work. *Queries:* "How do I check a claim quantified over a kind without inventing a candidate?", "How do I apply it to this exact candidate?", "How do I keep an actual Work occurrence distinct?" | **Builds on:** C.3, C.3.1-C.3.5, A.2.6, C.2.2, C.2.3, A.15, A.15.1. |
+| C.3.1 | **Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)** | Stable | *Keywords:* kind identity, membership criterion, continuity, U.SubkindOf direct relation, criterion entailment, closed finite domain, preorder, classification equivalence, participant-determined occurrence. *Queries:* "What establishes a subkind relation? Does it survive two changed criteria?", "Can the subkind relation hold in both directions while the kinds remain distinct?", "Does this declaration change preserve the same kind?" | **Builds on:** A.1, A.2.6, A.6.REL, C.2.1, E.24.UK. **Prerequisite for:** C.3.2, C.3.3. |
+| C.3.2 | **Kind Intent, Membership Judgment, and Extension** | Stable | Governs one `KindSignature`, a pre-judgment `admissible` \| `not-applicable` result, a `true` \| `false` \| `unknown` judgment only for an admissible candidate, and an optional extension for a named set-consuming use. Evidentiary use alone creates no criterion condition, while a directly criterion-bearing episteme, status, relation, or publication occurrence remains under its own pattern. *Queries:* "May this candidate be judged here?", "What directly makes it count?", "Can I settle the total without identifying every member? Can I recover the names?", "How do I keep support, judgment, guard, and extension separate?" | **Builds on:** C.3, C.3.1, A.6.0, C.2.1, A.2.6. **Coordinates with:** C.3.3, C.3.4, C.29, A.14, E.24.UK. |
+| C.3.3 | **`KindBridge` and `CL^k` — Correspondence between Distinct Kinds** | Stable | Compares kind identity first. Same-kind reuse needs no bridge; a candidate-bearing use needs grounds for the receiving judgment. For independently identified distinct kinds, governs one obtaining directional `KindBridge`, its separate assertion, preservation/loss, and R-only `CL^k` consequence. *Queries:* "Are these two distinct kinds?", "What exact correspondence obtains?", "Can the earlier judgment still serve? Which batches should I request to reach every candidate?" | **Builds on:** C.3.1, C.3.2, C.2.1, A.2.6, C.2.2. **Coordinates with:** A.6.REL, F.9. |
+| C.3.4 | **KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind** | Stable | Declares one constrained or differently named use of an existing kind, checks applicability before its three-valued result, and compares kind identity before any cross-local bridge. *Queries:* "How can we tailor this use? Which refusals might a waiver reverse?", "Is the request not applicable or merely unknown?", "Does locality change require a bridge, or does the same kind continue?" | **Builds on:** C.3.1, C.3.2, C.2.1. **Coordinates with:** C.3.3, A.2.6, F.9, C.3.A. |
+| C.3.5 | **`KindAT` — Intentional Abstraction Facet for Kinds (K0…K3)** | Stable | *Keywords:* KindAT, K0-K3, editorial facet, declaration planning, assurance planning. *Queries:* "Which intentional abstraction stance does this exact local kind use?", "Where should declaration or assurance effort go without gating on abstraction?", "Will a structural match preserve the next edit?" | **Builds on:** C.3, C.3.1, C.3.2, C.3.3, C.3.4, A.2.6, C.2.2, C.2.3. **Used by:** C.3.A only as an explicit non-input to guards. |
+| C.3.A | **Typed Guard Macros for Kinds + USM (Annex)** | Stable | *Keywords:* declaration compatibility, exact candidate judgment, true/false/unknown, guard refusal, regulatory, assurance, ESG, Method-Work. *Queries:* "How do I check a claim quantified over a kind without inventing a candidate?", "How do I apply it to this exact candidate? What did a refusal leave untested?", "How do I keep an actual Work occurrence distinct?" | **Builds on:** C.3, C.3.1-C.3.5, A.2.6, C.2.2, C.2.3, A.15, A.15.1. |
 | C.5 | **Resource Use and Work-Cost Calculus (Resrc-CAL)** | Planned | *Keywords:* resource use, dated consumption, work cost, budget, cost bearer, resource ledger, efficiency claim. *Queries:* "How does FPF model resource use by work?", "How to keep resource cost separate from evidence or value?", "What resource ledger supports a work-cost claim?" | **Builds on:** A.15.1, A.15.2, B.1.6, C.16, A.10. **Coordinates with:** planned C.1, C.24, G.9, B.3. |
 | C.6 | **Proof and Inference Use Calculus (LOG-CAL)** | Planned | *Keywords:* proof use, inference rule, typed guard, claim entailment, proof obligation, reasoning support. *Queries:* "What inference is licensed here?", "When is a proof claim separate from evidence?", "Which typed rule supports this conclusion?" | **Builds on:** C.3, C.2.1, A.10, B.3. **Coordinates with:** B.3.5, C.23, G.8, A.6.B. |
 | **Cluster C.II – Domain‑Specific Patterns** | | | | |
@@ -370,7 +370,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.28.CM | **Construct and Challenge a Causal Model** | Stable | Start with the outcome to explain or change. Choose variables and mechanisms that can distinguish the competing accounts at the scales the question requires. Compare their consequences under observation, recording, selection and intervention. Use an existing model where it already answers the question. *Queries:* "Which differences among parts could change this account of the whole?", "Which observation or change would distinguish these explanations?" | **Coordinates with:** B.5.FM, B.5.2, C.16, C.27, C.28, C.28.MR, C.29, C.11.DUA and A.15.9. |
 | C.28.MR | **Derive an Intervention Consequence by Mechanism Replacement** | Stable | Use when a causal model is available and a changed mechanism must be followed to its consequence. Replace the targeted equation, retain the other mechanisms and input law, and derive a value, distribution, contrast or useful bound. *Queries:* "What follows if this rule is replaced?", "Which equations stay in place while their output values change?", "Is the intervention outcome determined when the baseline is not?", "What later feedback must be represented?" | **Coordinates with:** C.28, A.3.3.TR, B.5.MPC, B.5.RR and C.29.1. |
 | C.29 | **Mathematical Lens Use** | Stable | Use when a mathematical representation could expose a needed relation, invariant, obstruction, approximation or resource limit, or when a result is being carried beyond the representation's supported use. Construct the correspondence, derive a consequence and return its meaning and limits to the working question. *Queries:* "Which mathematical construction answers this question?", "What does it preserve or lose?", "What changes in the project if this consequence holds?" | **Builds on:** A.1.1, A.6.P, A.6.RCD, A.3.3, A.19, A.10, A.15, B.3, C.16, E.17.EFP, E.17.ID.CR, A.6.3.RT, A.6.3.CSC and F.9. **Related Methods:** C.29.1, C.29.2, C.29.3 and C.29.BB. **Coordinates with:** B.5.MPC, C.26, C.28 and C.39. |
-| C.29.1 | **Mathematical Result Transfer** | Stable | Use when an operation or result must be carried from one mathematical account to another. Compare performing then mapping with mapping then performing, test representative choice and recover a transferable consequence, a bound or a repair. *Queries:* "Does this summary preserve the operation and its permissions?", "Can I update my note after erasing its source?", "Can two represented cases give different answers?", "Which trials suffice for the next decision?", "Could one more check settle the choice?", "How many records must I keep if a source can withdraw?", "Which reports should I keep before I know the test?", "Can we filter before comparing alternatives?", "Which groups should we count to test a later threshold?", "Can I stop counting if a result may be withdrawn?", "How many groups do the reports need to prove a limit on a sum?", "Does the receiving answer correspond to a feasible source action?" | **Coordinates with:** C.29 for the representation question, B.5 for construction and argument recovery, A.3.3 for retained state, and A.6.3.RT for expression under a scheme. |
+| C.29.1 | **Mathematical Result Transfer** | Stable | Use when an operation or result must be carried from one mathematical account to another. Compare performing then mapping with mapping then performing, test representative choice and recover a transferable consequence, a bound or a repair. *Queries:* "Does this summary preserve the operation and its permissions?", "Can I update my note after erasing its source?", "Can two represented cases give different answers?", "Which trials suffice for the next decision?", "Could one more check settle the choice?", "How many records must I keep if a source can withdraw?", "Which reports should I keep before I know the test?", "Can we filter before comparing alternatives?", "Which groups should we count to test a later threshold? Which individual results must I keep with row and column totals?", "Can I stop counting if a result may be withdrawn?", "How many groups do the reports need to prove a limit on a sum?", "Does the receiving answer correspond to a feasible source action?" | **Coordinates with:** C.29 for the representation question, B.5 for construction and argument recovery, A.3.3 for retained state, and A.6.3.RT for expression under a scheme. |
 | C.29.2 | **Computational Formulation** | Stable | Use when the required answer or available computing means are known, but the state, operations and obtaining procedure are not yet connected. Construct a computation, establish the claimed result and estimate the resources its use consumes. *Queries:* "Will finer approximations ever settle the comparison?", "How can these relations yield the newly requested unknown?", "Which representation makes the computation feasible?", "What accuracy or probability guarantee does this procedure provide?" | **Coordinates with:** C.29.1 for result transfer; C.29.3 for realization; A.3.3 for state; A.6.3.RT for notation; C.39 and C.40 for a missing construction. |
 | C.29.3 | **Computational Realization** | Stable | Use when a computation and a candidate executing system are available but their connection is unsettled. Relate preparation, system operation and readout; compare the interpreted result with the required equality, bound or behavior. *Queries:* "What does this command make the system do?", "Do range, timing or shared state invalidate the result?", "Do correct individual outputs compose into the required joint result?" | **Coordinates with:** C.29.2 for computation, A.6.1 for realization, A.3.3 for state, C.16 for observation, and B.5.MPC for the joint physical question. |
 | C.29.BB | **Construct a Balance across a Boundary** | Stable | Use when a changing total must be related to transfers, production and removal. Choose an additive quantity and included parts, combine compatible accounts and revise them when the boundary changes. *Queries:* "Which transfers cross this boundary?", "What changes when the connector is included?", "Can a bound settle the question without measuring every term?" | **Coordinates with:** A.3.3.TR for state change, C.29.1 for aggregation, C.29.2 for computational preservation, E.18.2 for flow descriptions, and C.11.DUA for further inquiry. |
@@ -422,7 +422,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.39.RP | **Organize a Repertoire for Method Development** | Stable | A comparison or proposal lacks a usable repertoire. Recover source contributions, variants, evidence and operating conditions; keep candidate status and stop when the receiving use has enough supply. | C.39.MF; F.0.1; A.3.1.DR and A.3.1.MR for distinct recovery questions; G.5 for a needed Method-family registry or selector-facing result; G.11 for an applicable refresh question. |
 | C.39.RQ | **Derive Criteria for a Method in Use** | Stable | What does the recipient need to do? Derive the criteria a way of working has to meet. Separate the contribution from the choice of means and identify what could change each condition. | C.39.MF; C.11 and C.11.DUA for demands and choice; A.3.1; C.32.MWA.PP for arrangements. |
 | C.39.MC | **Continue Method Development from Changed Conditions** | Stable | A new fact changes a connected Method-development question. Obtain the next needed result, preserve unaffected qualifications and reopen the affected questions and dependent uses without making a reading route into Work order. How far should you check a method you might reconsider? If testing stops at the first failure, which test orders will let the next developer reconsider a rejection (§4.4.1)? | C.39; A.3.1.QM, B.1.5.CM and C.32.MWA.PP for distinct results; A.15.7 for ongoing Work choice; A.22.CGUS only when a formal structure is needed. |
-| C.40 | **Develop Branching Search from Reusable Material** | Stable | Use when the work calls for a variant, a way to search, or an account of previous search. Examine a variant for its intended use. To design a search, connect generation, examination and retention. To explain what was tried, follow the actual attempts and their outcomes. If a proposal disappears, check each step separately (§4.2.1) and ask whether the order of arrival can hide the trial (§4.2.2). When can we drop a check that someone else takes over (§4.2.1)? Which selections survive a handover (§4.2.3)? Which findings can share a signal (§4.2.4)? Compare search rules with incomplete records (§4.8.2). Where would a new preference first change the search (§4.8.3)? Which parts of two methods must change together (§4.11.1)? Which combinations let us predict an answer from a parent’s trial (§4.11.2)? Can the team choose without the supplier (§4.11.3)? Use C.40.CD when problems and ways need development together, and C.40.CU to develop an unfamiliar response into a useful and reproducible application. | **Uses:** professional variation and examination Methods. **Coordinates with:** C.39 for a missing obtaining explanation, C.38 for finite comparison, C.18 for archive and front claims, C.19 for live-pool policy, and C.11 for local choice. |
+| C.40 | **Develop Branching Search from Reusable Material** | Stable | Use when the work calls for a variant, a way to search, or an account of previous search. Examine a variant for its intended use. To design a search, connect generation, examination and retention. To explain what was tried, follow the actual attempts and their outcomes. If a proposal disappears, check each step separately (§4.2.1) and ask whether the order of arrival can hide the trial (§4.2.2). When can we drop a check that someone else takes over (§4.2.1)? Which selections survive a handover (§4.2.3)? Which findings can share a signal (§4.2.4)? Compare search rules with incomplete records (§4.8.2). Where would a new preference first change the search (§4.8.3)? Which parts of two methods must change together (§4.11.1)? Which combinations let us predict an answer from a parent’s trial (§4.11.2)? Can the team choose without the supplier (§4.11.3)? Which parents can replace one another after a change of grouping (§4.12.1)? Use C.40.CD when problems and ways need development together, and C.40.CU to develop an unfamiliar response into a useful and reproducible application. | **Uses:** professional variation and examination Methods. **Coordinates with:** C.39 for a missing obtaining explanation, C.38 for finite comparison, C.18 for archive and front claims, C.19 for live-pool policy, and C.11 for local choice. |
 | C.40.CD | **Develop Problems and Ways of Solving Them Together** | Stable | Use when a changed problem affects the way worth trying, and its result can change the next useful question. Construct the problem change, develop the obtaining operation, examine target use and retain the connection to the original need. *Queries:* "What question does this failure or new construction open?", "Which part of the original need does the narrower result answer?", "How do problems and methods develop together?" | **Uses:** B.5.QD, B.5.RC, B.5.TU and C.39.RO. **Coordinates with:** C.40 for material variation; B.5.MPC and B.5.MPC.R for the physical, mathematical and computational connection; C.18 and C.19 for archive and continuation-policy claims; C.11.DUA for worthwhile inquiry. |
 | C.40.CU | **Develop a Useful and Reproducible Use of a Construct** | Stable | Use when an unfamiliar response or a possible use beyond the assigned function needs to become a useful repeatable application. Let the receiving use select the worthwhile probe, compare whole ways of obtaining that use, realize the arrangement and make its conditions and operations recoverable for another occasion or performer. A changed deadline or receiving condition can require a different arrangement without invalidating the original response. | **Builds on:** C.40. **Uses:** C.28.CM, C.16.MR, C.16.IR, C.16.RM, C.38, C.11 and direct domain realization Methods. **Coordinates with:** C.40.CD, C.39.RO, B.1.5.EW, B.1.5.RS and C.32. |
 | C.40.OCN | **Construct a Bounded Opportunity** | Stable | Use when a useful future contribution is unsettled. Connect the problem, proposed promise, the directions needed for the intended use, supports and qualified reachability into one inspectable opportunity or an exact gap. | Uses: C.40.OI, C.40.OC, C.40.NU, C.40.PC, C.40.DC, C.40.JF, C.40.OP, C.40.RQ and A.15.9. Coordinates with: Decision Design; PSDA.19 for a development-direction advising engagement; C.11 for choice. |
@@ -58777,31 +58777,29 @@ The sources below support the stated distinctions. The final column gives their 
 
 ### C.3:0 - Use This When
 
-Use this pattern when a claim needs a reusable kind, a subkind comparison, a judgment about whether one exact candidate satisfies one kind, or an optional representation of the candidates that satisfy it in one exact context slice. A kind may be used locally without receiving its own public `U.*` name; “local” describes the bounded use, not an identity component.
+Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A local kind needs no public `U.*` name. “Local” limits the use.
 
-**What goes wrong if missed.** A source type, practice label, programming class, schema label, mathematical set, or public `U.*` name starts doing several jobs at once. A source boundary splits one unchanged kind; several kinds inside one source collapse; the kind is confused with its declaration; evidence is treated as membership; a non-applicable request becomes `unknown`; or a current extension becomes ontology.
+**What goes wrong if missed.** Two catalogues both say “customer”. Their criteria may differ. Even if the criteria agree, one catalogue may omit a qualifying customer.
 
-**What this buys.** A practitioner can classify an admissible candidate under a known kind without confusing the kind, its declaration and the judgment. A represented set of current members remains available when a query needs it; the conditions being classified retain their own rules.
+**What this buys.** Establish membership, then decide whether a list can support the receiving use.
 
-**Primary EntityOfConcern.** One typed-reasoning question: the exact `U.Kind` individual, its intended candidate domain and membership distinction, any `U.SubkindOf` comparison needed by the claim, and the C.3.2 candidate question the use asks. The exact `KindSignature` edition makes its effective designation and interpretation rules recoverable; the scheme and practice/source provenance are not stored on the kind.
+**Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
 **First useful move.** Write the ordinary conclusion first. For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. Pump #14 was running and was the exchanger’s only connected supply in that interval. The exchanger meter recorded coolant flow, so #14 met the reporting criterion. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
 
-**Not this pattern when.** Use `E.24.UK` when the question is admission of another durable public FPF U-kind. Use the direct subject pattern when the question is whether a physical quality, relation, registration, certification, publication occurrence, Work, or other governed condition obtains. Use `A.2.6` for claim, work, or publication scope and `C.29` when a separate mathematical representation or transfer question remains.
+**Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 
 ### C.3:1 - Problem Frame
 
-`U.Kind` is the admitted meta-kind whose individuals are reusable intensional classification distinctions. One kind individual is recovered by its declared candidate domain, the membership condition that distinguishes intended members from non-members, and the continuity rule for a material declaration change. A `KindSignature` states that content for repeated use but is not the kind itself. A current extension can change while the kind continues, and two different intensional kinds can happen to classify the same current candidates.
+`U.Kind` is the admitted meta-kind of reusable intensional classification distinctions. Establish identity from the candidate domain, the operative distinction between members and non-members and the continuity rule. Two distinct kinds can agree on all current candidates. A candidate can change membership while the kind continues.
 
-A practice, source, team, or locality tells a reviewer where meaning may have changed. It does not decide kind identity. When a typed use moves, compare the exact membership distinctions. Reuse the same kind when the candidate domain and operative distinction continue. If they differ, identify two kinds; only then can C.3.3 ask whether an exact directional `KindBridge` obtains.
-
-When local wording or interpretation also differs, F.9 may relate the corresponding F.17 cells, but it neither creates the kinds nor maps a reference scheme as a whole.
+A change of practice, team or source prompts comparison. Reuse the kind if the domain and distinction continue. If they differ, identify the kinds separately before considering a directional `KindBridge` (C.3.3). F.9 can relate F.17 cells when local senses differ. It neither creates kinds nor maps a scheme as a whole.
 
 A change to the declaration's effective reference scheme identifies another episteme under C.2.1. Judge its `U.Signature` membership under A.6.0 and its `KindSignature` qualification under C.3.2 separately; call it another edition only when the C.2.1 `EpistemeEditionRelation` obtains. C.3.1 separately decides kind continuity. A changed `U.ContextSlice` alone creates neither a kind nor a bridge.
 
 ### C.3:2 - Problem
 
-A project often needs classification before it needs another public ontology name. If the kind, its definition, the classified candidate, a record about the candidate, and a displayed set of current members are treated as one object, a label classifies by itself, evidence availability is mistaken for criterion satisfaction, missing information proves non-membership, a table becomes an entity set, or a plan row becomes actual Work. If locality is made an identity key, the same kind also fragments across teams and sources. C.3 keeps each conclusion at its direct pattern.
+Can we use this claim about a kind for this particular case? To decide, recover what makes the criterion hold. A record can supply evidence. Its absence might leave membership unsettled, or rule it out when registration itself is required.
 
 ### C.3:3 - Forces
 
@@ -58843,13 +58841,17 @@ To resolve an unfamiliar claim, ask what the speaker or the form classifies. If 
 
 When choosing the classification is your task, work back from the receiving use. A buyer ordering replacement fittings may need to distinguish two catalogue stools that take different fittings and group a compatible chair with one of them. Try cases on both sides of the proposed distinction. Keep the conditions that change the order or its required justification. Use the existing catalogue kind directly for a request stated in its terms. F.19:4.3.1 explains how to retain the distinction in working prose.
 
-1. **Recover the kind.** Name the candidate domain and the operative membership distinction: what an intended member must satisfy and what separates a relevant non-member. Record the continuity rule used when that distinction changes. Keep practice/source provenance as a cue to compare definitions, not as an automatic identity key. Do not store the current use, ClaimScope, context slice, or reference scheme on the kind.
-2. **Use C.3.1 for subkind and continuity.** A `U.SubkindOf` fact obtains through exact criterion entailment under an aligned interpretation or through exhaustive evaluation over a deliberately closed finite domain. The facts form a preorder. Opposite facts between distinct kinds may express classification equivalence for that applicability; a consumer may order the resulting equivalence groups without identifying the kinds.
-3. **Use C.3.2 for declaration and admissible judgment.** A repeated condition may justify a `KindSignature`. First check candidate `ValueKind` and applicability. Only an admissible application returns `true`, `false`, or `unknown`.
-4. **Let the governed criterion condition decide.** A direct quality, relation, construction, episteme, registration, certification, publication occurrence, legal status, or other governed condition makes the criterion hold when the criterion names it. An observation, record, or source used merely as evidence does not constitute an independently governed condition. Use each condition's direct pattern.
-5. **Keep four outcomes distinct.** `not-applicable` means the judgment should not be formed. For an admissible candidate, a satisfied criterion gives `true`, a known failed criterion gives `false`, and an unsettled criterion gives `unknown`. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard may decline use without rewriting any of these results.
-6. **Materialize an extension only for use.** A query, quantification, comparison, or review may need `KindExtension(k, slice)`. It represents admissible candidates judged `true`; notation, rows, or set membership do not create an ontic collection or classification relation.
-7. **Keep scope, formality, Work, and publication separate.** Formality characterizes the declaration episteme. Scope belongs to claims or capabilities. `U.Work` is a kind and `W : U.Work` is one independently grounded dated work occurrence. Plans, logs, cards, field bundles, carriers, and rows remain their own objects.
+**Can I work from the old list?** Take the new requirement first. Could something meet it without getting onto the list? Look both for an exception to the old criterion and for a case the supplier could miss even if it met that criterion. If every suitable item had to appear, search within the list. Now reverse the question. Does every listed item qualify? That would let you use those entries directly, even if you still had to look elsewhere for others.
+
+For example, to order fittings for **all** compatible seats, the buyer needs a way to find compatible chairs too. If the supplier recorded the mount on every seat, ask for a selection by mount. If the supplier only examined stools, who can check the other seats? For one replacement, finding a single suitable fitting may already settle the order. Return to the actual item and use before judging membership (§4, C.3.2 §7).
+
+1. **Recover the kind.** Name the candidate domain, membership distinction and continuity rule (§1). A source change invites comparison. It cannot decide identity.
+2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
+3. **Use the right declaration (C.3.2).** For repeated use consider a `KindSignature`. Check candidate `ValueKind` and applicability first.
+4. **Check the condition itself.** A quality, relation, construction, episteme, registration, certification, publication occurrence or legal status can decide membership. Apply its own pattern. Serving as evidence alone does not make it a condition.
+5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. Otherwise report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
+6. **Materialize an extension only for use.** A query, quantification, comparison or review may need the confirmed set (§4). Its rows create neither a collection nor a classification relation.
+7. **Keep the subjects distinct.** Formality characterizes the declaration. Scope belongs to claims or capabilities. `U.Work` is a kind. Establish each dated `W : U.Work` independently of the plan, log, card, fields or carrier describing it.
 
 Typed reasoning composes with F-G-R and USM in this order: recover kind compatibility; check claim-scope coverage; when the receiving use is candidate-bearing, check classification admissibility and, when admissible, the exact judgment; then apply support, assurance, freshness, and any justified bridge consequence required by the receiver.
 
@@ -58857,23 +58859,17 @@ Typed reasoning composes with F-G-R and USM in this order: recover kind compatib
 
 | Current question | Subject pattern |
 | --- | --- |
-| What kind does this claim quantify over, and what makes it the same kind later? | `C.3` and `C.3.1`; use candidate domain, membership distinction, and continuity rule |
-| Does one kind count as a subkind of another for this declared applicability? | `C.3.1`; distinguish criterion entailment, exhaustive closed-domain evaluation, classification equivalence, and kind identity |
-| May this candidate be evaluated under this declaration and slice? | `C.3.2` admissibility; `not-applicable` forms no three-valued judgment |
-| Does this admissible candidate satisfy this kind under this declaration edition and slice? | `C.3.2` returns `true`, `false`, or `unknown` |
-| Does a receiving use need the represented set of true members? | `C.3.2`; `C.29` when a separate mathematical representation or transfer issue affects the use |
-| Does the target slice belong to the assertion's declared claim scope? | `A.2.6` for its `U.ClaimScope`; do not attach that scope to the kind |
-| Did the practice, source, team, or other locality change? | Compare exact kind definitions. Reuse the same kind when its distinction continues. Use `C.3.3` only after two distinct kinds and a proposed correspondence are independently present |
-| Did only the declaration's effective reference scheme change? | `C.2.1` for another episteme and the separate edition-continuity test; `A.6.0` and `C.3.2` for signature qualification; `C.3.1` for kind continuity and any renewed subkind test; the scheme is not a kind or relation-occurrence identity key |
-| Did only the context slice change? | `C.3.2` for another applicability check, judgment input, and possible extension; the slice alone creates no bridge |
-| Is this kind proposed as another durable public FPF `U.*` kind? | `E.24.UK`, followed by applicable naming patterns |
-| Is a candidate, quality, relation, construction, episteme, status, publication occurrence, or Work being identified? | Its direct subject pattern; C.3 consumes that result and does not create it by classification notation |
+| Same kind after a change of source? | Compare the definitions (C.3.1 §6). For distinct kinds consider C.3.3. |
+| Does one criterion imply another? | C.3.1 §§4–5, including the alternative of a deliberately closed domain. |
+| Can we judge this candidate here? What is the answer? | C.3.2 §6. Separate `not-applicable` from `true`, `false` and `unknown`. |
+| Must we name every member? | C.3.2 §7 for lists and counts. C.29 for a further mathematical transfer. |
+| Does the assertion apply to this slice? | A.2.6 for its `U.ClaimScope`. |
+| Only the scheme changed? | §1 for the new episteme, its qualification and continuity. C.3.1 for renewed inclusion. |
+| Only the slice changed? | Recheck applicability, judgment and any extension (C.3.2). No bridge follows. |
+| Another durable public `U.*` kind? | E.24.UK before naming. |
+| What identifies the candidate or its decisive feature? | Its direct subject pattern. Classification notation cannot create it. |
 
-When a constructive trace or working model and a target kind or logical representation must be inspected together, explain their correspondence.
-
-The account identifies the source and typed or logical target, what the passage preserves or loses, and the supported reuse with its substitution limits. Name an F.9 Bridge or C.3.3 kind correspondence when the use claims or consumes one. Supply `CL` or `CL^k` when the consumed assurance or calibration account requires it. Evidence and proof retain their own subject patterns; a changed slice or notation alone supplies no Bridge.
-
-`B.3.5:4.1` provides an optional block for recording that account. C.3 supplies the kind, admissibility, judgment, subkind and kind-correspondence content needed. Use A.22 when the receiving question needs a selected structure, and A.22.CGUS for a remaining question about potential continuations and their conditions; test any required formal qualification under that pattern. For general diagnostic recovery of a subject construction from an inadequate account, use `A.7.1`.
+To compare a constructive trace or working model with its typed or logical representation, name both, the correspondence, the loss and the limits of substitution. Recover F.9 or C.3.3 relations when relied on, and `CL` or `CL^k` when required by the assurance or calibration in use. Keep evidence and proof with their own patterns. See §15 for the optional record and structural analysis.
 
 ### C.3:7 - Archetypal Grounding
 
@@ -58888,7 +58884,7 @@ The account identifies the source and typed or logical target, what the passage 
 
 ### C.3:8 - Bias-Annotation
 
-C.3 counters lexical, locality, document, and ontology-growth bias. A familiar word, source label, or practice boundary supplies neither kind identity nor membership. A record used as evidence does not create an independently governed condition, while an episteme, status, or relation directly named by the criterion keeps its own governor. The kind/declaration/admissibility/judgment/extension split and the readable first move keep the remedy usable.
+Names, apparent hierarchies, source boundaries and documents invite premature conclusions about identity and membership. Try the receiving criterion on the candidate (§5). Then ask what, if anything, makes registration itself part of the criterion.
 
 ### C.3:9 - Conformance Checklist
 
@@ -58924,25 +58920,21 @@ C.3 counters lexical, locality, document, and ontology-growth bias. A familiar w
 
 ### C.3:12 - Rationale
 
-The kind, its declaration, pre-judgment admissibility, one classification judgment when admissible, and a representation of current true members answer different engineering questions and change for different reasons. Keeping them separate lets a kind continue across compatible declaration revisions, lets candidate state change an extension without changing the kind, and lets evidence or a guard change reliance without changing what makes the criterion hold.
+A revised declaration can preserve a kind. A change of state can move a candidate out of its extension. A lost reading can prevent reliance even when the pump still runs. These call for different repairs.
 
 ### C.3:13 - SoTA-Echoing
 
-For one supported classification, the ordinary conclusion in `C.3:0` can be sufficient. Creating a reusable declaration and an extension for every such answer adds products that the receiver may not consume. Keep the criterion, admissibility and needed support recoverable in the lighter answer. Add the corresponding declaration or extension when repeated interpretation or a set-consuming question needs it.
+For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In §5 a register of every compatible mount on every seat can settle the fitting order even if it omits all the desks.
 
 ### C.3:14 - Detail Map
-C.3 is the head pattern for typed reasoning. It leaves each detailed mechanism at its direct neighboring pattern while preserving a discoverable route to that mechanism.
-
-| Needed detail | Direct locus | Content carried there |
+| I need to… | Use | Recover |
 | --- | --- | --- |
-| Kind identity, subkind relation, and continuity | `C.3.1` | admitted `U.Kind` and `U.SubkindOf`, criterion-entailment or exhaustive closed-domain obtaining, preorder and classification equivalence, participant-determined relation identity, and operational before/after continuity. |
-| Declaration, candidate judgment, and extension | `C.3.2` | `KindSignature`, exact four-key judgment, `true`/`false`/`unknown`, optional `KindExtension`, and scope/formality/evidence boundaries. |
-| Cross-local kind use | `C.3.3` | Compare kind identities. Reuse the same kind directly. For reliance on a correspondence between distinct kinds, establish the directional `KindBridge`, its assertion, preservation and loss. For a candidate, use the grounds for its classification in the receiving case. |
-| Local adaptation without cloning a kind | `C.3.4` | A `KindUseAdaptationDeclaration` for one named local use of an exact base kind, its pinned base-kind judgment and additional candidate-feature constraints, the exact three-valued `KindUseAdaptationJudgment`, and any separately declared `KindUseAdaptationCorrespondenceDeclaration` between two exact adaptation declarations. |
-| Abstraction facet | `C.3.5` | `KindAT` as an editorial planning facet on one exact local kind, with no effect on the kind, declaration, judgment, extension, bridge assessment, guard, or F–G–R. |
-| Typed guards and applied examples | `C.3.A` | Declaration-level kind compatibility and exact candidate-use judgments kept separate across regulatory, assurance, ESG, and Method–Work uses, including the independently grounded actual `W : U.Work` boundary. |
-
-When a case needs detail on declaration, classification, extension, Bridge, kind-use adaptation, abstraction, or applied guards, use the neighboring C.3 pattern that defines or constrains that detail.
+| check continuity or inclusion | C.3.1 | Kind identity, the two ways to establish inclusion and its preorder. |
+| declare, judge or count | C.3.2 | `KindSignature`, admissibility, four-input judgment and optional `KindExtension`. |
+| transfer across kinds | C.3.3 | Directional correspondence, assertion, grounds and losses. |
+| tailor a use | C.3.4 | `KindUseAdaptationDeclaration`, `KindUseAdaptationJudgment` and any `KindUseAdaptationCorrespondenceDeclaration`. |
+| plan work on a kind | C.3.5 | The editorial `KindAT` facet. |
+| decide whether to allow use | C.3.A | Declaration and candidate checks for regulation, assurance, ESG and Method–Work. |
 
 ### C.3:15 - Relations
 
@@ -58980,7 +58972,7 @@ A practice/source boundary is provenance and a comparison cue. It affects the co
 
 ### C.3.1:2 - Problem
 
-Calling one kind a subkind of another makes a claim about all its members under the stated conditions. For example, “a cooling pump is a pump” requires a criterion for a cooling pump that warrants this inclusion, or a check covering the whole declared finite domain. A current extension table can hide a bad proposal, and different intensional kinds can happen to classify the same candidates. Conversely, a unit rewrite, source move, or clearer declaration need not create another kind. The core needs an obtaining test for the relation and a before/after test for kind continuity without treating a signature, sample, locality, or extension as the kind.
+Calling a cooling pump a pump claims inclusion for all members under the stated conditions. Does it follow from the definition? Can we establish it just for the plant inventory? A change of units can preserve the kind. Changing the criterion can break an inclusion even if today's two lists still agree.
 
 ### C.3.1:3 - Forces
 
@@ -59021,13 +59013,22 @@ A scheme-edition change therefore prompts an alignment and renewed test; it does
 
 1. **Recover each kind before comparing it.** For each kind, state the candidate domain, membership condition, intended member/non-member contrast, and continuity rule. Use practice/source provenance to locate the declaration, not to decide identity.
 2. **Check admissibility first.** Compare only candidates admissible under both aligned declarations and the stated applicability. `not-applicable` forms no C.3.2 judgment.
-3. **Select one obtaining branch.** Use exact criterion entailment when the membership rules can be compared directly. Use exhaustive evaluation only for a deliberately closed finite domain. State which branch and where it applies.
+3. **Select a branch (§4.1).** For rule entailment try to satisfy the first criterion while violating the second. For requirements with implications and prohibitions see [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4). Check that a proposed exception can occur. Failure to find one proves nothing by itself. Use exhaustive evaluation only for a deliberately closed finite domain. State the branch and where it applies.
 4. **Keep observations in their proper role.** A non-exhaustive sample, test run, or extension can support the subkind assertion and expose a counterexample. It cannot close an open-domain obtaining claim.
-5. **Keep a preorder over obtaining facts.** Reflexivity and transitivity apply. Mutual facts between distinct kinds record classification equivalence for that alignment; they do not imply kind identity. Use the equivalence groups only when a receiver needs a partial order.
+5. **Use transitivity within one alignment.** If A implies B at one plant and B implies C at another, where do both implications hold together? Within common applicability inclusion is reflexive and transitive. Mutual inclusion gives classification equivalence. Order the groups if useful, retaining kind identities.
 6. **Separate relation, predicate, and assertion.** Use the readable relation sentence first. Add `R_sub`, a C.2.1 assertion, evidence, or publication only when a named receiver consumes that object.
 7. **Diagnose counterexamples at the rule.** Repair a false relation proposal, incompatible declaration alignment, or missing distinct-kind bridge. Do not edit an extension row to make the order appear true.
 8. **Decide kind continuity independently.** Apply the before/after test in section 6 whenever criterion, candidate domain, assumptions, dependencies, effective scheme, or locality changes. Another `KindSignature` edition neither proves nor denies kind continuity.
 9. **Keep scope and Work outside the kind.** A kind carries no claim scope. A `W : U.Work` remains a dated work occurrence under its direct pattern; keep it distinct from a plan, log, label, classification record, or episteme about W.
+
+**What must we recheck?** Suppose every A was a B. Now both criteria change. Work where the old inclusion held, matching the same candidates. A new exception belongs to the new A and falls outside the new B. Where could one arise?
+
+* Did it join A? Check entrants against the new B.
+* Was it already in A? Then it had to be in B. Check departures from B for membership in the new A.
+
+These two searches suffice. If A can only shrink and B can only grow, both are empty. Cover newly applicable cases separately. Include changes of state as well as changes of rules. Use change lists that cover every possible exception, counting what it takes to obtain them. An item missing from both lists of confirmed members might have qualified for the first time without anyone checking (C.3.2 §7).
+
+For example, one key opened every cabinet due for inspection. The supervisor brings some inspections forward and replaces the key. Try the new key on cabinets now due that were due later under the old schedule. For locks that the old key opened and the new one cannot, check which cabinets are due now. Without a reliable way to locate those locks it may cost less to try every cabinet now due.
 
 ### C.3.1:6 - Continuity Decision
 
@@ -59043,7 +59044,7 @@ Compare the old and proposed declarations in this order:
 
 **Preserving change.** `CoolingPumpSignature-3` replaces litres-per-second with an exactly aligned SI expression, preserves the pump candidate domain, cooling-performance discriminator, intended member and non-member probes, and maintenance use. The same `CoolingPumpKind` continues; new judgments cite edition 3.
 
-**Identity-breaking change.** A proposed edition replaces physical cooling performance with the presence of schema label `CoolingPump`. A physical pump without the row changes from member to non-member and a labelled non-performing row can appear to qualify. The operative distinction and candidate domain changed; identify another kind rather than continuing `CoolingPumpKind`.
+**Changing the criterion or the candidate?** Suppose a pump now qualifies when the register lists it as `CoolingPump`. With complete registration data, a working cooling pump known to be unlisted fails this new criterion. Now suppose we classify the rows themselves by label. Asking whether the physical pump is such a row returns `not-applicable`. Neither change preserves the original kind.
 
 **Locality change.** Journal and grant teams may reuse one `ReviewerSystemRole` when candidate Systems, required contribution, and acceptance condition remain aligned. If grant review requires a different contribution or admits a materially different candidate boundary, identify another kind. The two labels decide neither case.
 
@@ -59055,7 +59056,7 @@ Compare the old and proposed declarations in this order:
 | A closed cabinet inventory contains five cabinets. Four satisfy both criteria. For the fifth, the narrower judgement is `unknown` and the broader is `false`. | Inclusion on this inventory is still open. If the fifth satisfies the narrower criterion it is a counterexample. Establish its narrower classification or use a valid criterion-entailment argument. | An unresolved narrower judgement in a cabinet already known to meet the broader criterion could not conceal that counterexample. Even a settled result for the five cabinets covers only this lot. |
 | The shift qualification register and the union register identify the same people on a complete current roster. | Once the identities, register meanings and completeness for this roster are established, the equality gives inclusion in both directions there. | Qualification depends on the shift credential and union membership on enrollment. A later enrollment can change the agreement while both kinds retain their criteria. |
 | A signature adds an aligned unit conversion. | Apply section 6, keep the kind, identify the new signature edition, and retain edition-specific judgments. | Do not rewrite earlier judgments as if the new edition had been used. |
-| A signature changes from physical cooling performance to a schema label. | The boundary probes expose a changed candidate domain and discriminator; identify another kind. | Do not hide the mismatch by editing the extension. |
+| A signature replaces cooling performance with a label. | Does it classify pumps by their registration or rows by their text (§6)? | A change of criterion can break continuity even on the same domain. |
 | Pump #14 changes state in a later plant slice. | Re-evaluate the admissible candidate and allow the extension to change. | Candidate-state change alone does not create a kind, signature, or relation occurrence. |
 | `InspectionWorkKind` is used locally. | Classify only an independently identified `W : U.Work`. | `U.Work`, a plan, or a log row cannot occupy W's candidate position. |
 | `WorkPlan` depends on Work. | Use the governing work or E.24.UK relation. | Do not encode dependency as `U.SubkindOf`. |
@@ -59064,21 +59065,21 @@ Compare the old and proposed declarations in this order:
 
 ### C.3.1:8 - Bias-Annotation
 
-C.3.1 counters hierarchy, sample-as-law, assertion-as-world, locality, and table-repair bias. A stronger-looking edge is not automatically an obtaining relation; a sample does not close an open domain; mutual classification does not identify two intensional kinds; a changed source does not split one; and an extension remains an output representation rather than the place to repair the rule.
+Try one exception to the proposed inclusion. Would the reaction be to revise the grounds for it or merely to change a row? A familiar hierarchy, matching samples or a new source can all mislead (§5).
 
 ### C.3.1:9 - Conformance Checklist
 
 | Check | Requirement |
 | --- | --- |
-| `CC-C31-1` | Each `U.Kind` individual has a recoverable candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule. Practice/source provenance is a comparison cue, not an automatic identity discriminator. |
-| `CC-C31-2` | `U.SubkindOf` has ordered kind participants, declared applicability, one valid obtaining branch, and participant-determined occurrence identity. |
-| `CC-C31-2a` | Predicate content, C.2.1 assertion, evidence item, representation edge, scheme and signature editions, and optional occurrence designator remain distinct; none makes the relation obtain by form. |
-| `CC-C31-2b` | Obtaining facts form a preorder. Mutual facts between distinct kinds record classification equivalence for the alignment; a partial order is formed only over equivalence groups when needed. |
-| `CC-C31-3` | Criterion entailment compares exact membership rules under aligned interpretation, or exhaustive evaluation covers a deliberately closed finite domain. Non-exhaustive observations support only the assertion. |
-| `CC-C31-4` | Only candidates admissible under both declarations enter the comparison. `unknown` neither establishes nor refutes a universal proposal; `not-applicable` forms no judgment. |
-| `CC-C31-5` | Reference schemes and declaration editions qualify interpretation, applicability, and assertions but do not identify the relation occurrence. An aligned edition change triggers reevaluation of the same participant-determined relation. |
-| `CC-C31-6` | Kind continuity uses before/after candidate-domain, membership-discriminator, member/non-member probes, and receiving-use tests; old judgments retain their cited edition. |
-| `CC-C31-7` | A locality change prompts the continuity test; C.3.3 is used only after two distinct kinds and a correspondence proposal exist. |
+| `CC-C31-1` | Recover each candidate domain, membership criterion, intended boundary and continuity rule. |
+| `CC-C31-2` | Identify ordered participants, applicability, obtaining branch and participant-determined occurrence identity. |
+| `CC-C31-2a` | Distinguish predicate, assertion, evidence, edge, editions and any designator from the relation. |
+| `CC-C31-2b` | Use the preorder under one alignment. For a partial order group mutually included kinds without merging identities. |
+| `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A sample can refute it or support its assertion. |
+| `CC-C31-4` | Compare only jointly admissible cases. An unresolved possible counterexample leaves inclusion open (§4.1). |
+| `CC-C31-5` | Changes to the scheme or signature require renewed assessment. Neither identifies the relation occurrence. |
+| `CC-C31-6` | Test continuity on the domain, criterion, contrasting candidates and receiving use. Preserve old judgments under their own editions. |
+| `CC-C31-7` | On a locality change test identity before any proposed C.3.3 correspondence. |
 | `CC-C31-8` | Scope is absent from the kind, and `U.Work`, one `W : U.Work`, and any episteme about W remain distinct. |
 
 ### C.3.1:10 - Common Anti-Patterns and How to Avoid Them
@@ -59099,11 +59100,11 @@ C.3.1 counters hierarchy, sample-as-law, assertion-as-world, locality, and table
 
 ### C.3.1:12 - Rationale
 
-Kind identity, direct `U.SubkindOf` obtaining, assertion identity, declaration identity, candidate state, and current extension answer different questions and change under different conditions. Their separation lets a kind survive a compatible declaration revision while preventing an assertion or revised criterion from creating an order fact, silently rewriting prior classifications, or hiding a non-obtaining subkind proposal. Keeping the core small also prevents construction, admission, naming, scope, slot discipline, or dependency from being introduced into one hierarchy relation.
+An assertion can outlive its grounds. A change in wording can preserve a kind. A change in a candidate can alter the extension while both rules stand. Keeping the participants distinct from the declaration and its use tells us which comparison to reopen.
 
 ### C.3.1:13 - SoTA-Echoing
 
-For a subkind question restricted to a deliberately closed finite domain, account for every admissible case in which a narrower member could fall outside the broader kind. The exhaustive branch in `C.3.1:4.1` can use established membership judgements or records whose coverage and interpretation establish inclusion throughout that domain. Evaluate any unresolved case that could change the conclusion. Requiring criterion entailment beyond that domain would demand a stronger result than this use needs. A non-exhaustive sample leaves unexamined candidates and cannot supply this warrant. Keep the domain and aligned interpretation on the conclusion; recheck it when either changes. An open-domain claim still needs criterion entailment.
+For a closed inventory the exhaustive branch can use records that cover every possible exception (§4.1). [Incremental checking of SQL assertions](https://doi.org/10.1016/j.is.2025.102550) treats changes to stored data. In §5 the rule itself may change. Derive the affected cases from what the change means. A single change to the key may affect an entire plant. An open-domain claim still needs criterion entailment.
 
 ### C.3.1:14 - Relations
 
@@ -59122,27 +59123,27 @@ For a subkind question restricted to a deliberately closed finite domain, accoun
 
 ### C.3.2:0 - Use This When
 
-Use this pattern when repeated typed reasoning needs one explicit kind criterion, when one entity or non-entity value must first be checked as applicable and then judged against that criterion in one context slice, or when a named use needs a representation of the candidates currently judged `true`.
+Use this pattern to declare a reusable kind criterion, judge one entity or value in a particular slice, or recover a list or count after the rule changes.
 
 **What goes wrong if missed.** A kind is confused with its declaration, a practice label splits one kind, a measurement or schema label creates membership, an out-of-domain request becomes `unknown`, missing information becomes `false`, a set becomes ontology, or a guard decision rewrites the classification.
 
-**What this buys.** A practitioner can state an ordinary result, pin the declaration and slice when reliance requires it, distinguish `not-applicable` from `true`, `false`, and `unknown`, and materialize an extension only for a receiving query or review. A manager can separately change declaration formality, assurance for a relied-on assertion, or claim scope without treating them as one maturity ladder.
+**What this buys.** You can tell whom to examine and when a total suffices. You can change declaration formality, assurance for an assertion or claim scope independently.
 
 **Primary EntityOfConcern.** One classification use: candidate, kind, `KindSignature` edition, context slice, pre-judgment admissibility, and—only when admissible—the judgment value.
 
-**First useful move.** Write the readable result first: For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. The circuit connections and the interval’s flow reading establish that Pump #14 did so. Before evaluating, confirm that a pump candidate and this slice are within the declaration's candidate domain and applicability. Cite support only when the receiving use relies on it; create a reusable signature or extension only for repeated or set-consuming use.
+**First useful move.** In the plant report of C.3 §0, the circuit connections and flow reading establish that Pump #14 circulated coolant during the reporting interval. Check that the pump and slice are admissible too. Add a reusable signature for repeated use or an extension for a query that needs one.
 
-**Not this pattern when.** Use the direct subject pattern to establish the candidate and the quality, relation, episteme, status, publication occurrence, or other condition named by the criterion; A.14 for membership in a collection; C.3.3 for a claimed correspondence between distinct kinds; C.29 for a separate mathematical representation or transfer question; and `E.24.UK` for admission of another durable public kind.
+**Other questions.** Establish the candidate and criterion-bearing condition under their direct patterns. See §18 for collection membership, distinct-kind correspondence, mathematical transfer and public admission.
 
 ### C.3.2:1 - Problem Frame
 
-A kind can support useful typed reasoning without acquiring its own public `U.*` label. Its intent may need a reusable declaration, one candidate may need a current judgment, and a query may need a set representation. These are different objects. Before a judgment exists, the candidate must satisfy the declared candidate `ValueKind` and the slice must lie within declared applicability. For an admissible candidate, return `true` when the available facts establish the criterion and `false` when they establish its failure. Return `unknown` when they leave the criterion undecided.
+One kind can have a reusable declaration, individual judgements and a list of confirmed members without a public `U.*` name. A revised judgement can change who belongs on the list. Reformatting the list need not change any judgement (§§7–8).
 
-The rule about evidence is conditional, not lexical. An observation used merely to support a claim does not create an independently governed quality or relation. But a criterion may directly concern an episteme, an obtaining registration or certification relation, a publication occurrence, legal status, or another governed fact. In that case, determine whether that very condition obtains under its direct pattern; calling the same object evidence in another use does not erase its criterion role. This concept-level rule requires no particular ontology language, schema technology, rule engine, or programming type system.
+What does membership require? A flow reading can establish circulation without causing it. Registration can itself qualify a supplier (§9.7). The same certificate may only be evidence in another use. Recover the condition under its own rules, regardless of ontology language, schema, rule engine or programming type system.
 
 ### C.3.2:2 - Problem
 
-The shorthand `MemberOf(e,k,slice)` is unsafe because readers can take it as an A.14 collection relation, an ontic occurrence, a classification result, a database lookup, or a guard. It also hides whether the request was applicable. C.3.2 restores a declaration, an admissibility result, a three-valued judgment only for admissible candidates, and an optional representation while leaving candidate identity and the criterion's governed conditions with their direct patterns.
+Does `MemberOf(e,k,slice)` assert membership in a collection (A.14), record a classification, name an occurrence, report a lookup or express a guard decision? Could the criterion even apply? Each reading calls for different grounds.
 
 ### C.3.2:3 - Forces
 
@@ -59160,14 +59161,14 @@ The shorthand `MemberOf(e,k,slice)` is unsafe because readers can take it as an 
 
 | Object | Meaning | Identity and governor |
 | --- | --- | --- |
-| `U.Kind` individual and order | The intensional kind and any obtaining `U.SubkindOf` facts used by typed reasoning. | C.3 and C.3.1; not this declaration, a practice/source label, or a new public-kind admission. |
-| `KindSignature` | A `U.Signature` declaration episteme whose exact `EntityOfConcern` is the kind. | A.6.0 and C.2.1 govern the episteme and its editions. |
-| classification judgment | One evaluation for an admissible candidate, kind, signature edition, and slice, returning `true`, `false`, or `unknown`. | C.3.2; it is not a direct relation occurrence or guard result by default. |
-| `KindExtension(k, slice)` | An optional set-valued representation of admissible candidates judged `true` for the pinned signature edition and slice. | C.3.2 for the local set calculation; C.29 when a separate mathematical representation or transfer issue needs resolution. |
+| `U.Kind` and its order | Membership distinction and obtaining `U.SubkindOf` facts | C.3 and C.3.1 |
+| `KindSignature` | A `U.Signature` declaration episteme about the kind | A.6.0 and C.2.1 |
+| Judgment | Evaluation of one admissible candidate under one edition and slice | §6, separate from a relation occurrence and guard result |
+| `KindExtension(k, slice)` | Optional set of confirmed members | §7, with C.29 for a separate transfer problem |
 
-`ClassificationAdmissibility(candidate, kind, signatureEdition, slice)` returns `admissible` or `not-applicable`. It is a precondition result, not another kind or membership value. `not-applicable` means the candidate fails the declared candidate `ValueKind`/interpretation or the slice falls outside signature applicability; no classification judgment is formed.
+First evaluate `ClassificationAdmissibility(candidate, kind, signatureEdition, slice)`. Only `admissible` permits a judgment. A candidate outside the declared `ValueKind` or interpretation, or a slice outside applicability, gives `not-applicable`.
 
-Scope is not attached to the kind. A `KindSignature` episteme may have its own `U.ClaimScope`; a separate classification assertion has the scope of that assertion; and `U.ContextSlice` remains an evaluation input.
+Claim scopes belong to declaration and assertion epistemes. The slice is an evaluation input.
 
 ### C.3.2:5 - KindSignature Declaration
 
@@ -59196,14 +59197,14 @@ and, only when `A = admissible`:
 
 `J(candidate, kind, signatureEdition, slice) ∈ {true, false, unknown}`
 
-These are local result notations, not newly admitted kinds, A.14 membership occurrences, direct classification relations, or evidence relations. For a fixed candidate, kind, signature edition, and slice, unchanged governed conditions and the same available support and declared dependencies yield the same result; the slice resolves every selector in its declared schema, including any declared version or temporal selector, rather than implicit `latest` or `current`.
+These symbols denote results. Unchanged governed conditions, available support and declared dependencies for the same four inputs yield the same answer. The slice resolves every declared selector, including time and version. For a relation occurrence see the end of this section.
 
 1. **Recover the candidate first.** An entity is already individuated under its direct pattern. A non-entity value keeps the identity, unit, scale, and interpretation supplied by its governor.
 2. **Pin the inputs.** Name candidate, kind, exact signature edition, and exact slice; avoid implicit `latest` or `current`.
 3. **Check admissibility.** If the candidate does not satisfy the declared candidate `ValueKind` or interpretation, or the slice is outside declared applicability, return `not-applicable` and stop. Do not form `J`.
 4. **Evaluate the governed condition.** For an admissible candidate, a satisfied criterion gives `true`; a known failed criterion gives `false`.
 5. **Keep non-settlement visible.** Use the evaluation rule for the criterion. If it requires two conditions and one is known to fail, the conjunction is `false` even when the other is unmeasured. Return `unknown` when the available facts leave the criterion unsettled.
-6. **Distinguish condition from evidentiary use.** A measurement result, source episteme, certification, registration, publication occurrence, legal-status relation, or record may itself be a criterion condition only when the signature says so and that condition obtains under its direct pattern. Its mere use as evidence for some other condition creates neither that condition nor membership.
+6. **Distinguish condition from evidence.** Does the signature require the measurement, source episteme, certification, registration, publication occurrence, status or record itself? If so establish it directly. Its evidentiary use alone creates neither the condition supported nor membership.
 7. **Separate guard disposition.** A guard checks admissibility, scope coverage, and any judgment as separate predicates. It may decline use on `not-applicable` or `unknown` without converting either to `false`.
 
 When a separate claim-bearing classification assertion is current, it is a C.2.1 episteme. Its content designates the candidate, kind, signature edition, slice, admissibility, any judgment, and relied-on support. Its `EntityOfConcern` is the governed entity about which classification matters; a value classification may stay in another claim's content rather than fabricating a value-shaped entity. The assertion creates neither candidate nor kind.
@@ -59216,11 +59217,23 @@ Materialize `KindExtension(k, slice)` only when a named query, quantification, c
 
 - Pin the signature edition even though the compact name shows only `k` and `slice`.
 - State the candidate domain without inventing `U.EntitySet`.
-- Include each admissible candidate whose judgement is `true`. Their number answers how many candidates have been individually confirmed. To answer a question about the population total, establish what bounds the number of members. In a complete inventory, confirmed members give one lower bound. Adding every other candidate whose membership remains possible gives one upper bound. These bounds can be loose. If exactly one of two identified units qualifies and the evidence leaves open which one, together they contribute exactly one. An established cap on the entire population can give an upper bound even when its inventory is incomplete. Use a sufficient bound for a threshold, and establish identities and coverage for a complete list. An `unknown` judgement records an inconclusive evaluation. An unevaluated candidate has no judgement yet. An inadmissible request returns `not-applicable` without a judgement.
+- Include every admissible candidate judged `true`. This counts confirmations. Keep an inconclusive evaluation (`unknown`) distinct from an unevaluated case. An inadmissible request gives `not-applicable` without a judgement.
 - Treat braces, rows, indexes, or database results as representations. They create neither a collection holon, A.14 membership occurrence, direct classification relation, nor criterion condition.
 - Use C.29 when interpretation, preservation or transfer of the represented set leaves a separate mathematical question. Otherwise finish the local calculation under the kind and query rules.
 
 Candidate state or a later slice can change an extension without changing the signature or kind. An extension row cannot repair an inconsistent declaration or subkind fact.
+
+**Do you need the population total?** In a complete inventory, count the confirmed members for a lower bound. Add all others who might qualify for an upper bound. A population cap may bound even an incomplete inventory. Joint conditions can do better. If exactly one of two units qualifies, together they contribute one even if neither can be named. Stop when the bounds settle a requested threshold. For a complete list establish both coverage and identities.
+
+**Who is missing after the rule changes?** Ask who supplied the candidates and what made each appear. A complete list of old confirmations can omit an unexamined case or an `unknown`. Neither means the case failed. On the common domain, if the new condition implies the old one, a known old failure still fails. If the old implies the new, an established old member still qualifies. Reuse only facts that still hold. Check new admissions separately (§8).
+
+For example, a maintenance team needs the pumps that circulated coolant in the last 24 hours and have replaceable seals. If the old survey found every pump that circulated coolant then, check seals on the pumps it identified. But suppose the supplier checked only the day shift. A pump might circulate coolant only at night. Ask who can recover its night use. A fresh run might settle what it can do now without settling what it did last night.
+
+**Can totals identify the members?** Suppose we know the identity of each pump, its circuit and its model. The supplier gives exact counts of pumps that circulated coolant, once by circuit and once by model, for those 24 hours. We already know which pumps have replaceable seals. Which of those circulated coolant?
+
+* If a circuit has one pump, its count settles that pump. Subtract its contribution from the model count. Now a model may have just one pump left. Continue from either side.
+* With two circuits, each containing one pump of each of two models, suppose all four counts are one. Make a table with circuits as rows and models as columns. Suppose the plant permits either pair of pumps on a diagonal to do the work. If only the two pumps on one diagonal have replaceable seals, either both ran or neither did. Recover one pump’s result for that interval to tell. Repeating a circuit count adds nothing.
+* If only the pumps in the first circuit have replaceable seals, we know one ran but may not know which. [C.29.1 §4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) shows which individual readings to secure before losing access. If the reports count **confirmations**, the same calculation recovers confirmations. What would establish coverage of actual operation?
 
 ### C.3.2:8 - Subkind Comparison and Change
 
@@ -59300,7 +59313,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 3. Reuse an existing signature edition only when it governs candidate ValueKind, criterion, applicability, scheme, and dependencies.
 4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration.
 5. For an admissible request, return `true`, `false`, or `unknown` without folding in the guard decision.
-6. Create an extension only for a named set-consuming use.
+6. Create an extension only for a named set-consuming use. Does it cover what the recipient must find (§7)?
 7. If a separate assertion is required, give its C.2.1 episteme the EntityOfConcern, content, scope, support use, and edition.
 
 ### C.3.2:13 - Conformance Checklist
@@ -59326,7 +59339,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 | --- | --- |
 | Treating a kind and its `KindSignature` as one object | Identify the kind and declaration episteme separately. |
 | Returning `unknown` for a candidate outside ValueKind or applicability | Return `not-applicable` and form no judgment. |
-| Returning `false` for missing support | Preserve `unknown`; let the receiving guard decide whether to decline use. |
+| Returning `false` for missing support | Use what still settles the criterion. If neither answer follows for an admissible case, retain `unknown`. |
 | Treating any evidence item or record as membership | Ask whether the criterion directly concerns that governed episteme, relation, status, or publication occurrence. If not, keep it only as support. |
 | Reusing a world-side belongs-to predicate or minting a relation by notation | Keep the result as a classification judgment unless a direct relation pattern is justified. |
 | Treating an extension or braces as ontology | Keep the candidate domain and extension as representations. Resolve a separate mathematical representation or transfer issue through C.29; an adequate local calculation needs no additional lens account. |
@@ -59342,11 +59355,11 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 
 ### C.3.2:16 - Rationale
 
-The kind, its declaration, pre-judgment applicability, one admissible candidate judgment, and a representation of current true candidates answer different questions. Their separation prevents evidence, locality, time, scope, and notation from rewriting ontology while still allowing a criterion to concern a directly governed episteme, status, or relation when that is the classification condition.
+An old classification can remain sound even when it no longer answers the question. The new use might need a different property, an earlier observation or an item nobody thought to examine.
 
 ### C.3.2:17 - SoTA-Echoing
 
-A refusal can suffice when the receiver needs only the guard decision. If the receiver needs classification or a further action, `C.3.2:6` preserves the relevant differences: an unsuitable request yields `not-applicable` and no judgment; an admissible request yields `unknown` when the available facts leave the criterion undecided; an admissible candidate's known criterion failure yields `false`. Collapsing them into `false` would assert non-membership for a mismatch or missing grounds. Correct the request or seek missing grounds only when a further answer is needed; an adequate negative or unresolved answer can finish the work.
+Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. A complete answer about the day shift alone leaves the night shift open.
 
 ### C.3.2:18 - Relations
 
@@ -59358,7 +59371,7 @@ A refusal can suffice when the receiver needs only the guard decision. If the re
 
 ## C.3.3 - KindBridge and CL^k — Correspondence between Distinct Kinds
 
-> **Summary.** A changed practice, source, team, or scheme first triggers a comparison of kind definitions. If the same kind continues, reuse it without a `KindBridge`. When the receiving use is candidate-bearing, evaluate the candidate under the receiving declaration. When two independently identified kinds are distinct and a directional correspondence predicate holds, one `KindBridge` direct relation may obtain. A separate bridge-assertion episteme states direction, paired declaration editions, preservation or loss, evidence, and admitted use, with `CL^k` when the consumed assurance or calibration account requires it. It never transfers source classification truth.
+> **Use this when** a claim about one kind has to serve a purpose stated in terms of another. Compare their definitions first. A change of language or supplier can leave the kind intact. For distinct kinds establish the directional correspondence, then check what the recipient can conclude about a candidate (§5) or obtain for a whole population (§7.2).
 
 **Normativity:** Normative in **Part C**. Identifier **C.3.3**.
 
@@ -59377,11 +59390,11 @@ A refusal can suffice when the receiver needs only the guard decision. If the re
 
 ### C.3.3:1 - Purpose and Audience
 
-Typed reuse can fail because a claim's scope changed, because the receiving use employs another kind, or because wording changed meaning. These are separate questions. C.3.3 handles only a claimed directional correspondence between two distinct kind individuals. It lets a team state, for example, that source `Vehicle` corresponds to target `TransportUnit`, which distinctions are preserved or collapsed, and what loss a receiving use accepts.
+A catalogue editor importing `Vehicle` as `TransportUnit` needs to know which distinctions survive (§9.1). A change in claim scope or word sense calls for a separate check (§7.1).
 
 ### C.3.3:2 - Context
 
-Different sources or practices may use the same kind, or different kinds may coexist inside one source. Names, source labels, compatible schemes, and matching current extensions decide neither. First compare the candidate domains and membership distinctions under C.3.1. Same-kind reuse needs no bridge. Distinct-kind reuse may need a `KindBridge` when its correspondence predicate can be established. F.9 is additional only when distinct local senses and their bounded use are current.
+One source can use different kinds, several sources the same kind. Names, compatible schemes and even identical current extensions leave kind identity open.
 
 ### C.3.3:3 - Problem
 
@@ -59405,13 +59418,13 @@ Different sources or practices may use the same kind, or different kinds may coe
 ### C.3.3:5 - Solution — Compare Identity, Then Relate Distinct Kinds
 
 1. **Compare kind definitions.** Recover source and receiving candidate domains, membership distinctions, and continuity rules. A changed locality or scheme prompts this check; it does not decide it.
-2. **Stop on same-kind reuse.** If the same kind continues, use the declaration edition selected for the receiving use. When that use is candidate-bearing, establish admissibility and the judgment for that candidate, criterion and slice. Use an applicable judgment or other sufficient grounds. A separate requirement for an independent or current examination governs the work to be done. No `KindBridge` obtains merely because source, practice, team, wording, or scheme changed.
+2. **Stop on same-kind reuse.** Use the receiving declaration and KB-04. A separate requirement for a current or independent examination still governs the work. Changing practice, team, source, scheme or wording alone requires no bridge.
 3. **Open a bridge only for two distinct kinds.** A `KindBridge` occurrence is an obtaining direct relation between one source kind and one target kind. Its directional predicate states the correspondence and definedness required by the named receiving use. Identify each kind independently under C.3.1.
 4. **Keep the assertion separate.** A C.2.1 bridge-assertion episteme designates the relation when needed and carries paired `KindSignature` editions, mapping rule, selected order-preservation results, loss notes, evidence, and admitted use. Include `CL^k` when the consumed assurance or calibration account requires it. A card, row, F.9 relation, or publication does not make the bridge obtain.
 5. **For candidate-bearing use, evaluate the receiving candidate.** First check admissibility under the receiving signature and slice. For an admissible request, return `true`, `false`, or `unknown` from the target criterion. A supported source fact can determine that answer if its implication for this candidate, criterion and slice is established. Reuse those grounds. Where the mapping loses a difference the target criterion needs, retain the uncertainty or obtain the missing fact.
 6. **Route consequences narrowly.** When a receiving claim relies on the obtaining bridge, apply only the justified `CL^k` consequence to R. Scope and any sense relation retain their own objects and rules; F and G do not change.
 
-The kinds are the direct relation participants. Scheme and signature editions qualify interpretation, applicability, and the assertion. They do not identify the occurrence. For the ordered kind pair, the direct relation is participant-determined. An aligned scheme-edition change prompts reevaluation of whether the same relation still obtains; it does not mint another occurrence.
+The ordered kind pair determines the relation occurrence. A new scheme or signature edition can call for a fresh test of the correspondence (§6.2).
 
 `KindBridge` is the direct relation kind governed here under A.6.REL. This spelling does not by itself admit a public dependent U-kind named `U.KindBridge`. If admission later matters, E.24.UK must close it separately.
 
@@ -59476,7 +59489,17 @@ Open only the channels the receiving claim consumes. Keep their definedness, los
 
 #### C.3.3:7.2 - With Receiving Classification
 
-After same-kind reuse or an obtaining bridge, use the receiving `KindSignature` edition. Check candidate and slice admissibility. If admissible, evaluate the receiving judgment. If a mapping motivates another signature, author that declaration episteme separately. Use KB-04 to decide whether the source judgment already settles the receiving question.
+For a named candidate apply KB-04 under the receiving `KindSignature`. Author a new signature separately if the mapping calls for one.
+
+**Who else could qualify?** Which members of the receiving kind could the supplier miss? Find out how each needed candidate could reach you (C.3 §5). Suppose the supplier only releases whole groups. If there is one partition, request each group that could contain a required case. With two partitions, you may be able to pay less.
+
+* There are finitely many batches. Each case belongs to one row and one column. Its record comes with either batch and bears the same identity in both. These are the only sources. You must obtain every required record. Choose once, before learning which cases occur. All requests can be met together at fixed additive nonnegative fees.
+* Mark each crossing where a required case can occur. Request rows and columns covering every mark. This suffices, counting duplicate deliveries once. It is necessary because an uncovered mark allows a missing case. Establish that the source itself would receive the case.
+* With many marks, use the [minimum cut in C.40 §4.11.2](https://fpf.tools/C.40:4.11.2). Give each row an arrow from the source at its fee and each column an arrow to the sink at its fee. At each mark add a compulsory arrow from row to column, with capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A compulsory arrow crosses forward exactly when neither is bought. Every cover therefore gives a cut at its price and every minimum cut gives a cheapest cover. Buying all rows costs less than one compulsory arrow.
+
+**What if we do not know all the crossings?** Start with those shown possible, even in different admissible situations. Find a cheapest cover for those marks. Its price is a lower bound. Try to construct a required case with both groups unbought. If successful, add that mark and choose again before ordering. Each return adds a new crossing. Ruling out all such cases proves optimality. An unsuccessful search alone leaves it open. For a sufficient order cover the known marks and all crossings still in doubt. If its price meets the lower bound, stop. Otherwise compare the cost of further inquiry with the saving still possible.
+
+If a source cannot supply a missing candidate at all, change where you look or what you can generate (C.40 §§4.2.1, 4.11). If only counts are available, [C.3.2 §7](https://fpf.tools/C.3.2:7) examines what can still be inferred. Inferring membership cannot meet an order for an original record.
 
 #### C.3.3:7.3 - With Kind-use Adaptations
 
@@ -59490,12 +59513,10 @@ A typed receiving guard first determines whether the same kind continues or a di
 
 #### C.3.3:8.1 - Authoring a KindBridge assertion
 
-* **Compare identity before authoring a bridge.** For a changed locality, source, team, spelling, or scheme, first repeat the kind-definition comparison under C.3.1. Stop without a bridge when the same kind continues.
-* **Declare the needed correspondence and order facts.** For two distinct kinds, declare only the directional correspondence and subkind facts the receiving use relies on; mark any required but unsettled order result unknown.
-* **Prefer an existing suitable target kind.** If the target already has a suitable kind and declaration edition, relate that kind directly. If a new target declaration is required, author it separately before asserting bridge obtaining; list what the mapping predicate preserves, relaxes, or drops.
-* **Write loss notes in plain language.** Example: “EV vs ICE subkinds collapsed; battery‑health invariants dropped.”
-* **Fix the definedness area.** Bind to target Standards/versions and any environment selectors essential to classification.
-* **When `CL^k` is required, assess it from exemplars.** Calibrate on concrete counter-examples and preserved properties; resist optimistic ratings.
+* Compare kind definitions first (§5). For distinct kinds prefer a suitable existing target. Author a needed new declaration before asserting the bridge.
+* Name the relevant standards, editions and environmental conditions. Give the direction, the properties preserved, relaxed or lost and the order facts needed. Mark unresolved order claims `unknown`.
+* Say what the loss changes. For example, “The catalogue groups electric vehicles with combustion vehicles. The import also drops battery readings, so we can no longer select by battery health from these data.”
+* Calibrate any required `CL^k` against preserved properties and concrete counterexamples.
 
 #### C.3.3:8.2 - Review prompts
 
@@ -59508,31 +59529,33 @@ A typed receiving guard first determines whether the same kind continues or a di
 
 #### C.3.3:8.3 - Rating `CL^k` (rules of thumb)
 
-* **High `CL^k`**: signature equivalence or **up‑to‑iso**; `⊑` fragment preserved; only cosmetic losses.
-* **Medium `CL^k`**: some invariants relaxed or lost; selected subkinds collapsed; the source-order facts required by the use remain preserved.
-* **Low `CL^k`**: name-only correspondences; properties diverge; order not preserved. Establish that the KB-01 correspondence predicate holds before bridge use, even for a name-only match. Determine which inferences remain justified; narrow the use or repair the correspondence if a required distinction is lost. A numerical R penalty requires the receiving model under C.2.2/B.3.
+* **High.** Equivalent signatures for the use, possibly up to isomorphism. Required order preserved, losses cosmetic.
+* **Medium.** Some invariants relaxed or lost, some subkinds collapsed, required order facts preserved.
+* **Low.** Properties diverge, order lost or only names match. A bare match of names still needs a correspondence predicate that holds (KB-01). Narrow the use or repair the correspondence if needed. For a numerical effect on R apply KB-09 and the receiving model (C.2.2, B.3).
 
 ### C.3.3:9 - Worked Examples (informative)
 
 #### C.3.3:9.1 - Vehicle → TransportUnit (manufacturing)
 
-A catalogue editor is importing a factory's vehicle classifications. Two catalogue queries may depend on different distinctions. Can a query over transport units include entries classified as passenger transport units? Can the same import distinguish units by battery health? For each question, trace the receiving distinction back to the source definition and look for the relation that preserves it.
+A catalogue editor imports a factory's vehicle classifications. Can a query over transport units include passenger transport units? Can the editor select units by battery health?
 
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
 The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`, while the EV distinction is collapsed; it records `CL^k=2`, the lost battery-health invariants, and definedness limited to `registryAPI v1.4` in the selected time window.
 
-A candidate is first checked for admissibility and, if admissible, then classified by the receiving declaration; source classification is not copied. If the receiving claim also relies on an independently established scope translation, that relation's consequence remains separate from the kind-bridge consequence; the kind-bridge consequence leaves F and G unchanged.
+The editor checks receiving admissibility and classification under KB-04. The preserved order allows inclusion of passenger transport units. Any scope translation has its own grounds. The kind correspondence leaves F and G unchanged.
 
-The preserved subkind relation lets the editor include receiving passenger transport units in a query over transport units. Two source entries with different battery health can have the same receiving classification. For a query that depends on battery health, the editor needs a source that retains that distinction.
+**Now require the original battery test record for each unit that could need service.** Two units with different battery health can have the same imported classification. The factory supplies records in batches by model or by depot (§7.2). Suppose the only possible model and depot pairs for the affected units are R–D, R–E and S–D. The R and D batches cost 2 each. S and E cost 5 each.
+
+Request R and D for 4. Match duplicates by unit and test. Can we spend less? R–E requires R or E, and S–D requires S or D. These two demands share no batch, so together they cost at least 4. If S could also have reached E, our order could miss a test record. Order both models for 7. Covering the disjoint pairs R–D and S–E costs at least that much. If S at E was never tested, no choice of batches can recover that missing result.
 
 #### C.3.3:9.2 - Same AuthenticatedRequest kind across services — no bridge
 
-Frontend and gateway services use the same `AuthenticatedRequest` kind: the candidate request domain, signature-validity condition, and intended member/non-member distinction are aligned. Each service uses the declaration edition and conditions that apply at its boundary. A trusted earlier judgment can settle the gateway’s question when it concerns the same request and covers the gateway’s criterion and validity window. A rule requiring the gateway to run its own check still calls for that check. The gateway spelling `x-auth` may require a C.3.4 vocabulary binding when that wording use is relied on; an F.9 sense relation is added only if that use also needs a relation between distinct local senses. The service boundary and spelling alone create neither another kind nor a `KindBridge`.
+The frontend and gateway use the same request domain, signature-validity condition and membership distinction. A trusted earlier judgment suffices for the same request if it covers the gateway’s criterion and validity window. A requirement for the gateway's own check still stands. The name `x-auth` may need a C.3.4 vocabulary binding. Use F.9 only for distinct local senses. Neither spelling nor the service boundary creates a kind or bridge.
 
 #### C.3.3:9.3 - AdultPatient across jurisdictions (clinical)
 
-The obtaining bridge relates source kind `AdultPatient` to independently identified target kind `AdultPerson_Y`. In this example the source age threshold is 18 and the target threshold is 21. The assertion gives `CL^k=1` and states the jurisdictional editions and the age distinction lost in the correspondence. For an admissible candidate who meets the other target conditions, a verified source classification at 18 or older leaves the target age condition open if both 20 and 22 are possible. A verified lower age bound of 22 on the target date settles it without an exact date of birth. The receiving guard can refuse a use that requires positive classification while the age condition is unresolved. A later request for classification can use any evidence admitted by the target rule that settles the threshold. A separately required birth-date record remains a distinct deliverable.
+In this example the minimum age is 18 for `AdultPatient` and 21 for `AdultPerson_Y`. The bridge assertion gives the jurisdictional editions, the age distinction lost and `CL^k=1`. Suppose the other target conditions hold. A source judgment compatible with both 20 and 22 on the target date leaves the receiving judgment `unknown`. A guard requiring a positive result can refuse use. Any admitted evidence settling the threshold will do, for example a lower bound of 22. A separately required birth-date record remains due.
 
 ### C.3.3:10 - Anti‑patterns & Remedies (informative)
 
@@ -59566,7 +59589,7 @@ The obtaining bridge relates source kind `AdultPatient` to independently identif
 
 ## C.3.4 - KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind
 
-> **Summary.** Use a `KindUseAdaptationDeclaration` when a procedure needs a narrower or differently named use of an existing kind without defining another kind. The declaration pins the base `KindSignature` edition, local candidate constraints or vocabulary bindings, intended guard use, and applicability. Check admissibility before returning `true`, `false`, or `unknown`. A locality change first triggers kind-identity comparison: the same kind needs no `KindBridge`; distinct kinds need one only when its exact correspondence predicate obtains.
+> **Summary.** A team can change how it uses a kind while keeping the kind. Identify the added condition or binding. If the team later drops a requirement, which earlier refusals can it reconsider (§5)?
 
 **Normativity:** Normative in **Part C**. Identifier **C.3.4**.
 
@@ -59577,7 +59600,7 @@ The obtaining bridge relates source kind `AdultPatient` to independently identif
 
 Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. Typical cases include accepting `Vehicle` candidates only when they have ABS, using local spelling `X-Auth` for `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
 
-First identify the base kind, exact `KindSignature` edition, receiving use, and meanings of local names or predicates. Write one declaration for candidate constraints or vocabulary bindings and route claim-scope conditions separately. When the receiving use applies the declaration to a candidate, check candidate and slice admissibility, then evaluate that candidate. Stop when the declaration and any required candidate result are sufficient for the receiving use. If the distinction becomes a stable kind, identify it separately and establish any obtaining `U.SubkindOf` fact under C.3.1.
+Pin the base `KindSignature` and name the local constraints or bindings. For a candidate, establish admissibility under both declarations before evaluating the conditions. Stop when that gives the required result. For a new stable kind use C.3.1.
 
 Do not use C.3.4 merely to rename a kind, represent a catalog row, narrow claim scope, or avoid deciding whether another kind is needed. A vocabulary-only change adds no candidate predicate. `not-applicable`, `unknown`, and a guard refusal are different results.
 
@@ -59593,11 +59616,11 @@ Do not use C.3.4 merely to rename a kind, represent a catalog row, narrow claim 
 
 ### C.3.4:1 - Purpose
 
-Teams often need a local projection of a widely used kind: `Vehicle` with ABS for one procedure, or local spelling `X-Auth` for `AuthHeader`. Cloning a kind for every use fragments catalogs and creates false bridge pressure. A local-use declaration keeps the base-kind identity, makes constraints and bindings explicit, and gives a guard one versioned episteme to designate.
+A guard can refer to one versioned declaration instead of requiring a new kind for every procedure. This keeps the constraint inspectable and avoids spurious bridges.
 
 ### C.3.4:2 - Context
 
-C.3.1 governs kind identity and subkind relations; C.3.2 governs candidate admissibility and classification judgment. A.2.6 governs a claim's declared scope. A procedure may tailor use for a compliance procedure, product line, or cohort without changing the kind.
+A procedure may tailor use for a product line, a compliance check or a cohort.
 
 Three objects remain distinct:
 
@@ -59638,7 +59661,7 @@ A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration epistem
 6. scope expectations routed separately through A.2.6; and
 7. intended guard use and this declaration episteme's formality, when the receiving use requires that assessment.
 
-For a candidate-bearing use, first evaluate adaptation admissibility. A candidate rejected by the base signature's ValueKind, an adaptation-specific candidate requirement needed merely to form the question, or the declared slice applicability is `not-applicable`; no adaptation judgment is formed. For an admissible request, use:
+First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. Otherwise use
 
 `J_kindUse(candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, slice) ∈ {true, false, unknown}`
 
@@ -59646,13 +59669,24 @@ The judgment concerns the conjunction of the base C.3.2 criterion and every adde
 
 An optional pinned-edition representation may list admissible candidates judged `true`. It is not `U.EntitySet`, A.14 membership, another kind, or a direct classification relation. Scope conditions stay under A.2.6 rather than becoming kind identity.
 
-When a use moves to another practice, source, or team, compare the base-kind membership distinctions first:
+**Can a rejected candidate come back?** Consider an admissible candidate with established base membership. Only the extra conditions can be dropped. Their meanings, evidence and applicability stay fixed. For example, when exactly one inspector signed but we cannot tell which, dropping one of the two requirements changes `false` to `unknown`. If a form records only a refusal, ask first whether anyone checked the signatures at all.
 
-- if the same kind continues, select the declaration and signature edition for the receiving use. For a candidate, establish its classification under that declaration using the grounds that apply. The locality change alone creates no `KindBridge`.
-- if the kinds are distinct and the use relies on a directional correspondence, establish the C.3.3 `KindBridge`. For a candidate, apply the receiving signature and adaptation declaration. An earlier conclusion suffices where it entails the receiving result for that case.
-- if two adaptation declarations differ in constraints or bindings, a separate `KindUseAdaptationCorrespondenceDeclaration` may name source declaration as EntityOfConcern and state target, direction, deterministic rule, definedness, loss, and effective scheme. It creates no bridge or target truth.
+For one proposed revision, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4) gives a direct test for implications and forbidden combinations.
 
-A recurring local test can distinguish members of a narrower kind. Identify that kind by its criterion, then use C.3.1 to establish its relation to the base kind. A declaration or catalogue row can record the result.
+**What if another team chooses the revision later?** Suppose you have a nonempty table covering exactly the possible combinations of outcomes. Write the set of failed conditions in each row, including the empty set for a complete pass. For a choice of at most `k` conditions to drop, save two things in this order.
+
+1. Take the **union** of the failure sets. If larger than `k`, just say so. The result is `true` exactly when the waivers cover the union. If it exceeds the limit, no allowed revision gives `true`.
+2. From the original rows keep only failure sets of size at most `k` that contain no smaller failure set from the table. Dropping everything in **any one** of these sets lets that row pass. If the waivers cover none, return `false`. A possible pass short of certainty gives `unknown`.
+
+Each row passes exactly when all its failures are dropped. If every such revision is allowed, the answers themselves identify the saved distinctions. Look for the inclusion-minimal sets of waivers yielding `true` and, separately, those allowing a pass. No `true` means the union exceeds the limit.
+
+For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. When testing a single fixed set of outcomes, stop once `k + 1` distinct failures are established ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition. For example, if exactly five of ten signatures are missing and any five could be missing, fewer than five waivers give `false`, five through nine give `unknown` and ten give `true`. With five through nine, all omissions could be waived or one could still matter.
+
+If the earlier procedure stopped at the first failure, recover a skipped check only where it can still change the answer and can still be performed. If the supplier never sent the candidate, change the selection upstream (C.3.3 §7.2). A new signature today cannot establish who signed yesterday.
+
+**When the use moves**, compare base kinds first (KUA-09). Even for the same kind, constraints or bindings can differ. A separate `KindUseAdaptationCorrespondenceDeclaration` may record what carries over (§6.3). Establish the receiving classification on its own grounds. Only distinct kinds can call for a `KindBridge`.
+
+A recurring test may distinguish a narrower kind. Identify it by its criterion and use C.3.1 to establish inclusion.
 
 ### C.3.4:6 - Norms and Invariants
 
@@ -59686,15 +59720,15 @@ A recurring local test can distinguish members of a narrower kind. Identify that
 
 ### C.3.4:7 - Invariants and Non-goals
 
-- **No Scope leakage.** A constraint adaptation adds a test of candidate features. A vocabulary-only adaptation binds a local name and preserves the base judgement. Each declaration identifies the slices in which its constraint or vocabulary binding applies. A separate claim has its own scope G under A.2.6. To use the declarations as models and claim strict refinement, compare them for the same inquiry under B.5.MR. An additional condition already implied by the base criterion can leave every answer unchanged.
-- **Identity preservation.** The base kind remains `k`; the declaration does not change its `EntityOfConcern`.
-- **Aggregation unaffected.** Adaptation and correspondence declarations do not change the applicable F rule under C.2.3 or the justified support-composition model or non-aggregate synthesis under C.2.2; guards route candidate-feature predicates to the adaptation judgment and context predicates to Scope.
+- A constraint tests the candidate. A vocabulary binding names something locally. Both have declared applicability. A separate claim has its own scope G (A.2.6).
+- The base kind remains `k`. For strict model refinement compare the declarations on the same inquiry (B.5.MR). A condition already implied by the base criterion can leave every answer unchanged.
+- Neither declaration changes the formality rule (C.2.3) or the justified support composition or non-aggregate synthesis (C.2.2).
 
 ### C.3.4:8 - Interactions
 
 #### C.3.4:8.1 - With Kinds and Subkinds
 
-Use an adaptation declaration for procedural tailoring. If the receiving uses need a stable conceptual distinction as a kind, identify it under C.3.1 and establish any claimed `U.SubkindOf` relation. Repeated declaration use or a catalog link does not establish that relation.
+A catalogue link or a history of reuse can prompt the KUA-07 review. Neither establishes inclusion.
 
 #### C.3.4:8.2 - With Judgment and Declarations
 
@@ -59705,11 +59739,11 @@ Use an adaptation declaration for procedural tailoring. If the receiving uses ne
 
 #### C.3.4:8.3 - With KindBridge
 
-A locality change first prompts kind-identity comparison. When the same base kind continues, select the receiving signature and adaptation declaration without a `KindBridge`; establish any candidate judgment under the receiving declaration using KUA-09. When two independently identified kinds are distinct and an exact directional correspondence is relied on, establish the C.3.3 `KindBridge`, its assertion, the receiving declaration, and any needed adaptation-correspondence declaration. Only justified bridge penalties affect R; F, G, admissibility, and classification truth remain unchanged.
+For the same base kind use KUA-09 directly. For distinct kinds establish the relied-on C.3.3 relation, its assertion, receiving declaration and any needed correspondence between adaptations. Only justified penalties affect R. F, G, admissibility and classification truth stay unchanged.
 
 #### C.3.4:8.4 - With Guards
 
-`Guard_KindUseAdaptation` designates exact adaptation and base-signature editions, checks admissibility, evaluates an admissible candidate, checks Scope separately, and keeps `not-applicable`, `unknown`, and refusal distinct. For distinct-kind cross-local use, it composes with the C.3.3 guard only after the bridge and receiving declarations are recoverable. For same-kind reuse, establish the receiving candidate's status under KUA-09. A prior evaluation can settle it when its grounds still apply. Perform a new receiving evaluation when the commission or the receiving conditions require one.
+`Guard_KindUseAdaptation` pins both editions, checks admissibility and Scope separately and evaluates the admissible candidate (KUA-06, KUA-10). Compose with the C.3.3 guard only after recovering the distinct-kind bridge and receiving declarations. Apply KUA-09 to earlier evidence and any independent work due.
 
 ### C.3.4:9 - Anti-patterns and Repairs
 
@@ -59738,33 +59772,21 @@ When another team uses the same request kind, establish the classification its d
 
 #### C.3.4:10.3 - `AdultPatient@Clinic` Composite Use
 
-`ClinicAdultPatientUse-2026` pins the base adult-patient signature. For this illustrative composite use, it binds local spelling `ClinicAdultPatient` to the base kind's `AdultPatient` designator and adds the candidate condition `ageAt(patient, slice) >= 21`, with age expressed in years; the chosen clinic and claim window remain separately governed scope/applicability values.
+`ClinicAdultPatientUse-2026` binds `ClinicAdultPatient` to the base kind's `AdultPatient` designator. It pins that signature and adds `ageAt(patient, slice) >= 21` in years. Keep clinic and claim window in the appropriate applicability and scope conditions.
 
-At an applicable slice, a person in the declared candidate domain is admissible. With a `true` base judgment, ask which ages the available evidence still permits on the date of classification. A verified lower bound of 22 years settles the added condition. If both 20 and 22 remain possible, that condition is `unknown`. A birth-date record is one way to settle it. A request specifically for that record has a different completion condition.
+For an admissible person with established base membership, apply the age test from C.3.3 §9.3. The same bounds work here without a second kind. Removing the extra threshold restores the base answer. A separate examination or record expressly required in Jurisdiction Y remains due.
 
-In Jurisdiction Y, first compare the exact patient-kind membership distinctions. If the same kind continues, use the Y declaration and establish whether the available classification covers the candidate under Y’s conditions. A separate examination required by Y remains due. If the threshold or interpretation makes a distinct target kind and a directional correspondence is relied on, establish the `KindBridge`. A separate adaptation-correspondence declaration may then state how the two exact use declarations differ. Neither object transfers source truth.
+For a change of jurisdiction compare the patient kinds first. If the same kind continues, apply Y's declaration. If the age distinction defines another kind, establish any needed `KindBridge`. Either case may call for a separate comparison of constraints and bindings (§5).
 
 ### C.3.4:11 - Authoring and Review Guidance
 
-A card can express an adaptation or correspondence declaration, or point to its exact edition and show the content needed for the receiving use. Keep the declaration's claim-bearing content distinct from the card's arrangement as publication form and from its carrier under C.2.P. A pointer-only card needs an accessible source for the declaration content required by the use. The declarations retain all applicable conditions in section 6; changing their presentation does not change the base kind.
-
-Rules of thumb:
-
-- Keep candidate conditions small and governed.
-- Check ValueKind and applicability before the three-valued judgment.
-- Put claim-scope conditions in Scope, not kind identity.
-- Treat locality as a comparison cue. Require a bridge only for distinct kinds with an obtaining correspondence.
-- If several teams reuse one stable conceptual constraint, review whether another kind is warranted; reuse alone establishes none.
+A card can express either declaration or point to its accessible content. Changing the presentation under C.2.P leaves KUA-01 through KUA-10 in force. Keep the candidate conditions as small as the use allows.
 
 Reviewer questions:
 
-1. Are the exact base kind and declaration editions recoverable?
-2. Is the type—constraint, vocabulary, or composite—correct?
-3. Are candidate conditions, applicability, and ClaimScope separated?
-4. Does evaluation distinguish `not-applicable`, `true`, `false`, `unknown`, and guard refusal?
-5. On locality change, was kind identity compared before any bridge was claimed?
-6. For distinct-kind use, do the bridge predicate, receiving declaration, any required candidate judgment, any adaptation correspondence, and only justified R consequence remain separate?
-7. Does a stable conceptual distinction warrant another kind, or is the declaration sufficient?
+1. Can a recipient recover both editions, tell a constraint from a vocabulary binding and distinguish their applicability from ClaimScope?
+2. Could an earlier refusal stand for a failed condition, insufficient information or an inapplicable request? After dropping one condition, which cases need another inquiry (§5)?
+3. Does the change warrant a new kind? If relying on a distinct-kind correspondence, can the recipient recover the bridge, any adaptation correspondence, the receiving classification and the justified R consequence separately?
 
 ### C.3.4:12 - Conformance Checklist
 
@@ -59805,20 +59827,12 @@ Reviewer questions:
 
 Teams need a quick answer to a planning question: is this local kind intended as a curated instance-like cohort, a behavioral pattern, a formal invariant-bearing kind, or a kind considered up to structural equivalence? The answer can guide where declaration rigor and assurance effort are likely to pay off. An ordinary description of those planning needs is sufficient when a shared tag adds no useful distinction.
 
-KindAT records how one local kind is treated for catalogue and planning work. Comparing the levels of abstraction of two models requires a shared inquiry and interpretation (B.5.MR). Suppose one-day and three-day schedules both satisfy a service policy. A revised model keeps the earlier commitments and limits the interval to at most two days. If the one-day schedule is still feasible, the three-day schedule shows which previously possible answer the model excludes. The kind of service order can keep the same K tag throughout.
-
-Use the governing objects for their respective decisions:
-
-- the local kind and its order remain under C.3/C.3.1;
-- the `KindSignature` remains a declaration episteme whose expression properties may change under C.2.3;
-- for an admissible request, `J(candidate, kind, signatureEdition, slice)` remains `true`, `false`, or `unknown`;
-- any `KindExtension` remains a pinned-edition representation of true candidates; and
-- bridge and kind-use adaptation objects retain the ontology assigned by C.3.3 and C.3.4.
+**K0–K3 describe the intended treatment of a kind.** To compare models on L0–L4, fix the question and interpretation ([B.5.MR §4.3](https://fpf.tools/B.5.MR:4.3)). Suppose one-day and three-day schedules both satisfy a service policy. A revised model keeps the earlier commitments and limits the interval to at most two days. If the one-day schedule is still feasible, the three-day schedule shows which previously possible answer the model excludes. The kind of service order can keep the same K tag throughout.
 
 ### C.3.5:2 - Orthogonality and rationale
 
 - **G** says where a claim or Work use applies.
-- a **local kind** says what the declaration and claim are about.
+- a **local kind** supplies a membership distinction. An admissible candidate can receive `true`, `false` or `unknown`. An extension lists confirmed members under the selected declaration and slice.
 - a **KindSignature declaration episteme** states the reusable criterion; assess its formality under C.2.3 when the receiving use needs that assessment.
 - **R** says how well a receiving claim or use is supported.
 - **KindAT** is only a catalog and planning tag on the local kind.
@@ -59927,7 +59941,9 @@ These are planning cues, not default F values, R values, classification results,
 - **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question.
 - **K1.** `RetrySafeRequest`: the declared criterion permits repeating a request after a lost reply without duplicating its intended effect. Check that property for the admitted failures, including a reply lost after the first execution completed.
 - **K2.** `Account`: use explicit posting and balance invariants, test relevant subkinds, and evaluate each candidate with the signature edition and slice.
-- **K3.** For simple `UndirectedGraph` instances, a node relabeling gives the same graph when it pairs the vertices one to one and preserves adjacency in both directions. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. Any KindBridge use additionally needs the distinct-kind correspondence and preservation basis required by C.3.3.
+- **K3.** Treat two simple undirected graphs alike for this use if a one-to-one pairing of all vertices preserves adjacency both ways. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. A distinct-kind correspondence still needs its own grounds under C.3.3.
+
+**Now change the use.** A builder can attach one new leaf only at a designated vertex. Two four-vertex paths still match as plain graphs. If the designated vertex is an end on one and internal on the other, only the first can grow into a five-vertex path in one step. Ask the supplier to identify the attachment point and match that too. If any vertex is available on both paths, the original pairing carries every choice across. [C.40 §4.12.1](https://fpf.tools/C.40:4.12.1) shows when one representative can support further changes.
 
 ### C.3.5:10 - Conformance checklist (normative)
 
@@ -59943,7 +59959,7 @@ These are planning cues, not default F values, R values, classification results,
 
 ## C.3.A - Typed Guard Macros for Kinds + USM (Annex)
 
-> **Summary.** These guard macros combine C.3 declaration compatibility, C.3.2 judgment for candidate-bearing use, RoleMask and KindBridge declarations/relations, and A.2.6 Scope without collapsing them. A claim quantified over a kind can be checked at declaration level; applying that claim or a capability to one candidate additionally requires an admissibility check and, for an admissible request, `J(candidate, kind, signatureEdition, slice)`. `true`, `false`, and `unknown` remain classification values, while allow/refuse remains a separate guard disposition. KindAT never appears in a guard.
+> **Use this when** a typed claim, candidate or piece of work needs an admission decision. Check the declaration without inventing a candidate. For an actual candidate establish whether you can judge it and on what grounds. If an earlier refusal is being reconsidered, which check did the refusal prevent (§7)?
 
 **Normativity:** Normative for macro obligations, evaluation order, three-valued/fail-closed discipline, and the conformance checklist; informative for decision trees, examples, and implementation-like skeletons.
 
@@ -59955,50 +59971,36 @@ These are planning cues, not default F values, R values, classification results,
 
 - **A.2.6 USM:** `U.ContextSlice`, Claim/Work scope, `Gamma_time`, scope bridges, and SpanUnion.
 - **C.3/C.3.1:** local kinds and obtaining `U.SubkindOf` relations.
-- **C.3.2:** `KindSignature` declaration epistemes, candidate/slice admissibility, `J(candidate, kind, signatureEdition, slice)`, `true`/`false`/`unknown`, and optional extension representations.
-- **C.3.3:** obtaining `KindBridge` relations and separate bridge-assertion epistemes carrying loss, evidence, definedness, admitted use, and any `CL^k` required by the consumed assurance or calibration account.
-- **C.3.4:** `KindUseAdaptationDeclaration`, `KindUseAdaptationCorrespondenceDeclaration`, and `J_kindUse`. This annex abbreviates them as `RoleMask`, `MaskAdapter`, and `J_mask`, respectively; `roleMaskEdition` names the adaptation-declaration edition. Thus `J_mask(candidate, kind, kindSignatureEdition, roleMaskEdition, slice)` retains C.3.4's five inputs.
-- **C.3.5:** KindAT as an editorial facet forbidden in guards.
+- **C.3.2:** `KindSignature`, admissibility and the four-input judgment.
+- **C.3.3:** the directional `KindBridge`, its separate assertion and any justified `CL^k` consequence.
+- **C.3.4:** here `RoleMask`, `MaskAdapter` and `J_mask` abbreviate `KindUseAdaptationDeclaration`, `KindUseAdaptationCorrespondenceDeclaration` and `J_kindUse`. The five inputs are candidate, kind, signature edition, adaptation edition (`roleMaskEdition`) and slice.
+- **C.3.5:** KindAT is a planning facet, never used in guards.
 - **C.2.2/C.2.3 and Part B:** F–G–R, formality on the owning episteme, bridge consequences, and scope congruence.
 - **A.15/A.15.1:** the separation of capability, plan, actual Work occurrence, and every episteme about it.
 
 ### C.3.A:1 - Purpose and audience
 
-Use this Annex when a receiving action must check one or more of these without blending them:
+Use §4.1 for a claim about a whole kind, §4.2 for an application to one candidate, §4.3 for connecting producers and consumers, §4.4 for a tailored use, §4.5 for combining support and §4.6 for reuse across contexts. Annexes A–C apply these to regulation, evidence, state transitions and actual work.
 
-1. the declaration-level compatibility of a claim's quantified kind with a consumer's expected kind;
-2. the classification of one exact candidate under one exact signature edition and slice;
-3. Claim or Work scope coverage;
-4. cross-context kind and scope bridges and their R consequences;
-5. a RoleMask declaration and exact masked judgment; or
-6. an actual capability use or Work occurrence whose input/output candidates are typed.
-
-When a receiving rule already makes the needed predicates and disposition clear, apply it directly; no macro notation is required. The practical gain of these macros is a readable refusal reason. “The kinds are incompatible”, “the candidate is known not to satisfy the criterion”, “classification is unknown”, “scope does not cover”, “a bridge is unavailable”, and “the guard refuses use” remain different outcomes.
+When the receiving rule already makes the checks and disposition clear, apply it directly. No macro notation is required.
 
 ### C.3.A:2 - Problem
 
-Using one two-valued “membership defined” question for several jobs hides the candidate and signature edition, conflates unavailable support with known failure, and makes refusal look like a classification result. A record or bridge assertion can then appear to establish target truth. In Method–Work use, a JobSlice, plan or log can likewise be mistaken for the performed Work occurrence.
-
-C.3.A distinguishes two levels:
-
-- **declaration level:** which exact local kind and `KindSignature` edition a claim quantifies over, and whether that kind is compatible with the receiver's expected kind under C.3.1 order or an obtaining KindBridge; and
-- **candidate-use level:** whether one exact target-side candidate satisfies the receiver's exact declaration in that exact slice, with the claim-kind consequence supplied only by the already established C.3.1 order or obtaining KindBridge.
+One “membership defined” bit hides two questions. Are the declared kinds compatible? Does this particular candidate meet the receiving criterion here? Refusal can follow from a known failure, inconclusive evidence, missing correspondence or uncovered scope. Recover the reason before choosing the repair. For work, even a valid entry decision and a log can leave actual performance unestablished.
 
 ### C.3.A:3 - Shared outcome model
 
 All guards obey these invariants.
 
-1. **Exact declarations.** A kind designator never substitutes for the exact `KindSignature` edition needed by the use.
-2. **Candidate check for candidate-bearing use.** A universally quantified claim or proof can be checked for declaration compatibility without a wildcard candidate. Actual application, test attachment, capability input/output use, or other candidate-bearing action pins the candidate, checks admissibility, and evaluates the four-input judgment only for an admissible request.
-3. **Admissibility, then three classification values.** Check candidate and slice admissibility under the pinned declarations before any C.3.2 or C.3.4 judgment below. An inadmissible request gives `not-applicable`; no judgment is formed. For admissible inputs, `true` means the criterion is known to hold; `false` means it is known to fail; `unknown` means the evaluation cannot settle because evidence or a declared dependency is unavailable.
-4. **Separate guard disposition.** A guard returns an action disposition such as allow or refuse. An inadmissible request causes refusal without a classification judgment. Both `false` and `unknown` normally cause fail-closed refusal, but the guard MUST preserve which classification value it consumed.
-5. **Scope separation.** Scope coverage is a USM predicate over a named slice. It does not classify the candidate or repair kind compatibility. Scope translation enters only when exact local senses require it under A.2.6; a changed locality or scheme alone does not trigger it.
+1. **Declarations.** Identify the exact `KindSignature` editions behind the kind names.
+2. **Candidate.** A quantified claim can be checked without a wildcard candidate. To apply it, attach a test or rely on a capability input or output, identify the actual candidate.
+3. **Admissibility.** Check candidate and slice under the pinned declarations first. Outside applicability return `not-applicable`, without a judgment. Otherwise evaluate C.3.2 or C.3.4. Return `true` if the grounds establish the criterion, `false` if they exclude it and `unknown` if they leave it open. Even an unavailable dependency need not prevent a conclusion (§9, E3).
+4. **Disposition.** Preserve the result used. Refuse on `not-applicable`, `false` or `unknown` (E-04). A refusal supplies no classification.
+5. **Scope.** Check coverage of the exact slice under USM. This can neither classify the candidate nor repair kind compatibility. Translate scope when the local senses require it under A.2.6. A locality or scheme change alone is insufficient.
 
    The Scope Bridge shorthand below denotes the obtaining F.9 Bridge, while a separate affirmative C.2.1 claim states this translation's direction, rule, and permitted loss. Reliance uses the current A.10 disposition or, when a named assurance claim is current, a B.3 result supporting this same use.
-6. **Bridge separation.** An obtaining KindBridge relation connects exact, independently identified distinct source and target kinds when its directional correspondence predicate holds under C.3.3. Its separate bridge assertion supplies mapping, loss, evidence, definedness, admitted use, and any `CL^k` required by the consumed assurance or calibration account; neither object creates a target kind, signature, or judgment.
-
-   A locality change alone supplies no such relation. Same-kind reuse selects the receiving declaration edition and, when the receiving use is candidate-bearing, the judgment warranted under that declaration for the candidate and slice. An earlier assessment can supply it under C.3.3 KB-04.
-7. **R-only consequences.** Justified scope- and kind-bridge consequences affect R only. They do not change F, G, or classification truth.
+6. **Kind correspondence.** Compare kind identity first. For the same kind select the receiving edition and, for a named candidate, use C.3.3 KB-04. For distinct kinds, recover any required `KindBridge` and assertion as in §4.1. Neither creates the target kind, signature or judgment.
+7. **Consequences.** Justified scope and kind bridge effects concern R alone. They change neither F, G nor classification truth.
 
 ### C.3.A:4 - Normative guard macros
 
@@ -60010,10 +60012,10 @@ Names such as `Guard_TypedClaim` are editorial handles. A context may alias them
 
 `Guard_TypedClaim(C, k_claim, claimSignatureEdition, k_receive, receiveSignatureEdition, TargetSlice, thresholds?)` SHALL:
 
-1. recover the exact `KindSignature` declaration episteme editions whose respective `EntityOfConcern` values are `k_claim` and `k_receive`, and whose evaluation domains and effective reference schemes cover the declared use; when both roles use the same kind and edition, state that identity rather than duplicating the declaration;
-2. establish declaration-level kind compatibility:
-   - the kinds are identical or `SubkindOfObtains(k_receive, k_claim; effectiveReferenceScheme)` holds under C.3.1, with an identified `R_sub : U.SubkindOf` occurrence only when occurrence identity is needed; or
-   - for a required directional correspondence between independently identified distinct kinds, an obtaining KindBridge relates exact source `k_claim` and target `k_receive` under the paired source and target `KindSignature` editions, and a separate current bridge assertion states the mapping, applicability, loss, evidence, admitted receiving use, and any `CL^k` required by the consumed assurance or calibration account;
+1. recover both exact `KindSignature` editions with the respective kinds as `EntityOfConcern`. Their domains and effective schemes must cover the use. Record an identical declaration once.
+2. Establish declaration compatibility by one of these means.
+   - Identity or `SubkindOfObtains(k_receive, k_claim; effectiveReferenceScheme)` under C.3.1. Identify `R_sub : U.SubkindOf` only when occurrence identity matters.
+   - An obtaining directional KindBridge from `k_claim` to the independently identified distinct `k_receive` under the paired editions. Recover the current separate assertion with mapping, applicability, definedness, pinned editions, loss, evidence, admitted use and any `CL^k` the assurance or calibration account requires.
 3. require `U.ClaimScope(C)` to cover the exact `TargetSlice`, preserve every declared slice selector, and name an explicit `Gamma_time` when membership depends on time under A.2.6;
 4. apply only the justified bridge consequences to R;
 5. check evidence freshness separately when the admission implies reliance; and
@@ -60021,9 +60023,7 @@ Names such as `Guard_TypedClaim` are editorial handles. A context may alias them
 
 The subkind direction above is contravariant only for restricting a universally quantified claim: a claim over `Vehicle` may enter a `PassengerCar`-restricted use when `PassengerCar` is a subkind of `Vehicle`. It is not a generic compatibility direction for producer outputs, operation arguments, mutable positions, or arbitrary typed slots; each such use states its own variance rule.
 
-The inclusion or correspondence must cover the receiving candidates for which the claim will be used. Inclusion established on one closed roster supports restriction to that roster. Applying the rule to an additional candidate needs grounds covering that candidate. For distinct kinds, establish that the mapping covers the required target cases and preserves the premise and consequence the receiver needs. An unrestricted target use requires that ground across its entire domain.
-
-This guard MUST NOT invent an anonymous candidate or infer a candidate classification from declaration compatibility.
+Cover the receiving candidates for which the claim will be used. Inclusion proved on a closed roster supports that roster. Check any addition. For distinct kinds using a correspondence, establish target coverage and preservation of the required premise and consequence over the intended domain. This guard MUST NOT invent a candidate or infer classification from compatibility.
 
 #### C.3.A:4.2 - Guard_CandidateUse — apply a typed claim to an exact candidate
 
@@ -60036,10 +60036,10 @@ This guard MUST NOT invent an anonymous candidate or infer a candidate classific
 3. check receiving admissibility; refuse on `not-applicable` without forming a judgment, otherwise evaluate `J(candidate, k_receive, receiveSignatureEdition, TargetSlice)`;
 4. continue candidate-bearing use only on `true`: for a proper subkind, the already established `SubkindOfObtains(k_receive, k_claim; RS)` supplies the monotone claim-kind consequence; for a bridged use, rely only through the obtaining KindBridge and its current assertion, without inventing a source-context candidate judgment;
 5. refuse on known `false` while retaining that value;
-6. refuse on `unknown` while retaining the missing dependency or unavailable support reason; and
+6. refuse on `unknown` and retain what remains unsettled and why, including any missing dependency or support.
 7. for a `true` receiving judgment, complete the R, freshness, and policy checks in `Guard_TypedClaim` steps 4–6 before allowing use.
 
-Evidence may support a classification assertion, but record presence, bridge presence, or guard invocation MUST NOT make the candidate satisfy the receiving criterion. When `k_claim` and `k_receive` are identical under one declaration edition, record that identity and evaluate the candidate once.
+When both roles use the same kind and declaration, evaluate once. A record can support a classification. Neither its presence, a bridge nor a guard invocation makes the criterion hold.
 
 #### C.3.A:4.3 - Guard_TypedJoin — compose typed producers and consumers
 
@@ -60047,15 +60047,15 @@ Evidence may support a classification assertion, but record presence, bridge pre
 
 `Guard_TypedJoin(A, k_A, edition_A; B, k_B, edition_B; TargetSlice)` SHALL:
 
-1. pin both declaration episteme editions;
-2. establish output-to-input compatibility in the covariant flow direction:
-   - the kinds are identical or `SubkindOfObtains(k_A, k_B; effectiveReferenceScheme)` holds; or
-   - for a bridged flow, an obtaining KindBridge maps `k_A` to exact, independently identified distinct target-side kind `k_A'`, its separate assertion carries the current mapping and loss basis, and `k_A'` is identical to `k_B` or `SubkindOfObtains(k_A', k_B; targetReferenceScheme)` holds;
-3. compute serial scope as the intersection of the two governed scopes and require coverage of `TargetSlice`;
-4. when a produced candidate enters B, check admissibility and evaluate `J(candidate, k_B, edition_B, TargetSlice)` only for an admissible request; continue only on `true`, retaining `not-applicable`, `false`, and `unknown` as distinct refusal grounds; and
-5. route justified bridge consequences to R and check freshness before allowing use.
+1. Pin both declaration editions.
+2. Establish output-to-input compatibility in the covariant direction. Use identity or `SubkindOfObtains(k_A, k_B; effectiveReferenceScheme)`. For a bridged flow, establish the §4.1 correspondence from `k_A` to a distinct receiving `k_A'` with its own declaration. Require identity of `k_A'` with `k_B` or `SubkindOfObtains(k_A', k_B; targetReferenceScheme)`.
+3. Require coverage of `TargetSlice`. Intersect essential conditions expressed on that same slice. For successive stages trace what A can deliver from it and check B's conditions on those outcomes ([A.2.6 §7.2](https://fpf.tools/A.2.6:7.2)).
+4. For each actual output entering B check receiving admissibility. Only if admissible evaluate `J(candidate, k_B, edition_B, receivingSlice)`, using the slice reached at B. Continue only on `true`. Retain the exact refusal ground (§3).
+5. Apply justified bridge consequences to R and check freshness and required policy conditions before allowing use.
 
-Declaration compatibility alone MUST NOT classify a future or actual output. Scope widening MUST NOT repair a type mismatch. The universal-claim variance rule in `Guard_TypedClaim` does not reverse this producer-to-consumer direction. For a promise covering every permitted output, check that compatibility holds over the producer's full permitted output domain. An inclusion proved on one batch covers that batch.
+**What is promised at the join?** To accept every permitted output, establish compatibility over the whole promised output domain. A proof for one batch covers that batch. Restricting a universal claim (§4.1) uses the other direction. Scope widening cannot fix a mismatch. Declaration compatibility alone classifies no actual output.
+
+A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3).
 
 #### C.3.A:4.4 - Guard_MaskedUse — exact RoleMask use
 
@@ -60094,11 +60094,11 @@ If lines quantify over different kinds, normalize through separately justified k
 
 `Guard_XContext_Typed(C, sourceKind, sourceSignatureEdition, targetKind, targetSignatureEdition, TargetSlice, candidate?)` SHALL:
 
-1. compare source and target kind identity and establish declaration-level compatibility under §4.1 steps 1–2; if that compatibility relies on a directional correspondence between distinct kinds, recover the obtaining KindBridge and its assertion with pinned scheme/signature editions, mapping, definedness, loss, evidence, admitted use, and any `CL^k` required by the consumed assurance or calibration account;
-2. recover the independently identified target `KindSignature` edition;
+1. compare kinds and apply §4.1 steps 1–2 from source to target, including any required KindBridge and assertion.
+2. Retain the independently identified target declaration.
 3. when the receiving claim requires Scope translation, recover the obtaining Scope Bridge and its applicable congruence assessment, the separate affirmative translation-use claim, and the current reliance branch under A.2.6;
 4. require Claim scope, translated when needed, to cover the exact `TargetSlice` with all its declared selectors, including any `Gamma_time` required by A.2.6;
-5. when the receiving use is candidate-bearing, check receiving admissibility and evaluate `J(candidate, targetKind, targetSignatureEdition, TargetSlice)` only for an admissible request; continue candidate-bearing use only on `true`, retaining `not-applicable`, `false`, and `unknown` as distinct refusal grounds;
+5. for a named candidate, apply §4.2 steps 3–6 with `targetKind` and `targetSignatureEdition`.
 6. apply only justified scope- and kind-bridge consequences to R and complete required freshness and policy checks; and
 7. make the separate allow/refuse decision.
 
@@ -60106,32 +60106,30 @@ Use an earlier judgment for the target only when its conditions apply or its res
 
 ### C.3.A:5 - Evaluation semantics and order (normative)
 
-**E-01 (Order).** Recover exact declarations and kind compatibility first; check Scope coverage second; when the receiving action is candidate-bearing, check admissibility and evaluate the candidate judgment only for an admissible request; then apply R consequences, freshness, and policy thresholds before the separate action disposition.
+**E-01 (Order).** Check declarations and compatibility, then Scope. For an actual candidate check admissibility and, only if admissible, evaluate the judgment. Apply R consequences, freshness and policy thresholds before allowing use. Reuse checks with unchanged inputs for the same use and apply each justified bridge consequence once on the receiving R path. A decisive refusal can stop further checks unless those checks are themselves required. Preserve which ones ran.
 
-When composing macros, reuse checks whose inputs and receiving use are unchanged, and apply the same justified bridge consequence only once on the receiving R path.
+**E-02 (Determinism).** Fix the use, policy, available grounds, candidate if any, declaration and bridge assertion editions, dependencies, slices and time selectors. Judgments and guard predicates MUST be reproducible on those inputs. Never assume “latest”.
 
-**E-02 (Determinism).** With fixed candidates when any, kind/signature editions, slices, bridge/assertion editions, dependencies, and time selectors, the judgments and guard predicates MUST be reproducible. Implicit “latest” is forbidden.
+**E-03 (Admissibility and three values).** Retain the §3 result for every classification consumed. Keep `not-applicable` outside the three values. Missing support or an unavailable dependency does not itself mean `false`.
 
-**E-03 (Admissibility and three values).** Every C.3.2 or C.3.4 classification consumed by a guard MUST retain `true`, `false`, or `unknown`. Keep `not-applicable` outside the classification range. Missing evidence or an unavailable declared dependency in an admissible evaluation MUST NOT be coerced to `false`.
+**E-04 (Refusal).** Refuse if a required check returns `false`, `unknown` or `not-applicable`, or if any required declaration, obtaining relation, bridge assertion or Scope coverage is lacking. Refusal alone cannot establish how the candidate classifies or whether a relation obtains.
 
-**E-04 (Fail-closed without truth rewrite).** A required check returning `false`, `unknown`, or `not-applicable`, a missing declaration, non-obtaining relation, unavailable bridge assertion, or uncovered Scope causes refusal. The refusal is not itself a classification value or an assertion that the relevant world-side relation fails to obtain.
+**E-05 (Composition).** For a chain apply C.3.3 KB-10. Establish joint definedness and preservation of the needed distinctions across the intermediate interpretations. A minimum of comparable ranks summarizes only the links. On the receiving R path record each bridge and assertion used and apply §3 item 7.
 
-**E-05 (Bridge composition and consequence).** Apply C.3.3:KB-10 to a relied-on chain. Establish joint definedness and preservation of the source distinctions needed by the receiving use from its mappings and intermediate interpretations. A minimum of comparable link ranks is a link summary, not that preservation result. The receiving R path records each relied-on bridge and assertion and applies only its justified consequences; neither F nor G nor a judgment value is modified.
-
-**E-06 (Predicate separation).** Declaration compatibility, candidate admissibility, candidate classification, Scope coverage, evidence freshness, bridge applicability, capability fit, and action disposition SHALL remain separately inspectable predicates.
+**E-06 (Separation).** Keep declaration compatibility, admissibility, classification, Scope, freshness, bridge applicability, capability fit and disposition separately inspectable.
 
 ### C.3.A:6 - Conformance checklist (normative)
 
 | ID | Requirement |
 | --- | --- |
-| **GC-01** | A universally quantified claim pins both kind declarations. Its restriction uses identity, subkind inclusion or a justified correspondence that covers the intended receiving domain and preserves the required inference. For a producer output, check compatibility towards the consumer's input over the output domain claimed. Declaration-level use needs no individual candidate. |
-| **GC-02** | Every claim-to-candidate use pins candidate, claim kind, receiving kind, both needed signature editions, and slice; it checks admissibility before evaluating the target receiving judgment and consuming `true`/`false`/`unknown`. An inadmissible request retains `not-applicable` without a judgment. |
-| **GC-03** | `not-applicable`, `unknown`, and known `false` remain distinct from each other and from guard refusal. |
-| **GC-04** | RoleMask use recovers the declaration episteme and, when the use is candidate-bearing, the exact masked judgment; any MaskAdapter remains a separate declaration. |
-| **GC-05** | Cross-context use compares kind identity and recovers each bridge channel required by its own applicability, the exact target declaration, and a target judgment supported for the candidate and slice when the receiving use is candidate-bearing; penalties route to R only. |
-| **GC-06** | Scope, `Gamma_time`, freshness, type compatibility, admissibility, classification, and disposition remain separate. |
-| **GC-07** | SpanUnion preserves one typed claim and line independence; candidate-specific evidence names exact candidates and judgments. |
-| **GC-08** | KindAT appears in no guard, and no plan, row, card, log, or slice substitutes for an actual candidate or Work occurrence. |
+| **GC-01** | Pin both kind declarations. For a universal claim establish coverage and preservation of the inference (§4.1). For outputs check towards the consumer over the claimed domain (§4.3). Neither declaration check needs an invented candidate. |
+| **GC-02** | For each claim application recover candidate, claim and receiving kinds, signature editions, slice and the §4.2 result. |
+| **GC-03** | Preserve `not-applicable` without judgment, `unknown`, known `false` and the separate disposition. |
+| **GC-04** | Recover RoleMask and any distinct MaskAdapter. For candidate use apply §4.4. |
+| **GC-05** | For cross-context use apply §4.6, with each required bridge and the target declaration. Route justified effects only to R. |
+| **GC-06** | Keep E-06 distinctions and check `Gamma_time` separately from freshness. |
+| **GC-07** | Preserve one claim, independent lines and per-candidate results in SpanUnion. |
+| **GC-08** | Exclude KindAT from guards. Plans, rows, cards, logs and slices cannot stand in for candidates or Work. |
 
 #### C.3.A:6.1 - Proven-equivalent aliases
 
@@ -60145,32 +60143,29 @@ When a receiving R model uses penalties `Phi(CL_scope)` and `Psi(CL_kind)`, each
 
 **D1 — Admit a quantified claim.**
 
-1. Pin the quantified claim kind, receiving kind, and both exact signature editions.
-2. Require the receiving kind to be identical to or a subkind of the claim kind, or establish the receiving use's required correspondence between distinct kinds through the exact source-claim to target-receiving KindBridge relation and assertion.
-3. Check Claim scope against the exact TargetSlice, preserving its declared selectors and any `Gamma_time` required by A.2.6.
-4. Apply R consequences and freshness/threshold checks.
-5. Return the separate action disposition. Do not ask for a candidate unless the receiving use applies the claim to one.
+Apply §4.1. Is every receiving case covered, in the direction the claim needs? Check Scope and time, then R, freshness and policy. For individual use take D2 instead.
 
 **D2 — Apply the claim to a candidate.**
 
-1. Identify the candidate under its direct governor.
-2. Complete D1 steps 1–3: declarations, kind compatibility, and Scope/time.
-3. Check receiving admissibility. On `not-applicable`, refuse without a judgment; otherwise evaluate the four-input target judgment.
-4. On `true`, use the established order or bridge for the claim-kind consequence and complete D1's R, freshness, and threshold checks before allowing use; on `false`, refuse as known failure; on `unknown`, refuse and retain the non-settlement reason.
+Identify the candidate. After §4.1 steps 1–3 ask whether this candidate can be judged here. Apply §4.2 steps 3–7. A refusal for lack of support leaves a different task from a known failure.
 
 **D3 — Compose or cross a context.**
 
-1. Pin source and target declarations.
-2. Recover declaration compatibility through identity, the required subkind relation, or an obtaining KindBridge with its separate assertion; recover Scope Bridge separately when Scope translation is required.
-3. Check the serial or translated scope.
-4. For a candidate-bearing receiving use, check admissibility of the output or other candidate and evaluate it under the target declaration only when admissible.
-5. Apply R consequences and decide separately.
+Producer to consumer? Use §4.3. For successive stages check the reachable inputs to the next stage. For a delivery promise follow through to the result. Cross-context claim? Use §4.6 and translate scope where required. Establish the status of each actual candidate under the receiving declaration before allowing use.
 
 **D4 — Publish a union.**
 
-1. Complete the relevant D1/D2 checks per line.
-2. Demonstrate support-line independence.
-3. Publish only the supported union; retain line-specific classifications and bridge consequences.
+Apply §4.5 to the same claim on independent lines. Publish only the supported union with line-specific judgments and bridge consequences.
+
+**D5 — Reconsider a refusal after a change.**
+
+*What was refused? What did we actually test? Would the same reason still suffice? Which candidates never got this far? Who can now make the missing check?*
+
+1. Recover what stopped the use. Distinguish a skipped check from one performed without settling the matter. A check never performed supplies neither `false` nor a judgement of `unknown`.
+2. Follow E-01 under the new terms. Reuse an earlier result only with its applicable grounds. One surviving disqualifier suffices to refuse. Removing one clears only that objection. For changed combinations of requirements see [C.3.4 §5](https://fpf.tools/C.3.4:5). For a new decision on an old occurrence, seek evidence about that occurrence. A fresh trial can answer a different question.
+3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Trace the missing case back to the first such operation. Change admission, selection or production there. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
+
+For example, a shop examined brake readings only for vehicles fitted with ABS. Removing that condition can leave a newly eligible vehicle without a reading. If the shop recorded readings for all vehicles but forwarded only accepted ones, ask for the omitted results. If it never ran the test, arrange the required examination where still possible. If its rig accepts only vehicles with ABS, changing the report or the guard cannot supply the test.
 
 ### C.3.A:8 - Guard anti-patterns and remedies (informative)
 
@@ -60178,7 +60173,7 @@ When a receiving R model uses penalties `Phi(CL_scope)` and `Psi(CL_kind)`, each
 | --- | --- | --- |
 | Widening G to repair kind mismatch | applicability is not typed compatibility | repair the order/bridge/adapter or refuse |
 | Asking whether an unnamed candidate “counts” | hides candidate identity and signature edition | stay at declaration level or name the exact candidate and four inputs |
-| Treating unavailable support as `false` | turns non-settlement into world-side failure | retain `unknown`; let the guard refuse separately |
+| Treating unavailable support as `false` | loss of one reading need not settle the result | Keep a result established on other grounds. Use `unknown` only if unsettled (EA-3). Decide admission separately. |
 | Treating a mask label as a kind | hides the declaration and constraints | designate the exact RoleMask edition and evaluate `J_mask` |
 | Copying source classification through a bridge | bridge evidence is not target truth | establish what the source result warrants under the target declaration for this candidate and slice |
 | Gating on KindAT | the facet is not a guard Characteristic | use the declaration, judgment, scope, evidence, and policy predicates |
@@ -60194,13 +60189,15 @@ Applying the policy to VIN-17 evaluates `J(VIN-17, PassengerCar, v3, S-plant)`; 
 
 Plant B evaluates the candidate under its target edition. Suppose the source rule requires every mapped vehicle to carry the same identifier. It can apply where the mapping covers the target units and preserves that identifier requirement. A source rule specific to battery-electric vehicles needs to distinguish those vehicles. If Plant B's classification combines them with vehicles powered only by combustion, establish the propulsion type from another admissible source or restrict the rule to a supported subset. The `CL^k` rating alone supplies neither this distinction nor a numerical R decrement.
 
-**E3 — API adapter.** A producer declares `Request`; a consumer expects `AuthenticatedRequest`. Declaration compatibility fails until an adapter and target declaration are recovered. For request `req-884`, suppose the other grounds establish neither the required condition nor its failure. If key-validation support is unavailable, the target judgement is `unknown` and the consumer refuses. An established failure of another necessary condition would already settle the target judgement as `false`.
+**E3 — API adapter.** The producer may emit a `Request` that fails the consumer’s `AuthenticatedRequest` criterion. Describing an adapter cannot fix this. Establish the narrower output contract at the actual handover. A filter could pass on just the authenticated requests. If every request must get a reply, who handles the others? One design adds a refusal reply outside the authenticated service. Check that this meets the promised use.
 
-**E4 — Masked clinic use.** The guard designates the exact `AdultPatient@Clinic` RoleMask declaration, base signature edition, candidate and slice. The mask label and a record entry can identify them. Age classification requires evidence for the applicable criterion. Suppose age of at least 21 is required. A verified age of at least 22 at that time satisfies the age condition. If the available record establishes only age of at least 18 and both 20 and 22 remain possible, the age condition is `unknown`.
+For `req-884` suppose key validation is unavailable and the other facts leave authentication open. For this admissible request the receiving judgment is `unknown` and the filter withholds it. Failure of a different necessary condition already gives `false`. Restored key support alone cannot remove that failure.
+
+**E4 — Masked clinic use.** Pin `AdultPatient@Clinic`, the base signature, candidate and slice. C.3.4 §10.3 illustrates how an age bound of 22 settles the added condition while a range permitting both 20 and 22 leaves it open. A mask name and row can identify the declarations. They cannot supply that age bound by themselves.
 
 ### C.3.A:10 - Rationale
 
-One final allow/refuse bit is operationally convenient but omits the distinctions behind the decision. Keeping declarations, candidate judgments, Scope, bridges, evidence, and disposition separate lets a reviewer see which repair is needed and prevents a guard from becoming a hidden relation, assertion, or evidence-to-truth converter.
+Two refusals can look identical even when one calls for a missing observation and the other for changing the producer. The different grounds make that choice possible.
 
 #### C.3.A:Annex A - Regulatory and compliance alignment [A/I]
 
@@ -60216,23 +60213,21 @@ Regulations name categories such as Adult person, Class II medical device, Perso
 ##### C.3.A:A.2 - Normative obligations
 
 
-**C-REG-1 (Regulatory declarations).** Each used regulatory category SHALL be an exact authority-context local kind with a separately identified `KindSignature` declaration episteme edition. Any F value characterizes that episteme, not the kind.
+**C-REG-1 (Regulatory declarations).** Identify each authority category as an exact local kind. Pin its separate `KindSignature` edition. F characterizes that episteme.
 
-**C-REG-2 (Kind correspondence).** Cross-context category use SHALL first compare authority and local kind definitions. If the receiving policy relies on a directional correspondence between distinct kinds, it SHALL recover an obtaining KindBridge relation between exact authority and local kinds plus a separate bridge assertion with mapping, pinned editions, preservation/loss, evidence, definedness, admitted use, and any `CL^k` required by the consumed assurance or calibration account.
+**C-REG-2 (Kind correspondence).** Apply §4.1 steps 1–2 from authority to local kinds, comparing identities before establishing any required distinct-kind correspondence.
 
-**C-REG-3 (Scope).** Jurisdiction, effective dates, grace periods, and other contextual applicability conditions SHALL be Claim scope over exact context slices with explicit `Gamma_time`.
-
-A product-family or platform distinction belongs in Scope only when it is a context-slice dimension of the claim; when it classifies the target entity, recover it as an exact kind and, for candidate-bearing use, an exact candidate judgment. A direct candidate feature remains with its own governor and SHALL NOT be treated as a Scope condition.
+**C-REG-3 (Scope).** Put jurisdiction, effective dates, grace periods and other context conditions in Claim scope over exact slices with explicit `Gamma_time`. A product-family or platform distinction belongs in Scope only when it is a context-slice dimension of the claim. When it classifies the target, identify its kind and apply §4.2 for a candidate. A direct candidate feature remains with its own governor and SHALL NOT be treated as a Scope condition.
 
 **C-REG-4 (No synonym shortcut).** A legal label, translation row, or policy card SHALL NOT substitute for the KindBridge relation, its assertion, or the target declaration.
 
-**C-REG-5 (Exact candidate use).** Whenever a policy is applied to candidate `candidate`, the guard SHALL check receiving admissibility first. For an admissible request it SHALL evaluate `J(candidate, localKind, localSignatureEdition, localSlice)` and retain `true`, `false`, or `unknown`; otherwise it retains `not-applicable` without a judgment. Declaration compatibility alone is insufficient.
+**C-REG-5 (Exact candidate use).** For each policy application use §4.2 with the local candidate, local kind and signature edition, and local slice. Preserve the §3 result.
 
-**C-REG-6 (Consequences).** Justified kind- and scope-bridge consequences SHALL affect R only. They SHALL NOT alter F, G, or the candidate judgment.
+**C-REG-6 (Consequences).** Apply §3 item 7.
 
-**C-REG-7 (Editioning).** For a law change that changes the criterion, identify the new declaration episteme and check its signature qualification and any edition relation under C.3.2:5. A change in claim applicability changes Scope. C.3.1 decides kind continuity. Guards SHALL pin editions and time and SHALL NOT rely on “latest”.
+**C-REG-7 (Editioning).** A changed criterion requires a new declaration episteme (C.3.2 §5). Compare kind continuity under C.3.1. Reassess Scope for changed claim applicability. Pin editions and time under E-02.
 
-**C-REG-8 (Local adaptation).** A local nuance MAY use a RoleMask declaration. If it becomes a stable conceptual distinction, the context SHALL separately identify any new local kind and establish its obtaining subkind relation; mask reuse does not perform that change.
+**C-REG-8 (Local adaptation).** A local nuance MAY use a RoleMask. Apply C.3.4 KUA-07 to a stable distinction. Establish any new local kind and subkind relation independently.
 
 
 
@@ -60241,22 +60236,17 @@ A product-family or platform distinction belongs in Scope only when it is a cont
 
 **Guard_RegAdopt(P, candidate, authorityKind, authoritySignatureEdition, localKind, localSignatureEdition, S_local).**
 
-1. Recover the authority/local declarations and establish their declaration-level compatibility under §4.1 steps 1–2; recover the KindBridge relation and assertion when the use requires a correspondence between distinct kinds, and check bridge applicability.
-2. Check P's governed scope and explicit time against `S_local`.
-3. Check local candidate admissibility; on `not-applicable`, refuse without forming a judgment; otherwise evaluate `J(candidate, localKind, localSignatureEdition, S_local)`.
-4. Continue only on `true`; retain known `false` or `unknown` before refusing.
-5. Apply only the justified R consequence of each required, applicable bridge.
-6. Check freshness of relied-on regulatory and candidate support before allowing use.
+Use §4.2 from the authority claim to the named local candidate, substituting §4.6 steps 3–4 for the Scope check when translation is needed. Apply C-REG-2 to compatibility and C-REG-3 to `S_local`. Check bridge applicability, the local judgment when admissible, R effects and freshness of both regulatory and candidate support before allowing use.
 
 **Guard_RegChange(change, impactedDeclarations, impactedScopes).**
 
 1. Decide whether the change alters criterion, reference scheme, applicability, or more than one.
 2. If the declaration’s criterion, interpretation or applicability changes, identify the required edition under C.3.2:5 and use C.3.1 to settle kind continuity. A change confined to the policy’s jurisdiction or effective period can leave the entire classification declaration in force.
 3. Update Scope independently when jurisdiction/version/time coverage changes.
-4. Reassess whether the receiving use now requires a correspondence between distinct kinds, and, when it does, the obtaining KindBridge relation and its assertion's mapping, loss, evidence, admitted use, and any `CL^k` required by the consumed assurance or calibration account.
-5. For an affected candidate use, apply the declaration in force in the receiving slice. Preserve judgements already made under their own editions and slices. If the only changed decision concerns where the policy applies, reassess its coverage and reuse classification results whose inputs and grounds still hold.
+4. Reassess required correspondences under C-REG-2, including any change to loss or permitted use.
+5. Apply the declaration in force in the receiving slice. Preserve earlier judgments under their own editions and slices. For a change only to policy coverage reuse classification results whose grounds still hold. Return to §7 D5 for reopened refusals.
 
-**Guard_RegXContextUse(P, candidate, sourceKind, targetKind, targetSignatureEdition, S_target).** Use `Guard_XContext_Typed` to check that the candidate and slice are admissible before evaluating the target criterion. If the admissibility test returns `not-applicable`, the guard refuses the use without a classification judgement. For an admissible request, a missing target dependency yields `unknown` if the available facts leave the criterion unsettled. The bridge assessment supplies neither the missing fact nor the judgement.
+**Guard_RegXContextUse(P, candidate, sourceKind, targetKind, targetSignatureEdition, S_target).** Recover the source signature edition from P or its exact declaration reference. Apply §4.6 with those inputs. A bridge cannot supply a missing candidate fact. Preserve `not-applicable` without judgment or an unsettled admissible result as `unknown`.
 
 
 
@@ -60276,13 +60266,8 @@ A product-family or platform distinction belongs in Scope only when it is a cont
 ##### C.3.A:A.5 - Guidance and migration [I]
 
 
-1. Inventory regulatory claims, exact category declarations, and applicability slices.
-2. Recover or author target `KindSignature` declaration editions; keep F on those epistemes.
-3. Compare kind identity; establish KindBridge relations and separate assertions with loss and admitted use only for required correspondences between distinct kinds.
-4. Rewrite candidate-bearing guards to pin candidate, local kind, signature edition, and slice.
-5. Preserve `unknown` and record refusal separately.
-6. Route Scope through USM and bridge consequences through R.
-7. Use RoleMask declarations for local procedural tailoring; separately establish a new kind/order relation only when the distinction becomes conceptual and stable.
+1. Inventory claims, categories and slices. Follow C-REG-1 to C-REG-4 to recover or author the declarations, establish any required correspondence and locate coverage gaps.
+2. Replace label-based checks with C-REG-5 and the [regulatory guards](https://fpf.tools/C.3.A:A.3). Keep uncertainty separate from refusal. Apply C-REG-6 to C-REG-8 on reliance, revision and procedural tailoring.
 
 
 
@@ -60308,21 +60293,21 @@ Verification (VA) can establish a consequence for all members of the declared ki
 ##### C.3.A:B.2 - Normative obligations
 
 
-**EA-1 (Declaration and candidate binding).** Every VA/LA artifact SHALL cite the governed claim, exact quantified kind and signature edition, and assumed Scope. Candidate-specific evidence SHALL additionally name each exact candidate and its four-input judgment.
+**EA-1 (Declaration and candidate binding).** Every VA/LA artifact SHALL identify the claim, quantified kind, signature edition and assumed Scope. Candidate-specific evidence also binds each candidate and its §3 result, with the four-input judgment when admissible.
 
-**EA-2 (Subkind coverage).** A claim over kind `k` SHALL justify coverage over relevant obtaining subkind relations and paired signature editions. RoleMask rows may cover named procedural uses but SHALL NOT silently stand in for a stable subkind.
+**EA-2 (Subkind coverage).** Justify coverage of relevant subkinds under their paired signature editions. RoleMask rows cover procedures and cannot stand in for subkinds.
 
-**EA-3 (Three values in evidence use).** A test, observation, or proof may support a classification assertion. An unavailable evidence dependency yields `unknown` when it leaves the criterion unsettled. Preserve any independently settled result, including a known false conjunct under C.3.4. Failed retrieval itself MUST NOT be recorded as candidate `false`.
+**EA-3 (Three values in evidence use).** Evidence may support a classification assertion. Failed retrieval alone cannot establish failure. Preserve a settled result, including a known false conjunct (C.3.4). Otherwise retain `unknown` for an unsettled admissible case.
 
-**EA-4 (Independent unions).** SpanUnion SHALL include a support-line independence account and preserve per-line candidate judgments and bridge consequences.
+**EA-4 (Independent unions).** Apply §4.5 to SpanUnion.
 
-**EA-5 (Bridges).** Cross-context evidence use SHALL recover a Scope Bridge when the receiving claim requires Scope translation and a KindBridge relation/assertion when it relies on a correspondence between distinct kinds. It SHALL use the independently identified target declaration and, when the receiving use is candidate-bearing, establish the target candidates' status under C.3.3 KB-04. Reuse earlier evaluations within the receiving conditions they cover. A requirement for a fresh evaluation still calls for that work. Consequences affect R only.
+**EA-5 (Bridges).** Apply §4.6 to cross-context evidence. Earlier evaluations count within their established conditions. Carry out any required fresh assessment.
 
-**EA-6 (Freshness).** Evidence windows and tool/declaration editions SHALL be explicit and tied to the governed slice. Expiry causes refusal or `unknown` at the predicate it disables; it does not widen Scope.
+**EA-6 (Freshness).** Bind evidence windows and tool and declaration editions to the slice. Expiry may prevent reliance or leave a judgment open. It cannot widen Scope.
 
-**EA-7 (Tool qualification).** Tool qualification SHALL remain distinct from checking the types and meanings used in an inference, proving a claim, establishing candidate facts, classifying a candidate and deciding whether to rely on the result.
+**EA-7 (Tool qualification).** Distinguish [qualification for the intended use](https://fpf.tools/C.3.A:B.6), checking inference types and meanings, proving the claim, establishing facts, judging the candidate and deciding reliance.
 
-**EA-8 (No scope-by-wording).** More general wording, more matching candidates, or additional evidence-matrix rows SHALL NOT widen G. A `ΔG+` change requires the new support or sufficiently congruent bridge basis required by A.2.6; otherwise retain or narrow the declared Scope.
+**EA-8 (No scope-by-wording).** Broader wording, more candidates or extra matrix rows cannot widen G. For `ΔG+` supply new support or a sufficiently congruent bridge under A.2.6. Otherwise retain or narrow Scope.
 
 
 
@@ -60332,9 +60317,9 @@ A matrix can make declarations and slices jointly inspectable. A sufficient ordi
 
 | Rows | Columns | Cell content |
 | --- | --- | --- |
-| exact kind/subkind signature editions or RoleMask declaration editions | exact context slices with all their declared selectors, including versions and `Gamma_time` when present | exact candidate(s) for candidate-bearing use, judgment values, evidence units and support relations, freshness, bridge/assertion references, and receiving use |
+| exact signature editions of kinds or subkinds, or RoleMask editions | exact slices with all declared selectors, including versions and any `Gamma_time` | actual candidates and §3 results where relevant, evidence units, support relations, freshness, bridge and assertion references, receiving use |
 
-Rows plan declared distinctions; they do not classify every candidate. A proof-only row may remain declaration-level when it proves a universal claim. A test or monitoring row becomes candidate-bearing and records exact judgments for the exercised candidates.
+A proof of a universal claim may stay at declaration level. For tests and monitoring identify the candidates actually exercised. An empty cell alone tells you neither what was tested nor the outcome.
 
 
 
@@ -60353,7 +60338,7 @@ Example: a proof over `PassengerCarSignature@v4` assumes a dry-road slice. Reuse
 ##### C.3.A:B.5 - LA lane [A/I]
 
 
-- **LA-1.** Each test or monitoring campaign SHALL make its exact declaration editions, context slices, tested candidates, and their judgments recoverable, directly or through accessible exact returns.
+- **LA-1.** Make declaration editions, slices, tested candidates and §3 results recoverable directly or by accessible exact references.
 - **LA-2.** Boundary probing SHALL distinguish criterion boundaries from Scope boundaries.
 - **LA-3.** A KindBridge assertion that records collapsed distinctions SHALL prompt assessment of their effect on the intended claim and use. Where those distinctions matter, repair coverage, restrict the supported use or refuse reliance. The bridge assertion does not alter target truth.
 - **LA-4.** Freshness and SpanUnion independence SHALL remain explicit.
@@ -60365,7 +60350,7 @@ Example: rows `PassengerCar` and `LightTruck` use pinned signature editions; col
 ##### C.3.A:B.6 - Qualify a tool for its intended use [A/I]
 
 
-Qualify provers, checkers, measurement pipelines, and classifiers separately. A classifier output can support an assertion about `J`; the tool neither becomes the candidate nor makes the governed criterion hold. Version drift may make the support unavailable and hence produce `unknown` for a candidate-bearing use.
+Qualify provers, checkers, measurement pipelines and classifiers separately. Classifier output may support a judgment. The tool is neither the candidate nor a substitute for satisfying the criterion. A version change can invalidate that support (EA-3).
 
 - **B.6-1.** When a relied-on proof, observation or correspondence between meanings depends on tool qualification, the receiving guard SHALL recover the tool version used, the operations and conditions its qualification covers, and its qualification status at the time that matters for this use.
 - **B.6-2.** Missing or weaker tool qualification MUST NOT be hidden by lowering the owning episteme's F or widening G. The receiving policy may require additional independent support, reduce or condition R, or refuse the use while preserving the exact unavailable-support reason.
@@ -60375,9 +60360,11 @@ Qualify provers, checkers, measurement pipelines, and classifiers separately. A 
 ##### C.3.A:B.7 - Evidence guards
 
 
-**Guard_EvidencePlan_Typed** SHALL check the plan's exact declaration editions and context slices, its bridge/assertion needs, and the candidate-selection, freshness, independence, and tool qualification required by the planned use. These inputs may be supplied directly or through accessible exact returns. A planned classification does not count as a candidate judgment.
+**Guard_EvidencePlan_Typed** SHALL check planned declarations and slices, required bridges and assertions, candidate selection, freshness, independence and tool qualification. A plan supplies no candidate judgment.
 
-**Guard_EvidenceAttach_Typed** SHALL make every evidence unit's binding to its exact claim/use, declaration edition, slice, candidate and judgment for candidate-specific evidence or a candidate-bearing receiving use, support relation, freshness, and bridge consequences recoverable, directly or through accessible exact returns. It SHALL preserve `unknown` and the separate attach/refuse disposition.
+**Guard_EvidenceAttach_Typed** SHALL bind each unit to its claim and use, declaration edition, slice, support relation, freshness and bridge consequences. For candidate-specific evidence or use, bind candidate and §3 result. Separate attachment or refusal from judgment.
+
+Both checks can use direct inputs or accessible exact references.
 
 
 
@@ -60397,9 +60384,9 @@ Qualify provers, checkers, measurement pipelines, and classifiers separately. A 
 ##### C.3.A:B.9 - End-to-end example [I]
 
 
-A two-plant braking claim pins the `PassengerCar` declaration and Plant-A scope. VA proves the quantified claim over that declaration. LA tests exact VINs in dry/wet slices and records their judgments. The test record identifies the tool version used and which measurements its qualification covers. Comparing the meanings of the measured quantities at the two plants requires its own evidence.
+Plant A proves a braking claim under its pinned `PassengerCar` declaration and Scope. Its dry and wet tests identify the VINs, judgments, instrument version and measurements covered by its qualification.
 
-Plant-B reuse recovers the target declaration and any required bridges with their loss and R consequences; before attaching the evidence, establish for each Plant-B candidate what the available grounds warrant under the target criterion.
+For Plant B check the meanings of the measured quantities separately. Apply EA-5, including any required bridges and R consequences, then the [evidence guards](https://fpf.tools/C.3.A:B.7) for each target candidate. If B also receives a newly qualifying subkind, which of A's proofs or trials covers it (EA-2)?
 
 #### C.3.A:Annex C - ESG and Method–Work guards
 
@@ -60408,18 +60395,14 @@ Plant-B reuse recovers the target declaration and any required bridges with thei
 ##### C.3.A:C.1 - ESG obligations (normative)
 
 
-When a state transition publishes or relies on a claim quantified over kinds, the ESG guard SHALL:
+For a state transition publishing or using a quantified claim, the ESG guard SHALL:
 
-1. pin the claim, exact quantified claim kind, receiving kind, and both needed `KindSignature` editions;
-2. establish the correct subkind restriction direction or, for a required correspondence between distinct kinds, the exact source-claim to target-receiving KindBridge relation and separate assertion;
-3. check Claim scope against the exact slice with all its declared selectors, including any `Gamma_time` required by A.2.6;
-4. when one or more actual candidates are part of the transition, evaluate the four-input judgment for each candidate under the receiving kind and preserve all three values;
-5. when a RoleMask is used, recover its declaration edition and, when the transition is candidate-bearing, evaluate the exact masked judgment;
-6. apply justified bridge consequences to R only;
-7. check the policy-required expression properties and required freshness on their owners; and
-8. return a separate state-transition disposition.
+1. apply §4.1 steps 1–3 with both declarations, the required direction of compatibility and exact slice including any required `Gamma_time`;
+2. apply §4.2 steps 3–6 for each actual candidate, retaining `not-applicable` without a judgment or the four-input result if admissible;
+3. also recover each required RoleMask and apply §4.4 for candidate use;
+4. follow E-01, including R effects, required expression properties and freshness on their proper owners, then return the separate transition disposition.
 
-ESG MUST NOT widen G to hide incompatibility, treat a label as a candidate judgment, or convert `unknown` to `false`.
+ESG MUST NOT widen G to hide incompatibility, substitute a label for a judgment or turn `unknown` into `false`.
 
 
 
@@ -60432,9 +60415,9 @@ Apply A.13 when the claim concerns scale-free agency. If the receiving use also 
 
 Method–Work use has two different boundaries.
 
-**Prospective entry.** Before execution, a guard may decide that a holder capability, method, intended `U.WorkPlan`, JobSlice, and candidate inputs are sufficient to start. That decision SHALL NOT claim that Work already occurred. The holder's actual ability, ability statements or currentness assessments, fit predicates, WorkPlan, JobSlice, and entry record remain distinct.
+**Prospective entry.** Check whether the holder's capability, method, `U.WorkPlan`, JobSlice and inputs support starting. Keep the actual ability distinct from statements and currentness assessments about it. Fit, plan, slice and entry decision are separate. None establishes performance.
 
-**Actual result or acceptance.** When the check concerns performed Work, the guard SHALL identify exact `W : U.Work` as an independently grounded, world-side, dated 4D Work occurrence under A.15.1. Keep W distinct from the `U.Work` kind, JobSlice, capability and plan. A log, result record or assurance record about W remains a separate object; when it is a claim-bearing episteme, its content designates W.
+**Actual result or acceptance.** Identify `W : U.Work` under A.15.1 as an independently grounded, dated 4D occurrence. Distinguish W from its kind and from a log or assurance episteme whose content designates W.
 
 A conforming Method–Work check SHALL:
 
@@ -60454,11 +60437,11 @@ A conforming Method–Work check SHALL:
 ##### C.3.A:C.3 - Ready-to-use skeletons
 
 
-**ESG_TypedGate(Claim, claimKind, claimSignatureEdition, receiveKind, receiveSignatureEdition, TargetSlice, candidates?).** When the transition is candidate-bearing, apply `Guard_CandidateUse` to each with both declaration editions; otherwise apply `Guard_TypedClaim` for declaration-only use. Reuse shared checks and bridge consequences under E-01, then return the separate transition disposition.
+**ESG_TypedGate(Claim, claimKind, claimSignatureEdition, receiveKind, receiveSignatureEdition, TargetSlice, candidates?).** Apply the [ESG obligations](https://fpf.tools/C.3.A:C.1), recovering any required RoleMask from the transition rule. Use the applicable declaration, Scope, reliance and policy checks without a judgment where no candidate is involved. Reuse shared checks under E-01.
 
-**MethodWork_EntryGate(Capability, WorkPlanRef, JobSlice, inputCandidates, inputDeclarations).** Apply §C.2's prospective checks in E-01 order and check required freshness. Return “entry allowed/refused”. Do not create or identify W.
+**MethodWork_EntryGate(Capability, WorkPlanRef, JobSlice, inputCandidates, inputDeclarations).** Recover the method, holder and promised output declarations from the referenced plan and capability. Check [prospective entry](https://fpf.tools/C.3.A:C.2) and freshness in E-01 order. Return entry allowed or refused. Leave W absent.
 
-**MethodWork_ResultGate(W, JobSlice, actualInputs, actualOutputs, declarations, ResultRecordRef?).** First recover the independently grounded dated W under A.15.1. Apply §C.2's declaration, Scope, admissibility, and input/output judgment checks in E-01 order, then complete any acceptance predicates. Keep any ResultRecordRef as a reference to a separate episteme whose content designates W.
+**MethodWork_ResultGate(W, JobSlice, actualInputs, actualOutputs, declarations, ResultRecordRef?).** Identify W under A.15.1. Recover its performer, method, capability and any governing plan. Apply the [Method–Work obligations](https://fpf.tools/C.3.A:C.2) in E-01 order before acceptance. Keep the optional record as a separate episteme about W.
 
 
 
@@ -60467,9 +60450,9 @@ A conforming Method–Work check SHALL:
 
 **ESG braking policy.** The claim pins `VehicleSignature@v4` and the dry/wet TargetSlice. The consumer is restricted to `PassengerCar`, and `SubkindOfObtains(PassengerCar, Vehicle; plantVehicleScheme)` holds under the paired exact declaration editions.
 
-For VIN-17, evaluate `J(VIN-17, PassengerCar, passengerCarEdition, TargetSlice)=true`; C.3.1 monotonicity then supplies the Vehicle-side classification needed by the universal claim. If the unavailable brake-configuration data leave this classification unsettled, the judgement is `unknown` and the transition guard separately refuses the use.
+For VIN-17, apply §9 E1 in this slice. If missing brake-configuration data leave the passenger-car criterion unsettled, record `unknown` and refuse the transition. Otherwise use the established result.
 
-**Risk-score Work entry and occurrence.** `ComputeRiskScore` capability is considered for request `req-884` in JobSlice `api-v2.3/eu-west/t-204`. The entry guard evaluates the request under the pinned `AuthenticatedRequest` signature. If true, it may admit execution; no Work occurrence yet follows.
+**Risk-score Work entry and occurrence.** For `ComputeRiskScore` in JobSlice `api-v2.3/eu-west/t-204`, suppose the missing grounds in §9 E3 are now available and establish that `req-884` meets the pinned `AuthenticatedRequest` criterion. With the other entry conditions met, allow execution. This still leaves performance open.
 
 After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is independently grounded as the dated world-side occurrence. `RiskScoreRunLog-884` is a separate episteme designating W. The output score value is a separate candidate evaluated under its declared output kind and signature edition.
 
@@ -60486,7 +60469,7 @@ After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is ind
 | calling JobSlice or WorkPlan the work | before execution keep W absent; after execution identify the independently grounded dated W |
 | treating a log or result row as W | keep it distinct from W; when it is a claim-bearing episteme, its content designates W |
 | omitting the exact candidate or signature edition | pin all four judgment inputs |
-| converting unavailable support to `false` | retain `unknown` and refuse separately |
+| converting unavailable support to `false` | preserve any independently settled result (EA-3). Decide admission separately. |
 | treating bridge or adapter records as target truth | use the target declarations and establish any required candidate judgments on their applicable grounds |
 
 ### C.3.A:End
@@ -75263,6 +75246,8 @@ The last column shows the answer sought. The service reports only the three coun
 
 Both checks assume you know which cases the report must cover. F.12 §6.1 shows how to investigate a change in what you can observe. When eligibility is uncertain, follow each unresolved fact into both the count of successes and the population size (F.12 §6.2).
 
+If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) gives a shortcut for those two sets of counts.
+
 **I have the totals. What will it cost to settle the new question?** Suppose the old groups partition the cases. The target now cuts across those groups. Keep the same cases and outcomes. Every assignment of successes consistent with the totals is possible. You may read any individual result at a known nonnegative cost. Costs add. How much must you allow to guarantee a decision?
 
 In each old group of `n` cases, let `s` be its recorded successes and `m` the number of its cases in the target. At most `n − m` successes could lie outside. The possible contributions to the target are all integers from `L = max(0, s − (n − m))` to `U = min(s, m)`. Place that many successes inside and the rest outside. Add the lower bounds and the upper bounds separately.
@@ -75283,6 +75268,41 @@ Reserve the last case on each side. Give one of them the remaining success and t
 Why can it cost that much? Use the same adjacent counts *a* and *a + 1*. At *a* there is at least one unit passing just the first test and one passing just the second, since `a < min(s,m)`. Replace these two by one passing both and one passing neither. Both totals stay fixed. In either case the first *n − 2* distinct reads, in any order, can reveal the unchanged pairs. Only the next read forces the choice. Commit to the higher count for the first *d − 1* groups to reach this point and the lower for later groups. This proves the summed cost even when the reader can switch groups after any reply.
 
 For example, if 90 of the same 100 units passed each test, deciding whether at least 85 passed both can take 99 reads. If you kept the identities of the ten failures on one test, ten lookups on the other suffice (C.2.2 §4.3). Compare the cost of keeping and using those identities with the cost of reopening the records. A service that can answer about the overlap directly offers a different choice.
+
+###### C.29.1:4.4.1.1 - Which individual results must I keep alongside two sets of totals?
+
+*Whose result counts in each total? Which outcomes can I exchange without changing any total? Would the exchange matter for my new question? Which individual answers would stop it?*
+
+Keep the same finite cases. Each passes or fails once, in any combination. Group the cases twice, once by row and once by column. Keep every row and column pass count and the two group names of each case. For example, subtract the night and weekend counts in §4.4.1 separately from the total to get the afternoon and weekday counts. One test occupies each crossing. With one pass in each row and column, the passes can lie on either diagonal. Reading any one test settles all four.
+
+**How do I choose the readings in advance?** Draw one point per row and one per column. Join them by a link for each case, including separate links for cases at the same crossing. Choose the individual results to record before seeing any answers. Check that you can secure them together. On receipt subtract each known contribution at both ends and remove that link.
+
+* Wherever only one link remains at a point, its result is the remaining count there. Subtract and remove again. Keep a queue of such points. With lists of incident links the work is linear in points and links.
+* This recovers every answer for every possible report exactly when the unread links contain **no cycle**. Every finite forest with a link has a leaf. Conversely, on a cycle let alternate links pass. Swap passes and failures around it, leaving everything else fixed. Each point sees the same total because the cycle alternates rows and columns and has even length. Two parallel links already make a cycle.
+
+Build a spanning forest of links to leave unread, one tree per component. Keep all other results. With `m` links, `v` points and `c` connected components including isolated points, the minimum number of readings is `m − v + c`. Each tree with `t` points leaves `t − 1` links unread. To minimize a sum of nonnegative prices, put the most expensive links **in** the forest. First insert all inaccessible links. If they form a cycle the guarantee is impossible. Then try the rest in decreasing price, adding a link unless it closes a cycle. This is Kruskal's algorithm with the required forest already joined. If a best completion lacks the next link, adding it creates a cycle. Remove another link on that cycle joining two current components. It cannot cost more, so the saving cannot fall. To preserve just one name, break every cycle through its link. Without such a cycle, no exchange below can change it.
+
+**Must I recover every answer?** Suppose you need only the count in a new group of known cases. Mark its links 1 and the rest 0. Work on the unread links. Can you write each mark as the sum of two numbers, one at each end?
+
+Choose a spanning tree of each remaining component. Start one point per tree at zero. Along each tree link subtract the number at the known end from the mark to get the other number. Allow negative numbers. Check the remaining links. If all agree, multiply each point's remaining pass count by its number and sum. Each pass contributes exactly its mark. Add the known passes in the group. If a link disagrees, take it and the tree path joining its ends. Subtract the two alternating sums around this cycle. All the point numbers cancel, leaving exactly the discrepancy on that link. The swap changes the count. In the four tests above, marking night or weekend gives sums 1 and 2 on the two diagonals. This linear test decides the guarantee for **exact counts**. Some thresholds may survive (§4.4.1).
+
+**Which thresholds survive?** Before observing any outcomes, find the smallest of the two alternating counts over cycles where they differ. Call it `b`. With `k` cases in the target, including any chosen for reading, **exactly the thresholds `b < h ≤ k − b` can fail**. Without such a cycle all survive.
+
+A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take any exchange preserving all reports and readings. Direct the A links from rows to columns and the B links back. Equal numbers enter and leave each point. Split the exchange into directed cycles. If the two marked counts differ, they differ on some cycle, whose smaller count cannot exceed the smaller count for the whole exchange. Thus one cycle with the least `b` covers every threshold at risk. In the four tests, `k = 3` and `b = 1`. Only the threshold of two is at risk.
+
+**How do I find that cycle?** Traverse unread links either way. From row to column add the mark to a running sum at zero cost. Going back, subtract the mark and pay its value. Seek the cheapest closed walk with nonzero sum. Either direction around a cycle works when its counts differ. The cheaper pays the smaller count. Splitting a walk at repeated points preserves the sum and total cost. Some simple cycle must still have nonzero sum at no greater cost.
+
+1. For each start, queue the empty walk with sum and cost zero. Take walks from the front in order of increasing cost, allowing ties. At each endpoint keep the **first two distinct sums** encountered, including the starting zero. Discard repeated sums and any third sum. Stop when you take a nonzero return to the start or exhaust the queue. Take the least return cost over all starts.
+2. Extend each accepted walk by every incident link. Put free extensions at the front and the others at the back. Only the current cost and the next can be waiting. Save the preceding step to recover the walk.
+3. Why two? For a fixed continuation only one starting sum makes the final sum zero. Replace a discarded prefix by the same sum or one of two distinct sums already accepted there. At least one replacement still works at no greater cost. Repeat at the next step. This relies on allowing repeated points. Per start, each link is tried at most twice in each direction. With incident lists allow `O(v(v + m))` work and `O(v + m)` space, reusing it between starts.
+
+**For totals already received**, even a cycle may allow only one assignment. A zero row settles all its links. After subtracting known passes, check that each count lies between zero and the remaining number of links and that both overall counts agree. Give the rows these supplies and the columns these demands. Send one unit per pass, at most one per unread link. The integral flows meeting these totals are exactly the possible assignments.
+
+* **Find one assignment.** Start empty. Follow unused links from rows to columns and used links back. From a row still owing a unit, seek a path to a column still short. Flip usage along it. Repeat. If stuck, check the reports. A complete assignment would supply such a path through the links on which the two assignments differ.
+* **Which names are certain?** Keep those directions. An unread result can change exactly when you can get back from the far end of its link to the near end. Flip that cycle. Conversely, any alternative differs by directed cycles. For many names at once find the strongly connected components. Only links within a component can change.
+* **How many in my group passed?** Minimize flow cost with link costs equal to the marks. Repeat with costs `1 − mark` and subtract this minimum from the remaining passes to obtain the maximum. Add known target passes to both bounds. A threshold remains open exactly when the lower bound falls short and the upper reaches it.
+
+An integer minimum-cost flow solver accepts this graph. For a small graph, flip directed cycles of negative cost, counting reversed links with opposite cost. Each improvement saves at least one, so at most `m` suffice. Without such a cycle no alternative can save anything. Allow up to `m` path searches and `m + 1` cycle tests per bound. For the latter use Bellman–Ford from an extra point with zero-cost links to every point, at most `v + 1` scans of the enlarged link list per test. For further restrictions on which cases can pass together, bounds still enclose the answer. Check attainability under the actual restrictions (§4.4.1).
 
 ##### C.29.1:4.4.2 - How far should I count if results can be withdrawn?
 
@@ -75701,6 +75721,7 @@ The working problem is reuse of mathematical consequences across accounts at a c
 | [Beate Bollig, *On the Minimization of (Complete) Ordered Binary Decision Diagrams*, p. 4](https://eccc.weizmann.ac.il/report/2014/167/download/#page=4) and [Florian Renkin et al., *Effective Reductions of Mealy Machines*, Definitions 5–7 and Theorem 1](https://arxiv.org/pdf/2206.10228#page=5). | A single colouring can save space at one break. Repeated updates also require compatible successors. Ordered diagrams relate retained distinctions to functions of the remaining variables. Machine reduction treats groups and their successors together. | **Adapt** these grounds in §4.4 for one exact final answer and a separate limit at each break. The filling argument there works for a fixed finite input length. It can require many trials and does not minimize the cost of performing the updates. |
 | Jan Chomicki, [*Preference Formulas in Relational Queries*](https://cse.buffalo.edu/~chomicki/papers-tods03.pdf#page=22) (2003), Theorem 6.4, and [*Semantic Optimization Techniques for Preference Queries*](https://cse.buffalo.edu/tech-reports/2005-22.pdf#page=15), Theorem 4. | Testing the returned set can settle one decision. A rule for moving a selection ahead of the operation that retains undominated records (winnow) must cover the permitted inputs. | **Adapt** the commutation test in §4.3.1. Respect restrictions on the sets that can occur. The fixed-set test, the repair with marks and the use of later requests to recover the order follow from the arguments given there. |
 | Aleksandra Slavković, Xiaotian Zhu and Sonja Petrović, [*Fibers of multi-way contingency tables given conditionals*](https://doi.org/10.1007/s10463-014-0471-z) (2015), abstract. They study tables compatible with constraints and bounds on their entries. | For totals already in hand, compare the compatible tables. Before choosing which totals to retain, we want to rule out every ambiguity that could reverse a later decision. | **Adapt** the question about compatible tables. The exchange argument in §4.4.1 derives the threshold test directly for unrestricted binary outcomes and given group memberships. |
+| [Cavenagh and Wright](https://arxiv.org/abs/1812.08282), defining sets for binary matrices. [Iwata and Yamaguchi](https://arxiv.org/pdf/1906.04062#page=3), paths with nonzero label. [Kruskal's algorithm](https://algs4.cs.princeton.edu/43mst/index.php). [Network flow costs](https://courses.csail.mit.edu/6.854/21/Notes/n10-mincostflow.html) and [negative cycles](https://cp-algorithms.com/graph/finding-negative-cycle-in-graph.html). | A few entries can settle a particular table. A choice made before the totals arrive must work across tables. | In §4.4.1.1 **adapt** the completion question to a fixed selection of readings. **Use** a maximum weight forest for all identities and integer minimum-cost flow for a count under given totals. The threshold guarantee comes from §4.4.1. Here a walk can repeat points and costs can differ by direction. This allows the search with two distinct sums per point in §4.4.1.1. |
 | Gupta, Mumick and Subrahmanian, [*Maintaining Views Incrementally*](https://www.cs.columbia.edu/~gravano/Qual/Papers/13%20-%20Maintaining%20Views%20Incrementally.pdf#page=1), counting alternative derivations. Budiu et al., [*DBSP*](https://mihaibudiu.github.io/work/budiu-vldb25.pdf#page=7), Definition 15 on distinct values. | A report, a derivation and an observed trial can have different multiplicities. | **Adapt** incremental counting after identifying what counts once. §4.4.2 derives the cap and the need for identities from the permitted questions and notices. |
 | Yi et al., [*Efficient Maintenance of Materialized Top-k Views*](https://publish.illinois.edu/yuguo/files/2012/12/icde031.pdf#page=1), §1. Erlebach, Hoffmann and de Lima, [*Round-Competitive Algorithms for Uncertainty Problems with Parallel Queries*](https://drops.dagstuhl.de/storage/00lipics/lipics-vol187-stacs2021/LIPIcs.STACS.2021.27/LIPIcs.STACS.2021.27.pdf#page=8), §4. | Keep extra ranked items or resolve uncertain values across overlapping sets. | **Adapt** both in §4.4.2 to predicting just the maximum under withdrawals. The proof counts individual queries in the worst case, independently of refill costs or parallel rounds. |
 | [Hochbaum and Levin (2006), §2](https://doi.org/10.1016/j.disopt.2006.02.002) and [van Bevern et al., §1](https://fpt.akt.tu-berlin.de/homepage-hueffner/c-interval-cover-ipl15.pdf#page=1). [Li et al. (2026), §1](https://doi.org/10.1016/j.tcs.2026.115958). | Consecutive coverage gives a network formulation. When every position matters and intervals cost the same, a direct choice suffices. Partial coverage lets the solver choose which positions to cover. | **Use** interval multicover in §4.4.2 after deriving the demand from the permitted losses. The exchange uses the obligation at the current position. It cannot decide which positions to give up. |
@@ -94446,7 +94467,7 @@ Compare keeping separate ways with one way that takes the relevant condition as 
 
 This is the useful connection in a MAP-Elites-style construction. A higher global score no longer expels every other kind of behavior. The group's winner remains the best retained candidate under that comparison, with its stated limits. The [original MAP-Elites algorithm, §3](https://arxiv.org/pdf/1504.04909), supplies that grid arrangement. The same receiving question can warrant neighborhoods, several retained candidates or a direct small set instead.
 
-Selecting parents and retaining results answer different questions. Uniform parent selection gives each retained candidate an opportunity but dilutes that opportunity as the collection grows. Bias toward parents whose recent variations improved the collection can focus work, but that success depends on the current collection and attempted operators. Preserve an affordable way to examine an uncertain region when its possible continuation matters. Retention alone supplies no opportunity if a parent is never selected or all its descendants are filtered out.
+Selecting parents and retaining children are different choices. Uniform selection gives each retained parent a chance that falls as the collection grows. Favoring recent success can focus work, but admissions depend on the collection and the operators tried. After moving a boundary, [whose trials should you count](https://fpf.tools/C.40:4.12.1)? If a parent is never selected or all its descendants are filtered out, keeping it alone cannot help.
 
 **Preserve exploration without confusing it with present quality.** A low-scoring intermediate may support a useful later change. Protect its material and a bounded opportunity to investigate that continuation. When the eventual use is unsettled, the reason can be an intelligible exploratory question about a region or kind of behavior; it need not assert the value of a particular unknown descendant. Stop when the question no longer warrants its burden.
 
@@ -94490,6 +94511,32 @@ For a combined stateful way, follow the history performed. A component that was 
 If the components themselves need further development, use their participation in complete ways to guide it. Assemble compatible combinations, perform and judge each whole, and associate its outcome with the participating versions, partners and connection. Compare a proposed component change with the incumbent in common relevant combinations; try other partners when a complementarity question warrants it. A component that performs poorly alone can be useful in such a combination. Conversely, a better isolated component can make the whole worse. An average over its sampled participations is evidence for those combinations, not an intrinsic value or an isolated causal contribution. Reexamine the affected wholes when partners or the selector change. This feedback can favor complementary parts, but does not guarantee that diversity will maintain itself.
 
 Return the material and supported continuation, including a sufficient direct answer when the larger arrangement adds no worthwhile result. Count generation, repeated examination, learning or selector development, storage, recovery and recurring use. Retiring active development can leave inexpensive useful material retained; an obsolete or unaffordable continuation can justify retiring that retention too. The difference made in practice is that a developer can reproduce how useful alternatives survive, how they are used again and which connection a changed condition reopens.
+
+##### C.40:4.12.1 - Which parents can replace one another?
+
+*What can each parent produce? Which change can I choose and carry out? If I keep one parent, can I still make the next change from the result I actually get?*
+
+Two parents can meet the same criterion, even match in every feature used for selection, and leave different continuations (§5.15). Start with the missing change. If renaming the parts carries every permitted edit to a permitted edit with the corresponding result, and back, carry a whole sequence across one edit at a time ([C.29.1 §4.3](https://fpf.tools/C.29.1:4.3)). Does the renaming also carry the right to edit a particular part ([C.3.5 §9](https://fpf.tools/C.3.5:9))?
+
+**One goal already known.** Suppose you have a finite graph of the actual choices. A point gives the material and everything needed to determine its subsequent opportunities. Each arrow gives one selectable edit with its result, at unit cost. A child you can deliver but cannot use as a parent may be a goal. Give it no further edits. If the whole collection determines this, use collections as points.
+
+Mark the goal states zero. From each layer give the next number to every unmarked point with an arrow into that layer. Each first mark is the least number of edits needed. Any shorter route would have entered an earlier layer. Keep a next edit towards the goal at each mark. With incoming lists, one scan of points and arrows suffices. Keep a starting point with the lowest mark if only the shortest route matters. If no starting point is marked, look for an edit into the marked region or another starting point. Unmarked means unreachable only with complete coverage.
+
+**The next edit may be chosen later.** To preserve the available kinds of edit and where each can lead at every step, label each arrow by the kind of edit. The developer must be able to choose the actual arrow within that kind. Begin by grouping points with the same required observations.
+
+1. For each point list the distinct pairs (edit label, group reached). Include an empty list for a dead end. Split each group by equality of these sets. Ignore order. Use the old groups throughout the round.
+2. Repeat to stability, or for just the number of edits to be protected. The initial groups separate observations. A first split exposes a difference in moves to them. A later split can trace back to a difference several changes away. Use it to find the missing edit, permission or intermediate.
+3. At stability any member of a group can match a step from any other into the same next group. **From the actual result**, find its own matching step. This proves preservation for every finite sequence. For a fixed horizon, after each edit use the groups from one round earlier. They match the remaining number of steps. No grouping with the required observations and this matching property can avoid any split. Inductively, matching into its own groups also matches into the coarser groups of the preceding round.
+
+For `n` points and `m` arrows, allow at most `n` rounds including the last check. For a small graph, sort the pairs in each list, remove duplicates and compare lists within each group. Pairwise comparison scans each list at most `n` times per round. Budget for storing the graph and obtaining the arrows first. If only positive records survive, a missing arrow can mean that no one tried the change. Protect the distinct parents pending inquiry or rely on verified routes only.
+
+This comparison preserves selectable alternatives. Sampling a child, matching the chance of obtaining it, and acting without knowing which parent you have are different questions. To use this result after handover keep the working material or a way to reconstruct it and the means to perform the matching edits.
+
+**Which parent should I try after moving group boundaries?** Return to the trials in §4.12. Suppose every attempt changes one parent and the selection rule uses past admissions. Assign each attempt to the **new group of the parent actually tried**, even for a parent long since displaced. Recover its features at selection, before the edit. Count success by whether its child entered the collection **at that attempt**. If the same parent feature determines all new intervals along one axis, keep attempts and successes at each distinct parent value. Sum within the new intervals. Moving a boundary past just one value recovers its two numbers by subtraction, so exact answers at every such boundary require those distinctions.
+
+Suppose the rule now prefers the larger historical success fraction between two groups that both have an available parent and partition the attempts, with at least one attempt in each. Out of `n` attempts, `s` succeeded. The first group has `a` attempts with `x` successes. It wins outright exactly when `x/a > (s−x)/(n−a)`, or `nx > as`. Give ties to the second. Test just the threshold `⌊as/n⌋ + 1` for `x`. If it exceeds `a`, the first group cannot win. With two earlier breakdowns of the same attempts, [C.29.1 §4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) can settle this comparison even if individual outcomes are missing. Check that the competing histories really could arise under the old selection rule before declaring a loss.
+
+Recounting past admissions leaves the old search in place. To ask who would have been tried under the new rule, go back to the first possible change of choice (§4.8.3).
 
 ### C.40:5 - Archetypal Grounding
 
@@ -94729,9 +94776,13 @@ The retained sparse tile is 0101. It has two black cells and three transitions, 
 
 From 1101, flipping its last cell gives 1100: two black cells and one transition. It belongs to the sparse group and fails to replace 0101 there. Its parentage does not keep it in the dense group. This failed local replacement supplies no reason to discard the retained dense parent. The designer can choose a tile now or continue from either retained tile if another useful difference warrants the work.
 
-All sixteen tiles can be enumerated cheaply in this exercise. Doing so finds maximum quality 3 in the sparse group and 2 in the dense group. It also gives several tied candidates. Direct enumeration is therefore a sufficient alternative to an ongoing evolutionary search here. The example explains the local retention connection without claiming a need for expensive search.
+**Can we get the best tile directly?** Three transitions require alternating colors. Both alternating tiles have two black cells. Thus 0101 is best among sparse tiles and 1101 reaches the dense upper bound of two transitions. The reverse 1011 ties it.
 
-Now change the receiving request: the two kinds are tiles whose first cell is white and tiles whose first cell is black. Reclassifying the retained 0101 and 1101 puts one in each new group; the observed tiles themselves have not changed. Their prior black-count groups no longer answer the new request. The two retained qualities are still 3 and 2, but the dense-group winner's previous qualification does not show that it is best among first-cell-black tiles. The available enumeration finds 1010, quality 3, in that group, so 1101 is replaced for this receiving use. Retaining 1101 for some future density-sensitive use requires that separate reason. A note saying only “two groups filled” would hide this changed comparison.
+**Now group by the first cell.** The retained 0101 and 1101 still fill both groups. But the best black-first tile is 1010, with three transitions. A designer who can set every cell directly can supply it. Can our search?
+
+Suppose only retained parents can be changed, one flip per attempt. Keep only strict improvements in the child's group. A new tile must beat three transitions for white-first or two for black-first. Only 1010 can enter. It differs from 1101 in three cells and from 0101 in four. No first replacement is possible. Repeating the search with those parents cannot help.
+
+Suppose the supplier had also offered the tied dense tile 1011. Keeping that one instead would now let us flip its last cell to get 1010. With 1101, let the generator change three cells at once, or keep intermediate parents. For example, `1101 → 1001 → 1011 → 1010` uses single flips. The two intermediates each tie the black-first incumbent. The ability to use them changes the answer. Retain a dense winner separately if the old use continues.
 
 #### C.40:5.16 - Two good encoders need one real output history
 
@@ -94911,6 +94962,8 @@ In §4.11.2, compare [partition crossover](https://arxiv.org/pdf/2402.03918#page
 The newer line can develop the generator and its changes as well as its outputs. [DDE (2020), §3 and Discussion](https://arxiv.org/html/2003.04389v2) connects a learned encoding, archived examples and a mixture of exploratory operations. [Meta-evolved NCA (2024), Methods and Discussion](https://arxiv.org/html/2406.09020v2) evaluates a developing decoder through an inner search over encoded inputs; its learned regularities can also limit that search. [Self-Referential Graph HyperNetworks (2025), method and Discussion](https://arxiv.org/html/2512.16406v1) lets inherited parameters control the variation of copied networks while policy outcomes guide selection. Its demonstrated parameter variation leaves architecture mutation as future work and incurs substantial generation cost. **Adapt** the supported feedback and change relations, while choosing implementation for the receiving use and examining any claimed improvement. Reopen when a changed generator alters retained meanings, loses a needed continuation, or costs more than the direct alternative.
 
 For useful retained diversity in :4.12, **adapt** the production, local comparison and archive-reuse connection in [MAP-Elites (2015), §3](https://arxiv.org/pdf/1504.04909) and [Cully and Demiris's modular QD account (2017), §III](https://arxiv.org/pdf/1708.09251). The latter separates collection organization from parent selection and repairs an archive replacement that can erode the retained range. These historical algorithms supply constructions, not a universal requirement for grids or behavioral distance. [AURORA, §IV](https://arxiv.org/html/2106.05648), extends the line to learned descriptors and rebuilding the affected collection. [Extract-QD (2025), §§2–3](https://arxiv.org/html/2502.06585), adds budgeted reexamination, removal and reinsertion under uncertain quality and descriptors. **Adapt** those returns; the numerical parameters remain implementation choices. [Lin et al. (2026), §§2–3 and 5](https://arxiv.org/html/2602.00478v1) supplies a different set-optimization construction when differentiable quality and descriptors are available. A finite direct construction, or one conditioned way with its needed planner as in [Batra et al. (2024), §§2 and 4](https://arxiv.org/html/2407.17515v1), remains a cheaper alternative. The controller's storage bound does not establish the whole planner's cost. Reopen when changed descriptors, noise, lost intermediates or complete cost changes which collection and continuing operation are useful.
+
+Section 4.12.1 **adapts** [partition refinement for strong bisimulation](https://arxiv.org/pdf/2203.07158#page=4) to the developer's choice of edit. A [symmetry of the search problem](https://fai.cs.uni-saarland.de/hoffmann/papers/icaps17d-tr.pdf#page=6) can establish correspondence without listing all the states. For choosing parents, compare [counts per parent and per cell](https://arxiv.org/pdf/2104.08781#page=3) with [moving boundaries](https://arxiv.org/pdf/1904.10656#page=4). We derive what to keep when regrouping old attempts. The comparison by fractions uses no exploration bonus.
 
 For use of a population, **adapt** [Pardoe, Ryoo and Miikkulainen (2005), §§2–3 and 6](https://gpbib.cs.ucl.ac.uk/gecco2005/docs/p1379.pdf)'s ensemble construction, its state/history limit and the proposed development of components by outcomes of their combinations. **Adapt** [Tansey, Feasley and Miikkulainen (2012), §§2–3, 5.2 and 6](https://wesleytansey.com/tansey.gecco12.pdf)'s learning from locally useful examples with an explicit acceptability rule, learning groups and choice of whether acquired weight changes are inherited. Its foraging result does not rank inheritance arrangements for every changing environment. These historical neural implementations establish neither universal ensemble benefit nor transfer of a person's capability. Sections 4.7, 4.8 and 4.10 provide the relevant state, expert and human contribution conditions; :4.12 connects retained differences to the operation that uses them. Reopen when selector inputs arrive too late, component state no longer follows actual actions, teaching suppresses useful variation, or one sufficient way makes the combined arrangement unnecessary.
 
