@@ -1703,6 +1703,8 @@ I need to keep every example of a repair out of the place where I want to show t
 
 **What can a limit teach me?** [Separate scales](https://fpf.tools/C.29.PO:4.2.3) and [independent choices](https://fpf.tools/C.22.1:9) use [one search](https://fpf.tools/C.39.SMS:4.3.3). If every pair still works, [what new combination could reveal a hidden restriction](https://fpf.tools/C.39.SMS:4.3.4)?
 
+**Where did the lost possibility go?** A rule has been relaxed. Can I [derive a design the old generator still excludes](https://fpf.tools/C.39.SMS:4.4)? [Which part should I try replacing first](https://fpf.tools/C.40:4.11.1)? If [one grade now hides a difference](https://fpf.tools/C.29.PO:4.2.3), can I still produce an example showing it?
+
 **Back to choosing a way to reason.** What did the tool let me vary? Which variation would force my alternatives to give different answers? Giving a learner that variation lets me see whether they can interpret the answer. To see how they devise a measurement, let them try before suggesting what to vary.
 
 **What does the order of the quantifiers tell me?** Let `r` map the facts `x` known about a case to a mark. The question is **not** an input to `r(x)`. If I know the question `q` when recording the facts, I can use it to select the mapping. Let `P(r,q)` mean that the mark made by `r`, together with `q`, determines the correct answer in every permitted case. Keep the same limit on the number of marks.

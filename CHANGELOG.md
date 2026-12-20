@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Which designs does the generator still rule out?
+
+After a requirement lapses, the search may keep excluding designs that would now pass. Even a record of every previous answer can hide a second reason for the same restriction.
+
+* [Construct a missing design from a rule of the generator or checker](https://fpf.tools/C.39.SMS:4.4). Reverse the test to find a design that could pass by mistake.
+* [Rebuild the choices for combining two methods](https://fpf.tools/C.40:4.11.1). A successor can try the new combination even if it has never appeared in the search.
+* [Decide which observations to keep](https://fpf.tools/C.29.PO:4.2.3) so a tutor can produce an example when a threshold changes. [Choose what to pass on for the next revision](https://fpf.tools/Library.Reference:7.3.3).
+
 ## 20 December 2026 — Can every pair work and the combination fail?
 
 A successor can repeat every earlier success and still lose a way of constructing a method. [Find a combination to try](https://fpf.tools/C.39.SMS:4.3.4) from the choices that recur in three working designs. Derive when pairwise checks suffice and how to build the whole from their witnesses.
