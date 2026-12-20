@@ -1701,6 +1701,8 @@ Take a question with the largest number of possible answers. If knowing its answ
 
 I need to keep every example of a repair out of the place where I want to show the search for a counterexample. What could occupy all those examples? First find how many different examples of repair I can get. Ask for that many and one example of finding. If the list fits, the extra example has to show finding without repair. Conversely any such example would fit alongside all the repairs. This assumes exact answers, an unchanged collection and no other constraints. [C.29.PO:4.2.3](https://fpf.tools/C.29.PO:4.2.3) shows when such answers let me build one scale. [C.29.1:4.4.1.3](https://fpf.tools/C.29.1:4.4.1.3) derives a description from which I could answer **every** list.
 
+**What can a limit teach me?** Which tests [force me to keep separate scales](https://fpf.tools/C.29.PO:4.2.3)? [The same search](https://fpf.tools/C.39.SMS:4.3.3) can reveal [which independent choices I can support](https://fpf.tools/C.22.1:9). What if everyone follows one rule?
+
 **Back to choosing a way to reason.** What did the tool let me vary? Which variation would force my alternatives to give different answers? Giving a learner that variation lets me see whether they can interpret the answer. To see how they devise a measurement, let them try before suggesting what to vary.
 
 **What does the order of the quantifiers tell me?** Let `r` map the facts `x` known about a case to a mark. The question is **not** an input to `r(x)`. If I know the question `q` when recording the facts, I can use it to select the mapping. Let `P(r,q)` mean that the mark made by `r`, together with `q`, determines the correct answer in every permitted case. Keep the same limit on the number of marks.

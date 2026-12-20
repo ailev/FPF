@@ -2,6 +2,15 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — What else can we build from a limit?
+
+A search that cannot find another pair can still tell us which tests force separate scales. [Use the two results together](https://fpf.tools/C.39.SMS:4.3.3).
+
+* [Build the scales and exhibit tests that cannot share one](https://fpf.tools/C.29.PO:4.2.3).
+* [Let specialists choose independently, then give them a common ranking](https://fpf.tools/C.22.1:9). Every option can stay available while the number of different answers they can give together falls.
+* [Check which preparations can be omitted](https://fpf.tools/C.39.SMS:4.6.1). A possibility can matter even when it cannot occur with the others.
+* [Find out what a successor needs to carry out a change](https://fpf.tools/C.32.MWA.PP:4.7.1). Knowing all the old assignments can still leave the next move undecided.
+
 ## 20 December 2026 — Who needs to learn to build the model?
 
 Everyone can use the model today. Who could still answer the question after the next change? Sometimes teaching two groups saves work even though teaching either one alone would add to it.
