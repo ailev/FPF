@@ -2,6 +2,13 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Who can change the search after the handover?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/99349ba7aab84a1540ce03a38a4a90170028cf98) shows where to resume a search after a change in evaluation. [Who can do the next part](https://fpf.tools/Library.Reference:1.1.5) if the supplier used to do it?
+
+* [Can one preparation cover all the changes](https://fpf.tools/C.22.1:7.1)? Find a change that defeats every proposal the old generator can make. [What did the successor work out before anyone showed them how](https://fpf.tools/C.22.1:9)?
+* [Every claim has a replication](https://fpf.tools/C.21:6.1). Did one team reproduce them all? With only the totals from several tests, [bound the number who qualified and decide what else you need to name one](https://fpf.tools/C.2.2:4.3.1).
+
 ## 20 December 2026 — Which choices can we revisit after a source withdraws?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/22e3c62ff056821cda4bba06e1b25ceea8d96058) shows how to recover an earlier state from later observations. [What if the comparisons that guided a search change](https://fpf.tools/Library.Reference:1.1.5)?
