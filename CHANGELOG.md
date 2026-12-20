@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Why did reversing the checks change the results?
+
+In the [preceding edition](https://github.com/ailev/FPF/tree/899ac396996f34a3e426567a17772e8a9bb269ad) you could put checks in an order that preserves both observations and the means to act. What if **both orders work, yet they give different results**?
+
+[Start with the cases that reached each test](https://fpf.tools/Library.Reference:1.1.6). With only the totals on the same cases and free pairing, you can [calculate the minimum number of conflicts with fixed answers](https://fpf.tools/C.26.1:4.4.1). If the question concerns cooperation, [find out whether anyone used the first result and in which decision](https://fpf.tools/C.26.2:4.3.1). Before spending scarce capacity on another observation, [work out how much the response will need](https://fpf.tools/C.26.3:4.5.1).
+
+With evidence for fixed answers but records from just one order, [bound the load after a switch](https://fpf.tools/C.26.1:4.4.1) and identify which skipped tests could still affect your decision. A revised search may also need proposals that the old search never generated.
+
+For questions that change subsequent answers, [derive a prediction about disagreement](https://fpf.tools/C.26:4.6) and find out which answers would distinguish two explanations that fit the same incomplete records.
+
 ## 20 December 2026 — Can we still act on the test result?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/8da411d35e951ad3bb317f9a15823a2e5af6a15d) asks how to secure a trial. Once it is allowed, [what will be left for the repair](https://fpf.tools/Library.Reference:1.1.6)?
