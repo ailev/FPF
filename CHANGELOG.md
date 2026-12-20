@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — What can we still do after the test?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/166b04736f760725f4d95c82e80434f0702da4b2) helps you reconsider a verdict. Before commissioning a new test, [try the next action](https://fpf.tools/Library.Reference:1.1.5). Two tests can reveal exactly the same thing and leave you with different choices.
+
+* [Compare the options after each test with acting now](https://fpf.tools/C.11:4.2.2). A [useful report](https://fpf.tools/C.11:5.1) can come from a test you should decline. Sometimes you can [settle the choice without pricing the test](https://fpf.tools/C.11.DUA:5.2).
+* [Find what the recipient must learn](https://fpf.tools/C.39:4.3.4). [Calculate the loss from combining readings](https://fpf.tools/C.11:4.2.2) in one message. An instruction can suffice for today's choice and leave too little to revise it.
+* [Preserve the next developer's ability to make the change](https://fpf.tools/C.40:5.15). Before discarding either of two repairs, [check what they achieve together](https://fpf.tools/C.43:5.1). Restoring a report helps little if the opportunity to act has gone.
+
 ## 20 December 2026 — Who qualifies under a revised rule?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/c555ea81b045cde099fed2e0d3afa51ea69c8281) helps you change a test behind a verdict. Before applying it to the old list, [ask who might never have reached the test](https://fpf.tools/Library.Reference:1.1.5).

@@ -372,6 +372,8 @@ Finally, follow the changed premise to the decision. A new interpretation can ca
 * Could the old result expire before we can use the new one? [B.1.4:2.1](https://fpf.tools/B.1.4:2.1) shows which change in order could close the gap. When the requirement changes, must the successor obtain another report, be able to order a particular test or [preserve the method used to derive the expected answer](https://fpf.tools/B.1.5:4.1)?
 * The test service returns the same answers in a different order. [Which results did the developer actually use](https://fpf.tools/B.1.5.EW:4.3)? Can we [keep the same parent for the next attempt](https://fpf.tools/B.1.5.RS:4.3) by waiting for more reports?
 
+**What could we still do after getting the answer?** One test leaves us free to use the part. Another gives the same reading and consumes it. [Compare both with acting now](https://fpf.tools/C.11:4.2.2). If the report goes to someone else, which distinctions must survive? If the [next edit](https://fpf.tools/C.40:5.15) becomes impossible, what must we secure before the test?
+
 **What else could we build from it?** A failure can tell us which parts to change. A trial we can no longer run may give us a reason to keep some of those same parts.
 
 * My method works. [What forced this choice](https://fpf.tools/B.5.RA:5.1)? [What must change together](https://fpf.tools/B.5:5.1)? If my successor can only select complete variants, [how many must I prepare](https://fpf.tools/C.39.RO:4.6)?
