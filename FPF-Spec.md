@@ -309,15 +309,15 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.2.1 | **`U.Episteme`: Constitution, Empirical Grounding, and Edition Relations** | Stable | Develop an account for the recipient’s work or recover what an existing account says. Identify one episteme through its exact claim content, EntityOfConcern and effective ReferenceScheme under EpistemeConstitutionRelation. Establish empirical grounding, edition, view, representation or publication through the relation required for the use. | **Builds on:** A.1, A.6.REL, A.6.0, A.6.5, A.7, C.29. **Coordinates with:** C.3.2, E.17.0, E.24.UK, E.24.PUB, A.10, B.3, G.11. |
 | C.2.P | **Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)** | Stable | Clarifies wording that leaves an episteme, publication, source-to-use, carrier, or use-disposition distinction unresolved. Recover the sentence's function and the missing distinction, then repair it or use the exact subject pattern; stop when that pattern and its current field are already clear. | **Builds on:** E.10, C.2.1, A.7, E.17.0, E.17, A.6.P, F.18. **Coordinates with:** E.8, E.12, E.17.AUD, E.17.EFP, E.17.ID.CR, A.10, A.15, A.20, A.21, B.3, C.11. |
 | C.2.2 | **Reliability R in the F–G–R triad** | Stable | *Keywords:* Reliability (R), warrant, evidence-bound, F–G–R, ClaimScope (G), support dependencies, qualitative synthesis, direct relation, Congruence Level (CL / CL^k / CL^plane), weakest-link limits, pathwise justification (PathId), TA/VA/LA lanes. *Queries:* "How strongly is this exact claim warranted for this use?", "Can its support be combined numerically, or should it remain a reasoned synthesis?", "What loss does the actual reuse relation justify?", "How many units passed both tests if I only have the totals?", "What is R in F–G–R?" | **Builds on:** C.2, A.2.6, C.2.3, B.3, B.1.3, C.3, F.9. **Coordinates with:** G.6, G.7, E.14, E.18. **Constrains:** any claim reuse whose actual changed scope, kind, plane, scheme, model use, source-local meaning, notation, or evidence basis changes `R_eff`. |
-| C.2.2a | **Language-State Chart over `U.CharacteristicSpace`** | Stable | *Keywords:* language-state chart, characteristic space, position claim, partial coordinates, formality, articulation, closure, representation, source and use conditions, local thresholds, episteme publication. *Queries:* "Which separate facet readings lie behind 'early', 'ready', or 'settled'?", "Does the next action need a chart position, and which conditions does it use?", "What is the language-state space in FPF?" | **Builds on:** A.19, E.10, F.18. **Used by:** C.2.LS, A.16, B.4.1, C.16.Q, A.6.A. |
-| C.2.3 | **Formality of an Episteme** | Stable | *Keywords:* Formality assessment, expression properties, partial order, local ordinal scale, proof, specification, language-state separation. *Queries:* "What is Formality F in FPF?", "How does F differ from articulation, closure, or source and use claims?" | **Builds on:** C.2. **Constrains:** all patterns referencing F-G-R or language-state facets. |
-| C.2.LS | **Language-State Facet Profile: Publish Readings and Use Conditions Together** | Stable | *Keywords:* facet profile, articulation, closure, representation factors, source and use claims, local thresholds. *Queries:* "How are language-state facets named together in FPF?", "What is a LanguageStateFacetProfile?" | **Builds on:** C.2.2a, C.2.4-C.2.7. **Coordinates with:** A.16. |
+| C.2.2a | **Language-State Chart over `U.CharacteristicSpace`** | Stable | *Keywords:* language-state chart, characteristic space, position claim, partial coordinates, formality, articulation, closure, representation, source and use conditions, local thresholds, episteme publication. *Queries:* "Which old readiness verdicts settle a new decision?", "Which separate facet readings lie behind 'early', 'ready', or 'settled'?", "Does the next action need a chart position, and which conditions does it use?", "What is the language-state space in FPF?" | **Builds on:** A.19, E.10, F.18. **Used by:** C.2.LS, A.16, B.4.1, C.16.Q, A.6.A. |
+| C.2.3 | **Formality of an Episteme** | Stable | *Keywords:* Formality assessment, expression properties, partial order, local ordinal scale, proof, specification, language-state separation. *Queries:* "Can we run the test or change it from this specification?", "What is Formality F in FPF?", "How does F differ from articulation, closure, or source and use claims?" | **Builds on:** C.2. **Constrains:** all patterns referencing F-G-R or language-state facets. |
+| C.2.LS | **Language-State Facet Profile: Publish Readings and Use Conditions Together** | Stable | *Keywords:* facet profile, articulation, closure, representation factors, source and use claims, local thresholds. *Queries:* "Can we apply a revised alarm rule to old alerts?", "How are language-state facets named together in FPF?", "What is a LanguageStateFacetProfile?" | **Builds on:** C.2.2a, C.2.4-C.2.7. **Coordinates with:** A.16. |
 | C.2.4 | **Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?** | Stable | *Keywords:* articulation explicitness, AE0–AE5, semantic branch, stable cue, branch-appropriate expression, receiving use. *Queries:* "Is the meaning explicit enough for the receiving pattern?", "What is still missing between a stable cue and a complete branch-appropriate expression?", "How does articulation differ from formality and reader-specific structural recovery?" | **Builds on:** C.2.2a. **Coordinates with:** C.2.LS, A.16. |
 | C.2.5 | **Language-State Closure Degree — How Fixed Is the Current Candidate Space?** | Stable | *Keywords:* closure degree, CD0–CD5, candidate-space closure, route space, frame space, reopen, settledness. *Queries:* "How fixed are the current candidates, routes, or frames?", "What remains open, and what would justify reopening?", "How does closure differ from articulation and warrant?" | **Builds on:** C.2.2a. **Coordinates with:** C.2.LS, A.16. |
 | C.2.6 | **Sources, Evidence and Conditions for Using an Episteme** | Stable | *Keywords:* provenance, evidence use, bodily observation, model derivation, document access, operator interaction, changed use. *Queries:* "What produced this claim and what supports it?", "What must remain available for its intended use?", "Which conclusion or action changes when a source or use condition changes?" | **Builds on:** C.2.1, C.2.P, A.2.4, A.10; A.6.6 and A.6.P for relation recovery. **Coordinates with:** C.2.2a, C.2.LS, C.2.7, A.16, F.9. |
-| C.2.7 | **`LanguageStateRepresentationFactorBundle` — How Is the Representation Organized?** | Stable | *Keywords:* representation factors, locality, sparsity, symbolicity, factor bundle, representation organization. *Queries:* "How does FPF describe representation factors in language-state work?", "What is the representation-factor bundle?" | **Builds on:** C.2.2a. **Coordinates with:** C.2.LS, C.2.6. |
+| C.2.7 | **`LanguageStateRepresentationFactorBundle` — How Is the Representation Organized?** | Stable | *Keywords:* representation factors, locality, sparsity, symbolicity, factor bundle, representation organization. *Queries:* "Which positions must we record before the rule is known?", "What is the representation-factor bundle?" | **Builds on:** C.2.2a. **Coordinates with:** C.2.LS, C.2.6, C.2.8. |
 | C.2.8 | **`ExtractableStructuralInformation` — Structure This Reader Can Recover** | Stable | *Keywords:* extractable structure, reader preparation, bounded observer, structural information, epiplexity, description comparison, reading budget. *Queries:* "How much selected structure can this reader recover?", "Can they recover the connections together?", "How does structural amount differ from explicit articulation or reading effort?" | **Builds on:** A.17, A.18, C.2.1, C.16. **Coordinates with:** C.2.4, C.29, C.33, A.6.3.NAR, E.17.EFP; A.2.2 and E.23.CDI when recovered Method structure must be used or acquired. |
-| C.2.P.DR | **Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)** | Stable | Repairs declarative-shape overread by separating the visible expression or artifact, the exact current direct object or relation, an exact representation/correspondence use or `none`, and what the interpreted content warrants for the disputed decision or action. Applies to graph and evidence paths, queries, dashboards, schemas, formal substrates, method descriptions, publication faces, tables, and pattern relations; uses four plain questions and exact direct owners. Procedure/code/solver/recipe form establishes no `U.MethodDescription`; required or desired change remains claim content, while an actual `U.Transformation` needs its independent A.3.4 basis. | **Builds on:** C.2.P, E.10, E.10.ARCH, F.19, C.29, C.2.1, A.3.1, A.3.2, A.3.4. **Coordinates with:** E.18, E.18.1, A.10, E.17, A.6.1, E.20, A.15.1, A.15.2, C.16, A.19, A.21. |
+| C.2.P.DR | **Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)** | Stable | What can a developer safely change on the strength of a query plan, solver file or dashboard? Does a graph path prescribe work or an evidence path grant permission? Has anyone performed the operations listed in the table? Separate the expression, the object or relation, any representation use and the disputed inference. What would justify skipping a search branch after priorities change? Keep claims about a method description, a plan and a performed change distinct. | **Builds on:** C.2.P, E.10, E.10.ARCH, F.19, C.29, C.2.1, A.3.1, A.3.2, A.3.4. **Coordinates with:** E.18, E.18.1, A.10, E.17, A.6.1, E.20, A.15.1, A.15.2, C.16, A.19, A.21, C.18. |
 | C.3 | **Kinds, Intent and Extent, and Typed Reasoning** | Stable | *Keywords:* admitted U.Kind individual, membership distinction, KindSignature, admissibility, true/false/unknown judgment, optional extension, SubkindOf preorder, distinct-kind KindBridge. *Queries:* "What must count as one member for this use?", "What makes this the same kind?", "Is this candidate applicable before I judge it?", "Did the kind definition change, or only its locality, declaration, scheme, or slice?" | **Builds on:** A.1, A.2.6, C.2.1, E.24.UK. **Coordinates with:** C.3.1, C.3.2, C.3.3, F.9. |
 | C.3.1 | **Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)** | Stable | *Keywords:* kind identity, membership criterion, continuity, U.SubkindOf direct relation, criterion entailment, closed finite domain, preorder, classification equivalence, participant-determined occurrence. *Queries:* "What makes this subkind relation obtain?", "Can the subkind relation hold in both directions while the kinds remain distinct?", "Does this declaration change preserve the same kind?" | **Builds on:** A.1, A.2.6, A.6.REL, C.2.1, E.24.UK. **Prerequisite for:** C.3.2, C.3.3. |
 | C.3.2 | **Kind Intent, Membership Judgment, and Extension** | Stable | Governs one `KindSignature`, a pre-judgment `admissible` \| `not-applicable` result, a `true` \| `false` \| `unknown` judgment only for an admissible candidate, and an optional extension for a named set-consuming use. Evidentiary use alone creates no criterion condition, while a directly criterion-bearing episteme, status, relation, or publication occurrence remains under its own pattern. *Queries:* "May this candidate be judged here?", "What directly makes it count?", "Can I settle the total without identifying every member?", "How do I keep support, judgment, guard, and extension separate?" | **Builds on:** C.3, C.3.1, A.6.0, C.2.1, A.2.6. **Coordinates with:** C.3.3, C.3.4, C.29, A.14, E.24.UK. |
@@ -371,10 +371,10 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.28.MR | **Derive an Intervention Consequence by Mechanism Replacement** | Stable | Use when a causal model is available and a changed mechanism must be followed to its consequence. Replace the targeted equation, retain the other mechanisms and input law, and derive a value, distribution, contrast or useful bound. *Queries:* "What follows if this rule is replaced?", "Which equations stay in place while their output values change?", "Is the intervention outcome determined when the baseline is not?", "What later feedback must be represented?" | **Coordinates with:** C.28, A.3.3.TR, B.5.MPC, B.5.RR and C.29.1. |
 | C.29 | **Mathematical Lens Use** | Stable | Use when a mathematical representation could expose a needed relation, invariant, obstruction, approximation or resource limit, or when a result is being carried beyond the representation's supported use. Construct the correspondence, derive a consequence and return its meaning and limits to the working question. *Queries:* "Which mathematical construction answers this question?", "What does it preserve or lose?", "What changes in the project if this consequence holds?" | **Builds on:** A.1.1, A.6.P, A.6.RCD, A.3.3, A.19, A.10, A.15, B.3, C.16, E.17.EFP, E.17.ID.CR, A.6.3.RT, A.6.3.CSC and F.9. **Related Methods:** C.29.1, C.29.2, C.29.3 and C.29.BB. **Coordinates with:** B.5.MPC, C.26, C.28 and C.39. |
 | C.29.1 | **Mathematical Result Transfer** | Stable | Use when an operation or result must be carried from one mathematical account to another. Compare performing then mapping with mapping then performing, test representative choice and recover a transferable consequence, a bound or a repair. *Queries:* "Does this summary preserve the operation and its permissions?", "Can I update my note after erasing its source?", "Can two represented cases give different answers?", "Which trials suffice for the next decision?", "Could one more check settle the choice?", "How many records must I keep if a source can withdraw?", "Which reports should I keep before I know the test?", "Can we filter before comparing alternatives?", "Which groups should we count to test a later threshold?", "Can I stop counting if a result may be withdrawn?", "How many groups do the reports need to prove a limit on a sum?", "Does the receiving answer correspond to a feasible source action?" | **Coordinates with:** C.29 for the representation question, B.5 for construction and argument recovery, A.3.3 for retained state, and A.6.3.RT for expression under a scheme. |
-| C.29.2 | **Computational Formulation** | Stable | Use when the required answer or available computing means are known, but the state, operations and obtaining procedure are not yet connected. Construct a computation, establish the claimed result and estimate the resources its use consumes. *Queries:* "How can these relations yield the newly requested unknown?", "Which representation makes the computation feasible?", "What accuracy or probability guarantee does this procedure provide?" | **Coordinates with:** C.29.1 for result transfer; C.29.3 for realization; A.3.3 for state; A.6.3.RT for notation; C.39 and C.40 for a missing construction. |
+| C.29.2 | **Computational Formulation** | Stable | Use when the required answer or available computing means are known, but the state, operations and obtaining procedure are not yet connected. Construct a computation, establish the claimed result and estimate the resources its use consumes. *Queries:* "Will finer approximations ever settle the comparison?", "How can these relations yield the newly requested unknown?", "Which representation makes the computation feasible?", "What accuracy or probability guarantee does this procedure provide?" | **Coordinates with:** C.29.1 for result transfer; C.29.3 for realization; A.3.3 for state; A.6.3.RT for notation; C.39 and C.40 for a missing construction. |
 | C.29.3 | **Computational Realization** | Stable | Use when a computation and a candidate executing system are available but their connection is unsettled. Relate preparation, system operation and readout; compare the interpreted result with the required equality, bound or behavior. *Queries:* "What does this command make the system do?", "Do range, timing or shared state invalidate the result?", "Do correct individual outputs compose into the required joint result?" | **Coordinates with:** C.29.2 for computation, A.6.1 for realization, A.3.3 for state, C.16 for observation, and B.5.MPC for the joint physical question. |
 | C.29.BB | **Construct a Balance across a Boundary** | Stable | Use when a changing total must be related to transfers, production and removal. Choose an additive quantity and included parts, combine compatible accounts and revise them when the boundary changes. *Queries:* "Which transfers cross this boundary?", "What changes when the connector is included?", "Can a bound settle the question without measuring every term?" | **Coordinates with:** A.3.3.TR for state change, C.29.1 for aggregation, C.29.2 for computational preservation, E.18.2 for flow descriptions, and C.11.DUA for further inquiry. |
-| C.29.PO | **Establish What an Order Allows You to Conclude** | Stable | *Keywords:* partial order, level, grade, rank, ladder, rung, scaleless, scale-free, composition scale, scale invariance. *Queries:* "Which cases can I leave out?", "Which sequences can we still rule out?", "Is this pair comparable?", "Does a higher grade cover this task?", "What stays the same across scales?" | **Builds on:** C.29, B.5.MR, A.18. **Coordinates with:** A.19, E.10, C.30.STRAT, C.28, C.18.1. |
+| C.29.PO | **Establish What an Order Allows You to Conclude** | Stable | *Keywords:* partial order, level, grade, rank, ladder, rung, scaleless, scale-free, composition scale, scale invariance. *Queries:* "How many scales do our checks need?", "Which properties must I still check?", "Which cases can I leave out?", "Which sequences can we still rule out?", "Is this pair comparable?", "Does a higher grade cover this task?", "What stays the same across scales?" | **Builds on:** C.29, B.5.MR, A.18. **Coordinates with:** A.19, E.10, C.30.STRAT, C.28, C.18.1. |
 | C.30 | **Architecture and Selected-Structure Adequacy** | Stable | *Keywords:* grounded architecture, ArchitectureRelation, ArchitectureClaim, ArchitectureOf@Context, selected structure, actual and candidate architecture, architecture question, next architecture move. *Queries:* "Which holon and actual or candidate structure are we reasoning about?", "How does the organization of the whole account for the required result, and what would establish that it actually works this way?", "When does the question need description work or candidate synthesis?" | **Builds on:** A.22, C.2.1, A.6.3, A.7, E.17.0, E.17, E.10.D2, F.18. **Coordinates with:** C.30.AD, C.30.ASV, A.6.F, C.30.TFS-REL, C.30.LCA, C.30.ILC, C.32, C.32.MLAO, C.32.CONWAY, C.32.PAD, C.32.ADR, C.32.ADA, C.29, C.16, C.25, C.28, A.19.CPM, A.19.SelectorMechanism, C.18, C.19, G.5, C.11, A.10, B.3, A.20, A.21, A.15. |
 | C.30.AD | **Architecture Description Adequacy** | Stable | *Keywords:* architecture description, ArchitectureDescription, multi-view description, viewpoint conformance, cross-view correspondence, source return, freshness, specification use. *Queries:* "What must this description let its recipients explain or decide, and which structures and sources does that require?", "Can these views be combined or reused for this architecture move?", "When must work return to a source or refresh the description?" | **Builds on:** C.30, C.30.ASV, A.22, A.7, A.6.3, E.17.0, E.17.1, E.17.2, E.17, C.2.P, E.10, E.10.ARCH. **Coordinates with:** C.30.P, C.30.TFS-REL, C.30.LCA, C.30.ILC, C.32, C.32.MLAO, A.19.CPM, A.19.SelectorMechanism, C.18, C.19, G.5, C.11, A.6.F, A.6.M, C.29, C.16, C.16.P, A.10, B.3, A.20, A.21, A.15, C.28, E.8, F.18. |
 | C.30.AD.BA | **Built-Asset Architecture Description and Reference Designation** | Stable | Use BIM, IFC, asset registers, digital-twin views, handover tables and ISO/IEC 81346-style reference designations to identify what the architecture description says about the asset and which use its grounds support. | **Builds on:** C.30, C.30.AD, C.30.ASV, A.22, E.17. **Coordinates with:** A.6.F, A.6.M, C.30.TFS-REL, C.30.LCA, C.30.ILC, A.10, B.3, A.20, A.21, C.11, C.28. |
@@ -56531,13 +56531,9 @@ F.9 is used only for an actual semantic correspondence between distinct local me
 **Used by.**
 `C.2.LS`, `C.2.3`, `C.2.4`, `C.2.5`, `C.2.6`, `C.2.7`, `A.16.0`, `A.16`, `A.16.1`, `A.16.2`, `B.4.1`, `B.5.2.0`, `F.9.1`, `A.6.P`, `C.16.Q`, `A.6.A`.
 
-**Use this pattern when.** Routing, comparison or publication needs a language-state position, a comparison on declared Characteristics and Scales, or an evaluation of a slot predicate. Recover the separate readings and conditions hidden by labels such as `early`, `ready` or `settled`.
+**Use this pattern when.** A comparison, routing or publication decision depends on what “early”, “ready” or “settled” means. A polished document may leave the claim open. A rough cue may already justify inquiry.
 
-**First question.** Which expression, articulation, closure or representation readings can change the next action, and which source or use conditions must be stated beside them?
-
-**What goes wrong if missed.** Teams flatten the relevant Characteristics, source and use conditions, grounds for assessment and publication lane into one maturity adjective. A polished document can then look ready although the claim is still open, or a useful early cue can be rejected because it is not yet polished.
-
-**What this buys.** A recoverable position claim that shows the distinctions needed by the next action while keeping the episteme publication separate from its grounds, publication form and carrier.
+**Which readings change the next action?** Recover the expression, articulation, closure or representation properties it needs, their grounds and any separate source or use conditions. If only the earlier decision survives, start at §4.10.
 
 ### C.2.2a:0 - First useful chart
 
@@ -56549,20 +56545,14 @@ When a chart position is needed, make the following content recoverable; a row i
 - any local threshold used by the named next action and whether the readings meet it, fail it, or leave the result undecided;
 - publication form, face, or carrier only when that distinction changes interpretation, preservation, or the next action.
 
-**Filled example.** `Pump-alert-17` is the alerting episteme publication being positioned. Its affected asset and discrepant reading are visible, but the claim structure is not yet complete; rival diagnostic routes remain open; the alert enters the operator's acknowledgement-and-check procedure; and its representation mixes text with telemetry. Formality is omitted because the present routing decision does not depend on it. The grounds are trace `T-17` and operator note `N-4`. The local rule permits routing to the diagnostic-question seam once the affected asset and discrepant reading are explicit. Form, face, and carrier are omitted because none changes that decision.
+**Example.** Alert `Pump-alert-17` identifies the asset and discrepant reading. Under the local rule these suffice to send it for a diagnostic question. Trace T-17 and operator note N-4 show an incomplete claim, open diagnostic alternatives and a mix of text and telemetry in the operator’s acknowledgement and check procedure. This decision needs no formality grade or carrier details.
 
-**Sufficient result and non-use.** Use an ordinary account, a direct facet reading or an existing chart directly when it supplies the distinctions, grounds and conditions required by the receiving use. Where that use needs a chart position, comparison or predicate evaluation not yet supplied, declare or reuse the needed chart basis and state the missing readings or result.
-
-**Practical result.** The position account helps the practitioner decide whether to continue, stop, or route the publication to the pattern that governs the next question; it does not itself authorize that action.
+**When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the decision needs them. The position informs the decision. Authority to act has its own grounds.
 
 ### C.2.2a:1 - Problem frame
-In engineering, inquiry, operator, and management practice, teams often need to say where a `U.Episteme` publication stands before it has reached an endpoint subject pattern. That publication may appear through several cue-bearing, route-bearing, or endpoint-bound publication forms. The chart claim remains about the `U.Episteme` publication rather than about a local alias or a carrier lane.
+Practitioners often need to place a published `U.Episteme` before they know which subject pattern will use it. A disturbance, bodily tension, model output or discrepancy with telemetry can prompt the assessment or supply evidence for it. The question here concerns the episteme.
 
-Reusable arrangements or notations for cue packs, routed cue sets, abductive prompts, typed route-bounded projection publications, partial normal forms, and endpoint records are publication forms. A completed cue or record can express the episteme being assessed; its arrangement does not determine its chart position. An MVPK face is a selected publication form under E.17; it remains separate from the episteme, publication occurrence and carrier under E.24.PUB.
-
-By contrast, a service disturbance, a model-vs-observation discrepancy, a bodily tension, a telemetry trace, a model output, or a carrier document may trigger, witness, or carry that episteme, but none of those is itself a coordinate in the space.
-
-Practitioners still have to determine the relevant readings, any threshold used, the publication form needed and the claims those readings support. Labels such as `raw`, `early`, `settled`, or `ready` can hide these separate values and decision conditions.
+A cue pack, routed cues, abductive prompt, typed projection, partial normal form or endpoint record can express that episteme. Distinguish the completed record from the reusable arrangement or notation. Neither the form nor a change of carrier determines the chart reading.
 
 ### C.2.2a:2 - Problem
 When relevant facets and use conditions remain implicit:
@@ -56592,13 +56582,7 @@ The space declaration identifies the chart and makes its basis, optional overlay
 Changing a slot's Characteristic, Scale or position requires a changed space declaration under A.19. Revising a reading changes the position claim and can use the same space. Changing a threshold changes the predicate under A.19:5.1.8. Changing only the form or carrier of these unchanged contents changes neither the space, reading nor predicate.
 
 #### C.2.2a:4.1 - Core use
-Use the declared chart to answer five questions:
-
-- which basis slots define where the episteme stands;
-- what a position claim in that chart means;
-- which thresholds are locally declared over those slots;
-- what comparisons are admissible without cross-facet collapse;
-- and how the same position claim stays distinct from the publication form expressing it.
+Start with the next use. Select the slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
 
 #### C.2.2a:4.2 - Position reading under `A.19`
 A language-state position is a partial, slot-explicit coordinate claim in the declared language-state `U.CharacteristicSpace`.
@@ -56622,40 +56606,20 @@ The selected basis slots together define the chart under A.19. Each Characterist
 C.2.6 supplies the source, evidence, access and action-condition account needed beside the coordinates. That account contributes no slot by itself. A local summary contributes a slot only when its one aspect and Scale are defined under C.2.6:15.1 and A.18/A.19; changing that basis requires an explicit chart change.
 
 #### C.2.2a:4.4 - Position, grounds and publication
-Keep the positioned episteme publication separate from the grounds for its assessment and from its publication form and carrier:
-
-- **positioned episteme publication** - the `U.Episteme` publication whose current position is being claimed;
-- **grounds / witnesses** - disturbances, discrepancies, traces, model outputs, bodily tensions, exemplars, or contrasts that justify the current reading;
-- **publication forms** - arrangements or notations used for publications such as cue packs, prompts, typed projections, partial normal forms and endpoint records; an MVPK face is a selected publication form, identified when that distinction matters;
-- **carriers** - physical or digital media, such as a paper sheet, file or console display, that bear the selected form.
-
-C.2.2a governs the coordinate reading of the position claim. Keep that claim distinct from its grounds, publication form and carrier. C.2.6 also distinguishes a reading's derivation from evidence for its target claim and from the conditions under which someone uses it.
+What does the assessor position? Which disturbance, trace, discrepancy, model output, bodily tension, example or contrast supports the reading? Where can the recipient find it? Keep the published episteme, grounds, reusable form (including any E.17 MVPK face), publication occurrence and physical or digital carrier distinct (E.24.PUB). C.2.6 separates the derivation of a reading, evidence for a claim and conditions of use.
 
 #### C.2.2a:4.5 - Position publication rule
 
-A published position identifies the episteme publication, states the facet readings relevant to the present use, and gives their grounds. A decision-relevant unknown is stated as `unknown`; unrelated facets need not be filled merely to complete a form.
-
-For a movement, routing, comparison or endpoint use, name the receiving action and any language-state threshold it uses. If that action also requires a source, evidence or interaction condition, state or cite its predicate beside the facet readings; the condition does not become a Coordinate by being included in the same account. Add publication form, MVPK face, carrier, or SCR/RSCR lane only when that distinction affects interpretation, preservation, distribution, or the next action.
-
-The position is reviewable when the named or inherited episteme publication, relevant readings, grounds, and any relied-on threshold are recoverable, and when any form, face, or carrier mentioned remains distinct from the positioned episteme publication. A polished note or better carrier does not by itself prove a new chart position.
+Identify the edition, relevant readings and grounds (§0). Mark a consequential unknown. For a move, comparison, routing or endpoint decision, state the receiving action, its threshold if any, and any separate source, evidence or interaction predicate. Cite applicable declarations when available. Include form, MVPK face, carrier or SCR/RSCR lane where it affects interpretation, preservation, distribution or the next action.
 
 #### C.2.2a:4.6 - Non-substitution of `F`
-The formality assessment supplies the selected expression Characteristics, each with its own basis slot. A justified local summary may occupy one slot; a multi-property profile does not. These readings describe only the expression properties selected under C.2.3.
-
-A conforming account shall not infer:
-
-- closure from formality alone;
-- source or use relations from publication-face format alone;
-- representation factors from articulation alone;
-- or routing admissibility from a lone `F` statement.
-
-Where operationally meaningful thresholds exist, they must be published on the relevant slots rather than being disguised as informal `F` sublevels.
+A formality profile contributes one slot per selected Characteristic. A justified local summary can supply a single slot (C.2.3). Name any further reading the action uses. Formality alone settles neither closure nor routing. Assess source and use relations independently of the publication face, and representation factors independently of articulation.
 
 #### C.2.2a:4.7 - Position versus publication form
 Identify the expression or component whose properties supplied each reading, and the expression in which the assessor reports it. Reformatting the assessment table can preserve every reading about the earlier alert. Rewriting the alert can change its articulation even if the assessor uses the same table. Check the affected facet on the changed expression. The table can follow a reusable publication form, including an MVPK face, and its carrier can be identified under E.24.PUB. A subsequent publication has to satisfy the conditions of its receiving pattern.
 
 #### C.2.2a:4.8 - Threshold publication discipline
-If a threshold is used to justify a move or endpoint entry, that threshold shall be stated on explicit basis slots in the chart. Statements such as `this is now ready`, `this has matured`, or `this is still too early` are non-conformant when they substitute for undeclared slot conditions.
+For a move or endpoint entry, state each chart condition on its slots. Who selected the properties, who set the threshold, who implemented the comparison and who relied on its result? Trace each choice that matters to the change (A.15 §4). A service may have applied a rule its operator cannot change.
 
 #### C.2.2a:4.9 - Comparison and bridge note
 
@@ -56665,7 +56629,13 @@ If no Bridge obtains, preserve both local positions. Name the comparison or tran
 
 #### C.2.2a:4.10 - Use the recovered position
 
-Use the position facts for the named receiving question. If the next action uses a local threshold, compare the relevant readings with it and state whether they meet it, fail it or leave the result undecided. Use the supported result to decide whether to keep the publication where it is, route it through a seam or prompt pattern, or open a facet or endpoint question. An unknown reading prevents only the action or conclusion that requires it. The receiving pattern governs the route, comparison or publication decision.
+Apply the receiving rule. Does the position meet the threshold, fail it or leave the answer open? Retain, route or investigate accordingly. An unknown reading blocks only conclusions that need it.
+
+**If all I have is “ready”, what can I still decide?** Recover the old rule and its scope. Did it report the chart test alone, a decision also requiring permission, or a default when information was missing? Hold that report fixed. Which positions and use conditions could have produced it? For a new question, first try to justify the same action throughout that range (C.39 §4.3.4).
+
+Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? For example, suppose a check required the note to state which asset showed which discrepancy. One passing note leaves the cause open. Another names a selected cause. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
+
+**What should I ask for while the assessor is available?** For reports on sets of mandatory properties, use C.29.PO §4.2.4 to find which properties still need checking. Seek a distinction the assessor can actually supply. If even the full profile leaves the same difficulty, try holding it fixed and varying access to evidence, tools or an opportunity to act (C.2.6 §4.1.1). To change how the next variant is built and checked, continue with C.2.3 §4.5.
 
 ### C.2.2a:5 - Archetypal Grounding
 One note can be used in an operator's acknowledgement procedure yet still have low closure. Another can report an architecture document's assertions in symbolic form while its route choice remains open. Both notes have positions in one language-state chart, but not on one maturity progression.
@@ -56709,11 +56679,7 @@ The external comparisons below concern publication distinctions and scoped profi
 | Distinguish the represented subject from its description and chosen description conventions. | The 2022 standard distinguishes architecture from an architecture description and specifies requirements for architecture-description frameworks, languages, viewpoints and model kinds. | [ISO/IEC/IEEE 42010:2022, official abstract](https://www.iso.org/standard/74393.html) | The analogous FPF question is which episteme a position claim concerns and how it is expressed. C.2.1, A.19 and E.24.PUB supply those distinctions here. | **Adapt, bounded comparison.** |
 | Select profile content for the named use. | AI RMF 1.0 §6 describes use-case profiles based on requirements, risk tolerance and resources, and comparison of Current and Target Profiles. It leaves profile templates open. | [NIST AI RMF 1.0 (2023), §6](https://airc.nist.gov/airmf-resources/airmf/6-sec-profile/) | This supplies a comparison for tailoring selected readings to the receiving use. FPF chart slots and any threshold predicate follow A.19 and the applicable facet rule. | **Adapt, bounded comparison.** |
 
-**FPF architecture-description use.** Keep the position claim and the expression, selected form and carrier through which it is published distinguishable when their identity changes interpretation or use, under C.2.1, A.19 and E.24.PUB.
-
-**Characteristic-space and profile discipline.** The multi-facet chart is grounded in FPF `A.19` and the Characteristics defined in `C.2.3`–`C.2.5` and `C.2.7`. The cited NIST profile method supplies the narrower comparison of tailoring an account to a specific use.
-
-**Local stance.** When the receiving use needs a chart position, use A.19 with the selected facets, any threshold used, and the publication distinctions that affect that use. The ISO and NIST contributions above are bounded comparisons; A.19 and the facet patterns govern this chart.
+For chart readings use A.19 and C.2.3–C.2.5 and C.2.7. The two comparisons concern what is described and which information a particular use needs.
 
 ### C.2.2a:12 - Relations
 - Builds on: `A.19`, `E.10`, `F.18`.
@@ -56746,14 +56712,12 @@ A prose rewrite may look cleaner, more compact, or more manager-readable than th
 
 ### C.2.2a:14 - Position Publication Package Discipline
 
-An account of a chart position identifies the episteme publication, the decision-relevant facet readings or intervals, their grounds, and any local threshold used by the named next action. Add form, face, carrier, freshness, or inherited pins only when the receiving use relies on them.
+Make any relied-on freshness or inherited references recoverable. Check the account in §0.
 
-Minimum self-check:
-
-1. Does the account name the positioned episteme publication rather than a ground, form, face, or carrier?
-2. Does it state every facet that can change the named next action and mark a relevant unknown as unknown? Does it preserve the combinations on which the action depends?
-3. Are the grounds and any relied-on local threshold recoverable?
-4. Does the account supply the position facts needed by the receiving question and, if a local threshold is used, say whether the readings meet it, fail it or leave the result undecided, while the receiving pattern governs the action?
+1. Can the recipient identify the episteme edition through changes of form or carrier and distinguish it from the evidence?
+2. Are the relevant readings, uncertainties and dependencies available together?
+3. Can the recipient recover the grounds and local threshold?
+4. Can the recipient distinguish meeting that condition, failing it or lacking evidence from the decision that uses the result?
 5. If the use depends on distinct local meanings, was F.9 tested on the two exact local senses rather than inferred from similar wording?
 
 ### C.2.2a:15 - Extended corridor map
@@ -56772,7 +56736,7 @@ After the first position account is understood, the wider `Language-State & Sema
 
 **Plain-name.** Formality assessment.
 
-**One-line summary.** Formality concerns how explicitly and precisely an episteme's content is expressed. Assess the properties needed for its use, including the interpretation of terms, constraints, operations and inferences. These properties form a declared profile when several matter together; they do not supply a universal rank of languages, logics or tools.
+**One-line summary.** Formality concerns how explicitly and precisely an episteme's content is expressed. Select the needed properties of terms, constraints, operations and inferences. A profile preserves their separate meanings.
 
 ### C.2.3:1 - Problem frame
 
@@ -56805,11 +56769,11 @@ Formality is assessed on a named expression of an episteme's content. Establish 
 
 #### C.2.3:4.1 - Subject and representation of the assessment
 
-**F** names the formality assessment in an account that also uses G and R. It is not a globally ordered atomic `U.Characteristic`, and this pattern supplies no universal `U.Formality` value or `F0...F9` scale. The assessed subject is an exact claim, declaration, model or argument expressed by an episteme. State which parts and connecting inferences belong to that assessment.
+**F** in an account with G and R assesses the expression of a claim, declaration, model or argument. Identify the parts and connecting inferences in scope. There is no global atomic `U.Formality` or universal `F0...F9` scale.
 
-An ordinary assessment can be a sentence: “The budget condition has declared units, a typed variable and an explicit predicate; no derivation of its adequacy for the project is supplied.” That is enough when it answers the receiving question. For comparison, automation or repeated use, describe the selected expression properties and their values as a profile. The description remains an episteme; a reference such as `formalityRef` points to that assessment and its basis.
+For example, “The budget condition has units, a typed variable and an explicit predicate. Its adequacy for this project remains to be argued.” For repeated comparison or automation give a profile. This assessment is itself an episteme. A `formalityRef` points to it and its basis.
 
-If a `CharacteristicSpace` is used, each assessed Characteristic has its own declared Scale and slot under A.18 and A.19. A profile is not one Coordinate containing several unnamed characteristics. Record missing or unknown assessments separately from values; unknown precision is not evidence of low precision. Keep the relevant calculus, assumptions and interpretation recoverable alongside the property assessments.
+In a CharacteristicSpace each Characteristic has its own Scale and slot (A.18, A.19). Keep the interpretation, calculus and assumptions available. Distinguish a low reading from one missing or unknown.
 
 #### C.2.3:4.2 - Place beside G and R
 
@@ -56823,9 +56787,9 @@ A named assurance argument may consume F alongside G or R under B.3. The notatio
 
 #### C.2.3:4.3 - Comparison and local ordered summaries
 
-Compare profiles only after aligning the assessed properties, their meanings and relevant conditions. One expression can provide a formal predicate while another provides an executable procedure; neither fact alone makes one more formal for every use. A changed use may need both, or may need only one.
+For an ordered comparison declare the domain and rule. Align the assessed properties, meanings and conditions first. **Which requirements does each expression meet?** For that question, order the satisfied sets by inclusion, keeping uncertain readings open (A.19 §5.1.3). A specification can give the required invariant but no simulation procedure. A simulator can supply that procedure but omit the invariant. The profiles are incomparable in this order. A particular use may need one property or both. The comparison does not rank the languages.
 
-When an order is useful, declare its domain and comparison rule. For a fixed compatible basis of independently established requirements, an expression that satisfies all requirements satisfied by another and some additional ones can dominate it under that declared rule. This does not rank the entire languages or establish a preference for every use. Preserve incomparability when different requirements are satisfied; unresolved assessment is a separate result. Use A.19:5.1.3 for an order overlay when a CharacteristicSpace is involved.
+Can one grade support both checks by “at least” thresholds? The two expressions above rule that out. Each would have to outrank the other. C.29.PO §4.2.3 gives the construction when the checks are nested and shows how to group the others.
 
 A local ordinal summary is possible when its levels have nested criteria. For example, one team's specification-expression scale can require:
 
@@ -56839,11 +56803,9 @@ Arithmetic, averages and numerical differences are not licensed by an ordinal sc
 
 #### C.2.3:4.4 - Requirements for a receiving use
 
-Express a formality requirement through what the recipient needs to do. “The invariant has explicit types and semantics, and every inference needed for this proof is expressed in the selected calculus” is a recoverable condition. If checked validity is also required, name that separate evidence requirement. A local ordinal threshold can abbreviate the expression condition only when its named scale captures the required criteria.
+State the receiving condition in terms of what the recipient must do. For example, “The invariant has explicit types and semantics, and every inference needed for this proof is expressed in the selected calculus.” If checked validity is required, specify that evidence separately. A grade may abbreviate the expression condition under §4.3. Permission to act has its own grounds.
 
-Normative content must make the expression conditions needed for its intended use recoverable. A suitable ordinary explanation can do this without a separate score, profile document or formal proof. A richer assessment is required when a comparison, assurance argument or automated consumer relies on it. Neither a satisfactory formality assessment nor a threshold result grants permission to act.
-
-Improving an expression can change its assessed properties while preserving the episteme's claim content. Correcting an erroneous assessment can leave the expression unchanged. When the receiving requirement changes, return to the property, formal apparatus, derivation or external support it needs; do not automatically raise every part of the expression.
+Make the required expression conditions recoverable in normative content. Ordinary wording can suffice. Give the fuller assessment a comparison, assurance argument or automated use needs. Correcting an assessment can leave the expression intact. Improving the expression can leave the claim intact.
 
 #### C.2.3:4.5 - Assess and improve an expression
 
@@ -56852,6 +56814,12 @@ Improving an expression can change its assessed properties while preserving the 
 3. Inspect the expression. State which needed properties it provides and where interpretation, an operation or an inference remains unspecified. Keep a proposed derivation separate from the result of checking it.
 4. Test the receiving condition. A sufficient expression ends this inquiry. If a missing property prevents the use, repair that part or obtain a suitable expression. Use C.19.2 to choose and configure formal apparatus when that is the question; use C.39 when a way to obtain the needed result still has to be developed.
 5. After the change, repeat the affected use, including any connecting inference. Preserve unchanged scope and support assessments unless their own grounds changed. If the repaired expression reveals a different claim or assumption, assess that change explicitly rather than calling it a purely notational improvement.
+
+**Can the next developer change the method?** Start with a change the developer may have to make. Which old decision could become wrong? Before showing how to fix it, see what alerts the developer and what they try (FPF.Reference §16.8.4).
+
+* Hold the description fixed. Do two interpretations leave no change that serves both? Find who can settle which applies. Supply the distinguishing condition (A.3.2.DE §4.1.1). When translating, try recovering that choice as well as the old answer.
+* If the rule is clear, derive the changed procedure. What can the recipient calculate from the inputs actually available (§16.4)? If the procedure exists, who can alter it, obtain what it consumes, run it and check the effect (A.3.1.QM §4.1.1)? Where selection changes, try recovering an excluded variant. If it never arose, change the way proposals are generated. Follow the variant through the revised test (C.40 §4.2).
+* Keep the same access and permission. If a service supplies the change, ask who will notice a change after handover. Watch what that developer can do on a fresh change with the help that will remain. Would a different expression let the developer construct it with familiar operations? If a new way of reasoning is needed, compare learning it with continued service before access ends (E.23.CDI §4.2.2). Attribute the revision to whoever made it.
 
 ### C.2.3:5 - Archetypal Grounding
 
@@ -56954,7 +56922,7 @@ Typed entities, bound variables, units where applicable, domains and an interpre
 
 #### C.2.3:13.6 - Executable semantics
 
-An expression can define how an interpreter or procedure produces results. Declare the relevant input meanings, operation and output interpretation. This enables a run under those conditions; it does not establish a separate invariant or substitute for its specification. A non-executable formal statement can remain sufficient for a mathematical argument.
+State how the interpreter proceeds and what its inputs and outputs mean. For a promised result establish that the recipient can supply the inputs, complete the computation and use its output (§16.4). A run alone supplies no general invariant. A proof may need no execution.
 
 #### C.2.3:13.7 - Coupled formalisms
 
@@ -56996,7 +56964,7 @@ For repeated comparisons, use the same property meanings and conditions for ever
 
 - Replace unstable terms with explicit definitions and consistent references when interpretation is blocked.
 - State a necessary acceptance condition as a predicate with its types, applicable units and meaning when it must be evaluated or reasoned about.
-- Supply operational semantics when the result must be computed.
+- For a computation, give the procedure and establish that the input representation supports its operations and stopping test (C.29.2 §4.5).
 - State the relations and obligations joining formal subsystems when the whole must be analysed.
 - Express the missing derivation when the result depends on a conclusion from premises, then obtain the checking evidence required for that use.
 
@@ -57040,9 +57008,15 @@ A controller and plant model express discrete transitions, continuous evolution 
 
 #### C.2.3:16.4 - Decision policy
 
-A policy says in controlled prose that a request exceeding a thirty-minute planned-duration ceiling fails the budget condition. To evaluate that condition automatically, introduce a Plan variable p, define plannedMinutes(p) in nonnegative real minutes and state `meetsBudget(p) iff plannedMinutes(p) <= 30`. The expression now gives the needed domain, unit and predicate. Its evaluation can answer the budget question; it supplies neither the other eligibility conditions nor permission to proceed.
+A policy says that a request exceeds budget if its planned duration exceeds thirty minutes and meets this condition otherwise. For plan *p* with nonnegative real duration write `meetsBudget(p) iff plannedMinutes(p) ≤ 30`. This fixes the budget condition. **How can we automate it and later change the ceiling?**
 
-If “duration” later means elapsed duration rather than planned duration, retaining the formula's printed shape is insufficient. The input interpretation and therefore the condition have changed. Return to the affected policy meaning and uses.
+Suppose plans specify whole seconds *s* exactly. Compare *s* with 1,800. For a revised limit of *c* rational minutes compare *s* with `floor(60c)`, using arithmetic that can hold the operands and result. For a plan that already exceeded 30 minutes, a lower limit needs no new calculation. For a plan that passed, the old verdict cannot distinguish 29 from 30 minutes if the new ceiling is 29. A service retaining *s* and accepting new limits can answer both questions. The recipient might depend on that service.
+
+If instead the service rounds to the nearest second, 1,800 can represent both 1,799.9 and 1,800.1 seconds. The same program now accepts a plan the policy rejects. For a whole-second limit, ask the supplier to round the original duration **up** instead. The rounded duration exceeds the limit exactly when the unrounded duration does.
+
+What if the supplier guarantees only an interval containing the duration and can give any such interval of the requested positive rational width? Even arbitrarily narrow replies cannot guarantee an exact answer for every real duration (C.29.2 §4.5). Seek a different comparison or agree how to handle undecided cases. Changing what counts as acceptable needs a policy decision.
+
+Return to the plan. Has the input changed from planned to elapsed time? Who can notice and reopen the calculation? The formula's printed shape can survive a change in meaning. A budget verdict supplies only one eligibility condition. Permission to proceed is separate.
 
 #### C.2.3:16.5 - Proof-bearing algorithm
 
@@ -57056,15 +57030,15 @@ A training-and-evaluation recipe declares the inputs, parameters, operations and
 
 #### C.2.3:17.1 - For authors
 
-Make the expression sufficient for its intended use. State a remaining ambiguity, unspecified operation or missing derivation when it changes what a reader can do. An early informal expression can be the appropriate result. Improve the property that blocks the next use, and preserve its connection to the original question.
+What ambiguity, unspecified operation or missing inference prevents the intended use? Repair that contribution, keeping its link to the question. An early informal expression may already suffice.
 
 #### C.2.3:17.2 - For reviewers
 
-Read the assessed claim or argument and its expression. Check its terms, predicates, semantics and required inferences, including essential connections. Recover the basis for any claimed checking result. Keep missing expression, missing proof, weak empirical support and inadequate readability distinct, because they call for different repairs. A complete template or named tool answers none of those questions alone.
+Inspect the actual argument, its terms, predicates, semantics and connections. Verify claimed checks. Distinguish a missing expression, a missing proof, weak evidence and a reading difficulty. Each calls for a different repair.
 
 #### C.2.3:17.3 - For integrators and assurance leads
 
-State the expression properties a receiving operation consumes. For a composition or transfer, establish their preservation through its connections. Reuse a declared local scale when it captures those needs; retain the underlying meaning when several participants use different scales. Apply separate scope, evidence, authority and language-state conditions where they matter.
+Identify the properties a receiving operation uses and check their preservation across connections. Reuse an adequate local scale, align differing scale meanings and retain the applicable scope, evidence, authority and language-state conditions.
 
 ### C.2.3:18 - Glossary and notation
 
@@ -57079,11 +57053,11 @@ State the expression properties a receiving operation consumes. For a compositio
 
 #### C.2.3:19.1 - Recover the assessed meaning
 
-An earlier label such as F4 or F8 is a locator for an assessment, not enough information to use it. Recover the expression, criteria and basis. Preserve useful properties already established, such as explicit predicates, executable semantics or a checked derivation. Do not infer a new profile or admissibility result from the number alone.
+Use an earlier F4 or F8 label to find the assessed expression, criteria and grounds. Recover the explicit predicates, operations, derivations and any checking evidence directly.
 
 #### C.2.3:19.2 - Reuse a sufficient result
 
-When the same expression properties and conditions still answer the receiving question, reuse the assessment. If an earlier requirement was written only as a rank, recover what operation and guarantee it was meant to protect before replacing it with explicit criteria or a justified local threshold. A binding requirement is changed through its governing authority; a revised vocabulary does not silently waive it. Reassess only the properties or dependent conclusions whose basis has changed.
+Recover what the old rank was meant to protect. Reuse an adequate assessment. For any changed basis revisit the affected properties and conclusions. Replace a rank by explicit criteria or a justified threshold only within the authority to change that requirement.
 
 #### C.2.3:19.3 - Boundary to language-state facets
 
@@ -57101,13 +57075,9 @@ C.2.4 governs articulation explicitness, C.2.5 governs closure degree, C.2.6 rec
 
 **Technical alias.** `LanguageStateFacetProfile` names the optional record form below. A filled profile is an assessment account governed by C.2.1.
 
-**Use this pattern when.** Use C.2.LS when the next use of a published `U.Episteme` needs selected language-state readings to be interpreted, compared or reused together. Select the required formality, articulation, closure and representation readings, together with any source or use conditions needed to interpret or apply them.
+**Use this pattern when.** You need to interpret, compare or reuse several language-state readings together. Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
 
-**Sufficient result and non-use.** The profile can point to existing readings and include only the facets needed together. If ordinary wording, one direct facet reading or an applicable existing profile already serves the receiving use, use it without constructing another bundle.
-
-**What goes wrong if missed.** Teams replace the facet profile with a maturity adjective such as `ready`, `raw`, or `stable`, then use that label to choose routes, decide whether to reopen, interpret Bridges, or make publication decisions. The label hides the facet values.
-
-**What this buys.** A decomposable profile bundle: each facet keeps the definition and tests supplied by its own pattern, while the profile gives authors, assurance readers, and integrators one place to publish selected readings and the conditions on their joint use.
+**When to stop.** Reuse an adequate description, reading or profile. Cite existing assessments. Include only what the receiving use needs.
 
 ### C.2.LS:1 - Problem frame
 When several language-state readings are needed together, collect their references, assessment scopes, grounds and use conditions in one recoverable account. This makes their separate contributions to the receiving judgement inspectable. If that judgement needs a language-state chart position, its declared `U.CharacteristicSpace` supplies the basis.
@@ -57123,7 +57093,7 @@ When authors need several facet readings together, a vague maturity label can co
 | **Local thresholds vs cross-context comparability** | Receiving uses can require different local thresholds; facet meanings must remain recoverable for comparison, bridge work and viewpoint bundles. |
 
 ### C.2.LS:4 - Solution
-A language-state facet profile records selected readings and use conditions about one identified episteme edition. Use C.2.2a:0 and :4.2–4.5 to select the needed facets, obtain readings and grounds, and identify any conditions used by the receiving action. The profile brings those results together and can refer to existing readings or to the source and use account supplied by C.2.6. Each Characteristic reading retains its meaning, Scale, value, assessment scope and grounds. A source or use claim retains its predicate, participants and grounds. Use a declared language-state chart over `U.CharacteristicSpace` when the receiving use needs a position or an operation in that chart. The optional fields below can refer to the readings and accounts that supply these contributions:
+For one episteme edition use C.2.2a §§0, 4.2–4.5 to obtain the readings and thresholds. Keep each Characteristic’s meaning, Scale, value, scope and grounds. Preserve the predicate, participants and grounds of separate source or use claims. Use a declared chart when you need a position in it. The following optional fields can point to existing results.
 
 - `formalityRef` -> the expression-property assessment governed by `C.2.3`, including its selected basis and any justified local ordered summary
 - `articulationExplicitnessRef` -> the articulation reading governed by `C.2.4`
@@ -57133,47 +57103,28 @@ A language-state facet profile records selected readings and use conditions abou
 - `thresholdRefs?` -> context-local threshold declarations over the named facets
 - `routeNotes?` -> informative notes that help interpret routing or reopening decisions
 
-`C.2.LS` therefore defines only the **profile bundle**; it defines neither an individual characteristic nor a trajectory. A formality assessment or representation-factor bundle can contain several Characteristics. If placed in a CharacteristicSpace, each of those Characteristics receives its own declared Scale and slot; the reference to the assessment is not itself a Coordinate. The C.2.6 account is likewise separate from those slots; a local summary needs its own declared Characteristic and Scale before it can supply a Coordinate. `A.18/A.19` supply characteristic semantics, `A.16` defines admissible moves, and `E.18` governs an independently selected TransformationFlowStructure.
+A formality or representation profile may refer to several Characteristics. In an A.19 space give each its own slot. A reference supplies no Coordinate. For a local summary of a C.2.6 account apply C.2.2a §4.3. Use A.18/A.19 for Characteristics, A.16 for moves and E.18 for an independently selected TransformationFlowStructure.
 
 #### C.2.LS:4.0a - Kind and profile-bundle boundary
 
-The optional `LanguageStateFacetProfile` form expresses an ordinary C.2.1 assessment account. The episteme edition being assessed is its EntityOfConcern. Its claims give the selected readings and their grounds within the assessment scope, using a declared chart when the receiving use needs one, together with any required source or use conditions and any thresholds used in the assessment. C.2.1 governs the account's identity; E.24.PUB governs its expression and publication. No additional profile individual or dependent U-kind is needed for this use.
+The optional `LanguageStateFacetProfile` expresses an assessment under C.2.1. Its EntityOfConcern is the episteme edition assessed. E.24.PUB governs publication. No further individual or U-kind is needed.
 
-Distinguish the **selection of facets** from the **filled assessment**. A selection identifies the Characteristics and Scales needed by the receiving use and any separate C.2.6 questions. If a chart is needed, bind those Characteristics and Scales in its A.19 basis. The same selection can be used for several assessments, just as the same record form can express them.
+**What can we reuse?** The selection identifies Characteristics and Scales, their chart slots where needed, and any separate C.2.6 questions. Many assessments can use it. The filled assessment states readings and relations about one edition in scope. A change to those claims changes its content even when all definition references stay the same.
 
-A filled assessment states readings about its identified episteme edition and scope; changing a reading or a stated relation changes that claim content even if every definition reference stays the same.
-
-An A.19 `CharacteristicSpacePredicate` has its own by-value identity under A.19:5.1.8. Reusing readings with a different predicate requires a new evaluation of that predicate, while the readings can remain unchanged.
-
-For reuse, recover the assessed edition, facet meanings, any chart basis needed by the use, scope, readings and relied-on grounds from the profile or its applicable cited source. Recover a threshold or a separate source or action condition and its receiving use when the conclusion relies on it. Saying which of the selection, readings, threshold or whole assessment is being reused prevents an unchanged label from concealing changed content. Rearranging the same claims in a dashboard or table leaves their meanings available under the same account-identity rule.
+For a new decision recover the applicable edition, scope, meanings, chart basis, readings, relied-on grounds and conditions, directly or by reference. Changing the predicate calls for a new evaluation (A.19 §5.1.8). The readings can stay the same. Rearranging the same account in a table can preserve both claims and predicate.
 
 **Choose direct readings or a shared profile.**
 
-Use direct facet readings when they already provide the inputs for the receiving judgement. A shared profile is useful when several readings and their conditions must be interpreted, compared or reused together: recover their joint scope and how each contributes to that judgement.
-
-When readings concern different expressions or components, keep that distinction visible. Identify which readings or relation claims each receiving condition uses, including any local threshold, and report that condition as met, not met or unresolved as its grounds warrant. This saves reassembling dispersed references. The profile adds no stronger warrant to the readings. Keep it partial when the task needs only part of the facet family, and reuse an existing applicable assessment rather than writing another.
+Use direct readings when they suffice. To interpret several together, show which expression or component each concerns. State which facts each condition uses and whether it holds, fails or remains unresolved. A shared profile saves reassembly. It adds no warrant.
 
 #### C.2.LS:4.1 - Contribution boundary
-`C.2.LS` defines only profile composition and requires the language-state facets to remain explicit and non-collapsed. It does **not**:
-
-- redefine `F`;
-- invent a universal formality progression or an undeclared local summary;
-- redefine the scale semantics of `AE`, `CD` or the representation factors in `C.2.7`, or replace the direct predicates recovered through C.2.6;
-- define reopen/backoff moves;
-- define endpoint classification or bridge kinds.
+Use the definitions of F, AE, CD and representation factors in §4’s cited patterns. Keep C.2.6 relations separate. The profile supplies no universal rank, reopening or backoff rule, endpoint class or Bridge kind.
 
 #### C.2.LS:4.2 - Threshold publication discipline
 When the receiving use relies on a threshold, make its condition and input readings recoverable from the profile or an applicable cited source. Do not describe hidden sub-levels of `F` when the issue is articulation, closure, a source or use condition, or the representation-factor bundle. Test a required relation under its direct predicate. An A.19 `CharacteristicSpacePredicate` retains its declared space, Characteristic and Scale bindings, domain and test under A.19:5.1.8; only declared Characteristic readings supply its slot values.
 
 #### C.2.LS:4.2.a - Local profile-reading witness
-For this pattern, a published facet profile is reviewable when:
-
-- the assessed episteme edition, any chart used, scope, selected refs, readings and any relied-on source or use claims are explicit or recoverable from a cited applicable upstream publication;
-- any threshold-bearing use identifies the threshold and the readings it consumes;
-- route notes or local overlays remain informative and visibly docked to the explicit facet bundle;
-- and any claimed move, Bridge, gate state or downstream result retains its own governing definition and test.
-
-A polished label, one strong facet, or one memorable route note does not by itself yield an admissible profile reading. The profile remains conformant only when the named facets stay explicit and decomposable.
+Can a reviewer find the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims, here or in an applicable source? Can they recover the threshold and inputs for each use? Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
 
 #### C.2.LS:4.3 - Composite readings
 For a diagnostic note, ask what the wording lets a reader identify and which explanations the observations still permit. A note can name two sensors, their readings and the time window precisely while leaving both a calibration fault and a sampling delay open. Cite the trace from which the readings were derived. If the decision also depends on how the sensor encodes them, inspect that encoding. A table listing the two readings can supply the user with symbolic labels while leaving the internal code unknown.
@@ -57237,7 +57188,7 @@ In this constructed case, the console publishes `Pump-alert-21` for an operator 
 
 For this comparison, the three candidates have these stated implications:
 
-| Candidate | Distinguishing implication in this case |
+| Candidate | What must hold if this explanation applies |
 |---|---|
 | Sensor bias | An accepted independent reference gauge would read at least 90 kPa despite the indicated 70 kPa. |
 | Low supply | The reference gauge would read below 90 kPa and the upstream pressure below 80 kPa. |
@@ -57257,7 +57208,11 @@ The profile states:
 
 **Changed condition.** Suppose an accepted reference-gauge reading for the same sample t21 becomes available: 72 kPa. Under the stated case implications it excludes sensor bias, while low supply and an open bypass remain live. The meaningful reduction from three candidates to two supports `CD2`; it selects neither remaining route. The updated diagnostic question still has its complete expression, and the pressure vocabulary, alarm predicate, indicator code, and operator-loop connection are unchanged. Apply the receiving pattern's own conditions when choosing the next question, check, or endpoint use.
 
-The alert has a complete question and still-open diagnostic alternatives. Its code factors and operator-loop connection answer different questions; no one facet replaces the others.
+**Now change the alerting method.** Suppose the alarm limit falls to 75 kPa. The original indication of 70 still triggers it. Compare another indication of 80. Both gave the old code. Only one triggers the revised alert. The reference reading of 72 helped narrow the explanations. The rule still consumes the original indication.
+
+If the limit rises to 95 instead, every old alert qualifies. Which other samples would have triggered it? Suppose an unlogged sample could have read either 91 or 96. Even exact readings in an alerts-only log leave that difference invisible. Seek a trace before filtering. To try the new rule on future samples, arrange access there before the next run (C.40 §4.2). Read each code under the rule then in force. Recheck what it communicates after a rule change.
+
+Back in your own work, trace the first choice that could have kept a needed case out of view. Who can change it and test the new version? Can the person or system choosing the next check also change what gets recorded?
 
 #### C.2.LS:13.2 - Research cue before lexical repair
 An observer reports a vibration just after startup. The note identifies the machine, the observer and the occasion. It leaves open what changed and which part vibrated. The next investigator can locate the observation and seek a comparison or a trace. If a later summary proposes a cause, identify which evidence supports that claim. A.16.1 can preserve the initial cue. Use A.6.P for an unclear relation or B.5.2 when the material supplies the conditions for an abductive prompt.
@@ -57270,11 +57225,9 @@ For the formality comparison, ask whether each note gives an explicit threshold 
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 
-In :13.1, the facet definitions and record form remain available after the reference-gauge reading arrives. The closure assessment changes from `CD1` to `CD2`; retain the assessed alert edition and the new grounds in the updated assessment. This is reuse of the facet selection with changed claim content, not reuse of the earlier closure reading.
+After the reference reading in §13.1 the facet selection and form still apply. Keep the alert edition and cite the new grounds for CD2 in the revised assessment.
 
-Consider two uses of that assessment. A diagnostic meeting needs an explicit question and contrasting explanations. The `AE4` reading meets that condition. A dispatcher asks which check the operator chose next. At `CD2`, low supply and an open bypass are both still possible. If the protocol prescribes a check of upstream pressure, it establishes what the operator was required to do. A record of the operator’s choice can answer the dispatcher. Without evidence for that choice, it remains open.
-
-The same facet readings can therefore support the diagnostic meeting while leaving the dispatcher’s question open. Cite the common readings once if both accounts use them. The receiving purpose determines which additional grounds matter.
+A diagnostic meeting needs the explicit question and contrasts supplied at AE4. A dispatcher asks which check the operator chose. CD2 still allows low supply and an open bypass. A protocol prescribing an upstream measurement tells us what was required. Look for evidence of the choice. Without it the dispatcher's question remains open.
 
 ### C.2.LS:14 - Authoring and Review Guidance
 
@@ -57299,20 +57252,13 @@ Integrators should preserve the profile references. A local alias is acceptable 
 Contexts may extend the profile with local threshold refs, route notes, or additional descriptive aids, but they shall not add a new master facet that collapses the named facet set into one summary factor.
 
 #### C.2.LS:15.2 - Migration from surrogate prose
-When a stage label carries a claim used in routing, comparison or another decision, recover the readings and conditions it abbreviates. Examples include:
-
-- "the episteme is still early",
-- "the issue is not mature enough",
-- "the note is ready",
-- "the cue is still raw".
-
-For that use, state the relevant readings or relation claims and their grounds, whether any relied-on threshold is met, and the governing rule for the resulting move. An ordinary description with no such operational claim needs no profile expansion.
+When “early”, “immature”, “ready” or “raw” affects a decision, recover the readings, conditions and grounds behind it. Test any threshold and recover the rule for the move. For a change of use start with C.2.2a §4.10. Ordinary descriptions without such a claim need no expansion.
 
 #### C.2.LS:15.3 - Boundary reminder
 Use the profile to refer to facet readings and applicable thresholds. Definitions and tests for moves, Bridges, Scales and bundles remain with their governing patterns.
 #### C.2.LS:15.4 - Use a facet selection in an assessment
 
-A record containing only references to facet definitions supplies a selection of Characteristics and any separate source or use questions to be answered. To use it for a position assessment, add or cite the required readings and relation claims, identify the episteme edition being assessed and state the assessment scope. Retain the definition references so the meaning of each reading remains recoverable.
+To turn a selection into an assessment, retain its definition references. Add or cite the assessed edition, scope, readings and relation claims.
 
 ### C.2.LS:16 - Profile Publication Package Discipline
 
@@ -57327,9 +57273,7 @@ A publishable `LanguageStateFacetProfile` carries what its receiving use needs:
 One-line publication is admissible only if the applicable facet definitions and tests, and the grounds of any relation claims, remain recoverable.
 
 #### C.2.LS:16.2 - Partial-profile rule
-A partial profile identifies its selected facets and any missing reading that could change the receiving judgement. Publishing `AE` and `CD` can suffice when a source or interaction condition is irrelevant to that use. When such a condition matters, state the relation and its grounds or the decision-relevant unknown under C.2.6:4.3. For an independently defined local Characteristic, use C.2.2a:4.2 for its reading and uncertainty.
-
-One facet can be sufficient for the named use. Refer to other readings only when that use needs them; no note about irrelevant omissions is required.
+Include just the necessary facets. One can suffice. If AE and CD settle the question, leave unrelated conditions out. Mark consequential gaps in readings (C.2.2a §4.2) and relations (C.2.6 §4.3) separately.
 
 #### C.2.LS:16.3 - Overlay discipline
 Local overlays such as "explicit-but-open", "derived from trace T", or "requires operator acknowledgement" are admissible only when their meanings are recoverable from the readings or relation claims stated or cited in the profile. Overlays remain secondary to the declared profile and must not replace the facet bundle.
@@ -57340,10 +57284,10 @@ Local overlays such as "explicit-but-open", "derived from trace T", or "requires
 Do not infer the whole language-state profile from one facet. High `AE` does not entail high `CD`; an operator acknowledgement condition does not fix `AE` or `CD`; symbolic representation does not establish the expression properties needed by the receiving use; low `CD` does not imply low operational consequence.
 
 #### C.2.LS:17.2 - Threshold interaction rule
-For a threshold expressed over one facet, identify any other facet readings or relation conditions that also constrain the receiving use. A local rule may require sufficient `AE` for an explicit open explanatory question for `B.5.2.0` and cap `CD` so rival explanations remain live. Another may require `AE3+` and an open-interpretation `CD` condition for an exploratory `A.6.P` use of a relation that needs clarification. Apply these thresholds to the named semantic branch under the receiving pattern's entry conditions. If the readings are uncertain, use C.2.2a:4.2 to check what their joint constraints establish. A bound can settle the condition. If the answer still differs between possible combinations, identify the difference the receiving use needs. Any binding consequence retains its own governing rule and authority.
+For each threshold recover the other conditions on the same use. For example, entry to B.5.2.0 may require an explicit question and enough openness for rivals to remain live. A local A.6.P rule may require AE3 or above and an open interpretation of the relation. Check the named branch and joint constraints (C.2.2a §4.2). A bound may suffice. If the verdict can change, seek the difference it depends on. Check the authority for any binding consequence.
 
 #### C.2.LS:17.3 - Transition reading rule
-Read changes in the profile's readings and source or use conditions separately. A note may become more explicit without becoming more closed. Replacing direct access to an observation with access to its written report can leave closure unchanged while changing which check the recipient can perform. A representation may become more symbolic without adding the expression properties needed by its receiving use. Use the applicable move rule to determine which current readings and source, use or route conditions must hold. State any changes to them that the transition makes.
+A clearer note can leave the choice open. More symbolic notation can leave a predicate unspecified. Receiving a report in place of direct access can leave CD unchanged and prevent a check. Establish the readings, source, use and route conditions required by the move, then determine what it changes.
 
 ### C.2.LS:18 - Review Matrix and Migration Tests
 
@@ -57403,9 +57347,9 @@ A.18 distinguishes the Characteristic from its Scale and values. A chart slot bi
 
 #### C.2.4:4.5 - Choose a sufficient articulation claim
 
-Start with the intended question or action and the meaning it requires. Read the available expression to recover its subject, semantic branch, and the participants, conditions and bounds that matter to that use. State what is already explicit and what is still missing. A direct condition can be sufficient for the next action; in that case, use it without assigning an `AE` level.
+Start with what the recipient must decide. Recover the subject, semantic branch, participants, conditions and bounds. **Which direction does the wording support?** Suppose a condition holds. Could two courses of action still fit the text? Suppose it fails. Which action does that rule out? Before adding a missing condition, find out who can establish it. Adding an instruction can change a plan (§13.2).
 
-Use an `AE` reading when the receiving work needs comparison on this Scale, a position in a declared chart, or a test against a declared `AE` threshold. Match the available content to the anchors in :4.2 and state the grounds for the reading. Reuse an applicable assessment when its edition, scope, branch and receiving conditions still match. If the grounds do not determine the needed value, retain the supported possibilities or a decision-relevant unknown. The applicable rule for the receiving action supplies its condition; an `AE` value supplies only the articulation input that condition uses.
+Use an adequate direct condition as it stands. For a comparison, chart or threshold on AE, match the content to §4.2 and explain the reading. Reuse it while the edition, scope, branch and conditions still apply. Keep supported possibilities or a consequential unknown where needed. The receiving rule determines what depends on this reading.
 
 #### C.2.4:4.6 - Develop and revise the content in writing
 
@@ -57450,7 +57394,7 @@ Raising `AE` requires additional recoverable anchors, participants, actions, con
 ### C.2.4:5 - Archetypal Grounding
 “Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
 
-On an operator’s console “P7 low” can draw attention to the pump. Writing “the pressure indicated at P7 is 70 kPa, below the 90 kPa alarm setting” makes the triggering observation explicit. Under a rule that raises the alert for indications below 90 kPa, 70 kPa satisfies the trigger condition. To explain this occurrence, establish that the rule was enabled and ran on this reading. A latched alert from an earlier reading could show the same number alongside an already active alarm. To choose a repair, they still need to distinguish an instrument error from a change in the installation.
+On an operator’s console “P7 low” can draw attention to the pump. “P7 indicates 70 kPa, below the alarm setting of 90 kPa” makes the triggering observation explicit. Did this reading trigger the alarm? Check that the rule was enabled and that applying it to this reading raised the alarm. An earlier alert could still be latched. To choose a repair, distinguish instrument error from a change in the installation.
 
 A research note may name a contrast and exemplars before it has a fully articulated claim.
 
@@ -57489,11 +57433,9 @@ The benefit is admissible publication of early cues and branch-aware threshold s
 A template may enforce precise syntax while leaving the meaning needed by the receiving use unclear. For example, a plan template can name a field without identifying the actor or the completion condition. A local system-role kind, classification, or assignment is selected only after evidence supports that branch. Formal-looking language does not make its semantic route recoverable.
 
 #### C.2.4:13.2 - Plain plan, high articulation
-The note `At 14:00, Maintenance Team 2 will isolate Pump P-17, replace Seal S-4, and restore service only after Leak Test LT-9 passes` uses ordinary language and little formal notation. It can still reach `AE4`: the planned actor, affected entity, ordered actions, time, and completion condition are explicit enough for the planning branch.
+Suppose the planner needs the team, asset, start time, work sequence and one prerequisite for restoration. Consider “Starting at 14:00, Maintenance Team 2 will isolate Pump P-17, replace Seal S-4 and restore service only after Leak Test LT-9 passes.” Read these five items directly from the plan (A.15). If the planning comparison requires an AE reading, this supports AE4 for that use.
 
-It routes to `A.15`; the note describes planned actions, while `A.15.1` governs any admitted Work occurrence. The note needs no relation repair merely to count as explicit.
-
-For a planning check whose required content is exactly those items, inspect them directly. Add the `AE4` reading only when a comparison, chart or declared threshold needs that Scale. The plan's explicitness still leaves the planned action and any authorization for it to their own tests.
+**Can a dispatcher use the same note to order restoration?** A pass followed by a wait for inspection also fits the condition. “Only after” rules out earlier restoration. It leaves open what else is required and who can release the pump. Obtain the applicable rule and establish which test result concerns the repaired assembly. A plan with those details would still leave actual performance to A.15.1.
 
 #### C.2.4:13.3 - Relation-looking but wrongly routed
 A row `Maintenance Team 2 | Pump P-17 | isolate | 14:00` looks slot-shaped. If it records intended action, however, it is a compact plan row rather than proof of a durable relation. Its layout does not raise `AE` until the planning meaning and conditions are recoverable, and it does not select `A.6.P`.
@@ -57574,7 +57516,7 @@ If the branch or threshold is unresolved, preserve the episteme through `B.4.1` 
 A note may reach `AE4+` while remaining low or mid in `CD`. In such cases state that articulation is sufficient for precise handling while closure still leaves rival routes or frames live.
 
 #### C.2.4:17.3 - Articulation claims for separate fragments
-Scope each fragment's articulation claim to its receiving use; do not assign one averaged level that hides the route structure. The fragments may remain in the same note or publication when their scopes are clear. If the recipient must use the fragments together, read the connection as part of that use. A test result and a restoration instruction can each be explicit while leaving it unclear whether this result releases this pump. One sentence naming the pump and the applicable test can supply the missing connection.
+Assess fragments for their own uses. For joint use read the connection too. A result and a restoration instruction can each be explicit while leaving it unclear which pump was tested after which repair. A sentence identifying that test can settle the connection. Return to §13.2 for the separate question of sufficiency. An average level across fragments loses both distinctions.
 
 ### C.2.4:18 - Review Matrix and Endpoint Boundary Tests
 
@@ -57634,11 +57576,9 @@ A closure assessment states the fixity and its grounds. Claims about a binding r
 
 #### C.2.5:4.5 - Recover the choice before assigning a level
 
-Name the question or choice whose candidate space matters. Recover the live alternatives, any selected route or frame, and the reason that limits further choice. State the scope of that fixation and what would justify reopening it. The different sources of narrowing in :16.2 determine what must be reconsidered when conditions change. If every remaining explanation calls for the same action, that action may be settled while its explanation remains open. Results for a supplied list establish what follows within it. To extend the conclusion, establish that the list covers the admissible ways or give an argument that also governs ways omitted from it.
+Which choice matters? Recover the live alternatives, any selection, why it holds and what would reopen it (§16.2). If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
 
-Use that ordinary account directly when it supplies the receiving decision's condition. Assign a `CD` reading when the work needs comparison on this Scale, a chart position or a test against a declared threshold. Match the narrowing and reopening conditions to :4.2; retain an unresolved reading when the available grounds do not establish them. A level does not replace the surviving alternatives or the reason for their treatment.
-
-The Scale's order describes greater fixity, not a universal improvement. Inquiry may need several alternatives kept live; a particular operational use may need one route fixed under a separately justified rule.
+An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 
 C.2.4 assesses how explicit this content is. Writing out the alternatives and the decision rule can improve articulation without changing closure. New evidence or a changed use can instead reopen one choice while other commitments remain fixed. Preserve the supported observations and surviving choices, then revise only the conclusions affected by the change, using A.16.2 when a publication move is needed.
 
@@ -57716,10 +57656,12 @@ The constructed `Pump-alert-21` in C.2.LS:13.1 makes its diagnostic question and
 A practitioner choosing the next diagnostic question can use the stated alternatives and observations directly. A chart or comparison that needs both Scales can use the separate readings. The full case supplies the observations and discrimination rule; the two levels alone would not justify excluding a candidate.
 
 #### C.2.5:13.2 - Strong closure under policy guard
-The duty order names Mira as tonight’s recipient for timeout alerts. Only the shift supervisor can change that assignment. The dispatcher can send the alert to her now: the recipient is fixed under that guard (`CD4`). The same order can leave Mira to decide how to investigate.
+Tonight’s duty order names Mira as the recipient of timeout alerts. The shift supervisor alone may amend the order on evidence of a roster change. This fixes the recipient under a guard (CD4). The choice of investigation can remain Mira’s. To establish delivery check the channel and what the dispatcher actually did (A.15 §4).
 
 #### C.2.5:13.3 - Reopen case
-The supervisor corrects tonight’s roster: Mira is off duty, and only the North and West crews cover this site. Which of the two will take the alert is still open. Amend the published assignment under `A.16.2`, including the roster correction. For this alert the alternatives have narrowed to those two crews (`CD2`).
+A corrected roster shows Mira off duty. Only the North and West crews cover the site. Does that change the order? Here the correction gives the shift supervisor grounds to amend it. Only that supervisor can do so. Until then the assignment can stand even if Mira cannot be reached. Who will see the correction and reach the supervisor while the alert can still be acted on?
+
+Suppose the supervisor withdraws Mira’s assignment and leaves the choice open between those two eligible crews. Revise the published assignment under A.16.2. The newly restricted field supports CD2. The guard on changing the order still applies. If a different order assigned alerts automatically by roster, recover that rule and the inputs the dispatcher used.
 
 ### C.2.5:14 - Authoring and Review Guidance
 
@@ -57760,7 +57702,7 @@ A publishable `CD` claim should name what has narrowed:
 A bare claim such as "now settled" is insufficient when closure affects routing or authority.
 
 #### C.2.5:16.2 - Narrowing-source rule
-Closure may rise because evidence eliminates rivals, governance temporarily binds a route, or protocol requires fixation under time pressure. State the source of narrowing because different sources imply different reopen expectations.
+What narrowed the field? New evidence can exclude an explanation. A rule can bind a route for a shift or require a choice under time pressure. Distinguish the event that warrants a revision, the information that can reach the decision maker, and the act that changes the commitment. Find the last opportunity for each (C.27.RTA §4.4).
 
 #### C.2.5:16.3 - Partial-closure rule
 Closure may be local rather than global. A note can be closed enough for one route while remaining open about broader explanation or classification; a prompt may be fixed enough to hold one question steady while still open enough that rival answers remain live. Publish that locality explicitly.
@@ -57825,7 +57767,7 @@ A publication may be closed enough for immediate local work use or reliance use 
 A `U.Episteme` may be produced from observations, refer to a model state, report another document's assertions and participate in an operator's decision. These facts answer different questions about the same episteme. Their importance changes with the receiving use.
 
 ### C.2.6:2 - Problem
-A common label can conceal the particular relation on which a use depends. Knowing that a reading was computed from a trace establishes its provenance; using that trace as evidence for a claim also requires the relevant observation and target claim to match. Publishing the reading in a document supplies access to its expression. A separate interaction may make the reading available for an operator's next check.
+Deriving a reading from a trace establishes provenance. To use it as evidence match the observation to the target claim. A document can carry the reading. Who can obtain it and use it at the next check?
 
 ### C.2.6:3 - Forces
 | Force | Tension |
@@ -57888,7 +57830,7 @@ A felt cue, a controller-side probe score and a textual design note can all help
 
 A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
 
-A model probe produces a score from an identified internal state. A later prose account reports that result. Recovering the state and probe establishes the derivation; the account's interpretation needs its own stated grounds.
+A prose account reports a score. An analyst reproduces it by applying a probe to a model state. Could another probe have returned that number? To attribute the score, find which probe the original run used on which state. Its interpretation needs separate grounds.
 
 ### C.2.6:6 - Bias-Annotation
 The questions favour explicit source and use claims when they affect a decision. Statements about bodily experience need an obtainable witness or other appropriate basis for the claim being made; describing that experience does not require reducing it to a document property.
@@ -57906,7 +57848,7 @@ The questions favour explicit source and use claims when they affect a decision.
 - **Common-word classification.** Grouping provenance, evidence and interaction as alternative values because each has been called "anchoring". Establish the predicate before choosing a Scale.
 
 ### C.2.6:9 - Consequences
-The recipient can inspect the facts that make the proposed use possible and return to the particular missing basis. This requires enough source and interaction detail for that use. An account can cite existing adequate descriptions; repeating them or filling every row of :4.1 adds no necessary assurance.
+A recipient can see which conditions for use hold and seek a missing one. Cite adequate accounts directly. Only the relevant rows of §4.1 need answers.
 
 ### C.2.6:10 - Rationale
 `A.16.0`, `A.16.1`, `B.4.1` and an applicable F.9 use need to preserve different facts when a cue is expressed or used elsewhere. An observation may remain the source after it is reported in text, while the recipient has access only to that report. An operator's interaction can change independently of either. Direct statements preserve these distinctions and explain which continuation changes.
@@ -57958,7 +57900,7 @@ If a changed source, access or interaction raises a semantic-correspondence ques
 #### C.2.6:15.1 - Local summary rule
 A repeated comparison may benefit from a nominal Characteristic summarizing one aspect of the recovered facts. Define that aspect and its subject/input signature, the Scale, the rule mapping the relevant facts to a value, and the receiving comparison that uses it under A.18/A.19. Account for jointly satisfied conditions and keep incomplete information separate from a value. A new relation is not automatically a new value of an existing Scale.
 
-A team can compare whether a designated check is available to a particular recipient at a given time. Define the nominal Characteristic for the tuple (claim, check, recipient, time). Establish that the recipient has the capability, access and other necessary conditions to conclude they can perform the check then. One known missing prerequisite can settle that they cannot perform it then, even if their skill is unknown. Where either answer is still possible, leave availability open. The missing condition determines whether access, assistance or learning is useful. For a question about the underlying claim, existing evidence may already suffice.
+For example, is a check available? Fix the claim, check, recipient and time. A missing prerequisite can settle a refusal even when skill is unknown. For a positive answer show how the recipient can meet the requirements **together** (A.3.1.QM §4.1.1). Access to the instrument today and to the only qualified helper tomorrow will not suffice for a joint reading today. If availability is unresolved, ask what would decide it. Would access, assistance or learning change that answer? Existing evidence may already settle the underlying claim.
 
 When the summary is used in a language-state chart, declare its Characteristic as its own slot. A changed aspect or Scale changes that chart's meaning under A.19:5.1.2; preserve or establish an explicit mapping when an old position must be compared with it. C.3.2 governs any separate classification using these readings.
 
@@ -58010,11 +57952,11 @@ A changed source or interaction can accompany a change in representation or arti
 
 **Plain-name.** Language-state representation-factor bundle.
 
-**Use this pattern when.** Use C.2.7 when a comparison or use depends on how an episteme is represented: the distribution of its code, its sparsity or its symbolic structure. Identify the representation and the units being assessed. An ordinary description can suffice when the receiving use needs no factor-bundle claim.
+**Use this when** choosing a code, comparing representations or deciding what a recipient must be able to read. Identify the representation and its units. Describe them directly if that suffices.
 
-**What goes wrong if missed.** One representation label such as `symbolic`, `distributed`, or `encoding basis` starts doing too much work: it hides articulation, closure, source or use conditions, Bridge loss, or comparison assumptions.
+**What goes wrong if missed.** Two codes with the same fraction of units active can call for very different observations. A label such as “symbolic” can conceal a missing interpretation.
 
-**What this buys.** A comparison of representation factors on explicit bases, while keeping articulation, closure and source or use claims independently grounded.
+**What this buys.** Find which units carry the distinction a recipient needs, even when the rule for acting on it will be chosen later (§4.1.2).
 
 ### C.2.7:1 - Problem frame
 Published position claims in the declared language-state chart over `U.CharacteristicSpace` must keep representation factors such as locality, sparsity, and symbolicity distinct.
@@ -58030,17 +57972,11 @@ Using `EncodingBasis` without its underlying factors collapses several independe
 | **Representation vs source and use** | Describe how information is represented while retaining the distinct claims about its source and use conditions. |
 
 ### C.2.7:4 - Solution
-`LanguageStateRepresentationFactorBundle` is a factor bundle, not one scalar characteristic. The core starter set for the comparison questions below is:
-
-- `LocalityDistribution`
-- `Sparsity`
-- `Symbolicity`
-
-A local alias such as `EncodingBasis` shall identify the factors and readings it summarizes.
+Keep the factors of `LanguageStateRepresentationFactorBundle` separate. A local alias such as `EncodingBasis` shall identify the factors and readings it summarizes.
 
 #### C.2.7:4.0a - Factors and their readings
 
-`LanguageStateRepresentationFactorBundle` groups readings of distinct representation Characteristics. Each factor needs its own meaning and Scale, and the declared chart binds these under A.18/A.19. The bundle describes the representation identified in the position claim; a factor reading is distinct from that representation or its publication form.
+Each factor has its own Characteristic and Scale, bound in the chart under A.18/A.19. Distinguish the representation being assessed from its factor readings and the form in which you publish them.
 
 #### C.2.7:4.1 - Minimal factor readings
 | Factor | Question it answers | Typical values |
@@ -58051,25 +57987,31 @@ A local alias such as `EncodingBasis` shall identify the factors and readings it
 
 Before comparing factors, identify the representation and the units being described. A model-side code and its written summary need not have the same factors.
 
-For example, one scheme represents four states by four distinct units, with one unit active at a time. Another represents 28 states by the unordered pairs of eight units, with two units active at a time. Which unit is active identifies the state in the first scheme. Which pair is active identifies it in the second. The active-unit fractions are equal, `1/4 = 2/8`, although locality differs. These fractions do not define a universal sparse/dense threshold. Suppose the recipient routes pairs containing unit 2 to one queue and all other pairs to another. Reading unit 2 alone decides the route. Identifying the exact state still requires the pair. Select the value the recipient needs to recover before attributing locality to its code.
+For example, four lights can represent four states with one light on. Eight lights can represent 28 states with a different pair on for each state. The active fractions agree, `1/4 = 2/8`. Neither sets a universal sparsity threshold. One lit position identifies the first code's state. In the second code you need the pair. Yet if you route alarms with light 2 on to one queue and all others to another, reading light 2 alone suffices. **Locality for which distinction?**
 
-In the second scheme, `[0,1,0,0,0,0,1,0]` and the list of active positions `{2,7}` express the same code: positions 2 and 7 are active and the other six are inactive. Suppose decoder D1 assigns that pair to state S. Both inscriptions then denote S. If decoder D2 assigns the same pair to state T, the interpretation has changed despite the unchanged list. The shorter inscription alone changes neither the underlying code nor its factors.
-
-When the list travels separately, supply the unit order and decoding rule needed for its next use, directly or through an accessible return to the exact source content. Counting written marks instead of active units requires a different comparison basis.
+The list `{2,7}` and the vector `[0,1,0,0,0,0,1,0]` express the same pair. If decoder D1 assigns that pair to S and D2 assigns it to T, the interpretation changes even with the same list. Preserve access to the unit order and applicable decoder. Rewriting the vector as a list leaves the underlying code and its factors intact. Counting written marks would change the comparison.
 
 ##### C.2.7:4.1.1 - Why begin with these factors?
 
-The starter set separates three questions that often change how a representation can be read or transferred.
+The three questions separate where to look, how many units are active and what rules give symbols their meaning. Use only the factors that matter (§16.1). They can vary separately without being statistically independent. To compare reconstruction errors, robustness or effects of interventions use the corresponding Characteristics directly. Add a factor under §4.3 if a further property of the representation matters.
 
-- **LocalityDistribution** concerns whether one selected unit distinguishes a represented value or whether a combination is needed.
-- **Sparsity** concerns how much of the declared unit set is active or used; its reading depends on what is counted and on the local comparison criterion.
-- **Symbolicity** concerns the explicit tokens and structures available to the receiving interpretation, including the applicable decoding or composition rules.
+##### C.2.7:4.1.2 - Which positions must we record before we know the rule?
 
-These questions can matter separately: locating a report, estimating the units used to express it and recovering its interpretation require different information.
+The designer can wire a fixed selection of lights to a recorder. Later the operator will choose a routing rule. Which positions let the operator apply **any of the proposed rules** to a past alarm? Count exact on/off readings. Assume every set of *k* lights among *n* can occur, exactly *k* are on in each snapshot and there is no other source.
 
-The pair code in :4.1 explains why a count of active units cannot settle locality and why a compact inscription needs its decoder. The starter bundle keeps these distinctions available without requiring a complete model of the representation. Select only the factors that affect the receiving question, as :16.1 permits. Preserve the representation and unit basis for each reading; factors of a source model and factors of its explanation concern different representations.
+Each rule asks whether at least *h* lights are on in a specified set *S*, for a whole number *h*. For *r* positions in *S*, the count ranges from `max(0, k + r − n)` to `min(k, r)`. At most `n − r` lights can be on outside. Ignore rules with constant answers.
 
-An assessment aimed at reconstruction error, robustness or the effect of a causal intervention may need other Characteristics directly. Use those Characteristics when they answer the question; retain a starter factor only when its reading contributes. The gain from the shared triple is a reusable starting vocabulary for code organization, use of units and explicit symbolic structure. It is not an exhaustive representation-quality model, and it supplies no universal thresholds or empirical claim that the factors are statistically independent. Add a needed factor under :4.3 while keeping the meanings of the factors already used.
+**Start with all positions together. For each remaining rule split each group into positions inside and outside its set. Leave a largest final group unrecorded.** If its size is *b*, wire the other `n − b` positions. Subtract their active count from *k*. This gives the count in the omitted group, which each rule includes in full or ignores. The splits take at most one membership test per position per rule. Verify that the chosen positions can be read together.
+
+**Could fewer readings suffice?** Suppose two omitted positions fell on opposite sides of a split. Turn on `h − 1` other lights inside that set and `k − h` others outside. The count bounds for a nonconstant rule ensure room on both sides. Turn on either omitted light. The recordings agree and the routes differ. So all omitted positions must belong to one group.
+
+If the designer learns the rule before wiring, a single nonconstant test splits the positions into just two groups. Record the smaller, using `min(r, n − r)` positions. To be equipped for whichever test comes first, allow the largest such minimum if you can choose the wiring then. Constant answers cost no readings.
+
+For the pair code, take “any light in 1–4” and “any light in 3–6”. Either rule known in advance needs four fixed positions. Together they split the panel into four pairs. Record, for instance, positions 1–6. **Six** are necessary even though only two lights are on. If the supplier can instead send both active addresses, the operator can also try a rule outside this family. That changes the operation at the source. Compare its cost and availability before changing the recorder.
+
+The supplier might send just the two verdicts. Together they tell us whether any light in 1–6 was on. Can we tell whether light 1 was on? A negative first answer rules it out. But “yes, no” fits both `{1,7}` and `{2,7}`.
+
+**Can I change the rule after recording individual positions?** For the same code a new nonconstant threshold works on *all* recordings exactly when its set keeps the omitted positions together. Splitting 7 from 8 can lose an answer. Yet on one recording you may know both are off. In general let *m* of the *b* omitted positions be on. If the new set contains *u* omitted positions, add between `max(0, m + u − b)` and `min(m,u)` to the observed count inside the set. Both ends are possible by filling outside or inside first. If the answers agree, use that answer. Otherwise the recording leaves this case open.
 
 #### C.2.7:4.2 - Non-collapse rules
 
@@ -58139,39 +58081,39 @@ What must the recipient distinguish, and which units and decoding rule are avail
 - which additional factor changes the intended comparison or use?
 
 #### C.2.7:14.2 - Review prompt
-Check whether the reported factors support the intended comparison. Do not infer unreported factors from one label without a relation that establishes them.
+Which comparison do the reported factors support? Can the same readings call for different inspections (§4.1)?
 
 #### C.2.7:14.3 - Cross-facet reminder
-Assurance readers should also watch for silent replacement of the source and use claims recovered through C.2.6, `AE`, or `CD` by representation talk.
+Check expression, closure, source and use on their own grounds (§4.2).
 
 ### C.2.7:15 - Extension and Migration Notes
 
 #### C.2.7:15.1 - Local extension rule
-Authors may add extra local factors, but each added factor should answer a distinct question rather than duplicating locality, sparsity, or symbolicity under another label.
+A new factor needs its own question. Test it under §18.2.
 
 #### C.2.7:15.2 - Migration from alias-heavy prose
-Aliases such as `EncodingBasis` should be unfolded into explicit factor dockings before they are relied upon for comparison, bridge claims, or downstream use.
+Expand aliases before comparisons, Bridge claims or later use (§16.3).
 
 #### C.2.7:15.3 - Boundary reminder
-`LanguageStateRepresentationFactorBundle` describes representational organization only. Admissible use, closure and source or interaction claims retain their own conditions and grounds.
+A change of code can leave the permitted use unchanged. Check its conditions (§17.2).
 ### C.2.7:16 - Factor-Bundle Publication Discipline
 
 #### C.2.7:16.1 - Minimal representation package
-A bundle claim should show the readings relevant to its stated use, using the starter factors and any declared additions. A partial bundle can suffice; identify an omitted or unresolved factor when it could change the comparison or continuation. An alias must not imply that an unreported reading is known.
+Show the relevant readings, including local additions. Identify gaps that could affect the comparison or next action. An alias must not imply that an unreported reading is known.
 
 #### C.2.7:16.2 - No hidden scalar rule
-Compact overlays such as "sparse-symbolic" are admissible only when they dock to the underlying factor bundle. No compact label may behave as a hidden master score for comparison, bridge comparison, or stage/progression talk.
+“Sparse-symbolic” may summarize identified readings. It cannot serve as a single score for ranking, Bridge comparison or progression.
 
 #### C.2.7:16.3 - Alias docking rule
-Local aliases such as `EncodingBasis` are admissible only when their docking to the bundle's factors is explicit and stable. If an alias compresses several factors, the compression should remain visible.
+Keep the mapping from a local alias to each factor it summarizes explicit and stable.
 
 ### C.2.7:17 - Factor Interaction and Cross-Facet Reading Rule
 
 #### C.2.7:17.1 - Interaction rule
-Representation factors may be related under a particular code or model. State that relation and its conditions before inferring one reading from another. Locality and active-unit fraction are distinct, as :4.1 shows. Publish the readings needed for the comparison; assess articulation independently under C.2.4.
+Before inferring one factor from another give the relation and the code or model conditions that justify it (§4.1).
 
 #### C.2.7:17.2 - Cross-facet non-substitution
-Representation talk must not silently replace `AE`, `CD`, or the source and use claims recovered through C.2.6. A symbolic account of a distributed code may be easier to read while leaving interpretation unclear, closure open or an operator acknowledgement still required.
+A symbolic account can still be unclear (C.2.4), leave a choice open (C.2.5) or require acknowledgement by an operator (C.2.6).
 
 #### C.2.7:17.3 - Bridge reminder
 If a representation shift matters in transport across contexts, note that the shift may alter what is preserved or salient. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
@@ -58187,13 +58129,13 @@ An assurance reader should ask:
 - has representation talk started to replace articulation, closure, or source and use claims.
 
 #### C.2.7:18.2 - Local extension test
-An additional factor is justified only if it captures a distinct representational question that cannot be reduced to locality, sparsity, or symbolicity. The extra factor should extend the bundle, not become a master factor.
+Does the proposed factor ask something the three existing factors cannot settle? Keep it distinct (§4.3).
 
 #### C.2.7:18.3 - Migration test for source terminology
 For a source term such as "symbolic", "distributed" or "encoding basis", retain its source-local meaning and scope. If an FPF comparison needs factor readings, establish which factors the source supports and leave the others unresolved. Mere citation of the source term needs no reconstruction into a complete bundle. Test any further cross-facet claim separately.
 
 #### C.2.7:18.4 - Bundle-comparison reminder
-Representation bundles may be compared across contexts only after the compared factors are explicit. If one context uses a compact local alias and another publishes the full factor bundle, require explicit docking before treating the two descriptions as commensurable.
+Compare across contexts only on identified factors. If one context uses an alias, recover its mapping before claiming comparability.
 
 ### C.2.7:End
 
@@ -58283,7 +58225,9 @@ More selected structure correctly extractable under comparable conditions is the
 
 A scale can be ordinal, a count, a fraction, a nonnegative structural weighting or a bit estimate. Its meaning and method must fit the declared use. A fraction has a fixed denominator; a weighted amount has an explicit structural interpretation. Changing the selected structure, granularity, denominator or weights changes the comparison basis. A task-utility weighting defines a separate score rather than silently becoming structural amount.
 
-**What can I measure on the next reading?** Choose the distinctions the intended use requires before seeing the responses. For each, find a change that makes a difference and a nearby change that should leave the inference intact. Check which participants, direction, condition and consequence the reader recovers. Where several relations have to work together, include the combined inference as a separate question. Count it once even when the text repeats it.
+**What can I measure on the next reading?** Choose the required distinctions before seeing the responses. For each, find a change that matters and a nearby change that should leave the inference intact. Check the participants, direction, condition and consequence recovered. If the reader needs relations together, include the combined inference as a separate question. Count it once even when repeated.
+
+**Who knows the question when the material is selected?** Compare the relations a reader can recover from one selection with what they can recover if a supplier makes a fresh selection for each request. To test the former, hold the selection fixed while changing the request (§5.3).
 
 For a fixed set of required distinctions, report the number demonstrated out of the number required. With `s` established, `u` unresolved and `n > 0` required, the fraction consistent with these observations ranges from `s/n` to `(s+u)/n` before using further constraints. Report false additions separately. A missing reply can settle whether a service delivered while leaving the reading unresolved.
 
@@ -58333,15 +58277,11 @@ Use epiplexity as a formal specialization where that correspondence holds. Other
 
 #### C.2.8:4.7 - Articulation, effort and useful change
 
-Articulation explicitness (`AE`, C.2.4) orders progression from a cue to explicit branch-appropriate meaning and stable receiving use. ESI compares the selected structure extractable by an observer under a budget. Two complete descriptions at the same AE level can have different ESI; a reader's difficulty alone does not establish that the semantic branch was left unarticulated.
+C.2.4 rates how explicitly the meaning is articulated. At the same AE level a reader may recover more structure from one expression than another. Conversely, difficulty alone leaves open whether the writer expressed the meaning.
 
-Measure or compare extraction effort separately. Two expressions may expose the same structure at different cost. Additional selected structure may also be irrelevant to the next task or displace more valuable work. C.11.CRC/C.11 make the marginal choice using the structural result, cost, protected results and receiving value. The chosen result may be the current sufficient explanation.
+Compare extraction effort separately. Additional structure may displace more valuable work. Use C.11.CRC/C.11 to judge the change against cost, protected results and value. A sufficient explanation may already be in use. For changes consider C.37 for representations, A.6.3.NAR for narrative order and source recovery, or the relevant instructional or domain method.
 
-Use the method appropriate to the proposed change: C.37 for selecting representations, A.6.3.NAR for narrative ordering and source carry-through, or the applicable domain description or instructional method. ESI states the aspect being compared; it does not prescribe adding a diagram, example or lesson.
-
-When the account describes a Method, carry the recovered operations and relations into A.2.2:2.1 if the next question is which of them the holder can use. Keep the extraction result about the episteme, expression and observer: correctly explaining a rule supplies different evidence from performing it with specified support.
-
-E.23.CDI:4.2.1 uses that profile to choose between learning and provision, or to revise practice when its feedback and the receiving result disagree. E.23.CDI:4.2.2 asks how much more a new source helps after practice and when the gain justifies teaching the operation. Stop at the ESI result when structural recovery alone answers the question.
+For a Method, distinguish explaining its operations from using them with specified support. Take the recovered relations to A.2.2:2.1 to assess capability. E.23.CDI:4.2.1 addresses learning or provision and revising practice when its feedback and the receiving result disagree. E.23.CDI:4.2.2 asks what a new source adds after practice and when the gain justifies teaching. Stop at ESI if structural recovery answers the question.
 
 ### C.2.8:5 - Archetypal Grounding
 
@@ -58367,27 +58307,34 @@ The reader is an engineer familiar with durable writes and replicas. Select thes
 
 Both expressions expose the same claims; the described architecture is unchanged. Compare recovery with the same three-minute budget and source access. The diagram's presence alone establishes no advantage.
 
-**Example of a limit on the comparison.** “Reports read the Replica” identifies the source. Someone could say this after following the diagram alone and have no idea why the engineers rejected a direct query to the Store. If the reason matters, ask what failure the design was intended to prevent. Look for the link between bursts of report traffic and delays to writes. To see whether readers notice that issue on their own, leave the choice of what to investigate to them.
+“Reports read the Replica” locates the source. Someone following the diagram alone could say this without knowing why the designers rejected queries to the Store. To test discovery, leave the choice of what to investigate open. To test the reason directly, ask what failure the design was intended to prevent. Look for the link between report bursts and delayed writes.
 
-**Return to the comparison.** Suppose readers demonstrate three of the selected relations with the prose and all four with the combined expression. Report that bounded observed difference and identify the additional relation. If a source paragraph was supplied only before the second reading, the comparison also changed assistance. If the same reader encountered both forms, previous reading may contribute. These conditions prevent attributing the whole difference to form alone.
+Suppose readers demonstrate three relations with prose and four with the combined expression. Name the additional relation. Did readers see a source paragraph only before the second reading? Did the same reader see both versions? Assistance or prior reading could explain the difference.
 
-For example, tighten freshness to one second while bursts can still delay writes. Can the reader reopen the update design without assuming direct queries are now safe? Change only the colour of an arrow that carries no such condition. The decision should stand. A reader might recover the trigger and the reason separately but drop the reason on reopening. A count of the four relations would miss that failure of joint use.
+**Can they use the relations together?** Tighten freshness to one second while bursts can still delay writes. Can the reader reopen the update design without assuming direct queries are safe? Changing only a decorative arrow colour should leave the decision intact. A reader might recover the trigger and the reason separately but drop the reason on reopening. The count of four would miss that loss.
 
-A reader unfamiliar with replication may need a prerequisite explanation. Adding its substantive claims changes the account as well as its expression. If the design requirement changes to one-second freshness, the account supplies reconsideration of the replica update design. It does not supply a replacement architecture. C.33 can record this captured structure and the source return needed for the next design question.
+The account gives a reason to reconsider and leaves the replacement architecture open. C.33 can record the recovered structure and where to return for that next question. Adding a prerequisite explanation for readers unfamiliar with replication changes the account if it supplies new claims.
 
 #### C.2.8:5.2 - A technical pattern's explicit plan
 
-The plan in C.2.4:13.2 names Maintenance Team 2, Pump P-17, isolation, seal replacement and restoration only after LT-9 passes. For its planning use, the actor, action order and condition are explicit enough for AE4. A maintainer can recover the restore-after-pass dependency even when the note does not explain the LT-9 procedure.
+In C.2.4 §13.2 a planner can recover who isolates Pump P-17, replaces the seal and restores service only after LT-9 passes (AE4 for the planning use). Can a dispatcher recover permission to restore service **as soon as** it passes? The plan leaves that open. A reader who keeps the prerequisite and reports this gap has read the dependency correctly.
 
-If the selected use is carrying out that test, the applicable procedure must be available as a prerequisite or source return. The plan's articulation result does not teach the missing procedure. The useful ESI comparison names which required test relations the reader can recover with the available source access; it does not replace the planning judgment with a larger or smaller AE number.
+To perform LT-9 a maintainer also needs the procedure. Compare which required test relations that reader can recover with the available access. Check actual performance separately.
 
 #### C.2.8:5.3 - An observer with a two-statement budget
 
-Let E describe edges A→B, B→C, A→D and D→C. Expression X1 lists them in that order. Expression X2 lists A→B, A→D, B→C, D→C. Here statement order is part of expression identity. Both expressions conform to the same reusable edge-list form F: one directed-edge statement per line, in any order.
+Account E gives four edges. Form F lists each directed edge once, one per line, in any order. Order belongs to the expression. Observer O reads the first lines up to a fixed budget, then returns every two-edge path supported by those edges. Start with a budget of two lines.
 
-Observer O reads the first two edge statements and returns every two-edge path supported by those edges. Select the paths A→B→C and A→D→C as the structural denominator. X1 gives O the edges needed for A→B→C; X2 gives two edges leaving A and no complete selected path. Under the declared count, the results are 1 and 0 out of two selected paths. With four statement reads, the same procedure recovers both paths from both expressions.
+| Expression | Statement order | Paths recovered out of A→B→C and A→D→C |
+| --- | --- | --- |
+| X1 | A→B, B→C, A→D, D→C | A→B→C (1 of 2) |
+| X2 | A→B, A→D, B→C, D→C | None (0 of 2) |
 
-The result follows from the stated algorithm and budget. It compares two X values at the same E, F and O, showing why selecting F alone leaves the supplied material unresolved. This is a bounded computational derivation; a claim about human comprehension or a Finzi estimate needs its own corresponding basis.
+Changing the order can also give O just the other path. Which one will a successor need? If the writer knows and can choose the order, two lines suffice. If either path may be requested after reading stops and access ends, **even raising the budget to three lines cannot suffice**. Each path needs both its lines and they share none. With four lines, both expressions work.
+
+In general, for this procedure and a list of required two-edge paths present in the account, mark every edge they use. Any adequate prefix must contain all the marks. A writer free to reorder can put those distinct edges first, so their count gives the minimum. If the writer has to preserve the order, read through the last required edge. If the observer can infer unreported facts, revisit necessity (C.2.7 §4.1.2).
+
+These results follow from the reading algorithm. Human comprehension and a Finzi estimate need their own evidence.
 
 #### C.2.8:5.4 - A whole-framework architectural rationale
 
@@ -58433,19 +58380,13 @@ Use this checklist when a characteristic claim or comparison must be relied on o
 
 A shared characteristic lets an author compare forms without confusing them with the account's identity or the described architecture. It also lets a domain evaluation consume structural recovery while keeping its other results intact.
 
-The practical cost is making material preparation, selection and access conditions explicit. A measurement or a causal claim about an explanation's effect needs grounds appropriate to that claim; reuse an adequate existing basis.
-
-An additional example, prerequisite, diagram or changed order is useful when it exposes worthwhile structure under the conditions. Sometimes the current expression already supplies the needed structure. Both outcomes are compatible with this characteristic.
-
-Reconsider the qualified result when the account, expression, applicable form rules, selected structure, observer preparation, available operations, help, carrier access, budget or correctness basis changes. Reuse an unchanged result for a matching use.
+Account for material preparation, selection and access. A diagram, different order or prerequisite helps if it exposes worthwhile structure. For measurement or causal attribution use evidence suited to that claim. Reuse a result while its conditions hold. Reconsider it when the account, expression, form rules, selected structure, preparation, operations, help, access, budget or correctness criterion changes.
 
 ### C.2.8:10 - Architectural Rationale
 
-The three-bearer definition explains why the same account can support different structural recoveries. The episteme identifies the expressed account, the expression identifies the sign construction available for extraction, and the observer identifies who or what can extract the structure. Reusable-form conformance can hold for several such constructions; the two-statement case shows why those constructions need separate recovery comparisons. Qualification conditions retain the resources and access that make each comparison meaningful.
+Why three bearers? Fixing E and the form F still permits the two orders in §5.3. Fixing X still leaves open who reads it and how. The comparison needs E, X and O with the relevant conditions.
 
-Articulation explicitness, structural amount and task adequacy answer different questions. A plan can state its action condition completely while its reader lacks the prerequisite procedure. A diagram can expose additional relations while remaining insufficient for a design decision. Keeping these results separate preserves both the useful gain and the next question.
-
-A common definition also allows unlike estimators without claiming universal commensurability. A path count and a justified coding estimate can address structural-information questions; their values are comparable only under an adequate scale and correspondence. The source studies therefore inform the aspect and its conditions while domain methods establish the result.
+A plan can state a prerequisite completely without teaching a procedure. A diagram can reveal a dependency without settling a design decision. These cases separate articulation, structural amount and task adequacy. Even two estimates of structural amount, such as a path count and a coding estimate, need a justified correspondence and scale before their values can be compared.
 
 ### C.2.8:11 - SoTA-Echoing
 
@@ -58542,19 +58483,14 @@ Without this repair:
 
 ### C.2.P.DR:4 - Solution
 
-Repair declarative-representation overread by separating the visible expression, the direct object or relation, and any representation use before naming the subject pattern for the current claim.
+**What are you looking at? What does it say? What, if anything, does it represent? What conclusion would someone act on?** For example, reading a query plan and establishing what ran are different jobs (§5.3).
 
-The repair order is:
+1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings would lead to different actions, find the deciding convention or keep the question open.
+2. Identify the object or relation at issue, such as a graph path, an evidence relation or a reported value. Where that object itself answers the question, use it directly. For a separate representation claim, identify the relation and its target. Recover any source or publication relation and its participants when they matter.
+3. State the disputed inference. Is someone classifying, planning, authorizing or reporting an action? Apply the rule for that claim (§4.2). Keep the supported use. A graph can settle a comparison while permission remains unknown. Distinguish missing evidence from an actual prohibition.
+4. Stop when the repaired statement suffices or you have located the remaining question in its subject pattern. Reopen an inference if the source, correspondence or intended use changes in a way that can invalidate it.
 
-1. **Read the expression under the conventions used to produce it.** Identify the filled row, solver constraint or other construction and recover the assertion it expresses. Use the column definitions, bindings, units or interpretation that determine its meaning. If the same marks admit two readings with different consequences, obtain the convention needed to choose between them or leave that claim open.
-2. **Recover the object or relation at issue.** For example, distinguish a graph path, an evidence relation and a reported state value. Use its subject pattern when that rule is already clear; the selection table below helps when it is not.
-3. **Distinguish the direct object from any representation or correspondence use.** When the visible expression represents a separately identified object or claim, name the exact relation and target. When the direct object or relation itself is current and no separate representation claim is needed, keep that direct use; do not relabel the direct object as a representation kind. Record `none` only when the receiving use needs an inspectable account of that distinction.
-4. **Recover a source or publication relation when it matters to this claim.** Use the pattern governing that relation and its actual participants.
-5. **State the disputed inference.** Identify what someone would classify, conclude, plan, carry out or authorize on the strength of the expression.
-6. **Apply the claim's subject pattern.** Establish its required grounds or identify what is missing. An actual permission or gate condition comes from that rule.
-7. **Preserve the supported use.** The graph may still support a comparison, for example, while leaving action permission unresolved.
-8. **Delimit the unsupported claim.** Do not assert the stronger result from appearance alone. Distinguish that missing basis from a use blocked by an applicable rule; a separately established result remains usable under its own conditions.
-9. **Stop or reopen.** Stop when the repaired statement supports the intended use or the subject pattern supplies the remaining question. Reopen when a changed source, correspondence or intended use can invalidate that result.
+**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Could the same record survive a change in any of those answers? Find the earliest choice the developer must be able to vary. Can the developer reach it, obtain the alternatives and check a different result (§§4.5, 5.6)?
 
 #### C.2.P.DR:4.1 - DeclarativeRepresentationRepair note
 
@@ -58573,9 +58509,7 @@ DeclarativeRepresentationRepair:
   StopOrReopenCondition:
 ```
 
-The ordinary result is the repaired statement and any unresolved condition that changes its use. In the optional note, give the disputed inference and say what the available grounds establish. If a classification remains open, identify the missing criterion or fact. If an applicable rule prohibits an action, identify the rule and the condition that triggers it. Reuse a suitable subject-pattern record without copying it into another repair note.
-
-Use four plain questions before the claim-and-pattern table: What visible thing am I looking at? What direct object or relation is current? What, if anything, does it represent? What further conclusion is being drawn, and do the interpreted content and governing rule establish it?
+Normally return the repaired statement and any remaining condition that changes its use. In the optional note, mark an absent representation use as `none`. For an open classification name the missing criterion or fact. For a prohibition identify the rule and its triggering condition. Reuse an adequate subject record.
 
 | Visible expression or artifact | Direct object or relation at issue | Representation or correspondence use | What the interpreted content establishes and what else the inference requires |
 | --- | --- | --- | --- |
@@ -58711,9 +58645,9 @@ Repair: the release instruction requires a passing test report and the publisher
 
 Wording: "The query plan calls the production work sequence."
 
-Repair: in the optimizer’s proposed plan, `Index Scan` selects an access operation for this table. An engineer comparing proposed ways to evaluate the query can use that selection directly. To find out how the query actually ran, examine the matching execution record for the operations and counts observed in that run.
+Repair: the optimizer proposes an `Index Scan` for this table. An engineer can compare plans on that basis. To establish what ran, find the operations and counts in the matching execution record (A.15.1).
 
-Use A.3.1 for a reusable semantic way-of-doing claim. Use A.3.2 when MethodDescription membership or a use of the method claims is the question; apply the test in 4.4 and retain its positive, negative or unresolved membership result. Use A.15.1 for a performed query run, together with the exact evidence or source-use relation when that later claim is current.
+**Can the successor try a different plan?** Changing a condition in the query can change which rows qualify. To compare access methods instead, hold the query meaning and data fixed. Can the engineer get the optimizer to consider another access path, establish which plan was selected and observe its execution? A saved plan may leave all three questions open. For a reusable method use A.3.1. For a claim about its description return to §4.4.
 
 #### C.2.P.DR:5.4 - Dashboard predicate
 
@@ -58731,11 +58665,13 @@ Repair: if the current relation is "use `A.10` when the source-to-use account mu
 
 Wording: "The solver algorithm is the mechanism."
 
-Repair: a planning group needs the fastest feasible schedule. Its MILP states the constraints and how finishing times compare. The solver uses branch-and-bound. It has found a feasible 12-hour schedule and has certified that every schedule in one branch takes at least 13 hours. It can prune that branch while preserving the best achievable finishing time. This gives the author a law for the pruning operation. To identify the A.6.1 mechanism, inspect the declaration of the operation family, its typed arguments and the conditions under which the bound justifies pruning.
+Repair: a planning group wants the shortest schedule. Its mixed integer linear program states constraints and the objective. The solver uses branch and bound. It has a feasible 12-hour schedule and a certified lower bound of 13 hours for one branch. It can skip that branch without losing a fastest schedule. A trace can show whether it did.
 
-The reusable semantic way of solving may be `U.Method`; the MILP formulation may expose a formal substrate; a declaration episteme for a reusable operation family, with its required laws and applicability, may qualify as `U.Mechanism` under A.6.1; a solver run may be `U.Work`; and a run result may support another claim through its direct evidence relation.
+**May the next developer skip it too?** Recover what proves the bound and check that a feasible schedule matching or beating it is still available. Adding a constraint can rule out the 12-hour schedule while leaving the bound valid. Relaxing one can admit a faster schedule in the branch.
 
-Use A.6.1 to recover and test the proposed declaration. Use E.20 when an FPF introduction or revision triggers its protocol.
+Suppose only the objective changes. Minimize hours plus a penalty of `p` hours per handover, `0 ≤ p ≤ 2`. Every schedule in that branch needs at least two handovers. Hence `13 + 2p` bounds its cost below even if no schedule attains both minima. The 12-hour schedule has four handovers. Another available schedule takes 14 hours with none. The first beats or matches the bound through `p = 1/2`, the second from there on. Together they let the developer skip the branch when seeking **one** optimum for any specified penalty (C.18 §4.4.4). If tied optima matter, check whether the branch actually attains a winning cost at equality. Keep the schedules or a way to recover and verify them.
+
+Return to the wording. The pruning argument supplies a law. For a `U.Mechanism`, inspect the declaration of the reusable operation family, its typed arguments, laws and applicability under A.6.1. Apply E.20 for an FPF introduction or revision in its scope. The formulation, reusable way of solving, solver run and use of its result as evidence each have their own grounds (§4.4).
 
 #### C.2.P.DR:5.7 - Reactor-cooling flow graph
 
@@ -65313,7 +65249,15 @@ Suppose each method has two comparable times `a, b` for two workloads. The custo
 
 **How much could the cut cost?** Use this test for two nonempty finite sets of complete methods, with the reduced set contained in the original. Each cost must follow a straight line (an affine function) on the same closed bounded interval.
 
-**If a tolerance will settle the decision**, start with one method you can still build. Get lower bounds on the original minimum at both ends. Subtract each bound from this method's cost there. The larger difference bounds the loss throughout the interval. Indeed every original cost line stays above the line joining the two lower bounds. Your candidate's excess over that line is greatest at an end. Use different feasible methods on subintervals if needed. A bound above tolerance leaves the question open. For exact loss or ties use the following construction.
+**Can we decide with just two lower bounds?** At each end get a lower bound on the original minimum. Join them by a line *L*. Every original line lies above or on it, since the difference is affine. For an allowed loss *d* ≥ 0, a remaining method costing at most `L(p) + d` at weight *p* is close enough there.
+
+**One pass through the available methods suffices for the coverage calculation.** For each cost line solve that single linear inequality. It covers the entire interval, nothing, a part starting at the left end or a part ending at the right. Keep the left part reaching furthest right and the right part reaching furthest left, with the methods that attain them. If the parts meet or overlap, these two methods suffice. Switch at any weight they share. If one method covers everything, it suffices alone.
+
+**Can we keep those methods?** If their inputs cannot be retained together, another pair might still work. Compare the parts within an available package (§4.4.3). If you must commit to a method **before** learning *p*, test whether one method covers both ends.
+
+For X and Z above, use the endpoint minima of 3 minutes. A tolerance of 2.5 lets X cover through `p = 1/2` and Z take over there. At 2 minutes they leave a gap from 0.4 to 0.6, excluding the endpoints. **The gap calls for better evidence.** The actual Y costs 4. A missing method costing 3 throughout would fit the same endpoint data and make the loss at the middle 2.5.
+
+The same argument can exclude a whole branch of a search (C.2.P.DR §5.6). Use a line bounding that branch below. If the available alternatives match or beat the line throughout, nothing in the branch can strictly improve the result. For exact loss or ties with the original methods available, continue as follows.
 
 1. Draw the lines for the **remaining** methods. Follow the lowest cost. Mark the two ends and each point where the lowest line changes. With a large implicit set, ask for a minimizing method and its line at each end. If one line wins at both ends it wins throughout. Otherwise ask at their crossing. If their common cost is optimal there, each wins from its end to the crossing. If a cheaper line appears, split there and repeat on both sides. Each strict improvement introduces a different winning line between the two under comparison. There are only finitely many.
 2. At each mark subtract the original minimum from the remaining minimum. **The largest gap is the worst loss.** Between adjacent marks one remaining line wins throughout. Its difference from each original line is affine, so cannot exceed its larger endpoint value. The gap is the largest of these differences. Thus a zero worst loss secures at least one optimum for every weight.
@@ -75876,13 +75820,17 @@ Limit the claim to what the argument or observation supports. A trace establishe
 
 #### C.29.2:4.5 - Resolve accuracy and computational limits that affect the use
 
-A well-defined mathematical object need not have the finite representation or uniform procedure being assumed. Ask what information the input representation provides and which operations are effective on it. Replacing “all real numbers” by finite strings, an evaluation oracle or a family of increasingly accurate approximations changes the computational problem. If a computability or impossibility claim matters, obtain the applicable subject argument rather than inferring it from a failed attempt.
+What operations can the recipient perform on the actual input? A finite string, a service answering questions and a sequence of approximations can represent the same value with different consequences.
 
-For a finite search domain with an effective test, explicit enumeration can provide a terminating baseline. It may be too expensive, but it separates an obtainable procedure from an open construction. For an unbounded search, failure to find an answer in the allotted time leaves a different result; it does not establish nonexistence.
+**Can finer readings settle the comparison?** To decide `x ≤ c` for a rational limit *c*, obtain certified bounds `l ≤ x ≤ u`. Accept when `u ≤ c`, reject when `l > c`. Otherwise tighten the bounds, compare directly or reformulate (§5.2). If the distance from *x* to *c* is known to be at least *δ > 0*, an interval narrower than *δ* suffices. Establish what it costs to get one.
 
-For numerical work, connect the stopping test to the result the recipient will use. An error bound sufficient for reporting a value may still allow both answers to a threshold question. Compare the full error interval with that threshold. If it crosses the threshold, try a direct comparison, a tighter enclosure or a reformulation of the test. Locate the errors from input representation, approximation, arithmetic and output conversion and justify how they combine. To use the result for a physical decision, also account for consequential model and measurement uncertainty.
+Justify the combined bound from input, approximation, arithmetic and output conversion errors. For physical decisions include relevant measurement and model uncertainty. A common error in two readings can cancel in a difference and persist in their average (C.16.IR §4.3). A precision adequate to report a value may leave a threshold decision open.
 
-If finite precision can reverse a decisive comparison, increase precision, use a justified enclosure, reformulate the test or return that comparison as unresolved. If an iteration no longer changes its stored state, a limit of the ideal iteration does not show that the implementation will reach the requested tolerance. Return to the representation or stopping rule. Narrow the claim only when the narrower answer remains useful and the change is explicit.
+Suppose instead that for any positive rational width the supplier can return any closed rational interval of that width containing the same real *x*. You must decide for every *x*. At `x = c` the supplier can always centre the interval on *c*. After any finite number of such answers, a slightly larger *x* fits them all. The procedure would give the same answer where the two cases require different ones. **No procedure using only these replies guarantees an exact verdict in finitely many steps.** The entire sequence with widths tending to zero determines *x*. The recipient cannot wait for the entire sequence.
+
+Change what the supplier provides or what the recipient must decide. Exact counts on a known grid can support exact comparison (C.2.3 §16.4). If either verdict is permitted in a band `[c − ε, c + ε]` for rational `ε > 0`, request width below `2ε`. Accept when `u ≤ c + ε`, otherwise `l > c − ε` permits rejection. This needs authority to use that band. With the original requirement, report an unresolved comparison if the available means leave both answers possible.
+
+If you can list a finite domain and test each item, enumeration gives a terminating baseline. Estimate its cost. Stopping an unbounded search without an answer does not prove nonexistence. If the stored state stops changing, verify that the required accuracy is already attained or return to the arithmetic and stopping rule. The limit of the ideal iteration alone cannot warrant that conclusion.
 
 #### C.29.2:4.6 - Calculate costs from the chosen representation
 
@@ -76133,9 +76081,9 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 
 #### C.29.2:11.2 - Choose numerical methods by their guarantees and costs
 
-The [SciPy bisection documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states the bracketing premises and its absolute-plus-relative termination criterion. **Adopt** explicit tolerance selection in :4.5; library defaults need not match the receiver's requirement.
+[Park et al., §1](https://lmcs.episciences.org/13822) give semantics for exact real computation with partial comparison and a choice between overlapping alternatives. Section 4.5 derives the obstruction from the permitted replies. It calls for agreement on acceptable outcomes before using overlap.
 
-[The documented Brent routine](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) is an alternative combining bracketing, bisection and interpolation. **Adapt** the choice in :5.2: retain bisection for its simple bound and small exact case, while considering Brent's method when function evaluations are costly. The trade-off is a simpler argument for potentially more evaluations. Reopen for a changed function class, tolerance, evaluation cost or finite precision failure.
+[SciPy bisection](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states its bracketing premises and absolute and relative tolerances. Use the receiver's accuracy requirement. For §5.2 exact bisection gives a short bound. [Brent’s method](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) combines bracketing with interpolation and may save costly evaluations. Reassess when the function class, precision or cost changes.
 
 #### C.29.2:11.3 - Cost the represented objects, not the problem label
 
@@ -76762,7 +76710,7 @@ Reconsider the quantity, boundary or balance form when membership changes, neede
 > **Type:** Method pattern
 > **Status:** Stable
 
-**Use this when** you must decide what follows from “higher”, “at least”, “more concrete”, “the next level” or “at every scale”. If the claim compares positions, choose two things whose comparison matters to the decision. Say what it would mean for the first to be above the second, then test the comparison in both directions (§4.1). For a new set of precedence rules, find which old rejections still hold (§4.2.2). If the question is how a change at one scale affects another, trace that connection (C.39.SA:4.1). For a method applied at different sizes or a physical law under rescaling, see §4.4. A known rule may already settle the question.
+**Use this when** a conclusion depends on “higher”, “at least”, “more concrete”, “the next level” or “at every scale”. Try a consequential pair in both directions (§4.1). Which cases can we omit (§4.2.1)? Which sequences remain impossible (§4.2.2)? Can we issue one grade (§4.2.3)? Which checks must we repeat (§4.2.4)? Trace an effect across scales with C.39.SA §4.1. For a method applied at different sizes or a physical law under rescaling see §4.4. Use an adequate known rule directly.
 
 ### C.29.PO:1 - Problem frame
 
@@ -76827,6 +76775,43 @@ For each process, follow paths **before** omitting unshared events. Keep a pair 
 **After a withdrawal**, remove the named rule and trace the surviving paths again (A.6.3.NAR §4.3.1). A fixed full sequence must meet every remaining rule (C.29.1 §4.4.2). For an order of shared events, one failed placement of a local event leaves other placements to consider. The path test settles whether any works.
 
 **Cost.** From each of the `h` shared events visit each reachable event once, marking it to avoid repeats. On adjacency lists with `n` events and `m` links, this takes `O(h(n + m))` time per process for `h ≥ 1`. There can be `h!` possible orders to try by listing them. Durations, shared equipment and what a participant can know in time need their own checks.
+
+##### C.29.PO:4.2.3 - Can several decisions use thresholds on one scale?
+
+*Which cases pass each test? What else must pass with it? Can I find an exception each way? Which tests can share a scale? After a change can I still read the answer from the old grade?*
+
+A recipient wants to answer each of finitely many yes or no questions by checking whether **one grade reaches a specified level**. Fix a common domain of possible cases and the meaning of each test. Keep an unknown result open (A.19 §5.1.8).
+
+**One scale can be built exactly when the passing sets are nested.** Of two thresholds the higher admits only cases that meet the lower. Conversely, arrange a finite list of tests from weakest to strongest, putting equivalent tests together. A case passes an initial segment. Report the strongest group reached, with a level below the first for none. Each group now has its threshold. This order concerns success on these tests. A change in which cases can arise can break an implication.
+
+For example, two grades of qualification may both require inspection skills. One adds electrical testing and the other leak testing. Find a crew meeting only the first qualification and another meeting only the second. Each would have to rank above the other. A list of crews sorted by total skills cannot repair this.
+
+**Can we keep a grade already issued?** Within each occupied level, try to find two cases with different answers to the new question (C.29.1 §4.4). Check also for a passing case below a failure. The first pair rules out any answer from that grade alone. The second rules out an “at least” threshold. On a finite scale, if both are impossible, take the lowest occupied passing level. Handle an answer that is always yes or always no directly.
+
+**How many scales if we can design them afresh?** Suppose each test must use one threshold on one scale. Group equivalent tests. Put the weaker group below the stronger whenever passing the stronger guarantees passing the weaker. Partition the groups into chains. Each chain gives one scale by the construction above. Every valid assignment gives such a partition. Often a partition into *k* chains and *k* mutually incomparable groups already prove the minimum.
+
+For a larger calculation with *n* groups and established implications, make a left and a right copy of each group. Link each left copy to the right copy of **every** strictly stronger group, including indirect comparisons. Select as many links as possible with no shared endpoint (maximum bipartite matching). With *m* selected links, the minimum is `n − m`. Read each link as “next in the chain”. Each group has at most one predecessor and one successor, and strict increase precludes cycles. Each link saves one chain. Conversely, the consecutive pairs of any partition give a matching.
+
+To enlarge a matching, start at all unused left copies. Follow unused links to the right and selected links back. If you reach an unused right copy, swap selected and unused links along that simple path and repeat. Otherwise stop. A larger matching would give such a path, since after removing shared links the two matchings form alternating cycles and paths and some path must have an extra link from the larger one. With *e* links, at most *n* successful searches and one final search cost `O((n + 1)(n + e))` with adjacency lists. Include the work of establishing the implications. If some are unknown, chains made from proved links still give an upper bound. Count scales separately from the cost of obtaining the grades.
+
+##### C.29.PO:4.2.4 - Which requirements do I still have to check?
+
+A supplier reported which sets of requirements a proposal met. You want to change the sets. Work on one unchanged proposal. A set passes exactly when **all** its properties hold. A reported failure means at least one fails. A skipped check gives neither result.
+
+On a finite list draw arrows from each property to those it requires. Mark any forbidden combinations as sets that cannot hold in full. For the claims of possibility below, establish that these are the only restrictions.
+
+1. Collect any properties required throughout the domain and the properties of every passed set. Follow the arrows until nothing more follows. Call the result *L*. Add every failed set to the forbidden combinations. If *L* contains a forbidden combination, revisit the reports or assumptions. Otherwise *L* itself is possible.
+2. If *L* contains all the new requirements *Q*, they pass. Otherwise add *Q* to *L* and follow the arrows again, giving *H*. If *H* contains a forbidden combination, the proposal fails *Q*. Every passing case would need all of *H*. Otherwise *H* passes and *L* fails. Even partial constraints can prove a pass or failure on consistent evidence. To claim disagreement check that both cases can occur.
+3. **When both answers remain possible**, suppose we can read individual properties reliably on the unchanged proposal. Group those implying one another along paths. In *H* outside *L*, keep the strongest groups, those no other such group implies. For short lists, trace paths from each property. Can you check one member of each retained group in the same investigation? Any failure rules out *Q*. Success throughout supplies *Q* by implication (§4.2.1).
+4. **Why this many?** From *H* remove any one retained group. All arrows and earlier reports still hold. Removal cannot introduce a forbidden combination. Each retained group contains a member of *Q*. Otherwise a path from a stronger group would have supplied it. Only a check inside that group distinguishes the two cases. On *H* you therefore need every retained group. If no member of one group is accessible, individual checks cannot guarantee a decision.
+
+For example, a package specifies units but failed a review requiring units, code and a derivation. It might lack either or both of the last two. Finding the derivation in this package rules out code here. A separate repository might still hold it.
+
+For a fresh review, suppose a derivation must include a stated predicate. You need both and runnable code. If all combinations consistent with that implication can occur, check the derivation and the code. No check of the predicate alone can replace either.
+
+To build the order in §4.2.3, use the common domain **before** applying reports specific to one proposal. Start from the universal facts and one test's requirements. Follow the arrows. If you reach a forbidden combination the test cannot pass, so it implies every test. Otherwise the marks show exactly which tests it implies. On adjacency lists a traversal and a scan of the requirements and prohibitions take time linear in their listed size. Repeat for each test, allowing room for the resulting table.
+
+With a rule “A and B together imply C”, mark C when both premises hold and continue until nothing changes. Steps 1–2 still work. The count in steps 3–4 needs single-premise arrows. For other dependencies return to C.29.1 §4.4.
 
 #### C.29.PO:4.3 - Name the comparison in the reader’s language
 
@@ -76907,7 +76892,7 @@ Lists and diagrams tend to suggest a vertical ranking. A declared preference for
 
 ### C.29.PO:7 - Conformance Checklist
 
-Can the reader say what x ⪯ y means for the two things in question and check that this relation has the claimed order properties? Can they distinguish a pair known to be incomparable from a comparison still open? If the conclusion is used at another scale or for another decision, what makes it hold there? For a transferred precedence check, could the reader construct a sequence that one process permits and the other excludes, or show why none exists in the claimed direction?
+Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grades, recover each required verdict by its threshold. In §4.2.4, show two possible cases that only a check within the required group can separate.
 
 ### C.29.PO:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -76934,6 +76919,8 @@ Order theory supplies the pairwise laws and the distinction between maximal and 
 In OSI the model distinguishes the layer, the entities within it and the service across its boundary. An actual interface can have several lower interfaces. In N-tier design logical layers and physical deployment tiers can be allocated separately. These practices inform §4.3.1’s distinction between naming an arrangement, assigning a member and following a relation across arrangements. [ITU-T X.200, §5.2](https://www.itu.int/rec/T-REC-X.200-199407-I/en) · [IETF RFC 8343](https://www.rfc-editor.org/rfc/rfc8343.html) · [Azure N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
 
 [Kappé et al., Definition 3.3](https://www.cs.cornell.edu/courses/cs6861/2024sp/Papers/CKA-Kappe.pdf#page=5) compare labelled orders by a bijection preserving labels and order. [Kourani et al., §4.2](https://arxiv.org/pdf/2608.20211#page=7) restrict a trace to selected events and explain why repeated visits may require a different projection. In §4.2.2 the correspondence is given and the question concerns all sequences allowed by two sets of requirements. A recorded trace alone cannot establish those requirements.
+
+[Cáceres, §1](https://doi.org/10.4230/LIPIcs.ICALP.2023.31) reviews Fulkerson’s matching construction for transitive graphs and gives faster methods for large directed acyclic graphs. In §4.2.3 the order itself may be expensive to obtain. [Arias, Balcázar and Tîrnăucă](https://arxiv.org/pdf/1503.09025#page=7) describe forward chaining for definite Horn implications. Section 4.2.4 uses its least closure and separately checks the forbidden sets. The lower bound depends on which observations the supplier offers.
 
 ### C.29.PO:12 - Relations
 
@@ -93475,7 +93462,7 @@ If the lists agree, the verdicts agree. Otherwise, from the favourable list pick
 
 **Would that one check suffice?** Suppose every combination of outstanding old results is possible for each permitted revision and fresh input. Try each answer to that check. Do the two extremes on the other old checks agree for every revision and fresh input? If so, secure the result. The verdict can vary with the input. One disagreement proves that no single old check guarantees an answer. With more tests, you can obtain this result and repeat.
 
-**When results constrain one another**, group the possible histories for each revision by the report, fresh answers and other evidence the developer will have. If each group has one verdict, show how to recover it. Otherwise find two histories in one group with different verdicts. Seek a finding that distinguishes them and repeat. If none is available, identify the verdict that must stay open.
+**When results constrain one another**, try the prerequisite test in C.29.PO §4.2.4 for sets of mandatory properties. More generally, hold the revision, report, fresh answers and other available evidence fixed. Can two possible histories yield different verdicts? If so, seek a distinguishing observation and repeat. If none is available, keep that verdict open. Where all compatible histories agree, show how to recover the answer.
 
 **Example of choosing whether to keep testing.** A method qualifies if at least one of two machines is compatible with it and meets the time limit for that method. A trial has established compatibility with the first machine. Today one known timing result applies to both machines. If tomorrow's single replacement timing result applies to both machines, the remaining requirement is the same whether or not the second machine is compatible. You can skip its compatibility test. Now suppose tomorrow's test will give a separate timing result for each machine, even if compatibility remains unknown. If only the second is fast enough, the compatibility result you were about to discard will decide the verdict. Test the second machine today if you must cover that possibility and cannot recover the result later.
 

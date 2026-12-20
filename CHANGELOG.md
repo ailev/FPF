@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Can I change the method behind a verdict?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/631f489d828ed509af44cec8033530b307c05e19) helps you reconsider a conclusion after handover. Suppose you also need to change **how you reach it**. [Start with what survived the handover](https://fpf.tools/Library.Reference:1.1.5).
+
+* [What did “ready” require](https://fpf.tools/C.2.2a:4.10)? Find [how many ordered scales suffice](https://fpf.tools/C.29.PO:4.2.3) if each decision uses one threshold. When requirements change, use the old passes **and refusals** to [choose which properties still need checking](https://fpf.tools/C.29.PO:4.2.4).
+* [Can you run the revised test](https://fpf.tools/C.2.3:16.4)? A precise formula can leave an [exact comparison undecidable from the available readings](https://fpf.tools/C.29.2:4.5). [Return to the input before filtering](https://fpf.tools/C.2.LS:13.1) if old alerts omit cases that matter now. Check what the [wording requires](https://fpf.tools/C.2.4:13.2), [who may change the order](https://fpf.tools/C.2.5:13.3) and [whether the conditions can hold together](https://fpf.tools/C.2.6:15.1).
+* If a successor will choose the rule after access ends, calculate [which positions to record](https://fpf.tools/C.2.7:4.1.2) or [which edges must come first](https://fpf.tools/C.2.8:5.3). When the customer changes the relative price of two costs, [two available methods can sometimes cover the entire range](https://fpf.tools/C.18:4.4.4). Use the same argument to decide [whether to reopen a branch of the search](https://fpf.tools/C.2.P.DR:5.6).
+
 ## 20 December 2026 — Which conclusions can I revisit after a handover?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/3bdb700a7cad633f8431ec4afb7f55f73dad0fbe) showed which reports to keep for a later question. Suppose the original reading is disputed or you can no longer match two reports. [What can you still establish](https://fpf.tools/Library.Reference:1.1.5) before access ends?

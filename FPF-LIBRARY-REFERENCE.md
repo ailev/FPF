@@ -353,10 +353,14 @@ Finally, follow the changed premise to the decision. A new interpretation can ca
 
 **Would the old answer still settle the new question?** Keep the answer fixed and try changing how it was obtained. If that changes what you would do now, recover the part of the earlier work that matters. Now vary the task instead. With that earlier work unchanged, which change in today's task would make you act differently?
 
+* All I received was “ready”. [What did that decision require](https://fpf.tools/C.2.2a:4.10)? Can we [share a grade across uses](https://fpf.tools/C.29.PO:4.2.3)? Which [individual checks](https://fpf.tools/C.29.PO:4.2.4) must I still make?
+* The rule is precise. [Can my successor change the method](https://fpf.tools/C.2.3:4.5)? For a new threshold, [can we compute the verdict](https://fpf.tools/C.29.2:4.5)? What if [the old filter discarded the very cases we now need](https://fpf.tools/C.2.LS:13.1)?
+* Must I select the information **before** the next question is known? Compare [the edges a reader must see](https://fpf.tools/C.2.8:5.3) with [the positions a recorder can omit](https://fpf.tools/C.2.7:4.1.2).
+
 * If a method won on the old tests, can you still choose it when only some of them count? For a comparison by number of successes, use the old totals to bound the new count. If a tie matters, you may need the individual results. [C.29.1:4.4.1](https://fpf.tools/C.29.1:4.4.1) shows when it costs less to check the excluded tests.
 * Two tests on the same units gave separate pass counts. [How many passed both](https://fpf.tools/C.2.2:4.3)? When matching predictions with reference labels, [can a change in preprocessing reverse the F1 verdict](https://fpf.tools/C.2.2:5.2)?
 * If two methods tie, can a supplier send either? [A.19.CPM:4.2](https://fpf.tools/A.19.CPM:4.2) distinguishes a tie from a trade-off. [Who chooses](https://fpf.tools/A.19.SelectorMechanism:5.1)? Can you [use either reply](https://fpf.tools/B.5.RC:4.4.1) with what you kept? Before dropping a method, try [replacing it in the next construction](https://fpf.tools/C.18:4.4.3).
-* If the customer will set priorities later, could you still build a best method from the variants you keep? [C.18:4.4.4](https://fpf.tools/C.18:4.4.4) shows where to check for the greatest loss as the balance between two costs changes. If that balance also steers the search, [C.40:4.8.3](https://fpf.tools/C.40:4.8.3) shows which earlier choice would change first and where to resume development.
+* If the customer sets priorities later, will the variants you keep suffice? [C.18:4.4.4](https://fpf.tools/C.18:4.4.4) gives a quick guarantee with two bounds and a way to find the greatest loss. [Can you still skip a branch of the search](https://fpf.tools/C.2.P.DR:5.6)? If the preference steers generation, [which choice changes first](https://fpf.tools/C.40:4.8.3) and where can you resume?
 
 **Where could I resume the search?** [Find where the old search stopped developing a proposal](https://fpf.tools/C.40:4.2). Can you generate it again and check it independently?
 
