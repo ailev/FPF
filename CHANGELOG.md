@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — How can I invent a method the old search could never propose?
+
+- [Start from the check you would make on the result](https://fpf.tools/C.39:4.3.4). What would you need to find? Could you choose it first?
+- [Change what a parser can read and how to generate compatible programs](https://fpf.tools/C.40:4.11.4). Work out when the new search would favour some designs simply because it has more ways to construct them.
+- [Remove repeated work inside each independent choice](https://fpf.tools/C.39.SMS:4.4). When one source supports several claims, derive a different way to divide the work.
+
 ## 20 December 2026 — What could the next developer still build?
 
 The old answer still works. A restriction has just been lifted. Can the next developer now produce an alternative that the old search never proposed?
