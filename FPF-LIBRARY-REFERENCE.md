@@ -363,6 +363,8 @@ Finally, follow the changed premise to the decision. A new interpretation can ca
 * Two tests on the same units gave separate pass counts. [How many passed both](https://fpf.tools/C.2.2:4.3)? When matching predictions with reference labels, [can a change in preprocessing reverse the F1 verdict](https://fpf.tools/C.2.2:5.2)?
 * If two methods tie, can a supplier send either? [A.19.CPM:4.2](https://fpf.tools/A.19.CPM:4.2) distinguishes a tie from a trade-off. [Who chooses](https://fpf.tools/A.19.SelectorMechanism:5.1)? Can you [use either reply](https://fpf.tools/B.5.RC:4.4.1) with what you kept? Before dropping a method, try [replacing it in the next construction](https://fpf.tools/C.18:4.4.3).
 * If the customer sets priorities later, will the variants you keep suffice? [C.18:4.4.4](https://fpf.tools/C.18:4.4.4) gives a quick guarantee with two bounds and a way to find the greatest loss. [Can you still skip a branch of the search](https://fpf.tools/C.2.P.DR:5.6)? If the preference steers generation, [which choice changes first](https://fpf.tools/C.40:4.8.3) and where can you resume?
+* Can I still [measure novelty](https://fpf.tools/C.17:4.1) if a supplier withdraws its designs? Could losing [one source of comparisons](https://fpf.tools/C.18:4.4.5) change several choices together?
+* [Which attempts would now succeed](https://fpf.tools/C.40:4.12.1)? Are you recounting past admissions, applying the new test to the same proposals or letting the winners generate the next proposals? [What can you establish without another trial](https://fpf.tools/C.40:4.8.2)?
 
 **Where could I resume the search?** [Find where the old search stopped developing a proposal](https://fpf.tools/C.40:4.2). Can you generate it again and check it independently?
 

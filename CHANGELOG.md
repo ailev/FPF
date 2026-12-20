@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Which choices can we revisit after a source withdraws?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/22e3c62ff056821cda4bba06e1b25ceea8d96058) shows how to recover an earlier state from later observations. [What if the comparisons that guided a search change](https://fpf.tools/Library.Reference:1.1.5)?
+
+* Two closest matches can disappear together. [Keep enough information to recover novelty](https://fpf.tools/C.17:4.1) when a supplier withdraws its designs. Also [distinguish the first viable version from the first passing test](https://fpf.tools/C.17:9.2).
+* When a team minimizes the worst time across tests, [which choices could change together](https://fpf.tools/C.18:4.4.5)? Find the withdrawals those choices require without trying every subset.
+* [Reconsider the same attempts in order](https://fpf.tools/C.40:4.12.1). The same number of proposals can pass, yet different ones can win. If each winner becomes the next parent, [find the first change](https://fpf.tools/C.40:4.8.3) and establish [whether a missing result can affect your decision](https://fpf.tools/C.40:4.8.2).
+
 ## 20 December 2026 — What was true before the test?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/48c2259603b168ac033890b9268e996570e8228f) helps you choose a test by what you can still do afterwards. [What if the test changes the very thing you want to measure](https://fpf.tools/Library.Reference:1.1.6)?
