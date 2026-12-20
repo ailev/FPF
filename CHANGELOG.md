@@ -2,6 +2,11 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Which argument can we revise once for several uses?
+
+- [Find the common step in two different arguments](https://fpf.tools/C.39.SMS:4.3.2). Two changes can remove two permissions but disable a construction only once. [When will one revision actually save work](https://fpf.tools/C.39.SMS:4.6)?
+- [Decide which choices must stay together before minimizing switches](https://fpf.tools/C.39.RO:4.5.1). A permitted setting can be unavailable on the device. Check what the next [editor can produce](https://fpf.tools/C.30.ASV:4.5a) or [search can select](https://fpf.tools/C.40:4.8.3).
+
 ## 20 December 2026 — How can I invent a method the old search could never propose?
 
 - [Start from the check you would make on the result](https://fpf.tools/C.39:4.3.4). What would you need to find? Could you choose it first?
