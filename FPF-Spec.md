@@ -357,8 +357,8 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.22.PFR | **Problematic-For Relation** | Stable | Governs one actual adverse condition as a `ProblematicForRelation` for one exact entity, use scope, and criterion-applicability window. A signal, evaluation, assessment claim, or `ProblemCard` may support or describe the claim but does not create the actual Problem; separately adverse episodes receive separate occurrence identities. *Queries:* "Which actual condition is adverse for this exact entity and use?", "Which criterion-applicability relation supplies the predicate, scope, and window?", "Is this the actual Problem, or only a signal, assessment, or ProblemCard?", "Could access have been restored between checks?" | **Builds on:** A.6.REL, A.6.5, A.19. **Coordinates with:** C.22, C.22.2, A.15.1, A.3.4, E.18.1, E.23, A.10, B.3, G.11. |
 | C.22.2 | **ProblemCard** | Stable | Formulate the problem from observations, the work they affect and what would count as improvement. Establish when several claims have a common subject and when separate formulations are needed. A ProblemCard connects its ClaimGraph, joint EntityOfConcern and reference scheme. It can guide an agreed deliverable or a search for a way to address the problem. *Queries:* "What do these signals establish?", "Which next work can use this formulation?", "What grounds a claim that the difficulty already exists?", "Who still has a problem after a successful delivery?" | **Builds on:** C.2.1, E.2, E.9, E.10, C.2.P, A.6.P, C.16.Q, C.16, A.19, C.22, C.25, C.29, G.5, G.9, A.6.3.RT, A.6.4. **Coordinates with:** C.11, C.18, C.19, C.22.1, C.22.PFR, C.24, C.27, C.28, A.15, A.15.5, A.21, E.16, G.6, G.11, A.10, B.3, E.17, E.17.ID.CR, A.6.3, F.9, E.18, E.18.1, C.32.P2S, E.10.MOVE. |
 | C.23 | **Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)** | Stable | *Keywords:* MethodFamily, evidence, admission rules, admit, degrade, abstain, selector. *Queries:* "Which evidence establishes suitability for this use?", "When does the available evidence support only a narrower use?", "What could reopen an admission decision?" | **Builds on:** G.5, G.4, C.22, B.3. |
-| C.24 | **Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)** | Stable | Use after an action or option is fixed to order admitted Methods, budget tool or service calls, and state stop or replan conditions. Return a CallPlan or a bounded CheckpointReturn; if the action reopens, return to the operative commission, domain prescription, A.15.7 or C.11 as appropriate. Keywords: agentic tool-use, call planning, service calls, route probe. | **Builds on:** A.15, A.15.1, A.15.2, B.1.6, C.16, A.10, B.3, C.18, C.19. **Coordinates with:** planned C.5, E.23, C.11, C.28, G.5, G.6, G.9. |
-| C.25 | **Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle** | Stable | *Keywords:* quality bundle, -ility, quality family, characteristic plus scope, mechanism/status slots, endpoint classification, viability envelope, proxy metric, admissible quality-family use, failure mode. *Queries:* "What is a Q-Bundle in FPF?", "When is an -ility one characteristic and when is it a bundle?", "When does a viability claim need C.26.3 rather than one metric?" | **Builds on:** A.2.6, A.6.1, C.16, B.3. **Coordinates with:** C.16.Q, A.15, C.26.3. |
+| C.24 | **Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)** | Stable | Plan admitted Methods after the action is fixed. Can I still act on a test result? How much must be free before each call? When can I reorder calls? Return a CallPlan or CheckpointReturn. Reopen the commission, prescription or decision if the action changes. *Keywords:* agentic tool-use, call planning, service calls, route probe. | **Builds on:** A.15, A.15.1, A.15.2, B.1.6, C.16, A.10, B.3, C.18, C.19. **Coordinates with:** planned C.5, E.23, C.11, C.25, C.28, C.40.JF, C.44, G.5, G.6, G.9. |
+| C.25 | **Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle** | Stable | *Keywords:* quality bundle, -ility, quality family, scope, mechanisms, status, window, viability envelope, proxy, failure mode. *Queries:* "When is one characteristic enough?", "How many requests met every condition?", "Will a substitute need more space across a range of repairs?", "When does viability need C.26.3?" | **Builds on:** A.2.6, A.6.1, C.16, B.3. **Coordinates with:** C.16.Q, A.15, C.24, C.26.3. |
 | C.26 | **Quantum-Like Modeling Lens** | Stable | *Keywords:* quantum-like, QL-lite, QL-NQ, probe frame, order effect, incompatible probes, instrument update, state export, source-loss coarsening, minimal admissible output. *Queries:* "When is quantum-like useful as a mathematical lens in FPF?", "What representational mistake does QL-lite prevent?", "How do I use QL without making a physical quantum claim?" | **Builds on:** C.11, C.16, A.6, A.10, B.3, F.9, A.6.3.CSC, A.6.3.RT. **Constrains:** C.26.1-C.26.3. **Coordinates with:** A.15, C.25, C.18, C.19. |
 | C.26.1 | **Probe-Coupled Boundary Interaction** | Stable | *Keywords:* probe-coupled boundary, passive read, dashboard as instrument, workshop as state-changing interaction, API read, survey, bridge result, export loss, evidence window. *Queries:* "When does a dashboard, workshop, metric, or API read change what it reports?", "How do I stop treating a boundary interaction as a passive read?", "When should a probe-coupled case apply evidence or assurance patterns?" | **Builds on:** C.26, A.6, A.6.B, A.6.P, A.10, B.3, C.16, F.9, A.15. **Coordinates with:** C.26.2, C.26.3. |
 | C.26.2 | **Enacted Distributed State Evidence** | Stable | Establish what distributed participants accomplished together by tracing their contributions and connections in the relevant period. A single record can carry the evidence the claim needs. *Queries:* "What observation connects these participants' work?", "What would distinguish coordination from parallel responses?", "Which claim about the collective does the available evidence support?" | **Builds on:** C.26, A.15, A.10, B.3, F.9, C.16. **Coordinates with:** C.26.1, C.26.3. |
@@ -69029,14 +69029,7 @@ Separately, locally declared **DesignRunTag** values retain their temporal predi
 Use `A.15.7` first when ongoing Work still needs the next action to be chosen from current facts within a domain Method. Enter `C.24` only after that action is fixed and tool or service calls must be planned. A call plan is neither the situation-responsive decision nor proof that the chosen action was performed.
 
 
-Use `C.24` when an operative instruction, commitment, domain prescription or decision has fixed the action or option and the practical question is now:
-
-- which admitted Methods to call, in what order;
-- which applicable time, compute, cost or risk budget to reserve;
-- what stops or replans the route; and
-- whether the useful output is a `CallPlan` or a `CheckpointReturn`.
-
-Do not use it to generate candidates, keep a live pool, choose among unresolved options, execute calls, or score completed Work.
+Once the action is fixed, **what will the performer still be able to do after each call?** Plan the Methods, order, budget and stopping conditions. Return a `CallPlan` or the result of a route probe (`CheckpointReturn`). Keep generation, selection among open options, execution and scoring with their own Methods.
 
 #### C.24:0.1 - What goes wrong if missed
 
@@ -69056,9 +69049,7 @@ Do not use it to generate candidates, keep a live pool, choose among unresolved 
 
 **First useful move.** Recover what fixes the action and its completion conditions. An accepted one-off commission may already name the required result and recipient while leaving the route for the planner to choose. Establish which required results are already available and what still has to be done with them. If a usable result can be delivered as ordered, plan its delivery. If the order requires a fresh performance, include it. Reuse an adequate known route for the remaining work.
 
-Otherwise, work backwards from the required result to admitted Methods and their needed inputs, then follow the proposed route forwards from the available inputs as in section 4.1.
-
-Return the supported ordered calls, applicable budget and stop or replan conditions, or the particular missing contribution or condition. Add route-description refs where they are needed to understand or qualify the route.
+Otherwise work backwards to admitted Methods and their inputs, then forwards to delivery (§4.1). Return the order, budget and stopping conditions or identify the missing contribution. Cite a route description where it helps resolve the choice.
 
 **Not this pattern when.** Use `C.11` while fixed-option choice is unresolved, `C.19` while treatment of a live pool is unresolved, `G.5` when the current task is selector-facing result declaration, `A.15.5` for work-entry readiness, and `A.15.1` when the question is what Work actually occurred or which Method it enacted.
 
@@ -69066,7 +69057,7 @@ Return the supported ordered calls, applicable budget and stop or replan conditi
 
 1. What fixes the action or option, who can change it, and which choices about the route remain yours?
 2. What still has to reach the recipient? Work back to the available inputs and choose the admitted Methods whose results can supply the missing contributions.
-3. Which budget is current: a still-upstream probe budget or an enactment/call budget?
+3. Who pays for checking the route? What must remain available on each answer, even if the check succeeds?
 4. What event stops or replans the route?
 5. Is the useful output a plan, a checkpoint, or a return to a neighbouring pattern?
 
@@ -69100,20 +69091,11 @@ CallPlan:
   nextPlannedAction
 ```
 
+Reuse the same `actionBasis` in a checkpoint.
+
 ```text
 CheckpointReturn:
-  actionBasis:
-    commissionedAction?:
-      operativeInstructionOrCommitmentRef
-      actionAndCompletionConditions
-    domainPrescribedAction?:
-      methodRef
-      prescriptionRef
-      prescribedAction
-      applicabilityAndStop
-      intendedWorkPlanRef?
-    situationResponsiveDecisionEpistemeRef?  # A.15.7
-    fixedOptionChoiceResultRef?               # C.11 choose-now result
+  actionBasis
   objectiveOrTaskFamily
   testedMethodRefs
   testedMethodDescriptionRefs?
@@ -69125,19 +69107,13 @@ CheckpointReturn:
 ```
 
 
-`nextPlannedAction` and `recommendedNextAction` are local fields. Cite the grounds sufficient to fix this action. Where an instruction fixes the deliverable and a binding prescription fixes a further condition, retain both. One sufficient ground can stand on its own.
-
-Add one of the branch-specific refs in C.24:4.4 only when that constraint still affects the plan. A plan with no current policy branch needs no policy placeholder.
-
-If neither output can cite its accepted action basis and state what happens next, the C.24 work is unfinished.
+Give sufficient grounds for the action and state what happens next in the applicable local field. Keep a binding prescription alongside an order when both matter. Add a constraint from §4.4 only while it applies.
 
 When an instruction, prescription or decision changes, establish what still fixes this action under the governing terms. Another sufficient ground can keep the action fixed. A withdrawal that cancels the work calls for stopping it. If a choice reopens, return it to the holder of the commission, the domain Method, A.15.7 or C.11 as appropriate. A changed live-pool branch returns to C.19.
 
 ### C.24:1 - Problem frame
 
-Tool-using Systems may plan across web services, local programs, instruments, robots, or human-operated routes. The implementation may be an LLM agent, a search system, a conventional planner, or a fixed program. The planning problem is the same: turn a fixed action or option into an ordered and bounded route without hiding route grounding, budget, or stop logic.
-
-A local system-role kind or assignment is recorded only when that separate fact matters.
+A program, an AI agent or a human planner may arrange calls to instruments, robots, people or services. A planner can choose a route without controlling its adoption or running a single step. Recover a role or assignment when the question depends on it.
 
 When planning, revision, or a call is claimed as precise performed Work, recover each performer's identity through A.13 and let A.15.1 independently admit the dated Work from its performer, Method, interval, and containment facts.
 
@@ -69197,34 +69173,46 @@ revisePlan(
 ) -> CallPlan | CheckpointReturn | neighborExit
 ```
 
-`A.3.1` supplies Method admission. The action basis fixes the action or option being planned; it does not admit the Methods chosen for plan steps.
+Select admitted Methods (A.3.1). An instruction, prescription or decision can fix the action (§4.0) without settling who may perform it. If allocation is open, find the first call that depends on it and any earlier deadline to arrange access. Can the allocator still secure a qualified, authorized performer? Settle a choice due now or identify what blocks it.
 
-A commissioned action carries its operative terms and completion conditions. A domain-prescribed basis carries its Method, prescription, required action, applicability and stop conditions. Permission and authority remain independently governed. For an A.15.7 decision, retain the grounds and allocation in `situationResponsiveDecisionEpistemeRef`. If the performer can be chosen later, find the first call that depends on who acts. Allow for any earlier deadline to arrange access. Can whoever makes the allocation still secure a qualified, authorized performer in time? If the choice is due before planning can proceed, resolve it or identify what blocks it. A C.11 basis is a `ChoiceResult` whose lawful result is `choose now`; `probe again`, `reject current set`, and `reroute` do not fix an action for C.24.
-
-C.18 may supply generated candidate or front material, and C.19 may supply a live-pool treatment that informed the decision; neither record admits a Method. Comparison comes from the selected evaluation Method and, when scale preference is claimed, `C.19.1`.
-
-A.15.1 governs the actual call or observation Work; `G.6` provides a trace representation when those independently established facts, results and provenance relations must remain replayable. C.24 only constrains what the plan or checkpoint must retain for those later uses.
+C.18 candidates and C.19 pool treatment can inform the choice. Use the selected evaluation Method for comparison and C.19.1 for a scale preference. Only `choose now` among C.11 results fixes an option here. For execution and replay see ATC-5.
 
 To construct the route, use the backward construction and forward check in `OPS.11.1:4.2–4.3` for this fixed action:
 
 1. **Recover usable contributions.** Read the available Methods and any needed route descriptions for the results they supply, required inputs, preconditions, relevant effects and limits. Resolve missing interface meaning from the maintained description or provider. Begin with the action's receiving completion conditions.
 2. **Work backwards from the required result.** Establish what must hold for the recipient, including conditions that several services must provide together. Choose admitted Methods for the required contributions. For a missing input, trace it to an available source or a qualified supplying Method. For concurrent provision, establish whether all necessary contributions can be available together for the required interval. If a contribution cannot be supplied, return that particular gap rather than adding an ungrounded call.
 3. **Check forwards from the available inputs.** Follow a proposed output to the operation that uses it, and follow jointly required contributions to the condition they establish. Check consequential units, scope, access, timing and other use conditions. Reconcile shared resources and applicable budget. Elapsed time is not the sum of resource expenditure when calls overlap. Reuse established interface and performance bounds where adequate. Check whether the proposed calls and their connections supply the entire result promised to the recipient. If a call only prepares the input for delivery or acceptance, include the work still needed and its time and entry conditions in the plan.
-4. **Return the route or the unresolved question.** State the calls, useful intermediate results, required ordering or safe parallelism, shared resources and stop or replan conditions. When a later call depends on an earlier result, specify what the person or system making that choice will know in time and what it can then do. For a guaranteed result, check the remaining budget and completion conditions on every reachable branch. If the deciding information arrives after an irreversible choice, establish a route that works across the cases still possible then, or report the missing condition. Use §4.2 for a bounded scout when its result could resolve that question at justified cost. If the action changes, use §0.4 to establish what still fixes it. Stop the work the cancellation ends. If another operative requirement still fixes a remaining action, continue or revise its route on that basis. Refer an open choice to whoever may settle it.
+4. **Return the route or the unresolved question.** Give the order, including safe parallelism, the results needed at each handover, shared resources and stop or replan conditions. If the action changes, apply §0.4.
+
+**Work back through a check.** What will the authorized chooser know before the next commitment? Group cases by that information, including silence or delay. For a guarantee, find a continuation the chooser can select for the whole group. It may branch again when a later observation permits. Test it in the state the check will leave in each case (C.40.JF:4.3–4.4). Repeat at earlier choices with one common preparation until the answers diverge (C.43:4.3). A permitted stop can protect equipment while leaving the order unfilled. If observing or interrupting competes with doing the work, try moving the observation, saving its result or changing who responds (C.44:4.4).
+
+**What must I observe before it is lost?** For example, read a label before a wash removes it. For a finite set of required one-off checks, draw an arrow from each check to every other one that would make it impossible. Include other fixed precedence requirements. Suppose these are the only restrictions, each check stays possible until a blocking action, and the observations remain usable together. Put any check with no incoming arrow next on the plan. Remove it and its arrows and repeat. If checks remain and none can come first, following predecessors must reach a cycle. No order works. Change the tests or means. If the order exists, also check what must survive for delivery. No permutation can deliver an intact specimen after a destructive test on that sole specimen.
+
+**How much must be free before the call?** For one stock of interchangeable units, suppose calls run in sequence. A call requires `h` initially free units to cover its peak and leaves `d` unavailable throughout the remaining work, `0 ≤ d ≤ h`. More free units cannot hurt. If the rest needs `k` free units, start with
+
+`max(h, d + k)`.
+
+The first term lets the call run. The second leaves at least `k` after release. Work back from the last call, including delivery. For alternative outcomes of one plan take the largest requirement, pairing each outcome's depletion with its own remaining work. Exact needs give a minimum for that plan. Safe upper bounds give sufficient provision. Falling short of a bound can leave feasibility open.
+
+For example, a diagnostic needs eight free blocks and retains one for its report. A smaller diagnostic needs five and retains four. Both give the same usable answer. If a repair needs five more blocks, the routes need eight and nine respectively. With eight free, only the first works. For a repair needing one, the requirements are eight and five. **A smaller peak can rule out the repair.** To compare substitutes across many repairs, use the two extremes in C.25:18.2.
+
+**Can you change the order?** If all calls are required, independent and freely reorderable with fixed pairs, put the largest release `h − d` first, then the next largest. To see why, take adjacent calls A and B. Let A release more. Putting A last needs at least both depletions plus A's release. Putting A first needs at most that amount and leaves the same stock afterwards. Swapping inverted neighbours therefore justifies one sort. This shortcut does not apply across dependencies, overlapping calls or changes to the subject that alter later requirements. Reconstruct the feasible continuations there.
 
 
 #### C.24:4.2 - Bounded scout or probe cycle
 
-When the action remains fixed but an unresolved route condition could change the continuation, first use adequate interface documentation, existing observations or provider information. Select a bounded scout only when its attainable answer can change the warranted continuation enough to justify its burden, within the applicable budget and permission. State what observation would retain, revise or reject the route before planning that scout. Its actual performance can support a `CheckpointReturn`; an unfamiliar route alone does not require probing.
+First try the interface description, provider or existing observations. **Before spending the enactment budget**, compare going ahead with the continuations the scout could actually open (§4.1, C.11:4.2.2). Include obtaining the answer, interpreting it, any adoption decision and what the test consumes or changes. Reserve mandatory checks. For an optional check, specify what finding could change the route and whether that gain warrants the cost and risk (C.11.DUA:4.2). Where testing consumes the last usable specimen, can the operation on the specimen itself supply the reading?
 
 - If another probe could still change which option survives the `OptionSet`, the budget remains a C.11 probe budget and planning returns there.
 - If changed live facts or domain-Method limits could change an A.15.7 action, return there instead.
 - If a commission or prescription ceases to apply, establish whether the action still has a sufficient basis. When it reopens, return to its responsible holder before committing further resources.
 - If the action or option remains fixed and only route shape or rollout order is uncertain, the probe uses enactment budget and its checkpoint belongs here.
 
-`commitTrigger` names a condition that changes how the proposed `CallPlan` can be used. Identify the plan and what it schedules. When a fresh adoption decision is reserved, return the probe result and the warranted recommendation to its holder. A planner who has that authority may adopt the plan, probe further within budget, or stop. When the authorized holder has already adopted a specified route conditional on the result, establish that the decision is still in force, its condition has been met and any other requirements for adoption hold. The checkpoint can then report which route has taken effect.
+A `commitTrigger` names the condition for using a specified plan. If the holder reserved adoption, return the evidence and recommendation for that decision. If the holder adopted a conditional route earlier, check that the decision remains in force and all conditions hold. State which applies. Establish permission at work entry. Apply E.16-S1.A where autonomy limits govern.
 
-Once the route is adopted, check the applicable permission for the planned calls. Evidence of route adoption and entry permission can justify starting the work. To claim execution, establish the dated `U.Work`. Where an autonomy budget governs the route, apply the checkpoint decision and guard or override path in `E.16-S1.A` within that budget and scope.
+**When a call gets cheaper**, price the same routes again. Then ask who could change what gets computed, kept or requested. Suppose the repair in §4.1 needs only the verdict and a full report is due afterwards. If the five-block test keeps one block until the repair frees its five and regeneration then needs five free blocks, six initially free blocks suffice, down from nine. Include the extra cost and delay. Can the performer obtain the inputs, version, state and rights to recover the required content? A fresh run can give a useful new answer while leaving what happened in the original run unknown.
+
+If a new Method is needed, return for development and admission (C.40:4.2, A.3.1). Give the developer the rejected route and what ruled it out. Reuse recorded answers under a new order where their validity carries over. Obtain missing grounds where the old order stopped early or the new one changes what is observed.
 
 #### C.24:4.3 - Planning laws
 
@@ -69238,15 +69226,15 @@ Keep a `BLP-waiver` separate: it is used only when a declared generality prefere
 
 If comparable evidence is absent, stop the empirical preference; do not invent a slope vector or treat a waiver as evidence.
 
-**ATC-3 — Make budgets and harm limits visible.** A `CallPlan` states its applicable planned ceilings. A `CheckpointReturn` or Work-side record states actual burn. The admitted System stops or replans when a named ceiling or safety condition is breached.
+**ATC-3 — Protect the continuation.** State the ceilings and safety conditions. Before an irreversible call check what it could consume and what must remain. Hold or replan when required grounds are missing. If a limit is breached, stop or replan under the applicable safety rules. Account for actual use at the checkpoint or in the Work record.
 
 **ATC-4 — Keep live-pool exploration declared.** Cite a C.19 `PoolPolicyResult` only while treatment of that still-live pool constrains this plan. Cite its exact `EmitterPolicy` only when the plan uses that profile; then record `explore_share`, including `0` when the current profile explicitly plans none. Do not fabricate either ref after the fixed action or option has made pool treatment irrelevant, and do not silently turn illumination or novelty telemetry into a decision criterion.
 
-**ATC-5 — Preserve the execution basis needed by later use.** An actual call claim retains its dated Work, performer, enacted Method, interval and containing-System relation under A.15.1. When later use needs a replayable account, retain the relevant plan ref, actual budget delta, inputs and outputs subject to privacy, route-description edition used, and G.6 trace reference. The plan and trace do not establish the represented facts by themselves.
+**ATC-5 — Follow an answer into use.** For a claim of execution establish the dated call, performer, enacted Method, interval and containing System (A.15.1). To establish use, follow the answer. Who chose the test, representation and rule? Who implemented it in the tool? What ran where? Which answer reached the decision in time? Who applied the rule, assigned the action and carried it out? A controller can use a reading and keep its setting. A disconnected input can leave the same setting. Check the active input path and the rule actually applied. For replay retain the relevant plan, budget change, permitted inputs and outputs, description edition and G.6 trace reference. A trace alone cannot establish these facts.
 
 **ATC-6 — Add assurance only for a named use.** When a planning or rollout decision depends on assurance, name the target claim and use, then cite the B.3 result with its basis, disposition, limits, and reopen condition. No policy label or confidence level substitutes for that result.
 
-**ATC-7 — Bind vendor routes to the selected Method.** Vendor-specific tokens belong in an edition-pinned `ATC.CallRouteDescription` that recovers the vendor or source scheme, exact scheme or API edition, intended use, and selected Method ref. Access details, inputs, outputs, and limits may follow. An arbitrary profile, executable adapter, or F.9 Bridge does not satisfy this binding. When executable adaptation is current, identify the Method, MethodDescription, System, and performed Work through their direct patterns. Cite an F.9 Bridge only when its relation independently obtains between two local meanings.
+**ATC-7 — Bind vendor routes to the selected Method.** Use the edition-specific description in §4.0. If there is an executable adapter, distinguish it from its Method, description, implementing System and any performed Work. A profile, adapter or F.9 Bridge cannot supply the binding. Cite a Bridge only where its relation obtains.
 
 #### C.24:4.4 - Policy and comparison branches
 
@@ -69298,16 +69286,9 @@ The field states the planned causal use and any support already consumed. It doe
 
 #### C.24:4.6 - Public quick card
 
-An ordinary written plan can supply this content; the schemas above are optional forms. Retain an existing applicable plan when it already states:
+*What fixes the action? → What has to reach whom? → Which admitted Methods can supply it together? → What must still be available after each call? → Who can use the answer, proceed, replan or stop?*
 
-- the operative grounds fixing the action, its objective, and the ordered Method refs. These grounds may come from a commission, a domain prescription, an A.15.7 decision or a C.11 `choose now` result;
-- route-description refs only when needed, with their source scheme, exact edition, intended use, and selected Method binding;
-- dependencies, the simultaneous availability of jointly required services, safe parallelism and any earlier result that governs which later call can be made, when these change the route;
-- applicable time, compute, cost or risk budgets, with stop and replan conditions;
-- next planned action; and
-- an exact C.19 or C.19.1 result, B.3 assurance result, causal-use result, provenance ref, or named domain-constraint result only when that branch is current.
-
-This is enough for an ordinary plan. Do not fill the heavier branches merely to make the record look complete.
+An existing plan in ordinary prose can suffice. Include material dependencies, concurrency, budgets, guards and the next action. Bind a route description under ATC-7 when needed. Add policy, assurance, causal-use or provenance references only for the uses in §§4.3–4.5.
 
 #### C.24:4.7 - Closure and worked cases
 
@@ -69328,7 +69309,7 @@ CallPlan:
   objective = digest_for_the_fixed_catalogue_version
   plannedCallsInOrder = [ReadCatalogueMethod_2, BuildDigestMethod_4]
   plannedBudgetEnvelope = {time<=10_minutes, cost<=catalogue_budget, risk<=read_and_derived_file_only}
-  stopOrReplan = input_version_changes_or_budget_is_exceeded
+  stopOrReplan = input_version_changes_or_next_call_cannot_be_kept_within_budget
   nextPlannedAction = confirm_required_entry_permission_then_run_read
 ```
 
@@ -69351,11 +69332,11 @@ CallPlan:
     - methodRef = TargetedTestMethod_7
       methodDescriptionRef = targeted_tests_route_v5
   plannedBudgetEnvelope = {time<=45_minutes, compute<=x2, cost<=y2, risk<=r2}
-  stopOrReplan = targeted_tests_fail_twice
-  nextPlannedAction = enact_now
+  stopOrReplan = first_targeted_test_failure_or_loss_of_budget_cover
+  nextPlannedAction = check_entry_permission_before_inspection
 ```
 
-An actual call needs its independent A.15.1 grounds; add assignment-bound attribution and a trace representation when the receiving use consumes them.
+If the repair agent runs the tests and the maintainer reads the failure and orders a change, establish those contributions separately (ATC-5).
 
 
 **Constructing a route from a fixed result.**
@@ -69383,15 +69364,13 @@ CheckpointReturn:
   evidenceRefs = [trace_result_1, reproduction_result_1]
   burnedBudget = 15_minutes
   residualBudget = 30_minutes
-  recommendedNextAction = repeat_minimal_reproduction_then_return_for_checkpoint_decision_on_ci_patch_plan_09
-  commitTrigger = reproduction_is_stable_and_required_evidence_is_current
+  recommendedNextAction = check_remaining_cover_before_deciding_on_repeat
+  commitTrigger = stable_reproduction_and_current_evidence_for_maintainer_review
 ```
 
-If the repeat establishes the trigger, the maintainer decides whether to end route probing and adopt `ci_patch_plan_09`: produce the patch, then run its targeted tests. The maintainer compares the time remaining after that repeat with the plan's 25-minute upper duration bound and checks the applicable safety or assurance conditions.
+**Before the repeat**, check whether a route needing no repeat could already do the job. For this one reserve 25 minutes for the repair. Can the maintainer arrange the repeat, evidence check, decision and entry within the other five? A bound of three minutes for all four leaves at least 27. If the repeat alone takes six, even an immediate decision leaves at most 24. Seek a tighter bound for the whole route, another qualified route or an authorized budget change. Otherwise stop. If the repeat might fail, account for that branch too before promising completion.
 
-A 3-minute repeat leaves 27 minutes, which covers that bound. A 6-minute repeat leaves 24 minutes, so the current bound does not establish the required guarantee. A tighter justified bound for the same route, a qualified alternative route or an independently permitted budget revision may establish fit; otherwise stop.
-
-If the plan is adopted, the repair agent may start its first call only with the required work-entry permission. The checkpoint itself records neither that permission nor a performed call.
+**After the repeat**, use actual remaining time. Stable reproduction with current evidence lets the maintainer consider adoption subject to time, safety and assurance. The repair agent still needs entry permission.
 
 **Two vendor routes with one token.**
 
@@ -69413,15 +69392,15 @@ Keep notation and vendors out of the conceptual contract. Do not average unlike 
 
 ### C.24:7 - Conformance Checklist
 
-1. Each result states what fixes the planned action under the conditions of use. Cite the operative instruction or commitment, applicable domain prescription, A.15.7 decision or C.11 choose-now `ChoiceResult`, including their combination where needed. A WorkPlan alone supplies no permission or authority. A directly commissioned or prescribed action requires no intervening decision wrapper.
-2. Every planned step names an A.3.1-admitted Method that realizes or supports the fixed action. The plan shows how the contributions can supply the whole promised result under the applicable conditions. The action basis fixes the action or option; selecting it does not establish Method identity. Route-description refs remain separate and optional.
-3. The plan records its applicable time, compute, cost or risk ceilings and stop or replan conditions.
-4. C.18 candidates or front material and C.19 live-pool treatment may inform the action basis but do not admit Methods; C.24 owns only planning and replanning results.
+1. What fixes the action now (§4.0)? Who can adopt the route, has that happened, and what permissions are still needed? A commission or prescription can fix the action while leaving adoption of the route open.
+2. Can the selected admitted Methods together deliver the promised result? Keep route descriptions separate. C.18 candidates and C.19 pool results confer no admission.
+3. Does each branch preserve the means for its continuation within the stated budgets and safety limits? Identify stop and replan conditions.
+4. Can the chooser select that branch with information available at the decision?
 5. A scale branch first cites one C.19.1 probe result, then any selected comparison or Scale-Audit result; a `BLP-waiver` remains separate from evidence.
 6. Every vendor-bound `ATC.CallRouteDescription` identifies source scheme, exact edition, intended use, and selected Method; an arbitrary profile, adapter, or Bridge cannot substitute.
 7. Each current policy or constraint ref resolves to its C.19, C.19.1, B.3, or domain-defined object; a plan with no such branch remains valid.
 8. A `CheckpointReturn` states tested Methods, evidence, burned and residual budget, next action, and commit trigger.
-9. Actual call claims retain their A.15.1 Work grounds. A receiving use that needs replay also retains the relevant plan, budget delta, source editions and G.6 trace refs.
+9. For claims of execution, receipt or use, are the corresponding grounds available (ATC-5), including those for replay if needed?
 10. A causal action-use branch uses the current C.28 question, support-component, and support-result contract and grants no downstream authority.
 11. The ordinary quick path remains readable without ontology or assurance apparatus.
 
@@ -69442,10 +69421,11 @@ Tool use becomes inspectable before execution: the result shows what fixed the a
 
 ### C.24:10 - Rationale and current practice
 
-**Qualification window.** This comparison uses the source set as of 2026-08-21. Reopen it when a later result changes the relative value of explicit planning, route grounding, active information gathering, checkpoint use and replanning, multidimensional evaluation, or long-horizon budget and dependency handling for the declared use.
+The planning comparisons below date from August 2026. Revisit them when evidence changes which route, feedback or replanning work is worthwhile. For the stock calculation, compare the following analytical results.
 
 | Contribution | Adopted, adapted, or rejected move | Boundary and trade-off |
 | --- | --- | --- |
+| [Hoffmann, Das and Weng, resource analysis](https://www.cs.cmu.edu/~janh/papers/HoffmannDW17.pdf#page=5) and [Gottschau et al., budget and return](https://arxiv.org/pdf/1905.13740#page=5) | Adapt sequential composition and ordering to what must remain after a call (§4.1). | The sorting argument here covers freely reorderable calls with nonnegative depletion. The chooser still needs a route compatible with the observations. |
 | ToolPlanner, EMNLP 2024, [ToolPlanner: A Tool Augmented LLM for Multi Granularity Instructions with Path Planning and Feedback](https://aclanthology.org/2024.emnlp-main.1018/) | **Adopt:** keep path planning, feedback, and replanning explicit instead of hiding them inside one call loop. | The gain is replayable route revision; the cost is a plan object. The LLM benchmark does not define universal FPF objects. |
 | PlanningArena, ACL 2025, [PlanningArena: A Modular Benchmark for Multidimensional Evaluation of Planning and Tool Learning](https://aclanthology.org/2025.acl-long.1499/) | **Adapt:** check tool selection, reasoning, user-input interpretation, and execution-relevant constraints separately instead of treating one aggregate score as plan quality. | Its scenarios do not set universal weights or safety limits. C.24 keeps only the dimensions that change this plan or checkpoint. |
 | IBM Research, ECAI 2025, [From Grounding to Planning: Benchmarking Bottlenecks in Web Agents](https://research.ibm.com/publications/from-grounding-to-planning-benchmarking-bottlenecks-in-web-agents) | **Retain:** keep route grounding distinct from plan quality, but reject the claim that planning is always the dominant bottleneck. | This preserves a cheap diagnostic split without hard-coding a web-agent bottleneck order. |
@@ -69494,9 +69474,9 @@ These contributions distinguish route grounding, plan quality, execution and rep
 - `A.15` for method, work-plan, or work-occurrence gating;
 - `C.16.Q` for quality/evaluative-characterization wording before the endpoint is one explicit characteristic, Q-Bundle-shaped claim content, objective, or another governing pattern.
 
-**Use this pattern when** an engineering-quality family such as availability, resilience, security or maintainability may be hiding several differently typed contributors and the reader needs one claim that keeps them distinct.
+**Use this pattern when** an engineering quality such as availability, resilience, security or maintainability may depend on several contributors that a reader must distinguish.
 
-**First useful move.** Ask: *what would make this quality claim false?* If one measure on one declared Scale answers the question, state that one Characteristic and stop. Use Q-Bundle-shaped claim content only when several differently typed contributors—such as a measure and scope, or measures plus a load-bearing window or mechanism—jointly determine the answer.
+**First useful move.** What could make this claim false? If one measure on one declared Scale settles it, state the Characteristic and stop. If the answer depends on several measures, or on a measure together with a scope, window or mechanism to be checked, keep those contributors together in one Q-Bundle.
 
 **First result.** Write one readable quality claim about one exact bearer and include only the contributors on which its truth or the next receiving action depends. Ordinary prose can express that structure; no separate template is required. Omit an optional slot unless changing it could change the current claim or receiving action.
 
@@ -69504,22 +69484,11 @@ These contributions distinguish route grounding, plan quality, execution and rep
 
 ### C.25:1 - Problem frame
 
-Engineering quality language repeatedly drifts into one of two invalid simplifications: either every `-ility` is treated as one scalar characteristic, or every engineering-quality statement is left as loose evaluative prose. A conforming engineering corpus therefore needs a uniform discipline that keeps admissible measurements, scope declarations, mechanisms, statuses, and evidence visibly separated without inventing a new kernel ontology.
+Two providers can meet their targets while the receiving service misses its own. What did each provider establish, and what must hold together for the same recipient?
 
 ### C.25:2 - Problem
 
-Without a normal form for engineering quality families:
-
-1. **Composite families are scalarized illegally.**
-   Terms such as *resilience*, *security*, or *maintainability* are treated as if one number exhausted them.
-2. **Scope is confused with measurement.**
-   A claim's `ClaimScope` / `WorkScope` is spoken of as if it were a magnitude rather than a USM set-valued applicability object.
-3. **Mechanism and status are mistaken for evidence or metrics.**
-   Presence of redundancy, certification, or audit controls is described as if it were itself a measurement value.
-4. **Guards become unstable.**
-   Admission checks silently mix scope coverage, numerical thresholds, mechanism presence, and evidence freshness in one phrase.
-5. **The governing pattern for the quality claim remains unclear.**
-   After `C.16.Q` repairs a bare quality term, or `C.16.P` repairs characteristic, scale, score, metric, or proxy wording inside that term, the admissible endpoint is unclear unless FPF distinguishes single-CHR cases from bundle-shaped quality families.
+A family name such as *resilience* can hide a measurement, a scope of application, a required mechanism and the status of its evidence. The reader needs to know which can fail separately and which combination carries the claim. Use C.16.Q to clarify the quality in question and C.16.P to resolve ambiguous measurement terms.
 
 ### C.25:3 - Forces
 
@@ -69532,16 +69501,13 @@ Without a normal form for engineering quality families:
 
 ### C.25:4 - Solution - Q-Bundle normal form
 
-`C.25` defines a lightweight normal form for the claim content of engineering quality families. A publisher facing a quality term first decides whether one claim episteme should state:
-
-- **one admissible CHR characteristic**, or
-- **one structured quality bundle** whose measurable slots, scope slots, mechanisms, statuses, and evidence remain explicit.
+**Fix the bearer, the use and what counts as success.** Follow the result from a component to the operation using it. If the question changes from a property of the tool to what the service achieves with it, formulate that second claim about the service.
 
 #### C.25:4.1 - Endpoint split
 
 Use the **single-characteristic branch** when one exact `U.Characteristic`, one declared Scale, and the ordinary CHR laws carry the quality claim. The claim-bearing result is still one `C.2.1` episteme about its exact bearer; C.25 adds no bundle record.
 
-Use the **Q-Bundle branch** when several differently typed contributors are part of one quality claim. The result is one `C.2.1` episteme whose ClaimGraph contains the record-shaped Q-Bundle content below.
+Use the **Q-Bundle branch** when the claim requires contributors with distinct roles, even several measures on the same scale. The ClaimGraph of one C.2.1 episteme then contains the following structure.
 
 #### C.25:4.2 - Q-Bundle shape and identity boundary
 
@@ -69569,27 +69535,25 @@ A gate, publication, proxy, comparison, or roll-up cites the exact episteme or o
 
 #### C.25:4.4 - Guard reading
 
-A quality guard is conjunctive only over the truth conditions that the current claim declares. For example:
+Read the rule that combines the conditions. For a conjunction, check coverage of the target, the measures on their own scales and each required prerequisite. For alternatives, trade-offs or partial orders, apply the governing decision rule.
 
-`declared scope covers TargetSlice AND declared measures satisfy their own laws AND each other declared prerequisite holds`
+**Where must the conditions coincide?** A supplier may promise a prompt reply. A recipient may need a reply that is both prompt and current for the same request. A late fresh reply and a quick stale reply can each meet one limit. For a particular request, check the reply the recipient could use. For a service target over many requests, try the bounds in §19.3 before asking for paired records.
 
-An optional field can be left out when the claim does not depend on it. When another party uses that claim to make a decision, recover the conditions of *that decision* and compare them with what the claim covers. A supplier may document response time while the receiving service also requires current information. Meeting the response-time target settles that part. The service can accept both conditions when it also has grounds for freshness. An established breach of either bound rules out acceptance under this joint requirement.
+Two separate targets for speed and freshness may each be settled by a separate count. To establish that both properties held together, tests at different times can suffice if you can show the properties persisted to the relevant moment. Simultaneous readings of different versions can still leave the question open. Before gathering more evidence, check which observations would foreclose others (C.24:4.1).
 
-Each measure keeps its own scale and comparison law. Use the declared decision rule for alternatives, trade-offs, weighted combinations or partial orders. If the typed decomposition cannot express what makes the claim true, use the pattern that governs the comparison.
+For a guarantee before work begins, find one permitted arrangement that supplies the required combination (C.40.JF:4.3). A tool can finish every test within its space allowance yet leave too little space to use the result. Ask who can change the order, release space or choose a different test (C.24:4.1).
 
 ### C.25:5 - Archetypal Grounding
-
-A quality family is not automatically one metric. Use one Characteristic when one measure and Scale carry the claim; use a Q-Bundle only when several differently typed contributors are jointly load-bearing.
 
 **Minimal availability case.**
 
 Under `ServiceQualityScheme-v4`, the claim says: *CheckoutAPI maintained at least 99.9% availability for customer-facing request handling over the rolling 30-day window.* Its exact bearer is the independently identified `CheckoutAPI` System. In this example the receiving use separately checks coverage of customer-facing requests and the rolling-window qualification as well as the ratio.
 
-Its Q-Bundle content has `Name: Availability`, `ClaimScope: customer-facing request handling`, `Measures: AvailabilityRatio[%] >= 99.9`, and `QualificationWindow: rolling 30 days`. `WorkScope`, `Mechanisms`, `Status`, and `Evidence` are omitted because this drafting use does not rely on them.
+Its Q-Bundle has `Name: Availability`, `QualityBearer: CheckoutAPI`, `ClaimScope: customer-facing request handling`, `Measures: AvailabilityRatio[%] >= 99.9`, and `QualificationWindow: rolling 30 days`. The other slots do no work in this claim.
 
 If evidence reliance, a failover prerequisite, or a gate later becomes current, add only the direct relation or slot that question needs. If the receiving question instead asks only for AvailabilityRatio under an already fixed scope and measurement window, the single-Characteristic branch is sufficient.
 
-**Escalation examples.** A resilience or security claim often needs several measures, scenario or attack-class scope, mechanisms or control statuses, and a qualification window. Those contributors belong in the bundle only when they are part of that claim's truth conditions; treating the family as one scalar score would erase which contributor failed.
+**Escalation examples.** See §15 for families in which a scenario, control or recovered state can change the verdict.
 
 ### C.25:6 - Bias-Annotation
 
@@ -69598,7 +69562,7 @@ The pattern biases authors toward explicit decomposition. It is better to publis
 ### C.25:7 - Conformance Checklist
 
 - `CC-C.25-1` If an engineering quality claim is intended as one measurement characteristic, the publisher **SHALL** bind it to one named `U.Characteristic` with one declared scale.
-- `CC-C.25-2` If the claim requires multiple measures, scope slots, mechanism slots, status slots, or qualification windows, the publisher **SHALL** use Q-Bundle-shaped ClaimGraph content rather than an undeclared scalar surrogate.
+- `CC-C.25-2` For a composite claim the publisher **SHALL** state the Q-Bundle contributors and how they combine, including any requirement for the same occurrence, configuration or interval.
 - `CC-C.25-3` `ClaimScope` and `WorkScope` **SHALL** remain USM set-valued scope objects; they **MUST NOT** be treated as ordinal or numeric quality levels.
 - `CC-C.25-4` Mechanism or status slots **MUST NOT** be conflated with `Measures[CHR]`.
 - `CC-C.25-5` Any scalar comparison or thresholding inside a Q-Bundle **SHALL** apply only to declared CHR measures, not to scope slots.
@@ -69640,7 +69604,7 @@ The comparison below selects lines by the quality-family problem they can solve.
 | [NIST SP 800-160 Vol. 2 Rev. 1, *Developing Cyber-Resilient Systems*](https://doi.org/10.6028/NIST.SP.800-160v2r1) | Treats cyber resilience through distinct goals, objectives, techniques, approaches, and design principles for anticipating, withstanding, recovering from, and adapting to adverse conditions. It keeps resilience from becoming one score. | The line is security-specific and intentionally broad; applying its life-cycle and risk constructs can be expensive. It does not provide one lightweight local claim identity or universal aggregation law. | Adopt the separation of scenario, measures, mechanisms, and outcomes when they are load-bearing; reject a universal resilience scalar. |
 | [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Separates structured claims, argument links, artifact references, counter-evidence, and interchange packages, making an assurance case inspectable across tools. | A complete assurance case and its interchange structure can be much heavier than an ordinary quality claim. SACM does not decide which quality contributors make the claim true or whether one bundle guard is admissible. | Keep quality claim content distinct from evidence and assurance. Open `A.10` or `B.3` only on their own trigger instead of embedding an assurance case in C.25. |
 
-**FPF-local synthesis.** C.25 combines the contributions needed to express the local quality claim: one exact bearer; a single-Characteristic exit; otherwise a typed separation of load-bearing measures, scopes, windows, mechanisms, statuses, and evidence references; and a guard over only the conditions the claim states. The tuple and this conditional guard are FPF synthesis, not a claim that contemporary practice already shares one universal Q-Bundle.
+**FPF-local synthesis.** Keep the family name, distinguish the contributors and derive the recipient's conclusion at the scope where they must coincide.
 
 **Defeating and reopen conditions.** Prefer a direct domain pattern when it already supplies a clearer composite-quality identity, aggregation law, and practitioner route. Reopen C.25 when:
 
@@ -69655,10 +69619,7 @@ The comparison below selects lines by the quality-family problem they can solve.
 
 **C.27 temporal-claim relation.**
 
-- C.27 may flag: a quality-family statement where agility, resilience, adaptability, recovery, or robustness depends on braking, redirection, stabilization, recovery rate, or rhythm under effort.
-- This pattern keeps: quality-family bundle structure, scope, mechanism/status slots, evidence, qualification window, and failure mode.
-- Non-admissible use: temporal adequacy alone does not establish quality adequacy; speed, recovery, or rhythm becomes quality content only when it contributes to a declared quality-family claim. Include scope, mechanism/status slots, evidence, and failure mode only when the claim or receiving action depends on them.
-- Coordinate with C.27 only when a temporal claim is being used to change action; do not make every quality bundle carry dynamic slots.
+Consult C.27 when effort, braking, redirection, stabilization, recovery rate or rhythm changes action. Include such a factor here only when it contributes to the quality claim. Temporal adequacy alone can leave other failure modes open.
 
 **Other relations.**
 
@@ -69676,48 +69637,27 @@ The comparison below selects lines by the quality-family problem they can solve.
 
 #### C.25:12.1 - Endpoint function in evaluative classification
 
-Use C.25 directly when the engineering quality claim and its contributors are already recoverable. Use C.16.Q for unresolved evaluative wording and C.16.P for an unresolved Characteristic, Scale, score, metric or proxy; then return to the endpoint their result supports. `qualityTermAscription(...)` may remain a transitional repair record, but it is **not** the universal resting place when the admissible result is a claim about one `Characteristic`, one episteme with Q-Bundle-shaped claim content, or an explicit objective-oriented quality claim under its own endpoint pattern.
+Enter directly when the quality and its contributors are clear (§2). If you used `qualityTermAscription(...)`, follow it to the resulting Characteristic, Q-Bundle or objective under its own pattern.
 
 ### C.25:13 - Decision Test: Single Characteristic or Bundle?
 
-The most common authoring failure is not in the bundle syntax itself; it is in choosing the wrong endpoint shape. The quickest useful test is to ask what would make the quality claim false.
+Try changing the proposed use while holding the reported value fixed.
 
 #### C.25:13.1 - Use one `U.Characteristic` when
 
-A quality claim should terminate in one admissible CHR characteristic only when all of the following hold together:
-
-- one measurable aspect is doing the evaluative work,
-- one declared scale is enough to compare relevant cases,
-- the bearer and scope are already clear without introducing extra quality slots,
-- mechanism or status presence is not itself part of the core quality head,
-- and downstream gates can read the claim without needing a bundle decomposition.
-
-Examples include a narrowly declared `AvailabilityRatio[%]`, a specific latency percentile, or one response-time threshold under one fixed window.
+One measurable aspect on one scale carries the conclusion for the fixed bearer, scope and conditions. No separate certification, mechanism or other check enters that conclusion. For example, a latency percentile can settle the specified response-time question for a fixed window.
 
 #### C.25:13.2 - Use a `Q-Bundle` when
 
-A quality claim belongs in `C.25` when one family label is standing over several distinct typed concerns, for example:
-
-- several measures are needed together,
-- scenario or claim scope is load-bearing,
-- mechanism presence or certification state constrains admissibility,
-- qualification windows alter the reading materially,
-- or one scalar head would hide which part of the family is failing.
-
-The bundle is the explicit authoring form for claims whose truth conditions are already composite.
+A second measure, a scope to verify, a required mechanism, a status or a qualification window can independently change the conclusion. State how. A score that hides which component failed may be inadequate for deciding a repair.
 
 #### C.25:13.3 - Borderline cases
 
-Some quality families contain both a bundle-shaped form and a narrow single-characteristic form. For example, a service team may use:
-
-- one CHR characteristic for a narrow uptime commitment, and
-- one Q-Bundle for the broader service-availability family that includes scope, windows, failover mechanisms, and evidence.
-
-This is legitimate as long as the text states clearly which head is currently in play. The single-characteristic form does not replace the broader family; it selects one evaluative slice of it.
+A narrow uptime commitment and a broader claim including failover can concern the same service. The uptime figure settles only the first. Conversely, a proved relation can make one measure sufficient for a particular decision. Recheck that reduction when the use changes (§18.2).
 
 ### C.25:14 - Slot Interaction Law
 
-`C.25` names the slots and defines how they interact.
+Ask which contributors can vary independently and what relates them in this use.
 
 #### C.25:14.1 - Scope and measure remain orthogonal
 
@@ -69725,13 +69665,11 @@ This is legitimate as long as the text states clearly which head is currently in
 
 #### C.25:14.2 - Mechanism and status are gating slots
 
-Mechanisms and statuses may be load-bearing for admissibility, but they do not become measurements merely because they matter. A redundancy mechanism may be required for claiming a resilience bundle, and a certification status may be required for external publication, yet neither slot is itself the `Measures[CHR]` head.
-
-This matters because many quality arguments fail by turning mechanism presence into an implicit score.
+Redundancy may be required for resilience and certification for publication. Check those prerequisites separately from measured performance.
 
 #### C.25:14.3 - Declare windows that affect the claim
 
-A quality claim that depends on rolling windows, observation periods, maintenance intervals, or disruption horizons must publish that temporal qualifier explicitly. If the truth of the quality claim changes when the window changes, then the window is part of the declared bundle record rather than optional commentary.
+Include the rolling window, observation period, maintenance interval or disruption horizon when changing it could change the truth of the claim.
 
 #### C.25:14.4 - Report-only summary proxies
 
@@ -69789,31 +69727,16 @@ Keep measures distinct from mechanism and scope claims. A narrow claim carried b
 
 #### C.25:16.1 - For authors
 
-Begin with *what would make this claim false?* Then:
-
-1. identify the exact bearer and the quality-family label used in the claim;
-2. if one measure on one declared Scale carries the claim, state that Characteristic and stop;
-3. otherwise add only the differently typed contributors that jointly carry the claim;
-4. omit scope, window, mechanisms, status, or evidence when changing that slot would change neither the claim nor the receiving action;
-5. identify the enclosing C.2.1 episteme through its claim content, bearer, and effective ReferenceScheme; and
-6. add a proxy, gate, publication, evidence relation, or assurance result only when its own receiving question is current.
-
-The schema remains available for a demanding case; it is not the authoring order for every bundle.
+Start from the failure the reader must distinguish. Identify the bearer, claim and ReferenceScheme (§4.2). Use §13 to choose the smallest sufficient account. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
 
 #### C.25:16.2 - For assessors
 
-A checking reader should ask:
-
-- whether the chosen endpoint shape is admissible,
-- whether any scope slot is described as a scalar,
-- whether mechanism presence has been mistaken for a metric,
-- whether the window is optional or load-bearing,
-- and whether any summary proxy is being used to replace the underlying bundle.
+Hold the supplied claim true. Can the recipient still fail? Look for different configurations, windows or requests behind the figures. Find out which combination was actually used. Apply §20 to the resulting account.
 
 
 #### C.25:16.3 - For gate designers and assurance leads
 
-Resist a guard such as *resilience must be high*. Cite the exact quality-claim episteme or addressed claim and name only the slots the decision uses—for example one scope, one measure threshold, a load-bearing window, or a required mechanism. Do not require an absent slot merely because the source claim uses Q-Bundle-shaped content.
+Translate *resilience must be high* into the acceptance conditions of this decision (§19.2). Leave unused slots out.
 
 ### C.25:17 - Repair and Boundary Notes
 
@@ -69836,14 +69759,7 @@ A report, summary publication, or executive summary may express only one slice o
 
 #### C.25:17.4 - Serviceability and supportability
 
-Serviceability, supportability, and adjacent family labels often look simple in prose but become composite as soon as operational use is declared. An admissible bundle for this family may need:
-
-- support-scope slices,
-- measured restoration or service intervals,
-- mechanism slots for support mechanisms, access discipline, or replacement procedures,
-- and evidence from service traces or support records.
-
-The lesson is the same as elsewhere in `C.25`: once the truth of the family claim depends on several typed contributors, the bundle should stay explicit.
+For serviceability and supportability check which support scope, service or restoration interval, access arrangement, replacement procedure or trace could change the conclusion.
 
 #### C.25:17.5 - Boundary to description-side and selector-side evaluation
 
@@ -69857,13 +69773,19 @@ This boundary matters because the same word *quality* appears across those zones
 ### C.25:18 - Bundle Decomposition and Comparison Law
 
 #### C.25:18.1 - Local decomposition rule
-A family label may remain stable while its internal slots differ materially across contexts. Conforming comparison therefore starts by aligning the bundle decomposition: scope slots with scope slots, measure slots with measure slots, mechanism/status slots with their own kinds, and evidence/window slots with their own kinds. Comparing one bundle's measure directly to another bundle's mechanism claim is a category error even if both sit under the same family label.
+Align each measure with the corresponding measure, each scope with its scope, and likewise mechanisms, statuses, windows and evidence. Check the relation between them. A mechanism on one side cannot stand in for measured performance on the other.
 
 #### C.25:18.2 - Narrow slice versus whole family
-A publication may expose one narrow Characteristic claim from a broader Q-Bundle-shaped claim episteme, but it must identify that addressed claim as only one contributor to the broader family. It must not cite the slice as though it exhausted or reidentified the source episteme.
+Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the decision differs, keep the distinction or restrict the use. To justify the reduction, show why the decision is determined throughout the proposed range.
+
+For example, compare diagnostic calls that give equivalent usable answers and leave the same repair to do (C.24:4.1). If the repair needs `k` free blocks, a test with peak `h` and retention `d` requires `max(h, d + k)` blocks for the whole route. Assume exact requirements, the same `k` after either test and a fixed pair for each test throughout the family.
+
+**Will a replacement ever need more space?** Compare at the smallest and largest required `k` in the family. Let `F(k)` be the old requirement. The replacement fits within it exactly when its peak is at most `F(k)` and its retention is at most `F(k) − k`. The first limit is tightest at the smallest repair because `F` never decreases. The second is tightest at the largest because `max(h − k, d)` never increases. Gaps between sizes do not matter. With only outer bounds on size, passing at both bounds suffices. Failure at an unreachable size leaves the decision open. With no upper limit, test the peak at the minimum size and compare retention directly. With only upper estimates of the pairs, this compares sufficient reserves. The actual minima may rank differently.
+
+In the example, replacing the eight-block diagnostic by the five-block one saves space for a one-block repair but costs a block for a five-block repair. If every repair needs one to four blocks, the replacement never needs more, even though it retains more. For unrestricted nonnegative sizes, testing zero and a size at least as large as both peaks gives the familiar two conditions. Neither peak nor retention may increase. These comparisons cover space only.
 
 #### C.25:18.3 - Cross-context family comparison
-Cross-context comparison of quality families starts with explicit bundle alignment: compare scope with scope, measures with corresponding measures, mechanisms or statuses with their own kinds, and windows or evidence only when the receiving comparison uses them.
+Begin with §18.1 and establish which contributors the receiving comparison needs.
 
 For each semantic correspondence the comparison needs, resolve the two exact `F.17` senses and test the direct `F.9` predicate only when their `<ReferenceScheme, LocalSenseClaim>` projections differ. Cite a Bridge only when it obtains, then state the proposed use separately with its direction, correspondence rule, tolerated loss, and polarity.
 
@@ -69878,31 +69800,35 @@ Apply the report-only proxy rule in section 14.4 to the exact source episteme or
 When a gate uses a quality family, take its acceptance conditions from the receiving decision. Cite the quality-claim episteme or its addressed claims and identify which conditions each supports, such as a measure in a specified window or a required mechanism. Reuse other evidence for any condition the supplied claim leaves open. The gate's own rule determines what to do with a known failure or an unresolved condition.
 
 #### C.25:19.3 - Roll-up caution
-A roll-up is a separate claim-bearing episteme. Cite the exact source epistemes or ClaimAddresses and explain how their claims support the property the recipient needs. A direct observation of the service may already establish the property. When drawing a conclusion from the parts, identify how their states or contributions determine the property in question. Suppose a service can accept a request precisely when both stages are available. Each stage was available on 99 of the same 100 request opportunities. If their outages coincided the service was available on 99 opportunities. If they occurred separately it was available on 98. These records settle a target of at least 98. To decide a target of 99, establish whether the outages coincided or use records of service availability itself. When a summary is used for local engineering action, return to the source claims and the Q-Bundle slots that action depends on.
+A roll-up about the receiving whole has its own claim-bearing episteme. Cite the source epistemes or ClaimAddresses. Direct observation may settle the question. Otherwise establish how the contributions determine the result.
+
+**How many requests met every condition?** Take the same `N` requests for each of a nonempty set of tests. If one reply must meet all conditions, judge all conditions on the designated reply for that request. With a pass or fail on every test, count failures `fᵢ` per test. **How many successes can we confirm?** For that question instead let `fᵢ` count requests without a confirmed pass on test `i`, including unknowns.
+
+Count each affected request once in the union. Its size lies between the largest count and the sum capped at `N`. In either reading the corresponding number of successes satisfies
+
+`max(0, N − Σ fᵢ) ≤ joint successes ≤ N − maxᵢ fᵢ`.
+
+With only these totals both ends are attainable. Nest the smaller sets inside the largest or spread them over distinct requests until you run out of requests or marks. Use C.2.2:4.3.1 when a specified number of passes suffices.
+
+A minimum at or below the lower bound is met. A minimum above the upper bound is missed. In between, establish the size of the corresponding union. For confirmation include requests lacking confirmation on at least one required test. For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. For an upper bound subtract from `N` only the largest count of known failures. If neither bound settles the target, try matching the records and resolving the outstanding cases. Missing confirmation alone cannot establish failure.
+
+For example, two stages each missed one of 100 opportunities. Together they meet a target of 98. For 99, find out whether they missed the same request. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
+
+Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
+
+Before losing access, ask which revised requirements the next developer must handle. Today's first failure can settle rejection. If that one limit might be relaxed, find out whether the other conditions hold or can still be checked later (C.39.MC:4.4.1). Preserve or recover the candidate and the grounds for changing it. For alternatives excluded before testing or never generated, reopen selection or generation (C.40:4.2). Establish separately who actually resumed the search.
 
 ### C.25:20 - Review Matrix and Repair Tests
 
-A checking reader can test a Q-Bundle with five questions:
-
-1. **Is the endpoint shape admissible?** One characteristic where one characteristic is live, one bundle where several typed contributors are load-bearing.
-2. **Are scope and mechanism slots kept distinct from measures?**
-3. **Is any summary number being used to replace the bundle?**
-4. **Would a gate still be auditable if the family label were removed?**
-5. **If comparison needs cross-context semantic correspondence, is the `F.9` Bridge predicate tested separately from the family bundle?**
-
-Repair from bare family prose should therefore recover the endpoint shape first, then choose whether any narrow slice deserves a separate CHR publication.
+1. Could one Characteristic settle this use? Could a different case with the same figure reverse the decision?
+2. Have scope, mechanisms, status and measures kept their distinct roles?
+3. Do the needed contributors hold together on the right bearer and occasions? What does the source leave open?
+4. Can the reader apply the gate without the family label or a report-only proxy?
+5. Where comparison needs cross-context correspondence, has the separate F.9 Bridge predicate been tested?
 
 ### C.25:20a - Viability-envelope, quantum-like, and temporal-claim relation note
 
-Use `C.25` for the quality-family decomposition needed by a quality claim, proxy metric, trade-off, gate, or report. A viability claim should not become quantum-like merely because it involves uncertainty, feedback, several qualities, or changing operating conditions; a temporal claim should not become a Q-Bundle merely because the working phrase mentions speed, cadence, rhythm, or recovery.
-
-Practical reading:
-
-1. Decide whether one Characteristic answers the quality question; if it does, stop there.
-2. If several differently typed contributors are load-bearing, identify the bearer and include only those measures, scopes, windows, mechanisms, statuses, or evidence anchors.
-3. If one proxy or this bundle answers the receiving question, stay in `C.25`.
-4. Open `C.26.3` when several conditions must hold together under a disturbance and the question is whether the viable region is retained, violated or unresolved, or how a proposed change could restore it.
-5. Open `C.27` only when a temporal claim is being used to change action—for example, when rate-change, effort, window, resistance, recovery, or cadence changes that action.
+Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence affects action. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
 
 For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, derive the relevant conditions from ways that work can fail, and obtain bounds from the receiving requirements and actual provision. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. A supported diagnosis can finish the use: a known violation establishes failure of the conjunction even while another condition is unknown; a positive viability claim needs all required conditions supported.
 

@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Can we still act on the test result?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/8da411d35e951ad3bb317f9a15823a2e5af6a15d) asks how to secure a trial. Once it is allowed, [what will be left for the repair](https://fpf.tools/Library.Reference:1.1.6)?
+
+[Work backwards through the calls](https://fpf.tools/C.24:4.1) to find the space to reserve and when a change of order helps. [Compare space requirements at the two ends of a range](https://fpf.tools/C.25:18.2) when the calls meet the stated conditions. After delivery, [bound the number of requests meeting every target](https://fpf.tools/C.25:19.3) and identify records that would settle a remaining doubt.
+
 ## 20 December 2026 — Who still needs help after a successful delivery?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/74d9f7c4bb06c1d30dce757bbd8bc1d23df34ab8) asks who could change the search after a handover. [A customer may get the right result](https://fpf.tools/Library.Reference:1.1.5) while the workshop lacks the means to repeat a test.
