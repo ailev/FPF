@@ -2,6 +2,13 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Who still needs help after a successful delivery?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/74d9f7c4bb06c1d30dce757bbd8bc1d23df34ab8) asks who could change the search after a handover. [A customer may get the right result](https://fpf.tools/Library.Reference:1.1.5) while the workshop lacks the means to repeat a test.
+
+* [Whose choice was it](https://fpf.tools/C.22.2:2.2)? Separate a limit on the workshop from a claim about the technician. [Did the difficulty persist between inspections](https://fpf.tools/C.22.PFR:4.5.1)? Count the fewest changes that could have restored access even briefly.
+* [What would allow a review after a refusal](https://fpf.tools/C.23:4.2.1)? A trial may have been [discarded, screened out before testing or never generated](https://fpf.tools/C.23:4.3). The difference determines who can help.
+
 ## 20 December 2026 — Who can change the search after the handover?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/99349ba7aab84a1540ce03a38a4a90170028cf98) shows where to resume a search after a change in evaluation. [Who can do the next part](https://fpf.tools/Library.Reference:1.1.5) if the supplier used to do it?

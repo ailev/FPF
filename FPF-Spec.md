@@ -354,9 +354,9 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.21 | **Field Health & Structure (Discipline-CHR)** | Stable | *Keywords:* discipline, field health, reproducibility, standardisation, formal recognition, practice adoption, alignment, disruption, evidence resolution, diversity. *Queries:* "Which team reproduced enough findings?", "What does the available material support about this discipline's health or structure?", "When is one qualitative health claim enough?", "Which scales, populations and time windows make these readings comparable?" | **Builds on:** C.16, C.2, A.2.6, B.3. **Coordinates with:** C.20, G.2. |
 | C.22 | **Task Typing and TaskSignature Assignment (Problem-CHR)** | Stable | Describe the work for which a method is needed. Derive characteristics from the differences that change eligibility or acceptance. Use these in the selector-facing TaskSignature and relate it to the problem-side episteme and the intended use. Retain unknowns and the grounds needed to use fields across contexts. *Queries:* "Which tasks must the selector distinguish?", "Which fields can the performer know before selection?", "When is a problem formulation ready for assignment?" | **Builds on:** A.6.0, C.16, G.0. **Coordinates with:** C.22.1, C.22.2, C.23, G.4, G.5. |
 | C.22.1 | **Task-family adaptation signature** | Stable | Use when a task-family adaptation claim must expose the threshold target, time and budget to threshold, prior exposure, and any claimed transfer, retention, downside or corridor entry. State when the threshold was not reached; a threshold crossing alone does not establish durable specialization. *Queries:* "Can one preparation cover all the changes?", "What did the successor learn?" | **Builds on:** C.22, C.19.1, A.15, C.24, E.16. **Coordinates with:** E.23, G.5, G.9, G.11. |
-| C.22.PFR | **Problematic-For Relation** | Stable | Governs one actual adverse condition as a `ProblematicForRelation` for one exact entity, use scope, and criterion-applicability window. A signal, evaluation, assessment claim, or `ProblemCard` may support or describe the claim but does not create the actual Problem; separately adverse episodes receive separate occurrence identities. *Queries:* "Which actual condition is adverse for this exact entity and use?", "Which criterion-applicability relation supplies the predicate, scope, and window?", "Is this the actual Problem, or only a signal, assessment, or ProblemCard?" | **Builds on:** A.6.REL, A.6.5, A.19. **Coordinates with:** C.22, C.22.2, A.15.1, A.3.4, E.18.1, E.23, A.10, B.3, G.11. |
-| C.22.2 | **ProblemCard** | Stable | Formulate the problem from observations, the work they affect and what would count as improvement. Establish when several claims have a common subject and when separate formulations are needed. A ProblemCard connects its ClaimGraph, joint EntityOfConcern and reference scheme. It can guide an agreed deliverable or a search for a way to address the problem. *Queries:* "What do these signals establish?", "Which next work can use this formulation?", "What grounds a claim that the difficulty already exists?" | **Builds on:** C.2.1, E.2, E.9, E.10, C.2.P, A.6.P, C.16.Q, C.16, A.19, C.22, C.25, C.29, G.5, G.9, A.6.3.RT, A.6.4. **Coordinates with:** C.11, C.18, C.19, C.22.1, C.22.PFR, C.24, C.27, C.28, A.15, A.15.5, A.21, E.16, G.6, G.11, A.10, B.3, E.17, E.17.ID.CR, A.6.3, F.9, E.18, E.18.1, C.32.P2S, E.10.MOVE. |
-| C.23 | **Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)** | Stable | *Keywords:* MethodFamily, evidence, admission rules, admit, degrade, abstain, selector. *Queries:* "Which evidence establishes suitability for this use?", "When does the available evidence support only a narrower use?" | **Builds on:** G.5, G.4, C.22, B.3. |
+| C.22.PFR | **Problematic-For Relation** | Stable | Governs one actual adverse condition as a `ProblematicForRelation` for one exact entity, use scope, and criterion-applicability window. A signal, evaluation, assessment claim, or `ProblemCard` may support or describe the claim but does not create the actual Problem; separately adverse episodes receive separate occurrence identities. *Queries:* "Which actual condition is adverse for this exact entity and use?", "Which criterion-applicability relation supplies the predicate, scope, and window?", "Is this the actual Problem, or only a signal, assessment, or ProblemCard?", "Could access have been restored between checks?" | **Builds on:** A.6.REL, A.6.5, A.19. **Coordinates with:** C.22, C.22.2, A.15.1, A.3.4, E.18.1, E.23, A.10, B.3, G.11. |
+| C.22.2 | **ProblemCard** | Stable | Formulate the problem from observations, the work they affect and what would count as improvement. Establish when several claims have a common subject and when separate formulations are needed. A ProblemCard connects its ClaimGraph, joint EntityOfConcern and reference scheme. It can guide an agreed deliverable or a search for a way to address the problem. *Queries:* "What do these signals establish?", "Which next work can use this formulation?", "What grounds a claim that the difficulty already exists?", "Who still has a problem after a successful delivery?" | **Builds on:** C.2.1, E.2, E.9, E.10, C.2.P, A.6.P, C.16.Q, C.16, A.19, C.22, C.25, C.29, G.5, G.9, A.6.3.RT, A.6.4. **Coordinates with:** C.11, C.18, C.19, C.22.1, C.22.PFR, C.24, C.27, C.28, A.15, A.15.5, A.21, E.16, G.6, G.11, A.10, B.3, E.17, E.17.ID.CR, A.6.3, F.9, E.18, E.18.1, C.32.P2S, E.10.MOVE. |
+| C.23 | **Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)** | Stable | *Keywords:* MethodFamily, evidence, admission rules, admit, degrade, abstain, selector. *Queries:* "Which evidence establishes suitability for this use?", "When does the available evidence support only a narrower use?", "What could reopen an admission decision?" | **Builds on:** G.5, G.4, C.22, B.3. |
 | C.24 | **Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)** | Stable | Use after an action or option is fixed to order admitted Methods, budget tool or service calls, and state stop or replan conditions. Return a CallPlan or a bounded CheckpointReturn; if the action reopens, return to the operative commission, domain prescription, A.15.7 or C.11 as appropriate. Keywords: agentic tool-use, call planning, service calls, route probe. | **Builds on:** A.15, A.15.1, A.15.2, B.1.6, C.16, A.10, B.3, C.18, C.19. **Coordinates with:** planned C.5, E.23, C.11, C.28, G.5, G.6, G.9. |
 | C.25 | **Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle** | Stable | *Keywords:* quality bundle, -ility, quality family, characteristic plus scope, mechanism/status slots, endpoint classification, viability envelope, proxy metric, admissible quality-family use, failure mode. *Queries:* "What is a Q-Bundle in FPF?", "When is an -ility one characteristic and when is it a bundle?", "When does a viability claim need C.26.3 rather than one metric?" | **Builds on:** A.2.6, A.6.1, C.16, B.3. **Coordinates with:** C.16.Q, A.15, C.26.3. |
 | C.26 | **Quantum-Like Modeling Lens** | Stable | *Keywords:* quantum-like, QL-lite, QL-NQ, probe frame, order effect, incompatible probes, instrument update, state export, source-loss coarsening, minimal admissible output. *Queries:* "When is quantum-like useful as a mathematical lens in FPF?", "What representational mistake does QL-lite prevent?", "How do I use QL without making a physical quantum claim?" | **Builds on:** C.11, C.16, A.6, A.10, B.3, F.9, A.6.3.CSC, A.6.3.RT. **Constrains:** C.26.1-C.26.3. **Coordinates with:** A.15, C.25, C.18, C.19. |
@@ -67676,6 +67676,8 @@ G.5 and G.9 consume this shared field set. Their users must retain its threshold
 
 **What this buys.** Actual Problems can exist before discovery, can be referenced while still ongoing, and can be distinguished across repeated adverse episodes. One applicability relation supplies the predicate, problem-for entity, claim scope, and declared criterion-applicability window used by PFR; its actual occurrence extent is separately derived from uninterrupted obtaining. Measurements, evaluations, evidence, claims, cards, and method search remain available without becoming Problem identity.
 
+**When the work succeeded, what was missing?** A customer may have received the right result while the team lacked a required way to check it independently. Ask separately what was delivered, what had to be possible for whom at the relevant choice, and what the available evidence can establish. To claim a loss, establish earlier availability under comparable conditions. To claim a loss of skill, account for changes in access, authority and assistance ([A.2.2:2.1](https://fpf.tools/A.2.2:2.1)). A current requirement to stand ready can already be unmet before any order fails. A forecast of a future failure has different grounds (§4.6).
+
 **Battery example.** A technician needs to know whether a vehicle may be released for its intended start. Recover the release rule, its battery and load conditions, and what the available reading establishes under those conditions. A bound wholly below the permitted voltage can settle that decision. A different question arises if a service history must identify the particular low-voltage episode. That use needs an actual voltage-state relation with defined participants, conditions of occurrence and temporal identity. The reading, alarm and report can support the claim about the battery. The formal PFR occurrence remains unresolved while those grounds are missing.
 
 Once such a governor exists, the applicability relation can connect its selected voltage predicate to the vehicle, intended-start `U.ClaimScope`, and declared criterion-applicability window; discovering a method still changes solvability rather than PFR actuality.
@@ -67868,13 +67870,26 @@ A current assertion or description distinguishes three cases in ordinary words:
 
 Later evidence may revise the assertion, including its claimed start, end, or continuity, without creating or changing the world-side episode. If it supports an earlier actual cessation, complete the extent of the earlier occurrence at that boundary. If it also supports later renewed adverse truth, identify the later occurrence from its own actual inception. Until that distinction is supported, do not attach the later adverse segment to either the old or a new occurrence by default.
 
-Consider three successive condition intervals A, B and C while holding one continuously obtaining applicability occurrence fixed. The criterion remains governing for the same entity, scope, and declared window through A, B, and C; only world-side adverse truth changes:
+With the same two occurrences throughout, an adverse interval A, an intervening non-adverse interval B and a further adverse interval C give two Problems. The first starts at `A.start` and ends at `A.end`. The second starts at `C.start` with its own reference. Establish B or rule it out. A missing or stale assessment, or adjacent or overlapping assessment windows, settle neither alternative by themselves. Return `continuity unresolved` if both remain possible.
 
-- During A, the condition is actually adverse, so the first PFR obtains from `A.start` until its actual cessation at `A.end`.
-- During B, the condition is actually non-adverse, so the first PFR does not obtain.
-- During C, the condition is actually adverse again, so a later PFR begins at `C.start` with the same two participant references and a different stable occurrence reference.
+##### C.22.PFR:4.5.1 - Could the problem have ended between checks?
 
-Evidence that supports A, B, and C warrants the corresponding two-occurrence assertion. Return `continuity unresolved` when the available evidence cannot decide whether cessation or restart occurred. A missing assessment, unavailable measurement or stale item alone settles neither continuity nor recovery; other adequate evidence may settle the claim. Adjacent or overlapping assessment windows likewise do not split or join world-side episodes by themselves.
+What would have to change for the difficulty to disappear and then return? Test that whole history against what could have happened between the observations. Also try to keep the difficulty present throughout. First check whether the same condition and applicability occurrences continued (§4.4). A change of holder or a lapse of the criterion can separate episodes even with the same adverse readings.
+
+**A calculation for access.** A team must always be able to repeat a check independently. Did the inability to do so persist? Identifying a particular Problem also requires the two occurrences in §4.2. Which [kits of items](https://fpf.tools/B.1.1:4.4) would enable the check? Access suffices exactly when all items of at least one accepted kit are accessible. Account for substitutes. Use the rule defining the kits directly when listing them would be too costly. For an exact count threshold use the shortcut below. With no acceptable kit, access cannot suffice. Otherwise take two inspections with exact sets of accessible items. Neither set sufficed. Could access have sufficed in between?
+
+Count a grant or loss of access to one item as one change. Suppose each item can change independently in either direction, one at a time. Every intermediate state counts. The only restriction on those sequences is an upper limit on the number of changes. Idle time is allowed.
+
+* Count the items that differ between the two sets. Call that number `d`. Fewer than `d` changes cannot even connect the observations.
+* Starting with the union of the two sets, how many items must we add at minimum to complete one kit? Call this minimum `q`. Given a complete, usable list of kits, count how many items each lacks in the union and take the smallest count. Reaching a complete kit on the way to the observed final set takes at least **`d + 2q`** changes.
+
+Each difference costs one change or more. Each required item absent at both ends must appear and disappear. Add everything due to appear in the final set, then the `q` extras for a kit attaining the minimum. That kit is complete. Remove the extras and everything due to disappear. This attains the bound. Given explicit lists and direct membership tests, the calculation takes one comparison of the sets and one scan of the lists.
+
+**Shortcut without listing kits.** Use it when access suffices **if and only if** at least `k` of the `n` items are accessible (`1 ≤ k ≤ n`). Take `q` to be the shortfall from `k` in the union of the sets, or zero if there is none. Conversely, suppose access sufficed at both checks. Could it have lapsed? Count **unavailable** items instead with threshold `n − k + 1`. For example, suppose A alone or B and C together suffice. Any two suffice, yet A also suffices alone. Use the two alternative kits here.
+
+**For example,** repeating a test requires the input A, program B and reference result C together. Only A was accessible at first, only B at the end. If at most three changes could occur, access stayed insufficient. Allow up to four and both histories fit. Add B and C, then lose A and C. Or lose A first, add and lose C, then add B. The same four changes can leave different histories of access. If those four changes are known, compare the later grant with the earlier loss. Access was complete only if both grants came first. Whether anyone ran the test is a separate question.
+
+**Back to the episode.** If the limit is at least `d` but below `d + 2q`, access stayed insufficient throughout **every** compatible history. With a limit of `d + 2q` or more, recovery is possible. Continued insufficiency is possible too. Remove the departing items before adding the arriving ones. Every intermediate set is then a subset of an insufficient endpoint. If the order is constrained, one change can enable several items, or some items cannot coexist, check the joint history again. One log entry can cover several changes. Count individual effects and check that the intermediate states can occur. For a finite model small enough to use, [carry the possibilities forward](https://fpf.tools/C.39:4.3.5) with the information needed for the next change and whether there has been a break. Test what can happen **within** each gap. If finding `q` is too costly, even a lower bound on it can rule out recovery. For example, if every kit needs at least six distinct items and the union contains four, at least two more must come and go. To show ambiguity, exhibit two permitted histories that disagree. Keep both answers if both survive. When no history fits, recheck the model and observations.
 
 #### C.22.PFR:4.6 - Keep assertions, reliance, anticipated conditions, solvability, and cards separate
 
@@ -67936,21 +67951,14 @@ If evaluation never occurs, the PFR still obtains. If the assertion is stale, th
 
 **Actuality and recurrence.** Selecting another staffing Method and writing a Work order do not end the PFR. Only actual cessation of the A.2.1 assignment predicate at the stated 17:00 boundary ends it. When the same direct species predicate resumes on the next day as `InspectionAssignment-18` while the applicability occurrence still obtains, A.2.1 identifies that later system-role-assignment occurrence and its later adverse inception grounds `PFR-InspectionAssignment-18`. An evidence gap alone establishes neither continuous assignment nor withdrawal and reassignment.
 
-**Unestablished condition — installed component.** `Fuse-R17 : U.System` and `Panel-7 : U.System` may be named in a parts claim, but current A.14 supplies no installed-part relation kind, installed-part participant meanings, obtaining predicate, temporal extent, recurrence, or same-versus-new-occurrence rule. Under A.6.REL:5.2, `ComponentOf-FuseR17-Panel7` is therefore not introduced as an individuated installed-part occurrence here. A parts list, inspection note, removal report, or reinstallation wording cannot fill `ActualConditionRelationSlot`; the fuse case remains non-conforming until an accepted direct installed-part pattern supplies the required relation definition.
+**Where identification stops.** In each case below, a decision may be possible while identifying an actual Problem remains unsupported. For the condition, require a direct pattern defining the participants, when the relation obtains, its extent, recurrence and same-versus-new occurrence rule (A.6.REL:5.2). Check criterion applicability to the affected entity separately. None of the records below can fill `ActualConditionRelationSlot`.
 
-**Unestablished condition — battery voltage.** Current A.18 and C.16 can govern the voltage characteristic, scale, measurement work, result, uncertainty, and assertion. They do not supply a direct voltage-state relation with participant meanings, obtaining, temporal extent, recurrence, and occurrence identity. Therefore `TerminalVoltageState-12` is not introduced as a relation occurrence here, and the low-voltage case remains non-conforming until an A.6.RCD decision selects or assigns that direct governor. `MeterReport-88`, an alarm, or a maintenance card may support a claim but cannot fill `ActualConditionRelationSlot` or backdate PFR.
-
-**Unestablished condition and use — proof gap.** Current proof and assurance patterns define or constrain proof epistemes, obligations, evidence, and relying decisions, but this case lacks direct patterns supplying both (a) an individuable unresolved-consequence relation with its obtaining and episode law and (b) the exact proof-use or acceptance object and applicability relation needed by the case.
-
-Keep the condition gate and problem-for/applicability gate separate. `UnresolvedConsequence-17`, `ProofUseEntity`, and an omnibus proof-gap object are not admitted by this wording; the case remains non-conforming until both direct governors close.
-
-**Unestablished condition — clinical condition.** A diagnosis, assessment, measurement report, and patient label are epistemes or context-dependent cues, not the clinical-condition occurrence or patient identity. This case lacks a clinical-condition pattern supplying the needed participants, obtaining, recurrence, identity, and temporal extent. Until one does, keep the case non-conforming.
-
-If *patient* also names a work-facing classification, recover the classified System and local system-role kind. If an assignment is claimed, recover its holder System, assigned kind, occurrence, and declared `U.SystemRoleAssignment` species; none supplies the missing clinical-condition relation.
-
-**Unestablished condition and use — missed transfer.** First distinguish transfer Work, a world-side transfer or delivery relation, a commitment or acceptance relation, and a package or record episteme. An E.18 connection position resolves to a selected relation; neither that position nor the phrase *hand-off failure* establishes a missed-transfer condition. This case lacks a direct pattern supplying the exact missed-transfer condition relation, and the phrase *receiving work* does not decide whether the problem-for entity is intended `U.WorkPlan`, dated `U.Work`, or another governed entity. The case therefore remains non-conforming until separate direct governors settle both questions.
-
-**Unestablished condition with two proposed uses — hot surface.** This case lacks a direct pattern supplying an individuated hot-surface condition relation; a temperature reading cannot substitute for it. If such a governor later exists, hold its one occurrence fixed and use two distinct applicability occurrences when an exact receiving `U.Work` and an exact `U.System` have different problem-for fillers, scopes, declared windows, or applicability continuity. Adverse truth would then yield two PFR occurrences sharing only the condition reference. Until the condition gate closes, this remains a multiplicity test, not an asserted example.
+* **Installed component.** A parts list may name `Fuse-R17` and `Panel-7` as Systems. A.14, inspection notes and removal or reinstallation reports do not define the installed-part relation here. Do not assert `ComponentOf-FuseR17-Panel7` as an occurrence.
+* **Battery voltage.** A.18 and C.16 cover the characteristic, scale, measurement work, result, uncertainty and assertion. The release decision in §1 can stand. Neither `MeterReport-88`, an alarm nor a maintenance card establishes the identity or inception of `TerminalVoltageState-12`. A.6.RCD must settle which pattern governs that state.
+* **Proof gap.** Distinguish proof epistemes, obligations, evidence and relying decisions. Both the relation for an unresolved consequence and the exact proof use or acceptance object with its applicability rule remain to be settled. Neither `UnresolvedConsequence-17` nor `ProofUseEntity` follows from the label.
+* **Clinical condition.** A diagnosis, assessment, measurement report or patient label supplies neither occurrence nor patient identity by itself. For a work classification recover the System and local system-role kind. For an assignment recover its holder, assigned kind, occurrence and `U.SystemRoleAssignment` species. The clinical condition still needs its own rule.
+* **Missed transfer.** Separate transfer Work, delivery, commitment or acceptance and the package or record episteme. An E.18 connection position refers to a selected relation. What constitutes a missed transfer? Does “receiving work” mean an intended `U.WorkPlan`, dated `U.Work` or another entity? Both questions remain open.
+* **Hot surface.** A temperature reading leaves the condition relation unidentified. Suppose one such occurrence were established. Different affected entities (for example a `U.Work` and a `U.System`), scopes, declared windows or breaks in applicability require distinct applicability occurrences. If adverse in both uses, the two PFRs would share only the condition reference.
 
 **Repair outcomes.** Keep four outcomes distinct:
 
@@ -68025,8 +68033,9 @@ The maximal continuous adverse episode resolves an identity collision, but its c
 | Operator seminar practice on development work, selected slides (2026) | Practical explanation separates problematization, characteristics and criteria, method search, performed work, working results, and repeated improvement while keeping them in one understandable progression. | **Adapt the practical distinctions.** Keep actual PFR identity with the adverse condition and criterion applicability; keep method search, Work, results, and repetition as separate assertions under their own predicates, using `E.18.1`/`E.23` only for the applicable carry-through or improvement questions instead of making them PFR participants. |
 | Almeida, Guizzardi, Sales, and Fonseca, [gUFO](https://arxiv.org/abs/2603.20948), 2026 preprint | The cited relation and situation comparison addresses dependent relations, reification and occurrence identity. | **Use as a comparator.** Retain a dependent relation with explicit participants and identity while avoiding a universal situation object or imported category hierarchy. |
 | [TypeDB relation instances](https://typedb.com/docs/core-concepts/typeql/entities-relations-attributes/) | Relation instances can participate in other relation instances in an implementable model. | **Adapt as implementation evidence.** Permit actual-condition and applicability occurrences as PFR participants without treating the database model as the source of PFR truth. |
+| [A language-based diagnosis framework for permanent and intermittent faults](https://www.sciencedirect.com/science/article/abs/pii/S0005109823002364) | Recognizing a fault before it clears and discovering a past fault are different demands. | **Adapt.** Test the intervening changes that an observer could miss. The access calculation in §4.5.1 uses its own assumptions about those changes. |
 
-**External-source qualification and reopen.** The three non-FPF rows are qualified to the cited 2026 material and the current FPF direct relation and temporal interfaces used here.
+**External-source qualification and reopen.** The seminar, gUFO and TypeDB comparisons are qualified to the cited 2026 material and the current FPF direct relation and temporal interfaces used here.
 
 The selected seminar material is only a practice-pressure comparator for separating problematization, criteria, method search, performed work, and results; it supplies no ontology or occurrence law.
 
@@ -68034,7 +68043,7 @@ The cited 2026 gUFO preprint is only a research comparator for dependent relatio
 
 The TypeDB Core Concepts documentation is only implementation evidence that relation instances can participate in relations; database semantics do not establish FPF truth or identity.
 
-Reopen only the affected row if later seminar material changes the separation being tested, a later gUFO edition changes the relevant relation or occurrence treatment, TypeDB changes the cited relation-participation semantics, or a current FPF subject pattern changes so that the comparison no longer tests this Solution. A carrier, hyperlink, or layout change with unchanged source content does not reopen the decision.
+Reopen only the affected row if later seminar material changes the separation being tested, a later gUFO edition changes the relevant relation or occurrence treatment, TypeDB changes the cited relation-participation semantics, the diagnosis comparison changes the test for a missed recovery, or a current FPF subject pattern changes so that the comparison no longer tests this Solution. A carrier, hyperlink, or layout change with unchanged source content does not reopen the decision.
 
 ### C.22.PFR:12 - Relations
 
@@ -68060,13 +68069,9 @@ Reopen only the affected row if later seminar material changes the separation be
 
 **Plain name.** Problem-side card.
 
-**Intent.** Give a practitioner one compact C.2.1 episteme that turns a messy signal into reviewable problem-side claim content before Principles-to-Work or selector use. The card preserves practical formulation functions while every world-side relation, evidence use, decision, method, plan, and Work occurrence remains with its direct governor.
+**Use this when** a signal, anomaly, drift, risk, stakeholder demand, hypothesis, retained alternative, idle capability, changed constraint or environment, opportunity or proposed remedy raises a question about what to work on. Make a `ProblemCard` when someone needs a formulation they can use and challenge before typing a task, seeking a method, planning, evaluating evidence or deciding what to authorize.
 
-**Use this when.** Use this pattern when work starts from a signal, anomaly, drift, risk, hypothesis, stakeholder demand or concern, set-derived candidate, underused capability, new constraint, new environment, opportunity-like cue, or solution-shaped request, and a downstream task-typing, method-family, planning, evidence, gate, autonomy, or P2W use needs one reviewable problem-side episteme.
-
-**Do not use this when.** Use another pattern directly when the current question is already actual PFR obtaining, task typing, method selection, Work planning, evidence, provenance, assurance, gate decision, autonomy, archive or selected-set governance, mathematical-lens use, or ordinary discussion with no receiving use. `C.22.PFR` governs the actual Problem; C.22 governs TaskSignature constitution and assignment.
-
-**Boundary summary.** C.22.2 yields one reviewable `ProblemCard`, a `P2W-ready` problem-side input for downstream C.22, or a stop naming the direct pattern for the claim, relation, or boundary now current. It yields no world-side Problem, task assignment, selected method, WorkPlan, Work occurrence, gate result, or evidence verdict.
+**First result.** Take one concern to a justified next use (§2.1). It may be ready as input to Principles-to-Work (P2W) or selection. It may need investigation first. If an outside claim decides the matter, identify it and the pattern that governs it (§2.3). For an ordinary discussion with no further use, skip the card. For the actual Problem go straight to C.22.PFR, for task typing to C.22 and for a decision already posed to the methods in §§2.3, 22–23.
 
 **C.2.1 constitution.** One ProblemCard is one `U.Episteme` constituted by one ClaimGraph, one independently identified joint `EntityOfConcern`, and one effective reference scheme. `U.ClaimScope`, assumptions, horizons, qualification windows, viewpoints, and receiving uses qualify only the claims and direct relations that need them. No setting, carrier, organization, card id, or publication is a fourth constitution component or identifies an actual Problem.
 
@@ -68082,19 +68087,9 @@ A method-availability or solvability claim concerns the admitted method set, evi
 
 ### C.22.2:1 - Problem Frame
 
-A working team can begin with symptoms, anomalies, stakeholder signals, constraints, risks, old solution evidence, comparison ideas, solution temptations, underused capabilities, new environments, opportunity-like cues, or members of a retained set. Opportunity-like signals still need an exact EntityOfConcern, effective ReferenceScheme, ClaimScope, claim family, not-wish reason, improvement or acceptance probe when the next use needs one, and next use.
+A team may ask for a rewrite because a hand-off keeps failing. Or a customer may ask how to keep a service that has always worked. Start with what prompted the question. What has to happen, for whom, under which conditions? Which conclusion does the next user need and what would settle it? An agreed rewrite still has to be delivered (§20.1a).
 
-Problematization becomes useful here when it produces claim content a practitioner can inspect. The card distinguishes:
-
-- the observed signal from the claim family being considered;
-- the one joint EntityOfConcern from nearby affected entities;
-- the effective scheme and scope from generic setting words;
-- actual-PFR assertions from forecasts and solvability claims; and
-- problem-side readiness from method, Work, gate, or evidence conclusions.
-
-The first-minute question is:
-
-> Can I state one concern, claim family, scheme, scope, improvement or acceptance probe when the next use needs one, and next use without turning a signal, card field, setting label, evidence result, or proposed method into the actual Problem?
+Separate the signal, who detected it, what it may indicate, the affected entity and the subject you need to examine. Make an opportunity concrete in the same way. Which use would it open up, what observation or need warrants pursuing it, and how could a practitioner tell whether it helped?
 
 ### C.22.2:2 - Thin First Use and Output Kind
 
@@ -68140,26 +68135,23 @@ When a downstream reader asks whether intended Work can enter a work boundary, t
 
 #### C.22.2:2.2 - Required Solution Use
 
-The Solution turns observed signal material into one C.2.1 episteme and one governed next use, not a completed form.
+Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. If the concern is unclear, compare the events or meanings in the source entries, as in [the support example](#c222201a---compact-p2w-ready-disposition-slice).
 
-1. Capture the symptom, anomaly, risk, stakeholder cue, drift, hypothesis, or other observed signal before naming an actual Problem. If the concern is not yet clear, put available source entries side by side and compare the events or meanings they record. Use what this comparison reveals to develop the question, as in [the support example](#c222201a---compact-p2w-ready-disposition-slice).
-2. Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern, effective ReferenceScheme, ClaimScope and claim family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
-3. Separate the signal detector, actual-PFR assertion if independently grounded, anticipated-condition claim, improvement check, candidate acceptance criterion, method-availability claim, monitored risk signal, and proxy-distortion risk. These are not one card status or one PFR participant set.
-4. Pay only for current complexity. Add conditional content only when it changes the current next use; otherwise stop at the lighter card or name the direct pattern for the claim now current.
-5. If a reformulation changes the represented concern, meaning, scope or intended use, establish the actual relation on which reuse of an earlier disposition depends. Use the applicable representation-transition, retargeting or structural-reinterpretation rule; F.9 is needed only when a relied-on semantic correspondence meets its Bridge conditions. Ordinary wording cleanup can preserve the disposition without a new relation.
-6. Close by the next use. A filled card without a truthful next use is not a successful result.
+Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern, effective ReferenceScheme, ClaimScope and claim family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
 
-**Cheap stop.** The smallest card that gives a truthful next use is sufficient. A conforming use does not require heavier fields merely because the full inventory exists.
+Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 
-Open the relation-boundary aid only when another claim or relation changes the next use.
+**The order was filled. Who still has a problem?** Work back from what had to be possible. Find the first choice the performer could not make with the information and means available then. Who actually chose, including during preparation? Who can change that step in time and with what authority? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
+
+For example, in [C.22.1:9](https://fpf.tools/C.22.1:9) the supplier knew the order and fitted the test fixtures. The technician supplied good material. Now the workshop must guarantee a good member of any requested pair. Exactly one material in stock is bad. The fixtures must be in place **before** anyone in the workshop learns anything about the order. An early message depends only on which pair the customer wants. Before the customer reveals the pair, the technician can test just one material. It must belong to the pair, or a good test result could leave either member bad. Each material needs its own fixture. No material belongs to all three pairs AB, AC and BC, so they need at least two fixtures. DE requires a third. Training cannot make two fixed fixtures suffice. Could the manager extend the bench, or the customer allow a change of fixture after the message?
+
+To establish who chose the earlier setup, look for the instructions and setup record. What the technician could devise with room for three is still open. To investigate that, preserve the technician’s first choice and grounds on a feasible task before showing any setup ([C.22.1:7.1](https://fpf.tools/C.22.1:7.1)).
+
+**Return to the next use.** If the reports you see are selected by the method in question, which signal would still reach someone able to revise it? An empty queue could mean that nothing went wrong or that the filter stopped sending cases. Try to find a case **before** selection, or work out what the filter would exclude. If permission to try depends on the missing evidence, [check how a review could start](https://fpf.tools/C.23:4.2.1).
 
 #### C.22.2:2.3 - Relation Boundary Aid
 
-Once the Thin card is legible, use this aid for an unresolved claim or relation that changes its next use:
-
-> Which claim being made, relation, or boundary changes the problem-card use, and which FPF pattern defines or constrains that claim, relation, or boundary?
-
-If the claim, relation, or boundary does not change the current problem-card use, leave it out of the card. If it does change the move, keep only the local cue or reference that makes the card reviewable, then apply the subject pattern for that claim, relation, or boundary.
+What must the reader establish elsewhere before using this card? Keep the reference or cue that explains why that question matters. Leave out the rest.
 
 | Current claim, relation, or boundary that changes the card use | Local `ProblemCard` content | Subject pattern |
 |---|---|---|
@@ -68170,32 +68162,17 @@ If the claim, relation, or boundary does not change the current problem-card use
 | First-principles or mathematical structure cue | Candidate structure, preserved and lost structure when current, practical payoff for problem formulation, problem-formulation follow-up reason, and stop condition. | `C.29` for mathematical-lens use; `A.6.0` for a `FormalSubstrate` `U.Signature` declaration when that signature declaration is current. |
 | Agentic safe probe or world-affecting next action | Probe need, risk condition, bounded next action, and the safety, autonomy, gate, work, evidence, or assurance claim kind that blocks local action. | `C.24`, `E.16`, `A.21`, `A.15`, `A.10`, `G.6`, or `B.3` according to the relation named by value. |
 
-Over-capture symptom: the practitioner spends the pattern use classifying FPF patterns while one or more core Thin items in `C.22.2:2.1` remain unstable.
-
-Repair: return to the Thin form in `C.22.2:2.1` and complete only its core items. Reopen this aid only for the claim, relation, or boundary that changes the next use.
+If you find yourself classifying patterns before you can describe the concern, return to §2.1. Reopen this aid only for the question that changes the next use.
 
 #### C.22.2:2.4 - Use Boundaries and Record Budgets
 
-Use `C.22.2` when a signal is not yet a problem-side record and downstream task typing, P2W, method-family selection, work planning, evidence use, gate passage, autonomy control, or selected-set use depends on such a record. A known method does not close this pattern when the problem signal, scope, acceptance probe, or EntityOfConcern remains unstable.
+When the problem is still taking shape, start with the **Thin** record in §2.1. Knowing a method leaves the concern open if its subject, scope or acceptance probe is still unclear. Stop as soon as the record gives the next user what they need. For a question already posed use §§2.3, 22–23 directly. For archive, pool or set governance see C.18, C.19 and G.5. For work planned or performed see A.15.
 
-Use another pattern directly when the question under repair is already that pattern's `EntityOfConcern` or governed relation:
-
-- `A.15` for work planning or performed work;
-- `A.2.4` for an episteme's evidence-use or status-use relation, `A.10` for a needed replayable evidence/provenance/reliance account, `G.6` for a needed evidence-graph representation, or `B.3` for a named assurance claim;
-- `A.21` for gate decision;
-- `E.16` for autonomy;
-- `C.11` for a local choice among explicit options;
-- `C.18`, `C.19`, or `G.5` for archive, pool, front, or selected-set governance.
-
-`C.22.2` may still preserve the problem-side cue or reference that explains why that pattern is now current.
-
-Use record budgets:
-
-- Thin record budget: signal, joint EntityOfConcern, effective ReferenceScheme, ClaimScope, claim family, not-wish, not-slogan, not-ticket, or not-preselected-work reason, provisional improvement check or acceptance probe when needed, and one next use.
+- Thin record budget — the six items in §2.1.
 - Standard record budget: Thin fields plus the current comparison, acceptance, risk, validation, freshness, unknown-handling, or P2W-readiness fields needed for downstream use.
 - High-relation record budget: Standard fields plus only the relation references needed when public, disputed, high-risk, set-derived, cross-scheme, cross-use-boundary, evidence-adjacent, autonomy-adjacent, gate-adjacent, agentic, temporal, causal, representation, or Part-G relations are current.
 
-Stop at Thin when it gives a truthful next use. Stop at Standard when it supplies enough problem-side input for a minimal `TaskSignature`, `TaskKind`, or `ProblemProfile` under C.22. Apply the governing FPF pattern for the claim being made, relation, or boundary instead of enlarging the card when the issue under repair is no longer the problem-side record itself.
+Stop at Standard when it supplies enough input for a minimal `TaskSignature`, `TaskKind` or `ProblemProfile` under C.22. Use the appropriate subject pattern for the downstream claim itself.
 
 #### C.22.2:2.5 - Field Labels and Current-Use Conditions
 
@@ -68217,12 +68194,7 @@ Use these readable labels only when current for the case:
 - `firstPrinciplesCue` when a mathematical structure changes the formulation; and
 - subject-pattern cue naming the direct pattern, claim kind, exact receiving-use reference, and stop condition when an outside claim changes the card use.
 
-| Field current-use class | Required treatment |
-|---|---|
-| C.2.1 constitution | State the ClaimGraph, one joint EntityOfConcern, and effective ReferenceScheme. These constitute the card episteme; ClaimScope, viewpoint, assumptions, windows, and receiving use qualify the relevant claims and relations, while id, carrier, and publication remain outside constitution. |
-| Core problem-side claims | State the signal, ClaimScope, claim family, not-wish reason, improvement check or acceptance probe when needed, and next use. |
-| Conditional claims and references | Add only the characterization, comparison, risk, validation, freshness, set-source, representation, forecast, solvability, PFR, or other direct relation content that changes the move. |
-| Subject-pattern cue | Keep only the local cue or reference needed by the card, then name the direct pattern and claim kind that govern the outside use. |
+Use §2.1 for the core claims and §2.3 for an outside question. Only the ClaimGraph, joint EntityOfConcern and effective ReferenceScheme constitute the card. Scope, viewpoint, assumptions, windows and use qualify claims or relations. The identifier, carrier and publication are outside the constitution.
 
 If a conditional value is not current, omit it rather than writing `unknown`. Use `unknown` only where the current value rule permits that result.
 
@@ -68245,22 +68217,15 @@ problemCardWitnessRefs:
   representationOrWordingUseRelationRef?
 ```
 
-Evaluate generated problem descriptions and evaluator feedback by their content and the support required for the receiving use. They may supply problem-side claims or supporting grounds; a generated description may itself serve as the card when it satisfies the C.2.1 constitution and current card use. Apply the relevant validation, currentness and action-entry conditions to the claims and proposed action.
+A generated description can itself serve as the card when it satisfies the same conditions (§21). Judge evaluator feedback on its grounds and check the conditions for acting separately (§11).
 
 #### C.22.2:2.6 - Anti-Pattern Checks and Worked Slices
 
-Anti-pattern checks start from the local card use:
+Try the Thin form (§2.1) against the worked cases in §20. Use only the relevant case.
 
-- card-as-executable-work request: the card is treated as executable work while method, plan, and work occurrence remain undecided;
-- form-completion: every field is filled because the template exists, even though the Thin next use would be truthful;
-- readiness shortcut: `P2W-ready` is declared from signal and scope alone, without improvement check or acceptance probe;
-- source-claim shortcut: a preselected solution, work request, proof-looking reference, gate-looking cue, or authority-looking cue replaces one or more core Thin items in `C.22.2:2.1`;
-- scalar shortcut: archive, set-return, Goldilocks, NQD, OEE, partial-order, stepping-stone, or indicator material collapses into one readiness score;
-- prestige shortcut: first-principles or mathematical wording is kept without practical payoff, preserved and lost structure when current, problem-formulation follow-up reason, and stop condition.
-
-Local stop rule: if the encountered material tries to carry a claim outside `C.22.2`, the card keeps only the cue or reference that changes problem formulation or the next use, then names the governing FPF pattern and claim kind named by value to use before that claim is relied on.
-
-The worked cases in §20 show both a Thin card and set-derived recognition. Use the applicable case to recover a needed distinction; an ordinary card need not reproduce both examples or acquire their conditional fields.
+* Can the reader find the concern without accepting the proposed solution? A request, a reference to evidence or an assertion of authority cannot replace any required item. Leave method choice, planning and actual work with their own decisions.
+* Drop fields that serve no next use. To claim `P2W-ready`, keep an improvement check or acceptance probe. For a claim outside the card, identify its kind and pattern (§2.3).
+* If a readiness score replaces a set, order, indicator, Goldilocks, NQD, OEE or stepping-stone judgement, recover the distinctions it hides. For a mathematical argument, show the practical gain, relevant structure preserved and lost, reason for follow-up and stopping point.
 
 #### C.22.2:2.7 - Conformance Checklist Requirements
 
@@ -68549,37 +68514,29 @@ The following external sources are adopted or adapted only where they change thi
 
 For a claim extending beyond these uses, obtain its support under the pattern that defines or tests that claim; the dispositions above supply no additional warrant.
 
-The following questions connect the source contributions to decisions in the card. Use the row whose distinction is current:
+**Which part of the formulation needs another look?** Trace the change back to the claim or next use that depended on the old answer. Check the Thin items (§2.1) it affects. Reconsider each affected conclusion even when the final disposition stays the same.
 
-| Source or relation cue | Shortcut rejected | Required local result | Reopen condition |
-|---|---|---|---|
-| Problem framing is ambiguous and abstraction shifts matter. | Symptom, root-cause story, request, or ticket is treated as the problem. | Recover signal, framed problem representation, EntityOfConcern, effective ReferenceScheme, ClaimScope, viewpoint qualification, and an improvement check or rival formulation when the current use needs them. | Reopen when scheme, scope, viewpoint, rival formulation, evidence need, or improvement or acceptance probe changes. |
-| P2W uses only a reviewable problem-side record. | `P2W-ready` is treated as Work authorization, gate passage, method selection, evidence proof, assurance, or selected solution. | State problem-formulation follow-up reason, validation boundary, readiness disposition, retained P2W use, blocked attempted use, and subject-pattern cue when an outside claim is current. | Reopen when the signal, EntityOfConcern, ReferenceScheme, ClaimScope, acceptance probe, follow-up reason, validation boundary, freshness, or named outside claim changes. |
-| QD, OEE, and set-return work produce archives, fronts, pools, and selected sets. | A score or winner label substitutes for the source-set and selection basis. | Preserve `sourceSetRef`, source set kind, selection or retention criterion, and a declared next use; apply the governing set, parity, archive, pool, or refresh pattern when current. | Reopen when the source set, retention criterion, parity relation, archive, pool, front, selected set, budget, window, or freshness disposition changes. |
-| Open-ended agents, problem variants, evaluator feedback, and stepping stones change signal interpretation. | Generated output is accepted on its origin without examining its content and needed support. | Recover what the source contributes to the claim or proposed continuation; retain adequate support and obtain validation, currentness or action-entry grounds still needed for that use. | Reopen when the contributing content, its support or a condition of the proposed use changes. |
-| First-principles or mathematical structure can improve formulation. | Naming a formalism or using mathematical or ontological language is treated as sufficient for adequacy or rigor. | Record the candidate structure, either its relation to the problem-side EntityOfConcern or the `C.29` mathematical-lens-use relation, preserved and lost structure when current, practical formulation payoff, problem-formulation follow-up reason, and stop condition. | Reopen when candidate structure, preserved or lost structure, problem-formulation follow-up reason, stop condition, or `C.29` result changes. |
-| Early class or kind taxonomy looks available. | A class list or ontology-first taxonomy is treated as the problem formulation. | Keep the formulation question current; record candidate structure, preserved and lost structure when current, and representation or retargeting relations before freezing kind structure. | Reopen when formulation question, kind structure, relation, representation-transition relation, or retargeting relation changes. |
-| Object model looks clarifying. | Object-model clarity freezes the wrong EntityOfConcern or relation. | Keep EntityOfConcern and relation reviewable; name representation-transition, retargeting, or bridge relation references before reusing a local cue or readiness disposition. | Reopen when EntityOfConcern, relation, view, bridge relation, or representation-transition relation changes. |
+| What changed? | What must be reconsidered? |
+|---|---|
+| Framing, scheme, scope, viewpoint, evidence need or acceptance probe | What the symptom, ticket or proposed cause tells you about the concern. Compare rival formulations where they imply different improvements. |
+| P2W inputs or intended use | Check the named follow-up, validation boundary, readiness and blocked uses against the current signal, subject and probe. Carry an outside question to its own pattern (§2.3). |
+| Source set, selection, parity, archive, pool, front, budget, window or freshness | Check the exact `sourceSetRef`, set kind, retention or selection criterion and next use under the applicable set, comparison and refresh rules. A winner or score cannot supply them. |
+| A generated proposal, evaluator feedback, supporting result or condition of use | Identify the contribution to the claim or continuation. Check support, currentness and entry conditions (§11), including for a variant retained for later development. |
+| A mathematical result or proposed structure | What formulation does it improve? Check its relation to the subject (C.29 for a mathematical lens), what it preserves or loses, the reason for follow-up and where to stop. |
+| A taxonomy or object model | Check the kinds, subject and relations against the work before fixing them. Which distinctions survived? Establish any representation change, Bridge or retargeting needed for reuse (§13). |
 
 ### C.22.2:16 - Rationale
 
-`ProblemCard` gives the practitioner one compact problem-side record between vague problem talk and downstream P2W. The card is useful because it is light enough for ordinary use and specific enough to show when comparison, characterization, evidence, selection, mathematical-lens use, method, work, gate, autonomy, bridge, representation transition, or refresh requires another FPF pattern.
-
-The card gives the practitioner one thing to write, inspect, and challenge. A practitioner can see whether a problem is ready without first assembling the problem-side record from `TaskSignature`, Q-bundle, parity report, evidence note, selected-set output, and refresh record. Claims beyond the problem-side record stay with their subject patterns.
-
-The archive and portfolio distinctions remain current when they matter because the card preserves `sourceSetRef` and names the subject pattern for any current set, archive, or portfolio claim. Changed problem formulations, diagrams, functional descriptions, or transformation-flow path interpretations require the accepted representation or retargeting relations before a local cue or readiness disposition is reused. Current SoTA and first-principles cues matter only when they change fields, relation references, boundaries, or the problem formulation itself.
+One card gives the practitioner one formulation to inspect and challenge without first having to assemble it from a task signature, quality measures, evidence, selection and refresh decisions. The distinction that saves work on first use also helps on revision. For instance, a changed diagram can demand a new account of what it represents (§13) while leaving the choice of archive intact. If it omits rejected cases needed for review, return to the source set (§15).
 
 ### C.22.2:17 - Problem-Card Use Invariants
 
-| Invariant | Requirement |
-|---|---|
-| One card, one joint EntityOfConcern | One ProblemCard has one ClaimGraph, one independently identified EntityOfConcern, and one effective ReferenceScheme. Several PFR references may share the card only when one direct pattern identifies their joint concern; otherwise split the claims and card. C.22.2:20.1b illustrates three cases: one card for a joint concern, a forced split, and several cards for one PFR. |
-| ProblemCard is not PFR | The card may assert, deny, forecast, describe, or discuss solvability, but only C.22.PFR establishes actual Problem obtaining and identity. |
-| Claim families remain distinct | Actual-PFR assertion polarity, support and bounded reliance, G.11 currentness, anticipated-condition claims, and method-availability or solvability claims do not collapse. |
-| `P2W-ready` is problem-side readiness | The card can be ready as input to P2W or C.22 without being ready for Work execution, gate passage, method selection, evidence reliance, or autonomy. |
-| Constitution and qualification stay separate | ClaimGraph, one joint EntityOfConcern, and effective ReferenceScheme constitute the card. ClaimScope, assumptions, window, viewpoint, receiving use, and any A.15.6 Work reference stay in their claims and direct relations; no carrier, organization, or setting constitutes the card or PFR. |
-| Claims outside C.22.2 stay outside | Evidence, assurance, gate, autonomy, Work, archive, selected-set, comparison, acceptance, representation, temporal, causal, and mathematical-lens claims remain with their governors. |
-| Stale or blocked cards state a disposition | A stale, unknown-blocked, changed-representation, or missing-governor card states refresh, retirement, bounded use, `abstainOrNoChange`, or the exact relation reopened. |
+Apply the checks in §2.7 to every form of the card. In particular, preserve these distinctions through a handover.
+
+* Several PFRs can share one card only if a direct pattern identifies a joint concern. One PFR may also need several cards (§20.1b).
+* A claim can be denied, lose support or expire under G.11 while the actual Problem continues (C.22.PFR). Keep the claim, its support and reliance, forecasts and claims about available methods separate.
+* `P2W-ready` qualifies the input to P2W. The card cannot authorize action or decide an outside claim (§2.3). Its scope and any A.15.6 Work references qualify claims or relations. A carrier, organization or setting by itself constitutes neither the card nor a PFR.
+* If a claim is stale, an unknown blocks use, the representation changes or the governing pattern is missing, state what follows. Refresh, retire, limit the use, return `abstainOrNoChange` or identify the exact relation to reconsider.
 
 ### C.22.2:18 - Misuse Modes and Repairs
 
@@ -68593,15 +68550,7 @@ The archive and portfolio distinctions remain current when they matter because t
 
 ### C.22.2:19 - Use-Quality Checks
 
-These checks protect the card's practical use.
-
-| Check | Quality question |
-|---|---|
-| Recognition | Can the practitioner recognize the working situation before outside-governed relation material appears? |
-| Thin affordance | Can the Thin contract in `C.22.2:2.1` fit under one page when only its core items are current? |
-| Next use | Does the card choose `P2W-ready`, characterize, compare, search, refresh, retire, archive, `abstainOrNoChange`, or the FPF pattern governing the named claim kind, relation kind, or boundary? |
-| Record budget | Are heavier fields present only because they change the current move? |
-| P2W export | Does the card state what P2W may use now and which subject-pattern cues remain outside the card? |
+Can someone recognize the situation before having to classify the relations? Try putting the Thin form (§2.1) on one page. Keep additional fields only where they change the next step. Can the recipient tell which of the uses in §2.1 they can support, what may go into P2W, and where they must turn for a separate decision?
 
 ### C.22.2:20 - Worked Slices and Anti-Cases
 
@@ -68623,7 +68572,7 @@ These rows are recognition slices, not complete Thin cards. Before using one, co
 
 Consider a support team seeing repeated reopened hand-offs after a new interface policy. Its source episteme `SupportHandoffPolicy-E7` contains the two clauses compared below. A colleague proposes rewriting the escalation workflow. The support team has been asked to establish what the policy requires to happen to a pending case. Clarification of that rule can complete this inquiry. If an authorized requester has also commissioned a revised workflow, the same clarification guides its development and the revised workflow is still due.
 
-The first-line entry uses "complete" when a case is sent. The specialist entry uses it when the case is accepted. Both events can be recorded correctly. The shared queue must decide when to remove an item from the sender's list. For a case that has been sent but is still awaiting acceptance, the two readings give different decisions. The team can now ask which event authorizes that change. If the queue already distinguishes dispatch from acceptance and applies a single unambiguous rule, the two labels alone give no reason to revise it. The reopened cases still merit inquiry.
+The first-line entry uses "complete" when a case is sent. The specialist entry uses it when the case is accepted. Both events can be recorded correctly. The team responsible for the shared queue must establish when to remove an item from the sender's list. For a case that has been sent but is still awaiting acceptance, the two readings give different decisions. The team can now ask which event authorizes that change. If the team already uses one unambiguous rule and the software distinguishes dispatch from acceptance and applies that rule, the two labels alone give no reason to revise it. The reopened cases still merit inquiry.
 
 
 | Card field | Filled value |
@@ -68633,21 +68582,17 @@ The first-line entry uses "complete" when a case is sent. The specialist entry u
 | Effective ReferenceScheme and ClaimScope | Scheme: support-interface hand-off under the new policy edition. ClaimScope: SupportOps-EU. |
 | Claim family | Descriptive claim about the two policy clauses and their different completion meanings. The prediction that reopened escalations will continue while this wording remains is an untested hypothesis, not an established forecast or causal result. No actual PFR is asserted. |
 | Ground for addressing the concern | For a sent case still awaiting acceptance, the two readings disagree on whether it belongs in the sender's queue. Identify which event governs removal. To establish who remains accountable for follow-up, consult the rule assigning that responsibility. |
-| Improvement check or acceptance probe | Apply the rule to a case sent but still awaiting acceptance. Does it remain on the sender's list? To investigate actual compliance, compare the required result with what the queue recorded in that case. |
+| Improvement check or acceptance probe | Apply the rule to a case sent but still awaiting acceptance. Does it remain on the sender's list? To investigate actual compliance, compare the required result with the removal recorded by the software or the case’s continued presence on the list. Check whether the record covers that action before drawing a conclusion from a missing entry. |
 | Next use | Carry the two clause meanings and the queue question into E.18.1. Obtain the governing rule or refer the unresolved choice to the party authorized to settle it. |
 | Qualification window (current here) | Use the policy edition in force at the time in question. The two-week incident window concerns the report about reopened cases. |
 | Problem-formulation follow-up reason (current here) | Resolve which event the policy means by completion. Examine System, assignment, Method, Work or policy-boundary relations only if that clarification exposes a question that depends on them. |
 | Validation boundary (current here) | The answer about the rule depends on its authority, wording, effective period and interface. An answer about actual operation also depends on the coverage and meaning of the incident records. |
-| Readiness disposition | `P2W-ready` for resolving the queue rule. The receiver can interpret the rule for a sent case still awaiting acceptance. Checking whether the queue followed it in a past case requires grounds about that execution. |
+| Readiness disposition | `P2W-ready` for resolving the queue rule. The receiver can interpret the rule for a sent case still awaiting acceptance. To check a past case, establish what the staff or software actually did. |
 | Subject-pattern cues (current here) | Use the applicable A.6 declaration or interface rule if completion semantics remains unresolved. Retain the direct grounds for a relied-on claim; use A.10 when its evidence or provenance needs a replayable account and G.11 when its currentness is at issue. Add A.2/A.2.1/A.13/A.15 for an actual classification, assignment or dated Work claim; F.6 only for precise assignment attribution, and A.21 only for a gate claim. |
 
 A claim that the service improved would need different evidence. To compare reopening rates, identify all eligible hand-offs in comparable periods, or use a sample that supports an estimate for them. For each period, determine which hand-offs reopened within the same follow-up time and compare their proportions, accounting for changes in the case mix that affect the comparison. Check the unresolved safety, compliance and customer-impact exceptions. Looking only at reopened cases can reveal how a hand-off went wrong. It leaves the reopening rate unknown.
 
-The P2W export is narrow: signal, joint EntityOfConcern, effective ReferenceScheme, ClaimScope, claim family, not-wish or not-preselected-Work reason, improvement check or acceptance probe, and next use. In this case it also carries the qualification window, validation boundary, follow-up reason, and subject-pattern cues because the stated next use relies on them.
-
-Add freshness, unknown handling, source-set, representation, evidence, or other conditional content only when it is current. If the improvement check or acceptance probe is missing, the card stays reviewable-only or source-finding and cannot claim `P2W-ready`.
-
-If the next user wants evidence sufficiency, a gate decision, Work authorization, or selected method, the card preserves the cue and its direct governor carries that downstream claim.
+For P2W, send the Thin content (§2.1) with this case’s policy window, validation boundary, reason to follow up and references to the relevant rules (§23). Without a check or probe, keep the card for review or source finding. Evidence sufficiency, authorization and method choice each need a decision on their own grounds.
 
 #### C.22.2:20.1b - Card/PFR Cardinality Replay
 
@@ -68697,31 +68642,18 @@ These likely practitioner entry phrases point to `C.22.2`:
 Direct-entry cues that are not `C.22.2`:
 
 - accepted method or work planning: use `A.15`;
-- proof, provenance, reliability or assurance claim: use its direct subject rule; add `A.10` for a needed replayable account, `G.6` for a needed graph representation, or `B.3` for a named assurance claim;
+- Use A.2.4 for evidence or status use of an episteme. For proof, provenance, reliability or assurance apply the rule for the particular claim. Add A.10 for a replayable account, G.6 for a graph and B.3 for an assurance claim where required.
 - local choice among explicit options: use `C.11`; use `G.5` when selector-facing set-result declaration is current; when that result already exists and actual audience availability is current, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability;
-- agent tool-call, gate, or autonomy claim: use `C.24`, `E.16`, or `A.21`; `ProblemCard` may only name the problem-side cue or relation named by value;
+- For a tool call use C.24, for a gate decision A.21 and for autonomy E.16. Keep only the relevant cue or reference.
 - ordinary discussion with no downstream receiving use: no `C.22.2` use.
 
-First-use Thin-card test:
-
-Aim for a Thin card that fits on one page when only the core content is needed. Use `2.1` to recover: signal; one joint EntityOfConcern, effective ReferenceScheme, and ClaimScope; claim family; not-wish or not-preselected-Work reason; improvement check or acceptance probe when needed; and one governed next use.
-
-That use may be `P2W-ready`, characterize, compare or parity, search or pool, refresh, retire, `abstainOrNoChange`, or apply the FPF pattern that defines or constrains the claim, relation, or boundary outside the card.
+For a first card, try the six questions in §2.1 on one page. Which of the listed next uses can you support? If the recipient needs to know who could change the result even after a successful delivery, start with §2.2.
 
 ### C.22.2:23 - Downstream Cue Export
 
-`ProblemCard` exports problem-side claim content, not authority over downstream use.
+Pass on the Thin content (§2.1) with the exact signal reference, claim polarity where applicable, and the disposition of the next use (§12). Include any gap that prevents `P2W-ready` use. Supply source content the recipient cannot otherwise recover (§7).
 
-The compact export contains:
-
-- problem signal and exact signal reference;
-- one joint EntityOfConcern, effective ReferenceScheme, and ClaimScope;
-- claim family and polarity: actual-PFR assertion, anticipated-condition claim, method-availability or solvability claim, or another named direct claim;
-- the observation, need or constraint that warrants addressing the concern independently of a proposed solution;
-- improvement check or acceptance probe when needed, or the gap that prevents P2W-ready use;
-- one next use and its disposition: reviewable-only, `P2W-ready`, `abstainOrNoChange`, refresh, retire, archive, or subject-pattern cue;
-- current qualification window, exact PFR, source-set, A.15.6 composite or component Work, or representation reference only when independently governed and relied on; and
-- problem-formulation follow-up reason, validation boundary, freshness condition, and stop only when the receiving use relies on them.
+Add the qualification window, freshness condition, reason for follow-up, validation boundary and stopping condition when needed. Pass on exact PFR, source-set, A.15.6 Work or representation references only where established and relied on. The recipient still needs independent grounds and authority for the downstream action.
 
 Choose the next pattern by the receiving question:
 
@@ -68843,6 +68775,8 @@ Failure of any ⇒ `Abstain` with reasons.
 
 **When several conditions apply.** One result for a task and family has to respect all the conditions that govern that use. In designing the rule, derive which conditions can hold together from the task signature and the applicable policies. For each possible combination, ask which actions survive every applicable restriction. A more specific rule can displace a general one only where the governing policy gives it that effect. Preserve gate failures and eligibility exclusions. Cover the combinations by a common argument when one suffices.
 
+For instance, to check the scope of a proposed restriction, take any action it permits. Show separately for each rule that whenever the rule applies to such an action the action meets it. The argument then holds for every overlap. To offer a usable mode, also establish that the executor can actually perform a permitted action for the task. An empty scope satisfies every containment test.
+
 For a restricted use, the declared branch has to express a mode and accompanying conditions that keep every action it permits within that joint boundary. If several such branches are available, use the family’s selection rule to obtain one result. If the policy leaves the choice unresolved, apply R3 and refer the conflict to the policy owner. An overlap can change the outcome even when each branch is correct on its own.
 
 **R2 — Degrade.** Apply R0 and, when applicable, R0.QD before any degrade branch, including U2, U3, and R7. Failure returns `Abstain` for the attempted use.
@@ -68914,6 +68848,12 @@ These descriptions qualify report entries; they do not extend the S2 value sets 
 
 `Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. R2 still requires R0 and eligibility to be checked for that changed use before reliance; a failed R0 or an Eligibility violation for the original attempted use remains `Abstain`.
 
+**How could the decision be reopened?** When the applicant needs a review, start with the reason for the refusal. For a proven violation, identify which members and uses it rules out. What could the developer change and which authorized check would distinguish the revised method? For a gap in support, work back from the first missing ground. Who can obtain a result that bears on that claim and get it to the decision maker? Check where the relevant cases could be generated, which would pass selection and which outcomes anyone would observe. If earlier decisions determined which outcomes became observable ([the selective labels problem](https://doi.org/10.1145/3097983.3098066)), the available record can leave out precisely the cases needed for review.
+
+For example, suppose admission requires a successful service record and only admitted families can obtain one. For a new family with no such record and no other accepted source, there is no first step. Reapplying cannot produce the required service record. The refusal alone leaves performance open. Refer the requirement to whoever can change it. Keep the original decision.
+
+Start with evidence and permissions already usable. Find an authorized operation whose prerequisites can hold together ([B.1.1:4.4](https://fpf.tools/B.1.1:4.4)). With consumable inputs, check what will still be available at each step. Could the attainable findings together change the conclusion, even if they could only rule the family out? A separate trial needs its own grounds and permission, including R0 and any applicable R0.QD for the proposed use. It cannot turn a failed gate on the original use into `Degrade`. Arrange for the result, even an adverse one, to reach both the developer and the admission decision maker.
+
 
 #### C.23:4.3 - Evidence for the intended use
 
@@ -68921,7 +68861,11 @@ What do you need to know about this method family to admit it for the proposed t
 
 Choose evidence for the claim. A worked example can show that a procedure was carried out for its stated inputs. If two independent evaluators repeat it on those inputs and obtain the specified result, their findings support reproducibility there. Transfer to other inputs needs grounds covering the relevant variation. Repeated wins or parity on severe community benchmarks support the reported comparison within its tested conditions. One group can establish that comparison while leaving independent replication open. When the comparison relies on an F.9 Bridge, identify its direction and loss under R4.
 
-**Example of a gap in the grounds for transfer.** Paying a team for favourable benchmark counts can reward repeating the same easy cases. Suppose a method processes records in timestamp order. All the trials used distinct times. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
+**Example of a gap in the grounds for transfer.** Paying a team for favourable benchmark counts can reward repeating the same easy cases. Suppose a method processes records in timestamp order. All trials in the report you received used distinct timestamps. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
+
+**Who can expose the error?** Ask the administrator what survives before selection. A discarded trial with a tie might already settle the question if its result survives. For a tie screened out before testing, a retained input gives the tester a case to try. If the supplier generated only distinct times, changing the filter will supply neither. The successor needs a way to generate ties ([C.40:4.2](https://fpf.tools/C.40:4.2)).
+
+For an authorized replay, take different old and new prices and one unit billed at the applicable price. Keep the equal timestamps and vary the input order wherever both orders are possible in service. Derive the expected bill from the pricing rule independently. One old-price bill under the service conditions refutes the guarantee. Two correct bills settle those cases. To cover other ties, one might show from the running version that the price change always takes precedence and the bill uses the resulting price. Check that the service preserves the tied inputs and the same ordering rule. Reconsidering an old trial preserves the old outcome. A new run after revising the method gives a new observation. A replay can answer a question about the method while leaving a requirement for service evidence open.
 
 For the proposed use, identify the variation that could invalidate the argument for success. Look for results or a transfer argument covering it. If the evidence supports only a narrower use, apply the rules for restriction and abstention in §4.2 (R2–R3) and §4.4. Report the branch actually reached (§4.2.1).
 
