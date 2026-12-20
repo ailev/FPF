@@ -2,6 +2,13 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — What can we still decide from a total?
+
+A report gives the total weight that passed. We later need to know how much could have come from one site. [What should we ask for before the records disappear?](https://fpf.tools/Library.Reference:1.1.5)
+
+- [Separate possible contributions](https://fpf.tools/C.29.1:4.4.1.2) when whole lots pass or fail together. [Bound the gain of changing the rule](https://fpf.tools/C.28:4.10.2) even when jobs have different weights.
+- For a new delivery, [find the attainable amounts](https://fpf.tools/C.29.2:4.3.1) and [decide what to send before the final order arrives](https://fpf.tools/C.29.3:4.3.1).
+
 ## 20 December 2026 — Would changing the first choice help?
 
 A repair team is considering a change to its routing rule. Can we assess its effect before collecting each dispatcher's proposal? [Start with the earlier tests](https://fpf.tools/Library.Reference:1.1.5).
