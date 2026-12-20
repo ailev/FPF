@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — What could the next developer still build?
+
+The old answer still works. A restriction has just been lifted. Can the next developer now produce an alternative that the old search never proposed?
+
+- [Design a question that makes a new choice possible](https://fpf.tools/C.22.1:9). [Find who can change the search](https://fpf.tools/C.22.1:7.1) before prescribing training.
+- [Decide which losing variants to keep](https://fpf.tools/C.40:4.12.2) while you can still recover them. Work out what a change of permissions or a new division into groups could bring back. [When would another failure change the next choice?](https://fpf.tools/C.40:4.12.1)
+- [Restore a source of evidence](https://fpf.tools/C.39.SMS:4.4). Find which arguments become possible and how to build one without listing them all.
+
 ## 20 December 2026 — What can we still decide from a total?
 
 A report gives the total weight that passed. We later need to know how much could have come from one site. [What should we ask for before the records disappear?](https://fpf.tools/Library.Reference:1.1.5)
