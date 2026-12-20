@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — How could I measure something my method never reports?
+
+An editor can ask for a different worked example for each place in a lesson. Can the editor discover which operations the examples show together, using just yes or no answers about whole selections?
+
+* [Devise a question for the selection tool](https://fpf.tools/Library.Reference:7.3.3). [Find an exception to an implication](https://fpf.tools/C.29.PO:4.2.3) and decide which tests can share a scale.
+* [Derive what a replacement must remember](https://fpf.tools/C.29.1:4.4.1.3). Recover only occupied groups, bound the number of questions and reconsider the result when reuse is allowed.
+* [Turn one specialist’s method into a way to observe what another needs](https://fpf.tools/C.39.SMS:4.3.1). Check which choices the next developer can still make.
+
 ## 20 December 2026 — What could every successful check have missed?
 
 How can a developer discover a choice the old method concealed, even when nobody has proposed an alternative?
