@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 20 December 2026 — Which new explanations can we still test?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/5dc73a388291eb6738c942a428670c4df4646cac) showed how to choose two tests together. If we can no longer repeat them, which questions can a successor settle from the answers we keep? [Start with the question we can ask today](https://fpf.tools/Library.Reference:1.1.5).
+
+* **Recover the question.** A handover arrived on time. Who [resolved the ambiguous equipment names](https://fpf.tools/B.5.PI:5.1)? Before explaining a delay, check [what the monitor timed](https://fpf.tools/B.5.3:5). Recover [which objection changes the experiment](https://fpf.tools/B.5.SD:5.1) even when the verdict stands.
+* **Construct and test a rival.** An explanation outperformed on every chosen criterion can still be [the only starting point we can afford for the next variation](https://fpf.tools/B.5.2.1:10). Derive [what the supplier must send](https://fpf.tools/B.5.2:15.1) from the predictions we want to test later. For a scheduling conflict, recover [what would remove it](https://fpf.tools/B.5.4:5.2).
+* **Choose what to keep.** Can we [produce the evidence](https://fpf.tools/C.2:5) after a withdrawal? The same [interval argument](https://fpf.tools/C.29.1:4.4.2) gives a smallest set of reports or [calibration codes](https://fpf.tools/B.5.MPC:5.1) under their respective conditions. Who must [know the task earlier](https://fpf.tools/C.39.SMS:4.4) for fewer codes or a specialist course to suffice?
+
 ## 20 December 2026 — What can the next practitioner actually do?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/f155e7a59240066932c610a130b41d9dec01c605) showed how to change a design or a test after a supplier leaves. Can the successor carry out the plan, choose the right method and learn what the next change requires?
