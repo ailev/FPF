@@ -3053,9 +3053,13 @@ Retain the continuations omitted by the selected walkthrough:
 - If the operator's contribution is the unresolved part, begin with the internal-change question. A permitted cue can remain; independent recognition needs development only when the receiving work requires it.
 - Independent preparation, practice or provision can overlap when their own inputs and shared resources permit. Check their joint conditions again before the receiving use.
 
-These returns explain why a single sequence of persuasion, purchase, training and use can choose the wrong work. The missing contribution may be access or delivery while understanding and capability remain adequate. Conversely, an available input does not settle a human contribution that has not yet been demonstrated under the required conditions.
+A skilled operator may lack access or the promised extract. Check permission and delivery. Restoring both leaves skill a separate question. A journey describes possible interactions from a participant’s perspective. Compare plans for who does what and when with what happened on this shift. Other shifts, offers and later learning can still change the choice.
 
-A customer or learner journey can describe these possible interactions from the participant's perspective. A plan selects contributors, actions and times; an observed history says what occurred. This walkthrough represents one proposed connection within the cases and leaves other shifts, purchase alternatives and long-term learning outside it. Return to those questions when their conditions can change the next action.
+**When did a participant learn enough to change the proposal?** Trace the customer journey to a choice (MKT.8). What did the participants learn while comparing alternatives? Return to the journey and find where they could now take a different course.
+
+> Whose question changed? → What can they now distinguish? → Which proposal can they question, revise or decline? → What can each of us now do with the other’s help or without it? → What should we change in what we teach?
+
+For instance, a trial may teach the buyer to spot a missing condition in our comparison. Recover their objection (§21.1). If it holds, revise the comparison for everyone who relied on it. Keep a challenge to our authority to require a trial distinct (§21.3). A voluntary exchange can end here. MKT.Application §5 shows how a learner can change what colleagues teach.
 
 The two cases share a way to select and connect contributions; their domain work remains distinct. Requiring unaided recognition changes the internal case's development and evidence needs, without settling the buyer’s acquisition decision. Losing a seller's promised support changes restoration and resource arrangements, without making internal change a sale. A shared access condition can affect both, and each receiving use must then be reconsidered.
 

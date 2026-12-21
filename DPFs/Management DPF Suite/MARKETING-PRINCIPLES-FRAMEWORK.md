@@ -3001,7 +3001,7 @@ An analyst encounters a discussion of modelling practice in an independent profe
 
 MKT.12 investigates the provider’s decision: which difficulty can a proposed programme help this audience address, and under what conditions? MKT.1 distinguishes the payer, learner, intended user of later work and holder of study time. MKT.6 helps formulate a useful result without turning the employer's chosen sales or productivity measure into the learner's personal goal. For this case, the proposed human contribution is to choose and justify an appropriate model on a later task under stated available help.
 
-The early useful explanation can finish a community exchange without a purchase. A pause may mean that the analyst has enough help, lacks time or is comparing alternatives. Use MKT.8 only when knowing the connections among those activities changes a decision. Its map retains the outside discussion and the analyst's own work; absence from the provider's records is not absence of activity.
+An early explanation can meet her need without a purchase. A pause may also reflect lack of time or further search. Can she now tell which course lets her practise choosing a model? Use MKT.8 only when tracing the connections changes a decision. Include her own work and outside discussion even if the provider recorded neither.
 
 
 
@@ -3045,11 +3045,13 @@ The conflict can also be temporal. Two available hours after learners' revision 
 
 ### MKT.Application:5.5 - Judge and maintain the distinct results
 
-MKT.6 asks whether the agreed useful result and enabling help are being realised; HCD helps assess the human contribution, transfer and retention under the stated evidence conditions. Community Management considers useful exchange, participation and burden. MKT.10 investigates a marketing intervention's effect when the receiving decision or a claim that needs support depends on that effect. MKT.7 handles a commercial continuation, restoration or ending while the learning and community arrangements keep their own decisions.
+MKT.6 asks whether the agreed result and help materialised. MKT.10 investigates the intervention’s effect when it matters to a decision or claim. MKT.7 handles commercial continuation, restoration or ending. Publication, purchase and satisfaction leave the learning question open. Attributing a gain in capability to the course requires separate evidence.
 
-After the course, a useful new modelling contribution may enter the community repertoire with permission and suitable explanation. A person may instead stop participating, continue privately or need further development. The provider's publication, sale and satisfaction result do not establish the learner's capability; the learner's capability does not establish a causal effect of the course. Keep the separate evidence and use each for the decision or claim it supports.
+**What did the analyst learn to choose?** She can recognise a course that offers practice in model choice while still needing help to select a model. To judge transfer and retention (HCD), follow her choice and justification on later work with the help allowed. Who first noticed the decisive distinction? To learn whether she can find it herself, keep the relevant information available when withdrawing the tutor’s cue.
 
-The application returns separate learning, community and commercial arrangements with the conditions each must satisfy. It can preserve useful community participation without purchase, a personal learning route without group work, and a commercial employer programme while preserving the analyst's chosen learning purpose and the community's agreed participation terms. Reopen only the affected connections when preparation, support, terms or intended work changes.
+**What can her colleagues learn?** Suppose a tutor rejects a model because it cannot recover each instrument’s error. She asks whether the two readings agree closely enough for the comparison at hand. On one scale with constant additive errors, subtract readings taken at the same pressure. The pressure cancels. Compare the absolute difference with the allowed discrepancy. This can settle agreement over the range where the errors stay fixed. Both could still be equally wrong. The revised question can change the model choice (FPF C.39.SMS §§4.3, 5.1). With her permission the group can keep the example and teach this distinction (CB.14). She can invite a colleague to question a criterion and find where they need help. Community members judge the value and burden of participating.
+
+She may share a discovery without buying, study alone, seek further practice or stop. An employer programme must still respect her learning purpose and community terms. Keep the three arrangements distinct. If preparation, support, terms or intended work change, reopen only the affected choices.
 
 ## MKT.Application:End
 

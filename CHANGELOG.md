@@ -2,6 +2,17 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 21 December 2026 — What can we learn once across schools?
+
+“What has to stay the same?” asked which premises must concern the same thing. Now ask what could still differ. A reviewer can seek a study that separates two explanations, a designer can devise the missing comparison, and a teacher may need to leave that choice to the learner. [Build their common argument](https://fpf.tools/C.39.SMS:4.2) and [turn it on the method of synthesis itself](https://fpf.tools/C.39.SMS:5.1).
+
+* [Accumulate knowledge in search](https://fpf.tools/Library.Reference:9.1.1.1). C.40 already connected selection, variation and transmission. Now [derive which trials you must still be able to produce](https://fpf.tools/C.40:4.2). Before discarding a losing variant, ask which explanation you could test with it. Revisit that choice when a new operation opens a new question.
+* [Trace what successors learnt](https://fpf.tools/C.36:4.2). Matching frequencies in examples and new reviews can hide opposite effects of showing explanations more often. [Distinguish what lets a practice start from what lets it persist](https://fpf.tools/C.36.RP:4.6). [Find an example that separates the rules a learner could have inferred](https://fpf.tools/E.23.CDI:4.2.2).
+* [Examine what an expert preserved when revising a proposal](https://fpf.tools/CMP.7:4.8). If an architecture changed during training, check whether the rules for changing it also evolved.
+* [Decide what can be discarded](https://fpf.tools/A.15.9:4.3). Can a surviving trial [rule out several hypotheses at once](https://fpf.tools/A.16:5.2)? For fixed scores, groups and usable variants, C.40 now derives how few to keep to reveal a contrast after any additions. Inventing the next trial takes more. [Choose what to share early and which lines to keep independent](https://fpf.tools/C.40:4.12).
+* [Change related quantities together](https://fpf.tools/C.37.MM:4.4). What lets a musician recover an interval can also [link the offsets of two gauges](https://fpf.tools/Library.Reference:1.2). [A new performance](https://fpf.tools/C.40.OD:4.9) can reveal what the singer follows while leaving the original pitches unknown.
+* [Make a relation easier to read](https://fpf.tools/C.2.8:4.6). Where does changing the representation help without adding facts? When does [a learner’s challenge to the criterion](https://fpf.tools/MKT.Application:5.5) [change what others will be taught](https://fpf.tools/Engineering.Reference:21.8)?
+
 ## 21 December 2026 — What has to stay the same?
 
 We can learn one way to reason across schools. Within a single use, which premises have to concern the same thing?
