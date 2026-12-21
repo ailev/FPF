@@ -958,21 +958,19 @@ Specify what the learner’s response should show. Keep the initial response whe
 
 #### EXD.5:4.1 - Select the target and the product
 
-Identify the question, learning purpose where relevant, and warranted subject relation. Choose or inspect a product that could show it, such as an explanation of one step, a labeled diagram, a worked correspondence or a demonstration that shows what its actions represent.
+What must the answer explain? Start with the subject relation and the question as the learner receives it. Look for it in a worked step, a labelled diagram, a correspondence or a demonstration whose actions have an interpretation. Could the learner satisfy the task by explaining just one outcome? If the question concerns different outcomes from the same starting point, ask what accounts for the difference. A general argument or an explanation of what changes under admissible conditions can show the relation. The grounds for a single outcome can suffice for its history.
 
-Read the task on its own, as the learner will receive it. What would a correct response have to explain? If the commission asks why the same starting point can have different consequences, the task must elicit the relation that accounts for the difference. A learner can establish it with a general argument or by following what changes under admissible conditions. An accurate history of a single outcome can leave that relation open. For a commission to explain just that history, its own grounds may suffice.
-
-Set the criterion from the question the response must settle. For a learning judgement, use the intended learning result. For an account of an earlier explanation, identify the contribution in question and the help available at the time. If the groups already partition the people, the learner can show what the denominator counts and reconstruct each group’s sum. If the learner must choose the unit and decide what to do about shared membership, give the reporting purpose and the available records first. Credit the unit, treatment of overlaps and sufficiency of the information that the learner actually justifies. A filled-in denominator can still serve a lesson on carrying out the calculation.
+Judge a learning response by the intended learning. For an earlier explanation recover who supplied which part and what help was available. A learner given a partition can explain what the denominator counts and recover each group’s sum. To see who chooses the unit and handles shared membership, give the purpose and records first. Credit the choice, treatment of overlaps and judgement of sufficiency that the learner justifies. To practise calculation, a supplied denominator can help.
 
 Use [EXD.2](#exd2---build-and-bound-an-explanatory-example) when the instance and contrast need construction. Keep legitimate tools available when the intended performance allows them.
 
 #### EXD.5:4.2 - Give a focused prompt and preserve the first response
 
-For a teaching task, select help in light of the learner’s preparation and the relation they need to use. For an earlier attempt, establish what help was available and used from the evidence of that attempt. A worked example, partial diagram, cue or open prompt can each serve a purpose. If an unassisted response is needed to distinguish starting points, use an existing qualified response or seek one before giving the decisive step.
+What can the learner do already? Match a worked example, partial diagram, cue or open prompt to the needed step. If independent performance matters, find an earlier response under those conditions or obtain one before intervening. For an earlier attempt establish what help was available and used.
 
-If the learner is to explain an already identified step, name it. “What does your denominator count, and what should it count for this question?” focuses attention on the intended relation. If the learner is to discover which relation needs checking, give the original question and records first, or use a suitable earlier attempt. A prompt that names the denominator performs part of that discovery. Use the form the intended work calls for. If choosing a form is itself part of the work, leave that choice to the learner. A supplied format can still leave them to identify the relation or justify the conclusion.
+“What does your denominator count, and what should it count here?” can elicit an explanation of that step. It also selects the relation. To study [how learners find what to question](https://fpf.tools/Library.Reference:9.3.2.2), let them work from the request and records before pointing to the denominator. A supplied form may still leave the inference open. If choosing the form matters, leave that choice open too.
 
-If the learner needs a component that the task does not supply, provide it where feasible and identify the help given. An initial worked step may be appropriate. When a person is learning, use Human Capability Development for broader questions about the task, assistance or progression.
+Supply a missing component where feasible. Identify the help given. For broader decisions about human learning tasks, assistance or progression use Human Capability Development.
 
 #### EXD.5:4.3 - Locate the error and support its correction
 
@@ -986,9 +984,9 @@ Retain the original response if available and identify what the correction suppl
 
 #### EXD.5:4.4 - Ask for the affected use again
 
-When the learning purpose calls for a further attempt, choose one that can show whether the learner can use the corrected relation. For applying a known rule, a change of values may suffice. For choosing which rule fits, leave the decision open in the task and vary a condition that matters to it. State the help available. A recorded attempt under the relevant conditions may settle the learning question. If the commission calls for the learner’s next attempt after this feedback, obtain that attempt or its record. A response given before the feedback can establish the learner’s starting point. For a historical question, report what the available evidence of the response establishes and any limit on attribution.
+For practising a rule, try different values. For choosing the rule, change what determines the choice. Use a suitable recorded response if available. To judge the next attempt after feedback, obtain that attempt or its record and identify the available help. An earlier response may give a starting point. For historical attribution stay within its evidence.
 
-If a difficulty persists and the learning task continues, reconsider its cause and the help needed. Stop immediate correction when the learner’s response meets the criterion. When learners are meant to select the reasoning themselves, return to that task after intervening work. In the first explanation, the author may have supplied the common question and worked the case. For the later task give the recipient’s request and access to the material a practitioner could use. Before supplying an interpretation or pointing to any record, let the learner say how they would start, what they would need to find out and why. Follow their search through to the answer the evidence warrants. When the prompt names the concept, the learner can demonstrate how to use it. When the instructor picks the decisive documents, the learner can interpret those documents. To find out whether the learner can choose the approach and find the evidence, return with a fresh request and leave both choices to them. Use HCD.10:4.4 to arrange further separated returns and HCD.12 when the question concerns transfer.
+If the difficulty persists, revisit the explanation and support. Stop immediate correction when the response meets the criterion. For independent selection, return after intervening work. Give a fresh request and the usual sources. Where would the learner start? What do they need to find out and why? Follow their search to a warranted answer. Naming the concept can leave its use to them. Picking the documents can leave them to interpret the evidence. Leave both choices open to see whether they can do both (HCD.10:4.4, HCD.12).
 
 ### EXD.5:5 - Archetypal Grounding
 
@@ -1004,6 +1002,10 @@ For a further attempt, divide twelve different people into two groups, three wit
 
 For equal influence of the two group means, the answer is (4 + 8) / 2 = 6. Ask the learner to explain the change of target when distinguishing the weighting rules is part of the task.
 
+**Which explanation did the examples leave open?** In the first problem the first group had 2 of 8 people. In the second it has 3 of 12. Someone who always gives the first mean a quarter of the weight gets both pooled means right. The explanation of how to recover and combine the group sums already tells us more. If the choice still matters, what would settle it?
+
+For group means $a,b$ and first group share $p$, using a quarter instead changes the pooled mean by $(1/4-p)(a-b)$. So vary the **share** and keep the means **unequal**. Exchange the group sizes in the second problem, keeping their means. The new answer is $(9 × 4 + 3 × 8)/12 = 5$. The shortcut still gives 7. To see whether the learner can devise such a test, let them propose and justify a revealing change before suggesting the exchange.
+
 The prompts and criteria are constructed. Use the evidence of a particular learner’s response and conditions when deciding what assistance or further practice is warranted.
 
 ### EXD.5:6 - Bias-Annotation
@@ -1014,7 +1016,7 @@ Judge the response by how it shows the required relation. A brief diagram or dem
 
 Use a learner’s response when it can show how the learner understands or uses a relation, or when constructing the response can help them develop that understanding.
 
-Check the relation, answer criterion and conditions of the response being assessed. Identify the learner’s own contribution and any help supplied or used. For instruction, judge the fit of the prompt and correction to the difficulty and use a further attempt when needed. Qualify immediate supported performance, independent use and retention by the evidence for each.
+Check the relation, answer criterion and conditions of the response being assessed. Identify the learner’s own contribution and any help supplied or used. For instruction, judge the fit of the prompt and correction to the difficulty and use a further attempt when needed. Qualify immediate supported performance, independent use and retention by the evidence for each. If two explanations still fit the answers, can the learner show where they would disagree? Ask for that construction when it is the intended contribution.
 
 ### EXD.5:8 - Common Anti-Patterns and How to Avoid Them
 

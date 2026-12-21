@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 21 December 2026 — Learning to choose and pass on a way of reasoning
+
+[The preceding edition](https://github.com/ailev/FPF/blob/8e0d525010b8a6c078c8f8154ede7273234106db/CHANGELOG.md#L5-L12) left us with two good tests and a question. Who devised them? [Try exchanging one word between two observations](https://fpf.tools/Library.Reference:9.3.2.2). See how an investigator can invent a test, a teacher can show how to choose one and an editor can accidentally teach a shortcut.
+
+* [Before drawing the table](https://fpf.tools/A.6.3.RT.OE:4.1.1), ask what putting the notes together might reveal. [Who supplied the comparison](https://fpf.tools/C.2.8:4.1)? A helpful arrangement can [change the evidence of how someone chose](https://fpf.tools/C.37:4.3). In [explanation design](https://fpf.tools/EXD.5:4.2), try changing what the example makes easy.
+* [Two demonstrations that work separately can together teach the wrong rule](https://fpf.tools/E.23.CDI:4.2.2). Work back from the shortcuts that would fail on the next problem. Find which records to keep even when the learner may see other examples too. [What can a learner do before a cue](https://fpf.tools/HCD.12:4.2)?
+* [When arranging help](https://fpf.tools/IS.7:4.4), decide who should notice the occasion and who can provide the means. [Follow the choice into a shared practice](https://fpf.tools/CB.14:4.6). [What has another participant acquired](https://fpf.tools/C.36.MC:4.5)? To [keep the practice teachable](https://fpf.tools/C.36.RP:4.6), consider what each group will still have when its teachers leave.
+
 ## 21 December 2026 — What else does this choice commit us to?
 
 [The preceding edition](https://github.com/ailev/FPF/blob/9c36962c6aa02f5e6e475f0b05f67e9c00e3e23b/CHANGELOG.md#L5-L15) asked which distinctions we need to invent a test. [Now let another investigator choose how to judge the tests](https://fpf.tools/Library.Reference:1.1.2). Can you still decide what to record on your own? Work forwards from the freedom you offer, or back from the first case where it would cost you the result.
