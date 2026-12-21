@@ -193,7 +193,7 @@ The following cases stipulate their observations to illustrate the conclusions t
 
 Suppose a pair can perform a familiar passage. With an added foot ornament, the recorded foot contacts remain on the count, but the partner loses the next transition. The pair uses RHY.1 to compare the familiar passage with the ornamented attempt. In this case they establish that the ornament interrupts the continuing movement from which the partner reads the transition.
 
-With RHY.2 the pair distinguishes foot contact, continuing movement and the cue the partner uses. They use RHY.3 to find an articulation that preserves that movement and RHY.4 to check the timing of the cue the partner receives. They choose a smaller ornament with RHY.8 and arrange the cue with RHY.9. RHY.10 and RHY.11 help them coordinate the shared reference and the actions that must continue together.
+Distinguish the contact, the continuing motion and the cue the partner reads (RHY.2). At the same tempo, compare the weight transfer with and without the ornament. Reduce the ornament until both the transfer and audible accent survive (RHY.3, RHY.8). Check when the partner can see and use that preparation (RHY.4, RHY.9). RHY.10 and RHY.11 connect the shared reference to the actions that must continue together.
 
 Suppose the partner uses the transition in the next attempt. That supports the variant for this pair at this pace. To claim it works at a faster pace or with another partner, use evidence for that condition. Use RHY.13 when that question is part of the task. If the booking names this pair and this passage, their existing performance may suffice. For an assignment with a substitute partner, identify the cue and preparation on which the transition depended and whether the substitute can use them.
 
@@ -271,7 +271,7 @@ Check whether an available method or a combination supplies the result a recurri
 
 ## RHY.Reference:11 - SoTA-Echoing - Source contributions and their limits
 
-Each Method identifies which source informs an operation and which limits matter to its use. The following examples explain the distinctions used across the book.
+Which distinctions come from the practice of performance? Which claims require observations of performers or listeners?
 
 Toussaint describes geometric structures and transformations of rhythms. Gjerdingen’s work on smooth rhythms gives the historical reason to examine the continuous course as well as sharply marked events. Retain the discrete relation, the continuous course or both when the performance question needs them.
 
@@ -519,11 +519,11 @@ Use a suitable observation or a bounded trial to recover the relation. If the av
 
 #### RHY.2:5.3 - A smooth sound has a rhythmic shape
 
-Consider two smooth amplitude envelopes on continuously audible tones lasting two seconds. A completes one rise-and-fall cycle and B completes two. Both tones start and end at the same times.
+Consider two smooth amplitude envelopes on continuously audible tones lasting two seconds. A follows a two-second rise-and-fall cycle. B repeats the same one-second rise-and-fall cycle twice. Both tones start and end at the same times.
 
 Which modulation repeats once per second? A list of the two tones’ start and stop times is identical and leaves the answer open. Retain the amplitude course or its period. The period is two seconds for A and one second for B, so B satisfies the criterion. The attack list can still answer onset questions.
 
-The construction establishes the envelope periods. To find out what a listener hears as a beat, use evidence of the listener’s response under the relevant listening conditions.
+To find out what a listener hears as a beat, use evidence of the listener’s response under the relevant listening conditions.
 
 ### RHY.2:6 - Bias-Annotation
 
@@ -1103,7 +1103,7 @@ For a target edit, determine whether it changes the rhythmic requirement or expr
 
 #### RHY.6:4.5 - Keep the translation at the needed scope
 
-Keep the correspondence, its reference, any required companion and material losses available to the receiving user. One example can establish a translation for that case. For a reusable family, establish the rule and the cases it covers.
+Keep the correspondence, its reference, any required companion and material losses available to the receiving user. For a given phrase align the two readings and check what the receiving musician can recover. For a family justify the correspondence across its intended range.
 
 Return the target and its supported use, or name the missing correspondence and the result that remains open. Seek further comparisons when their likely contribution to the requested finding, reliance or construction justifies the effort. Revisit a correspondence when the source or target interpretation, reference, receiving question or permitted edits change its grounds. Use NOT.5 for the general questions of preservation, reflection and return.
 
@@ -1173,7 +1173,7 @@ A shared spelling may carry different meanings in two practices. Identify the sy
 - Lost, added and unresolved distinctions receive a treatment the receiver can use.
 - The target gives a justified answer to the source question or identifies the consequential limit. If the player may choose one action, it works across the readings still possible when they must choose, or a timely cue supports the choice between them.
 - For an edited target, the account gives a compatible source interpretation, identifies a conflict or states which required assignment is missing.
-- Claims about an entire translation family have a basis beyond one successful example.
+- The argument for a family covers all the translations claimed.
 
 ### RHY.6:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1312,7 +1312,7 @@ The onset pattern remains the same. The two-actuator allocation satisfies the st
 
 #### RHY.7:5.3 - A cue can help entry without supplying the wanted phrasing
 
-Suppose a partnered exercise has two variants. In the relevant practice A gives the partner a readily identifiable recurring reference. B preserves the desired continuous articulation but gives a less usable entrance cue. The case stipulates these observations.
+In a partnered exercise, suppose A gives the partner a clear entrance cue but interrupts the continuous articulation the passage needs. B preserves the articulation but gives a less usable cue.
 
 For entry training A has the advantage the partner needs. For a performance requiring B’s articulation, a separate cue may support entry without changing that articulation. If that combination is needed, use RHY.3 and RHY.9 to construct or assess it.
 
@@ -1365,7 +1365,7 @@ Toussaint’s *The Geometry of Musical Rhythm* (2020), chapters 8 and 17, develo
 
 [Senn and colleagues (2024)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311877) found no overall effect of perceived complexity on urge-to-move ratings for their forty idiomatic drum patterns. Their comparison with earlier syncopation studies shows why the stimuli and the meaning assigned to complexity matter. The forty-pattern result can coexist with earlier inverted-U findings. To choose a complexity level for a performance, establish how the relevant findings apply to its conditions.
 
-The ordered-gap and actuator examples derive their results from stated inputs. Use A.19.CPM for comparison, C.11 for choice and C.16 to interpret a measurement. Select the rhythmic features and their relations by the performance or analysis question.
+Keep the gaps in order to locate an entrance. For recovery, measure between strikes of the same actuator, including across the return to the first beat. Use A.19.CPM for comparison, C.11 for choice and C.16 to interpret a measurement. Select the rhythmic features and their relations by the performance or analysis question.
 
 In their [meter comparison](https://doi.org/10.1038/s44271-025-00360-0) (2025), Spiech and colleagues found different complexity–groove relationships for common and less-common meters among Western listeners. Preserve the metrical reference and relevant listener preparation when interpreting such comparisons. Familiarity is a proposed explanation. Establish its causal contribution separately for a claim that depends on it. Choosing a complexity level for a performance requires grounds for that use.
 
@@ -1462,7 +1462,7 @@ Consider an eight-unit cycle with three attacks at positions 0, 3 and 6. The nex
 
 Displacing the whole pattern by one unit gives 1, 4 and 7. The cyclic gaps remain 3, 3 and 2, but the required attack at 0 is absent. This proposal fails the entry condition.
 
-Positions 0, 2 and 5 give cyclic gaps of 2, 3 and 3, including the gap from 5 to the next 0. This option meets the entrance, count and minimum-spacing requirements. Positions 0, 1 and 6 retain the entrance and count but violate the spacing requirement between 0 and 1.
+To move the attack at 6 to the start of the next cycle, add 2 to each position modulo 8. Positions 0, 2 and 5 give cyclic gaps of 2, 3 and 3, including the gap from 5 to the next 0. This option meets the entrance, count and minimum-spacing requirements. Positions 0, 1 and 6 retain the entrance and count but violate the spacing requirement between 0 and 1.
 
 Offer 0, 2, 5 as a variant, with its sound labels, reference and performing assignment. The calculation establishes the three positional requirements. A claim about actual performance requires evidence of its realization.
 
@@ -1484,7 +1484,7 @@ The arithmetic applies Nelson’s statement-and-gap construction to the stipulat
 
 Suppose an electronic instrument maintains a carrier while its amplitude control rises and falls over four seconds. The value starts and ends at 0.2, reaches 1.0 at two seconds and follows straight ramps. The specified control-rate limit is 0.6 units per second. The design requires an earlier peak while preserving the duration and endpoint values.
 
-A peak at one second requires a rising rate of 0.8 units per second, above the 0.6 limit. At 1.5 seconds the rise requires `0.8 / 1.5 ≈ 0.533` units per second and the fall `0.8 / 2.5 = 0.32`. Both rates fit the limit. At four seconds the specified trajectory returns to 0.2, the value required for the next phrase.
+A peak at one second requires a rising rate of 0.8 units per second, above the 0.6 limit. Each ramp needs at least `0.8 / 0.6 = 4/3` seconds. Choose a peak from `4/3` seconds up to but excluding two seconds. At 1.5 seconds the rise requires `0.8 / 1.5 ≈ 0.533` units per second and the fall `0.8 / 2.5 = 0.32`. Both rates fit the limit. At four seconds the specified trajectory returns to 0.2, the value required for the next phrase.
 
 The 1.5-second proposal is compatible with the supplied rate constraint and can be retained for the intended trial. It reshapes the amplitude envelope of the continuing carrier without adding an attack. A conclusion about heard phrasing or the device’s ability to perform the whole passage needs its corresponding evidence.
 
@@ -1627,7 +1627,7 @@ The earlier send is sufficient for the proposed trial under the stated condition
 
 #### RHY.9:5.2 - Preserve the sound while changing cue access
 
-A constructed ensemble passage requires a player to sustain an already learned brush motion while making an accent with the other hand. The partner needs a visible preparation cue before entering. Suppose a short rehearsal establishes the following:
+A constructed ensemble passage requires a player to sustain an already learned brush motion while making an accent with the other hand. The partner needs a visible preparation cue before entering. Suppose the accent stays on time in the third arrangement and the partner can see the cue before deciding to enter. The pair records the following results.
 
 | Arrangement | Sustained motion retained | Partner enters without an added pause | Following action retained |
 | --- | --- | --- | --- |
@@ -1641,7 +1641,7 @@ Retain the third arrangement under the observed conditions. Changing the partner
 
 A learner recites an onset-syllable pattern while a teacher marks every beat. The gesture locates even an unspoken beat. To establish whether the earlier sound continues or a rest occurs, use the duration-bearing score, a timed demonstration or an agreed instruction that specifies it.
 
-Use RHY.5 to choose a representation when one is needed and RHY.6 to check its correspondence with the performance. In this example the teacher’s gesture marks the beats and the demonstrated durations guide the sustain and release. If either source becomes unavailable, identify which part of the performance can still be specified.
+Use RHY.5 to choose a representation when one is needed and RHY.6 to check its correspondence with the performance. If the teacher also demonstrates the durations, the gesture marks the beats and the demonstration guides sustain and release. If either source becomes unavailable, identify which part of the performance can still be specified.
 
 ### RHY.9:6 - Bias-Annotation
 
@@ -1800,7 +1800,7 @@ Suppose the learner can already sustain and release the sound, performs the give
 
 In a constructed remote-cue case, the receiver obtains events at 0.10, 0.62, 1.14 and 1.66 seconds. Their 0.52-second intervals fit both a source whose period is 0.52 with constant delivery delay and a source whose period is 0.50 with growing delivery delay. The intended coordination is with the source performance.
 
-A source-side record aligned to the same time reference gives 0.00, 0.50, 1.00 and 1.50 seconds. Subtraction from the matched received times gives delays of 0.10, 0.12, 0.14 and 0.16 seconds. Within the stated clock accuracy and event matching, the delivery delay grows while the source period stays at 0.50 seconds.
+Take the event matches and times as exact for this comparison. A source-side record aligned to the same time reference gives 0.00, 0.50, 1.00 and 1.50 seconds. Subtraction from the matched received times gives delays of 0.10, 0.12, 0.14 and 0.16 seconds. The delivery delay grows while the source period stays at 0.50 seconds.
 
 The source period can remain at 0.50 seconds for the proposed repair. Use a suitable joint observation to assess an available cue channel with stable delay at the intended entry, or try it if that evidence is needed and a trial is feasible. The calculation leaves the human response and the component responsible for the delay open.
 
@@ -1905,7 +1905,7 @@ Identify which body parts, performers or mechanisms produce the actions. Check o
 
 A rhythmic layer is a course of events or movement with a role in the passage. A constituent method is part of how an encompassing action is performed. Keeping balance and contact can contribute to articulating a phrase and performing the larger figure at the same time. These contributions need not be separate rhythmic lines. Two instrument parts can also be parallel layers even when neither method is a constituent of the other.
 
-Follow the arrangement back to what each participant has to supply. If a backing track may give the pulse, the player can complete the assigned accent by following it. If the same player must maintain the pulse through a silent span and add the accent, the performing method requires both operations of that player. In a recording of the passage the pulse and accent could sound identical under either arrangement. Use the agreed parts to establish the duty; to establish who actually supplied the pulse, use the take, a reliable account or conditions under which only that player could have supplied it.
+Follow the arrangement back to what each participant has to supply. If a backing track may give the pulse, the player can complete the assigned accent by following it. If the same player must maintain the pulse through a silent span and add the accent, the performing method requires both operations of that player. In a recording of the passage the pulse and accent could sound identical under either arrangement. Use the agreed parts to establish the duty; to establish who actually supplied the pulse, use a recording that distinguishes the sources, a reliable account or conditions under which only that player could have supplied it.
 
 If the parts work separately, identify what combining them requires of the player, the device or their coordination. A player who remembers the figure but loses its pulse can practise the joint action with RHY.12. For a controller or actuator, check the signal, timing and recovery it needs. Where the relation fails between contributors, a different cue or allocation may make the whole passage playable.
 
@@ -1929,13 +1929,11 @@ When accents can be chosen independently of the pulse, distinguish the recurring
 
 **Use the intended relation to locate the correction.** Check the pulse before and after the accent as well as the accent’s position. If the accent alone arrives late, change its preparation or articulation while keeping the next pulse at its intended time. If the supporting cycle lengthens, restore it against the reference and examine the accent again. If both actions drift together, compare them with the intended musical reference. Their mutual agreement can hide the displacement. Use RHY.10 when the task calls for adjusting the shared phase or tempo. In a dense passage a performer can use a familiar coordinated movement and examine a short record afterwards.
 
-**Develop the range of choices the passage needs.** For variable placement, move the next accent while retaining the support. If the intended tempo or reference changes, relocate the accents against it. A technique that works at one habitual phase may suffice for a fixed figure. For other phases, check whether the accent competes with the support, space or recovery time of the next pulse. If the demands conflict, a different realization or allocation may preserve both. If they are compatible and the performer needs to learn the other placements, practise those placements against the pulse. Keep any accent and placement the task requires.
+**Can I move the accent while keeping the beat?** With the score in advance you can prepare the accents differently. For a late cue play through to the next pulse from each possible accent. [When must the strokes start to differ?](https://fpf.tools/RHY.6:4.3) Can you tell by then which one to play, make it and recover? Seek one preparation for the placements still open. Try a shorter stroke or a free limb. A reversal can take longer than reaching the earliest accent. [Work the other way too](https://fpf.tools/C.32.LCA:4.4). Which placements can you offer from any gesture you want to keep? Recheck after a change of tempo or reference. [Practise varying the placement](https://fpf.tools/RHY.12:4.2.1).
 
-Distinguish executing assigned accent positions from selecting them for the phrase. A player given beat 1.75 may still choose the preparation and stroke. If the player must also decide where to place the accent, give the musical aim and constraints, leave the position open, and see which placement the player chooses and can realize while the support continues. For a recorded choice, recover what the player knew before it and what someone else had already decided.
+A player given beat 1.75 may choose the stroke. To assess choice of position too, give the musical aim and constraints and leave the position open. Watch which placement the player chooses and can realise while keeping the beat. For a recording, recover what the player knew and what others had decided before that choice.
 
-Both actions share the timing needed by the passage. Their preparation, articulation and correction can still be controlled so that an unintended change in one does not displace the other. A performer may organize a familiar combination as one movement or control its contributions more separately. The description leaves the internal timing mechanism open. A musician learning to vary the accent while sustaining the pulse can use the practice in RHY.12:4.2.1.
-
-Consider this construction for another instrument or activity when it has a continuing temporal contribution, a separately variable articulation, means to produce both and feedback that distinguishes their errors. Singing a phrase against a beat gesture is one example. An engineered machine may meet similar timing requirements with its own controller and actuators. Reusing a construction requires compatible conditions. Transferring an acquired human skill or qualifying an engineered implementation needs evidence for that claim. When the next cue comes too late to change the preceding gesture, [what freedom can each part of the passage retain?](https://fpf.tools/Library.Reference:1.1.8)
+Pulse and accent share time. The player may organise them as one movement or adjust them separately. Correction of either must preserve the other. This leaves the timing mechanism open. For singing with a beat gesture or [an engineered controller](https://fpf.tools/Library.Reference:1.1.8), look for continuing support, a variable event, means to produce both and feedback distinguishing their errors. Transfer of skill and performance of a machine each need their own evidence.
 
 #### RHY.11:4.5 - Keep the combination that serves the passage
 
@@ -2162,7 +2160,7 @@ The following teaching cases stipulate observations to illustrate practice choic
 
 #### RHY.12:5.1 - Phrase and gesture keep different groupings
 
-In Nelson’s solkattu exercise in RHY.11:5.2, the learner resets a three-syllable phrase at each beat gesture. The last syllable of the first group, “ta”, starts on beat 1. Halfway to beat 2, another “ta” starts the next group. The teacher demonstrates that change of place and asks the learner to keep the grouping through the following cycle. A successful repetition shows that the learner can perform the grouping with that support. When the next passage calls for the learner to choose the grouping, give its musical aim and hear the choice before demonstrating one.
+Suppose a learner practising Nelson’s solkattu exercise (RHY.11:5.2) resets a three-syllable phrase at each beat gesture. In the intended grouping, the last syllable of the first group, “ta”, starts on beat 1. Halfway to beat 2, another “ta” starts the next group. The teacher demonstrates that change of place and asks the learner to keep the grouping through the following cycle. A successful repetition shows that the learner can perform the grouping with that support. When the next passage calls for the learner to choose the grouping, give its musical aim and hear the choice before demonstrating one.
 
 #### RHY.12:5.2 - The missing information was duration
 
@@ -2172,11 +2170,11 @@ The teacher supplies the sustained sound and release in a timed demonstration an
 
 The attempt meets the duration requirement with the demonstrated and represented duration available. The earlier loss does not establish a general timing deficit. Cha’s critique of Takadimi helps identify the missing duration in this onset-only prompt. A previously taught continuation/rest convention could supply it, while the beat gesture locates reference positions.
 
-#### RHY.12:5.3 - A constituent works only with assistance
+#### RHY.12:5.3 - A smaller supported turn succeeds while the original turn remains difficult
 
-A dancer remembers a figure and has sufficient strength for its movements, but loses balance during its rotation and misses the following weight transfer. More counting does not address the observed loss during the turn.
+A dancer remembers a figure and has sufficient strength for its movements, but loses balance during its rotation and misses the following weight transfer. If the count already locates the transfer accurately, more counting does not address the observed loss during the turn.
 
-A qualified dance teacher selects a familiar supported rotation with the relevant preparation and continuing transfer, and gives technique-specific feedback. In the stipulated attempt the dancer completes the smaller rotation and continuation. The original unsupported turn still fails. To develop that performance, work on the affected coordination and then return it to the figure. The smaller attempt provides evidence at its own level of support.
+A qualified dance teacher selects a familiar supported rotation with the relevant preparation and continuing transfer, and gives technique-specific feedback. In the stipulated attempt the dancer completes the smaller rotation and continuation. The original unsupported turn still fails. To develop that performance, work on the affected coordination and then return it to the figure. The dancer changed both the size of the turn and the support. The smaller unsupported turn remains untried.
 
 Use the rhythmic method to identify the contribution and its place in the figure, and the teacher’s professional technique for the movement itself. In the figure, balance control and rhythmic weight transfer must occur together. Their practice can occur at different times.
 
@@ -2582,7 +2580,7 @@ Use RHY.4 to establish a timing relation or the correction required, and RHY.7 t
 | Lau et al.'s [robot ensemble integration](https://doi.org/10.7717/peerj-cs.2632), used in RHY.9 | Preserve the distinction between endpoint and within-passage coordination. | Reuse a sufficient endpoint result for an endpoint question; inspect internal relations only when the task needs them. |
 | MDPE.12, with RHY.4 and RHY.7 | Use task-specific rhythmic observations in a wider comparison of performance and response when needed. | A timing or structural measure can answer its own question. A claim about a receiving participant’s response needs evidence of that response. |
 
-Suppose a session designer wants to preserve both enjoyment and attraction to movement when choosing between two passages. Ask separately about pleasure and desire to move. The body-map study provides an example of separate tasks. The reason for using two questions here comes from the comparison in RHY.14:5.3. The same listener ranks the two passages differently on the two criteria. One overall groove rating leaves that distinction undetermined. With the same passages and respondent, one additional question preserves the distinction and adds response effort. The comparison did not measure how long the extra response took. RHY.14:4.4 guides the choice of task and §4.5 its interpretation.
+If the organiser may choose by pleasure or desire to move, preserve both preferences. One overall rating can conceal a difference in ranking, even for the same listener (§5.3). Ask separately when the distinction matters. The body-map study describes separate tasks. Use §4.4 to choose what to ask and §4.5 to interpret the answers. The time for the extra response remains to be measured.
 
 A single overall judgement suffices when it is the choice criterion. If only pleasure or only desire to move matters, ask for that response. For a question about coordinated movement, use appropriate movement observations and account for the preparation and performance a new observation would require. Reconsider the response task if the aim, participants or relevant distinctions change.
 

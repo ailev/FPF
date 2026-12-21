@@ -115,7 +115,7 @@ When designing a way to combine results, use a construction already available fo
 
 **1. Recover the failure and intended result.** Suppose the recipient wants the mean per reading and the groups partition one list of readings. Averaging the means of [0] and [2,4] gives 1.5, while the mean of the combined list is 2. MATH.23 turns this difference into a question: which summary recovers the mean of every nonempty combined finite list, for every partition into nonempty groups? The result is a claim and its range of cases for the identification step.
 
-**2. Decide what may be forgotten.** MATH.2 tests identification against the operations still needed. Equal means are insufficient: [0] and [0,0] both have mean 0, but adjoining [2] gives means 1 and 2/3. Instead identify lists with equal sum and count. Concatenation respects that identification because both components add. Empty lists can have summary (0,0); division is defined only after the combined count is positive.
+**2. Decide what may be forgotten.** MATH.2 tests identification against the operations still needed. Equal means are insufficient: [0] and [0,0] both have mean 0, but adjoining [2] gives means 1 and 2/3. To give each reading one vote, add group totals and counts before dividing (MATH.23 §5.2). Lists with equal sum and count can replace one another under concatenation because both components add. Give the empty list summary (0,0). Divide only when the combined count is positive.
 
 **3. Make the rule itself available for work.** Combine (s,n) and (t,m) as (s+t,n+m). MATH.17 asks whether the operation stays within the chosen space and which laws the use needs. The pair summarizes an input; the binary operation is another mathematical object, which can be compared with a replacement. Associativity permits regrouping; commutativity permits reordering. These laws become premises needed by the proof.
 
@@ -232,7 +232,7 @@ A team must identify which recorded runs of a cart returned to their starting po
 
 **Recover the subject account.** B.5.FM asks what can change the answer. Reversing the direction of a step preserves its distance and can change the endpoint. Return to the starting point can be checked relative to the start, with either choice of positive direction. A log may record observed movement or only a command. To infer actual displacement from a command, establish the corresponding movement. B.5.MPC keeps that physical contribution distinct from the subsequent calculation.
 
-**Construct and interpret the mathematics.** Suppose the observed movements are monotone unit steps. MATH.1 forms finite sequences of forward and backward steps. MATH.5 assigns +1 and -1 to the two directions, zero to the empty sequence and addition to concatenation. Forward–backward and forward–forward both cover distance two, with displacements zero and two. Either run could have either history under the summaries. If the first run’s own log records forward–backward and the second’s records forward–forward, the identified records establish that the first returned. An independently established equality of the endpoints can settle return without a complete step history.
+**Construct and interpret the mathematics.** Suppose the observed movements are unit steps along one line, each taken without reversing direction. MATH.1 forms finite sequences of forward and backward steps. MATH.5 assigns +1 and -1 to the two directions, zero to the empty sequence and addition to concatenation. Forward–backward and forward–forward both cover distance two, with displacements zero and two. Either run could have either history under the summaries. If the first run’s own log records forward–backward and the second’s records forward–forward, the identified records establish that the first returned. An independently established equality of the endpoints can settle return without a complete step history.
 
 The method needed an operation on sequences, not just names for two kinds of movement. MATH.5's extension explains why adding the elementary displacements evaluates any finite sequence and respects concatenation. C.29 connects the resulting number back to the cart's position. If a program performs the calculation, C.29.2/.3 connect that rule to its input interpretation and implementation. For example, adding absolute distances would compute a different quantity from the one now requested.
 
@@ -271,9 +271,9 @@ For a use spanning several patterns, check the following relations at the joins:
 
 Use the corresponding local pattern's argument where it already answers the question. A small direct use needs only its relevant conditions. A larger claim can require more: obtaining a minimum over one orbit does not by itself settle a minimum over every solution, and a physical conservation statement requires the dynamics under which the quantity is conserved.
 
-The movement example shows why a representation must be judged against the question it answers. Accumulated displacement answers the final-position question; it loses information needed for some visit questions. MATH.2 supplies the test for retaining an answer when cases are identified. In symmetry-dependent choice, MATH.8 and MATH.9 ask how the answer must change with the data; an invariant quantity and a choice that transforms with the input need different constructions.
+Given the start, accumulated displacement settles the final position. To decide whether the cart visited an intermediate point you may need more. MATH.2 supplies the test for retaining an answer when cases are identified. In symmetry-dependent choice, MATH.8 and MATH.9 ask how the answer must change with the data; an invariant quantity and a choice that transforms with the input need different constructions.
 
-Another failure arises when mathematical equality is used to reorganize work without examining execution. MATH.12's split-and-join example returns equal values for a fixed function, while repeated evaluation can cost more. If a call changes hidden state, repeated calls can also return different values. Restore the relevant state and use C.29.3 for the execution correspondence before transferring that mathematical transformation.
+Another failure arises when mathematical equality is used to reorganize work without examining execution. Splitting and rejoining the calculation of a fixed function (MATH.12) preserves values but can repeat work. If a call changes hidden state, repeated calls can also return different values. Restore the relevant state and use C.29.3 for the execution correspondence before transferring that mathematical transformation.
 
 ## MATH.Reference:7 - Consequences, biases and limits
 
@@ -498,13 +498,13 @@ Now both reports must describe the same integer. The pair `(0,1)` fails: an inte
 
 `Q={(0,0),(1,1),(0,2),(1,3)}`.
 
-Every member comes from an integer. Addition stays within Q: `(1,1)+(1,3)=(0,0)`. A report determines the original integer only modulo 4.
+Every pair in Q comes from an integer. Adding two modulo-4 values and reducing the sum removes a multiple of four, preserving parity. So adding the parity reports modulo 2 still gives the parity of the second component. The sum stays in Q. A report determines the original integer only modulo 4.
 
 **Additional structure -- groups.** With the stated modular additions, A and B are groups. The identity on A and the parity map t preserve addition, so Q with componentwise addition is also their pullback in groups.
 
 The projection `(a,b) -> b` has inverse `b -> (t(b),b)`. If the next calculation is easier with one modulo-4 value, MATH.7 transports it through these maps. If the next question is which integers may be identified while retaining both reports, MATH.2 instead constructs their quotient modulo 4.
 
-Returning to functions on the underlying sets, a proposed update exposes another choice. Incrementing the modulo-4 component alone sends `(0,0)` to `(0,1)`, outside Q. Incrementing both components gives `(1,1)` and preserves agreement for every pair in Q. The intended change to the underlying integer determines which component updates belong together.
+Returning to functions on the underlying sets, a proposed update exposes another choice. Incrementing the modulo-4 component alone sends `(0,0)` to `(0,1)`, outside Q. Add `(1,1)` instead. Closure under addition preserves agreement for every pair in Q. The intended change to the underlying integer determines which component updates belong together.
 
 **Additional structure -- groups.** The joint increment is not a homomorphism: it takes the identity `(0,0)` to `(1,1)`. It is suitable for updating the represented integer, but fails a requirement to preserve the group operation.
 
@@ -719,7 +719,7 @@ Consider a different change: `S(h)=h∘h`, meaning repeat an operation twice. Th
 
 At n=0 the answers are 6 and 8. To repeat the complete sequence, retain `(g∘f)∘(g∘f)`. To run each stage twice, use `g∘g∘f∘f`. If f and g commute, rearrangement proves the two proposals equal; the present f and g do not.
 
-The construction therefore returns both a valid operation on operations and a failed composition-preservation claim. That failure determines which changed rule implements the intended repetition.
+So repeating an operation twice defines an operation on operations, yet fails to preserve composition. Choose what to repeat before reorganizing the stages.
 
 #### MATH.17:5.3 - An operator whose useful law has another form
 
@@ -907,7 +907,7 @@ Take one object `X` and one generating loop `a:X→X`. The paths are the empty w
 
 Concatenating `a^m` and `a^n` gives `a^(m+n)`. Thus lengths supply an arithmetic account of this structure: the identity corresponds to 0 and composition corresponds to addition. Every path is determined by its length in this one-generator case.
 
-Adding a second loop `b` changes the situation. The paths `a;b` and `b;a` both have length 2 but are different lists. Counting generators now loses their order. It still answers a length question; a question about which generator acts first requires the path.
+Adding a second loop `b` changes the situation. The paths `a;b` and `b;a` both have length 2 but are different lists. The counts settle length but leave the first generator open. Retain the first generator for that question or the path for the whole order.
 
 #### MATH.1:5.3 - Order matters under interpretation
 
@@ -925,7 +925,7 @@ Treating each update as one indivisible arrow would lose the second path. If the
 
 ### MATH.1:6 - Bias-Annotation
 
-A familiar drawing can make location seem like the whole state. The permission case exposes the omitted condition through a failed continuation, then repairs the mathematical object.
+A familiar drawing can make location seem like the whole state. Compare routes to the same place. If only one permits the next move, retain the permission too.
 
 The construction also favors retaining history. This is useful while the role of the generators is unsettled, but it can be unnecessarily expensive when only a value or an equivalence class is needed. When using a quotient or evaluation, state the operation or question it preserves.
 
@@ -945,7 +945,7 @@ The construction also favors retaining history. This is useful while the role of
 
 **Use a path value as a substitute for a path.** The same length can describe `a;b` and `b;a`. Return the list when order matters; return the value when the question only consumes that value.
 
-**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged, as the `f;g` example shows.
+**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged. To exchange generators, establish that they commute where used.
 
 ### MATH.1:9 - Consequences
 
@@ -961,7 +961,7 @@ Generating first and identifying later separates two mathematical decisions: whi
 
 The empty path and endpoint conditions make composition uniform. An already completed segment can be treated like an elementary arrow in a larger composition. This is why the same construction supports words, typed transformations and possible routes through a process.
 
-A concrete transformation structure can be more economical when only its resulting transformations matter. Paths earn their additional detail when the sequence, its formation conditions or its later reinterpretation affects the answer. The examples expose both uses: with one object and one generating loop, length determines the path; adding a second loop permits paths of equal length with different orders.
+A concrete transformation structure can be more economical when only its resulting transformations matter. Paths earn their additional detail when the sequence, its formation conditions or its later reinterpretation affects the answer. With one object and one generating loop, length determines the path. A second loop permits equal lengths with different orders.
 
 This method constructs paths from elementary connections. FPF B.5.RC helps recover a construction already described, and C.29 helps relate a mathematical structure to another subject. Their results can be used before or after this construction.
 
@@ -1071,7 +1071,7 @@ Thus the number of groups is the least number of distinct memory states for this
 
 A partition is sufficient if every group has a response that works for all its records. Ask two questions. How few groups will do? Is there a sufficient partition I could recover from **every** sufficient partition just by merging groups?
 
-Assign each record to one workable response in a cover. Conversely, one response per sufficient group gives a cover. Thus the two minima coincide. For a finite menu, start with any cover. To seek a smaller one, branch on a record with few available responses. Try each, setting aside the records it covers. Records no two of which share a response need separate groups. Stop a branch when that bound plus the responses chosen cannot improve the cover ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). An unfinished search can leave the minimum open. Even the minimum alone cannot settle the second question.
+A cover is a set of responses offering at least one workable response for each record. Group records by assigning each to one such response. Conversely, one response per sufficient group gives a cover. Thus the two minima coincide. For a finite menu, start with any cover. To seek a smaller one, branch on a record with few available responses. Try each, setting aside the records it covers. Among the records still uncovered, find a set no two of which share a response. Each needs a different additional response. Stop a branch when that bound plus the responses chosen cannot improve the cover ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). An unfinished search can leave the minimum open. Even the minimum alone cannot settle the second question.
 
 1. Join two records whenever some response works for both. A partition grouping just this pair and leaving all other records separate would be sufficient.
 2. A coarsest sufficient partition would have to keep every joined pair together. Follow the joins. The entire connected component would have to stay together.
@@ -1221,7 +1221,7 @@ Test the proposed identification. Broader search for an optimal quotient, automa
 
 The serious alternative is an equivalence relation chosen only by a shared property. It costs less to state, but the absolute-value example cannot support the required addition. The compatibility argument adds work where the quotient operation is claimed and resolves that ambiguity.
 
-**Adapt** the construction to the partial-operation use by preserving domain membership as well as output classes. The alternative existential convention permits an operation when some class member permits it. That is useful for a possible-transition question but loses availability at the represented state. The permission case selects the stronger convention and places its added condition in :4.3. The cited total-algebra passage does not supply this partial-operation convention.
+**Adapt** the construction to the partial-operation use by preserving domain membership as well as output classes. The alternative existential convention permits an operation when some class member permits it. That is useful for a possible-transition question but loses availability at the represented state. To report availability at the actual state, require the agreement in §4.3. The cited total-algebra passage does not supply this partial-operation convention.
 
 For §4.3.1 **adapt** Moore's partition refinement as presented by [Berstel, Boasson, Carton and Fagnot, §4](https://arxiv.org/pdf/1010.5318#page=6). Start from the required answers and the availability of each partial operation. Carry the reason for each split back to an earlier choice. Compare [Sakcak et al., Definition 5](https://lavalle.pl/papers/SakTimWeiLav23.pdf#page=10) on minimal sufficient refinement for transitions. The exact memory claim here uses deterministic transitions and no further observations beyond the operation names. A different observation or a choice among acceptable actions reopens it.
 
@@ -1337,7 +1337,7 @@ A failed equation gives a concrete choice: change the generator assignment, chan
 
 Evaluate the needed expression or pass the reusable map to its consumer. The preservation argument permits calculation by parts and supports substitution of an equivalent source expression.
 
-Equal target values can still come from different source objects. If the receiver needs to recover a source object, obtain an inverse, a retained representative, or another construction that supplies it. A homomorphism by itself does not provide such recovery.
+For any preimage, a representative of the fibre suffices. To identify the actual input, show that only one admissible input maps to that target or retain what distinguishes it from the others. A homomorphism alone need not identify it.
 
 After a changed generator value, reuse the recursive definition and preservation proof for freely formed expressions. Recheck any imposed equation whose evaluated sides can change. After a changed target operation, revisit the clauses and laws that used it.
 
@@ -1430,7 +1430,7 @@ If the question is whether an assignment extends to a map, one required equation
 
 **Check one instance of a general equation.** Recover its substitution range. Establish the law there or return a failing instance.
 
-**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. Retain a suitable source representative or construct the additional inverse needed for the question.
+**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. A representative gives one possible source. Recovering the original requires uniqueness or further information.
 
 **Drop a composition precondition.** An unavailable word is not repaired by assigning it a numerical image. Use a source that represents permitted joins.
 
@@ -1448,7 +1448,7 @@ The free-expression step makes evaluation and uniqueness accessible. The quotien
 
 For one small expression, direct evaluation can be sufficient. The general construction earns its cost when many expressions, substitutions or a reusable representation are needed. A ready homomorphism can supply the same result without reconstructing its proof.
 
-The affine-pair case gives the same composition a second mathematical description. Its equation connects the descriptions.
+To compose in the more convenient representation, derive how the coefficients of the composite depend on the two affine pairs.
 
 ### MATH.5:11 - SoTA-Echoing
 
@@ -1623,7 +1623,7 @@ Now ask for squared Euclidean length, `L_X(x,y)=x^2+y^2`. The result is a real n
 
 The source vector `(0,1)` has squared length 1 and maps to `(1,1)`. The transported formula still returns 1. The familiar formula `u^2+v^2` would return 2.
 
-A length bound `L_X(x,y)≤1` consequently becomes `(u-v)^2+v^2≤1`. It does not become `u^2+v^2≤1` through this coordinate map. The example separates an unchanged operation from a quantity whose receiving formula must be constructed. A later physical interpretation of these coordinates uses C.29 for its subject correspondence.
+A length bound `L_X(x,y)≤1` consequently becomes `(u-v)^2+v^2≤1`. It does not become `u^2+v^2≤1` through this coordinate map. A later physical interpretation of these coordinates uses C.29 for its subject correspondence.
 
 ### MATH.7:6 - Bias-Annotation
 
@@ -1823,9 +1823,9 @@ For a space V with basis `(b1,...,bn)`, let `c_V:V -> R^n` send a vector to its 
 
 The return takes n to `R^n` with its standard basis and a matrix to its linear map. The round trip on matrices is literal. The round trip on V returns its coordinate space, with recovery supplied by `c_V`. For each f, the equation `matrix(f)∘c_V=c_W∘f` establishes the required compatibility. This compares the entire selected system of linear maps, including their compositions, rather than only matching vector values.
 
-Now ask for lengths in Euclidean space. With basis `b1=(1,0)`, `b2=(0,2)`, coordinates `(0,1)` represent a vector of length 2; their ordinary coordinate length is 1. The linear comparison did not include the inner product. Carry it as a Gram matrix: here `G=diag(1,4)` and squared length is `c^T*G*c`. Retaining G lets us calculate the same vector's length after changing coordinates.
+Now ask for lengths in a real Euclidean space. Form the Gram matrix G from the inner products of the basis vectors, `G[i,j] = ⟨b_i,b_j⟩`. Expanding the inner product of the vector with itself gives squared length `c^T*G*c` in its coordinates c. With `b1=(1,0)`, `b2=(0,2)` we get `G=diag(1,4)`. The coordinates `(0,1)` represent a vector of length 2. Their ordinary coordinate length is 1.
 
-A different question asks which linear maps preserve lengths. For a map from V to W represented by matrix M, with Gram matrices `G_V` and `G_W`, require `M^T*G_W*M=G_V`. This follows by comparing the squared length `c^T*G_V*c` of every input with `(M*c)^T*G_W*(M*c)` of its output. Use that condition to select the length-preserving maps. The earlier interpretation of arbitrary linear maps remains available when length preservation is not required.
+A different question asks which linear maps preserve lengths. For a map from V to W represented by matrix M, with Gram matrices `G_V` and `G_W`, require `M^T*G_W*M=G_V`. This follows by comparing the squared length `c^T*G_V*c` of every input with `(M*c)^T*G_W*(M*c)` of its output. Why must the matrices agree? The two symmetric matrices have the same diagonal by testing the coordinate unit vectors. Testing each pairwise sum then gives equal off-diagonal entries. Use that condition to select the length-preserving maps. The earlier interpretation of arbitrary linear maps remains available when length preservation is not required.
 
 #### MATH.18:5.4 - Recover an operation using a chosen origin
 
@@ -1870,7 +1870,7 @@ The cost follows the scope. Recovering one primitive may settle a local use; com
 
 Organizing the method around a consequence keeps interpretation connected to mathematical work. Comparing objects, assertions and transformations prevents an object-level match from silently becoming a claim about every use.
 
-The operation-and-order case reconstructs different primitives on the same carrier. The natural-number case exposes domain-sensitive assertion transport. The matrix case compares families of objects through compatible isomorphisms.
+When comparing descriptions, reconstruct the primitives, check the domain of each assertion and verify that the chosen correspondences respect the operations. Different questions can require different parts of this comparison.
 
 MATH.5 and MATH.7 remain direct construction methods for generator extension and bijective transport. This pattern supplies the wider comparison in which those methods may solve one part. MATH.17 supplies operations on operations when the interpretation itself must be constructed or transformed that way.
 
@@ -2018,7 +2018,7 @@ Substitute the two given identities to obtain a=b. The intermediate equality con
 
 Now replace the given identity by f(g(b))=b for every b in B. The same proof cannot simplify g(f(a)). What it does supply is surjectivity of f: for an arbitrary b, choose a=g(b), then f(a)=b.
 
-For a concrete separating case, take `A={0,1}`, `B={*}`, `f(0)=f(1)=*`, and `g(*)=0`. The changed identity holds, but f is not injective. The failure identifies which composite was required and produces the useful conclusion that remains. MATH.18 can use these two composites when comparing descriptions.
+For a concrete separating case, take `A={0,1}`, `B={*}`, `f(0)=f(1)=*`, and `g(*)=0`. The changed identity holds, but f is not injective. Thus a right inverse of f gives surjectivity, while injectivity can fail. MATH.18 can use these two composites when comparing descriptions.
 
 #### MATH.19:5.2 - Discover the lemma needed to repeat a composition
 
@@ -2058,7 +2058,7 @@ T(x::xs,a)=T(xs,x::a).
 
 The wanted result is T(xs,[])=R(xs). Induction on xs with only this statement stalls: the recursive call uses accumulator x::[], while the hypothesis concerns [].
 
-Generalize to every accumulator a:
+Each step prepends to the accumulator, leaving its old contents as a suffix. Generalize to every accumulator a.
 
 T(xs,a)=R(xs)++a.
 
@@ -2240,21 +2240,7 @@ Suppose the result for `n` is `(q,r)`. To obtain the result for `n+1`:
 
 Because `r<d` and the values are integers, the second branch has `r+1=d`. In the first branch, `n+1=q*d+(r+1)`; in the second, `n+1=(q+1)*d+0`. Both branches preserve the required bound. This proves the recursive construction for all natural-number inputs.
 
-For `d=3`, successive witnesses include:
-
-| Input `n` | Witness `(q,r)` |
-| ---: | --- |
-| 0 | (0,0) |
-| 1 | (0,1) |
-| 2 | (0,2) |
-| 3 | (1,0) |
-| 4 | (1,1) |
-| 5 | (1,2) |
-| 6 | (2,0) |
-| 7 | (2,1) |
-| 8 | (2,2) |
-
-The output for 8 determines both two completed groups of three and a remainder of two. Keeping only the remainder would lose the number of completed groups. MATH.2 explains which questions such a reduced result can still answer.
+For `d=3` the step from 2 to 3 takes `(0,2)` to `(1,0)`. At 5 and 8 the witnesses are `(1,2)` and `(2,2)`. The remainder alone loses the number of completed groups. Use MATH.2 to decide which further questions that loss affects.
 
 The construction takes one successor step per unit of `n`. It exposes the witness and proof economically as mathematics, but a large encoded integer can call for a different division algorithm. If division with the same convention is already supplied, use that operation.
 
@@ -2452,7 +2438,7 @@ The chosen logic and evaluation rules determine the proof-to-computation corresp
 
 For a commissioned value, apply the extracted operation to the input of interest and justify the result. For a procedure, supply the obtaining steps and the argument that they produce a suitable output for every promised input. Perform a particular run when the requested deliverable includes it.
 
-A worked input checks that the expression can be followed. The general output claim comes from the construction and its proof under the stated assumptions. Where the representation can overflow, round or reorder dependent updates, establish that its operations preserve the mathematical result needed here.
+Trace one input to help readers follow the expression. The general output claim comes from the construction and its proof under the stated assumptions. Where the representation can overflow, round or reorder dependent updates, establish that its operations preserve the mathematical result needed here.
 
 Retain intermediate results when recomputation would matter. A proof transformation that preserves a function's output can still duplicate an expensive calculation. Compare implementation choices under the same output requirement.
 
@@ -2480,7 +2466,7 @@ Expanding the squares gives:
 
 The existence statement is “there is an integer k such that the difference is 4k.” Its witness-introducing step chooses `k=a*b`. The extracted operation is therefore multiplication of the two inputs, with the displayed identity as its justification.
 
-At a=3,b=2, the difference is 25-1=24 and the operation returns k=6. The receiver can use 6 without reconstructing the expansion on every input.
+At a=3,b=2, the difference is 25-1=24 and the operation returns k=6. For new inputs multiply a by b directly.
 
 Now ask for divisibility by eight. The old proof supplies 4ab, which is insufficient: at a=b=1 the difference is 4. A supplied stronger premise a=2r repairs the construction:
 
@@ -2714,7 +2700,7 @@ If the work needs the smallest equivalence relation containing this R, its trans
 
 Consider the claim: if `f:A→B` has `g:B→A` with `g(f(a))=a` for every `a`, then `f(g(b))=b` for every `b`.
 
-Choose `A={u}`, `B={0,1}`, `f(u)=0`, and `g(0)=g(1)=u`. Both maps are total. The premise holds at the only element of A, but `f(g(1))=0`. The claim fails because the left-inverse condition constrains recovery of source elements while B also contains an element outside the image of f.
+To defeat the proposed conclusion, leave one element of B outside the image of f. Choose `A={u}`, `B={0,1}`, `f(u)=0`, and `g(0)=g(1)=u`. Both maps are total. The premise holds at the only element of A, but `f(g(1))=0`. The claim fails because the left-inverse condition constrains recovery of source elements while B also contains an element outside the image of f.
 
 Now require A and B to be the same finite set. The premise makes f injective: equality `f(a)=f(a')` gives `a=a'` after applying g. An injective self-map of a finite set is surjective. Write any `b` as `f(a)`; then `f(g(b))=f(g(f(a)))=f(a)=b`. This supplies a proof for the changed domain.
 
@@ -2917,9 +2903,9 @@ Take nodes s,a,b,t and these edges:
 | b to t | 1 |
 | a to b | 1 |
 
-The path s-a-t gives U=7. Choose `p(s)=0, p(a)=2, p(b)=3, p(t)=4`. The edge differences are respectively 2,2,3,1,1, each no larger than its edge weight. Thus `4≤D≤7`.
+The path s-a-t gives U=7. To build a lower bound, start all potentials at zero. These weights are nonnegative. Keep p(s) fixed and visit a, b, t in order. At v raise p(v) by the least remaining slack `w(u,v) + p(u) − p(v)` on incoming edges. Outgoing inequalities only loosen. This gives `p(a)=2`, `p(b)=min(4,2+1)=3`, `p(t)=min(2+5,3+1)=4`, so `4≤D≤7`. A single pass need not give the best bound on a different graph.
 
-The equality cases suggest s-a-b-t. It has length 4, meeting the lower bound, so D=4. The proof of optimality uses a feasible path and the comparison applying to every path; it does not need a list of every possible path.
+Follow edges attaining equality back from t to obtain s-a-b-t. It has length 4, meeting the lower bound, so D=4. The proof of optimality uses a feasible path and the comparison applying to every path; it does not need a list of every possible path.
 
 **Changed condition.** Add an edge s-to-t of weight 1. The old potential violates its new edge inequality, since `4>1`; its lower bound is invalid for the enlarged graph. The old path still supplies upper bound 4, and the new edge improves that to 1. The potentials `p(s)=p(a)=p(b)=0, p(t)=1` satisfy every new edge inequality, proving D=1. Only the comparison affected by the new edge had to be replaced.
 
@@ -3014,7 +3000,7 @@ Higham's [What Is Backward Error?](https://nhigham.com/2020/03/25/what-is-backwa
 
 The current [Mathematics in Lean treatment of monotonicity](https://leanprover-community.github.io/mathematics_in_lean/C03_Logic.html) and [set inclusion](https://leanprover-community.github.io/mathematics_in_lean/C04_Sets_and_Functions.html) makes the quantified preservation steps explicit. It supports :4.3-.4 and the set branch of :5.3. These arguments can be used in ordinary proofs or checked formally.
 
-The synthesis retains the cheapest comparison that supports the requested result and exposes the part of its proof that could be tightened. Reopen it when the domain, objective, available premises or required operation changes, or when a different bound would resolve a still-open use with less work.
+Keep a justified comparison sufficient for the requested result. Locate the inequality that would need tightening. Reopen it when the domain, objective, available premises or required operation changes, or when a different bound would resolve a still-open use with less work.
 
 ### MATH.20:12 - Relations
 
@@ -3214,7 +3200,7 @@ For the construction and use at hand:
 3. The preservation equations cover all allowed rules, with any stronger polynomial-identity requirement visible.
 4. The constructed expression satisfies those equations. For an initial-value claim, it gives the stated value on the specified starting state.
 5. The finite-sequence argument supplies the reach of the conclusion.
-6. An impossibility claim separates invariant values; a reachability claim also has its sequence or sufficient theorem.
+6. To prove impossibility by this invariant, exhibit distinct values. To establish reachability, give a sequence or a sufficient theorem.
 7. A failed invariant search retains the family and scope searched.
 8. Changes to initial data, target, transformations or arithmetic reopen the corresponding calculation.
 
@@ -3462,7 +3448,7 @@ The selected approach defines the structure and input-output action before using
 
 [Bronstein, Bruna, Cohen and Veličković, *Geometric Deep Learning*, draft chapter 3, §§3.1-3.2](https://geometricdeeplearning.com/book/algebraicpriors.html) develops symmetries as invertible structure-preserving maps and distinguishes invariant and equivariant outputs. Adopt that explicit action and output discipline. Whether a transformation preserves a label or target still comes from the modeled task. Architecture construction and learning-performance claims need the corresponding further Methods and evidence.
 
-[Tong, *Classical Dynamics*, §2.4](https://www.damtp.cam.ac.uk/user/tong/dynamics/dynhtml/S2.html) derives conserved quantities from continuous symmetries of a Lagrangian using its equations of motion. The useful contribution is the extra argument connecting symmetry with time evolution. The simple oscillator calculation above performs that connection directly.
+[Tong, *Classical Dynamics*, §2.4](https://www.damtp.cam.ac.uk/user/tong/dynamics/dynhtml/S2.html) derives conserved quantities from continuous symmetries of a Lagrangian using its equations of motion. The useful contribution is the extra argument connecting symmetry with time evolution. For the oscillator, radial acceleration gives zero torque.
 
 [Hairer, *Geometric Numerical Integration*, lecture 2, §1](https://www.unige.ch/~hairer/poly_geoint/week2.pdf) supplies the symplectic Euler formulas and their Hamiltonian conditions. The direct comparison above shows why a requested invariant must be examined under the numerical update. A different model or requested accuracy can favor a different scheme.
 
@@ -3773,13 +3759,17 @@ If a normalization procedure instead supplies h with `h*d=d0`, return `h^-1*y0`.
 
 #### MATH.9:4.4 - Cover the requested input range
 
-For a finite group acting on a finite input set, enumerate input orbits as in MATH.8. Pick one representative d0 per orbit, find T(d0), choose one of its members and extend it by :4.3. The local fixed-output test B(d0) suffices when admissibility throughout the orbit follows from the known solution relation. An empty T(d0) blocks a total rule on a range containing that orbit.
+If a direct formula works, check membership in A(d) and equivariance. For a finite input set closed under the action, try constructing the rule **from a finite set of group generators**. Link each input d to its image under each generator g. Choosing y at d forces `g*y` at the other end. With a bijection, use its inverse to go back. Connected components are orbits. The links give the entire law since respecting each generator and its inverse gives the law for every product.
 
-For a larger or infinite range, give the representative construction and a compatible answer for each orbit needed by the claimed rule. These choices can be supplied by formulas or previously established mathematical results. Existence of a suitable answer on each orbit still leaves the construction of the choices across an arbitrary infinite family and any required evaluation algorithm to be justified.
+**How much has to agree?** In each component start anywhere. Try one permitted answer there. Follow a spanning tree, carrying that answer to each input. Check permission at every input and agreement on every link, including loops and other ways to reach the same input. A failure excludes this starting answer since every step was forced. A pass gives the rule throughout the component. With no survivor, that component alone defeats the rule. Try the other starting answers before concluding that none works. The survivors are exactly T(d0) in :4.3. In :5.4 two routes disagree on how to name two positions but agree on the one we need.
 
-When an existing direct formula can be checked against A(d) and equivariance, use it without building an orbit table. The stabilizer argument can still expose a failed input or explain why its tie-break works.
+This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, find a root from which all sites in the component are reachable in the given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
 
-Before returning the rule, check the other properties requested for it. If a geometric or learned model must vary continuously with its data, continuity requires its own argument: the pointwise construction here permits unrelated choices on different input orbits. If the result will be computed repeatedly, compare its evaluation cost with the available direct rule.
+For V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time with the trees given and constant time per candidate, map application, equality and membership test. Count building that graph separately. An input orbit can itself be enormous.
+
+**What if we promise probabilities?** To satisfy all the links on each run in a rooted component, the distribution at its root must be supported on survivors. The required distribution at each other site must be the image of that same law along the tree. This suffices mathematically. Draw once and propagate. Uniform marginals can agree across every link yet allow no such draw. Around a loop requiring a bit to return flipped, its law returns unchanged but neither value does. Check separately whether participants can share the draw and act on it.
+
+For a larger or infinite range give a formula or other grounds for the compatible choices across the required orbits. Existence on each orbit can leave both the simultaneous choice and its evaluation unresolved. Check further demands such as continuity separately. Pointwise choices on nearby orbits can be unrelated. Compare the cost of repeated use with a direct rule.
 
 #### MATH.9:4.5 - Repair an obstructed choice
 
@@ -3819,25 +3809,13 @@ With c=(1,3,1,3) and m=3, the distances of minimizers 0 and 2 are 1 and 3, so th
 
 For the unmarked input, returning {0,2} is a compatible set answer. If a probability distribution is wanted, assign probability 1/2 to each of those positions. Both alternatives retain the choice left open by the input.
 
-A change of costs can also settle it: (1,3,0.9,3) has the unique minimizer 2; (1,3,1.1,3) has the unique minimizer 0. Their closeness to the tied input does not preserve that input's fixed-point obstruction. It also exposes a discontinuity for a rule required to return one minimizing index as these costs vary through the tie.
+Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, keeping the other costs at 1, 3 and 3. The unique minimizing indices are 2 and 0 respectively. Both inputs approach the tie. No rule returning a single minimizing index can be continuous there.
 
 #### MATH.9:5.2 - Restrict a unique optimum by exchange symmetry
 
-Let x1,x2 be nonnegative real numbers with x1+x2=10, and minimize J=x1²+x2². Exchanging the two allocations preserves feasibility and cost.
+For `x1,x2 ≥ 0` with `x1+x2=10`, exchanging the two allocations preserves `J=x1²+x2²`. The exchange must fix a unique optimum. MATH.13 §5.1 establishes uniqueness for the minimum, giving `(5,5)`, and derives the two maxima that the exchange interchanges. The fixed point alone cannot tell you which problem you solved.
 
-If the minimizer is known to exist uniquely, the exchange must fix it. Hence x1=x2, and the constraint gives the candidate (5,5). For this example, existence, uniqueness and its optimality can also be established directly: every feasible point has the form (5+h,5-h), and
-
-`J(5+h,5-h)=50+2h²`.
-
-The minimum is attained only at h=0. The direct calculation can finish this small problem; the symmetry deduction is reusable when uniqueness has another available justification.
-
-If the same J is maximized on the segment, its maxima are (10,0) and (0,10). The exchange moves one to the other. Its fixed midpoint is the minimum, so the fixed-point equation alone would solve the wrong optimization question.
-
-Now minimize x1²+2x2² with the same resource constraint. Exchange changes the criterion. Substituting x2=10-x1 gives
-
-`J=3*(x1-20/3)²+200/3`,
-
-so the unique optimum is (20/3,10/3). The old equality x1=x2 no longer follows. MATH.10 supplies the more general admissible-variation construction when the remaining optimization is the difficulty.
+Change the cost to `x1²+2x2²`. Exchange no longer preserves it. Substitute `x2=10−x1` to obtain `3*(x1−20/3)²+200/3`. The unique minimum moves to `(20/3,10/3)`. For a more general way to vary the allocation within the constraints see MATH.10.
 
 #### MATH.9:5.3 - Return a direction after geometric normalization
 
@@ -3873,7 +3851,7 @@ A symmetry claim also depends on what is supplied. Position names used only for 
 
 ### MATH.9:7 - Conformance Checklist
 
-- The permitted-answer set and both group actions belong to the declared input range.
+- For symmetry, identify the permitted answers and both group actions. When using the more general links in :4.4, what forces each step from the root and what checks every other constraint?
 - Each selected representative answer is fixed by the representative's whole stabilizer and transports to an allowed answer at every input of its orbit. Preservation of the full permitted-answer relation can establish transport for all candidates at once.
 - When the result promises correspondence of the entire solution sets, that stronger correspondence has been established.
 - Different transformations reaching the same input return the same answer.
@@ -3917,6 +3895,8 @@ Orbit-by-orbit construction is preferable when its fixed-point test settles exis
 [Ma and colleagues, A Canonicalization Perspective on Invariant and Equivariant Learning, 2024](https://proceedings.neurips.cc/paper_files/paper/2024/file/702b67152ec4435795f681865b67999c-Paper-Conference.pdf), §2.1, distinguishes canonicalized inputs from a single equivariant group-valued canonicalizer, which can be obstructed at inputs with nontrivial stabilizers. **Adapt** this distinction in :4.3/:5.3/:10. It gives a concrete alternative to assuming normalization has selected a unique return transformation.
 
 [Dym, Lawrence and Siegel, Equivariant Frames and the Impossibility of Continuous Canonicalization, 2024](https://arxiv.org/html/2402.16077), §2.2, separates orbit and group canonicalization and examines continuity; §6 retains stabilizer-related conditions when extending weighted constructions to equivariant outputs. **Adopt** the separate regularity question in :4.4. Their weighted-frame methods address additional geometric-learning requirements.
+
+**Adapt** [Williamson and Shmoys, §13.3, p. 345](https://www.designofapproxalgs.com/book.pdf#page=345), on satisfying every permutation constraint. In :4.4 the input transformations supply the links. [Gao, Brodzki and Mukherjee, Proposition 2.1](https://arxiv.org/pdf/1610.09051#page=17) distinguish synchronising frames from consistent values carried in them. Requiring agreement on a whole frame can exclude a usable answer.
 
 An arbitrary tie-break is cheaper but can fail the requested transformation law. A supplied direct rule with that law is preferable when it already works. The orbit construction earns its cost by revealing impossible outputs or generating a consistent rule.
 
@@ -4086,7 +4066,7 @@ The first integral is `eta(T)-eta(0)=0`. The remaining term is nonnegative, and 
 
 
 
-Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. Yet the admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: integration uses `integral eta^2 dt=pi` and `integral eta_dot^2 dt=n^2*pi/4` for these directions with n=1 and n=3. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
+Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. Yet the admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: for `eta=sin(n*t/2)` the derivative is `(n/2)*cos(n*t/2)`. Both squared trigonometric functions integrate to `pi` over `[0,2*pi]` for positive integers n, so `DeltaJ=(pi*h^2/2)*(n^2/4-1)`. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
 
 Changing an endpoint condition also requires rebuilding the allowed histories before reusing the free-particle argument. Its vanishing cross term depended on both endpoint values.
 
@@ -4215,7 +4195,7 @@ The same argument must cover the stages used by the conclusion. A finite sample 
 
 When the candidate limit is not yet available, a Cauchy condition can express progress using only the approximations. In a metric space it says: for every positive epsilon there is N such that d(x_m,x_n)<epsilon whenever m and n are at least N. This compares the entire remaining tail.
 
-If a stopping rule uses only successive changes, derive how they bound the remaining tail. Successive changes of size 1/n become small, yet their accumulated sum is unbounded. A summable bound, a contraction estimate or another proved remainder relation can make a successive-change test useful.
+If a stopping rule uses only successive changes, derive how they bound the remaining tail. The positive increments `1/n` tend to zero. Each block from `n=2^k+1` to `2^(k+1)` adds at least `2^k/2^(k+1)=1/2`, so the sum is unbounded. A summable bound, a contraction estimate or another proved remainder relation can make a successive-change test useful.
 
 Retain a cheaper construction when it already supplies the requested observation. Refinement need not improve every property at every stage.
 
@@ -4267,7 +4247,7 @@ The task is to construct a positive number r with r²=2 and obtain rational appr
 
 Start with l_0=1 and u_0=2. At each step take the rational midpoint m. If m²≤2, replace the lower endpoint by m; otherwise replace the upper endpoint. Squaring is increasing on the positive interval, so each step retains l_n²≤2≤u_n². The intervals are nested and their widths are 2⁻ⁿ.
 
-The lower endpoints form a bounded increasing sequence. In the real numbers, their supremum r exists. Each l_n≤r≤u_n: every later lower endpoint is at most u_n, and earlier ones are no larger than l_n. The shrinking width makes this r the only common point.
+The lower endpoints form a bounded nondecreasing sequence. In the real numbers, their supremum r exists. Each l_n≤r≤u_n: every later lower endpoint is at most u_n, and earlier ones are no larger than l_n. The shrinking width makes this r the only common point.
 
 Both r² and 2 lie between l_n² and u_n². Since the endpoints stay between 1 and 2, the width of this squared interval is (u_n-l_n)(u_n+l_n)≤4·2⁻ⁿ. It tends to zero, so r²=2. This obtains the desired object without presupposing a square-root value to drive the construction.
 
@@ -4294,8 +4274,6 @@ For a requested value error epsilon, n≥1/epsilon is sufficient. Integration ov
 Now ask for the derivative at zero. Each f_n has derivative cos(nx), so f_n'(0)=1 for every n. The limit function has f'(0)=0. The value convergence therefore fails to justify passing this operation through the limit, even at that one point.
 
 One possible sufficient repair, for differentiable functions on a common open interval, is pointwise convergence of the functions together with locally uniform convergence of their derivatives. A suitable limit theorem then identifies the limiting derivative. The present f_n fail that condition. If the construction can change, a family with controlled derivatives can support the stronger use; if it must stay fixed, obtain the derivative of its limit by another argument.
-
-The value and integral bounds remain valid. Passing differentiation through this limit at zero would give 1, whereas the derivative of the limit is 0.
 
 ### MATH.21:6 - Bias-Annotation
 
@@ -4373,7 +4351,7 @@ Use the weakest established condition that supports the requested result. Reopen
 
 Use this pattern when a mathematical assumption excludes a construction you need, a theorem uses a stronger premise than its intended application supplies, or two accounts differ in what they assume. The work is to change the assumptions and establish what the changed theory permits.
 
-An **axiom** is a statement taken as a premise of the theory being developed. A **model of those axioms** is a mathematical structure in which they hold under a stated interpretation. For example, an ordered set interprets an order relation; a collection of permutations interprets composition. This use of model concerns mathematical satisfaction. Applying the structure to an observed subject requires the additional correspondence work in C.29 and MMP.
+An **axiom** is a statement taken as a premise of the theory being developed. A **model of those axioms** is a mathematical structure in which they hold under a stated interpretation. For example, an ordered set interprets an order relation; all permutations of one set interpret composition. This use of model concerns mathematical satisfaction. Applying the structure to an observed subject requires the additional correspondence work in C.29 and MMP.
 
 **First useful move:** isolate one assumption and one construction or conclusion affected by it. Try to derive that conclusion from the remaining assumptions, or construct a case where they hold and the conclusion fails. The result identifies what can be retained and what must change.
 
@@ -4597,7 +4575,7 @@ The difficulty is to extract a relation that can be investigated generally. Chan
 
 | Force | Tension |
 | --- | --- |
-| Examples guide invention | Their generating rule may conceal a restriction that the conjecture omits. |
+| Computed cases suggest conjectures | Their generating rule may conceal a restriction that the conjecture omits. |
 | Generality increases reuse | A broader claim can lose the construction that made the original case work. |
 | Counterexamples improve understanding | Excluding a troublesome case can also discard the phenomenon the work needs to understand. |
 | Computation expands exploration | Search quality depends on representation, tested cases and the property being evaluated. |
@@ -4614,7 +4592,7 @@ Write the inputs and the operations that produce the result. Identify a relation
 
 Look inside the operation. Repeated updates may expose a recurrence. Combining two constructions may expose closure or an order dependence. A successful quotient may reveal which distinctions can be discarded. MATH.17 helps make the operations themselves available for this investigation.
 
-When a program supplies examples, establish what it generates and what the conjecture asserts. A tree is a graph. A generated finite tree that meets the other premises and violates the conclusion refutes a claim about every such graph. An admissible tree exhibiting the required property witnesses existence. Success on every tree would extend to every graph only through a mathematical argument covering the remaining graphs. A run on some trees supplies the results for those inputs. Use the generator in the direction the question warrants.
+Compare the objects a program generates with those the conjecture covers. A tree is a graph. A generated finite tree that meets the other premises and violates the conclusion refutes a claim about every such graph. An admissible tree exhibiting the required property witnesses existence. Success on every tree would extend to every graph only through a mathematical argument covering the remaining graphs. A run on some trees supplies the results for those inputs. Use the generator in the direction the question warrants.
 
 #### MATH.23:4.2 - Construct a variation with a reason
 
@@ -4711,7 +4689,7 @@ The progression has produced a general iteration formula, a closed combining ope
 
 A computation stores the arithmetic mean of each nonempty list of real numbers. The required whole is their concatenation, in which each occurrence counts. The proposed combining operation takes the mean of those means. For groups [0] and [2,4], it returns (0+3)/2=1.5, while the combined group has mean 2.
 
-Inspect the missing mathematical relation. For a group of size n with exact arithmetic mean a, the sum is n·a. A zero mean fixes the sum at zero for every admissible size. With a nonzero mean, two possible sizes give different sums. For two such lists with means a, b and sizes n, m, the pooled mean is (n·a + m·b)/(n + m). The simple mean of a and b gives the same answer when the sizes are equal or the means are equal. Relative sizes suffice for the weighted mean. To combine arbitrary lists repeatedly, retain a summary that carries their weights.
+Inspect the missing mathematical relation. For a group of size n with exact arithmetic mean a, the sum is n·a. For two such lists with means a, b and sizes n, m, the pooled mean is (n·a + m·b)/(n + m). Subtract `(a+b)/2` to obtain `(n−m)(a−b)/(2(n+m))`. Averaging the means works exactly when the sizes or the means agree. Relative sizes suffice for the weighted mean. To combine arbitrary lists repeatedly, retain a summary that carries their weights.
 
 Retain a sum s and count n. Combine (s,n) and (t,m) as (s+t,n+m), then return (s+t)/(n+m) when n+m>0. Associativity and commutativity follow from those of addition in both coordinates; (0,0) is an identity. Thus grouping and order of the combination do not change the final mean in real arithmetic. A finite-precision implementation needs its own error account.
 
@@ -4794,7 +4772,7 @@ The working question is how to develop a mathematical conjecture from constructi
 
 **Adapt construction search and generalization.** Georgiev, Gómez-Serrano, Tao and Wagner's [Mathematical exploration and discovery at scale, §§1.3-1.6 and 4](https://arxiv.org/html/2511.02864v3) distinguishes search for constructions from finding a program or formula that generalizes, and describes transitions to proof. It also reports evaluator defects and the limits of the tested search methods. This informs :4.1/:4.3-.4: inspect the generator and evaluator, recover a general construction, then establish the claim its use needs. Compared with direct object search, program search can retain reusable structure but adds generation and evaluation cost. A cheap direct search or existing theorem can be preferable.
 
-**Retain methods as a usable result.** The [Math and AI declaration of 11 September 2026](https://mathandai.org/) argues that counting solved problems can obscure understanding and transmission of methods. Adopt that question in :4.6 and the relation to C.36.RP: preserve what another prepared contributor needs to change and use the construction. The construction-to-proof account above supplies a concrete alternative involving AI contributors.
+**Retain methods as a usable result.** The [Math and AI declaration of 11 September 2026](https://mathandai.org/) argues that counting solved problems can obscure understanding and transmission of methods. Adopt that question in :4.6 and the relation to C.36.RP: preserve what another prepared contributor needs to change and use the construction.
 
 Reopen the route when a new counterexample changes the admitted class, another representation makes the conjecture simpler, or the receiver needs a result the present construction cannot provide. Improved search tools change the means and cost of investigation; they leave the proposed mathematical assertion and its possible use to be stated.
 

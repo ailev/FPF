@@ -1,6 +1,21 @@
 # FPF Library changelog
 
-Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
+Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, consult the corresponding edition.
+
+## 22 December 2026 — How can I devise a method and recognise it in another field?
+
+[What if I devise the experiment myself?](https://github.com/ailev/FPF/blob/983e9b2ad2313607c9f04240f22bdf1957821dcc/CHANGELOG.md#L5-L11) The earlier account followed who supplied a decisive comparison. To devise one yourself, find what the explanations predict differently. [Change what you take as given](https://fpf.tools/C.39:4.3.4). Derive a requirement, make the changes work together or take an operation you already have and [find a question it lets you ask](https://fpf.tools/Library.Reference:9.1.1.1).
+
+* [Interpret, evaluate, infer, rewrite or execute](https://fpf.tools/Library.Reference:7.3.3). Which choices does a new expression leave to its user? What can a learnt skill or a physical interaction provide? [Try varying the operation and its grounds separately](https://fpf.tools/C.39:5.5).
+* [What if a choice at one place forces choices elsewhere?](https://fpf.tools/MATH.9:4.4) Follow the consequences and test what can hold together. This lets us [devise local rules for joint action](https://fpf.tools/C.32.LCA:4.4) and [tell when agreement in distribution is insufficient](https://fpf.tools/Foundational.Reference:3.5).
+* [Which explanations can one argument replace?](https://fpf.tools/C.39.SMS:4.4) Start with [what the practice already lets you do](https://fpf.tools/E.11:4.5.1). Follow a question about [Boyd’s OODA](https://fpf.tools/Library.Reference:6.5.3.3) back to control or a [loss of fitness gains](https://fpf.tools/C.40:4.2.5) back to development and inheritance.
+* [Where else must that response work?](https://fpf.tools/Library.Reference:1.1.2) Follow the question into four practices. Derive which [losses together](https://fpf.tools/Library.Reference:1.1.7) defeat an ability, how much [independent variation](https://fpf.tools/Library.Reference:1.1.8) the parts can tolerate, [what a total conceals](https://fpf.tools/Library.Reference:1.1.9) and [which decisions better scores can force](https://fpf.tools/Library.Reference:1.1.10).
+
+[To build a synthesis](https://fpf.tools/C.39.SMS:4), find a relation from which the schools can derive their methods. Can one school also establish or change a condition another assumes? [To use one](https://fpf.tools/Library.Reference:1.1.2), start with the choice your practice leaves open. [To illustrate it](https://fpf.tools/E.7:4.1), locate the step your reader might miss. A synthesis can stay within a discipline.
+
+A researcher [checks whether findings jointly support a conclusion](https://fpf.tools/RMP.7:4.4). A writer [finds where the reader will need to make that inference](https://fpf.tools/NSTD.3:4). To teach a method, [give readers the grounds for the choice](https://fpf.tools/E.8:4.2.1.3). To test independent choice, leave it to them.
+
+If you used the earlier examples, revisit the conclusion you took from them. The [tracking error and permitted target shifts](https://fpf.tools/C.32.LCA:4.4) replace the workshop example. A signal sufficient for one safe action can still cost the planner freedom. Where you [compare two mixes](https://fpf.tools/C.16.IR:4.4.1), check the weight of each observation before pooling. When tracing selection, [keep any unattributed contribution separate](https://fpf.tools/C.40:4.2.5).
 
 ## 21 December 2026 — Learning to choose and pass on a way of reasoning
 

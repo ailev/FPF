@@ -87,9 +87,9 @@ The calculations below are constructed cases under supplied operating, contractu
 - **Stop or return:** Keep an adequate expectation visible. A resource request, its authorization and usable provision remain different results.
 
 1. **Recover the use of each number.** MA.6's case has demand expected at 100 units, an ambition of 120, a request for provision covering a possible surge to 130, and authorization covering 110 under the supplied mix and scheduling assumptions. The authorization neither changes expected demand to 110 nor makes the ambition feasible.
-2. **Connect the gap to the result that can resolve it.** MA.5 constructs or obtains the warranted demand outlook and its uncertainty. Its MA.5:5.1 example adds forty further units requested for delivery to sixty booked for the period. A sufficient supplied demand forecast can be used directly. Where conversion is missing, MA.1 and MA.2 relate demand to resource quantities and payments, using the adequate operating capacity account. The responsible manager can then decide about provision, scope or ambition. When the ambition or its comparison lacks a meaningful basis, [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) constructs that missing result; an adequate supplied target can remain. Keep a proposed addition in the scenario where it occurs; do not make it available by editing the forecast.
+2. **Connect the gap to the result that can resolve it.** MA.5 constructs or obtains the warranted demand outlook and its uncertainty. Estimate the requests still to come from comparable periods after the same cutoff. Add only demand outside the bookings (MA.5:5.1). A sufficient supplied demand forecast can be used directly. Where conversion is missing, MA.1 and MA.2 relate demand to resource quantities and payments, using the adequate operating capacity account. The responsible manager can then decide about provision, scope or ambition. When the ambition or its comparison lacks a meaningful basis, [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) constructs that missing result; an adequate supplied target can remain. Keep a proposed addition in the scenario where it occurs; do not make it available by editing the forecast.
 3. **Update the outlook when the expectation changes.** A market action raises expected demand to 115. On the same basis, authorized capability of 110 is five below the new mean. That answers a comparison of levels. To forecast unserved work, use MA.6:4.3 to find the requests left by the service expected in each situation. Combine those counts when the probabilities of the situations are supported. The target remains 120 and authorization 110 until revised by those responsible. The terms of a fixed payment still apply.
-4. **Use the later result without rewriting the earlier prediction.** Retain the earlier forecast's premises when learning from outcomes. MA.7 constructs comparable intermediate accounts to explain the difference. If product mix changed, MA.7:5.2 shows how to replace an aggregate usage term with mix and within-product usage; action taken in response may account for part of the observed change. If the reward or negotiation arrangement still suppresses unwelcome expectations, MA.9 examines that specific use and returns any wider organizational change to its responsible practice. The clarified accounts may already resolve the question. If the attained result still needs a performance judgement, [OPS.22](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops22---interpret-operating-performance-and-decide-the-response) helps the reader judge what the result establishes given target difficulty, changed conditions, actions and joint effects. If a response is called for, propose it to the decision holder or decide under the applicable authority. The [repair cooperative case (Engineering.Reference:7)](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference7---how-should-we-set-a-target-and-judge-a-miss-after-conditions-change) develops that continuation through an actual change in the local review rule.
+4. **Use the later result without rewriting the earlier prediction.** Retain the earlier forecast's premises when learning from outcomes. MA.7 constructs comparable intermediate accounts to explain the difference. If product mix changed, MA.7:5.2 shows how to replace an aggregate usage term with mix and within-product usage; action taken in response may account for part of the observed change. If the reward or negotiation arrangement still suppresses unwelcome expectations, MA.9 examines that specific use and returns any wider organizational change to its responsible practice. The clarified accounts may already resolve the question. If the attained result still needs a performance judgement, [OPS.22](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops22---interpret-operating-performance-and-decide-the-response) helps the reader judge what the result establishes given target difficulty, changed conditions, actions and joint effects. If a response is called for, propose it to the decision holder or decide under the applicable authority. See how the team revises its review rule in the [repair cooperative case (Engineering.Reference:7)](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference7---how-should-we-set-a-target-and-judge-a-miss-after-conditions-change).
 
 ### MA-E4 — Two customer cohorts share one paid service team
 
@@ -150,7 +150,7 @@ MA.10:5 contrasts a product and support redesign with a funded service whose acc
 - **Situation:** Participants need to make a joint service commitment, but their existing information does not support the required coordination. The need for this information can arise before any harmful effect of a measure has been observed.
 - **Question:** What account and comparison must reach which participants in time for them to choose and carry out the needed action?
 - **First useful result or blocker:** An information arrangement connecting the decision, participants, actions and timing, or an unresolved condition preventing its use.
-- **Start with:** [MA.9 - Design and Examine the Use of Management Accounting Information](#ma9---design-and-examine-the-use-of-management-accounting-information). Its shared-service case exposes a capacity conflict before a promise is made.
+- **Start with:** [MA.9 - Design and Examine the Use of Management Accounting Information](#ma9---design-and-examine-the-use-of-management-accounting-information). Before promising service, identify work that can serve several users together. Count separate performances separately and compare the combined demand with available specialist time.
 - **Stop or return:** Retain an adequate arrangement. To assess a new promise, distinguish expected requests from work the service must provide and identify which requests can become due together. Use observations of whether the participants receive, understand and act on the information to identify a specific repair; return a missing capacity or authority decision to its responsible participants.
 
 # Management Accounting Principles Framework Architectural Reference
@@ -231,7 +231,7 @@ The result of a part can revise the encompassing proposal. Unavailable maintenan
 
 In MA.1's constructed test-order case, 100 accepted units require 26–29 rig-hours. The supplied arrangement has 20 usable hours and one additional ten-hour block costing 240. Materials and supplier use add 300. The model therefore supplies 540 of additional payments, rather than the report's 1,500 assigned cost.
 
-OPS.14 uses those quantities and the stated absence of displacement to compare the 1,200 receipt with 540, giving 660. Its funding question uses the whole timed cash position. Under the example's baseline cash assumption, 440 is paid now, 100 is due on day 7 and the receipt arrives on day 28; a 40 day-7 funding gap remains. The favorable comparison and the unresolved funding are both useful results.
+With no work displaced, the extra receipt of 1,200 exceeds 540 by 660 (OPS.14). Can we fund the order? With 500 available until day 28, paying 440 now leaves 60. The next 100 falls due on day 7, leaving a gap of 40 before the receipt on day 28 (MA.1:5).
 
 Other entries change different actions. MA.4 explains how inventory and receivables connect profit to cash. MA.6 preserves an expectation of 100, ambition of 120, request for provision covering 130 and authorization covering 110. MA.8 distinguishes the recovery of past acquisition or development payments from a new continuation choice. MA-E4 joins two cohorts before testing the common capacity and payment dates.
 
@@ -239,7 +239,7 @@ Other entries change different actions. MA.4 explains how inventory and receivab
 
 Begin by stating what explanation, activity design or use of information must become possible. For a connected use of the language, establish that the chosen methods supply that result, that their resource and monetary meanings agree where they connect, and that material time, uncertainty and supply conditions survive the connection. Use each pattern's substantive questions for the result it supplies; reopen the conditions changed by the current use.
 
-A recognizable discrepancy is a reason to investigate. It is not proof that a proposed order should be accepted, that an allocated cost is avoidable or that a measure caused behavior. The worked examples establish reasoning under supplied facts. An actual conclusion needs adequate support for its resource relationships, terms, observations and causal claims.
+Trace the proposed change through resource use, supply terms and payment dates. Which consequences follow from the terms and which need observation? A discrepancy alone leaves open whether to accept an order, whether a cost can be avoided and whether a measure caused the behaviour.
 
 The gain is an explained decision or a workable change in activity. Its cost includes obtaining the needed knowledge and developing and maintaining the proposed arrangement. Reuse adequate models and observations. Increase detail where a plausible difference could change the answer or its required assurance.
 
@@ -413,9 +413,7 @@ Return to the test order with a nine-hour setup. Suppose obtaining 100 accepted 
 
 While doing that multiplication, the accountant is deriving rig demand and constructing the order's resource account. The accepted-output requirement governs which attempts must enter the calculation. A colleague may supply the process relationship when the accountant cannot establish it; the accountant still needs to understand how that contribution affects the model. Repeating multiplication exercises would not supply the missing relationship.
 
-Setup and production attempts occupy the rig for 33 hours. If the cost of constructing the account also matters, count the accountant’s calculation once. If it takes 15 minutes, those same 15 minutes cover deriving rig demand as part of constructing the order’s resource account.
-
-Return the changed demand to the operating comparison. [OPS.11.1][OPS] can recover the routing, shared-resource and completion conditions when a different operating arrangement is needed. Recalculating existing assignments or changing an authorized allocation is an operating question. [OCE][OCE] becomes relevant if the proposed repair changes who may commit resources or other organizational arrangements.
+Return the changed demand to the operating comparison. If costing the accounting work too, count the shared calculation only once. [OPS.11.1][OPS] can recover the routing, shared-resource and completion conditions when a different operating arrangement is needed. Recalculating existing assignments or changing an authorized allocation is an operating question. [OCE][OCE] becomes relevant if the proposed repair changes who may commit resources or other organizational arrangements.
 
 ### MA.1:6 - Bias-Annotation
 
@@ -660,7 +658,7 @@ If someone proposes an avoidance or closure conclusion, identify which payments 
 
 ### MA.3:5 - Archetypal Grounding
 
-A shared support arrangement costs 1,200 per period. Its supplied terms keep the payment unchanged if either segment closes during this horizon. A required internal charge uses observed support-hours: six for A and four for B. The agreed assignment is therefore **720 to A and 480 to B**.
+A shared support arrangement costs 1,200 per period. Its supplied terms keep the payment unchanged if either segment closes during this horizon. A required internal charge is proportional to observed support hours, six for A and four for B. The agreed assignment is therefore **720 to A and 480 to B**.
 
 A has revenue 900 and other avoidable payments of 300. B has revenue 700 and other avoidable payments of 200. After the shared assignment, A shows **−120** and B **20**; together they show **−100**.
 
@@ -671,8 +669,6 @@ If a permitted supply change instead avoids 300 of the shared payment in the rel
 ### MA.3:6 - Bias-Annotation
 
 A recipient can prefer a driver that lowers its charge. An analyst can prefer measurable activity even when it poorly explains the resource pool. Show the purpose of the assignment and the evidence for its driver.
-
-The example uses an agreed internal convention.
 
 ### MA.3:7 - Conformance Checklist
 
@@ -814,7 +810,7 @@ The table reconciles the two results and the cash movement.
 
 The 120 difference is a recognition and valuation effect under the supplied policies. It is not another cash receipt. The unpaid customer balance and closing inventory explain why either positive result coexists with negative cash movement.
 
-An actual reporting use must establish the applicable capitalization, recognition and measurement rules. The example supplies its policies to demonstrate the reconciliation.
+An actual reporting use must establish the applicable capitalization, recognition and measurement rules.
 
 #### MA.4:5.2 - Continue through the next period
 
@@ -882,7 +878,7 @@ The method distinguishes internal from externally required accounts and uses the
 
 [IAS 2][IAS2] provides a relevant external-reporting comparator: inventory cost and its later recognition as expense have rules that differ from simply recording cash paid. Its applicability and detailed requirements belong to the reporting question. Here that distinction changes §§4.1–4.3 and the inventory example.
 
-The movement account makes the same connection reusable across periods: the opening inventory and unsettled amounts survive into the next calculation, while policy determines which cost enters the result. The two-period example explains why the difference between results calculated under the two policies can change sign from one period to the next while the policies remain unchanged. Reopen the bridge when policies, balances, event meanings or the receiving period changes.
+With otherwise matching recognition, the difference in period results equals the change in production-resource cost retained in inventory (§4.3). When releases exceed new deferrals, the view that carries those costs in inventory reports the lower result. Reopen the comparison when policies, balances, event meanings or the reporting period change.
 
 ### MA.4:12 - Relations
 
@@ -980,7 +976,7 @@ A target gap can initiate design work through MA.10. Preserve the outlook under 
 
 At the information cutoff, sixty booked units are due next month and are expected to remain due. In three comparable earlier months, customers requested another 35, 40 and 45 units for delivery in the respective month after the same cutoff. These requests came in addition to each month’s booked work. The historical units were delivered. Here the first question concerns the volume customers will request for next month.
 
-Assume unchanged demand conditions and no relevant trend or seasonality for this example. Use the mean of the three earlier residuals, (35 + 40 + 45) / 3 = **40**, as the estimate for requests still to come. Added to the sixty booked units, it gives a **benchmark forecast of 100 units requested for delivery** next month. A forecast already covering all such requests includes the sixty. These three observations illustrate the construction; they do not establish a calibrated distribution.
+Assume unchanged demand conditions and no relevant trend or seasonality for this example. Use the mean of the three earlier residuals, (35 + 40 + 45) / 3 = **40**, as the estimate for requests still to come. Added to the sixty booked units, it gives a **benchmark forecast of 100 units requested for delivery** next month. A forecast already covering all such requests includes the sixty. Three observations supply the mean but leave calibration open.
 
 The account also considers two separate conditions. A channel interruption would remove twenty of the forty residual units, while a proposed campaign could bring twenty additional units beyond the benchmark. Neither changes the sixty booked units under the supplied premises. The interruption branch gives **80 units requested** and the campaign branch **120**. The campaign effect is additional to the normal residual population. These are alternative planning scenarios, not probabilities or effects to add simultaneously. In practice, obtain the channel and campaign evidence that makes their effects plausible. If the stable-demand premise fails and no replacement estimate is supported, retain conditional scenarios or obtain a better forecast.
 
@@ -1016,7 +1012,7 @@ A modeler can also mistake abundant historical data for stable future behavior. 
 
 Does the forecast answer for the requested quantity, cutoff and horizon? If it informs a decision, will it reach the recipient in time? Check that the demand inputs refer to the right population without duplication, that the relevant resource or cash consequences follow under the assumed decisions, and that any uncertainty which could change the conclusion is visible. Identify what new evidence would warrant an update.
 
-A constructed scenario demonstrates a conditional consequence. Forecast calibration, actual performance and the success of a response require their corresponding evidence.
+For a forecast, distinguish the outcome calculated under stated demand from evidence of calibration, actual performance or the effect of a response.
 
 ### MA.5:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1048,7 +1044,7 @@ This changes §§4.1–4.6 by tying horizon and detail to use and preserving res
 
 Hyndman and Athanasopoulos, *Forecasting: Principles and Practice*, third edition, develops the complementary construction: [chapter 6](https://otexts.com/fpp3/judgmental.html) relates judgment to available data and information, [§6.5](https://otexts.com/fpp3/scenarios.html) builds scenarios from drivers and their interactions, and [§5.8](https://otexts.com/fpp3/accuracy.html) separates fitting from accuracy on held-out observations. §§4.2–4.4 apply these distinctions to the accounting population and its resource consequences. The purpose separation in Beyond Budgeting does not itself supply a demand predictor.
 
-The simple residual benchmark makes the input obtainable, while three resource scenarios reveal a supply threshold. Reopen the affected construction when the response horizon, demand basis, dependencies or relevant uncertainty changes. A stipulated scenario can support its conditional calculation without a fitted predictive model.
+Derive the supply threshold from usable hours, setup and work per unit at the forecast mix. Which demand conditions cross it? When must an extra block be paid for? Reopen the affected construction when the response horizon, demand basis, dependencies or relevant uncertainty changes.
 
 ### MA.5:12 - Relations
 
@@ -1175,7 +1171,7 @@ A conventional budget remains usable when it preserves those distinctions for th
 
 The selected line adopts the purpose separation explained by Bogsnes (2016), printed pp.139–142, and retained in the Beyond Budgeting principles. It changes §§4.1–4.3 by allowing different numbers with connected uses and decision rules.
 
-The pattern adapts the wider organizational proposal to a small first result: a forecast, target and resource account can be distinguished before redesigning the whole management system. The 100/120/130/110 case reveals decisions a single negotiated figure conceals. Reopen the arrangement when actual use again merges the meanings or a changed organizational context requires a wider method.
+Compare the ambition with expected demand and usable provision. Who can revise the target, change the operating response or grant the request? Reopen the arrangement when use merges the meanings or a changed organisational context requires a wider method.
 
 ### MA.6:12 - Relations
 
@@ -1225,23 +1221,16 @@ Separate a genuine work or price change from a changed measurement or account bo
 
 #### MA.7:4.2 - Construct the intermediate accounts
 
-Choose the adequate resource and monetary relationship that produces both totals. For materials this may be output by product, material requirement per product and material price. For margin, use the corresponding recognized revenue less the included costs on the same account basis. MA.1 supplies a missing consumption relationship; MA.3–MA.4 resolve an assignment or recognition difference.
+Choose the relationship producing both totals. For materials use output, resource requirement and price by product. For margin use recognised revenue less included costs on the same basis (MA.1, MA.3–MA.4). From plan to actual, [change one factor at a time](https://fpf.tools/C.16.IR:4.4) in a stated order and take adjacent differences.
 
-Start with the reference account and change the factors in a stated order until the model reaches the actual account. At each transition, change the selected factor while holding the other stated values fixed. Calculate the new total, then subtract the preceding total. These adjacent differences add to the overall change because each intermediate total enters once positively and once negatively.
+**Which intermediate accounts can we reconstruct?** For product mix, start from planned quantities, requirements and prices.
 
-For an activity and product-mix explanation, construct the following comparisons:
+1. **Volume.** Apply planned proportions to actual total output. Keep planned requirements and prices. Use a common activity unit or separate incompatible products.
+2. **Mix.** Substitute actual output by product. Before merging product lines, [could a different mix at this volume change a subtotal you need?](https://fpf.tools/Library.Reference:1.1.9) Equal planned cost per unit permits pooling for that linear cost subtotal. A particular material can still require separate quantities. Check the batch boundaries across the possible mixes even when shifting one order makes no difference. Retain the quantities needed to price the batches.
+3. **Usage.** Insert actual consumption at planned prices. Compare it with requirements for the actual mix.
+4. **Price.** Insert actual prices. Reconcile to actual cost and explain any residual, including changes of recognition or measurement.
 
-1. **Reference activity and composition.** Recover the original output quantities, resource requirements and prices.
-2. **Actual total activity at reference composition.** Apply the original product proportions to actual total output, retaining reference consumption and prices. This isolates volume under that convention. Use a meaningful common activity unit; incompatible products may need separate families or another supported activity measure.
-3. **Actual composition at reference requirements.** Insert actual output by product, using the reference resource requirement for each product and reference prices. The difference from the preceding account is the mix component.
-4. **Actual consumption at reference prices.** Insert the quantities of material or other resources consumed. Compare them with the requirements of the actual product mix. This leaves a within-product usage question instead of attributing every change in the aggregate average to waste.
-5. **Actual consumption and actual prices.** Insert the actual prices to reach the actual monetary total. Any remaining recognition or measurement difference must be explained on its own account basis.
-
-The model determines which comparisons are useful. A paid block, reserve or commitment can remain unchanged over several activity levels, then change at a threshold. Recalculate that supply relationship at each stage instead of multiplying every payment by a volume ratio. If changing one factor while retaining another would describe an incoherent or unsupported combination, use an adequately supported combined component or leave that separation unresolved.
-
-Reconcile the components to the total. Keep a residual visible if the model or observations cannot explain it. When more detail explains a component, replace that parent component with its subdivisions in the total; do not count both. A smaller decomposition is sufficient when further separation cannot change the response.
-
-Preserve the original plan or forecast when that is the comparison being explained. A reference account recalculated at actual volume helps locate a difference; it does not retroactively change what was originally expected. A later revised forecast is a separate comparison with its own information basis. If another mix could reverse the conclusion, [which differences can the totals still explain?](https://fpf.tools/Library.Reference:1.1.9)
+Recalculate paid blocks, reserves and commitments at each step. A change of mix alone can cross a threshold even at fixed volume and equal planned unit costs. Keep unsupported separations open or combine stages. Replace a component by its detail only where needed, counting each amount once. Keep the original forecast. An account adjusted for actual volume and a later forecast answer separate questions.
 
 #### MA.7:4.3 - Test the explanation behind the arithmetic
 
@@ -1330,7 +1319,7 @@ A routine variance report is sufficient when its definitions and explanations re
 
 ### MA.7:11 - SoTA-Echoing
 
-The selected line combines resource-based accounting with explicit numerical decomposition and causal inquiry. Caspari and Caspari's opening fixture case supplies a historical reason to question local performance readings: a changed activity time can have a different consequence at the system constraint. MA.1 supplies the quantitative model; the applicable inquiry method supplies further evidence when a causal question remains.
+The selected line combines resource-based accounting with explicit numerical decomposition and causal inquiry. Caspari and Caspari's opening fixture case supplies a historical reason to question local performance readings: a changed activity time can have a different consequence at the system constraint. MA.1 supplies the quantitative model. Use the inquiry method to identify records or observations that could distinguish rival explanations.
 
 ACCA's [flexible-budget treatment](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html) develops the reference account at actual activity while retaining fixed and stepped behavior. Its [materials mix and yield treatment](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/mat-yield.html) develops intermediate accounts and the relation of a variance to its subdivisions. That treatment concerns the mix of input materials; §5.2 applies the accounting construction to the mix of output products. The objects and reference requirements must remain explicit.
 
@@ -1456,7 +1445,7 @@ Extend that product into a complete constructed account. Development of 1,200 wa
 | Closure in year 3 | 0 | 200 | **−200** |
 | Whole account | **3,000** | **3,400** | **−400** |
 
-The sales-period production margin of 1,400 therefore coexists with a whole undiscounted total of **−400**. This table is a payment account under the supplied premises. Applicable recognition rules can place expenses differently; MA.4 supplies the reporting comparison. Neither a margin nor the timing table alone determines the appropriate product decision.
+The year-1 net cash flow of 1,400 therefore coexists with a whole undiscounted total of **−400**. This table is a payment account under the supplied premises. Applicable recognition rules can place expenses differently; MA.4 supplies the reporting comparison. Neither a margin nor the timing table alone determines the appropriate product decision.
 
 Now stand at the end of year 1. The development and production payments, and the original sales receipts, are history. The existing 400 service and 200 closure remain payable under both futures. A feasible additional sixty-unit option would receive 1,800 later in year 2, pay 960 for production at the start of year 2 and create 240 of further service payments in year 3. Assume adequate supplied capacity and unchanged old obligations.
 
@@ -1510,7 +1499,7 @@ Fader and Hardie's [2014 CLV note][CLV] qualifies the lifetime label, customer-a
 
 ACCA's [life-cycle costing discussion](https://www.accaglobal.com/uk/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/target-lifestyle.html) connects early product choices with later production, warranty and closure costs and distinguishes commitment from incurrence. §§4.2 and 4.5 carry that connection into the whole dated account and the future alternative. The amount constrained by design depends on the product; no fixed percentage is presumed. A whole-life allocated cost per unit also does not establish the payment changed by another sale.
 
-The short cohort table exposes unrecovered acquisition; the product continuation explains why whole recovery and an additional-sale comparison can differ. Reopen the affected account when the population, horizon, obligations, resource behavior or supported continuation model changes. For capital-project valuation, use [Value Capital Projects (FIN.6)][FIN6] in the Corporate Finance Principles Framework for the additional financial cash and valuation treatment.
+Compare cumulative net service flows with acquisition spending for that cohort and horizon. For a continuation decision compare the future flows that change, keeping existing obligations in the liquidity account. Reopen the affected account when the population, horizon, obligations, resource behavior or supported continuation model changes. For capital-project valuation, use [Value Capital Projects (FIN.6)][FIN6] in the Corporate Finance Principles Framework for the additional financial cash and valuation treatment.
 
 ### MA.8:12 - Relations
 
@@ -1610,7 +1599,7 @@ An internal production report divides total production cost by units produced. U
 
 The manager can produce 120 units with the same resource payment. The report then shows **(240 + 300) / 120 = 4.5 per unit**. The metric improves while material payments rise by **40**.
 
-Suppose the period's sales remain 60 units and no supplied evidence supports a need for the extra stock. Unsold quantity rises from **40 to 60**. The account has made additional production look attractive without displaying the changed cash use and inventory burden. MA.4 supplies any needed reconciliation with the actual reporting policy.
+Suppose the period's sales remain 60 units and no supplied evidence supports a need for the extra stock. Unsold quantity rises from **40 to 60**. The reported unit cost falls while materials payments and unsold stock increase. MA.4 supplies any needed reconciliation with the actual reporting policy.
 
 The analyst now inspects the action. Was production increased to improve the target, in anticipation of later demand, or for another operating reason? Adequate evidence of a warranted future requirement could justify the extra production despite this period's unchanged sales. The unit-cost calculation alone settles neither explanation.
 
@@ -1628,7 +1617,7 @@ Suppose instead that the two plans each include 30 hours to restore the same rec
 
 The participants also test how the arrangement treats new information. If the second unit now supports an expectation of 110 hours, it reports that change rather than preserving 100 to appear on target. With the original separate performances the weekly load is now 190, ten hours above ordinary provision. If the same 30-hour restoration still serves both and the additional ten hours are distinct, the load is 160 before any new order. Whether an obligation would be missed depends on the work due and the available response. The manager can act on it. A subsequent choice to defer work changes the conditions for the next expectation; the earlier forecast is not silently rewritten as if the deferral had already been known.
 
-The initial exercise establishes that the account exposes the shared condition and distinguishes expectation from commitment. Subsequent use must establish whether the information arrives in time, whether participants can report adverse changes, and whether decisions preserve the service conditions. If the common calendar hours conceal different specialist qualifications, the account's unit is inadequate and must be split. If reporting is accurate but no participant has authority to alter the joint commitment, information alone has not supplied the missing organizational decision.
+Before committing, separate shared performances from those each customer needs separately. Check the joint demand against availability. Subsequent use must establish whether the information arrives in time, whether participants can report adverse changes, and whether decisions preserve the service conditions. If the common calendar hours conceal different specialist qualifications, the account's unit is inadequate and must be split. If reporting is accurate but no participant has authority to alter the joint commitment, information alone has not supplied the missing organizational decision.
 
 ### MA.9:6 - Bias-Annotation
 
@@ -1638,7 +1627,7 @@ A critic of performance measures can overattribute behavior to the metric; its d
 
 For a new use, show how the account supports the intended decision with the participants, actions and information available by the time of choice. Check whether any difference the account leaves out could change the required action or its grounds, including joint consequences and responsibility. For an established arrangement, use the evidence of actual use relevant to the question. A comparison that supports adopting a design can precede evidence of its effects in operation.
 
-An arithmetic incentive example establishes a possible mechanism. To establish improvement, examine behavior under the changed arrangement.
+Compare the effects of each action on the reported figure and the result required. For an incentive, establish how the figure affects evaluation or reward. To assess its effect, examine choices and rival causes.
 
 ### MA.9:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1750,7 +1739,7 @@ Identify the unresolved premises that can change the comparison or feasibility: 
 
 Test the range in which an alternative remains supportable. Workload, price and resource use may change together; do not combine individually favorable assumptions when there is no supported joint case. MA.5 constructs a missing outlook and distinguishes evidence from desired results. Reuse sufficient bounds when they already settle the requirement; refine only consequential uncertainty.
 
-An unresolved premise can leave a conditional alternative, a justified next experiment or a reason to stop. State the result at that level. A successful constructed example shows how the reasoning works under its premises; an actual adoption requires suitable evidence and the responsible decision.
+An unresolved premise can leave a conditional alternative, a justified next experiment or a reason to stop. State the result at that level. Adoption requires suitable evidence and a decision by whoever has the authority.
 
 #### MA.10:4.6 - Use the result and revise the economic knowledge
 
@@ -1778,11 +1767,11 @@ For these stipulated relationships, meeting the margin requires 30,000 + 48Q <= 
 
 A public service must complete 300 qualified assistance cases within a five-day access condition. Its funding limit for the period is 60,000. There is no sales price or profit target. Under the initial arrangement, staffed provision costs 50,000 and travel costs 18,000. Case work needs 600 hours and travel 300, but only 750 qualified hours are available. The design fails both the funding and capacity conditions.
 
-The team investigates grouped visits at local sites. Under the proposed arrangement, travel would require 150 hours and cost 6,000, while local coordination would cost 4,000. The same 600 case hours plus travel fit 750, and total expenditure fits 60,000. The proposal changes service locations, schedules and coordination.
+Travel consumes both qualified hours and money. Can the team reduce it while preserving five-day access? Suppose grouped visits at local sites cut travel to 150 hours and 6,000. Local helpers can do the coordination for 4,000 without using the qualified staff. The 600 case hours plus travel now fit 750. Spending is 50,000 + 6,000 + 4,000 = 60,000.
 
 Judge the proposal against the access condition and the work required of its participants. If the schedule serves every recipient within five days and the agreed local help is available, grouped visits can settle a request for one workable design. Include the local helpers' work when evaluating total resource use. A recipient who must wait longer defeats this design's promise. The team can then change the arrangement, seek other resources or ask the responsible party to revise the terms. When individual waits are unknown, use any evidence that settles the five-day requirement. If the average and other known conditions still permit both a late recipient and timely access for everyone, that average leaves the answer open.
 
-The commercial case searches for an offer and design that meet a conditional margin. This case searches for a provision arrangement under funding, qualified capacity and protected access. They share the economic construction of alternatives while differing in objective, participants, evidence and feasible changes.
+Work back from the allowance to the design choices that commit later costs. In a commercial offer protect the required margin. For this service meet funding, qualified capacity and access conditions together.
 
 ### MA.10:6 - Bias-Annotation
 
@@ -1816,7 +1805,7 @@ A forward account answers what follows from an arrangement. The inverse question
 
 ### MA.10:11 - SoTA-Echoing
 
-[ACCA's target and life-cycle costing explanation][TARGET] uses teaching examples to connect an economic allowance with design and later costs. That connection supports working back from a requirement to an alternative design. Which costs this design commits, and how one costing method compares with another, need evidence for the case. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices. [The 2023 Global Management Accounting Principles][GMAP] provides a broader professional context.
+[ACCA’s target and life-cycle costing explanation][TARGET] connects an economic allowance with design and later costs. Which costs this design commits, and how one costing method compares with another, need evidence for the case. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices. [The 2023 Global Management Accounting Principles][GMAP] provides a broader professional context.
 
 ### MA.10:12 - Relations
 

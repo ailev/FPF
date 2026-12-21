@@ -79,11 +79,11 @@ You can ask an assisting agent, “Explain this and give me your comments in the
 
 #### From an unknown resistance to a useful comparison
 
-**1. Carry the remaining freedom into candidate laws.** The work needs the distance a body travels while slowing from 1 m/s to 0.5 m/s through a medium. Stipulate an effective inertia of 1 kg, no other force along the motion, and an instantaneous resistance at fixed material conditions. PHY.4 uses an isotropic comparison and a passive response to constrain the resistance's direction. Those conditions leave its speed dependence unresolved. Among the laws compatible with a force magnitude of 1 N at 1 m/s are `D=b*v`, with b=1 N·s/m, and `D=c*v²`, with c=1 N·s²/m².
+**1. Carry the remaining freedom into candidate laws.** The work needs the distance a body travels while slowing from 1 m/s to 0.5 m/s through a medium. Stipulate an effective inertia of 1 kg, no other force along the motion, and an instantaneous resistance at fixed material conditions. Take the medium at rest in the clearance frame and neglect force fluctuations during the run. Use isotropy and passivity to constrain the resistance’s direction (PHY.4). Those conditions leave its speed dependence unresolved. Among the laws compatible with a force magnitude of 1 N at 1 m/s are `D=b*v`, with b=1 N·s/m, and `D=c*v²`, with c=1 N·s²/m².
 
-**2. Consume each law in the requested prediction.** PHY.6 combines resistance with `m*dv/dt=-D(v)` and `dx/dt=v`. MMP.10 formulates those relations with the preparation; C.29.2 obtains the requested consequence. Eliminating time gives `dx/dv=-m*v/D(v)`. Over the stated speed interval, the linear law gives a distance of 0.5 m, while the quadratic law gives `ln(2)` m, about 0.693 m. With only 0.6 m available, the two accounts give different answers. At a clearance of 0.8 m, both predicted distances fit. This answers a clearance question restricted to those two laws. Under the initial evidence, a cubic law with `D=k*v³`, calibrated to the same 1 N at 1 m/s, is also admissible. Integrating the same equation gives 1 m for that law. The 1 m prediction refutes a guarantee of 0.8 m for every law admitted by the initial conditions. The actual distance remains open. A positive guarantee in a narrower class would need grounds for the additional restriction and a bound valid throughout that class.
+**2. Predict the distance under each law.** For this preparation, combine resistance with `m*dv/dt=-D(v)` and `dx/dt=v` (PHY.6, MMP.10, C.29.2). Eliminating time gives `dx/dv=-m*v/D(v)`. Over the stated speed interval, the linear law gives a distance of 0.5 m, while the quadratic law gives `ln(2)` m, about 0.693 m. With only 0.6 m available, the two accounts give different answers. At a clearance of 0.8 m, both predicted distances fit. This answers a clearance question restricted to those two laws. Under the initial evidence, a cubic law with `D=k*v³`, calibrated to the same 1 N at 1 m/s, is also admissible. Integrating the same equation gives 1 m for that law. The 1 m prediction refutes a guarantee of 0.8 m for every law admitted by the initial conditions. The actual distance remains open. A positive guarantee in a narrower class would need grounds for the additional restriction and a bound valid throughout that class.
 
-**3. Make a consequential difference observable.** To distinguish the two named laws, PHY.10 can compare their predictions at a maintained speed of 0.5 m/s. The linear law predicts 0.5 N and the quadratic law 0.25 N. With a calibrated force indication whose error is bounded by 0.02 N, their ranges are [0.48,0.52] N and [0.23,0.27] N. An indication of 0.25 N would distinguish these two under those conditions. If this force readout is needed and unavailable, [PHY.9](#phy9---construct-a-measuring-interaction-for-a-physical-distinction) helps construct it. For the wider clearance question, other response laws can give the same measured forces and different travel distances. An adequately accurate distance measurement can settle clearance for the measured run. To promise clearance for other runs, establish a bound on the distance integral or justify transfer of the observations to their conditions.
+**3. Make a consequential difference observable.** To distinguish the linear and quadratic laws, compare their predictions at a maintained speed of 0.5 m/s (PHY.10). The linear law predicts 0.5 N and the quadratic law 0.25 N. With a calibrated force indication whose error is bounded by 0.02 N, their ranges are [0.48,0.52] N and [0.23,0.27] N. An indication of 0.25 N would distinguish these two under those conditions. If this force readout is needed and unavailable, [PHY.9](#phy9---construct-a-measuring-interaction-for-a-physical-distinction) helps construct it. For the wider clearance question, other response laws can give the same measured forces and different travel distances. An adequately accurate distance measurement can settle clearance for the measured run. To promise clearance for other runs, establish a bound on the distance integral or justify transfer of the observations to their conditions.
 
 **4. Check the physical transfer, then reopen only what changed.** The maintained-speed comparison informs coasting only if the instantaneous-response and material premises cover both preparations. [PHY.5](#phy5---choose-an-effective-physical-description-by-scales-and-couplings) examines a consequential wake or relaxation time if that transfer is doubtful; memory can require another state in the evolution rather than a changed coefficient. If the medium's material condition changes between force comparisons, recover its effect before treating the later indication as a test of the original candidates. Their conditional integrals remain correct; their applicability to the changed run has reopened. Neither result establishes behavior at zero speed or in a new physical regime.
 
@@ -141,7 +141,7 @@ Physical Thinking supplies methods for constructing and changing those connectio
 
 The reader may conduct an investigation, design a system, interpret a result, or work with specialists and AI. Begin with the consequence that matters. A useful outcome can be a possible construction, a conditional prediction, a bound, a failed physical premise or a next question whose answer would change the work.
 
-You need to follow what the quantities represent and what the proposed physical laws assume, or obtain an explanation of the missing contribution. The mathematical preparation depends on the chosen method: a similarity calculation, a differential evolution and a quantum measurement use different constructions. Each pattern states the preparation for its own cases. A worked solution can help a learner acquire that capability. Their work in a changed situation can show which steps they performed with the premises and help available. For a claim that the learner selected the premises, establish which choices the task left to them.
+You need to follow what the quantities represent and what the proposed physical laws assume, or obtain an explanation of the missing contribution. The mathematical preparation depends on the chosen method: a similarity calculation, a differential evolution and a quantum measurement use different constructions. Each pattern states the preparation for its own cases. Use a worked solution to follow how a physical premise enters the prediction. To see which steps a learner can perform, examine their work in a changed situation with the available help. For a claim that the learner selected the premises, establish which choices the task left to them.
 
 Use a familiar adequate law and procedure directly when they already answer the question. This language is useful when the physical account, its applicability or its connection with observation and computation still needs work.
 
@@ -198,11 +198,11 @@ Choose the physical arrangement and the acts of measurement separately. Consider
 
 ## PHY.Reference:4 - Worked connection - From an unknown resistance to a useful comparison
 
-Consider a body moving through a medium with positive speed v. The work needs to know how far it travels while slowing from 1 m/s to 0.5 m/s. Use a stipulated effective inertia of 1 kg and no other force along the motion. The proposed account treats resistance as an instantaneous function of relative speed at fixed material conditions.
+Consider a body moving through a medium with positive speed v. The work needs to know how far it travels while slowing from 1 m/s to 0.5 m/s. Take the medium at rest in the clearance frame and neglect force fluctuations during the run. Use a stipulated effective inertia of 1 kg and no other force along the motion. The proposed account treats resistance as an instantaneous function of relative speed at fixed material conditions.
 
 **Constrain before selecting a law.** PHY.4 recovers the medium, relative motion and the conditions kept fixed. In an isotropic comparison without another relevant direction, resistance opposes motion under the passivity premise, while its magnitude can retain an unknown speed dependence. A force magnitude of 1 N at 1 m/s alone leaves, among other possibilities, linear resistance D=b v and quadratic resistance D=c v². Take the corresponding candidates b=1 N·s/m and c=1 N·s²/m².
 
-**Construct evolution and obtain its consequence.** PHY.6 combines the resistance with the momentum balance and position change: m dv/dt=-D(v), dx/dt=v. MMP.10 retains these relations and their preparation. Eliminating time over the stated positive-speed interval gives dx/dv=-m v/D(v). The computation under C.29.2 can now use the two supplied integrals:
+**Construct evolution and obtain its consequence.** Combine resistance with the momentum balance and position change (PHY.6), m dv/dt=-D(v), dx/dt=v. Keep the preparation with these relations (MMP.10). Eliminating time over the stated positive-speed interval gives dx/dv=-m v/D(v). The computation under C.29.2 can now use the two supplied integrals:
 
 `distance_L = (m/b) (v_0-v_1) = 0.5 m`,
 
@@ -372,7 +372,7 @@ These constructed accounts illustrate how physical premises constrain an unknown
 
 #### PHY.4:5.1 - Restrict an unknown resistive force
 
-Seek the instantaneous mean resistive force on a body moving through a homogeneous isotropic medium at a fixed material state, in a classical three-dimensional regime. Assume the body and preparation introduce no preferred direction, relevant memory is negligible, and relative velocity w is the only varying input. These assumptions define the proposed comparison; their adequacy in a particular experiment remains a physical question.
+Seek the instantaneous mean resistive force on a body moving through a homogeneous isotropic medium at a fixed material state, in a classical three-dimensional regime. Assume the body and preparation introduce no preferred direction, relevant memory is negligible, and relative velocity w is the only varying input. For the distance travelled while slowing from 1 to 0.5 m/s (PHY.Reference §4), also neglect fluctuations about this mean and take the medium at rest in the clearance frame. Check those assumptions for the intended run.
 
 Rotating the entire relevant situation rotates w and the force together. Because there is no further directional input, `F(Qw)=QF(w)` for every spatial rotation Q. For nonzero w, rotations about w rule out a perpendicular force component. Equal-length velocities are related by rotation, so write:
 
@@ -418,7 +418,7 @@ At equal concentrations `J(a,a)=0`. Particles can continue crossing both ways at
 
 Both `J(a,b)=k1*(a-b)` and `J(a,b)=k3*(a-b)^3` satisfy the interchange condition when their constants have the corresponding units. Symmetry has not chosen between them or determined their coefficients. Directional thermodynamic claims would additionally use the physical driving potentials and the applicable dissipation law.
 
-If the passage stores no particles, the chamber particle numbers satisfy `dN1/dt=-J` and `dN2/dt=J`, preserving their sum. If appreciable particles accumulate in the passage, include its particle number and separate inlet and outlet rates. The earlier two-chamber balance then omits a relevant participant.
+If the passage stores no particles, the mean particle numbers in the chambers satisfy `dN1/dt=-J` and `dN2/dt=J`, preserving their sum. If appreciable particles accumulate in the passage, include its particle number and separate inlet and outlet rates. The earlier two-chamber balance then omits a relevant participant.
 
 Exchange and particle balance, like rotation in the preceding cases, identify a family of admissible laws and the physical conditions under which it must be revised.
 
@@ -667,7 +667,7 @@ Integrating that covariance over the two times gives
 
 At times large compared with tau, the overdamped diffusion description gives `2*D*t`. Its omitted contribution to this mean-square displacement is bounded by `2*D*tau`. This calculation states which long-time consequence the reduction preserves.
 
-Setting the mean velocity to zero and deleting the forcing instead gives no displacement spread. The unresolved bath continues to transfer random impulses after the velocity's preparation has relaxed. For the displacement distribution, retain their diffusion effect.
+Setting the mean velocity to zero and deleting the forcing instead gives no displacement spread. The unresolved bath continues to transfer random impulses after the velocity's preparation has relaxed. The covariance determines the mean-square displacement. To predict a distribution, supply the forcing law and justify the limit used.
 
 **Changed work.** Change the bath to a spatially varying temperature and ask about entropy production. The uniform-bath calculation no longer answers the question. Celani and coauthors show a further distinction: under their smooth-temperature and small-inertia conditions, the overdamped position process has the appropriate limit, while the mean rate of entropy production retains an additional positive contribution absent from the naive overdamped expression. Return to the thermodynamic observable and its limiting calculation. Position accuracy alone cannot decide that use. Their [2012 paper](https://arxiv.org/html/1206.1742v2) states the preparation and the contribution.
 
@@ -1092,7 +1092,7 @@ If a computed consequence fails, locate whether the fault is the physical princi
 
 #### PHY.7:5.1 - Represent a constraint, then move its support
 
-How does a physicist derive the motion of an object whose support limits its movement? Choose coordinates that admit exactly the allowed configurations. Recover velocity in the physical frame from that description, include the interactions that do work in the allowed motion, and derive the resulting evolution. That choice of coordinates can spare us calculating an ideal support reaction when the desired result is angular acceleration. Moving the support changes the velocity even if we keep the same angle as our coordinate.
+How does a physicist derive the motion of an object whose support limits its movement? Choose coordinates that admit exactly the allowed configurations. Recover velocity in the physical frame from that description, include interactions with a component along an allowed virtual displacement, and derive the resulting evolution. That choice of coordinates can spare us calculating an ideal support reaction when the desired result is angular acceleration. Moving the support changes the velocity even if we keep the same angle as our coordinate.
 
 A point mass m moves in a vertical plane on an ideal rigid, massless rod of length l. Its frictionless pivot is initially fixed. Gravity is uniform with acceleration g. Let theta be the angle from the downward vertical; relative to the pivot,
 
@@ -1120,7 +1120,7 @@ With pivot acceleration `X_ddot=2 m/s^2` at the same angle, the angular accelera
 
 **Changed interaction.** For the fixed pivot, add an established damping torque `Q=-b*theta_dot`, with `b>=0`. The virtual-work equation gives `m*l^2*theta_ddot+b*theta_dot+m*g*l*sin(theta)=0`. The mechanical energy has derivative `-b*theta_dot^2`. Appending this dissipative torque to a conservative scalar potential would require a different physical account. PHY.6 supplies the corresponding balance and receiving energy form; a more elaborate dissipative action is useful only when the intended work needs it.
 
-For another constrained system, ask what the support prescribes and which forces can do work in the permitted motion. A prescribed displacement can change the kinetic energy through velocity. An added dissipative force can change the work balance even when the allowed positions stay the same.
+For another constrained system, ask what the support prescribes. Identify every interaction with a component along an allowed virtual displacement, even when its power along the actual motion is zero. A prescribed displacement can change the kinetic energy through velocity. An added dissipative force can change the work balance even when the allowed positions stay the same.
 
 #### PHY.7:5.2 - Recover an interaction that energy alone would miss
 
@@ -1413,7 +1413,7 @@ The current retains the directional persistence. Eliminating it gives
 
 For times long compared with `1/(2 alpha)` and spatial variation slow enough for the current to relax, use `j approximately -D partial_x n`, with `D=v²/(2 alpha)`. The resulting diffusion equation is an approximation with physical grounds, not a consequence of fitting a bell-shaped histogram.
 
-The mean position stays zero. For the stated initial preparation, the mean-square displacement is
+The mean position stays zero. For the stated initial preparation, use the moment equation in PHY.2 §5.2 with `u = v` and `lambda = alpha`. It gives
 
 `E[x(t)²] = (v²/alpha) [t - (1-exp(-2 alpha t))/(2 alpha)]`.
 
@@ -1569,7 +1569,7 @@ The result may be a recipe: change length by one factor, forcing by another and 
 
 When the scaled equations, domains and preparation coincide, express how a solution in the comparison variables becomes a solution of the original model. Include the output scale. C.29.1 supplies that transfer argument. If the model permits several solutions, the correspondence relates the permitted solutions; identifying one realized history requires the relevant physical preparation or selection conditions. Statistical predictions require the corresponding statistical account.
 
-For a question about one output, try a weaker construction when reproducing the whole problem is unnecessary. Derive how that output depends on the settings and match the dependence needed by the question. Additional loading can reproduce total extension without reproducing local strain, as :5.2 shows. Keep the resulting comparison tied to the output it determines.
+For a question about one output, try a weaker construction when reproducing the whole problem is unnecessary. Derive how that output depends on the settings and match the dependence needed by the question. In §5.2 additional loading reproduces extension relative to length without reproducing local strain. Keep the resulting comparison tied to the output it determines.
 
 #### PHY.1:4.5 - Resolve a mismatch by its effect on the answer
 
@@ -1593,7 +1593,7 @@ The useful continuation can be a proposed experiment, a design choice, an interp
 
 ### PHY.1:5 - Archetypal Grounding
 
-The following examples derive comparisons from specified physical laws, settings and idealizations.
+Follow how the requested output determines which scale factors must agree.
 
 #### PHY.1:5.1 - Find conflicting requirements before building a smaller flow experiment
 
@@ -1714,11 +1714,11 @@ The working question is how to obtain a useful physical result after changing sc
 
 [Price's 2024 MIT course](https://live.ocw.mit.edu/courses/res-12-001-topics-in-fluid-dynamics-fall-2024/pages/essay-2-dimensional-analysis-of-models-and-data-sets-similarity-solutions-and-scaling-analysis/) emphasizes selecting a physically useful dimensionless basis and relating coefficients to competing terms. Adopt that choice in :4.3. [NASA's explanation of similarity parameters](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/similarity-parameters/) makes viscosity and compressibility consequences tangible. Apply the comparison to the effects that matter to the requested output. Differing parameters can permit a useful approximation for a more limited result.
 
-[Li et al. (2021), Spatial and temporal scaled physical modeling of fluid convection using hypergravity](https://arxiv.org/abs/2103.16028), report a way to reconcile gravity and viscosity scaling and identify limitations introduced by the apparatus. Their abstract motivates the changed-gravity alternative in :5.1. That case derives the scale factors from its stated conditions; reproducing the reported experiments requires their full apparatus method.
+[Li et al. (2021), Spatial and temporal scaled physical modeling of fluid convection using hypergravity](https://arxiv.org/abs/2103.16028), report a way to reconcile gravity and viscosity scaling and identify limitations introduced by the apparatus. Their abstract motivates the changed-gravity alternative in :5.1. In §5.1 we derive the scale factors from the stated conditions. Reproducing the reported experiments requires the full apparatus method.
 
 An alternative to a single matched comparison is reconstructing a result from several scales. [Davey and Ochoa-Cabrero (2023), section 2.2](https://doi.org/10.1007/s10665-023-10296-1), derive finite-similitude combinations under additional assumptions about scale dependence. This keeps the multiple-experiment return in :4.5 available when simple matching fails. Their higher-order construction has its own assumptions; the present method does not supply its full calculus or infer them from several measured points.
 
-The output-specific loading and changed-question cases are this publication's conceptual synthesis. Revisit the selected account when a new regime, source result or failed comparison changes a physical premise, available setting or valid approximation. New material or computation can make a previously infeasible comparison useful.
+To design a scaled experiment, derive which physical contributions must match for the requested output. If matching the entire field is infeasible, try to construct a loading that preserves the output. Identify which other predictions you lose. Revisit the selected account when a new regime, source result or failed comparison changes a physical premise, available setting or valid approximation. New material or computation can make a previously infeasible comparison useful.
 
 ### PHY.1:12 - Relations
 
@@ -1824,7 +1824,7 @@ Keep a newly revealed question when pursuing it could open useful action. The ne
 
 ### PHY.2:5 - Archetypal Grounding
 
-These constructed examples use idealized sources to obtain consequences of a known physical account and develop a proposed physical mechanism.
+Follow how the circuit carries a known coupling and how the shuttles suggest a test of an unknown mechanism.
 
 #### PHY.2:5.1 - Build the missing coupling in a mechanical/electrical analogue
 
@@ -1880,7 +1880,7 @@ M(0) = M'(0) = 0
 M(t) = (u^2/lambda)*[t - (1-exp(-2*lambda*t))/(2*lambda)].
 ~~~
 
-At short times M(t) is approximately `u^2*t^2`: particles mostly retain their direction. At long times its leading growth is `(u^2/lambda)*t`, corresponding to diffusion coefficient `D=u^2/(2*lambda)`. The source thus produces a long-time diffusion law while giving a different short-time consequence. If u and lambda both have numerical value 1 in the chosen units, M(1) is approximately 0.568 square length units, while the leading diffusion expression gives 1.
+At short times M(t) is approximately `u^2*t^2`: particles mostly retain their direction. At long times its leading growth is `(u^2/lambda)*t`, corresponding to diffusion coefficient `D=u^2/(2*lambda)`. The source recovers the leading long-time mean-square displacement of diffusion while giving a different short-time prediction. If u and lambda both have numerical value 1 in the chosen units, M(1) is approximately 0.568 square length units, while the leading diffusion expression gives 1.
 
 The first result is a conditional explanation and a candidate change of observation interval. Long-time diffusive behavior alone leaves the proposed persistence mechanism unresolved. A useful return is to compare direction correlation or early spreading when either could distinguish it from a competing mechanism. An existing measurement can suffice. If the derivation supplies the consequence the work needs, you can use it without building a shuttle apparatus.
 
@@ -1938,7 +1938,7 @@ The working question is how to construct a useful physical source when no ready 
 
 [Angelani (2016), section 2](https://arxiv.org/pdf/1601.04845), supplies a transport-and-switching construction for the second worked case. His tumble events choose a new direction, whereas lambda here counts reversals of direction. [Datta, Beta and Grossmann, version 3 of The random walk of intermittently self-propelled particles](https://arxiv.org/html/2406.15277v3), makes richer run/turn dynamics and waiting-time distributions available. Its section II supports the return when the simple switching assumption fails. The one-dimensional shuttle illustrates transport with instantaneous reversals. A material implementation or a more general active-matter model needs its own dynamics and preparation.
 
-The dimensional circuit construction and paired changed-condition uses are this publication's synthesis. Revisit a source choice when a new law, available mechanism or observed disagreement changes the correspondence or reveals a useful physical possibility.
+Build the source interaction that carries the target dependence. Derive the preparation and the correspondence. Then change an input to distinguish a transferable consequence from a proposed mechanism. Revisit a source choice when a new law, available mechanism or observed disagreement changes the correspondence or reveals a useful physical possibility.
 
 ### PHY.2:12 - Relations
 
@@ -2091,7 +2091,7 @@ For distinct radii,
 
 Take rho g=10000 Pa/m, r_1=0.1 mm, r_2=0.2 mm, h_1=0.20 m and h_2=0.15 m. The inferred pressure is 1000 Pa and s=0.10 N/m. Interpreting the first height as p=rho g h_1 would give 2000 Pa. Both narrow radii must remain within the chosen capillary approximation.
 
-Now suppose the two surfaces have different, unknown wetting conditions. The equations contain separate s_1 and s_2. The cancellation no longer determines p: two readings with three unknown quantities leave a consequential freedom. Restore the common surface condition, use useful bounds on the surface terms, or select another pressure-sensitive interaction.
+Now suppose the two surfaces have different, unknown wetting conditions. For any proposed pressure `p`, each tube would need `s_i = r_i (rho g h_i − p)`. Distinct pressures remain possible whenever their required surface terms are physically admissible. Restore the common surface condition, use useful bounds on the surface terms, or select another pressure-sensitive interaction.
 
 The reservoir premise also matters. If filling the capillary changes the pressure whose earlier value was wanted, include the reservoir-probe volume and pressure relation through PHY.6 and C.16.MR. The maintained-pressure calculation cannot by itself recover that earlier value.
 
@@ -2328,13 +2328,13 @@ The resulting distinction changes use. A continuously held voltage dissipates po
 
 #### PHY.10:5.3 - Refocus a hidden physical difference
 
-A prepared ensemble has a transverse phase signal. Consider two idealized accounts of its free decay. In account S, each member has a fixed frequency offset delta, drawn from the Lorentzian density
+Prepare the ensemble with a common initial phase of zero. Read the normalized transverse signal as the ensemble mean of `exp(i φ)`, where φ is the accumulated phase. Consider two idealized accounts of its free decay. In account S, each member has a fixed frequency offset delta, drawn from the Lorentzian density
 
 `p(delta)=Gamma/[pi (delta²+Gamma²)]`, with Gamma>0.
 
-Each phase advances by delta t. Averaging over the ensemble gives `M_S(t)=exp(-Gamma t)` for t≥0. The individual offsets remain fixed even though the mean signal decays.
+Each phase advances by delta t. Averaging `exp(i delta t)` with this density gives `M_S(t)=exp(-Gamma t)` for t≥0. The individual offsets remain fixed even though the mean signal decays.
 
-In account D, the phase instead has independent Gaussian increments with variance `2 Gamma dt` over an interval dt. This Markov dephasing gives the same free signal, `M_D(t)=exp(-Gamma t)`. The two accounts agree on this free-decay observation.
+In account D, the phase instead has independent zero-mean Gaussian increments with variance `2 Gamma dt` over an interval dt. This Markov dephasing gives the same free signal, `M_D(t)=exp(-Gamma t)`. The two accounts agree on this free-decay observation.
 
 Apply a refocusing rotation at time tau and read the signal at 2 tau. In the ideal pulse comparison, the sign of phase accumulation is reversed for the second interval. Under S, each accumulated phase becomes `delta tau-delta tau=0`; the ensemble signal returns to 1. Under D, the two intervals have independent phase increments. Subtracting them leaves variance `4 Gamma tau`, so the signal remains `exp(-2 Gamma tau)`.
 
@@ -2379,7 +2379,7 @@ The calculation, apparatus and interpretation can be developed by different cont
 
 ### PHY.10:10 - Architectural Rationale
 
-B.5.TC compares how theoretical accounts answer a working question. This method develops a physical consequence of that comparison: how a preparation or interaction can expose the disputed dependence. PHY.9 supplies an observable readout; the statistical or mathematical design uses that physically realizable relation.
+B.5.TC compares how theoretical accounts answer a working question. This method develops a physical consequence of that comparison: how a preparation or interaction can expose the disputed dependence. Use PHY.9 to design the readout. Establish what the apparatus can sense before relying on that relation in a statistical or mathematical design.
 
 Equal unperturbed responses can conceal different retained state. Changing a drive or reversing an interaction therefore supplies more than another sample of the old observation. It asks the accounts how the physical system responds to a different operation. That response can also reveal how the system might be controlled or used.
 

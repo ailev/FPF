@@ -54,7 +54,7 @@ To cite this edition: Anatoly Levenchuk, *Computational Thinking DPF*, [FPF Libr
 | 4 | [CMP.4 - Construct Computational Search with Justified Exclusions](#cmp4---construct-computational-search-with-justified-exclusions) | Stable | search; branch and bound; pruning; witness; completeness; interruption. Which alternatives can be excluded while preserving the requested answer? When can I discard an unsuccessful program that I might still extend (§4.3.1)? | MATH.20 for bounds; CMP.5 for relaxation; MMP.10 for a subject constraint formulation when needed. |
 | 5 | [CMP.5 - Bound an Optimum or Recover a Feasible Candidate through a Relaxed Problem](#cmp5---bound-an-optimum-or-recover-a-feasible-candidate-through-a-relaxed-problem) | Stable | relaxation; feasible recovery; upper and lower bounds; approximation. How can an easier problem improve or bound an answer to the original problem? | MATH.20 for comparison; CMP.4 for bounded search; CMP.8 for controlled approximation. |
 | 6 | [CMP.6 - Derive an Iterative Computational Update from Local Information](#cmp6---derive-an-iterative-computational-update-from-local-information) | Stable | local search; iterative update; neighborhood; step choice; noisy feedback; stopping. What does an admissible local change improve, and what follows on stopping? | MATH.10/.20/.21 for variation, bounds or convergence; CMP.7 for learning that needs an update. |
-| 7 | [CMP.7 - Construct a Learner from Examples and Feedback](#cmp7---construct-a-learner-from-examples-and-feedback) | Stable | learning algorithm; rule class; inductive restriction; feedback; training fit; generalization. Which rule should examples select, and what supports its further use? | CMP.4/.6 for selection or updating; MMP.7 for a modeled data source; C.11.DUA for consequential additional inquiry. |
+| 7 | [CMP.7 - Construct a Learner from Examples and Feedback](#cmp7---construct-a-learner-from-examples-and-feedback) | Stable | learning algorithm; rule class; inductive restriction; feedback; training fit; generalization. How does the learner select a rule from training examples? What warrants its use on new inputs? | CMP.4/.6 for selection or updating; MMP.7 for a modeled data source; C.11.DUA for consequential additional inquiry. |
 
 ## Part B - Control error and computational cost
 
@@ -464,7 +464,7 @@ For a yes/no-preserving decision reduction, establish both directions:
 
 `A(x) iff B(f(x))`.
 
-Then the B-answer is the A-answer. If recovery reverses or otherwise changes the returned answer, state that rule and prove the resulting correspondence. For example, one positive implication alone leaves the no branch undecided.
+Then the B-answer is the A-answer. If recovery reverses or otherwise changes the returned answer, state that rule and prove the resulting correspondence. If all we have is `A(x) implies B(f(x))`, a no for B rules out A. A yes for B leaves A open.
 
 When several queries are needed, construct the calling algorithm. State how a returned answer determines the next query and retained state, why every query is admitted, and why correct target answers lead to termination with the required A-answer. An adaptive reduction is a procedure using the solver, rather than one fixed input map.
 
@@ -737,7 +737,7 @@ For `[-2,3,-1,4,-5]`, split into `[-2,3,-1]` and `[4,-5]`. Their best sums are 3
 
 The strengthened summaries are `L=(0,1,2,3)` and `R=(-1,4,-1,4)`, ordered as `(T,P,S,B)`. The join yields `(-1,4,1,6)`. With attaining endpoints retained, it returns the segment from the second through fourth element. The user can now obtain the segment rather than merely knowing its value.
 
-**Changed condition:** suppose the wanted segment may contain at most two elements. The former crossing winner has length three. The four maxima have discarded the sums of shorter candidate suffixes and prefixes. Add prefix and suffix results indexed by permitted length, combine only lengths whose sum is at most two, and keep the same restriction on internal best segments. In this case the answer becomes 4, attained by `[4]`. For a general limit `k`, a straightforward join over length pairs costs `O(k²)`; the resource consequence can justify a different algorithm. Reusing the old four-value join would silently answer the earlier question.
+**Changed condition:** suppose the wanted segment may contain at most two elements. The former crossing winner has length three. The four retained values have discarded the sums of shorter candidate suffixes and prefixes. Add prefix and suffix results indexed by permitted length, combine only lengths whose sum is at most two, and keep the same restriction on internal best segments. In this case the answer becomes 4, attained by `[4]`. For a general limit `k`, a straightforward join over length pairs costs `O(k²)`; the resource consequence can justify a different algorithm. Reusing the old four-value join would silently answer the earlier question.
 
 #### CMP.2:5.2 - A subproblem obtained by a transformation
 
@@ -749,7 +749,7 @@ If the next use also needs coefficients `u,v` with `u*a+v*b=gcd(a,b)`, the retur
 
 Familiar syntax can make one decomposition appear inevitable. Compare its join and cost with another plausible decomposition when those differences can change the choice. Conversely, an elegant asymptotic bound can hide operations that the representation in use makes expensive.
 
-A successful example demonstrates the construction and can expose a missing case. The general result depends on the base, joining and progress arguments, with any additional assurance selected for the intended use.
+To see what crosses the split, trace which operands the join reads. For the general result, justify the base, the join and progress, then obtain any further assurance the intended use requires.
 
 ### CMP.2:7 - Conformance Checklist
 
@@ -764,7 +764,7 @@ A successful example demonstrates the construction and can expose a missing case
 
 | Misstep exposed by the method | Consequence and repair |
 | --- | --- |
-| Return only the final scalar from each part | The segment example loses crossing answers. Derive the join and retain the boundary summaries it consumes. |
+| Return only the final scalar from each part | The best segment may cross the split. Derive the join and retain the boundary summaries it consumes. |
 | Treat a changed input as a smaller input | Calls can continue indefinitely. State a well-founded decrease and check every recursive branch against it. |
 | Treat termination as affordability | An exponential call tree can terminate correctly. Count calls and local work; share repeated subproblems when useful. |
 | Keep the old summary after changing the question | A length constraint or witness request can be lost. Reconstruct what the new join needs and revise the affected result. |
@@ -952,7 +952,7 @@ Results obtained from fixed data invite overgeneralization to changing environme
 
 | Misstep exposed by the method | Consequence and repair |
 | --- | --- |
-| Key a subproblem by its position across changing inputs | The edit-distance example reuses an answer to another question. Bind the key to the input and conditions or narrow the cache's lifetime. |
+| Key a subproblem by its position across changing inputs | The same indices can name different pairs of prefixes. Bind the key to the input and conditions or narrow the cache's lifetime. |
 | Treat an in-progress entry as an answer | A cyclic dependency can return unsupported content. Keep completion explicit and supply the appropriate cycle-solving method. |
 | Discard predecessors while promising a witness | The optimum value remains but the attaining object cannot be returned. Retain choices or construct a reconstruction pass. |
 | Share effects as if they were pure calculations | Observations, updates or random dependence can change. Identify the fixed data calculation that is interchangeable. |
@@ -971,7 +971,7 @@ The mathematical identification is supplied by MATH.2, the subproblem constructi
 
 ### CMP.3:11 - SoTA-Echoing
 
-[Erickson, *Algorithms*, chapter 3](https://jeffe.web.engr.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) develops memoization, deliberate evaluation order, space saving and reconstruction of sequence-editing answers. Adopt the progression from a meaningful recurrence to distinct subproblems and their evaluation. Extend the identity question explicitly to changing inputs and effectful operations. The CAB example is a small independent derivation of that general design approach.
+[Erickson, *Algorithms*, chapter 3](https://jeffe.web.engr.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) develops memoization, deliberate evaluation order, space saving and reconstruction of sequence-editing answers. Adopt the progression from a meaningful recurrence to distinct subproblems and their evaluation. Extend the identity question explicitly to changing inputs and effectful operations. Follow the edit from CAB to AB to see why storage sufficient for a distance can lose the edit script.
 
 [Hirschberg's linear-space reconstruction](https://ics.uci.edu/~dhirschb/pubs/p341-hirschberg.pdf) is a historical counterexample to the assumption that reconstructing a sequence requires retaining a complete table. Its middle-split method also applies to edit paths. Adopt reconstruction as a choice between storage and additional calculation. Compare the costs for the input representation and machine in use.
 
@@ -1358,7 +1358,7 @@ The primary [SCIP 10.0 report](https://optimization-online.org/wp-content/upload
 
 The connection with relaxed path costs shows another use of the same construction. Here recovery is a separate route search, while the relaxed result supplies an optimistic cost.
 
-For :4.2–4.5, compare relaxation and recovery with a direct algorithm, a cheaper feasible-candidate heuristic, and an already available valid bound. Prefer the lighter construction when it supplies the required candidate or comparison. Solving a relaxation more accurately is worthwhile when a tighter bound changes the search or when its recovered candidate improves the original result enough to repay the effort. Recovery can instead lose feasibility or too much objective value, as the changed cover case shows. Reconsider the selection when a new feasible-set relation, recovery guarantee, competing construction or resource limit changes that trade-off.
+For :4.2–4.5, compare relaxation and recovery with a direct algorithm, a cheaper feasible-candidate heuristic, and an already available valid bound. Prefer the lighter construction when it supplies the required candidate or comparison. Solving a relaxation more accurately is worthwhile when a tighter bound changes the search or when its recovered candidate improves the original result enough to repay the effort. Check the recovered choice separately. In §5.1 a change can leave the relaxed bound valid and the recovered cover infeasible. Reconsider the selection when a new feasible-set relation, recovery guarantee, competing construction or resource limit changes that trade-off.
 
 ### CMP.5:12 - Relations
 
@@ -1521,7 +1521,7 @@ Compare alternatives by the quality and cost relevant to the receiving use, usin
 
 #### CMP.6:5.1 - Construct a discrete local-improvement algorithm
 
-Partition the vertices of an undirected graph into two groups to maximize the total nonnegative weight of edges crossing between groups. Start with any partition. At a vertex v, let `I(v)` be the weight of its edges to vertices in the same group and `C(v)` the weight to vertices in the other group. Flipping v changes the cut value by `I(v)-C(v)`.
+Divide the vertices of a finite undirected graph without loops into two groups, allowing an empty group, to maximize the total nonnegative weight of edges crossing between groups. Start with any partition. At a vertex v, let `I(v)` be the weight of its edges to vertices in the same group and `C(v)` the weight to vertices in the other group. Flipping v changes the cut value by `I(v)-C(v)`.
 
 Compute these differences and flip a vertex whenever its difference is positive. Each flip is an admissible partition change and strictly increases the criterion. Because there are finitely many partitions, the algorithm eventually reaches one with `I(v)≤C(v)` at every vertex.
 
@@ -1577,9 +1577,9 @@ Visible improvement can also be mistaken for sufficient progress. Retain the rel
 
 | Misstep exposed by the method | Consequence and repair |
 | --- | --- |
-| Turn an improving direction into an arbitrary finite step | The quadratic example can oscillate or diverge. Derive step extent or supply an adaptive rule with stated conditions. |
+| Turn an improving direction into an arbitrary finite step | The iterates can oscillate or diverge. Derive step extent or supply an adaptive rule with stated conditions. |
 | Stop solely because successive values barely change | A tiny step can hide a large unresolved error. Connect the stopping quantity to the result by a bound. |
-| Demand zero full gradient at a constrained optimum | The interval example is optimal with a nonzero derivative. Use feasible variations or the appropriate projected condition. |
+| Demand zero full gradient at a constrained optimum | On the stated interval the minimum at `x = 1` has derivative `−4`. Use feasible variations or the appropriate projected condition. |
 | Infer global optimality from a local stop | The neighborhood may miss a better distant candidate. Derive a global comparison or retain the local conclusion. |
 | Treat finite termination as a useful runtime bound | The finite state space or potential may be enormous. Account for encoded magnitude and work per step. |
 
@@ -1605,7 +1605,7 @@ For the smooth branch, compare a preset step with the upper-model or trial-contr
 
 For noisy feedback, :4.3.1 composes CMP.9's intervals with a finite-change decision and an error budget across adaptive proposals. It is the appropriate alternative when the receiving work needs a warranted decision about each accepted change. Its sampling can be expensive or leave equality unresolved. In :4.3.2, **adapt** the conditional expected-decrease argument and finite stationarity bound of [Bottou, Curtis and Nocedal, sections 4.1 and 4.3](https://arxiv.org/pdf/1606.04838) to obtain an executable noisy-direction procedure and its budget. This established mathematical line trades per-step improvement for an expected finite-output result. Exact information remains the simpler choice when it is affordable. Larger batches, better estimators or variance-reduction methods deserve comparison when they improve the same requested result per total work. A changed conditional mean, variance bound, feasible region or output selection reopens the affected argument.
 
-For a finite discrete neighborhood, direct gain calculation may be simpler than fitting a continuous model. The cut example derives both update and guarantee from those discrete gains. Revisit the chosen direction, acceptance or stopping rule when feedback, admissible moves or a required progress bound changes, or when another construction obtains the same required result at lower total cost.
+For a finite discrete neighborhood, direct gain calculation may be simpler than fitting a continuous model. For the cut in §5.1 flip a vertex with positive gain. To bound the final cut, sum the stopping inequalities over the vertices. Revisit the chosen direction, acceptance or stopping rule when feedback, admissible moves or a required progress bound changes, or when another construction obtains the same required result at lower total cost.
 
 ### CMP.6:12 - Relations
 
@@ -1731,7 +1731,7 @@ Give a knowledgeable reviser the original task and proposal. Ask the reviser to 
 
 **Which idea survived?** Does the revision require the distinctive feature, exclude it or leave it open? Can we meet the revised conditions both with and without the original feature? Then the revision leaves it open. In [D’Ambrosio et al., Appendix G, Table 4](https://arxiv.org/pdf/2611.11725#page=29), AAS proposes changing network architecture during training. IL-AAS also evolves the rules for changing it.
 
-Require a unit to be added halfway through training under a fixed rule. The architecture must change even though the rule never evolves. A proposal to evolve architectures between generations while changing only weights during training excludes the original operation. Neither proposal requires rules themselves to evolve.
+Test the distinction on two proposed variants. First, require a unit to be added halfway through training under a fixed rule. The architecture must change even though the rule never evolves. Second, a proposal to evolve architectures between generations while changing only weights during training excludes the original operation. Neither proposal requires rules themselves to evolve.
 
 What actually happened? Trace the architecture during training. A unit added then removed can escape a final comparison. For evolution of the rules trace their variation, selection and inheritance. The benefit of either operation needs separate evidence.
 
@@ -1753,7 +1753,7 @@ On nonnegative integer inputs, consider the two rules `f(x)=x` and `g(x)=x mod 2
 
 A learner can evaluate both rules and return the minimizing set `{f,g}`. The returned set retains the ambiguity. It can also return one rule under a declared preference, but the zero training loss alone gives no reason to prefer f over g at input 2. Their predictions there are 2 and 0.
 
-Suppose a prediction at 2 is due before its response is revealed. The two original examples leave both 2 and 0 possible. Give a point prediction under a stated selection rule, or return both if the recipient can use that answer. With a fixed noiseless target in {f, g}, an earlier observation at 3 can settle the prediction. A response of 3 selects f and predicts 2 at input 2. A response of 1 selects g and predicts 0 there. Once the response at 2 arrives, it can answer a request for the observed value and update the rule for later inputs. To evaluate the prediction, compare the answer recorded before the deadline with the response subsequently observed at input 2.
+Suppose a prediction at 2 is due before its response is revealed. The two original examples leave both 2 and 0 possible. Give a point prediction under a stated selection rule, or return both if the recipient can use that answer. With a fixed noiseless target in {f, g}, look for an input you can try in time on which the rules differ. At 3 they give different answers. A response of 3 selects f and predicts 2 at input 2. A response of 1 selects g and predicts 0 there. Once the response at 2 arrives, it can answer a request for the observed value and update the rule for later inputs. To evaluate the prediction, compare the answer recorded before the deadline with the response subsequently observed at input 2.
 
 **Changed response:** consider only the original two observations and a response of 1 at input 2. Each rule has mean squared loss 1/3 on these three observations. If an exact fit is required, revisit the two-rule family or the noiseless-target assumption.
 
@@ -1790,7 +1790,7 @@ A broad function class or large pretrained model can hide a strong inductive res
 | Use zero training error as a prediction argument | Identity and parity agree on the examples but disagree at 2. Retain the ambiguity or supply the selection basis relevant to further use. |
 | Treat an optimization formula as the learning algorithm | The chosen rule can remain unobtainable. Supply effective selection or update with its computational cost. |
 | Use feedback that the agent never receives | A bandit update can silently assume labels for unchosen actions. Match the operation to the actual observation regime. |
-| Keep eliminating candidates after the fixed-target premise fails | The threshold example leaves no survivor. Revise the treatment of noise or change and its result conditions. |
+| Keep eliminating candidates after the fixed-target premise fails | Conflicting labels at 2 eliminate every fixed threshold. Revise the treatment of noise or change and its result conditions. |
 | Assume more data or computation always resolves the failure | An inadequate family or wrong target can survive both. Locate the changed dependency before choosing more work. |
 
 ### CMP.7:9 - Consequences
@@ -2138,7 +2138,7 @@ For this three-state problem there is also an exact readout from the stated star
 
 ### CMP.9:6 - Bias-Annotation
 
-A large sample count is an easy proxy for quality. The examples instead inspect the sampling unit, correction and transition law. Their small size permits direct derivation; a large state space may require stronger analysis or a more limited conclusion.
+A large sample count is an easy proxy for quality. What did you sample, how did you correct for the choice and which law does the transition preserve? In §5 you can follow the derivations directly. A large state space may require stronger analysis or a narrower conclusion.
 
 Randomness here is an algorithmic resource. Whether a physical source or pseudorandom generator adequately supplies it depends on the claim and environment, including adversarial use.
 
@@ -2281,7 +2281,7 @@ Select conversion only when its cost and risk are justified by the expected subs
 
 #### CMP.10:4.6 - Return a usable representation and reopen it locally
 
-Return the structure, its meaningful state, read and update procedures, and the resource consequence that motivated the change. A small worked operation should expose the invariant and a consequential change should test its maintenance.
+Return the structure, its meaningful state, read and update procedures, and the resource consequence that motivated the change. Explain why updates maintain the invariant. Trace a change through to the next read to help a reader see where the invariant matters.
 
 Reconsider the choice when the query mix, update pattern, output identity, data magnitude or physical access cost changes. Preserve the abstract object and valid algorithms where they remain applicable. A newly required distinction that the old representation discarded may require returning to the source data, not merely rebuilding an index from the insufficient summary.
 
@@ -2322,7 +2322,7 @@ The bound concerns the initial table. Keeping track of which tasks are still pre
 
 ### CMP.10:6 - Bias-Annotation
 
-The examples derive the structure from mixed prefix operations or graph access. They assume a sequential computation and state their elementary costs; shared or unusual physical realizations require their corresponding conditions.
+Derive the structure from what the computation must read and what each update supplies. Even a deletion can require different stored information when it names only the item to remove. The costs here assume sequential computation. Establish the corresponding costs for other realizations.
 
 ### CMP.10:7 - Conformance Checklist
 
@@ -2521,7 +2521,7 @@ Suppose instead that the initial report already tells you which pair contains th
 
 ### CMP.11:6 - Bias-Annotation
 
-The word “impossible” can obscure the condition that makes a lower bound true. Each example states an access model and then changes a premise to construct a different result. These are algorithmic limits; interpreting a computed object as a subject property and realizing operations physically remain separate questions.
+**Which restriction did the proof use?** Change it and try constructing a procedure with the new access. To transfer an algorithmic limit, establish how the computed objects and permitted operations correspond to the subject and the physical means.
 
 ### CMP.11:7 - Conformance Checklist
 
@@ -2536,7 +2536,7 @@ The word “impossible” can obscure the condition that makes a lower bound tru
 
 | Tempting move | Failure | Useful repair |
 | --- | --- | --- |
-| Generalize from a slow implementation | Another algorithm may avoid its work. | Prove a requirement for every admitted transcript or procedure. |
+| Generalize from a slow implementation | Another algorithm may avoid its work. | For a worst-case lower bound, find a costly input for each admitted procedure. |
 | Count distinct inputs or check only pairs with a common choice | Several inputs may share an output, and different pairs may rely on different outputs. | Test whether the whole group can accept one answer. Use counting when the required outputs really are distinct. |
 | Supply an inconsistent adversary | No admitted input could produce its replies. | Retain a nonempty compatible input family. |
 | Fix randomness, then choose a different hard input for each seed | This can miss a successful randomized algorithm. | Use one prior input distribution or a valid coupled argument. |
@@ -2879,7 +2879,7 @@ Locate where the reported execution or answer became impossible. Restore the dis
 
 Recompute affected dependencies and reuse results whose inputs and interpretation remain valid. An outer approximation must still cover the required original behaviors. To establish that it refines the previous approximation, also check that each behavior it now permits, read in the earlier terms, was permitted before. If the change rules out the reported path but admits a new one elsewhere, the new approximation can still settle the property in question. A separate exclusion proved with the earlier sound approximation can still be used within its scope. For an inner approximation, check that the witnesses used for the claim have compatible realizations in the original process.
 
-Choose further refinement by what it can change in the receiving work. A coarse result can settle the question. A real counterexample changes the original construction or its allowed use; improving the analyzer cannot make that execution disappear. When refinement remains too costly or inconclusive, return the unresolved property and the condition under which another calculation or direct execution would help. C.11.DUA governs the worth of that additional work.
+Choose further refinement by what it can change in the receiving work. A coarse result can settle the question. If a permitted execution violates the property, report it. To enforce the property, revise the computation or restrict its use. Refining the analysis cannot exclude a real violation. When refinement remains too costly or inconclusive, return the unresolved property and the condition under which another calculation or direct execution would help. C.11.DUA governs the worth of that additional work.
 
 ### CMP.13:5 - Archetypal Grounding
 
@@ -2954,7 +2954,7 @@ The result depends on the original semantics and on the abstract operations, eva
 
 The construction combines two methods of thinking: choose a mathematical account of possible states, then build an effective algorithm on that account. MATH.2's quotient preserves specified operations independently of representative. Here a summary may deliberately combine different successors, so its justification is inclusion of possibilities rather than equality of returned classes. MATH.18 supplies the direction-sensitive comparison between accounts.
 
-The examples expose three distinct causes of lost information: incompatible representatives in a path, extrapolation across iteration, and discarded correlation. Their repairs act on the abstraction and its algorithm. The physical or organizational interpretation of the original state system remains a separate subject correspondence.
+Find the first step where a needed distinction disappears. Did we join incompatible representatives along a path, widen a set across iterations or discard a correlation? Repair the abstraction or the algorithm there. Establish the physical or organizational interpretation separately.
 
 ### CMP.13:11 - SoTA-Echoing
 
@@ -3111,7 +3111,7 @@ If A and B both read 0, A can succeed first; B's stale attempt fails. B then rea
 
 A sender requests that a receiver add 5 to a stored counter. Initially the counter is 0. Messages may be lost or duplicated; the receiver continues running and retains its state. The receiver performs the addition, but the reply is lost. Blindly repeating the addition can leave 10 even though the sender requested one increment.
 
-Give the logical request an identifier `k` that is not reused while an old request or reply with that identifier can still arrive. The sender retries the same pair `(k, add 5)`. At the receiver, process the following as one atomic state transition:
+Assign a fresh identifier `k` before the first transmission of each logical request. Retry the original pair `(k, add 5)`. At the receiver, process the following as one atomic state transition:
 
 ```text
 if k is already in completed:
@@ -3123,7 +3123,7 @@ else:
 send reply(k, result)
 ```
 
-Only the state-changing conditional must be atomic; sending the reply can occur afterward. The first request changes the counter to 5 and stores `completed[k]=5`. Every duplicate returns 5 without another addition. The invariant relates a remembered identifier to its one committed effect. It depends on the same identifier denoting the same request payload.
+Only the state-changing conditional must be atomic; sending the reply can occur afterward. The first request changes the counter to 5 and stores `completed[k]=5`. Every duplicate returns 5 without another addition. The invariant relates a remembered identifier to its one committed effect. Two separate requests to add 5 need different identifiers even though the payloads coincide.
 
 At-most-once effect needs no promise that a message is eventually delivered. To promise a returned answer as well, suppose the sender keeps retrying, delivered requests are eventually processed, and each direction is a fair-loss channel: a message sent infinitely often is delivered infinitely often. The receiver answers each delivered request. These conditions ensure a reply eventually arrives. The result is a delivery-and-processing argument, not a deadline.
 
@@ -3181,7 +3181,7 @@ Coordination can add waiting, retries, retained state or stronger primitives. So
 
 Mathematical composition supplies an operation for combining descriptions. Computational composition must also establish how the resulting process runs and what other processes can observe. Interference makes a component's admissible context part of its meaning.
 
-The counter, retry and resource-order cases construct three different repairs: conditional atomic change, identity across repeated communication, and removal of cyclic acquisition. Their shared method is to expose the missing interaction, construct the coordinating steps and retain separate arguments for allowed histories and progress. Modeling a working Method with these operations can sharpen a methodological comparison, but the modeled operations still need a justified correspondence to the actual work.
+Which interaction can defeat the result? For an interleaved update, make the conditional change atomic. For retried messages, preserve the identity of the request. For cyclic acquisition, impose a common order. Justify allowed histories and progress separately. To use this reasoning in a comparison of working methods, establish where the corresponding interactions occur.
 
 ### CMP.14:11 - SoTA-Echoing
 
@@ -3377,7 +3377,7 @@ Changing the question to evaluation alone makes the seven-body composition suffi
 
 #### CMP.15:5.2 - Assemble and run the contributions with exact keys
 
-The following Python 3 example is a complete small realization for finite, well-formed expression trees. Tuple tags stand for already parsed constructors. It has no parser, effects, method replacement or static type checking. Environments are maps from names to integers; missing names raise `UnboundName`. Set-valued results are compared by membership.
+The following Python 3 implementation handles finite, well-formed expression trees within the available recursion and memory limits. Tuple tags stand for already parsed constructors. It has no parser, effects, method replacement or static type checking. Environments are maps from names to integers; missing names raise `UnboundName`. Set-valued results are compared by membership.
 
 Each contribution is a sequence of explicit bodies. The assembler copies them into a private table, rejects repeated keys and checks any declared required pairs before invoking a handler.
 
@@ -3636,7 +3636,7 @@ The receiving composition bounds the promise. Requiring every possible pair woul
 
 Exact-key dispatch is the simplest realization in the executable example because it makes absence, conflict and preservation easy to inspect. Subtyping and algebraic interfaces can remove other burdens but require their own resolution or typing conditions. The method therefore selects guarantees independently of binding time.
 
-The semantic rule remains necessary under every realization. The wrong free-variable body passes ordinary type, presence and uniqueness checks in both examples. The explicit derivation and binding variations supply what those checks omit. CMP.12 remains the source of interpretation construction; this method organizes independently supplied extensions of that construction. CMP.14 becomes necessary when effects or changing visible methods alter the composed observations.
+The semantic rule remains necessary under every realization. The Python assembly accepts the wrong body, which returns a set. In the typed version even the wrong union has the required type. Trace which names the binder covers to decide which variables remain free. CMP.12 remains the source of interpretation construction; this method organizes independently supplied extensions of that construction. CMP.14 becomes necessary when effects or changing visible methods alter the composed observations.
 
 ### CMP.15:11 - SoTA-Echoing
 
@@ -3776,7 +3776,7 @@ Finish with the usable units and operations, their construction, the reason thei
 
 A text is a finite sequence of opening and closing parentheses. The required answer is whether its parentheses are balanced: every prefix has at least as many openings as closings, and the totals agree at the end. The text arrives as independently obtained fragments, which must be combined in their original order.
 
-The first proposal records only whether each fragment is balanced. It fails on the fragments `(()` and `())`: neither is balanced alone, while their concatenation `(()())` is balanced. Requiring every fragment to be balanced would change the admitted splits rather than solve the original problem.
+The first proposal records only whether each fragment is balanced. Neither `(()` nor `())` is balanced alone. In that order the concatenation `(()())` is balanced. In reverse order a closing parenthesis is unmatched in the first fragment. The same two local answers allow different answers for the whole. Requiring every fragment to be balanced would change the admitted splits rather than solve the original problem.
 
 Recover what the whole needs from a fragment. Treat an opening as `+1` and a closing as `-1`. Let `d` be the total change in balance and `m` the minimum of all prefix balances, including the empty prefix with balance zero. The pair says both where the fragment leaves a caller's balance and how far below that starting balance it can go. For a caller entering with balance `b`, the fragment never becomes negative exactly when `b + m >= 0`; its ending balance is `b + d`.
 
@@ -3830,7 +3830,7 @@ A service grants permission to use at most `K` resource slots at once, where `K`
 
 Exposing `read_count` and `write_count` leaves each client to reconstruct admission and release. A more useful unit is the grant service itself, with `acquire` and `release(ticket)` operations. In an initially sequential model, retain a set `active` and a monotonically increasing ticket number. `acquire` returns `Busy` if `len(active) == K`; otherwise it obtains a fresh ticket, adds it to `active` and returns it. `release` removes a ticket only if it is active, otherwise reports that no active grant matches it. The ticket, rather than an unqualified decrement, identifies what can be released.
 
-Initialization establishes `active = {}`. An admitted acquisition changes its size from a number below `K` to at most `K`; release cannot increase it. Thus every permitted sequence preserves `0 <= len(active) <= K`. Fresh tickets ensure that a delayed second release of an old grant cannot release a later grant. The sequence `acquire -> 0`, `release(0)`, `acquire -> 1`, `release(0)` leaves ticket 1 active: the final release reports no matching active grant.
+Initialization establishes `active = {}`. An admitted acquisition changes its size from a number below `K` to at most `K`; release cannot increase it. Thus every permitted sequence preserves `0 <= len(active) <= K`. Fresh tickets ensure that a delayed second release of an old grant cannot release a later grant. For `K ≥ 1`, the sequence `acquire -> 0`, `release(0)`, `acquire -> 1`, `release(0)` leaves ticket 1 active: the final release reports no matching active grant.
 
 This is a safety argument for the stated operations. It does not establish that a waiting caller eventually receives permission; that requires available releases and a selection policy. Nor does it settle retry after a lost acquisition reply. If the required behavior gives one grant per logical request, request identity and the retry protocol must be added through CMP.14. The old operations still explain their narrower behavior but not that stronger service.
 
@@ -3877,7 +3877,7 @@ The burden is designing and maintaining the boundary, its operations and their g
 
 ### CMP.16:10 - Architectural Rationale
 
-The intended whole constrains the units, and attempted composition tests that choice. This makes synthesis and abstraction mutually informative without identifying them. The fragment example constructs a new summary from the observation needed at the join; the grant example constructs an operation boundary from a continuing state condition. A general claim follows only after the allowed constructions and their preservation grounds have been established.
+To choose a unit, derive what its neighbours must know or be able to do. At a fragment join, the caller needs the balance change and the worst prefix deficit. In the grant service, the capacity limit requires the check and the grant to act as one step. Try composing the units again. Where does an interaction still escape the description? Justify preservation for the full range of permitted compositions.
 
 Choosing a data structure is a serious alternative when the operations are already adequate; CMP.10 supplies it. Recursive decomposition is useful when subproblems and sufficient returns yield a finite answer; CMP.2 supplies that construction. Direct validation of a complete candidate can be cheaper than restricting every intermediate state. The present method is needed when units and operations must change together to make the whole obtainable or its repeated use tractable. CMP.13's approximate analysis can help establish a property, but it has a different result from the computational interface being designed.
 
