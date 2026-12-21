@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 21 December 2026 — What has to stay the same?
+
+We can learn one way to reason across schools. Within a single use, which premises have to concern the same thing?
+
+* [Find what makes the argument work](https://fpf.tools/C.39.SMS:4.3). Give a repeated term two names. Which conclusions survive if the two can vary independently? [Apply this to synthesis itself](https://fpf.tools/C.39.SMS:5.1). How could a community use knowledge that no member has in full?
+* [Compare continuations from the situation already reached](https://fpf.tools/C.43:4.7). Distinguish the starting situation, the reference for a gain and the best opportunity displaced. Derive when a more informative policy scores better despite a higher expected cost.
+* [Use notation to discover a missing operation](https://fpf.tools/B.5.MPC:4.3). A change of zero can leave both readings correct and the inferred motion wrong. [Derive what to observe or change in the device](https://fpf.tools/B.5.MPC.R:5.4). [Recover the common argument](https://fpf.tools/Library.Reference:6.2.1).
+
 ## 21 December 2026 — What can I now do in one move?
 
 What led me to devise a method? What would let someone else change it? An operation I take for granted can be the very thing we still need to invent.
