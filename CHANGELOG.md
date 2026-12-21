@@ -2,6 +2,15 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 21 December 2026 — What else does this choice commit us to?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/9c36962c6aa02f5e6e475f0b05f67e9c00e3e23b/CHANGELOG.md#L5-L15) asked which distinctions we need to invent a test. [Now let another investigator choose how to judge the tests](https://fpf.tools/Library.Reference:1.1.2). Can you still decide what to record on your own? Work forwards from the freedom you offer, or back from the first case where it would cost you the result.
+
+* [Before shortening an account or withdrawing a tool](https://fpf.tools/Library.Reference:1.1.7), try the omissions together. Even if every case still has a solution, you may lose the clue you need to choose it. [Find which losses together would do that](https://fpf.tools/C.40.OP:4.4.1). If the clue disappears on handover, check whether the same later rule will work across the earlier choices.
+* [When partners need freedom to adapt](https://fpf.tools/Library.Reference:1.1.8), derive which preparations leave room for which continuations. [Start from the options you need on either side](https://fpf.tools/C.32.LCA:4.4) and find two lists neither side can enlarge on its own. A private cue to one partner may free the other to do more.
+* [Before attributing a gain to a practice](https://fpf.tools/Library.Reference:1.1.9), change the rates and the mix of participants in both orders. Include people who gained access through the change. [Which results can share a counter](https://fpf.tools/C.16.IR:4.4.1) depends on which mixes you will compare and whether you need a rate or just a verdict.
+* [Before rewarding a higher score](https://fpf.tools/Library.Reference:1.1.10), follow the approvals it would force. [Derive the least the rule must accept](https://fpf.tools/E.13:4.5.1). Two local approvals can admit a case a joint decision would exclude. If the work itself improves, check what others could now do to earn the same report. A record of two good tests can still hide who devised them.
+
 ## 21 December 2026 — What can we learn once across schools?
 
 “What has to stay the same?” asked which premises must concern the same thing. Now ask what could still differ. A reviewer can seek a study that separates two explanations, a designer can devise the missing comparison, and a teacher may need to leave that choice to the learner. [Build their common argument](https://fpf.tools/C.39.SMS:4.2) and [turn it on the method of synthesis itself](https://fpf.tools/C.39.SMS:5.1).

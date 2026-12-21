@@ -1241,7 +1241,7 @@ The model determines which comparisons are useful. A paid block, reserve or comm
 
 Reconcile the components to the total. Keep a residual visible if the model or observations cannot explain it. When more detail explains a component, replace that parent component with its subdivisions in the total; do not count both. A smaller decomposition is sufficient when further separation cannot change the response.
 
-Preserve the original plan or forecast when that is the comparison being explained. A reference account recalculated at actual volume helps locate a difference; it does not retroactively change what was originally expected. A later revised forecast is a separate comparison with its own information basis.
+Preserve the original plan or forecast when that is the comparison being explained. A reference account recalculated at actual volume helps locate a difference; it does not retroactively change what was originally expected. A later revised forecast is a separate comparison with its own information basis. If another mix could reverse the conclusion, [which differences can the totals still explain?](https://fpf.tools/Library.Reference:1.1.9)
 
 #### MA.7:4.3 - Test the explanation behind the arithmetic
 
