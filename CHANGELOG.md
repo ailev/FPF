@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 21 December 2026 — What can I now do in one move?
+
+What led me to devise a method? What would let someone else change it? An operation I take for granted can be the very thing we still need to invent.
+
+* [Build a family of methods](https://fpf.tools/C.39:4.3.4). Find which choices recur together. Try making them one operation, then open it up where a new question requires a choice inside it. [Distinguish a change of paradigm](https://fpf.tools/Library.Reference:7.3.3) from a change of notation, computational model or physical means.
+* [Follow the capacity to vary](https://fpf.tools/C.40:4.2.5). Learning can change which lineages continue even when the learned change itself disappears. Separate the effects of contribution, development and a new judgement of the same material. [Trace a change across groups](https://fpf.tools/C.36:4) and [find where an improvement enters the next one](https://fpf.tools/C.40.OD:4.9).
+* [See why a new skill can make a wrong rule easier to learn](https://fpf.tools/E.23.CDI:4.2.2). [Apply the same inquiry to a synthesis](https://fpf.tools/C.39.SMS:5.1). Can another practitioner recover the choices that let two schools work together?
+
 ## 21 December 2026 — What can we learn once across schools?
 
 Several schools can contribute to a method while leaving you to learn each explanation separately. What could you derive in each school's own terms from one account?
