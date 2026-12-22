@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — Can I learn from a change and still try another?
+
+[Previously](https://github.com/ailev/FPF/blob/622724ea01b9597ad49a71b11ee47d856591d315/CHANGELOG.md#L5-L7) we turned an action into a question. [What if asking spoils the next attempt?](https://fpf.tools/B.5.QD:4.2.2) [Keep what you learn and recover the choice](https://fpf.tools/C.39:4.3.4.3). This tells a designer [which settings can be changed freely](https://fpf.tools/C.37.MM:4.4), a researcher [where to restart a comparison](https://fpf.tools/C.40:4.7) and an author [when to reconsider exclusions as well as categories](https://fpf.tools/C.39.SMS:4.6). [What would let a successor invent another trial?](https://fpf.tools/Library.Reference:7.3.3.2)
+
 ## 22 December 2026 — What can I ask when everything works?
 
 [Previously](https://github.com/ailev/FPF/blob/4285082fef323a93a1483f847984505fa719e479/CHANGELOG.md#L5-L7) we worked back from a correction. Even without one, [turn a familiar operation into a new question](https://fpf.tools/B.5.QD:4.2.2). What could you tell after taking that step? When today’s answers agree but tomorrow’s would differ, [find out whether you can anticipate the difference](https://fpf.tools/C.40:4.6). A synthesis author can [combine one school’s operation with another’s observation](https://fpf.tools/C.39.SMS:4.3) and [derive what to retain when revising a review](https://fpf.tools/C.39.SMS:4.6). [Which new questions could you devise by thinking differently?](https://fpf.tools/Library.Reference:9.4.6)
