@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — Which way of thinking should I learn?
+
+[Previously](https://github.com/ailev/FPF/blob/4d32e969f2e96638b4d659020faa63d944a80d7e/CHANGELOG.md#L5-L7) we asked how to try another method. How could I [invent a family of them](https://fpf.tools/Library.Reference:7.3.3.3), even working alone? [Choose what to work on](https://fpf.tools/C.39:4.3.4.4). Follow a change forward, bring the question back or build the connection into the work. Derive [what to compute](https://fpf.tools/C.29.2:4.3), [what can already be done](https://fpf.tools/C.29.3:4.3), [what to retain for a future discovery](https://fpf.tools/C.40:4.2) and [which contribution to seek in another school](https://fpf.tools/C.39.SMS:4.2). [What can a successor still invent and pass on?](https://fpf.tools/Library.Reference:9.3.2.2)
+
 ## 22 December 2026 — Can I learn from a change and still try another?
 
 [Previously](https://github.com/ailev/FPF/blob/622724ea01b9597ad49a71b11ee47d856591d315/CHANGELOG.md#L5-L7) we turned an action into a question. [What if asking spoils the next attempt?](https://fpf.tools/B.5.QD:4.2.2) [Keep what you learn and recover the choice](https://fpf.tools/C.39:4.3.4.3). This tells a designer [which settings can be changed freely](https://fpf.tools/C.37.MM:4.4), a researcher [where to restart a comparison](https://fpf.tools/C.40:4.7) and an author [when to reconsider exclusions as well as categories](https://fpf.tools/C.39.SMS:4.6). [What would let a successor invent another trial?](https://fpf.tools/Library.Reference:7.3.3.2)
