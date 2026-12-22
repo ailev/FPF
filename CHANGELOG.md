@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — How can I change a search that keeps succeeding?
+
+[What kept the result right?](https://fpf.tools/Library.Reference:9.1.1.1) Was anything corrected? If so, [use the correction to invent another method](https://fpf.tools/C.39:4.3.4.4). Otherwise [vary what has always worked](https://fpf.tools/C.40:4.6). [Choose what to keep](https://fpf.tools/C.40:4.2) so another investigator can develop a rival and compare the two. [Can the next synthesis author discover what your explanation left to a specialist?](https://fpf.tools/C.39.SMS:4.6.1)
+
+[Previous edition on separating changes that can stand alone](https://github.com/ailev/FPF/blob/c744398eb0c3b88f94d50bad0ee2d75b509ef8c4/CHANGELOG.md#L5-L7)
+
 ## 22 December 2026 — Which changes should reach practitioners together?
 
 [Previously](https://github.com/ailev/FPF/blob/ee3cbde7297ce8a02f8e733674c94b0f711e3b19/CHANGELOG.md#L5-L7) we considered how to devise methods. When changing them, [which choices can we leave to separate designers](https://fpf.tools/C.31:4.1.1)? [Find what practitioners can adopt separately and compare release sizes](https://fpf.tools/C.32.MWA:4.3.1). The same method can survive a change that makes its [explanation unreachable](https://fpf.tools/E.8.ML:4.3.1). See [what follows for FPF](https://fpf.tools/E.4.FPF:4.1) and [where to start in another practice](https://fpf.tools/Library.Reference:10.1). Before relying on a calculation, [check what the move to a concrete problem has already settled](https://fpf.tools/C.39.QR:4.2).
