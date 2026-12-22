@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — What can I ask when everything works?
+
+[Previously](https://github.com/ailev/FPF/blob/4285082fef323a93a1483f847984505fa719e479/CHANGELOG.md#L5-L7) we worked back from a correction. Even without one, [turn a familiar operation into a new question](https://fpf.tools/B.5.QD:4.2.2). What could you tell after taking that step? When today’s answers agree but tomorrow’s would differ, [find out whether you can anticipate the difference](https://fpf.tools/C.40:4.6). A synthesis author can [combine one school’s operation with another’s observation](https://fpf.tools/C.39.SMS:4.3) and [derive what to retain when revising a review](https://fpf.tools/C.39.SMS:4.6). [Which new questions could you devise by thinking differently?](https://fpf.tools/Library.Reference:9.4.6)
+
 ## 22 December 2026 — How could I have noticed that for myself?
 
 [Previously](https://github.com/ailev/FPF/blob/796483ef63b197dd502b5025f063656607e797a8/CHANGELOG.md#L5-L7) we asked which decisions to revise together. Now [work back from a correction](https://fpf.tools/C.39:4.3.4) to what could have led you to question a decision. Use the difference between starting an inquiry and knowing its answer to [write a note you can find](https://fpf.tools/B.5.WN:4.4), [take over a choice from a helper](https://fpf.tools/E.23.CDI:4.2.1), [find another school](https://fpf.tools/C.39.SMS:4.5.1) and [decide when to seek advice during search](https://fpf.tools/C.40:4.10). [What can the next practitioner learn to do independently?](https://fpf.tools/Library.Reference:9.3.2.2)
