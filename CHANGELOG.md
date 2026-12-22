@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — Will the same sign work with a new partner?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/8e40339cbe88178d220bdc428439b142b773a1ba/CHANGELOG.md#L5-L9) showed how [selection can suggest a rival explanation](https://fpf.tools/Library.Reference:9.3.2.2.1). Now ask [what the partners learned to do together](https://fpf.tools/Library.Reference:7.3.3.1). A reply can correct an action today and change how someone reads the same sign tomorrow.
+
+[Could a record of objections replace a critic?](https://fpf.tools/Library.Reference:9.1.1.1) Change the inventor’s reply. Who can still devise the test it calls for? In teaching, [decide who should get the cue and when](https://fpf.tools/Library.Reference:9.3.2.1).
+
 ## 22 December 2026 — What can successors discover from our successes?
 
 [The preceding edition](https://github.com/ailev/FPF/blob/8c629dde30dfc75ef15a48ec82313a90a6e018de/CHANGELOG.md#L5-L9) asked who devised a comparison. Now [work back from who selected the material](https://fpf.tools/Library.Reference:9.3.2.2) to an explanation you might have missed. An editor can hide how one person chose and give away the answer to the next.
