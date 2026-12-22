@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — How could I have noticed that for myself?
+
+[Previously](https://github.com/ailev/FPF/blob/796483ef63b197dd502b5025f063656607e797a8/CHANGELOG.md#L5-L7) we asked which decisions to revise together. Now [work back from a correction](https://fpf.tools/C.39:4.3.4) to what could have led you to question a decision. Use the difference between starting an inquiry and knowing its answer to [write a note you can find](https://fpf.tools/B.5.WN:4.4), [take over a choice from a helper](https://fpf.tools/E.23.CDI:4.2.1), [find another school](https://fpf.tools/C.39.SMS:4.5.1) and [decide when to seek advice during search](https://fpf.tools/C.40:4.10). [What can the next practitioner learn to do independently?](https://fpf.tools/Library.Reference:9.3.2.2)
+
 ## 22 December 2026 — What should change together?
 
 [Previously](https://github.com/ailev/FPF/blob/8ad8b02cf9829ff9f53603a43fe6dd233293a54a/CHANGELOG.md#L5-L7) we asked what choices a design leaves open. [Decide what to share](https://fpf.tools/C.39:4.3.4) while developing it. [One argument can explain two methods](https://fpf.tools/C.39.SMS:4.6) even when their users must decide separately. [Prepare a new variation](https://fpf.tools/C.40:4.11) without changing the current result. Which changes will still be possible [after translation](https://fpf.tools/Library.Reference:7.3.3)? [What should selection preserve and what should you teach a successor to devise?](https://fpf.tools/Library.Reference:9.1.1.1)
