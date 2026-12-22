@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — Can successors change the search itself?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/505994c15d24ba07e821fba8f6ca7583a24a0c5d/CHANGELOG.md#L5-L9) asked how partners learn to read a sign. [Start with two successful pairings](https://fpf.tools/Library.Reference:9.1.1.1). What did the test supply for the design, or the teacher for the learner? [Devise a comparison](https://fpf.tools/C.40:4.2) by changing one contribution. [Replace a missing sign](https://fpf.tools/Library.Reference:7.3.3.1), [reopen selection](https://fpf.tools/C.40.OD:4.9) and work out [who can now choose the next problem](https://fpf.tools/C.40.NP:4.3). [Passing on the comparison](https://fpf.tools/C.36.RP:4.4) can still leave its invention to the previous teacher.
+
 ## 22 December 2026 — Will the same sign work with a new partner?
 
 [The preceding edition](https://github.com/ailev/FPF/blob/8e40339cbe88178d220bdc428439b142b773a1ba/CHANGELOG.md#L5-L9) showed how [selection can suggest a rival explanation](https://fpf.tools/Library.Reference:9.3.2.2.1). Now ask [what the partners learned to do together](https://fpf.tools/Library.Reference:7.3.3.1). A reply can correct an action today and change how someone reads the same sign tomorrow.
