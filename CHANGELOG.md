@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — What should change together?
+
+[Previously](https://github.com/ailev/FPF/blob/8ad8b02cf9829ff9f53603a43fe6dd233293a54a/CHANGELOG.md#L5-L7) we asked what choices a design leaves open. [Decide what to share](https://fpf.tools/C.39:4.3.4) while developing it. [One argument can explain two methods](https://fpf.tools/C.39.SMS:4.6) even when their users must decide separately. [Prepare a new variation](https://fpf.tools/C.40:4.11) without changing the current result. Which changes will still be possible [after translation](https://fpf.tools/Library.Reference:7.3.3)? [What should selection preserve and what should you teach a successor to devise?](https://fpf.tools/Library.Reference:9.1.1.1)
+
 ## 22 December 2026 — Can I specify what I need by describing the tests?
 
 [Previously](https://github.com/ailev/FPF/blob/b6766d4c804f33f950c4f4fa7d403b44edae62ee/CHANGELOG.md#L5-L7) we showed how to invent a trial that distinguishes two explanations. Now [start from the tests](https://fpf.tools/C.39.RQ:4.1.1) and work out what a designer can still choose. [An extra input](https://fpf.tools/Library.Reference:9.1.1.1) can let a rule respond differently where the old design forced the same answer. [Reconsider the checks](https://fpf.tools/B.5.RR:4.3) when widening the search. Which failure can now pass, and which useful alternative might the revised test exclude?
