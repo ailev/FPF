@@ -80464,25 +80464,7 @@ C.30.TFS-REL governs only the bounded architecture use of the selected TFS or TF
 
 Use this pattern when modularity or reusable-structure language is doing work in an architecture discussion and the practitioner needs to know which few characteristics matter, what repair follows, and whether any measurement or comparison is admissible.
 
-First identify the few characteristics that matter to the architecture question, the observed difficulty and any needed repair. An adequate ordinary account can finish; `ModularityVectorLite` offers a compact way to retain it:
-
-```text
-ModularityVectorLite:
-  describedHolonRef:
-  architectureQuestion:
-  intendedArchitectureUse:
-  claimScopeRef?: U.ClaimScope
-  qualificationWindowRef?:
-  architectureClaimRef?:
-  selectedStructureRefs:
-  structureKindRefs:
-  liveCharacteristics:
-  observedProblem:
-  repairDirection:
-  relatedClaimPatternLocatorsIfClaimed:
-  nonAdmissibleOverread?:
-  stopCondition:
-```
+**Which decisions can I leave to separate designers?** Start with the freedom each needs and the function they must preserve together. A [combination that defeats that function](https://fpf.tools/C.31:4.1.1) can reveal a missing interface or force a common decision. For a diagnosis, retain the few characteristics that change the repair. Section 4.1 gives the optional `ModularityVectorLite` form.
 
 For the first diagnostic move, select the characteristics needed to explain the observed problem and choose the next warranted repair. Keep this first inquiry small while preserving every distinction that changes that move. A bounded report-only proxy can be a sufficient result.
 
@@ -80560,13 +80542,31 @@ ModularityVectorLite:
       claimUseClass:
       forbiddenOverread?:
   observedProblem:
+  repairDirection:
   relatedClaimPatternLocatorsIfClaimed:
+  nonAdmissibleOverread?:
   stopCondition:
 ```
 
 A diagnosis can finish a request to locate a modularity problem. If the commission asks which change would reduce service or qualification work, compare the work required with and without the change for the same required service under comparable external conditions. Keep a fixed installed fleet when the commission fixes it. Where an alternative changes the fleet or the number of service calls, include the work that actually follows from each arrangement. An identified repair supplies a candidate for that comparison.
 
 `relatedClaimPatternLocatorsIfClaimed` locates a governing pattern; it supplies neither the claim nor its grounds. Further use needs the subject, assertion and applicable rule. Rule identity is required only under section 4.3. Architecture scale-preference claims use `C.31.ASAP`.
+
+##### C.31:4.1.1 - Which choices can remain independent?
+
+**Choose a boundary by what can change on either side.** Name the function, who relies on it, the conditions of use and what each designer may vary. Take a change on one side. What must the other still receive? Try stating that promise without disclosing how the first side meets it. If a recipient must revise a choice, find out why. Can a stable interface carry the missing distinction? Can an alternative supply the need? Compare those repairs with making the choice together.
+
+**Cohesion and coupling.** For functional cohesion, name the capability a module supplies. Which parts must cooperate to provide it? If a part serves only a different purpose, try separating it. If several purposes share one changeable decision, try keeping that decision in one place. For coupling, identify whose change takes away which options from whom, through which dependence and under what conditions. A shared premise can force two teams to recheck their decisions even when both may retain their designs. For the same proposed changes compare the options lost, decisions to reopen and work to redo, including work transferred outside the boundary ([C.32.ACS §4.2](https://fpf.tools/C.32.ACS:4.2)). Keep the sets when their members matter. For counts, fix the units, changes and exposure. Density by relation type (§4.5) can locate an inquiry. Merging everything eliminates external edges even if every substitution now requires qualifying the whole.
+
+**If every supported choice is to remain available**, can the designers freely combine their choices? Keep the common conditions fixed. Take a complete design known to work for each choice and try combining the chosen parts. One incompatible mix defeats independence. To find the finest disjoint grouping that preserves all choices, take a finite set of decisions. You need a way to find an unsupported mix or establish that none exists and to decide whether a partial choice has any acceptable completion.
+
+1. Begin with a separate group for each decision. A group's options are exactly the combinations within it that occur in acceptable whole designs.
+2. Find a mix with no acceptable completion. Drop one group's choice whenever the rest still have no completion, allowing the dropped choice to vary freely. Stop when dropping any remaining choice permits a completion.
+3. Join the remaining groups. Any split would let each side take its part of this conflict from an acceptable design. Independent selection would recreate the conflict. Repeat with the joined options until all mixes work. Each join was necessary and each reduces the number of groups.
+
+**From a complete finite list.** Use one row per distinct combination of the selected decisions in acceptable designs. Count it once however many implementations realize it. If the implementation itself changes what the others may do, include that difference among the decisions or fix it in the conditions. With at least one row, multiply the counts of distinct options per group, stopping once the product exceeds the row count. Equality proves free combination because each row contributes a different mix. To find a missing mix without listing them, add one group at a time. Among rows matching the choices so far, select a missing option if there is one. Otherwise take an option with fewer matching rows than the product of the remaining counts. Such a shortage must persist in at least one branch. Use the same list to check completions.
+
+A log of successful trials rarely gives that complete list. Use the conditions for acceptable changes to prove compatibility or exhibit a conflict. Keep uncertain combinations open. For one workable arrangement, a restricted menu or an [order of adoption](https://fpf.tools/C.32.MWA:4.3.1), the designers may need much less freedom.
 
 #### C.31:4.1a - Filled `ModularityVectorLite`
 
@@ -80845,6 +80845,8 @@ The pattern rejects a single complexity or modularity score because selected hea
 
 | Source or practice | Currentness or lineage use | Adopt and adapt for C.31 | Rejected overread | Practitioner implication |
 | --- | --- | --- | --- | --- |
+| [Parnas on decomposition](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html) | Information hiding, historical design principle. | Locate the decision others need freedom from. | A named interface can still leak the decision. | Try changing it while the recipient keeps its choices. |
+| [Olteanu, Koch and Antova, §6.1](https://www.cs.cornell.edu/~lantova/papers/icdt2007_long.pdf#page=26) | Prime factorization of finite relations. | §4.1.1 applies lossless product decomposition to supported designs and derives the groups from minimal conflicts. | Observed designs alone need not delimit support. | Establish the range before excluding a mix. |
 | DSM and dependency-structure practice (`https://dsmweb.org/design-structure-matrix-dsm/`; `https://dsmweb.org/introduction-to-dsm/`) | Architecture-analysis practice for dependency representation, clustering, and compact dependency communication. | Adopt typed dependency analysis as a possible declared measurement or comparison basis for C.31 heads such as `InternalCohesionDensity`, `ExternalCouplingDensity`, `InterfaceAlphabetSize`, and `HiddenCouplingDiscoveryRate`. | A dependency matrix is not architecture, proof, complete modularity, assurance, or decision by itself. | Use the dependency kind and subject to select the architecture question; add a scale or comparison basis when making that measurement or comparison. |
 | Cabigiosu and Camuffo, "Measuring Modularity" (`https://doi.org/10.1109/TEM.2016.2614881`) | Published modularity-measurement source used as measure-plurality lineage, not as a universal current scoring rule. | Adopt the result that modularity measures answer different engineering or management questions; adapt it into `Characteristic plurality vs scalar pressure`, `MeasurementHeadMapping`, and proxy-risk fields. | One measure family is not universal modularity adequacy and does not settle architecture quality. | The practitioner asks which characteristic changes action before choosing any measure family. |
 | Jung and Simpson modularity indices for DSM-based assessment (`https://pure.psu.edu/en/publications/new-modularity-indices-for-modularity-assessment-and-clustering-o/`) | Product-architecture and DSM-index lineage for index choice, clustering, and assessment variation. | Use as evidence that index choice depends on architecture type, dependency kind, and measure purpose; adapt by requiring the characteristic, scale, measurement and comparability basis, with relevant limits. | One modularity index is not FPF architecture quality, architecture adequacy, or decision authority. | An index used for comparison or decision needs its declared structure, dependency type, scale and relevant limits. A published account preserves that qualification. |
@@ -84708,6 +84710,8 @@ Here **method** is the main name for a reusable way of doing. **Practice** can n
 
 The primary working reader is an architect, methodologist, practice designer, or domain-framework author who has already found useful source material but cannot safely copy its table, stack, lifecycle, or diagram as the architecture account.
 
+**What has to change together?** If you are deciding how to divide a method, which changes to introduce together or how large a release to make, start with [the choices to leave to practitioners](https://fpf.tools/C.32.MWA:4.3.1).
+
 **First useful move.** Decide what you need to establish about the arrangement. A service agreement in force can already reserve a reviewer, a tool or a time window for the first job. To describe how a job was actually done, recover that performance. For a proposed arrangement, establish what would make its contributions available together. Different parts of one account can have different status. Select the structures that can change the decision.
 
 **What goes wrong if missed.** A source layout is mistaken for the arrangement it describes. A list becomes levels, a procedure becomes a hierarchy, overlapping activities become a sequence, a model becomes the thing modeled, or a future design acquires fictitious performed Work. A local repair may also look successful only because its unresolved burden moved to another structure or scope.
@@ -84805,6 +84809,30 @@ When deciding where practitioners should find and maintain domain guidance, comp
 
 For each serious possibility, state the recurring problem, the first useful result, who could maintain it, and what would be hidden or duplicated. A binding access condition can rule out an arrangement before it is developed further. Other products can have different useful boundaries. Identify alternatives from the uses and maintenance work of those products.
 
+##### C.32.MWA:4.3.1 - What can practitioners adopt separately?
+
+**Change the method in thought before dividing the work.** Who will do what differently? What must the next practitioner still be able to do? Locate the decision they can make without knowing how the previous practitioner worked. If they need only a property of the result, let the producer choose how to obtain it within that promise. If both shape the same judgement, find the part they have to settle together.
+
+For two independent assessments, receiving two reports can be enough to compare conclusions. To count agreement as independent corroboration, find out how the assessments were formed. Letting the second assessor see the first verdict before judging may destroy that independence. Keep the judgements separate, agree on what to assess and arrange disclosure afterwards. A revised disclosure rule can change the work with exactly the same report forms. Conversely, moving the rule out of both instructions can take away a new assessor's means of learning it while experienced assessors continue as before.
+
+**Derive the boundaries separately.** Take a change to an operation, a shared premise or the means of learning the method. Follow it to the first affected choice in each use.
+
+* Which ways of working still fit together? If practitioners must remain free to mix them, [recover the groups that require joint choice](https://fpf.tools/C.31:4.1.1). To offer less freedom, derive [compatible menus](https://fpf.tools/C.32.LCA:4.4) and identify who may narrow them.
+* Which results still have grounds? Reopen the uses that relied on the changed premise. Preserve an independently supported conclusion. Include the work of establishing that support.
+* Who could still learn, carry out and revise the method? Check access to the [explanations and cues](https://fpf.tools/E.8.ML:4.3.1), capabilities, tools and authority when needed. An unchanged operation can require a new explanation.
+
+**Is a finer division worth building?** Ask which improvements could now be tried, kept or abandoned separately. Compare the value of those choices with the cost of maintaining the promise between the parts. If both trials consume the same irreplaceable evidence, the new boundary alone cannot buy both opportunities. You may need to [change how evidence is obtained or preserved](https://fpf.tools/C.39:4.3.4.3).
+
+**Does feedback force a joint release?** Distinguish a prerequisite, a method that calls for another to be performed within it, and a result that may prompt a return to earlier work. Two assessors can revise their judgements in response to objections after disclosure. That return creates no need to replace both assessment methods together if each can still interpret and answer the other's objections.
+
+**From replacement to adoption.** Start with what practitioners use now. Try the first proposed change while others retain their methods. If the new operation needs a change elsewhere, provide that first, keep both ways working through the transition or change them together. For dependencies between pairs of old and new choices, [trace prerequisites and cycles](https://fpf.tools/C.40:4.11.1). A combination of three can fail even if every pair occurs in a working arrangement. Check what can actually coexist at each transfer, including staggered uptake, unfinished work and the return path if promised. A joint announcement cannot ensure joint adoption. If no intermediate state works, establish how to make the switch together or redesign the transition.
+
+**How large a release?** The software [architectural quantum](https://fpf.tools/SYSE.6:4.4.1) ties functional cohesion to independent deployment. For a method, which changes suffice for one intended use while other work continues? Trace the contributions back to what is available now, allowing alternative suppliers. To find minimal sets, exclude from that comparison any set with a proper subset that works from the same starting point. Keep larger sets in the cost comparison. Several minimal sets can remain. Removing one change at a time can miss a smaller set when two changes are needed only for each other. If the comparison is too costly, prove necessity from the prerequisites or give a workable set and leave minimality open. A release can carry several such changes.
+
+Compare feasible sequences for the same required uses and horizon. What would anyone gain from the earlier result before the rest arrives? Set that against extra preparation, repeated assessment, support for intermediate versions, relearning and rework. Include failures and displaced work on both sides ([E.4.PFAD §4.1.1](https://fpf.tools/E.4.PFAD:4.1.1)). On a common value scale, split where the additional gain exceeds the additional burden of the split compared with waiting. A locally worthwhile split can still lose to another sequence.
+
+For changes in a fixed order with additive costs including lost use while waiting, find the least costly grouping by asking where the **last** release begins. Start with zero cost for no changes. For each successive endpoint, try each feasible last group that follows a reachable earlier endpoint. Add its cost to the least cost of getting there. Keep a cheapest feasible result and its boundary, or mark this endpoint unreachable. Trace back from the desired end if reachable. When all ways to an endpoint leave identical conditions for later choices, a cheaper way to get there can replace a dearer one in any plan. Hence one cost comparison per interval suffices once its feasibility and cost are known. If uptake, timing or temporary support alters later possibilities, retain those differences or limit the comparison to justified alternatives. With several incomparable concerns discard dominated proposals and show which preference or missing estimate would change the choice.
+
 #### C.32.MWA:4.4 - Stop, lower, and reopen
 
 Stop when the short synthesis identifies the entry, selected structures and relations, consequential correspondences and losses, any conflict or moved burden, and the next useful action. Include different alternatives when the receiving question needs a comparison; an adequate account or retained arrangement can finish without inventing another option. Add a view only when it can change the answer.
@@ -84894,6 +84922,9 @@ The sources below make complementary contributions; none is used as authority fo
 | Grootenboer and Edwards-Groves, [*The Theory of Practice Architectures* (2024)](https://link.springer.com/book/10.1007/978-981-99-7350-7), and Olney and Wood, [learning-design practice study (2023)](https://doi.org/10.3389/feduc.2023.1291032) | Current practice-research line showing that professional practice is shaped across multiple sites and material-economic, cultural-discursive, and social-political arrangements. It challenges procedure-only accounts on empirical grounds, but its three media are one theory's selected structures rather than universal FPF kinds. | **Adopt:** multi-site, enabling/constraining, and empirical-practice attention. **Adapt:** recover the Method, Work, subject, description, capability/provider, and cultural relations needed by the case. **Reject:** importing the three media as a mandatory universal view set. |
 | Alter, [*Work System Theory* (2013)](https://aisel.aisnet.org/jais/vol14/iss2/1/), established work-system line | Provides a practitioner-readable way to examine participants, activities, information, technologies, products/services, customers, environment, infrastructure, and strategy together rather than reducing work to IT or a process chart. Its fixed framework is valuable for recognition but does not distinguish every FPF Method, Work, description, capability, and cultural relation. | **Adapt as recognition lineage:** start from useful Work and its result and look beyond one technical structure. **Reject:** treating the nine elements as a complete or mandatory practice ontology. |
 | Bartolomei et al., [Engineering Systems Multiple-Domain Matrix (2012)](https://doi.org/10.1002/sys.20193), with DSM/DMM lineage | Organizes source-side node classes in diagonal blocks and relation types within and between those classes in off-diagonal blocks; it supports tagging, storing, retrieving, and analyzing engineering-system information. It is engineering-modeling lineage, not current authority for practice ontology, and its source categories are not universal FPF kinds. | **Adopt as lineage:** make the source-side class and relation type visible when several structures are compared. **Adapt:** recover each exact receiving relation or correspondence, state what it preserves and loses, and use a matrix where practitioners can read those connections from it. **Reject:** row alignment, matrix membership, or visual clustering as a world-side relation. |
+| [Ralyté and Rolland on method assembly](https://cui.unige.ch/~ralyte/publications/CAISE01%28Ralyte-Rolland%29.pdf), [verification, validation and evaluation of modeling methods](https://doi.org/10.1007/s10270-025-01304-2) and [DBEmap](https://doi.org/10.1007/s10270-025-01335-9) | Assembly through products or integration where work overlaps. DBEmap §2.2.1 distinguishes condition, inclusion and feedback. Evaluation in use adds evidence. | Ask what the receiver needs from the product and its production. Test adoption separately from the internal fit of method components. |
+| [Baldwin and Clark on options in modular design](https://www.hbs.edu/ris/Publication%20Files/01-075_3a180fce-22c4-4d49-97ed-956e3bdbccc8.pdf#page=5) | Separate experiments can give a designer the choice of adopting an improvement. | Find what can actually be tried and retained separately before valuing the options together. |
+| [Ford et al., ch. 2, p. 28](https://api.pageplace.de/preview/DT0400.9781492086864_A49444518/preview-9781492086864_A49444518.pdf#page=46), [Sangwan et al. on release planning](https://www.sei.cmu.edu/library/optimization-of-software-release-planning-considering-architectural-dependencies-cost-and-value/) and [rollback safety](https://d1.awsstatic.com/builderslibrary/pdfs/ensuring-rollback-safety-during-deployments.pdf#page=3) | The software quantum joins functional cohesion, static dependencies and synchronous coupling to independent deployment. Release planning trades early value against dependency and rework. A temporary arrangement can keep a transition reversible. | Compare whole transitions for the people and other agents doing the work. Restoring a file can leave their work changed. |
 | Current FPF `A.3.1`, `B.1.5`, `A.15.1`, `A.22`, `B.2`, `C.30`, `C.30.AD`, `C.30.ILC`, `C.32`, `C.32.MLAO`, and `C.36` | Supplies the maintained distinctions among Method, performed Work, selected-structure identity, whole reidentification, architecture, description, conflict, candidate synthesis, moved residual, and cultural change. | **Adopt and compose:** these patterns provide the tests used by the eight actions. C.32.MWA adds the obtaining/prospective discriminator, several-structure synthesis, conditional product comparison, and one readable result; it does not redefine the neighboring kinds or relations. |
 
 Recheck these source uses when a newer applicable architecture-description standard, practice-architecture synthesis, work-system method, or multi-domain technique changes the practical move, or when unlike cases show that the eight actions no longer preserve a decision-relevant structure at proportional effort.
@@ -90757,6 +90788,12 @@ Use the reading supported by the words, the agreed work and the situation. When 
 #### C.39.QR:4.2 - Identify the relation used by the partial work
 
 Name the original subject and the working construction in ordinary subject language. Establish how work on the latter can contribute to the former. Use the relation needed for the next judgement.
+
+**Before doing or repeating a calculation, what did the move to a concrete problem settle for us?** Keep all the parts and even all the answers in the proposed model. Could they stay the same if the very step we need to check were missing? If so, examine how that step led to the model before spending effort checking its answers.
+
+For a synthesis, separate accounts can give exactly the same answers as a shared explanation. Reconstruct the schools' methods from the proposed common concepts. Change a shared premise, then a premise local to one school. Which methods must be reconsidered and why? Repeating every calculation with the methods already supplied can leave their derivation entirely unexamined.
+
+Distinguish this change of question from checking too few cases. A single admissible failure can refute a guarantee. An exhaustive calculation can settle a claim when the reduction preserves what the claim depends on and the calculation is feasible. A small trial can reveal an execution failure. For an illustration, identify the step a reader could understand through it ([E.8 §4.2.1.3](https://fpf.tools/E.8:4.2.1.3)).
 
 | Relation used | Grounds needed for the return |
 | --- | --- |
@@ -104242,6 +104279,17 @@ Choose the pattern for your question:
 | "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
 | "Is this individual pattern body good enough?" | `E.21` |
 | "How do new users find and read FPF?" | `E.11` and `E.17` |
+| "Which changes to Core and its readers' other sources should reach them together?" | [§4.1](https://fpf.tools/E.4.FPF:4.1) |
+
+#### E.4.FPF:4.1 - Which changes belong in one FPF release?
+
+**Start with the last edition the recipient can use.** Follow a question from its entry in Core, a Reference or a domain pattern to the first choice that would change. What must a reader learn together to make and justify that choice? Which earlier terms, passages and addresses can still supply it? Derive the [dependencies in the language](https://fpf.tools/E.8.ML:4.3.1) separately from the publication units.
+
+For instance, this pattern directs authors to a way to divide a release. A Reference can point to the same method from the question of moving an explanation. A reader with that entry and an older Core lacking the method needs a compatible Core, an accessible equivalent or a way to recover both from one identified edition. The new Core can serve an author who starts here before the Reference changes. If discovery from the Reference is part of the promise, supply that entry as well.
+
+One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. Check the combinations the access routes actually expose, including retained copies when supported. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Recheck the choice from the affected entry in the resulting edition.
+
+Use [C.32.MWA §4.3.1](https://fpf.tools/C.32.MWA:4.3.1) to compare a staged transition with a joint release. Include the use gained before the next change and the burden of supporting each intermediate edition. Keep a correction urgent for its own readers eligible for early release. The rebuildability record identifies what an edition contains. The reason to issue that much together comes from the use it enables and the alternatives forgone.
 
 ### E.4.FPF:5 - Archetypal Grounding
 
@@ -108846,7 +108894,7 @@ E.8.ML constructs a problem-first language for connected Methods: independently 
 
 **Use this when.** The Method-related content has been recovered and allocated, but a linear description leaves recurring users without a way to start from their own problem, reach a neighboring decision or return to a source when they need to. You must decide which patterns and relations will make that content usable as a language.
 
-The working reader is a Method engineer or domain-framework author. Start with a user's question, such as “May I reuse this review after the source changed?”, and name the first useful result. Then identify the smallest body or cooperating set that can supply it.
+The working reader is a Method engineer or domain-framework author. Start with a user's question, such as “May I reuse this review after the source changed?”, and name the first useful result. Then identify the smallest body or cooperating set that can supply it. If a shorter account could make readers dependent on another text, [find what must remain available together](https://fpf.tools/E.8.ML:4.3.1).
 
 The first useful result is a brief account of how to organize the language. State the problem that brings the user to the language, each needed contribution and what it concerns, the relation between contributions that matters for this use, and where to stop or return.
 
@@ -108933,6 +108981,16 @@ Which capabilities, support and resources must be available together? Suppose an
 
 B.1.5.RS supplies the distinct comparison when a constituent is replaced across encompassing uses.
 
+##### E.8.ML:4.3.1 - Can I move an explanation out of two patterns?
+
+**Keep the question within sight and the answer within reach.** Start where the reader has to choose. What would make them look for another pattern here? What must they get from it? A specialist may already know the operation but need the condition for using it. A new reader may also need to learn it. Someone revising the method may need to recover why the condition holds.
+
+Work back to what the patterns must supply. A prerequisite needs a way to obtain it. Alternatives need grounds for choosing. A specialization needs the conditions under which the inherited step still works. A conflict needs to be visible before the reader combines the methods. A change to a shared justification calls for checking the conclusions that depend on it. Follow each dependence in the direction in which the reader needs help.
+
+Suppose two instructions for arranging independent assessments each explain when to disclose the first verdict. A new coordinator consults both before disclosure and needs just one copy of the rule. You propose to put it in a shared pattern, with a recognizable question in each instruction directing the coordinator there. **Try removing both explanations together.** If the shared answer is inaccessible, the coordinator loses the rule. Yet each pair of these three choices occurs in a usable arrangement. Either instruction can omit the rule while the other retains it, and both can omit it once the shared answer is available.
+
+If separate groups must be free to [combine their options](https://fpf.tools/C.31:4.1.1) while preserving every supported arrangement, treat the two omissions and the availability of the shared answer as one joint choice. Splitting them would let someone omit both copies and withhold the answer. For a [managed change](https://fpf.tools/C.32.MWA:4.3.1), make the shared answer reachable first, then shorten either instruction. If an assessor must act from one instruction alone, the other copy never supplied that use. Keep the local rule or provide an accessible equivalent. Even with a shared answer, removing the last cue can defeat discovery. Check the return from the answer to the decision ([C.39.SMS §4.5.1](https://fpf.tools/C.39.SMS:4.5.1)).
+
 #### E.8.ML:4.4 - Explain the profile at its own scope
 
 Use all twelve substantive E.8 functions for the connected account: working situation, problem, forces, selected solution, grounding, bias, practical checks, recurring failure, consequences, Architectural Rationale, source comparison and relations.
@@ -109018,6 +109076,8 @@ The selected structure can be useful without an admitted composite Method or a f
 ### E.8.ML:11 - SoTA-Echoing
 
 [Ralyté, Deneckère and Rolland's SME Map (2003)](https://doi.org/10.1007/3-540-45017-3_9) supports on-the-fly construction. [Continuous SME composition and enactment](https://doi.org/10.1007/s10270-022-01018-9) is an implemented alternative. Adopt their support for adaptive use.
+
+[Noble](https://www.laputan.org/pub/patterns/noble/tapl.pdf#page=7) distinguishes use, refinement and conflict. [Khail and Vranić](https://poetisania.com/val/pub/Reflecting_Pattern_Relationship_in_a_Pattern_Format.pdf) consider how a pattern expresses relationships. Section 4.3.1 asks which relationship a reader needs to recognize in time and what independent revisions could remove the means to use it.
 
 Current E.8 and E.11.PFP supply the form of an individual body and of the account of the whole. A.3.1, A.3.2, B.1.5, A.22.CGUS and C.39.MC supply the separate identities and use results. This pattern adds the Method-specific language arrangement after source allocation.
 

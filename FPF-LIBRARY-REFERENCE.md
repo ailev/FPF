@@ -135,6 +135,7 @@ This Reference explains how that language is organized and why its boundaries ma
     - [Use success to construct the next problem and develop the means of development](#libraryreference946---use-success-to-construct-the-next-problem-and-develop-the-means-of-development)
     - [Choose the depth of further development by what remains missing](#libraryreference947---choose-the-depth-of-further-development-by-what-remains-missing)
 - [What justifies another pattern, DPF, Suite or LPF](#libraryreference10---what-justifies-another-pattern-dpf-suite-or-lpf)
+  - [Which changes should we release together?](#libraryreference101---which-changes-should-we-release-together)
 - [Publications, access and changes of boundary](#libraryreference11---publications-access-and-changes-of-boundary)
   - [Document identities and current carriers](#libraryreference111---document-identities-and-current-carriers)
 - [The Library and its wider ecosystem](#libraryreference12---the-library-and-its-wider-ecosystem)
@@ -2989,6 +2990,14 @@ The Library's boundaries follow useful constructions and their subjects. A new t
 An LPF can select local responsibilities, tools and working arrangements without turning those choices into universal rules. A domain framework can receive an existing Method or split into better field descriptions; novelty of every operation is not the test of its identity. A proposed Suite must explain the larger field's knowledge-practice coupling and its continuity through permissible changes.
 
 The consequential comparison is what each boundary changes in obtaining, understanding, adapting and maintaining a useful result. Shared content can reduce duplicate explanation while increasing reliance on access and compatible sources. Independent variants can preserve necessary differences at the cost of maintaining them. A new framework is warranted when its field and useful whole justify that burden.
+
+### Library.Reference:10.1 - Which changes should we release together?
+
+**Leave practitioners free to change their part wherever the others can still do theirs.** Find what each participant must be able to count on. Try changing how it is supplied. Where another participant loses a choice, decide what to agree on, what to make available first and what to choose together.
+
+* **Modularity of methods.** Start with [what the next practitioner needs from the previous one](https://fpf.tools/C.32.MWA:4.3.1). Can a different way of producing the same result defeat the purpose? For cohesion and coupling, [recover the boundary from the combinations that would fail](https://fpf.tools/C.31:4.1.1). Counting connections can leave that question open.
+* **Can I replace several explanations with one?** Try using the shortened [pattern language](https://fpf.tools/E.8.ML:4.3.1) from each reader's question. Who now needs access to another source? Who could miss the reason to look there? To judge a synthesis, [check the derivation that separate accounts would have to supply](https://fpf.tools/C.39.QR:4.2).
+* **What determines release size?** Is this an architectural quantum or a convenient batch? [Independent deployment in software](https://fpf.tools/SYSE.6:4.4.1) and [separate adoption in a practice](https://fpf.tools/C.32.MWA:4.3.1) concern different work. A single usable change may require several publications. Several usable changes may be cheaper to issue together. For [FPF editions](https://fpf.tools/E.4.FPF:4.1), follow the reader across the sources they can actually obtain.
 
 ## Library.Reference:11 - Publications, access and changes of boundary
 
