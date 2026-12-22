@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — How can I change the way I devise methods?
+
+[The previous edition](https://github.com/ailev/FPF/blob/9dd3fb15baa77c8cbfe25ca6df820d70c0c4274f/CHANGELOG.md#L5-L24) explained how to link changes when building a method and separate them when investigating how it works. You can still start from a correction you make almost without thinking. Try omitting it. What did it restore, and when was that needed?
+
+[C.39 §4.3.4](https://fpf.tools/C.39:4.3.4) now starts one step earlier. What have you been taking for granted as a single operation? Leave part of it open. If two uses must reflect one choice, keep the result. If the input can still change, compare building the operation in advance with waiting to obtain a single answer. If several processes can undo a correction, work out which events should trigger it. You can do this before putting the problem into words.
+
+[Library.Reference §7.3.3](https://fpf.tools/Library.Reference:7.3.3) connects these choices to programming, inference and physical design. A question about what a program returns can become a search for an input or the invention of part of the program. A rule about when to act may require detecting what actually changed. If you already use a sign to convey a decision, check whether the performer can revisit it when the grounds change. A successful reconstruction alone cannot tell you how the author thought.
+
 ## 22 December 2026 — What can I still choose when conditions change?
 
 [The preceding account](https://github.com/ailev/FPF/blob/50938fb9bf4983689185df854daf4c2a14510a82/CHANGELOG.md#L5-L17) explains how to devise a method. A worked answer can still hide the choice you need to make. Where the earlier treatment gave the author’s answer first, look for what justifies it, when to reconsider it and where you can stop.
