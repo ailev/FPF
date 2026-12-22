@@ -4,7 +4,7 @@ Use this guide whenever your work relies on FPF Library methods, including when 
 
 When configuring a software agent for a project, include this guide in its standing instructions. Attach the file or link it from `AGENTS.md` or the environment's equivalent. A link in a past conversation does not establish that the current performer can retrieve and apply it. Reuse a current reading while the instruction and access conditions remain unchanged; return to the relevant section when they change or the instruction is no longer available in working context.
 
-When a publication is present in this folder, resolve pattern references in that copy, including references written as GitHub links. If the task calls for a different edition, use the one specified. For an update or comparison, obtain the other editions you need.
+Use the publications in this folder for this edition, including for references written as GitHub links to them. In a source checkout, identify the publication files for the selected edition before searching. Use other editions when specified or needed for comparison.
 
 ## Make the publications available
 
@@ -57,7 +57,7 @@ Use C.39.SA to choose which parts and wholes matter and which distinctions their
 
 For example, consider how the question about an engine changes with the work. The engine is the whole when its designers choose components to deliver the required thrust. For the aircraft designer, the engine is a subsystem of the aircraft. Before accepting a replacement that produces that thrust, the designer also checks whether the aircraft’s mounts can carry the loads the replacement imposes.
 
-The mechanic asks which engine is fitted to this aircraft today. Following links on the drawing can locate the engine symbol. The mechanic checks the installation record for this aircraft, including any later replacements. A part number may identify the model. The serial number distinguishes one engine of that model from another.
+To identify the engine fitted to an aircraft today, use the drawing to locate the position. Check this aircraft’s installation record through the latest replacements. A part number can identify the model. Use the serial number within the range where the issuer keeps it unique.
 
 When the question changes in your work, ask what the earlier result still establishes and what you need to find out afresh. When the difficulty is finding names that preserve that reasoning, use the [complete naming mantra](FPF-Spec.md#f18431---try-the-names-in-the-reasoning-they-must-carry) on the words the participants will really say.
 
@@ -85,7 +85,7 @@ Inspect a promising passage with its enclosing heading. A pattern body supplies 
 
 Apply a familiar method directly where its known conditions hold. To learn how it works, check its applicability or use a specified edition, consult the description and the related sections the task needs. Read the specified material afresh when that reading is itself commissioned. For a particular technique, use its section with the conditions on which it depends. Apply it to the facts and constraints of the task. If a candidate method presupposes a result you still need to obtain, search for that earlier result or operation rather than silently treating it as given. For example, resolving a known conflict does not by itself explain how to notice a difficulty in ordinary work. A later method's scope limit is not evidence that the earlier contribution is absent from the framework.
 
-If a pattern includes a conformance checklist, use it to inspect the result. Where a required part is missing, use the relevant operation in the method to obtain it.
+Use the applicable parts of a conformance checklist to inspect the result. Where a requirement is unmet, use the relevant operation to address it.
 
 Explain results and give feedback in the language of the project's work. Preserve the source distinctions that affect the answer. Cite the pattern and section when the recipient needs that passage to check a claim, learn an operation or carry on the work. Include any references called for by the assignment or an applicable rule. State assumptions, gaps in the evidence and limits on use where they change what the recipient can explain, conclude or do. If the decision needs a particular judgement, identify who can provide it and any authority required to act on it.
 
@@ -95,7 +95,7 @@ If one method's result leaves the larger work unresolved, search the same public
 
 When the answer depends on how parts make up a whole, identify the kind of whole and the scales that matter for this question. Which details of a part could change your conclusion about the whole? To explain work that has taken place, establish which actions belonged to it and what they achieved together. B.1.5.EW helps you trace an action to the work it was part of or identify the actions that made up the work.
 
-To find out what a report establishes about past work, try changing the answer while keeping the report and the other known facts fixed. Which histories would you have to tell apart? An additional observation may settle the question even if you still cannot reconstruct every event. [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) shows how to choose what to keep. [SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1) shows what you can establish when entries in different records are hard to match.
+To find out what a report establishes about past work, try changing the answer while keeping the report and the other known facts fixed. Two possible histories with different answers expose a gap. For a definite answer, establish that at least one history fits and rule out a different answer. If none fits, check the evidence and assumptions. An additional observation may settle the question even if you still cannot reconstruct every event. [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) shows how to choose what to keep. [SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1) shows what you can establish when entries in different records are hard to match.
 
 To understand the method, ask which ways of doing the job it allows. The work you observed may show just one of them. To assess a proposed replacement for one of its submethods, ask what the encompassing method relies on. Use [B.1.5.RS](https://fpf.tools/B.1.5.RS) to find which uses the replacement preserves and which would call for further changes. For a choice among several suitable replacements, compare what each would let you gain and what it would cost.
 
@@ -103,7 +103,7 @@ To design future work, start from what its recipients need. Work back to the con
 
 To find another way to do the work, try changing who acts, when they act or what they can use. For each option, ask what has to hold for it to work. Use [A.22.CGUS:4.1](https://fpf.tools/A.22.CGUS:4.1) to find out which options are available and which are blocked. Where the answer is still unknown, ask what you would need to find out to settle it.
 
-Who can still choose, and what will they know in time? If one participant has to guarantee a result, start with a situation that fits what they know. Try an action that works there. Where else might they have exactly the same information? Check whether the action works there too. If no action works throughout, could they learn enough to choose differently while there is still time to act?
+Who can still choose, and what will they know in time? For a guarantee after receiving a report, find an available action that works in every situation the participant can still face with that information. To establish impossibility, rule out all such actions. Could the participant learn enough to choose differently in time? To promise the result in advance, find how to act on each possible report, including any possible silence. Keep earlier decisions consistent with what was known then.
 
 For the same guarantee when participants decide separately, work out what each can tell from the information available to them. Wherever two situations look the same to a participant, keep that participant’s choice the same in both. Can you do this for everyone and still make the combined actions work in every situation? [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) shows how to construct and test such an arrangement.
 
@@ -138,11 +138,11 @@ IDs also occur in contents tables and cross-references. Match a heading at the s
 
 ## Search and read
 
-Use `rg` (ripgrep), or the environment's equivalent search tool with regular expressions. Run these commands with the public distribution folder as the working directory, or prepend its path to the file arguments. In a source repository, limit the search to the selected public publications; campaign notes and historical drafts are not the public corpus.
+Use `rg` (ripgrep) or another search tool with regular expressions. Run these commands from the public distribution folder or prepend its path to the file arguments.
 
-The examples below use `.` for the public distribution root. In a source repository, replace that operand with the selected publication files or directories in each command. For example, use `FPF-Spec.md FPF-LIBRARY-REFERENCE.md DPFs` when these are the selected public carriers.
+Here `.` means the public distribution root. In a source checkout replace it with the selected publication files. Give a directory only if it contains just those publications. An older draft in the same directory can give a second answer for the same PatternID.
 
-Inspect the available Markdown files once to establish the search scope. This lists filenames; it does not search their contents:
+Check which Markdown files a directory search would cover. If you already have exact file paths, search those files directly.
 
 ```sh
 rg --files --no-ignore -g '*.md' .

@@ -110,7 +110,7 @@ This constructed writing case illustrates how to choose among the Methods under 
 
 ## SOM.Reference:4 - Which actions must work together in this movement?
 
-Start with what the performer or recipient needs to do, including finishing a movement or holding a position. Follow the action far enough to capture any change of contact, support, timing or effort that could change this result. Consider what the assignment requires of the participants together. Two partners can be asked to finish a turn together while each follows the music. Their finish times in that turn can settle the joint timing question. If one must respond to the other's change of direction, also establish what signal reached them while they could still respond. A surface supporting the performer and a partner responding to them both affect the movement. Each has a different place in the explanation. The partner has their own action and can change it in response.
+Start with what the performer or recipient needs to do, including finishing a movement or holding a position. Follow the action far enough to capture any change of contact, support, timing or effort that could change this result. Consider what the assignment requires of the participants together. Two partners can be asked to finish a turn together while each follows the music. Their finish times in that turn can settle the joint timing question. If one must respond to the other's change of direction, trace the signal from one partner to a timely change by the other. A surface supporting the performer and a partner responding to them both affect the movement. Each has a different place in the explanation. The partner has their own action and can change it in response.
 
 Decide what the account has to distinguish. For producing a continuous mark, a check of the whole stroke may settle the job even when the writer's precise grip is unknown. For teaching a writer to regulate grip through a change of support, two unbroken lines may conceal different actions. Return to the writer and the interval of changing support to find out which adjustment they could make there. Use a prior attempt if it answers the question. The extent of the movement examined and the differences preserved in its model can change separately.
 
@@ -207,7 +207,7 @@ Use the bodily detail the question requires. A change meant to guide the perform
 
 #### SOM.1:4.1 - Choose the action interval
 
-Begin with the required result. For a question about one adjustment, choose the interval in which it could affect that result. If the result depends on how actions fit together across a phrase or a longer performance, follow those actions far enough to establish their relation. Matching finishes can conceal a different cue or a late handover earlier in the phrase. Identify the conditions whose variation could change the answer or its grounds, such as support, contact or timing. Identify what was happening at the same time that mattered to the movement, including what must continue during any proposed correction.
+Begin with the required result. For a question about one adjustment, choose the interval in which it could affect that result. If the result depends on how actions fit together across a phrase or a longer performance, follow those actions far enough to establish their relation. Matching finishes can conceal a different cue or a late handover earlier in the phrase. Identify the conditions whose variation could change the answer or its grounds, such as support, contact or timing. To locate a breakdown, find where the required coordination first fails. What changed just before it? What must continue during a correction?
 
 For a dancer, the interval may include transferring support during a turn while steps and partner interaction continue. For a writer, it may be the part of a stroke where forearm support changes. Use the technique and criteria of that practice. If the learner is to choose what to model, give them the movement and the purpose of the account before naming a bodily region or prescribing a test. Have the learner work back from the correction or explanation the recipient needs. If two ways of making the same visible stroke would call for different corrections, let the learner choose what could distinguish them and explain why the available evidence suffices or what it leaves open. A teacher who supplies the region and the contrast can still leave the learner to interpret what occurred.
 
@@ -247,9 +247,9 @@ If the local correction fails in the whole action, reconsider the proposed conne
 
 ### SOM.1:5 - Archetypal Grounding
 
-Suppose a writer can distinguish a lighter pen hold but the line still breaks on some strokes. The writer and observer compare the following observations from a short attempt.
+During a short series of pen strokes a writer can distinguish a lighter hold, yet the line still breaks on some strokes. The writer and observer compare what they noticed.
 
-| Question for this attempt | What the writer or observer reports |
+| Question for this series | What the writer or observer reports |
 | --- | --- |
 | What was tried, and under what conditions? | A familiar short stroke with the forearm supported, using the same pen and paper. The aim was a continuous mark. |
 | What could the writer distinguish? | “The squeeze around the pen feels lighter.” |
@@ -324,7 +324,7 @@ Choose a contrast large enough for the performer to notice and suitable for the 
 
 For a new comparison, choose comfortable conditions that give the performer an opportunity to experience the relevant difference. The performer can make a familiar change themselves, or suitable support or an instructor can supply a change that the performer is being asked to recognize. Vary the support, intended direction or amount as needed to make that contrast accessible. Keep other conditions alike where possible and note any differences that could also explain the observation.
 
-A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order or ask for the performer's judgement before identifying the change when that distinction affects the answer. Keep any support that belongs in the task.
+A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order and ask before naming the change. When the performer initiates it, could they answer from intention alone? Seek evidence of the movement actually made. Keep any support that belongs in the task.
 
 If the teaching task is to choose a useful comparison, give the performer the movement question and the familiar options available within the practice. Let them decide which conditions to compare and what difference they could notice. If the teacher chooses the contrast, the performer can still learn to distinguish or describe it. Look for evidence of the particular contribution the assignment leaves to them.
 
@@ -342,7 +342,7 @@ Whether the performer notices an effort and whether it is voluntary are separate
 
 To establish whether the difference is available in the receiving movement, use the variants in a suitable part of that movement or examine an adequate existing comparison. Relate the performer’s experience to the external result. For a familiar pen stroke, check security, guidance and contact. If a lighter hold changes these together, account for their coordination.
 
-If the lighter hold leaves the pen insecure, use a hold that keeps it secure. The comparison still identifies a bodily distinction and a limit on using that variant for the stroke.
+If the lighter hold leaves the pen insecure, restore a secure hold. This limits use of that variant. What change in effort, if any, did the writer notice during the stroke?
 
 Use SOM.3 if the performer recognizes a needed change but cannot yet regulate it. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
 
@@ -427,7 +427,7 @@ If the performer needs to learn to adjust during the action, practise while the 
 
 #### SOM.3:4.3 - Compare experience and effect
 
-Observe the result the task requires, such as tool security, continuity of contact or position. An instrument can help when it measures a relevant quantity at a suitable resolution. Identify the quantity and what changes the reading can resolve.
+Observe the result the task requires, such as tool security, continuity of contact or position. An instrument can help when it measures a relevant quantity at a suitable resolution. Identify what changes the readings can resolve. For a limit throughout a movement, could an excursion go undetected between readings?
 
 Compare the performer’s report with the observed movement result. Establish what each shows about the intended regulation under the conditions examined. If force is measured, distinguish the force reading from the report of sensation. A stable reading alone leaves open which bodily action produced it.
 
@@ -528,7 +528,7 @@ Attend to how a workable combined change starts, develops and releases. Practise
 
 When coordination has to continue across a join, practise portions that overlap through the change if that helps the performer. A pause can serve preparation, and an intended pause can be part of the performance. To establish uninterrupted coordination, use evidence that covers the join. Use SOM.5 if changing support or load affects the connection.
 
-When a bodily contribution is added or changed, check whether the other required actions still work with it. Use an already workable revised combination, and practise it when it is missing.
+When a bodily contribution is added or changed, check whether the other required actions still work with it. Use a workable combination if available. Otherwise find a stretch where the actions fit. Extend it towards the first breakdown, varying one demand while keeping the others in view.
 
 #### SOM.4:4.4 - Return to whole performance
 

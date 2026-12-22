@@ -172,7 +172,7 @@ The methods address different breaks in the relationship between participants, p
 | People have concerns or ambitions but cannot yet say what they can undertake together or who will carry the initiative. | A direction shaped with the relevant participants, the bounds of their participation and a justified first action or refusal. | LDR.5, with strategic or domain construction where needed. |
 | A needed explanation, role conversation, challenge or continuing initiative lacks a capable performer or usable conditions. | An agreed arrangement with the means to supply the contribution. For a question about performance, establish who did the work and what reached the receiver. | LDR.1. |
 | Parties' proposed contributions or terms cannot coexist. | A feasible whole accepted by those whose agreement is required, or a precise impasse. | LDR.2. |
-| An examinable proposal has not reached an effective decision, supported start and useful performance. | The authorized first contribution reaches its receiver, with the remaining conditions visible. | LDR.4. |
+| The parties need to act on an examinable proposal. | For a launch, an effective decision and a supported start. For delivery, the authorized contribution reaches its receiver. | LDR.4. |
 | A person cannot connect their chosen purpose, actual action and further development. | An attainable personal continuation or a reason to change the undertaking. | Reference:1.6 connects the choice to STR.5/.6, the complete HCD.2/.15 methods and the actual work conditions. |
 | Participants cannot obtain a justified subject answer. | A connected answer with its grounds and limits. | FPF B.5.SD and the relevant professional method. |
 
@@ -217,7 +217,7 @@ Cheap computation does not make attention, transition, authority, verification o
 
 ## LDR.Reference:6 - How to use and question the result
 
-Start with the Solution of the pattern that answers the actual difficulty. A worked case can clarify a consequential choice. Carry its reasoning across to your own work where the conditions on which it depends hold. Use its direct suppliers for a missing professional result. Carry out the chosen contribution and follow it to its receiver. A declined proposal, a protected current arrangement or a precise unresolved condition can be the warranted outcome.
+Consult the method for the open choice. Where a case supplies the reasoning, check that its premises hold in your work. Obtain missing contributions from the named practices. Follow performance into use when commissioned. A declined proposal, retained arrangement or precise unresolved condition can also answer the question.
 
 The examples are constructed situations. Their stipulated capacities, rules, acceptances and technical results show how the methods work and which changes alter the conclusion.
 
@@ -274,7 +274,7 @@ State the actual contribution in the vocabulary of the work: “Help the authors
 
 Locate the cause only as far as the current choice needs. If a permission or tool failure is already established, ask its responsible provider for the missing condition. If the observed non-use has several plausible causes, OCE.10 supplies the organization-specific investigation; do not infer unwillingness from absence of performance. A voluntary community may need a question about participation, not an employer's assignment.
 
-Name the receiving occasion and a small observation that would reveal whether the help worked. If a participant should raise an exception, the relevant observation is the exception raised and received, with its consequence for work. Attendance at a session would not establish that result.
+Identify where the recipient needs the result and how to observe it. For exception handling, look for the exception raised, received and acted on as required. Attributing the outcome to the help calls for a further comparison (§4.6).
 
 #### LDR.1:4.2 - Select a capable arrangement and retain an adequate one
 
@@ -284,7 +284,7 @@ Identify the actual contributions required to perform the selected method. Facil
 
 Compare the available arrangements against the same result and period. Begin with competent ordinary coordination, including its existing assistance and follow-through. Compare an additional helper, another provider, supported development, autonomous qualified AI or a changed scope only when the alternatives matter. Include preparation, participants' consultation, representation, inquiry, allocation, execution, continuing help, checking, waiting and displaced work. Include overlaps: do not allocate the same time twice to contributions that require the mentor's separate attention. Qualify any combined or concurrent performance under the performer's actual capacity and the required guarantees.
 
-Suppose competent current help supplies all three discussions required in six weeks. That arrangement is sufficient if those are the only required results. Preparing a second facilitator may be justified by future volunteer rotation, but it adds provider preparation, practice, feedback and later observation. If the same windows remain reserved for the expert as fallback, those windows are still committed. Decide whether the additional continuation evidence is worth the added burden; retain competent help if not.
+Retaining expert cover during practice still reserves the expert’s time. Weigh the future benefit of another facilitator against that commitment, preparation, feedback and follow-up ([§5.1](#ldr151---a-mentor-who-does-not-control-assignments)).
 
 C.11.DUA supplies the appraisal of an additional inquiry or optional change. Ask what a plausible answer would change before commissioning another assessment. When present evidence already supports the next contribution, perform it. When no feasible competent arrangement exists, narrow, defer or decline the unsupported work; do not turn a hopeful development plan into present capacity.
 
@@ -294,7 +294,7 @@ For each contribution that changes the arrangement, recover what the performer w
 
 If the help changes a person's work, examine a representative task together with the current aims, instructions, time allocation and evaluation conditions. Identify who may alter each condition. A person asked to practise careful challenge while being rewarded for immediate closure faces a work-design conflict. More persuasion does not remove it. Obtain the change from its authorized owner or choose a feasible form of help under the existing conditions.
 
-Account for displaced work. Reserving four hours for practice in a forty-hour week requires a feasible thirty-six-hour delivery allocation, another contributor, an accepted later result or some other actual adjustment. Obtain the affected receiver's contribution to that adjustment; a mentor's advice does not revise another team's promise.
+Account for displaced work. Reserving four hours exclusively for practice in a forty-hour week requires a feasible thirty-six-hour delivery allocation, another contributor, an accepted later result or some other actual adjustment. Obtain the affected receiver's contribution to that adjustment; a mentor's advice does not revise another team's promise.
 
 Use OCE.4 to design necessary organizational contribution relations, OCE.6 to establish actual assignments and enabling conditions, and OCE.5 only if a continuing position is needed. In a voluntary association, use the participant's own agreement and the association's actual decision rules. A participant needing employer time or permission to share material obtains it from the relevant provider.
 
@@ -348,7 +348,7 @@ Arrange the next contribution: when it is needed, who can supply it, what assist
 
 For a prospective assignment, establish what the next performer can contribute with the support actually available. Comparable earlier work may answer that question. For a claim that the work continued after a handover, establish what happened under the new arrangement. State the retained help. A performance in which the initiator supplies the decisive question does not establish independence in asking that question. It can still be a useful assisted result. Rotate responsibilities only among willing, capable and properly supported performers; rotation alone does not develop them.
 
-After a failure, identify the missing contribution. Revise the learning target or instruction for a human limitation, obtain workplace support for an unavailable condition, repair a tool, secure a qualified subject method or revise the promise. Repeating the same conversation is useful only if its contribution remains the actual gap.
+When the contribution fails, identify the obstacle. For a human limitation, distinguish what can be learned from a need to adjust support, scope or allocation. Repair a tool, obtain a qualified method or revise the promise as warranted. Repeat a conversation only where it can supply what is missing.
 
 The selected leadership Method can itself be inadequate. If capable participants with sufficient means, effective authority and a qualified subject method still cannot obtain the required contribution, examine the way the leadership work is being performed. If the assignment is to design how participants obtain a missing result, use C.39 to work back from the receiver’s decision. Choose the contributions and the rule or working relationship that makes their combined result usable. Establish how to tell whether that arrangement works. A participant using a supplied procedure may perform the contribution successfully. Credit for designing the procedure depends on who chose those connections. Give A.3.1.QM the identified Method or candidate account, the receiving result, situation and allowed variation, its claimed contribution, and the available evidence about performance and local connections. Its bounded qualification can retain a usable Method, reject its use or expose an unresolved connection without demanding a new trial when current evidence suffices. Revise the failed operation or choose an adequate alternative, then qualify the affected contribution before relying on it. Where this repair needs an organization-change contribution to be constructed or specified, OCE.15 supplies that subject work. Ordinary joint work and independent-community cases need no organizational-change branch merely to question their leadership Method.
 
@@ -372,7 +372,7 @@ An experienced colleague can lead all three with the necessary preparation, sour
 
 There are two adequate proposals for the current discussions. Continue with the colleague, or retain that competent fallback while adding learning. The second proposal includes varied practice, provider preparation, feedback, a new-case observation and later workplace use. The expert's reserved availability is retained, so the proposal claims no time saving. The association accepts the extra work because continuation during volunteer rotation matters to it.
 
-HCD.7 establishes that the colleague can teach and assess these steps and has time in the weeks when facilitation and mentoring overlap. The learner and mentor agree what the observations may be used for. Participants obtain any employer time or evidence-use permission they need. The chair arranges the actual editorial opportunity under the bylaws; the mentor cannot make the chair's decision or allocate an employer's time.
+Using HCD.7, the association checks how the colleague has taught these steps and assessed others’ work. It confirms the colleague’s competence and the time available for both roles in the weeks they overlap. The learner and mentor agree what the observations may be used for. Participants obtain any employer time or evidence-use permission they need. The chair arranges the actual editorial opportunity under the bylaws; the mentor cannot make the chair's decision or allocate an employer's time.
 
 On a new practice case, the learner preserves the objection and forms an appropriate inquiry question without prompts. In the later editorial discussion, the learner again supplies those steps, with the mentor available but not substituting for them. A qualified member checks the source; the elected chair makes the reserved editorial decision. The result is bounded evidence for those contributions under the observed conditions.
 
@@ -382,11 +382,11 @@ If the learner instead needs the mentor to form the question, the discussion con
 
 Suppose an engineer and an electrical peer are preparing an evidence package. Their ordinary brief already identifies source revisions, the receiver's acceptance boundary and the person who can answer a missing-source question.
 
-A rehearsal exposes confusing old and current version labels. In the debrief, the peer shows how the obsolete revision could be mistaken for the current one. The tool owner receives a concrete display-repair request. A qualified coach supplies practice in challenging an unsupported claim; the line manager provides its time without breaking the current service allocation.
+A rehearsal exposes confusing old and current version labels. In the debrief, the peer shows how the obsolete revision could be mistaken for the current one. The tool owner receives a concrete display-repair request. With corrected labels, the peer can reach the source owner but cannot frame the question in a fresh rehearsal. A coach helps the peer practise asking for the missing source. The manager provides the time while maintaining service.
 
 In the next episode the peer raises the missing-source question without the initiating facilitator. The source owner investigates. The engineer and peer return claims that remain unsupported to their authors before completing the evidence package. This is useful continuation with the stated support. It establishes neither enduring culture nor general leadership mastery.
 
-If the only problem had been a broken access link, restoring the link would have been sufficient. The brief can show whether coaching would add anything.
+Check which obstacle remains before adding coaching. Restoring a broken link can suffice where access alone failed.
 
 #### LDR.1:5.3 - An experienced engineer can perform a role but does not want its present terms
 
@@ -525,7 +525,7 @@ Use explicit conditions where uncertainty remains. “Read-only first use after 
 
 Compare proposals using the parties' relevant criteria and credible domain grounds. State who receives benefits, bears costs, defers work or accepts risk. Shared criteria can justify terms, but a combined score does not establish agreement. Do not compensate for an unavailable permission with a high benefit score.
 
-Apply C.11.DUA to the work of negotiation itself. Include preparation, representation, consultation, facilitation, subject inquiry, waiting, implementation, continuing support, monitoring, likely revision and displaced work. Agree an attainable effort and decision horizon. When the negotiation's burden exceeds its likely useful gain, reduce the question, use an adequate existing arrangement or stop.
+Apply C.11.DUA to the work of negotiation itself. Include preparation, representation, consultation, facilitation, subject inquiry, waiting, implementation, continuing support, monitoring, likely revision and displaced work. Agree an attainable effort and decision horizon. Where negotiation is optional and the burden exceeds its likely useful gain, reduce the question, use an adequate existing arrangement or stop.
 
 #### LDR.2:4.4 - Resolve a choice-changing unknown, then rebuild the proposal
 
@@ -571,7 +571,7 @@ Preserve unaffected results and commitments. A withdrawn support offer does not 
 
 An AI may calculate alternatives, examine resource conflicts, formulate a counteroffer or accept bounded terms when an effective mandate permits it. Establish whose contribution it controls or represents, the scope of that mandate, the counterpart's ability to identify and rely on the response, and the route for matters outside it. A convincing message from an agent is not evidence of a principal's authorization.
 
-Where qualified agents can exchange complete proposals and binding responses under agreed rules, a human negotiation meeting may be unnecessary. The substantive tests remain: feasible contributions, legitimate terms, consistent version and actual performance. Human preferences or consent need a permitted way of being represented; simulation of a person's likely preference is not that person's consent.
+Where qualified agents can exchange complete proposals and binding responses under agreed rules, a human negotiation meeting may be unnecessary. The substantive tests remain: feasible contributions, legitimate terms, a consistent version and, for a delivery claim, actual performance. Human preferences or consent need a permitted way of being represented; simulation of a person's likely preference is not that person's consent.
 
 Compare the new arrangement's setup, integration, computation, exceptions, oversight required by the work and consequences of error. Do not retain a human approval layer unless it supplies a necessary decision or guarantee. Do not remove a required approval merely because automated bargaining is cheap. C.11.DUA supports reconsidering both the arrangement and a disputed procedural burden through the proper authority.
 
@@ -587,7 +587,7 @@ They consider full control on day 20, postponing all value, and a read-only firs
 
 In the stipulated result, the qualified team obtains the required records and verifies those isolation conditions for the examined configuration. A provider offers six weeks of support for 15,000 currency units, requiring twelve local hours each week. The whole proposal now includes that price, scope, duration, local work and separate introduction decision. It promises no automatic-control date merely because day 28 is the earliest evidence date.
 
-Eight unallocated support hours plus four displaced improvement hours supply the twelve required. Four hours remain for improvement. Across six weeks, the improvement loses twenty-four hours, which its owner explicitly accepts. The customer accepts the reduced first scope and price; the provider accepts its support terms; the service owner accepts the allocation while preserving service; the engineer confirms the limited technical basis; operators confirm their tasks and conditions.
+Eight unallocated support hours plus four displaced improvement hours supply the twelve required. The twelve hours fall in the required support windows. Four hours remain for improvement. Across six weeks, the improvement loses twenty-four hours, which its owner explicitly accepts. The customer accepts the reduced first scope and price; the provider accepts its support terms; the service owner accepts the allocation while preserving service; the engineer confirms the limited technical basis; operators confirm their tasks and conditions.
 
 These responses concern the same complete version. Preparation, consultation, the probe, implementation, monitoring and possible revision remain costs beyond the quoted price and local hours. The accepted proposal supports the subsequent decisions; it is not itself permission for introduction.
 
@@ -597,13 +597,13 @@ Now suppose the provider withdraws before introduction. Replacing its work local
 
 No considered proposal now supplies a feasible accepted day-20 introduction. The participants return the changed conditions to product, organization and service decision makers. OPS.13 helps obtain an authorized response to the existing customer promise. The old promise is not silently cancelled, and the earlier technical finding remains useful within its scope.
 
-Change a different condition: the customer accepts day 27 and the second provider's terms fit the available local capacity. The affected parties can accept that revised whole and seek the corresponding introduction decision. There is no need to repeat the unaffected technical probe unless the new configuration changes its applicability.
+Change a different condition: the customer accepts day 27 and the second provider's terms fit the available local capacity. The affected parties can accept that revised whole and seek the corresponding introduction decision. Reuse the technical finding if it still applies. Perform any separately required probe.
 
 #### LDR.2:5.3 - Joint work without a common employer
 
 Suppose three independent researchers agree to publish a comparison. One offers a dataset, one analysis and one review. The analyst's promised date precedes the dataset's permitted release. No participant can assign another's time.
 
-They examine an earlier anonymized subset, a later analysis and independent preparatory work. The data owner determines which sharing permission actually exists; the analyst assesses whether the subset answers the research question. If it does, each participant accepts the revised scope and date. If it does not, the group retains useful independent preparation and defers the unsupported joint result.
+They examine an anonymized subset, a later analysis and independent preparatory work. Can the owner share the subset in time? Can the analyst answer the question with it? If both answers are yes, seek each participant’s agreement to the revised scope, work and date. Otherwise, retain useful independent preparation and reconsider when they can publish together.
 
 ### LDR.2:6 - Bias-Annotation
 
@@ -705,7 +705,7 @@ A first assisted success can justify bounded continuation while still depending 
 
 Recover the result someone will receive and use. Describe how the proposal produces it: the work products, operations, producer and receiver, tools, access, help and conditions needed. Select the extent of the comparison from the decision it must support. A decision about authority may turn on one mandate. To assess a change in joint work, follow the contributions that produce the receiver’s outcome, including any dependence on other deliveries.
 
-A new form, meeting or role is useful only through a contribution. Ask what becomes possible or improves for the receiver. If an existing arrangement supplies the same result at acceptable effort, retain it. If the proposal concerns continuing development, obtain its actual problem, worthwhile challenge and transition from the development methods; a proposal to adopt a familiar practice does not constitute that whole development process.
+What would a new form, meeting or role make possible for the receiver? For sufficiency, retain an adequate arrangement. For improvement compare the attainable gain with transition and continuing costs. For continuing development, return to the practice that selects the next worthwhile challenge (§4.8) and establish how to undertake it.
 
 Locate the first useful result and the authority needed to attempt it. A permitted trial, assisted handover or narrow use may be appropriate. An urgent production episode is not automatically a suitable learning trial. The direct domain method establishes the task's acceptance and risk conditions.
 
@@ -740,7 +740,7 @@ Different findings need different responses. A participant may have misunderstoo
 
 Explain why the proposed arrangement works under its conditions and what remains uncertain. The agents that will produce and use the result can often identify a missing operational dependency. Include an external provider or later receiver when their work is material.
 
-Discuss what must be done before negotiating titles as rewards. At the same time, recover competence, authority and resources as soon as they affect feasibility. A proposed first use may be impossible because the specialist belongs to another organization. That fact cannot wait until after everyone has approved the technical concept.
+Discuss what must be done before negotiating titles as rewards. At the same time, recover competence, authority and resources as soon as they affect feasibility. The specialist’s organization may be unable to release them for the first use. That fact cannot wait until after everyone has approved the technical concept.
 
 If the work competes with ongoing service, OCE.11 supplies the organization-specific reconciliation. If it changes a product and its producing organization together, OCE.7 coordinates those decisions. In other settings, obtain the corresponding resource and delivery contribution directly.
 
@@ -800,7 +800,7 @@ A first handover does not establish recurrent organizational provision; OCE.9 su
 
 After success, a subject pursuing continuing development needs a method for noticing and selecting the next worthwhile challenge. Return to the development practice that owns that result. Do not require another round of proposal preparation merely because this round has ended, and do not treat smooth current performance as proof that further development is unnecessary.
 
-Reopen the smallest affected question when support, scope, evidence, authority or receiving need changes. Earlier useful results remain at their scope. A lost twenty-minute slot invalidates the promised next occasion, not the already completed handover or the adviser’s reasoning.
+When support, scope, evidence, authority or need changes, revisit the conclusions that depend on it. Losing the only available slot reopens the next handover date. The earlier handover and the adviser’s reasoning still stand on their own grounds.
 
 #### LDR.4:4.9 - Reconsider the whole introduction when capable AI changes the cost
 
@@ -862,7 +862,7 @@ They instead use IS.3 to prepare a saved query over the existing issue tracker a
 
 Participants can now discuss the contribution they tried. If collecting the case is cheaper and the receiver can act on it, that supplies a concrete answer to part of the earlier concern. A recurring maintenance burden or another team's loss can still change the larger proposal. They take these findings to the people whose advice or commitment is needed and decide which further preparation matters.
 
-Change the task: the receiver needs to know what an R&D unit produces for use or sale, but participants list installed software systems without identifying what the unit delivers or who uses it. Faster entry leaves the receiving question unanswered. A qualified contributor works through one actual product and its use with them. Likewise, when a planning view depends on a hierarchy they cannot construct, jointly build the needed part of the model or obtain that contribution from a capable provider. Select learning practice separately when their independent capability is wanted. These different repairs follow the missing operation in the first use, rather than treating every delay as a need for more persuasion. For a request about the unit’s whole portfolio, use the traced product to identify what counts as a delivery and establish coverage from the portfolio or another adequate source. When the receiver has to learn to identify those products, leave that choice to the learner before offering the model.
+An R&D unit lists installed systems when the recipient needs to know what it supplies for use or sale. Faster data entry will leave that question unanswered. A qualified contributor can show how to trace one delivery to its user. For a portfolio claim establish coverage from the portfolio or another adequate source. For independent identification, let the learner choose before showing the model. To teach the distinction choose suitable help (LDR.1 §4.5). Likewise, when a planning view requires a hierarchy participants cannot construct, build the missing part together or obtain it from a capable provider.
 
 #### LDR.4:5.6 - An explanation reaches an adviser the organizer did not know
 
@@ -989,7 +989,7 @@ For a simple exchange, a short conversation with the actual participants can be 
 
 Let participants describe what they tried, what happened, what mattered and what they think explains it. Connect their accounts around the same event or anticipated use. Distinguish observations, interpretations, desired consequences and proposed remedies. Ask where the accounts disagree and what difference that disagreement makes to action.
 
-For example, several delayed releases can support a request for more developer discipline. A maintainer may show that each release contains accepted changes that no one has committed to integrate. A user may reveal that frequent releases matter less than a stable version for an existing installation. These facts can change the question from accelerating everybody's work to deciding which contribution the project should undertake and how it can obtain it.
+For example, several delayed releases may prompt a call for more developer discipline. A maintainer may show that each release contains accepted changes that no one has committed to integrate. A user may reveal that frequent releases matter less than a stable version for an existing installation. These facts can change the question from accelerating everybody's work to deciding which contribution the project should undertake and how it can obtain it.
 
 Use B.5.SD when the relationship between claims still needs substantive construction. A technical claim needs the relevant domain method. OCE.2 and OCE.10 can supply investigation of actual organizational work and participation where those are the objects. Do not substitute an attitude diagnosis for an unavailable design or resource answer.
 
@@ -1017,7 +1017,7 @@ For formal assignments, retain the actual power and its limits. A manager can de
 
 #### LDR.5:4.5 - Establish a shared basis for the first action
 
-Identify whose direction is at issue. For a decision already binding on an organization, establish the deciding body’s mandate and its act. For advice on a proposed direction, give the professional and practical grounds for recommending it. For a claim about the course the organization has taken, follow the choices, resources and work that have given effect to it. A person's explanation or work can show what they understand about their part. To rely on a voluntary undertaking, establish what they accepted and how their words or action express that acceptance under the applicable terms. For a claim of joint development, trace which participants chose the alternatives and grounds used in their common decision. If contributors are to decide such trade-offs themselves, ask how they would handle a user request that conflicts with a stability aim. Where the decision belongs to a designated body, establish that the contributors can act on its decision or refer the conflict in time. A justified decision to pursue separate work can close the inquiry without a joint first action.
+Identify whose direction is at issue. For a decision already binding on an organization, establish the deciding body’s mandate and its act. For advice on a proposed direction, give the professional and practical grounds for recommending it. For a claim about the course the organization has taken, follow the choices, resources and work that have given effect to it. A person's explanation or work can show what they understand about their part. To rely on a voluntary undertaking, establish what they accepted and how their words or action express that acceptance under the applicable terms. For a claim of joint development, trace which participants chose the alternatives and grounds used in their common decision. If contributors are to decide such trade-offs themselves, ask how they would handle a conflict between aims of their work, such as a feature request that threatens stability. Where the decision belongs to a designated body, establish that the contributors can act on its decision or refer the conflict in time. A justified decision to pursue separate work can close the inquiry without a joint first action.
 
 Choose the first action at the scope the grounds support. It may obtain a missing observation, supply an initial service or test whether the proposed collaboration is workable. Obtain its time, access, capability and authority. Incompatible offers return to LDR.2; a proposed new arrangement still needing effective decisions and supported first use enters LDR.4. Reuse what has already been obtained instead of repeating it under each pattern's name.
 
@@ -1041,7 +1041,7 @@ Suppose an open-source project's maintainer proposes a major rewrite after sever
 
 A contributor offers to convene a short inquiry. A documentation author, an integration specialist and two users accept the exchange. One user cannot disclose an installation's data but can describe the required compatibility. The group needs that boundary condition, not the protected data. Their accounts reveal different concerns: the maintainer wants less support work, a contributor wants to try a new design, and users need a stable version. The specialist shows a repeated gap between accepting contributions and having someone available to integrate them.
 
-The proposed explanation changes. The domain comparison finds that an isolated adapter can remove the immediate integration difficulty without a rewrite; the new design remains a possible later undertaking. For this stipulated case, the participants consider maintaining the current release with that adapter, undertaking the rewrite and retiring active support. They choose a bounded maintenance direction because the domain comparison establishes that the adapter meets the compatibility requirement of the installations included in this offer at a contribution the volunteers can actually supply. The design enthusiast declines maintenance and continues independent exploration without committing the project's name or release promise.
+The specialist shows how to isolate the incompatibility in an adapter. With that change, integration fits the hours the specialist can offer. The redesign can wait. For this stipulated case, the participants consider maintaining the current release with that adapter, undertaking the rewrite and retiring active support. They choose a bounded maintenance direction because the domain comparison establishes that the adapter meets the compatibility requirement of the installations included in this offer at a contribution the volunteers can actually supply. The design enthusiast declines maintenance and continues independent exploration without committing the project's name or release promise.
 
 The integration specialist offers to lead one adapter attempt. The maintainer accepts that technical initiative while retaining release acceptance. The author offers an installation explanation; the users offer permitted compatibility observations. Each can explain why an incompatible new feature will wait. LDR.2 resolves their date and support terms, and LDR.4 supplies any remaining first-use preparation. A capable ordinary exchange can already provide those results.
 
@@ -1128,7 +1128,7 @@ The organizer uses LDR.1 to identify the missing contributions: a domain integra
 
 ## LDR.Use:2 - Advice changes the promise
 
-Using LDR.4, the organizer asks community representatives whose judgement they need before accepting the offer. One wants advice from a practitioner who helped with an earlier clinic. A permitted anonymized example lets that adviser expose a misleading promise: diagnosing a missing ground can fit the session; guaranteeing a completed correction requires grounds that the work for the accepted cases fits too. An upper bound on that work can suffice.
+Using LDR.4, the organizer asks community representatives whose judgement they need before accepting the offer. One wants advice from a practitioner who helped with an earlier clinic. Examining a permitted anonymized case, the adviser distinguishes two promises. Diagnosing what is missing may fit the session. To guarantee a correction, establish that the engineering work also fits across the cases accepted. An upper bound on that work can suffice.
 
 The team and intended clients trace the case in which the adviser found the promise misleading. It exposes one way the diagnosis can be complete while further engineering is still needed. Through B.5.SD they work out what their service could promise across the orders they intend to accept. The finding can identify an unsupported claim and explain why reliance should be deferred, including when the correction is unknown. For an actionable recommendation, the service would have to identify a change and explain why the client could use it. Implementing the change requires someone with the means, authority and time to do the engineering work. Clients can now choose which of these results to order.
 
@@ -1138,7 +1138,7 @@ For the first month the communities and clients agree on a diagnosis. The client
 
 Using LDR.2, the participants compare several whole arrangements. Two cases need five of the six available specialist hours, leaving one hour for a stated exception reserve. Four cases with unchanged scope need ten hours and do not fit. Another qualified provider can supply the missing integration, but its fee exceeds the first month's available budget. Postponing every case loses the value of beginning, while splitting the same case among several partial reviewers adds handovers without removing its needed integration.
 
-The communities choose two cases for the first month. The acceptance provider reserves one hour; the integration provider reserves four. The remaining hour is not promised twice. Clients supply permitted materials before the allocated window and reserve their receiving time. If an exception consumes more than the reserve, the affected correction or next case is reconsidered; the reserve is not a promise to finish arbitrary extra work.
+The communities choose two cases for the first month. The acceptance provider reserves one hour; the integration provider reserves four. The remaining hour is not promised twice. Clients supply permitted materials before the allocated window and reserve their receiving time. If an exception consumes more than the reserve, reconsider the affected diagnosis or the next case; the reserve is not a promise to finish arbitrary extra work.
 
 Each representative can commit only their community's contribution under its actual rules. Individual clients accept their own terms. A host reserves the permitted communication service and maintains the agreed access; it does not thereby acquire authority over all communities. The same complete proposal, including the two-case limit and client correction boundary, receives the needed responses.
 
@@ -1158,9 +1158,9 @@ The participants use LDR.1 to arrange continuation. The second case has the same
 
 Now suppose a qualified autonomous AI service can perform the substantive integration under the same required acceptance conditions. Its qualification, permitted data handling, operating controls and availability are established for these cases. It can reserve routine service slots and return the diagnosis within an effective delegated mandate. It cannot make a decision reserved to the independent acceptance provider.
 
-The setup requires four hours of one-time qualified configuration and onboarding before the month begins. That work has a separately available window and an accepted cost. Recurring human exception support requires one hour per month plus fifteen minutes per case. The independent acceptance still needs half an hour per case. Four cases therefore require one plus one plus two, or four hours of the constrained human capacity. They fit the six hours available; the agent's compute and service fee also require an accepted budget. For the same four-case result, the human arrangement needs ten hours of integration and acceptance plus the same one-hour exception reserve: eleven hours. The new arrangement needs four recurring hours, with its one-time setup stated separately. Client preparation, correction work and ordinary coordination remain necessary in both arrangements and are supplied outside this specialist allocation.
+The setup requires four hours of one-time qualified configuration and onboarding before the month begins. That work has a separately available window and an accepted cost. Recurring human exception support requires one hour per month plus fifteen minutes per case. The independent acceptance still needs half an hour per case. Four cases therefore require one plus one plus two, or four hours of the constrained human capacity. They fit the six hours available; the agent's compute and service fee also require an accepted budget. For the same four-case result, the human arrangement needs ten hours of integration and acceptance plus the same one-hour exception reserve: eleven hours. The new arrangement needs four recurring hours, with its one-time setup stated separately. In both arrangements clients prepare the cases and arrange any correction they commission. Ordinary coordination also falls outside this specialist allocation.
 
-The four-case plan fits the total human capacity without an additional office. To offer it, establish authority to raise the agreed two-case limit and secure two hours of independent acceptance in the required windows. Where an existing mandate covers expansion, use it. Otherwise return the changed terms to the parties whose commitments they affect. The AI performs the integration and permitted scheduling; people do not repeat those operations merely to preserve former roles. The communities retain their real acceptance of the service terms, input permissions, client work and the independent decision the scenario still requires.
+The four-case plan fits the total human capacity without an additional office. To offer it, establish authority to raise the agreed two-case limit and secure the two hours of exception support and two of independent acceptance in their respective windows. Where an existing mandate covers expansion, use it. Otherwise return the changed terms to the parties whose commitments they affect. The AI performs the integration and permitted scheduling; people do not repeat those operations merely to preserve former roles. The communities retain their real acceptance of the service terms, input permissions, client work and the independent decision the scenario still requires.
 
 Change the authority and assurance condition again. Suppose a competent independent automated acceptance service is available, is permitted by the applicable rule, and supplies the required independent judgement without the earlier human half-hour per case. That contribution can also move to AI. The recurring human demand becomes the one-hour support provision plus the four fifteen-minute exception allocations: two hours. Independence is a property of the actual judging arrangement and grounds, not merely a second agent label. The responsible parties can reconsider the service scope or retain the spare capacity.
 
@@ -1262,6 +1262,6 @@ Reopen the affected contribution when a direct supplier changes a relied-on meth
 
 Useful feedback identifies the receiving question, what the text enabled, the operation the practitioner still had to invent, the conditions of the attempted use and the consequence of that gap. A successful example does not settle unrelated settings; a failed prerequisite does not by itself refute a method used outside its conditions.
 
-The Readme contains six ordinary practical entries: OWN-ACTION, NO-SHARED-DIRECTION, MISSING-HELP, WHOLE-AGREEMENT, UNANSWERED-QUESTION and the extended joint-use example JOINT-START. Use their situation and missing contribution to choose an entry; return to the complete Method for the explanation needed to adapt it.
+For a first choice use the Readme entries OWN-ACTION, NO-SHARED-DIRECTION, MISSING-HELP, WHOLE-AGREEMENT, UNANSWERED-QUESTION or JOINT-START. Consult the method where you need to adapt it.
 
 ## LDR.Source:End

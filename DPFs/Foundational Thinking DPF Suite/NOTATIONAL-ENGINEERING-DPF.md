@@ -10,7 +10,7 @@
 - **License:** © 2026 Anatoly Levenchuk. Original framework text: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Cited sources retain their own terms.
 - **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
 
-Begin with something a reader needs to do: distinguish two cases, trace a dependency, change a rule, translate a diagram or follow a score. Use the Table of Contents to find the relevant method, then open its Problem frame, Solution, worked cases and checklist. The Readme follows worked connections between methods; the Architectural Reference explains how the methods connect and why they are organized this way.
+What must the reader distinguish, trace, change, translate or perform? Find that task in the Table of Contents. Check the Problem frame for fit and use the Solution for that task. Consult a worked case for a difficult step or the checklist to check your result. The Readme connects methods in use. The Architectural Reference explains their organization.
 
 The reference code **NOT** names this DPF. Its numbers are stable pattern addresses; § shows position within a Part. Expressions can use written symbols, spatial arrangement, sound, gesture or a combination. Each method states what its reader must already know or be able to obtain.
 
@@ -292,7 +292,7 @@ A list of concepts leaves the work underdetermined. The same concepts can enter 
 
 | Force | What must be reconciled |
 | --- | --- |
-| Discrimination and economy | Showing more distinctions increases expression and reading work; omitting one can prevent the required conclusion. |
+| Discrimination and economy | An explicit distinction may cost more to write and less to read. Omitting it can prevent the required conclusion. |
 | Reading and changing | A compact finished description can be expensive to revise. |
 | Shared conventions and reader preparation | Familiar conventions save explanation for one group while imposing learning or translation on another. |
 | Expression and environment | A distinction may be carried by marks, layout, an interaction or available context. Changing the medium can remove that support. |
@@ -362,7 +362,7 @@ Stop when the next notation construction or choice is clear enough to undertake.
 
 #### NOT.1:5.1 - Same components, different composition
 
-A team is designing a diagram notation for constructing pipelines of functions. Its first sketch shows the input, output and an unordered collection of function names. The current operation is to determine the result and then exchange two functions without losing their connections.
+A team is designing a diagram notation for constructing pipelines of functions. Its first sketch shows the input value, a place for the unknown output and an unordered collection of function names. The current operation is to determine the result and then swap two functions while keeping the resulting connections clear.
 
 Use the supplied functions `f(z) = z + 1` and `g(z) = 2z`, with input `3`. Applying `f` then `g` gives `g(f(3)) = 8`. Applying `g` then `f` gives `f(g(3)) = 7`. Both cases have the same named components. The unordered sketch therefore loses a difference that the operation needs.
 
@@ -513,7 +513,7 @@ Choose the structural distinctions needed by the operation. Some schemes identif
 
 #### NOT.2:4.3 - Define which declaration or external value a reference uses
 
-Identify the constructions that introduce local names and the parts in which those names apply. State how a name occurrence reaches its declaration or an input supplied from outside. The visible extent of a box or line becomes a scope boundary only through an established rule of the notation.
+Identify the constructions that introduce local names and the parts in which those names apply. State how a name occurrence reaches its declaration or an input supplied from outside. For a moving label, decide when to resolve it. A stored referent may stay fixed across uses while a lookup at use can follow the label. The visible extent of a box or line becomes a scope boundary only through an established rule of the notation.
 
 For a notation with lexical scope, a common rule resolves a name at its nearest enclosing declaration with that name; if there is none, the value must come from the declared external context. Adopt that rule only when it fits the intended interpretation. Other schemes can make references available through earlier statements, explicit identifiers or connections. Define their resolution accordingly.
 
@@ -537,7 +537,7 @@ Build the intended expression from the declared parts. Recover its grouping, res
 
 Establish that the formation and reading rules cover the expressions the user must handle. A contrast can expose a mistaken rule where an alternative reading would change the result. Depending on the chosen construction, change the grouping, reuse a name inside another scope, exchange two ports or introduce a shared component. Select the challenge because its interpretation can change the result.
 
-If two readers still recover different arrangements that matter to the work, locate the point of divergence. Add or repair the corresponding delimiter, reference rule or connection convention. If both arrangements express the intended equivalence, make that equivalence part of the scheme instead of forcing one arbitrary drawing.
+When two readings differ, decide whether both are allowed for this task. For a required distinction, trace the divergence to its first cause. Check access to the rule before changing a delimiter, binding or connection. Make any intended equivalence explicit.
 
 #### NOT.2:4.6 - Retain usable conventions and controlled abbreviations
 
@@ -747,7 +747,7 @@ If a mathematical interpretation leaves the required obtaining procedure unavail
 
 For a requested reading, start with the expression and the inputs actually available. Derive what they settle for this question. For a reading procedure, establish how its rules produce the required interpretation throughout the permitted family. At a step that cannot be performed, distinguish a missing input, an undefined interpretation and an unavailable operation. These lead to different repairs.
 
-Compare the result with the intended consequence under the subject account. Repair an interpretation rule when it yields a different answer. Repair the reader preparation or access when the rule is usable in principle but cannot be carried out under the current conditions. If the subject account itself leaves the consequence unresolved, return that question to the corresponding mathematical, physical, computational or other practice.
+Check the result against what the subject permits. Several different next actions may all qualify. Trace an inadmissible answer to the inference that produced it. Repair the rule, the reader’s preparation or their access as appropriate. An unsettled subject question returns to the relevant practice.
 
 When more than one reading route is offered, decide what agreement the recipient needs. A relation between the operations can establish agreement across the admitted cases. Where that relation is in doubt, use a case that could distinguish the routes. A route that returns only the final value may lose a dependency another operation needs.
 
@@ -917,7 +917,7 @@ Follow the difficult reading or edit and locate the expression structure respons
 
 Describe the matched form and its replacement, including which parts may vary. Preserve the surrounding expression and the connections through which it uses the replaced part. A diagram rule needs the relevant input and output places, not only similar-looking boxes. NOT.2 supplies those structural distinctions.
 
-Introduce a name with a scope that reaches the intended occurrences. Choose a fresh name, or rename conflicting bound occurrences consistently, when the new scope would otherwise change an existing reference.
+Introduce a name with a scope that reaches the intended occurrences. If extracting a repeated part, check that its inputs still refer to the same things at the definition. Within a sum you can instead pass the local index as an argument. Choose a fresh name, or rename conflicting bound occurrences consistently, when the new scope would otherwise change an existing reference.
 
 For a growing rule family, construct several candidates and reuse previously established laws. Automatic enumeration or an AI proposal can help generate candidates. For each rule you use, establish why it holds under the interpretation or use a derivation from established rules. The search and validation algorithms belong to the applicable computational methods; this method determines the notation operation they must realize.
 
@@ -1415,7 +1415,7 @@ A drawing identifies a beam as B9. A dimension note gives its adopted modeling l
 
 The reader can now identify which beam a segment calculation concerns and obtain 0.10 m per segment. B9, the variable L and a segment-array entry are different things connected by the stated construction.
 
-An accepted model revision changes B9's adopted length to 2.02 m while keeping twenty equal segments. Update L to 2.02 and recompute the segment length as 0.101 m. The component reference remains B9. A copied old segment length of 0.10 would contradict the new construction because twenty such segments total only 2.00 m.
+An accepted model revision changes B9's adopted length to 2.02 m while keeping twenty equal segments. Update L to 2.02 and recompute the segment length as 0.101 m. The component reference remains B9. A display rounded to hundredths can keep 0.10 if the needed precision remains accessible. Using 0.10 as the segment length in the calculation would still give only 2.00 m.
 
 Suppose instead that 2.02 m is a new observation while the dimension note still describes a nominal 2.00 m design. Those values can coexist. Keep their different meanings and let the modeling work decide whether its adopted L changes. The correspondence does not itself turn an observation into a revised design.
 
@@ -1585,7 +1585,7 @@ A family of alternatives can justify matched examples and computed measures. Use
 
 #### NOT.7:4.6 - Choose the repair at the needed scale
 
-Retain the change when its demonstrated or reasonably expected contribution is worth the new burden for the work it must support. Keep the incumbent when it remains sufficient. If different forms serve different important operations, preserve the useful alternatives and their correspondence.
+Retain the change when its demonstrated or reasonably expected contribution is worth the new burden for the work it must support. Include the transition cost. Keep an adequate incumbent if the change offers too little benefit. If different forms serve different important operations, preserve the useful alternatives and their correspondence.
 
 Use the existing contribution and choice methods in C.11.CRC/C.11 when cost or competing improvements affect the decision. When the work needs maintained comparison and selection rules, use A.19.CPM for comparison and A.19.SelectorMechanism for selection. This method supplies notation changes and the differences they make to the reader’s work.
 
@@ -1624,7 +1624,7 @@ Three quoted amounts use the same tariff, 3 units per item, for quantities 2, 5 
 
 To make a common tariff change local, introduce `p = 3` and write `p*2`, `p*5` and `p*7`. A change to p = 4 then gives 8, 20 and 28. There is one tariff definition to change, while a reader of an individual expression now follows p to that definition. The definition must remain accessible.
 
-The next request keeps the second quote at the old tariff and changes the others. A global change of p alone cannot express that request. Write the second expression as `3*5`, with its fixed-tariff meaning stated, while the others remain `p*2` and `p*7`. The amounts are now 8, 15 and 28. If later exceptions acquire their own shared rule, give that rule its own name.
+Instead, suppose only the first and third quotes should rise to tariff 4. A global change of p alone cannot express that request. Write the second expression as `3*5`, with its fixed-tariff meaning stated, while the others remain `p*2` and `p*7`. The amounts are now 8, 15 and 28. If later exceptions acquire their own shared rule, give that rule its own name.
 
 For work dominated by common tariff changes, the shared parameter can be useful. For independently negotiated quotes, the assumption of a common tariff may be wrong. The notation repair therefore needs the subject's sharing relation; identical printed numbers alone do not establish it.
 
@@ -1766,7 +1766,7 @@ Assign signs and their temporal or spatial arrangement to the selected distincti
 
 Provide a way to distinguish a specified absence from a missing observation. A rest within a known beat and a recording gap can both be silent, but only the former supplies the intended absence. Use a marker, an accompanying record or another recoverable convention where the difference affects the next operation.
 
-Inspect discriminability under the intended conditions: speed, overlap, background sound, viewing direction or available sensors. A symbol family that is distinct on a page can become confusable when sounded or gestured. Change the encoding or access arrangement if the needed contrast disappears.
+Inspect discriminability under the intended conditions: speed, overlap, background sound, viewing direction or available sensors. A symbol family that is distinct on a page can become confusable when sounded or gestured. If a needed contrast disappears, change the encoding or the reader’s access. For performance, find the last moment to choose a preparation. Which continuations can still sound or look alike then?
 
 Choose detail for the receiving use. A movement score can constrain endpoints while leaving the route open; a different use can require the route, timing or body-part coordination. If carrying out the work requires a choice that the score leaves open, identify the performer or construction method that supplies it.
 
@@ -1776,7 +1776,7 @@ State how the reader establishes the reference, identifies the current part, com
 
 For a transient carrier, choose how earlier parts remain usable: replay, a persistent companion record, a repeated reference, trained retention or another available means. Use only what the receiving conditions permit. NOT.6 connects a score, sound and event table when several forms remain necessary.
 
-If the task is performance, connect the decoded instruction to the performer's available method. A person may already know how to realize a gesture or syllable. A machine may need a parser, state representation, control algorithm and physical realization. CMP.12 constructs an effective interpreter; B.5.MPC connects the abstract construction to preparation, execution and interpreted observation.
+If the task is performance, connect the decoded instruction to the performer's available method. At each choice try a preparation that keeps a playable continuation for every version still indistinguishable (NOT.1, NOT.5). Can the performer choose again in time with the cues available? If the versions never separate, find a common performance or restore the missing cue. If no preparation works, move the cue earlier or change the tempo or movement within the commission. A person may already know how to realize a gesture or syllable. A machine may need a parser, state representation, control algorithm and physical realization. CMP.12 constructs an effective interpreter; B.5.MPC connects the abstract construction to preparation, execution and interpreted observation.
 
 If a demonstration supplies a missing convention or shows how to apply it, keep it available and specify which step depends on it. Compare readers’ work under the conditions offered. Someone who knows the convention may use the expression without that help.
 
@@ -1824,7 +1824,7 @@ A tabletop movement score uses two signs. `R` means move one grid unit to the pe
 
 A performer initially facing north reads `R; F(2)` as an eastward unit displacement followed by two northward units. The endpoint is (1, 2). The reading procedure first recovers the starting orientation, translates each body-relative direction into the grid frame, updates the position and continues from there.
 
-Now the performer starts facing east. The same score yields one unit south and two units east, ending at (2, -1). Treating R as page-right would give a different route. If the intended task is to preserve the original ordered displacements in the grid frame regardless of orientation, choose a grid-relative notation or construct the appropriate body-relative instructions; keeping the marks unchanged does not meet that new task.
+Now the performer starts facing east. The same score yields one unit south and two units east, ending at (2, -1). Treating R as page-right would give a different route. If the intended task is to preserve the original ordered displacements in the grid frame regardless of orientation, the current signs cannot do it. Facing east, neither sign moves north. Use the grid-relative instructions in the Readme or extend the movement vocabulary.
 
 A player can use the score to move a token on the table. For a robot following the same score, its motion method supplies the speed and trajectory left open by each displacement.
 
@@ -1843,7 +1843,7 @@ When the expression needs checking, ask the questions that can change its use.
 - Can the reader segment occurrences and distinguish the relevant order, overlap or duration?
 - Is a specified absence distinguishable from missing information where it matters?
 - Does the reading procedure identify the retained state or replay that it needs?
-- Are perception, interpretation and physical performance contributions supplied at their stated scopes?
+- Can the performer perceive and interpret the cue in time to prepare and act, or prepare before the cue and still choose the right continuation?
 - Does a meaningful change preserve the intended relation or reveal the required repair?
 
 ### NOT.8:8 - Common Anti-Patterns and How to Avoid Them
@@ -1882,7 +1882,7 @@ Reading and enactment are connected methods. To connect them, decode what the sc
 
 **Choosing a form for the same operation.** In :5.1 the reader must locate and shift two onsets within a beat. Compare a static position grid with a sounded score, for a reader who knows the syllables and can count the four positions. The grid already answers the question and remains available for inspection. Keep it when that is the whole task; adding voiced practice would cost effort without improving this answer. A familiar convention also needs no extra account when its references and reading operations are already available to the reader.
 
-For following the onsets during a performance, both a retained grid and a sounded score still need a way to keep place in the beat. Here we adapt Nelson's recurring reference and Takadimi's positional reading into :4.2 and :4.4: maintain the reference, locate each occurrence and retain or replay the parts needed for the next operation. This repairs the case in which a sign legend identifies syllables but leaves their positions unavailable. A prepared reader may maintain the reference while reading the grid; a sounded or embodied form is preferable only when its coordination benefit warrants the added perception or practice.
+For following the onsets during a performance, both a retained grid and a sounded score still need a way to keep place in the beat. Here we adapt Nelson's recurring reference and Takadimi's positional reading into :4.2 and :4.4: maintain the reference, locate each onset and supply the next cue in time for any preparation that depends on it. This repairs the case in which a sign legend identifies syllables but leaves their positions unavailable. A prepared reader may maintain the reference while reading the grid; a sounded or embodied form is preferable only when its coordination benefit warrants the added perception or practice.
 
 The beat calculation in :5.1 shows the information gained from the reference; it does not compare human performance speeds. The source table supplies the limits of transferring this reasoning to movement and audible interfaces: a recovered instruction still needs its performer method, and preferred sounds need not improve interpretation. Reopen this choice if a simpler available convention supports the same operation and timing with less burden, or if the chosen reference or reading procedure fails under the receiving conditions.
 

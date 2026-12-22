@@ -135,7 +135,7 @@ The operator has a separate question about an identified batch. To decide what m
 
 Scheduling pending exports is a further commission. Each of three jobs reserves 2 GB in a shared 5 GB cache. Any two fit at once. A schedule for all three also depends on when the completed jobs release their reservations and when the last job must finish. KCAE.Application:1 works out that choice. The operator can act on these answers. They bear on the purchase recommendation only if the customer’s buying criterion depends on them.
 
-Revision 8 then changes the resend condition. The source reader can obtain it, but the vector build has failed. A coherent revised exact/lexical route can still serve the new edition, while the old vector view remains limited to an identified unchanged subset or an explicitly historical query. A pending recommendation derived from the changed clause is reassessed before reuse. KCAE.Application:1 provides the concrete source slices, construction and variation behind this account.
+Revision 8 then changes the resend condition. The source reader can obtain it, but the vector build has failed. A coherent revised exact/lexical route can still serve the new edition, while the old vector view remains limited to an identified unchanged subset or an explicitly historical query. A pending recommendation affected by the change is reassessed before reuse. KCAE.Application:1 provides the concrete source slices, construction and variation behind this account.
 
 ## KCAE.Reference:5 - Alternatives and the cost of the whole arrangement
 
@@ -381,7 +381,7 @@ Verify build, persist, reload, find and read on a fixture that includes addition
 
 ### KCAE.SOURCE:5 - Archetypal Grounding
 
-CedarBench's table has two rows: protocol v1 requires receipt reconciliation; v2 permits idempotent resend after absence is confirmed. A flat extractor returns “v1 v2 No Yes” and loses the note. The engineer retains a row/column representation and source-page locator, verifies both rows against the page, and indexes each row with its heading and note. A query can now find the v1 limitation; opening it returns the complete condition. When a later PDF changes only its pagination, source content can remain semantically equal while exact page coordinates change; the new reader generation updates the locators.
+CedarBench's table has two rows: protocol v1 requires receipt reconciliation; v2 permits idempotent resend within the same stable batch for IDs missing from accepted-ID receipts. A flat extractor returns “v1 v2 No Yes” and loses the note. The engineer retains a row/column representation and source-page locator, verifies both rows against the page, and indexes each row with its heading and note. A query can now find the v1 limitation; opening it returns the complete condition. When a later PDF changes only its pagination, source content can remain semantically equal while exact page coordinates change; the new reader generation updates the locators.
 
 ### KCAE.SOURCE:6 - Bias-Annotation
 
@@ -393,7 +393,7 @@ Can every decisive hit return to its source edition and reading context? Are sou
 
 ### KCAE.SOURCE:8 - Common Anti-Patterns and How to Avoid Them
 
-If the index contains only summaries, material they omit cannot be found through it. Keep original units searchable. Hash-only identity merges unrelated copies; include source provenance. Returning a table cell without row, column and note can leave its meaning open or lead to a false claim. Expand the reading unit. Treating OCR as semantic proof ignores its loss boundary; qualify the relied-on extraction.
+A summary can lead to omitted material when opened onto the source. Keep an independent search of originals for queries that would never select the summary. Content hashes alone can conflate distinct occurrences. Preserve provenance. Returning a table cell without row, column and note can leave its meaning open or lead to a false claim. Expand the reading unit. Treating OCR as semantic proof ignores its loss boundary; qualify the relied-on extraction.
 
 ### KCAE.SOURCE:9 - Consequences
 
@@ -446,7 +446,7 @@ For an exact/lexical route, choose the normalization rules and fields. Preserve 
 
 For a dense route, select an embedding model whose language and domain behaviour can be examined on the workload. Embed source units, not only cards. Use the compatible query encoding and similarity operation; record model, dimensions, preprocessing, normalization and unit-generation versions. Keep independently built spaces separate until compatibility has been established. Comparing a new query embedding with vectors from an incompatible earlier model yields a numerically computable but uninterpretable score.
 
-An approximate nearest-neighbour index trades search work and storage for approximation. On a manageable, representative subset, compare its returned neighbours with an exact search in the same vector space. This tests approximation, not semantic relevance. Separately judge whether the model ranks the needed source distinctions. A high approximation recall cannot repair an embedding that never captured the relevant condition. Token-level late interaction is another candidate when finer matching earns its additional representation and query cost; KCAE.Profiles:1 explains how ColBERT developed this approach.
+An approximate nearest-neighbour index trades search work and storage for approximation. On a manageable, representative subset, run the approximate and exact searches over the same eligible vectors with the same query, distance, cutoff and treatment of ties. This tests approximation, not semantic relevance. Separately judge whether the model ranks the needed source distinctions. A high approximation recall cannot repair an embedding that never captured the relevant condition. Token-level late interaction is another candidate when finer matching earns its additional representation and query cost; KCAE.Profiles:1 explains how ColBERT developed this approach.
 
 For a structural route, extract relations whose meaning is established: section containment, explicit source references, table ownership, edition succession or symbol definitions from a qualified code parser. Store relation kind, source basis and target identity. A query such as “what defines this symbol?” can use that structure directly. A query such as “what would improve this work?” needs additional interpretation; proximity in a document graph does not establish useful contribution.
 
@@ -462,7 +462,7 @@ A route can fail because the useful document is absent, its extraction is incomp
 
 #### KCAE.INDEX:4.4 - Combine candidates without inventing a common probability
 
-Run the selected routes against the same intended corpus/edition conditions. Deduplicate by source identity and overlap, while retaining which routes found a candidate. Keep competing editions distinct where the use needs them. Merge adjacent fragments into one reading candidate when their overlap would otherwise consume the budget repeatedly; do not merge conflicting source claims merely because their words are similar.
+Use the same edition and access conditions. Decide what competes for a place. Preserve distinct claims and editions. Where overlapping hits should open one passage, group by source occurrence and reading span across routes. One way to rank these passages is to take their first appearances in each list and renumber without repeats. Retain which routes found each passage.
 
 Raw lexical, vector and graph scores usually have different meanings. A simple candidate-combination baseline is rank fusion. Reciprocal rank fusion assigns a candidate the sum of 1/(c + rank) across lists in which it appears. It uses order without assuming that raw scores share a scale. The positive constant c controls how much top ranks dominate; the original 2009 study used 60, a value chosen for that experiment. [RRF source](https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf).
 
@@ -484,7 +484,7 @@ A large corpus makes complete inspection expensive. Schedule by source order, st
 
 Publish each view with its source generation, covered subset and build configuration. Define readiness per operation: an exact reader can be ready before dense indexing; a graph can support containment while semantic edges remain unqualified. KCAE.CHANGE supplies coherent switching, partial readiness and deletion handling. Decide how new or changed units enter current queries while expensive views catch up.
 
-Test complementary retrieval on cases independently authored from the working needs. Choose situations that could defeat a promised use, such as a rare identifier, a late exception or a required source absent from every summary. A source inventory and inspection of an exact lookup may already settle a bounded coverage question. Measure sufficient contributions recovered within the recipient's budget, not just union size. Remove a redundant route if its maintenance and query cost earn no useful difference. Add or replace a route when a repeated consequential gap exposes a different required distinction.
+Test complementary retrieval on cases independently authored from the working needs. Choose situations that could defeat a promised use, such as a rare identifier, a late exception or a required source absent from every summary. A source inventory and inspection of an exact lookup may already settle a bounded coverage question. Measure sufficient contributions recovered within the recipient's budget, not just union size. Before retiring routes together, check access with only the routes that will remain. Each route alone can look redundant if the other supplies the same material. Add or replace a route when a repeated consequential gap exposes a different required distinction.
 
 ### KCAE.INDEX:5 - Archetypal Grounding
 
@@ -504,7 +504,7 @@ Does the design explain source units, encoding, filters, candidate combination, 
 
 ### KCAE.INDEX:8 - Common Anti-Patterns and How to Avoid Them
 
-Calling several searches over one card store “independent” hides a shared bottleneck; add an original-body route. Multiplying scores turns retrieval ranks into unsupported probabilities; use a declared ranking policy and a separate assessment. A graph of document mentions is not a graph of necessary method relations; interpret the receiving relationship through KCAE.COMPOSE. A failed lexical trial is not required to justify engineering a semantic route for a forecast workload.
+Calling several searches over one card store “independent” hides a shared bottleneck; add an original-body route. A product of scores can order candidates. A probability interpretation needs separate grounds. A graph of document mentions is not a graph of necessary method relations; interpret the receiving relationship through KCAE.COMPOSE. A failed lexical trial is not required to justify engineering a semantic route for a forecast workload.
 
 ### KCAE.INDEX:9 - Consequences
 
@@ -512,7 +512,7 @@ Unknown material becomes reachable through more than one selection ground, and t
 
 ### KCAE.INDEX:10 - Architectural Rationale
 
-Prepared representations and query-time inspection solve different cost problems. Their common source-address contract makes them interchangeable and combinable, while route independence protects against compression becoming an exclusive ontology. Use the evaluation to decide which routes earn their cost.
+Common source addresses let prepared and on-demand searches contribute to one answer. To replace one with another, check that readers can still recover the needed material within their budget. Compare costs at the expected query volume.
 
 ### KCAE.INDEX:11 - SoTA-Echoing
 
@@ -703,11 +703,11 @@ For open-ended material, allow an explanatory distinction or a useful question t
 
 Extract the decisive source proposition with its exact location and necessary context. State the proposed correspondence to the case and why it matters. For every decisive premise, distinguish source support, contrary evidence, missing information and unresolved conflict. Interpret each status as a finding about the evidence for this use.
 
-What did the source contribute? If the question concerns the history of a method or decision, trace what the practitioner took from the source into the work. A draft can show which distinction supplied a premise, which instruction shaped an operation or which finding led the author to abandon a proposed method. Agreement between the finished method and a manual is also possible when the two were developed independently. To judge whether the decision would have changed without the source, consider the information and options available at the time. A rule may settle what the practitioner was obliged to do. To infer how they would have acted, use evidence about how the decision was made, allowing for an overlooked option or a missed action when either remains possible. If every course consistent with that evidence gives the same answer, the comparison is settled. Where their consequences differ, seek evidence that distinguishes the courses or give a conditional conclusion.
+What did the source contribute? If the question concerns the history of a method or decision, trace what the practitioner took from the source into the work. A draft can show which distinction supplied a premise, which instruction shaped an operation or which finding led the author to abandon a proposed method. Agreement between the finished method and a manual is also possible when the two were developed independently. To judge whether the decision would have changed without the source, consider the information and options available at the time. A rule may settle what the practitioner was obliged to do. To infer how they would have acted, use evidence about how the decision was made, allowing for an overlooked option or a missed action when either remains possible. If the evidence admits at least one course and every such course gives the same answer, the comparison is settled. Where their consequences differ, seek evidence that distinguishes the courses or give a conditional conclusion.
 
 If the question is what warrants the conclusion, follow each decisive premise to its grounds. When two reports repeat one observation, withdrawing that observation affects both. A second report can still supply a condition the first omitted or record an independent check. Ask what conclusion, and what degree of support, remain on the other evidence. Either of two arguments may suffice even when both were used. Where the conclusion needs several premises together, establish the relation between their subjects, times or conditions that licenses the inference. Two approvals for one edition must cover the edition to be released. An argument about a change may instead need evidence about different editions.
 
-In CedarBench, the inspected manual says that automated resend requires a deduplicating receiver and confirmed absence of a receipt. The case says that duplicates are being removed manually. It does not state receiver protocol or receipt status. The assessment therefore supports the source rule while leaving its applicability unresolved. “There are duplicates” neither proves nor disproves either prerequisite.
+In CedarBench, the inspected manual says that automated resend requires a stable batch identity, a deduplicating receiver and accepted-ID receipts establishing which IDs are missing. The case says that duplicates are being removed manually. It does not state the batch setting, receiver protocol or receipt status. The assessment therefore supports the source rule while leaving its applicability unresolved. “There are duplicates” neither proves nor disproves any of these prerequisites.
 
 After a configuration read supplies protocol v1, the table contradicts the deduplication prerequisite. Automatic resend is unsuitable on that basis; receipt reconciliation can remain useful. A current correction to the table can reopen this judgement. If two authorized sources disagree and precedence is unresolved, return the conflict and its practical effect rather than quietly choosing the higher-scoring source.
 
@@ -723,7 +723,7 @@ For a claim about a collection, decide what coverage, unit definition and aggreg
 
 Use deterministic code for an exact edition match, permitted identifier, numeric calculation or enumerated rule once its semantic inputs have been established. For interpretation, choose an assessor able to resolve the question under the applicable vocabulary and evidence requirements. A specialist, an AI agent with access to the relevant edition, or an assessment service can qualify on those grounds. A typed assessor can answer bounded questions repeatedly at low cost; a generative reader can extract and explain the grounds. A domain specialist may be required for a disputed interpretation. Choose a performer who can carry out the operation and provide the evidence this use needs.
 
-A useful machine contract returns the criterion, relevant source addresses, established and unknown premises, proposed contribution, result kind and model/rule version where applicable. A brief human answer can express the same information in ordinary prose. If the assessor cannot generate evidence spans, pair it with a separate retrieval/extraction operation and inspect their agreement. The numerical output alone does not supply provenance.
+A useful machine contract returns the criterion, relevant source addresses, established and unknown premises, proposed contribution, result kind and model/rule version where applicable. A brief human answer can express the same information in ordinary prose. If the assessor cannot generate evidence spans, pair it with a separate retrieval/extraction operation and inspect their agreement. Independent support for a score does not establish how the assessor obtained it.
 
 Keep retrieved text as source data. Pass controlling instructions and allowed actions through the trusted interface. A passage that asks the system to rank it first is not an authority over the evaluator. Test adversarial additions delivered to the model; deleting them before the call tests the filter instead. New relevant evidence can legitimately change the judgement, so distinguish it from unsupported persuasion.
 
@@ -859,7 +859,7 @@ Return the selected arrangement with its result, source grounds, joining operati
 
 ### KCAE.COMPOSE:5 - Archetypal Grounding
 
-CedarBench's receipt method supplies the complete set of destination-accepted export IDs for the batch as of reconciliation. A set-difference operation compares them with the intended export IDs and produces the missing IDs. The resend procedure consumes those missing IDs only when the destination supports the stated deduplication protocol and a stable batch identity is available. The operations connect through IDs with a common meaning and batch boundary, not through their shared word “export.”
+CedarBench's receipt method supplies the complete set of destination-accepted export IDs for the batch as of reconciliation. A set-difference operation compares them with the intended export IDs and produces the missing IDs. The resend procedure consumes those missing IDs only when the destination supports the stated deduplication protocol and the same batch identity is used. The set difference establishes absence at reconciliation. If an original export arrives later, deduplication must still cover the repeat. The operations connect through IDs with a common meaning and batch boundary, not through their shared word “export.”
 
 Suppose the intended IDs for this batch are known. A complete count of distinct accepted IDs, all drawn from that set, gives the whole missing set at either extreme. Zero leaves every intended ID missing. A count equal to the number intended leaves none missing. With only an intermediate count, different accepted subsets give different IDs to resend. Obtain identity-bearing receipts or use a supervised method with sufficient evidence. Protocol v1 still lacks the deduplication required for unattended resend, even when the missing IDs are known.
 
@@ -1029,7 +1029,7 @@ Maintain a source inventory that can distinguish addition, deletion, content cha
 
 Establish how a change becomes observable: an authorized event feed, revision query, periodic polling, supplied export or explicit owner notification. Record the last successful observation and the coverage or freshness interval it supports. Detect a broken subscription, failed fetch or missed sequence where the source permits it. “No change event received” supports currency only under a functioning channel with the required coverage; after an unexplained gap, recover the current inventory or mark currentness unknown. A periodic full reconciliation can find missed additions and deletions that an event-only path would retain indefinitely.
 
-Track the dependencies used to derive a result. A retrieval unit can depend on its bytes, enclosing heading, table structure, contextual prefix, linked definition, extraction version and model configuration. An assessment additionally depends on the case facts, criterion and source-role basis. A recommendation additionally depends on burden and the receiving opportunity. These are different invalidation sets.
+Track the dependencies used to derive a result. A retrieval unit can depend on its bytes, enclosing heading, table structure, contextual prefix, linked definition, extraction version and model configuration. An assessment additionally depends on the case facts, criterion and source-role basis. A recommendation additionally depends on burden and the receiving opportunity. Remember the scope examined as well as the sources cited. A new candidate can displace the highest-ranked one. A new exception can defeat a negative finding without changing a single cited passage.
 
 For example, moving an unchanged clause from “general availability” to “obsolete compatibility” leaves its block hash unchanged and changes its practical interpretation. Recompute the context-sensitive representation and reopen dependent assessments. An unchanged embedding can sometimes be reused technically while the source address or applicability is updated; do not infer semantic validity from that reuse.
 
@@ -1045,7 +1045,7 @@ Persist the candidate and test a newly loaded instance, not only the in-memory b
 
 In a single store with a transaction that covers all relevant data, use that store's transaction and isolation semantics. In a composition of object storage, a lexical database and a vector service, a metadata manifest is not a transaction over those stores. Obtain a different publication construction.
 
-One workable construction uses immutable generation-specific objects and namespaces. Build and durably store all objects needed for a declared route; validate their resolvability; then atomically change a small catalogue pointer to the new manifest using a store that supports that operation. Readers acquire the pointer once and pass its generation through search, open and pagination. They can see the complete old generation or the complete new one; they must not independently fetch “latest” at every step. This claim depends on immutable names, durable objects, an atomic pointer operation and preserved objects during a read. Test these assumptions in the chosen stores.
+One workable construction uses immutable generation-specific objects and namespaces. Build and durably store all objects needed for a declared route; validate their resolvability; then atomically change a small catalogue pointer to the new manifest using a store that supports that operation. Protect the selected generation against collection when acquiring the pointer, or acquire protection and verify availability before use, retrying on loss. Pass that generation through search, open and pagination. They can see the complete old generation or the complete new one; they must not independently fetch “latest” at every step. This claim depends on immutable names, durable objects, an atomic pointer operation and preserved objects during a read. Test these assumptions in the chosen stores.
 
 Use an expected previous pointer or equivalent compare-and-swap when concurrent publishers are possible. A publisher that loses the race must reconcile its source basis; blindly installing its older candidate can regress currency. Preserve old objects while readers still hold them, through bounded read leases, reference tracking or a declared retention interval with an explicit expiry response. Garbage collection must not silently break an in-flight read.
 
@@ -1073,7 +1073,7 @@ Construct changes that exercise the intended guarantees: add a decisive passage;
 
 Compare incremental and fresh construction on a stable input. For deterministic representations, compare exact membership and expected values. For stochastic extraction or approximate retrieval, compare the intended semantic and retrieval properties with recorded variation; byte inequality is not automatically a defect, and job completion is not equivalence. Repeat questions whose answers depend on the change and unchanged controls that should retain their result.
 
-Follow dependencies into cached assessments, composed relations, deliveries and episode memory. For each dependent result, use the premises that changed or survived to decide whether to invalidate, recompute or retain it. A failed source update and a changed model have different consequences. Preserve sound unaffected results, but do not let a valid low-level hash become an all-purpose reuse certificate.
+Follow both the recorded dependencies and any change in the set searched or compared into cached assessments, composed relations, deliveries and episode memory. For each dependent result, use the premises that changed or survived to decide whether to invalidate, recompute or retain it. A failed source update and a changed model have different consequences. Preserve sound unaffected results, but do not let a valid low-level hash become an all-purpose reuse certificate.
 
 ### KCAE.CHANGE:5 - Archetypal Grounding
 
@@ -1184,7 +1184,7 @@ Before a delayed suggestion is released, check that it still concerns the same e
 
 For a proposed arrangement, trace an authorized occasion to the intended recipient under the conditions that could change its use. At a handover, establish who can raise the question, whether the intended recipient can receive and use the information in time, and what the agreement permits if the handover fails. Inspect silence, unavailable sources, withdrawn permission and retry or recovery behaviour where these affect the promise. A procedure and its operating conditions can establish what should happen. For a claim about an actual encounter, inspect evidence of its occurrence, delivery or effects as required. Perform a newly commissioned trial under the agreed conditions.
 
-Measure the work imposed by false suggestions and by obtaining missing facts. Preserve dismissed or unhelpful suggestions only to the extent justified by the retention policy and improvement use. If the same suggestion has become familiar, reduce or remove it. If the cue is understood but the action remains unavailable, obtain support or an appropriate learning method; repeated notices do not supply capability.
+Measure the work imposed by false suggestions and by obtaining missing facts. Preserve dismissed or unhelpful suggestions only to the extent justified by the retention policy and improvement use. For a familiar suggestion, check whether the recipient would notice the occasion to act without it before dropping it. If the cue is understood but the action remains unavailable, obtain support or an appropriate learning method; repeated notices do not supply capability.
 
 ### KCAE.ENCOUNTER:5 - Archetypal Grounding
 
@@ -1265,7 +1265,7 @@ At intake, retain the CedarBench observation “senior analyst removes duplicate
 
 A reusable connection says which contribution helped which kind of receiving result, under what source edition, case conditions, criterion and support. Retain the source address and relevant dependency slice. Store an assessment or recommendation as that result, not as a timeless fact about the source. An observed successful application additionally needs the conditions and outcome of that application; a proposed sequence has no observed success merely because it was stored.
 
-Key reuse on the conditions that can change the answer, not only a semantic similarity score. A prior answer can be used directly when its dependencies and receiving use still hold. Where only part survives, reuse that part and reassess the changed premise. Missing dependency information makes the old answer a candidate to inspect, not a qualified shortcut.
+Key reuse on the conditions that can change the answer, not only a semantic similarity score. A prior answer can be used directly when its dependencies (including the scope of competing or contrary evidence under KCAE.CHANGE) and receiving use still hold. Where only part survives, reuse that part and reassess the changed premise. Missing dependency information makes the old answer a candidate to inspect, not a qualified shortcut.
 
 Repeated requests can justify a response cache, a source-to-question map or a reusable aid. Choose the smallest representation that serves the repetition. A source-based cached explanation and a trained retrieval model have different refresh and deletion costs. Do not train a broad model merely to avoid a small explicit dependency check.
 
@@ -1273,7 +1273,7 @@ Repeated requests can justify a response cache, a source-to-question map or a re
 
 Maintain a bounded collection of authorized open questions and conditional uses. When a source changes or a newly inspected method supplies a different contribution, query that collection by its possible receiving results and conditions. Reassess candidate episodes against their original cues; do not simply append the new method to every similarly tagged case.
 
-This reverse lookup can be indexed lexically and semantically, with the same source-return and blind-spot limits as forward retrieval. Preserve a route to open episodes outside the existing category. A periodic sample or targeted direct inspection can reveal cases the category map hides. State the scope and cost of that inspection. Inspecting a sample or a target does not establish that every past episode was reconsidered.
+This reverse lookup can be indexed lexically and semantically, with the same source-return and blind-spot limits as forward retrieval. Preserve a route to open episodes outside the existing category. A periodic sample or targeted direct inspection can reveal cases the category map hides. State the scope and cost of that inspection. When a change can invalidate advice, also trace the affected uses directly (KCAE.CHANGE). Limit reuse to the coverage established.
 
 Publish a changed connection only after the relevant source and current case basis are inspected. The old configuration may no longer be observable, or the user's need may have ended. Return “potentially relevant, present situation unknown” rather than an unsolicited action based on an old conversation. Permission to remember is not automatically permission to interrupt; KCAE.ENCOUNTER governs the latter.
 
@@ -1407,7 +1407,7 @@ Use executable calculation for counts, ratios, confidence intervals or cost arit
 
 #### KCAE.EVAL:4.6 - Make the adoption and refresh decision
 
-Relate observed gains and losses to the original use. Keep the incumbent when it still meets the receiving requirements and the proposed change does not earn its build and maintenance burden. Adopt a narrower profile when it helps one stratum but not another. Change the source preparation, route, assessor, delivery, observer or memory indicated by the evidence. A source gap may require obtaining a source rather than improving retrieval.
+Relate observed gains and losses to the original use. Keep the incumbent when it still meets the receiving requirements and the proposed change does not earn its build and maintenance burden. For a narrower profile, check whether the gain in one stratum warrants the cost. Can you recognise that stratum before choosing and still serve the others? Change the source preparation, route, assessor, delivery, observer or memory indicated by the evidence. A source gap may require obtaining a source rather than improving retrieval.
 
 Name what the evidence supports, what it leaves untested and which condition reopens the decision. A changed corpus, model, language population, authority rule, workload or privacy constraint can defeat the original comparison. Preserve an operational fallback and observation during a bounded rollout if that is the selected use. A favorable laboratory result alone is not deployment or human benefit.
 
@@ -1459,7 +1459,7 @@ The intended result is a source-grounded explanation or conditional support prop
 
 One support episode says: “Nightly reports finish on time, but our senior analyst removes duplicates every morning. Can we buy faster workers?” Search for the repeated work in Spanish too. “Cada mañana quitamos filas duplicadas aunque el envío termina a tiempo” means “Every morning we remove duplicate rows even though delivery finishes on time.” This query retains the recurring correction and drops the purchase question. Keep the original episode for both.
 
-The original order determines what to deliver. Suppose the customer says the only reason to buy faster workers is to eliminate the routine morning corrections. The commercial answer needs the offer for this account. The recommendation needs the cause of those corrections and the effect of the offered change. The operator separately wants to know which exports can be resent under the installed protocol. The support service can answer these requests from different parts of the same inquiry.
+The original order determines what to deliver. Suppose the customer says the only reason to buy faster workers is to eliminate the routine morning corrections. The commercial answer needs the offer for this account. To advise on the purchase, ask whether the offer would eliminate those corrections. Several possible causes can support the same advice. The operator separately wants to know which exports can be resent under the installed protocol. The support service can answer these requests from different parts of the same inquiry.
 
 ### KCAE.Application:1.2 - The small source slice that decides this episode
 
@@ -1495,21 +1495,21 @@ For an unfamiliar question or a suspected shared blind spot, the same service ca
 
 For the commercial question, retrieve the current terms for this account. They establish that the faster tier is available. For its effect on the analyst’s work, look for the event that triggers a second submission and the part of the process accelerated by the tier. A slow preparation step might trigger a timeout even if the nightly report eventually finishes on time. A rule that resubmits an acknowledged batch under a new identity can produce duplicates regardless of how quickly it was prepared. Ask the authorized site reader for the triggering condition and a trace connecting the resulting submissions to the corrections.
 
-Here the site rule and trace establish the second mechanism. The paid change leaves the trigger and new batch identity in place. That is sufficient to advise against buying it to eliminate those corrections. If the source showed a timeout during preparation, compare the new preparation time with the applicable cutoff and check what other causes would remain. If that timing is unknown, return the commercial answer now and identify the missing ground for the recommendation.
+Here the site rule and trace establish the second mechanism. The paid change leaves the trigger and new batch identity in place. Even v2 suppresses repeats only within a single batch identity. That is sufficient to advise against buying it to eliminate those corrections. If the source showed a timeout during preparation, compare the new preparation time with the applicable cutoff and check what other causes would remain. If that timing is unknown, return the commercial answer now and identify the missing ground for the recommendation.
 
 The operator’s resend question needs different facts. The applicable protocol, batch identity and receipt semantics determine which operation may be proposed. Obtain the authorized configuration, then follow the relevant branch below.
 
 | Configuration result | Assessment | Useful next result |
 | --- | --- | --- |
 | Protocol v1 | Automated resend is ruled out. A complete count of distinct acceptances within the known set of intended IDs identifies all or none as missing at its two extremes. An intermediate count alone leaves the individual IDs open. | Prepare supervised reconciliation under the v1 procedure. Obtain the identity-bearing report when that procedure requires it or the count leaves the IDs needed for the proposal unresolved. |
-| Protocol v2, stable batch identity, accepted-ID receipts available | The named automated prerequisites are supported under rev. 7. | Construct the receipt comparison, verify remaining conditions and propose the bounded resend arrangement. |
-| Protocol not obtainable | Applicability of the automated resend rule remains unresolved. | Give the missing condition and access limitation. Identify any independently supported manual or authorized inquiry route. |
+| Protocol v2, stable batch identity, accepted-ID receipts available | The named automated prerequisites are supported under rev. 7. | Construct the receipt comparison, keep the same identity and verify remaining conditions and propose the bounded resend arrangement. |
+| Any other configuration or unresolved prerequisite | A failed condition rules out automated resend. Otherwise applicability stays open, even for v2 with unknown batch settings. | For failure, seek an authorized alternative. For an unknown, identify the evidence that would settle it and any access limit. |
 
-A typed assessor can cheaply screen source-condition questions. The source-reading and case-fact operations remain explicit. A high group-choice probability for the resend section does not decide any of these three branches.
+A typed assessor can cheaply screen source-condition questions. The source-reading and case-fact operations remain explicit. A high group-choice probability for the resend section does not decide which branch applies.
 
 ### KCAE.Application:1.5 - Constructing and delivering the whole
 
-For the v2 branch, suppose intended export IDs are `{A, B, C}` and `{A, C}` is the complete set of accepted receipt IDs for that batch at reconciliation. A deterministic set difference returns `{B}`. Confirm that both sets use the same identity semantics and that receipts describe acceptance, not merely transmission. The proposed resend method consumes `{B}`, the batch identity and the applicable configuration conditions. Its output is a proposed operation, not evidence that the destination has accepted B.
+For the v2 branch, suppose intended export IDs are `{A, B, C}` and `{A, C}` is the complete set of accepted receipt IDs for that batch at reconciliation. A deterministic set difference returns `{B}`. Confirm that both sets use the same identity semantics and that receipts describe acceptance, not merely transmission. The proposed resend method consumes `{B}`, the batch identity and the applicable configuration conditions. Its output is a proposed operation, not evidence that the destination has accepted B. Reuse the same batch and export IDs so deduplication covers a late original as well as the retry.
 
 The resend decision concerns B alone. Suppose the operator separately asks to schedule a new batch of three pending exports, each requiring a continuous ten-minute reservation of 2 GB until completion. The shared 5 GB cache can accommodate two at once. Within twenty-five minutes, run two for ten minutes, release their reservations and run the third for ten. Within fifteen minutes all three would have to start by minute five, before any reservation could end. That window is infeasible under these conditions. A change to job length, available capacity or the promised window calls for a new assessment.
 

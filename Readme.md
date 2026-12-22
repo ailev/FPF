@@ -14,13 +14,13 @@ Obtaining a result, acquiring the capability to produce it, and improving how yo
 
 Open **[Develop a way, its holder and its provision together (C.40.JD)](https://fpf.tools/C.40.JD)** when you need to connect a working method, the capability to perform it, and the resources and authority for its use. Read it yourself, or give your assistant the text and a situation such as this:
 
-> Read [Using FPF Library](https://github.com/ailev/FPF/blob/main/USING-FPF.md) and [C.40.JD](https://fpf.tools/C.40.JD). Our team cannot yet fulfil this order. A contractor can deliver a result that passes acceptance now, but next month our team must fulfil a changed order using its own staff and tools. Help compare ways to meet both needs. Identify the work to arrange now, what to check on delivery, and what evidence would justify entrusting the changed order to our team. State which missing facts could change the recommendation.
+> Read [Using FPF Library](https://github.com/ailev/FPF/blob/main/USING-FPF.md) and [C.40.JD](https://fpf.tools/C.40.JD). Our team cannot yet fulfil this order. A contractor can deliver an acceptable result now. Next month our team must fulfil a changed order with its own staff and tools. Compare ways to meet both needs. What would we arrange now, how would we check delivery, and what would justify relying on our team next month? Say which missing facts could change the choice.
 
 If your assistant cannot open a link, give it the linked text. For ongoing use, [connect MCP or keep local copies](#read-online-or-use-your-own-copies).
 
-A useful answer tells you what to accept from the contractor and what would justify giving the next order to your team. The team's earlier work may already show that it can perform the operations the changed order requires, with the staff and tools it will have. Where the change puts a necessary capability in doubt, identify the cause and arrange what the team needs before the deadline. That might mean practice with feedback, access to equipment or a trial of the unfamiliar operation. The changed order itself is still due next month. Its acceptance depends on what the team delivers then.
+A useful answer compares complete arrangements. Which leave the team the means and time to prepare? If using the contractor, say what to accept now. For the next order identify what the team will have to do with the tools and people available then. What does earlier work establish? If readiness is uncertain, a trial may settle it. If equipment or skill is missing, allow for provision or practice with feedback in time. The next delivery still has to pass its own acceptance test.
 
-Change the aim and the decision can change: if only this delivery is needed and a qualified contractor can supply it, buying the result may suffice. If the team must keep adapting to unfamiliar orders, also examine how it will discover missing methods, develop or obtain them, and organize the next acquisition. **[C.40.OD](https://fpf.tools/C.40.OD)** develops that continuing undertaking.
+If only this delivery is needed and a qualified contractor can supply it, buying the result may suffice. If the team must keep adapting to unfamiliar orders, also examine how it will discover missing methods, develop or obtain them, and organize the next acquisition. **[C.40.OD](https://fpf.tools/C.40.OD)** develops that continuing undertaking.
 
 ## Start with your work
 
@@ -73,24 +73,24 @@ A person working with an AI, several collaborating teams and a company with a de
 
 A shared method can earn its place in a handover. A colleague or AI agent may use it to understand why a decision was made and what to reconsider when conditions change. After a successful project, the team may recognize a problem it can now tackle, or colleagues may adapt the method to a different job. Experiences like these can guide what you keep using. A deliberate comparison is worth the effort when its outcome could change that choice.
 
-Choose a task for which you can judge whether the answer lets someone do the work they asked for. Compare your usual workflow with and without the selected FPF methods. Keep the agent, tools, starting information and task conditions comparable and account for what the first attempt could teach the second. Before reading the answers, decide which mistakes would prevent the recipient from doing the commissioned work or change the decision. Count those still present and record your time spent selecting, reading, supplying and applying the methods, checking the answers and making corrections. When judging the team’s total effort, include the other participants’ work.
+Choose a task for which you can judge whether the answer lets someone do the work they asked for. To isolate a method’s contribution, compare otherwise similar work with and without it. Use the same agent or establish comparable capabilities. Match prior experience, initial information, hints, access to evidence, tools and task conditions. Allow for what the first attempt could teach the second. Before reading the answers, decide which mistakes would prevent the recipient from doing the commissioned work or change the decision. Count those still present and record your time spent selecting, reading, supplying and applying the methods, checking the answers and making corrections. When judging the team’s total effort, include the other participants’ work.
 
-To judge the effect on the same tasks, compare results under conditions that matter and account for how often those tasks occur and what their errors and corrections cost. To decide whether to adopt the workflow, include the work each arrangement would create or remove, such as review, training or repeated corrections. A result on one task may already expose a defect or settle that task. To make a claim across the workload, use evidence or justified bounds covering the differences that could change the decision. [Design a comparison for its intended use](https://fpf.tools/G.9:4.2).
+To judge the effect on the same tasks, compare results under conditions that matter and account for how often those tasks occur and what their errors and corrections cost. For adoption compare complete arrangements, including changes of tools, access to information and assistance, training, review and work displaced or avoided. A result on one task may already expose a defect or settle that task. To make a claim across the workload, use evidence or justified bounds covering the differences that could change the decision. [Design a comparison for its intended use](https://fpf.tools/G.9:4.2).
 
 Recent editions and what they change for readers are recorded in the [FPF Library changelog](CHANGELOG.md).
 
 ## What is available
 
-**FPF Core** contains 412 patterns in 20.764 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 412 patterns in 20.788 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
 | DPF Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.333 |
-| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.847 |
-| [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.109 |
-| [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.347 |
+| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.328 |
+| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.851 |
+| [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.106 |
+| [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.345 |
 
 The [DPF catalogue](DPFs/) lists the ten further frameworks and opens each Suite's files. Suite totals sum their constituent framework texts; separate Suite References and README pages are excluded. Character counts include spaces and original line breaks.
 
@@ -108,7 +108,7 @@ For local use, download or clone this repository. Keep `FPF-Spec.md`, `FPF-LIBRA
 
 Give the assistant access to the full relevant texts, your situation, constraints and observations. Put this instruction in the project settings or instruction file the agent reads, replacing `fpf/` with your location:
 
-> Use FPF Library from `fpf/`. Before applying its methods, read `fpf/USING-FPF.md` and follow its guidance. Help obtain the result our work needs. Explain the reasoning in our working language, identify the patterns used, and distinguish source claims, assumptions and missing evidence.
+> Use FPF Library from `fpf/`. Before applying its methods, read `fpf/USING-FPF.md` and follow its guidance. Help obtain the result our work needs. Explain the reasoning in our working language, cite the patterns and sections needed to check or continue the work, and distinguish source claims, assumptions and missing evidence.
 
 Then ask about your own work. The [first-use example](#try-one-method) shows how to supply a consequential condition and ask for an answer you can check.
 
@@ -136,7 +136,7 @@ For any proposal, look separately for a decision by the Library editors and a co
 
 **Anatoly Levenchuk, with AI-agent assistance.** The publications are usable and continuously revised: an “eternal alpha.” Cite the publication, edition and pattern when their identity matters.
 
-Original framework content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [licensing terms](LICENSING.md) for attribution, third-party material and software boundaries. Sharing or adapting licensed text requires the applicable attribution and change notices. Independently authored DPFs and LPFs may use their authors' chosen licenses; using the methods or publication form does not by itself impose CC BY.
+Original framework content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [licensing terms](LICENSING.md) for attribution and change notices, applicable exceptions, third-party material and software. For an original DPF or LPF the rights holder or a party it authorizes may choose the license. The terms for any reused text still apply as described there.
 
 ### Citation
 

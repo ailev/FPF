@@ -14,7 +14,7 @@ For example:
 
 > Adapted from Anatoly Levenchuk, FPF Library, First Principles Framework (FPF Core), September 2026, https://github.com/ailev/FPF. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: translated the explanation and replaced the worked example.
 
-For a precise citation, we recommend naming the actual framework or pattern, its stated date and a brief description of modifications. These details are citation recommendations; the license defines the required attribution and indication of changes.
+For a precise citation, we recommend naming the actual framework or pattern, the edition used, its stated date if present and a brief description of modifications. These details are citation recommendations; the license defines the required attribution and indication of changes.
 
 ## Your own DPF or LPF
 

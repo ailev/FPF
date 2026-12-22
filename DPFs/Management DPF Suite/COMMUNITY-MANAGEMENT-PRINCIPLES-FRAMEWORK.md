@@ -149,7 +149,7 @@ Work back from the receiver’s decision to who must contribute what. A person c
 
 [CB.14](#cb14---develop-and-maintain-a-shared-repertoire-of-practice) develops a repertoire that practitioners can use, question and maintain. It can select simple documentation, reciprocal comparison or a properly provisioned development project. [CB.15](#cb15---connect-practices-through-a-useful-joint-contribution) connects practices through a useful joint contribution, keeping differences in meaning and working conditions visible. A visitor may identify a missing permission and advise the team to seek help from the hosts. To recommend repeating the host’s method at home, establish whether the receiving practice can supply the conditions it needs. [CB.16](#cb16---form-and-carry-a-collective-voice-into-a-decision) carries a collective contribution into another party's decision with a position, mandate and returned answer. A useful idea can move between people without a joint method-development programme; an individual expert can speak without claiming to represent everyone.
 
-When combining these contributions, establish their joint feasibility. An expert may be unable to advise on a case and welcome newcomers during the same hour. One room may not support two activities at the required time. Consider extra provision, a different time or a smaller offer. For a proposed change that needs a decision, identify who has authority to make it. When a decision requires independent review, another qualified reviewer must be available. A later appointment with the same expert cannot supply that independence. Each local method may be sensible while the combination is impossible.
+When combining these contributions, establish their joint feasibility. An expert may be unable to advise on a case and welcome newcomers during the same hour. One room may not support two activities at the required time. Consider extra provision, a different time or a smaller offer. For a proposed change that needs a decision, identify who has authority to make it. What must be independent? For an independent judgement find a qualified reviewer free of the relevant conflict (CB.8). For independent observations trace them to their sources. Each local method may be sensible while the combination is impossible.
 
 ## CB.Reference:4 - Two ways to carry a practice, and why the distinction matters
 
@@ -369,7 +369,7 @@ This constructed case concerns twenty independent repairers who sometimes encoun
 
 The organiser first examines three stipulated accounts. One repairer spends time locating an already documented procedure. Another needs a second interpretation of an unusual observation. A third understands the procedure but lacks permitted access to the needed data. Faster repair may serve all three. The accounts distinguish what has to change to achieve that result, which lets the organiser compare a combined offer with separate routes. The frequency of each difficulty remains unknown.
 
-The organiser develops four alternatives. A maintained index to approved procedures could help the first person. A paid specialist could provide an accountable response to the second. A voluntary case exchange could also help that person when timing is flexible and suitable peers choose to participate. Neither discussion nor training supplies the third person's missing access.
+The organiser develops four alternatives. A maintained index to approved procedures could help the first person. A paid specialist could provide an accountable response to the second. A voluntary case exchange could also help that person when timing is flexible and suitable peers choose to participate. For the third, ask the permission holder for access.
 
 The first proposal therefore combines a reference route with a small, brand-neutral case exchange. Its initial case must be shareable and within the participants' competence. The organiser explains the sponsor's involvement, permits relevant discussion of other brands and obtains agreement on what material can be retained. If the sponsor requires promotional control inconsistent with that promise, the organiser changes the sponsorship arrangement or narrows the offer honestly.
 
@@ -381,7 +381,7 @@ CB.2 receives that proposal. An urgent customer case requiring a dependable spec
 
 The same association wants more repairers to recognise one well-understood fault condition. In this constructed variant, the diagnostic method, correctness criteria and authorised training examples already exist.
 
-The organiser makes the use and prerequisites understandable, obtains a demonstration and a practice task through the relevant HCD methods, and ensures that repairers have access to the required information in their own workshops. A changed example tests whether they can select and use the diagnostic procedure under the stated help conditions. The training provider collects fault reports and distributes corrections to the material.
+The organiser explains when to use the method, checks prerequisites and arranges a demonstration and practice through HCD. Arrange access to diagnostic information in their workshops. With the help available there, give them unfamiliar faults without saying which procedure applies. Include a fault the method cannot diagnose. Observe what they select, how they perform the check and when they stop. The training provider collects fault reports and distributes corrections.
 
 This arrangement can produce the intended cultural contribution even if the repairers never talk to one another. If their remaining difficulty is interpreting new cases, the organiser can later compare peer exchange and expert consultation. If the method is unsettled, more enrolments would not settle it; that question returns to method development.
 
@@ -536,7 +536,7 @@ At the start, restate the purpose, result and limits. Use the question the recip
 
 Use prompting to repair a specific obstacle. Invite a qualified person to address an unanswered question, ask a contributor to explain the observation behind a conclusion, or help the recipient distinguish two incompatible suggestions. Give enough time for a response and make declining permissible. Repeated unsolicited reminders are not a substitute for an agreed contribution.
 
-When accounts differ, first ask whether they change the commissioned action or its required grounds. The recipient can take a step supported by both accounts. If they lead to different choices, identify the condition or evidence that changes the answer. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
+When accounts differ, first ask whether they change the commissioned action or its required grounds. Can the recipient justify the same step under all the explanations still possible? Both advisers might rely on the same mistaken premise. If they lead to different choices, identify the condition or evidence that changes the answer. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
 
 Protect the distinction between interaction and professional action. A repairer receiving advice still needs to judge its applicability and satisfy the conditions governing the actual repair. An author owns changes to a draft. A neighbourhood volunteer can propose an action without acquiring authority over other residents.
 
@@ -571,7 +571,7 @@ Do not use group size as the sole continuation test. A small group can deliver t
 | Useful result, acceptable burden, and willing continuation | Keep the working arrangement and change only a demonstrated obstacle. |
 | A relevant question, but no willing capable contributor | Revise the request or terms, obtain another supplier, or return the offer to CB.1. |
 | A helpful discussion, but no evidence of application yet | Preserve the useful discussion result and the unanswered application question. |
-| Conflicting advice with no available deciding basis | Give the recipient any step and grounds common to the remaining accounts. If a required choice depends on the difference, return the open question to a qualified contributor. |
+| Conflicting advice with no available deciding basis | Give the recipient a step justified across the remaining possibilities if one exists. If a required choice depends on the difference, return the open question to a qualified contributor. |
 | Results depend on organising work that exceeds available support | Obtain provision, agree a feasible division of work or use the terms of the exchange to settle what participants are still owed. |
 | A resource or individual service would answer the recurring need more directly | Use that route and retain only the mutual activity that still adds value. |
 
@@ -642,7 +642,7 @@ A proposed exchange may satisfy the planning conditions while its practical outc
 | Select helpers by visible status alone | Establish their suitability, availability and permission for the specific question. |
 | Treat every answer as equally valid to maintain harmony | Compare the assumptions and domain basis; retain uncertainty or seek a qualified contribution where needed. |
 | The organiser answers, prompts and follows up everything, then declares the community independent | Identify the organising contributions, retain necessary support and test a specific redistribution. |
-| Count a useful discussion as successful application or learning | Establish who performed the relevant action and under what conditions. Evidence from the exchange itself may suffice. |
+| Count a useful discussion as successful application or learning | The exchange may show who applied the method and with what help. For learning, establish what they can now do that they could not do before with comparable help. |
 
 ### CB.2:9 - Consequences
 
@@ -711,7 +711,7 @@ How can the organiser make useful participation obtainable while allowing people
 
 ### CB.3:4 - Solution
 
-Establish what the participant wants to do and what conditions affect it. Offer a manageable way to start. If you promise a response, provide it or let the participant know what you can supply. Support a change of involvement or a return after absence. For an order to provide access, establish that the recipient can use the offered route. For a question about actual participation, follow their attempt and change any obstacle it exposes.
+Establish what the participant wants to do and what conditions affect it. Offer a manageable way to start. If you promise a response, provide it. If you cannot, notify the participant and seek a replacement they accept or a release under the agreement. Support a change of involvement or a return after absence. For an order to provide access, establish that the recipient can use the offered route. For a question about actual participation, follow their attempt and address obstacles within the agreed protections and authority.
 
 
 
@@ -934,13 +934,13 @@ Compare serious forms against the action and participants' conditions.
 | Several contexts must be compared | Prepared displays or a common set of questions, followed by comparison | Entries concern comparable questions while retaining the conditions that explain differences. |
 | A larger group needs one developing conversation | A small speaking circle with an accessible way to enter and leave it | Listening, joining and turn-taking are feasible for the whole group. |
 | Many perspectives should be connected | Several conversations with deliberate movement and preserved context | Each new group can recover the previous discussion and contribute a distinct perspective. |
-| People need experience of an action | Demonstration, joint practice or a bounded role-play | The domain method, material, competent support and applicable protection are available. |
+| People need experience performing an action | Joint practice or a bounded role-play, with a demonstration if needed | Participants make their own attempts with suitable material, competent support and protection. |
 
 A combination is often useful: an advance written question can reduce live explanation, and a later response can report what happened in practice. Specify what passes between the parts and who returns it. A recording does not automatically supply that connection.
 
 Separate timing from medium. Asynchronous contribution can use paper, shared artefacts or messages as well as an online space. A digital channel can support a live conversation or a delayed response. Choose from the work and access conditions, rather than treating online, remote and asynchronous as interchangeable.
 
-Check the attention budget. Multiply a proposed round by the number of speakers, then allow time for understanding, comparison and closure. If it does not fit, shorten the requested contribution, use advance material, divide work with a meaningful return, select a smaller relevant group or change the scope. Do not merely announce a shorter time while retaining all the work.
+Check the attention budget. Add the contributions’ durations in each sequential round. For parallel groups check shared resources and use the latest finish. Allow time for understanding, comparison and closure. If it does not fit, shorten the requested contribution, use advance material, divide work with a meaningful return, select a smaller relevant group or change the scope. Do not merely announce a shorter time while retaining all the work.
 
 Small size alone establishes neither trust nor confidentiality. Large size alone establishes neither diversity nor useful coverage. Inspect who is present, whose contribution is missing and whether the selected form lets that contribution matter.
 
@@ -1181,7 +1181,7 @@ Choose a construction that fits the question, available experience and time. The
 
 For a complex case, the work may require substantial clarification and more time than a short round permits. Divide the question or obtain separate preparation when needed. With a large group, CB.4 can provide a speaking circle or smaller groups with a return. A facilitator protects the question and turn-taking; domain contributors supply technical judgement. If advice conflicts, recover the differing conditions or the missing evidence rather than choosing the most popular answer.
 
-**Design clinic: widen the possible next moves.** Use this when time is short or participants' contexts are too different for a deep case judgement. Give the owner a short opportunity to state the challenge. Follow with concise clarification, relevant experiences, suggestions and the owner's account of what changed their thinking. Keep a record of possibilities useful to the owner. The result is a broader set of options, which completes an order for options. Choosing or testing one calls for further work. Do not present the speed of the exchange as evidence that a solution has been selected or tested.
+**Design clinic: widen the possible next moves.** Use this when time is short or participants' contexts are too different for a deep case judgement. Give the owner a short opportunity to state the challenge. Follow with concise clarification, relevant experiences, suggestions and the owner's account of what changed their thinking. Keep a record of possibilities useful to the owner. Compare with the options available before the clinic. If no new usable option emerged, a promise to widen the choice remains open. Selection and testing each require their own grounds.
 
 **Story of practice: make experience available.** Ask the teller to recover what happened, the conditions, actions, difficulty and outcome. Let listeners ask for details that change their interpretation and explain what may be relevant to their own situation. An interviewer can help expose a choice or failure that the teller treats as obvious. Keep a story's context available when drawing a lesson. For a general rule, identify the relation in the account and establish why it holds across the intended conditions. That reasoning may already be available within the story. Seek further evidence where its grounds run out.
 
@@ -1239,7 +1239,7 @@ If nobody can supply the needed technical judgement, the group can still clarify
 
 A voluntary community wants to make its shared reference easier to use, but participants work in different settings and cannot inspect the whole resource together. They agree to a twenty-minute design clinic: two minutes for the owner's challenge, four for clarification, five for relevant experiences, six for possible changes and three for the owner's selected takeaways.
 
-Participants expose two different difficulties: finding a known answer and recognising whether it applies. The owner retains a clearer index and an applicability example as possibilities for a later trial. The owner now has alternatives to take forward. A use test and the resource owner’s decision belong to the later choice of what to change.
+At first the owner could only propose rewriting the entries. Participants expose two different difficulties: finding a known answer and recognising whether it applies. The owner retains a clearer index and an applicability example as possibilities for a later trial. A use test and the resource owner’s decision belong to the later choice of what to change.
 
 A full case judgement would require more material and examination than this interval permits. The shorter form is useful because it promises a different result.
 
@@ -1289,7 +1289,7 @@ A plausible match is enough to begin a bounded invitation. Reliance on correctne
 | Ask for “engagement” or “content” without a receiving use | Name the question, recipient and usable result. |
 | Treat every volunteer as available production capacity | Agree the bounded work and obtain missing resources or another provider. |
 | A popular answer becomes the accepted technical result | Inspect its basis and applicability through the domain criteria. |
-| A short design clinic is presented as a completed decision | Preserve its alternatives and obtain the remaining comparison or acceptance. |
+| A short design clinic is presented as a completed decision | Establish what the clinic added, if anything, and obtain the remaining comparison or acceptance. |
 | A guest delivers a standard lecture unrelated to participants' questions | Prepare the guest around the receiving problem and connect interaction to later use. |
 | Suggestions disappear into a receiving team's inbox | Establish inspection and a reasoned response before soliciting more work. |
 | A one-case answer becomes a timeless general instruction | Preserve its conditions and obtain a maintained, qualified reusable explanation. |
@@ -1444,7 +1444,7 @@ When the response creates a problem, repair its specific cause. Change the audie
 
 #### CB.6:4.6 - Keep recognition distinct from continuing participation
 
-A well-received acknowledgement closes the present recognition question. It need not establish a future obligation or a habit of returning.
+If the undertaking was to thank someone for a contribution, check both attribution and reception. Neither a future obligation nor a habit of returning follows.
 
 Use CB.12 when the person wants help making a useful action easier to repeat. Use CB.3 for a changed role or a reduced commitment, and CB.5 when the needed repair is an absent contribution or receiving response. Learning feedback and capability assessment use their own HCD criteria.
 
@@ -1454,11 +1454,11 @@ Keep only the account needed for attribution, the offered benefit or later use. 
 
 #### CB.6:5.1 - A useful correction receives a specific return
 
-In a constructed repairer association, one participant corrects a misleading applicability example in a shared reference. Another person confirms that the correction helped them distinguish two equipment configurations. The organiser asks permission to return that account.
+In a constructed repairer association, one participant spots a misleading illustration of when to apply a procedure. A maintainer corrects it. A reader reports that the correction helped them distinguish two equipment configurations. The organiser asks permission to share the report with both contributors.
 
-The contributor prefers a private message and agrees to a brief credit on the corrected page. The response names the distinction they clarified and the use that the recipient reported.
+The reader agrees. The participant prefers a private message and agrees to a brief credit on the corrected page. The message identifies the distinction the participant drew and how the reader used it.
 
-For a later public summary the organiser checks which uses the existing permissions cover and obtains any further decision from the appropriate holder. Here both contributors have agreed to be named for their respective work. The case owner permitted its use only within the association. The summary can credit the person who found the problem and the maintainer who incorporated the correction. To publish the original case outside the association, the organiser needs the case owner’s further permission under those terms. If a use report contradicts the correction, the subject review reopens. The acknowledgement still records who supplied the work.
+For a later public summary the organiser checks which uses the existing permissions cover and obtains any further decision from the appropriate holder. Both contributors now agree to be named for their respective work. The case owner permitted its use only within the association. The summary can credit the person who found the problem and the maintainer who incorporated the correction. To publish the original case outside the association, the organiser needs the case owner’s further permission under those terms. If a use report contradicts the correction, the subject review reopens. The acknowledgement still records who supplied the work.
 
 #### CB.6:5.2 - A leaderboard rewards the wrong work
 
@@ -1654,7 +1654,7 @@ After the first episode, inspect the receiving result and the organiser's work. 
 
 For a local group or chapter, agree which shared commitments it carries and which choices it can make locally. Common commitments might concern a promised service, use of a shared name, access to a shared resource or a rule for reporting incidents. Local choice might concern timing, examples or a meeting format. Select these boundaries from the work the participants share.
 
-Give each retained central decision a reachable decision-maker and a response time compatible with local work. Give local decisions the means to take effect. An organiser who may choose a meeting time but cannot obtain the venue does not yet have a usable arrangement.
+Give each retained central decision a reachable decision-maker and a response time compatible with local work. Give local decisions the means to take effect. Can the chapters exercise their freedoms together? If both can choose the same time for a venue only one can use, reserve separate slots or arrange a joint choice before promising it (C.32.LCA §4.4).
 
 Work through an ordinary variation and a consequential exception. Can the host change a format when attendance is small? Who handles an event that would exceed the agreed budget or exclude a group previously promised access? What happens if two chapters want the same resource? Return unresolved decision rights to CB.13 and resource conditions to their owner or ECO.7.
 
@@ -1743,7 +1743,7 @@ For an ordinary next contribution, ask:
 - What useful result will participants receive, and which organising work is missing?
 - Why is the proposed organiser suitable and willing, and what preparation, if any, is needed?
 - Are their authority, access, time and help sufficient for the next occasion?
-- Which choices are local, and where does an unresolved exception go?
+- Can the local choices work together? Where does an unresolved exception go?
 - What establishes that the designated organizers can carry the agreed responsibilities with the available support? For a claim about a performed episode, what organising work did they actually do?
 - If a temporary participant group is used, can it confer, act within its scope and return a useful response before its assignment ends?
 - Can those responsible for the work meet the continuing commitment, including after a required handover? If it changed, what gave that change effect?
@@ -1870,7 +1870,7 @@ Keep the process small enough to operate. A small group may need two named conta
 
 #### CB.8:4.3 - Establish what happened and what needs action now
 
-Receive the concern without deciding its truth from the reporter's status or tone. Recover the relevant action, context, time, affected participation and requested help. Use the available evidence when it suffices for the next decision; otherwise obtain the missing evidence and context, such as a complete exchange rather than one isolated sentence, an account from the people present, or a relevant observation.
+Receive the concern without deciding its truth from the reporter's status or tone. Recover the relevant action, context, time, affected participation and requested help. Provide any immediate protection needed under the terms below. Use the available evidence when it suffices for the next decision; otherwise obtain the missing evidence and context, such as a complete exchange rather than one isolated sentence, an account from the people present, or a relevant observation.
 
 Separate what was observed, what someone reports, their interpretation and what remains disputed. Retain enough context for later review. Restrict access to sensitive material and avoid reproducing it in a public discussion of the case.
 
@@ -1964,7 +1964,7 @@ In another constructed repairer group, a member repeatedly inserts advertisement
 
 The member later asks to return. An authorised alternate confirms the original basis and offers a supported return within the existing moderation mandate. The member wants to answer questions about work they also sell. Together they examine a proposed answer: it needs to address the question, disclose that interest and keep unrelated offers in the offer space. A willing moderator can check the next two technical answers within an agreed response time. They agree to resume ordinary posting once the member has prepared those two answers to meet the stated expectations.
 
-The administrator enables submission for approval. In the first answer, the member explains which repair their service cannot perform and supplies a relevant alternative; the moderator approves it. For the second answer, the member removes an unrelated discount before submission; the moderator approves the technical comparison. The questions receive usable answers. After these two exchanges, the moderator confirms the agreed condition and the administrator restores ordinary posting. The earlier advertising and its justified restriction remain in the proportionate account of the case.
+The administrator enables submission for approval. In the first answer, the member explains which repair their service cannot perform and supplies a relevant alternative; the moderator approves it. For the second answer, the member removes an unrelated discount before submission; the moderator approves the technical comparison. Both answers address the question and disclose the member’s commercial interest. After these two exchanges, the moderator confirms the agreed condition and the administrator restores ordinary posting. The earlier advertising and its justified restriction remain in the proportionate account of the case.
 
 Further unrelated advertising would reopen the response from the new conduct and its effect. If the promised moderation support becomes unavailable, the reviewer and member need another workable arrangement before relying on it.
 
@@ -2077,7 +2077,7 @@ How can the organiser provide the useful work, agree who bears its burdens and b
 
 ### CB.9:4 - Solution
 
-Build the arrangement from what each receiver is entitled to obtain and what the participants have to do together to supply it. Compare support and terms with those affected. For a proposed promise, establish whether the allocations and decision rights suffice for the agreed range of use. For a report on delivery, trace what happened in the work. A trial can settle a remaining question about either decision.
+Build the arrangement from what each receiver is entitled to obtain and what the participants have to do together to supply it. Compare support and terms with those affected. For a proposed promise, establish whether the allocations and decision rights suffice for the agreed range of use. For a report on delivery, trace what happened in the work. A trial can show what happened in that trial and inform a later promise.
 
 
 
@@ -2133,7 +2133,7 @@ Obtain the allocations, access and practical support needed for the next activit
 
 For a question about actual delivery, follow the relevant occurrence from preparation through the result the user receives. For a prospective service, trace who can claim each contribution, what can coincide or consume the same resources over time, and who can adjust the work. Establish that the allocation works with the information its decision-makers will have. Inspect an ordinary delivery when its performance can resolve an uncertainty.
 
-For a risk decision, examine the probable shortfall and its consequence. For a guarantee, include any permitted demand or loss of provision that could defeat the agreed response. Typical changes include a key person's absence, a delayed payment, a loss of access or demand above the agreed limit. Establish what participants can still claim after a shortfall. Identify any decision the agreement leaves open, who can make it and what notice is due. A simple backup may be enough. If no backup is feasible, make the limit part of the offer.
+For a risk decision, examine the likelihood and consequences of shortfalls, including rare decisive losses. For a guarantee, include permitted combinations of demand and loss of provision that could defeat the agreed response. Typical changes include a key person's absence, a delayed payment, a loss of access or demand above the agreed limit. Establish what participants can still claim after a shortfall. Identify any decision the agreement leaves open, who can make it and what notice is due. A simple backup may be enough. If no backup is feasible, make the limit part of the offer.
 
 Keep the response proportionate to the reliance. A casual discussion can be postponed; a promised professional service may need a qualified replacement and explicit settlement with its users. Ask the relevant owner for the needed arrangement before accepting that reliance.
 
@@ -2190,7 +2190,7 @@ For an arrangement on which others will rely, establish the following at the det
 - The allocation covers the permitted claims on shared people, time and funds, including other commitments and the timing of payments where they affect delivery.
 - Contribution terms, benefits and sponsor influence are understandable to the affected people.
 - Volunteers can decline or revise their contribution, and any dependable service has appropriate provision.
-- An ordinary use and a consequential shortfall have a workable response.
+- The proposed response covers ordinary use and the shortfalls included in the actual promise.
 - Does the arrangement give those who must act the information they need in time? If an agreed event determines the outcome, can those settling the case establish that event and give any notice due?
 
 The arrangement can support reliance when the contributions, permissions and terms hold. Its description makes those conditions inspectable. Delivery and later value require their own observations.
@@ -2301,7 +2301,7 @@ Choose further inquiry only when an attainable answer could improve the decision
 
 Find where the promised result would become visible. A participant can report whether they felt welcome; a recipient can show whether a handover let them act; an operating record can show later completion or repeated help requests. Use an existing adequate observation when its meaning, period and access fit.
 
-An indicator needs a recoverable unit and population. For returning participation, distinguish people from visits and say who could have returned during the period. For response, distinguish an initial acknowledgement from a useful answer. If the observation method changes, retain that difference before interpreting a trend.
+An indicator needs a recoverable unit and population. For returning participation, distinguish people from visits and say who could have returned during the period. For a known eligible group, count distinct eligible members known to have returned as a lower bound. Add members whose return is unknown for an upper bound. Divide by group size if positive and compare both rates to the decision threshold (IS.Reference §6). For response, distinguish an initial acknowledgement from a useful answer. If the observation method changes, retain that difference before interpreting a trend.
 
 When personal accounts could resolve the question, use activity patterns to find them. A relevant contrast might involve someone who returned, someone who left after one attempt, a quiet user, or a contributor whose work stopped. Select the contrast because it can change the explanation. A few purposeful conversations can expose a repair without representing the whole population.
 
@@ -2319,7 +2319,7 @@ For social learning, the Guidebook's four basic value cycles help ask different 
 | --- | --- | --- |
 | Immediate experience | What happened in the exchange, and what did it mean to you then? | A reported experience, such as useful discussion or being able to ask a difficult question. |
 | Potential resource | What idea, contact, explanation or other resource became available? | Something that could support later work, with its actual content or availability. |
-| Applied use | What did you do differently, where and under which conditions? | An account of adoption or adaptation, including failed use. |
+| Applied use | How did you use it? Did it change or confirm a decision? | An account of adoption or adaptation, including failed use. |
 | Realised difference | What changed in the receiving situation, and what was that worth to those affected? | A reported or observed result and burden, qualified by the other evidence. |
 
 Follow each consequential connection. If someone says the meeting improved a repair, ask which contribution they used and how it changed the action. If they received an idea but have not had an occasion to use it, keep that as potential value. Agree a later return only when it can answer the decision.
@@ -2384,7 +2384,7 @@ A second participant copied the same handover form but filled its “prior actio
 
 The participants revise the prompt to request the actual actions and results and try it with the second workshop. Comparing preparation of two similar handovers, they observe that the revised account takes about two more minutes. Its recipient can select the next inquiry from the information supplied. The observed repair concerns handover information; equipment differences and other workshop changes still affect total repair time.
 
-The organiser returns these cases, the preparation burden and the unresolved wider effect to participants and sponsor. They continue the protected discussion time for another limited period and observe repeated clarification requests for the relevant handover class. A later trend can challenge or extend the account; the present evidence does not establish that meetings caused a general reduction in repair time.
+The organiser reports the uses, failures, preparation burden and remaining question to participants and sponsor. Does discussion help recipients choose their next inquiry beyond what the revised prompt alone achieves? If finding out warrants the time, try the two arrangements in comparable handovers. Track requests for clarification, usable replies and time spent, including meetings and preparation. The present observations leave the wider effect on repair time open.
 
 #### CB.10:5.2 - A quiet user and a useful practice
 
@@ -2394,7 +2394,7 @@ This is useful independent use with a local receiving result. The association ke
 
 #### CB.10:5.3 - More activity and a less useful answer
 
-After a points programme begins, more short replies appear. Participants explain that any reply earns points. Recipients report that many replies repeat the question, and experienced contributors spend additional time correcting them. Comparing a few received answers with their follow-up requests confirms that visible response volume has risen without the hoped-for help in those cases.
+Counts show an increase in short replies after a points programme begins. Participants explain that any reply earns points. Recipients report that many replies repeat the question. Follow-up requests identify what the replies left unanswered in the exchanges examined. Experienced contributors spend additional time on corrections.
 
 The organisers use CB.6 to change what receives recognition and CB.5 to improve the answer-and-return practice. They compare the next answers for usefulness and correction burden. They retain the activity count as an observation, but it no longer stands for successful support.
 
@@ -2512,7 +2512,7 @@ How can participants choose and carry out a continuation or ending that preserve
 
 ### CB.11:4 - Solution
 
-Determine what users still need and what has changed. Compare feasible arrangements and obtain the decisions and support for the chosen change. Specify whose responsibility, access or work passes, on what terms and when. Return the result the order calls for, including evidence of use where continued service is the claim. Settle commitments that end or change under those terms.
+Determine what users still need and what has changed. Compare feasible arrangements and obtain the decisions and support for the chosen change. Specify whose responsibility, access or work passes, on what terms and when. Return the result the order calls for, distinguishing readiness during a quiet period from service actually delivered. Settle commitments that end or change under those terms.
 
 
 
@@ -2530,7 +2530,7 @@ Respond to an immediate harmful or unsupported condition through the applicable 
 
 Use CB.10's current account or a bounded inquiry to identify what is worth continuing, what has failed and what is no longer needed. Recover the received benefit and the burden of providing it. A founder's preferred form and a sponsor's preferred metric are inputs to the choice, not a substitute for the affected uses.
 
-Follow one consequential use through the contributions it depends on. A monthly case discussion can depend on a qualified facilitator, permitted case material, access to the venue and a way to return the result. A public guide can depend on a maintainer and a correction route while requiring no continuing meeting.
+Follow one consequential use through the contributions it depends on. Check the others for different dependencies and demands they can place on the same contributors at once. A monthly case discussion can depend on a qualified facilitator, permitted case material, access to the venue and a way to return the result. A public guide can depend on a maintainer and a correction route while requiring no continuing meeting.
 
 Use [C.36.RP (FPF C.36.RP:4)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36rp4---solution) when the missing contribution concerns obtaining and using a shared way of working. It locates the gap and compares access, capable help, learning, tools and method development. Retaining a finished answer can leave its interpretation or adaptation unavailable. Obtain the contribution that the later use needs.
 
@@ -2597,7 +2597,7 @@ Close the promised work at the scope achieved. An activity can end successfully 
 
 #### CB.11:4.7 - Observe the chosen continuation and revise its limits
 
-After a transition, use a small number of relevant returns through CB.10. Can the next host obtain the necessary help? Can independent users still find and use the practice? Did separation remove the conflict or merely move an unresolved shared-resource burden?
+After a transition, use returns sufficient for the decision through CB.10. Can the next host obtain the necessary help? Can independent users still find and use the practice? Did separation remove the conflict or merely move an unresolved shared-resource burden?
 
 Compare the result and cost with the choice. Revise the activity, provide a missing contribution or end the trial when its grounds fail. Preserve the distinction between a successful first use and continuation across later people or time; C.36 supplies the broader cultural question and its evidence requirements.
 
@@ -2631,7 +2631,7 @@ Both later request the set for a Saturday. The informal group's booking was conf
 
 A professional discussion forum has few new questions, while a qualified guide continues to be used. A bounded CB.10 inquiry finds that several users can perform their intended work from the guide and existing professional help; they do not need regular discussion.
 
-The organiser confirms maintenance and correction support for the guide, settles open forum questions and announces the end of new posts. One later independent user retrieves the guide and obtains a correction through the retained contact. The organised discussion has ended. Independent users retain the guide, its correction route and the professional help already available to them.
+Suppose the organiser has authority to close the forum and establishes that other users’ needs and commitments are covered. The organiser confirms maintenance and correction support for the guide, settles open forum questions and announces the end of new posts. One later independent user retrieves the guide and obtains a correction through the retained contact. The organised discussion has ended. Independent users retain the guide, its correction route and the professional help already available to them.
 
 #### CB.11:5.4 - A pause that does not promise an unavailable service
 
@@ -2768,7 +2768,7 @@ For a shared activity, obtain the other participants' contributions too. One per
 
 #### CB.12:4.2 - Reconstruct what happens at an actual opportunity
 
-Use a recent episode or observe the next relevant one when a missing distinction affects the choice of support. Recover the situation in which the action would have helped, what the person noticed, what they began, what they could complete and what they received.
+Use a recent episode or observe the next relevant one when a missing distinction affects the choice of support. Find occasions independently of the reports, for instance from the underlying work, so missed occasions can enter the comparison. Recover the situation in which the action would have helped, what the person noticed, what they began, what they could complete and what they received.
 
 Keep four questions distinct:
 
@@ -2781,7 +2781,7 @@ Keep four questions distinct:
 
 Ask for the participant's account rather than inferring a motive from silence. A person who reads an applicable answer without posting may have completed the wanted action. A daily visitor may be unable to obtain help.
 
-If the same support is wanted and justified under the remaining explanations, the person can select it now. When the cause is the question, or the explanations call for different action, choose a change or observation that distinguishes them. For example, making the return link available at case closure can test a findability problem; sending more reminders while the response team is absent tests no useful repair. Preserve the other relevant conditions so that the observation remains interpretable, and keep its conclusion local.
+If the same support is useful under the remaining explanations, the person can select it now. When the cause matters, look for a change that separates the explanations. A link at case closure can both remind participants to report and save a search. To examine the search, wait until participants have decided to report before offering a link in one condition. Compare finding the discussion with and without that aid. Keep the other relevant conditions comparable. If nobody can answer, sending more reminders would leave that difficulty intact.
 
 If the expected benefit is unclear, ask what the person hoped the episode would settle and what remained afterwards. Compare plausible results rather than selecting a reward in advance. A maintained explanation may settle one question; another needs a peer to inspect unfamiliar conditions; a desired social encounter can have a different useful result. Agree a small trial of the relevant alternative using the applicable guidance in CB.1 and CB.5, then use the person's account and the receiving result to decide whether the original action is still worth repeating.
 
@@ -2817,7 +2817,7 @@ An organiser may also recognise a contribution through CB.6. Keep that response 
 
 #### CB.12:4.5 - Observe the next episodes and distinguish the result
 
-Choose an observation opportunity from when the relevant occasion arises and the decision being made. A daily task can produce several observations soon; an uncommon fault cannot. Do not manufacture irrelevant activity to fill an observation calendar.
+Choose an observation opportunity from when the relevant occasion arises and the decision being made. A daily task can produce several observations soon. An uncommon fault may take longer. Do not manufacture irrelevant activity to fill an observation calendar.
 
 Retain only information needed to decide what to change. Ask whether the relevant occasion occurred, whether the person noticed and acted, what support was present, whether the intended result was obtained, and what burden the episode imposed. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
 
@@ -2851,9 +2851,9 @@ The organiser and one willing participant examine recent cases. Some advice has 
 
 One episode can be complete with a short account of what was tried, the resulting condition and any unresolved limit. Confidential details stay in the authorised route. The organiser confirms that a respondent will inspect the return and revise the explanation if necessary.
 
-At later relevant closures, the participant can use the link without a separate platform reminder. This supports retaining the simpler arrangement. It shows useful returns under those conditions; it does not establish a general habit-strength value or a community-wide causal effect.
+At later closures the participant follows the link and reports the results without a separate reminder. Respondents use the reports to check the advice. These uses support keeping the arrangement. Their persistence and the effect across the community remain open.
 
-If the participant begins the return but lacks a confirmed outcome, the remedy is to wait for or obtain that information.
+If the outcome is still unknown, check what is due. Report the unresolved status by the agreed time if required. Obtain the outcome before reporting it as established.
 
 #### CB.12:5.2 - A rare need requires access, not daily participation
 
@@ -3063,7 +3063,7 @@ Choose the result rule explicitly. An authorised decision-maker may decide after
 
 Make the decision period realistic. Give affected participants the information and time needed for the consequential choice, and define a smaller route for genuinely urgent matters. Any interim authority needs a subject, limits and review point. Obtain that authority before relying on the shorter route.
 
-Separate disagreement with the result from a challenge to its basis or conduct. A review may examine relevant new facts, failure to follow the adopted rule, a conflict of interest or a decision beyond the mandate. Identify a recipient capable of changing the affected decision. If the deciding body itself is implicated, provide the agreed alternate, appointing constituency or outside arrangement.
+Separate disagreement with the result from a challenge to its basis or conduct. A review may examine relevant new facts, failure to follow the adopted rule, a conflict of interest or a decision beyond the mandate. Identify a recipient capable of changing the affected decision. For a reversible decision identify what the reviewer can still restore. Identify the first irreversible commitment. Allow time to challenge, review and halt it before then. If the deciding body itself is implicated, provide the agreed alternate, appointing constituency or outside arrangement.
 
 Plan what happens when no qualified or independent reviewer is available. Obtain one by agreement, limit or pause the dependent decision where the applicable arrangements permit it, or return the unresolved dispute to the body that can establish a valid route. Do not advertise independent appeal while relying on the same challenged decision-maker.
 
@@ -3109,17 +3109,17 @@ In a constructed case, three repair clubs want a one-day conference. Each club c
 
 Six programme and purchasing decisions are expected over the next six weeks. A booking can be held for five days. Each club can run an accessible member ballot within four days, with a volunteer distributing proposals and returning results. Alternatively, each can appoint a representative who has agreed to two hours of weekly preparation and response. For either form the clubs have agreed dates for circulation, response and booking within each five-day hold. The ballot material can reach members at the start, the four-day ballot can finish, and the organiser can book on day five. The representatives have overlapping response windows after circulation, leaving time for all three to consider the proposal and for the organiser to act. The clubs can authorise either form within the same spending limits.
 
-Under direct club decisions, each club's eligible members would receive the programme options, costs and explanation, discuss them and return their choice through the club's stated ballot rule. Agreement by at least two clubs on the same option would authorise the event organiser to book and report it. Members would retain a binding choice on each question, at the cost of reading and deciding six successive proposals. Under representation, the three delegates would obtain their clubs' initial priorities, compare the proposals and return decisions and reasons. Members would surrender a ballot on each in-scope choice and need to rely on their representative's judgement and reports.
+Under direct club decisions, each club's eligible members would receive the programme options, costs and explanation, discuss them and return their choice through the club's stated ballot rule. Agreement by at least two clubs on the same option would select it for booking subject to review. Members would retain a binding choice on each question, at the cost of reading and deciding six successive proposals. Under representation, the three delegates would obtain their clubs' initial priorities, compare the proposals and return decisions and reasons. Members would surrender a ballot on each in-scope choice and need to rely on their representative's judgement and reports.
 
-For either form, the clubs agree a reachable contact for challenges to scope or procedure. An experienced organiser from a fourth club accepts that bounded review task. Their agreement empowers this person to suspend or reverse an out-of-scope conference decision and return the new question to the clubs. A challenge to an endorsement hidden in a venue offer can therefore reach the same authorised reviewer whether member ballots or delegates approved it.
+For either form, the clubs agree a reachable contact for challenges to scope or procedure. An experienced organiser from a fourth club accepts that bounded review task. Their agreement empowers this person to suspend or reverse an out-of-scope conference decision and return the new question to the clubs. Circulate the decision immediately. On either route defer binding reservations, payment and public announcements until clearance on day five. A timely challenge suspends all three until resolved, even if the hold expires.
 
-These response and booking arrangements allow either form to meet the deadline. Weekly preparation hours alone would leave the time of the delegates’ response open. The clubs choose representation because their members prefer to use the repeated decision time to prepare demonstrations, while the willing representatives can sustain the stated weekly work. They accept the loss of a separate member ballot on each programme choice. If representatives cannot obtain affected members' views or return intelligible reasons, the clubs will reconsider the form; direct club ballots remain feasible.
+These response and booking arrangements allow either form to book by day five after an unchallenged majority decision and timely clearance. Weekly preparation hours alone would leave the time of the delegates’ response open. The clubs choose representation because their members prefer to use the repeated decision time to prepare demonstrations, while the willing representatives can sustain the stated weekly work. They accept the loss of a separate member ballot on each programme choice. If representatives cannot obtain affected members' views or return intelligible reasons, the clubs will reconsider the form; direct club ballots remain feasible.
 
-Each club selects its representative and supplies a spending limit. The three clubs adopt the limited arrangement: programme and common purchases require at least two of three votes, with all three given the proposal and a reasonable opportunity to respond. A proposal increasing a club's commitment beyond its agreed limit returns to that club. Each retains its own procedure for replacing its representative. The mandate ends after the conference's accounts and outstanding commitments are settled.
+Each club selects its representative and supplies a spending limit. The three clubs adopt the limited arrangement: programme and common purchases require at least two of three votes, with all three given the proposal and a reasonable opportunity to respond. Without a majority the organiser makes no booking. Seek fresh terms if the hold expires. A proposal increasing a club's commitment beyond its agreed limit returns to that club. Each retains its own procedure for replacing its representative. The mandate ends after the conference's accounts and outstanding commitments are settled.
 
-For an ordinary programme question, all three representatives receive two feasible options and their costs. Two vote for an afternoon of case sessions under the agreed rule. The result falls within the limits; the organiser books the sessions and returns the programme and reason to the clubs.
+For an ordinary programme question, all three representatives receive two feasible options and their costs. Two vote for an afternoon of case sessions under the agreed rule. The organiser circulates the choice and grounds. The reviewer confirms it is within the mandate. With no challenge, the organiser books the sessions after clearance.
 
-A sponsor then offers a room on condition that the network endorse its repair product. Two representatives approve the offer as a venue choice. The third club challenges the added endorsement through the agreed contact. The reviewer obtains the event mandate and proposed announcement, hears the representatives' accounts and finds that the endorsement exceeds the agreed subject. The approval is reversed; the clubs receive the reason and the separate endorsement question. A feasible alternative venue remains available.
+A sponsor then offers a room on condition that the network endorse its repair product. Two representatives approve the offer as a venue choice. The third club challenges the added endorsement before clearance, so the organiser makes no commitment or announcement. The reviewer obtains the event mandate and proposed announcement, hears the representatives' accounts and finds that the endorsement exceeds the agreed subject. The approval is reversed; the clubs receive the reason and the separate endorsement question. A feasible alternative venue remains available.
 
 The sponsor can decide whether to provide its room, while the clubs decide whether to grant a new endorsement mandate. If the reviewer becomes unavailable or conflicted, the dependent joint decision waits for the clubs to obtain a replacement under their agreement. Local club meetings continue under their own arrangements.
 
@@ -3356,7 +3356,7 @@ Ask the intended recipients to judge the result against their question. What can
 
 **Where the groups’ work overlaps**, what choice does each method address? When do their recommendations differ? What did each way preserve? Did circumstances require that choice or would both have worked? A newcomer trying to copy both may [discard two good methods](https://fpf.tools/Library.Reference:9.3.2.2). Keep the evidence for each, when it applies, what would defeat it and the means to try it. Ask a new member to explain a different choice where one is possible.
 
-Exchange while the other group can still change a decision. Recipients can adopt either method or compare them. Combine contributions only if the result meets the receiving practice’s requirements. Record what recipients adopted or adapted and why. Immediate imitation can erase an alternative before its use appears. Isolation can prevent recombination.
+Which decisions should the exchange still influence? Work back from each, allowing for exchange, checking and revision. Can the groups develop separate proposals before the earliest of the resulting limits? Compare the expected gain with the cost of parallel work and exchange. Immediate imitation can erase an alternative before its use appears. Isolation can prevent recombination. Recipients can adopt either method or combine them where the result meets their needs. Record what they adopted or adapted and why.
 
 [Derex and Boyd](https://pmc.ncbi.nlm.nih.gov/articles/PMC4801235/) studied a task with easy copying and a complex solution requiring discoveries from different paths. Fully connected groups advanced faster initially. Partial connectivity preserved paths long enough for later exchange to yield the solution. Before supporting parallel work, ask what might need combining, how to sustain both practices and when to exchange. A single qualified method may suffice.
 
@@ -3382,7 +3382,7 @@ They recover existing instructions and compare permitted, anonymised examples. O
 
 None of the existing instructions explains how to request help when the original configuration is partly unknown. Two practitioners, a method developer and a writer accept a four-week project to supply that procedure and its usable explanation. Their employers provide the agreed time; the community supplies an editor and intended trial recipients. The completion condition is a procedure that lets a recipient identify a useful next inquiry or state the information that prevents advice.
 
-With the practitioners, the developer compares two arrangements: have a specialist reconstruct every configuration before a request, or let a competent recipient first inspect the known account and decide which missing fact is needed. The first is feasible through a paid service but would consume specialist effort even when the unknown detail does not affect the question. They select the second for a bounded trial, accepting that some cases will need an additional exchange. Using B.1.5.CM and A.3.2.DE, the developer prepares the proposed procedure and explanation: state the question, distinguish known from unknown configuration, report prior actions, and obtain the recipient's next inquiry or stop.
+The practitioners can pay a specialist to reconstruct each configuration before requesting help. Often the unknown detail makes no difference. They agree to try an extra exchange only where it matters. With B.1.5.CM and A.3.2.DE the developer gives each party a way to decide. State the question, the known configuration, the gaps and what you have already tried. As the recipient, compare the next steps for the configurations still possible. If one step works throughout, recommend it. Where the steps must differ, work back from the different recommendations. Which observation would settle the choice or tell you what to ask next? Check that the questions and replies still leave time to act. Where no such inquiry is available, seek another way or state the gap.
 
 The first reading exposes wording that could lead the sender to guess an absent configuration; the team corrects it before the trial. In the complete-information case, the recipient chooses a next inquiry directly. In the incomplete case, the recipient identifies the missing detail, the sender obtains it, and the recipient can then continue. A third case lacks retrievable information and receives an explicit stop. The developer and receiving practitioners check these results against the procedure's stated conditions and return its bounded fit, the additional-exchange burden and the retained limit.
 
@@ -3456,7 +3456,7 @@ These questions justify reliance on the result. A few recurring difficulties are
 
 The community gains a way to turn distributed experience into resources people can use and improve. A temporary project can obtain sustained work without making all participation project work. Differences remain visible enough to support adaptation and reciprocal help.
 
-The method consumes time for recovery, disagreement, testing and maintenance. That effort is justified by the recurring use it serves. A sufficient existing answer or a small support repair can be the better result.
+The method consumes time for recovery, disagreement, testing and maintenance. Compare that effort with what recurring use can achieve or save. A sufficient existing answer or a small support repair can be the better result.
 
 ### CB.14:10 - Rationale
 
@@ -3471,7 +3471,7 @@ The practice question is how a community can improve a reusable repertoire witho
 | Source or developed treatment | Choice and effect in this pattern | Limit and accepted cost |
 | --- | --- | --- |
 | Etienne Wenger-Trayner, Beverly Wenger-Trayner, Phil Reid and Claude Bruderlein, *Communities of practice within and across organizations*, second edition (2023), pp.112–114 and 157–162. | **Adapt** joint documentation, mutual benchmarking and practice-development projects in CB.14:4.2–CB.14:4.6. Keep practitioners involved while allowing dedicated writing and a temporary team. | This practical repertoire does not establish causal effectiveness or a universal maturity ladder. Stable scales suit stable practices; qualification and contrasting uses add effort. |
-| Restrepo, Lelea, Christinck, Hülsebusch and Kaufmann (2014), [*Collaborative learning for fostering change in complex social–ecological systems*](https://km4djournal.org/index.php/km4dj/article/download/247/316/691), pp.45–54. | **Adapt** formation of the collaboration, recovery of participants' criteria and revision of the problem through dialogue, discovery and application. CB.14:4.2 and :5.5 expose the consequences for a proposed comparison and its receiving use. | A methodological synthesis from theory and case reports supports these connections; :5.5 is a constructed application. |
+| Restrepo, Lelea, Christinck, Hülsebusch and Kaufmann (2014), [*Collaborative learning for fostering change in complex social–ecological systems*](https://km4djournal.org/index.php/km4dj/article/download/247/316/691), pp.45–54. | **Adapt** formation of the collaboration, recovery of participants' criteria and revision of the problem through dialogue, discovery and application. CB.14:4.2 and :5.5 expose the consequences for a proposed comparison and its receiving use. | The authors draw on theory and case reports. Section :5.5 gives a constructed application. |
 | C.39.RP, A.3.1.DR, A.3.1.QM, C.32.MWA.PP, B.1.5.CM, A.3.2.DE, A.3.1.WT, A.3.1.CC, A.3.1.FT, C.11.MV and A.3.1.MV:4.1–A.3.1.MV:4.3. | **Adopt** recovered source contributions, explicit method proposals, claims qualified for their uses, actionable descriptions, observed trials and bounded maintenance. These repair the gap between agreement to publish and a contribution fit for use. | Invoke the needed contribution; an ordinary advice exchange does not need a complete method-development programme. A candidate retains its unresolved status. |
 | RMP.1:4 and OCE.11:4, with OPS.5:4. | **Adopt** a sufficient-source stop and the explicit provision of sustained work. **Reject** starting a study merely because the question is unfamiliar or treating volunteered interest as available capacity. | The community accepts a missing-input or uncertainty return when the required knowledge or provision cannot be obtained. |
 
@@ -3548,7 +3548,7 @@ Look for an action that is feasible with limited preparation and useful even if 
 
 | Needed result | Possible form | What must come back |
 | --- | --- | --- |
-| An answer to a bounded question. | Consultation or case discussion with qualified contributors. | An answer, applicability limit or question the recipient still needs answered. |
+| An answer to a bounded question. | Consultation or case discussion with qualified contributors. | An answer within its scope. A remaining question alone can complete a request to locate the gap. |
 | A concrete understanding of how another practice works. | A prepared visit, demonstration or learning expedition. | An account of the observed work and conditions, with what the visitor could try or still needs. |
 | A working connection between recurring contributions. | A trial of one handover or jointly produced item. | The received result and an identified correction or condition for repeat use. |
 | A larger new contribution. | A bounded joint project. | The agreed product and its use conditions; CB.14 governs a shared repertoire contribution. |
@@ -3634,11 +3634,11 @@ If demand grows beyond the contact's availability, they revisit provision before
 
 A group of volunteer archivists wants to understand how another group recovers the history of an incompletely labelled photograph. A general talk could describe the collection, but the visitors need to see how practitioners combine clues and preserve uncertainty.
 
-The hosts arrange a permitted case and a practitioner who can show the relevant sources. During an online visit, the practitioner reconstructs the investigation, identifies where an attribution remained uncertain and answers questions. The visitors distinguish the reconstructed account from live investigative work.
+The hosts arrange a permitted case. During an online visit an archivist traces a number on the print to two catalogue entries, shows which date both support and points out the conflicting attributions. Visitors can ask how the archivist ruled out other entries. They are watching a reconstruction of an earlier investigation.
 
 One visitor wants to find the date that their own accession register records for another photograph. Their collection lacks the hosts' catalogue link. If an existing concordance reliably connects that photograph's former number to its current entry, the visitor can consult the entry and report its date. Suppose a reused number could refer to either of two entries. If these exhaust the possibilities and give the same date in the relevant field, the visitor can report that date. To cite one specific entry, or to decide between two different dates, the visitor needs a way to identify the entry for this photograph. An inscription could independently help date the photograph while leaving the catalogue lookup unresolved. To recommend that lookup for the collection, establish which records its concordance covers. To promise a time saving, compare the lookup with the home team’s current way of obtaining an answer of the same quality on comparable cases. Timing one investigation establishes its duration.
 
-The visitors return a short account for the host to correct. The hosts identify a step that their demonstration left implicit and add it to the explanation they use for later visits.
+In their account the visitors assume that the host ruled out other entries. The host explains how the original register established that and adds the step to later demonstrations.
 
 #### CB.15:5.3 - From a small exchange to a supported project
 
@@ -3650,7 +3650,7 @@ The first route account remains useful even if the larger project is deferred.
 
 #### CB.15:5.4 - An answer can finish the connection
 
-In the archive visit in CB.15:5.2, one visitor needed the date in their own accession register. Once the visitor has that date and the hosts have received the agreed account of the visit, the groups can close the exchange. They can decide separately whether another collection needs help with its register.
+In the archive visit in CB.15:5.2, one visitor needed the date in their own accession register. Once the visitor has that date and the hosts have received the agreed account of the visit, check what the other participants were promised before closing the exchange. They can decide separately whether another collection needs help with its register.
 
 ### CB.15:6 - Bias-Annotation
 
@@ -3805,7 +3805,7 @@ Distinguish approval of the position from approval of commitments. The community
 
 Prepare the spokesperson to use the mandate. They need the reasons, evidence limits, different positions, likely questions and a way to return an unexpected proposal. LDR.1 supplies the working brief and explanation. Where the task needs more than one kind of knowledge, obtain a supporting contributor.
 
-When a collective mandate cannot be obtained within the decision window, choose a truthful narrower contribution. Named willing contributors may offer their own joint view under their own authority. State whom it represents; a community name or large mailing list does not enlarge that scope.
+When a collective mandate cannot be obtained within the decision window, find out whether the recipient can use a narrower contribution. Named willing contributors may offer their own joint view under their own authority. State whom it represents; a community name or large mailing list does not enlarge that scope.
 
 #### CB.16:4.5 - Engage the recipient and handle a changed proposal
 
@@ -3865,7 +3865,7 @@ A provider proposes moving a network's support sessions to a new time. Most part
 
 Its authorised position supports the new slot only if a usable alternative remains for the affected group. The spokesperson is permitted to compare equivalent alternatives but must return any proposal that removes access. The provider offers a recorded presentation.
 
-The smaller group explains that it needs live questions about its cases, so a recording does not supply the missing contribution. The spokesperson returns that answer within the mandate. The provider agrees to test a second live session if an appropriate host can be assigned. The network reports the conditional result and the unfilled host requirement; access is not described as secured until that condition is met.
+The smaller group explains that it needs live questions about its cases, so a recording does not supply the missing contribution. The spokesperson returns that answer within the mandate. The provider agrees to test a second live session if an appropriate host can be assigned. The network reports the conditional result and the unfilled host requirement; assigning the host would allow a trial. Confirm access under the promised conditions separately.
 
 #### CB.16:5.3 - Named contributors speak without claiming the whole field
 
@@ -3930,7 +3930,7 @@ The practice question is how a community can make its expertise and shared inter
 | --- | --- | --- |
 | Etienne Wenger-Trayner, Beverly Wenger-Trayner, Phil Reid and Claude Bruderlein, *Communities of practice within and across organizations*, second edition (2023), pp.112–115 and 179. | **Adapt** stewardship of a domain and a joint response in CB.16:4.1–CB.16:4.3. Preserve disagreement while articulating the professional contribution a decision could use. | Reputation and a learning opportunity do not establish representation authority. Recovering positions and obtaining a mandate add effort to the source's joint-response form. |
 | STR.5:4 and LDR.1:4.4. | **Adopt** contribution, recipient, support and alternatives, then use a prepared working conversation to make the request actionable and handle a changed proposal. | A strategic proposal remains conditional where provision is missing; conversation does not make the recipient's decision. |
-| CB.13:4, compared with an informal spokesperson arrangement. | **Adopt** a mandate from the represented group, bounded discretion and reconsideration in CB.16:4.4 and CB.16:4.6. **Reject** inferring community authority from expertise, visibility or an invitation. | The scope must fit the constituency that authorised the position. A smaller attributed contribution is available when the broader mandate cannot be obtained. |
+| CB.13:4, compared with an informal spokesperson arrangement. | **Adopt** a mandate from the represented group, bounded discretion and reconsideration in CB.16:4.4 and CB.16:4.6. **Reject** inferring community authority from expertise, visibility or an invitation. | The scope must fit the constituency that authorised the position. A smaller attributed contribution may still be useful if the recipient can accept it. |
 
 This pattern adapts work by the four Guidebook authors listed above under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); see the [source text](https://www.wenger-trayner.com/wp-content/uploads/2024/03/24-02-21-CoP-guidebook-second-edition-final-2.pdf). The constructed cases and mandate connections are developed here.
 
@@ -3957,11 +3957,11 @@ Twenty independent repairers sometimes encounter unfamiliar faults. Three initia
 
 For the first exchange, the case owner supplies permitted observations and a precise question. One qualified peer accepts the task; another initially interested person cannot attend. Under [CB.2](#cb2---arrange-the-first-useful-exchanges), the organiser confirms the first peer's relevant competence and a forty-five-minute window, helps the owner remove confidential material, and tells them what the exchange can promise. The room and conversation chosen through CB.4 let both examine the same permitted material. The owner needs to choose the applicable diagnostic check from an established professional procedure.
 
-The procedure distinguishes a warning at start-up from one reported after normal operation, but the shared account omits when the warning occurred. The peer asks the owner to recover that condition from a permitted record. At the next opportunity, the owner finds that the warning followed normal operation. The peer points to the corresponding part of the procedure. The owner subsequently reports that they could select the next diagnostic check without disclosing restricted data. That is the useful result of this exchange. It establishes neither repair completion nor a general improvement in repair speed.
+The procedure calls for different checks at start-up and after normal operation. The account omits when the warning occurred. The peer asks the owner to recover that condition from a permitted record. At the next opportunity, the owner finds that the warning followed normal operation. The peer points to the corresponding part of the procedure. The owner subsequently reports that they could select the next diagnostic check without disclosing restricted data. That is the useful result of this exchange. It establishes neither repair completion nor a general improvement in repair speed.
 
 The organiser records ninety minutes of their own preparation and follow-up, in addition to the peer's time. With CB.7 and CB.9, the association compares repeating that support, paying for preparation or reducing the offer. The organiser agrees to reserve ninety minutes for preparation and follow-up every two weeks during the trial. The association offers to invite one prepared case in each such interval. Each session requiring qualified review is confirmed when a suitable peer has accepted that case and a workable window. An offer of dependable professional review every fortnight would require that continuing provision. A capable backup host agrees to cover one absence and rehearses obtaining the permitted material and opening the exchange. An urgent case receives the specialist-service route. CB.3 gives newcomers a small first action—bring one permitted question with the necessary context—and lets others read the later explanation without contributing a case. Under CB.6, the association gives the helper the private acknowledgement they prefer.
 
-A recurring missing condition appears in three later accounts. With [CB.14](#cb14---develop-and-maintain-a-shared-repertoire-of-practice), the repairers decide to make a short preparation aid from the already adequate diagnostic method. A capable practitioner writes it, another checks its conditions, and a new case owner uses it on a contrasting equipment context. That owner can prepare the discriminating material, but a reference is unclear. The maintainer corrects the reference before the aid is offered for wider use. This is a bounded description and use trial. If the underlying method needed development, the repairers could use the Core Method-development patterns and seek an RMP contribution for a question that required research.
+A recurring missing condition appears in three later accounts. With [CB.14](#cb14---develop-and-maintain-a-shared-repertoire-of-practice), the repairers decide to make a short preparation aid from the already adequate diagnostic method. A capable practitioner writes it, another checks its conditions, and a new case owner uses it on a contrasting equipment context. That owner can prepare the discriminating material, but a reference is unclear. The maintainer corrects the reference and checks that the owner can use it before the aid is offered for wider use. This is a bounded description and use trial. If the underlying method needed development, the repairers could use the Core Method-development patterns and seek an RMP contribution for a question that required research.
 
 The association then visits a maintenance team to compare how cases are prepared. Using [CB.15](#cb15---connect-practices-through-a-useful-joint-contribution), the visitors agree a question with the team and obtain permission to inspect how a real handover is prepared. “Complete handover” means different things in the two settings: the team includes access to an internal history; independent repairers do not have it. The visitors add a preparation question: can the recipient obtain the history used in this account? One repairer uses it to discover missing access before promising the next check. Transferring the team's fuller arrangement would still require that access.
 
@@ -3993,13 +3993,13 @@ A professional association wants more independent repairers to recognise a well-
 
 The association obtains a clear explanation, demonstration and representative practice through the relevant HCD contributions. In this case, the approved procedure distinguishes a warning at start-up from one after normal operation. The demonstration shows how the permitted event record determines which check to select. Practice changes the equipment example while retaining that distinction. The learner must select the applicable check and identify the record supporting the choice. A qualified provider checks both against the procedure and gives feedback on the missed condition. Learning-product work supplies a readable guide and corrections, while the provider arranges the information and tools needed for performance.
 
-One learner selects the method correctly but cannot access the required equipment information in their workshop. The association obtains a permitted data route from the owner. With access supplied, the learner selects the applicable check from a changed example without a prompt. This establishes selection under the given procedure. To assess actual execution, observe or recover how the learner performed the check and used its result. Another learner needs a reminder to inspect when the warning occurred; the provider retains supported use and prepares further practice instead of recording independent capability prematurely.
+One learner knows which procedure applies but cannot access the required equipment information in their workshop. The association obtains a permitted data route from the owner. With access supplied, the learner selects the applicable check for a different warning record without a prompt. This establishes selection under the given procedure. To assess actual execution, observe or recover how the learner performed the check and used its result. Another learner needs a reminder to inspect when the warning occurred; the provider retains supported use and prepares further practice instead of recording independent capability prematurely.
 
-C.36 distinguishes obtaining the practice, performing it, continuing to use it and selecting or adapting it under changed conditions. The association therefore looks for particular uses and returns, including an occasion when the method did not fit. Through CB.10 it asks a proportionate follow-up question and uses a failed reference lookup to correct the guide. It does not infer cultural retention from downloads or stable independent performance from one supported attempt. To assess whether more repairers can now perform independently, identify the population, the work each had to do under the available support and the comparable earlier grounds for the claimed increase.
+C.36 distinguishes acquiring the method, applying it, continuing to use it and selecting or adapting it under changed conditions. The association therefore looks for particular uses and returns, including an occasion when the method did not fit. Through CB.10 it asks a proportionate follow-up question and uses a failed reference lookup to correct the guide. It does not infer cultural retention from downloads or stable independent performance from one supported attempt. To assess whether more repairers can now perform independently, identify the population, the work each had to do under the available support and the comparable earlier grounds for the claimed increase.
 
 No communication among the learners is required for these results. If unusual cases later need mutual interpretation, CB.2 becomes a serious additional option. If a newcomer wants occasional company, a voluntary activity can serve that separate purpose. If the professional method itself fails in a changed equipment context, work guided by Core's Method-development patterns and, when research is needed, RMP becomes current; enlarging the learner population would not resolve that question.
 
-Later, the association replaces the website hosting the guide. Using CB.11, it obtains permission to move the material and an agreement with the editorial team to receive and resolve correction requests. It updates the directory links it controls and notifies existing users through their usual information channel. After the old host closes, an independent user follows the updated directory, reaches the moved guide and reports a missing example reference; the new maintainer restores it. The practice remains obtainable through this provision.
+Later, the association replaces the website hosting the guide. Using CB.11, it obtains permission to move the material and an agreement with the editorial team to receive and resolve correction requests. It updates the directory links it controls and notifies existing users through their usual information channel. After the old host closes, an independent user follows the updated directory, reaches the moved guide and reports a missing example reference; the new maintainer restores it. This confirms the access route used and a response to one correction request. Check the repaired link from the guide.
 
 ## CB.Application:4 - Application 4 - Separate customer help, learning and provider commitments
 

@@ -93,7 +93,7 @@ Start with who needs to do what with the answer and which choices belong to them
 
 In a constructed pump inquiry, rated capacity and access to assistance when roads fail pose different questions. A model can establish a pump's rated capacity while leaving open whether affected people can reach help or a mobile pump can be deployed. PSDA.1–PSDA.3 help identify the corresponding formulations, boundaries and model requirements.
 
-Suppose fixed pumps have losses of 2 with normal roads and 3 when road access is lost, at cost 8. Mobile pumps have corresponding losses of 1 and 9, at cost 5. If `p` is the assumed probability of road loss and `λ` the assumed cost weight, lower scores are preferable. The scores are `2 + p + 8λ` and `1 + 8p + 5λ`. Fixed pumps score lower when `7p > 1 + 3λ`. At `λ = 0.5`, mobile pumps score lower for `p = 0.2` and fixed pumps for `p = 0.6`.
+How could road access reverse the advice? Suppose the committee minimises expected loss plus `λ` times cost. In PSDA-CARD-01 fixed pumps reduce losses by 6 when roads fail and increase them by 1 when roads stay open. At road-loss probability `p`, the expected saving is `6p − (1 − p) = 7p − 1`. Fixed pumps lead when this exceeds their extra weighted cost `3λ`.
 
 PSDA.6 distinguishes the assumed trade-off from protected service requirements. PSDA.7 identifies the missing basis for the road-loss probability. PSDA.8 supplies the conditional comparison and PSDA.9 its reversal. These calculations leave both assumptions open for the investment decision. The incumbent and a staged alternative may also matter. Return the conditional result or obtain the further premises needed for whole-investment advice.
 
@@ -124,7 +124,7 @@ The team uses `PSDA.3` to distinguish nominal capacity from access to assistance
 | Fixed pumps | 2 | 3 | 8 |
 | Mobile pumps | 1 | 9 | 5 |
 
-With road-loss probability `p`, cost weight `λ` and lower scores preferred, the table gives `2 + p + 8λ` for fixed and `1 + 8p + 5λ` for mobile pumps. Fixed pumps score lower when `7p > 1 + 3λ`. With `λ = 0.5`, mobile pumps lead at `p = 0.2` and fixed pumps lead at `p = 0.6`. Both inputs are assumed. `PSDA.6` distinguishes a trade-off from a protection. Its §4.5 constructs compatible preferences where a judgement is still needed, with a deterministic example in §5.5. `PSDA.7` records uncertainty about `p`, `PSDA.8` supplies the comparison, and `PSDA.9` identifies the reversal.
+Suppose the committee minimises expected loss plus `λ` times cost. For road-loss probability `p` the scores are `2 + p + 8λ` for fixed and `1 + 8p + 5λ` for mobile pumps. Fixed pumps lead when `7p > 1 + 3λ`. With `λ = 0.5`, mobile pumps lead at `p = 0.2` and fixed pumps at `p = 0.6`. Both inputs are assumed. Decide which losses admit a trade-off (`PSDA.6`) and which protections must hold. Characterise uncertainty about `p` (`PSDA.7`), compare the alternatives (`PSDA.8`) and locate the reversal (`PSDA.9`).
 
 The `PSDA.14` return can give the conditional comparison. Access, assistance and protection remain unresolved, and the two-row calculation leaves the current and staged options unevaluated. These gaps prevent a whole-investment ranking. Request an additional result through `A.15.9` if its attainable contribution warrants the full burden. Establishing road access would still leave the value trade-off to be settled.
 
@@ -142,7 +142,7 @@ In this constructed case the committee has a mandate, and the advisory service m
 
 The first `PSDA.14` return retains internal development, an external provider and the mixed arrangement. For the recovery result and horizon at issue it identifies the missing whole-arrangement comparison. Use an applicable specialist result if available. Obtain any comparison already owed, including a prescribed procedure or new performance. The supplier makes the method choices the agreement leaves open. For an optional comparison, use `A.15.9` to weigh the expected gain against the full cost. The adviser determines what recommendation the result supports.
 
-Now suppose qualified arrangement and security results cover all three directions. The specified provider cannot preserve the security boundary, while internal development remains feasible. The committee wants to learn first whether a critical service can be restored by its deadline. The incidence of failures also matters to its ninety-day decision. A qualified proposal identifies the remaining question, observations that can distinguish the effects on timely restoration of the critical service under comparable incident conditions, available resources, exposure and stopping conditions. On comparison with immediate commitment, the expected information warrants the bounded cost. Using the relevant value, uncertainty, consequence and robustness results from `PSDA.6`–`PSDA.9`, the adviser can use `PSDA.14` to recommend considering the probe first while retaining internal development. A throughput effect and permission to perform the probe remain open.
+Now suppose qualified arrangement and security results cover all three directions. The specified provider cannot preserve the security boundary, while internal development remains feasible. Suppose the mixed arrangement uses AI configuration A. The committee wants to learn first whether a critical service can be restored by its deadline. The incidence of failures also matters to its ninety-day decision. A qualified proposal identifies the remaining question, observations that can distinguish the effects on timely restoration of the critical service under comparable incident conditions, available resources, exposure and stopping conditions. On comparison with immediate commitment, the expected information warrants the bounded cost. Using the relevant value, uncertainty, consequence and robustness results from `PSDA.6`–`PSDA.9`, the adviser can use `PSDA.14` to recommend considering the probe first while retaining internal development. A throughput effect and permission to perform the probe remain open.
 
 For later use of advice about probing AI configuration A, a viable `PSDA.15` arrangement identifies who can report a material change, who can interpret it and how the committee can receive its consequence in time. If observations concern configuration B while the evaluation still covers only A, withhold advice to extend or deploy B until the necessary premises are available. Keep the earlier advice about A and the independent internal-development claim. The notice does not decide the operating fallback or revoke a permission.
 
@@ -575,7 +575,7 @@ The practitioner can compare materially different accounts, including accounts p
 Before the board chooses a pump or a deployment plan, it needs to decide which problem its pre-season decision should address. Read the flood account in `PSDA.12` with a question in mind. Even if the pumps could remove enough water in total, what else could leave people exposed? Protection may be uneven, the equipment may be unavailable when needed, or deployment itself may put people at risk. Conversely, well-maintained equipment deployed in suitable places can still move too little water. These possibilities give the board four formulations to examine.
 
 1. **Capacity shortage:** peak inflow can exceed available pumping capacity; flow, reliability, and deployment evidence matter; permanent or mobile capacity becomes salient.
-2. **Unequal protection:** current arrangements shift flood exposure toward particular districts and mobility-constrained residents; distribution, access, and representation evidence matter; allocation and protection rules become salient.
+2. **Unequal protection:** current arrangements may shift flood exposure toward particular districts and mobility-constrained residents; distribution, access, and representation evidence matter; allocation and protection rules become salient.
 3. **Maintenance fragility:** failures may depend on maintenance, spares, staffing or coordination even when the nominal pump count is adequate; readiness, contracting, and staged maintenance alternatives become salient.
 4. **Unsafe deployment:** emergency placement and operation can create worker, resident, traffic, or downstream risks; safe operating envelopes and restraint branches become salient.
 
@@ -662,7 +662,7 @@ A problem formulation connects a contested description to concerns, values, evid
 
 Use this pattern when an inquiry either expands toward everything connected with the situation or excludes a concern, bearer, relation, horizon, or intervention family that could reverse the usefulness of the result. Use it after or alongside `PSDA.1` when plural formulations imply different boundaries.
 
-Choose the smallest boundary that supports the required result. Identify consequential exclusions and the conditions under which the inquiry would need a different scope. The recipient can use that boundary and see which conclusions it leaves open.
+Choose a boundary that supports the result. Several different boundaries can suffice. Identify consequential exclusions and the conditions under which the inquiry would need a different scope. The recipient can use that boundary and see which conclusions it leaves open.
 
 For exact membership of a `U.ContextSlice` in a declared `U.Scope`, use `A.2.6`. Document scope, organizational jurisdiction, an engineering System boundary and a settled project charter have their own questions. If the receiving use remains unclear, establish it from available evidence or report the missing premise. Use `PSDA.11` when the gap concerns a professional engagement.
 
@@ -673,7 +673,7 @@ For exact membership of a `U.ContextSlice` in a declared `U.Scope`, use `A.2.6`.
 | engagement boundary | The `PSDA.11` boundary around the decision-support return, recipient, subject, horizon, receiving use, and authority. |
 | problem boundary | The provisional cut that determines which formulations, bearers, concerns, relations, conditions, horizons, evidence, and intervention families are treated as material now. |
 | material exclusion | An omitted or deferred item that could change the current result and therefore must remain visible with a reason, uncertainty, and reopen condition. |
-| usable scope | The smallest current problem boundary adequate for a named next result and its assurance burden. Reconsider it if that use or its premises change. |
+| usable scope | A current problem boundary adequate for a named next result and its assurance burden. Reconsider it if that use or its premises change. |
 | reopen basis | An observable change or newly recoverable value that can make the current boundary too narrow, too broad, or otherwise unfit for the receiving use. |
 | `U.Scope` | A declared scope for exact `U.ContextSlice` membership, governed by `A.2.6`. An ordinary problem boundary need not be reified as one. |
 
@@ -757,7 +757,7 @@ PSDA.2 judges whether the problem boundary suits the inquiry. `A.2.6` governs ex
 
 #### PSDA.2:4.6 - Return the usable scope and reopen basis
 
-Return the scope in the smallest form that answers the current question. Use the applicable entries below. A local clarification can finish with the scope itself.
+Return the scope in a form the recipient can use. Use the applicable entries below. A local clarification can finish with the scope itself.
 
 | Result position | Content needed by the recipient |
 | --- | --- |
@@ -787,7 +787,7 @@ The practitioner can return a boundary that fits the current use, explain conseq
 
 For the board's pre-season decision, the current boundary includes the district pumping arrangement, permanent and mobile capacity, maintenance and staffing dependencies, deployment safety, district access, the next flood season, and material downstream transfer paths. It preserves the questions of capacity, unequal protection across districts and affected residents, maintenance and safe deployment from `PSDA.1`.
 
-Long-term watershed redesign and permanent residential relocation are outside the current investment return, for this season. Relocation rights and downstream consequences remain material exclusions because they can reverse a recommendation. The boundary records that verified cross-district flood transfer, a safety limit outside the assumed operating envelope, or evidence that no feasible pump branch protects mobility-constrained residents will reopen the relevant dimension.
+Defer long-term watershed redesign and permanent relocation. Check relocation rights now if they affect this season’s options. Reconsider the boundary if flooding can shift beyond the study area, a safety limit applies outside the assumed operating conditions or no feasible pumping arrangement protects residents with limited mobility.
 
 The result supports model and alternative work for the stated investment question. Claims that the consequences occur need evidence from the relevant setting. Funding, legal, ecological and safety determinations need the corresponding authority or specialist grounds.
 
@@ -816,7 +816,7 @@ The board later asks whether the district is ready for flood season. Apply its r
 | data-availability bias | Available variables define the problem. | Record excluded concerns and evidence gaps independently of the model. |
 | box-as-ontology bias | A drawn perimeter is treated as proof of a System boundary or exact scope membership. | State the ordinary decision-support cut; use the direct engineering practice for a System-boundary claim and `A.2.6` for contextual membership when either is needed. |
 | exclusion-as-falsehood bias | Outside the current inquiry becomes “does not matter”. | Record material exclusions, uncertainty, consequence, and reopen basis. |
-| boundary-freeze bias | Later contrary evidence is absorbed without revising scope. | Reopen the smallest affected dimension and dependent results. |
+| boundary-freeze bias | Later contrary evidence is absorbed without revising scope. | Reopen affected dimensions and dependent results. |
 
 ### PSDA.2:7 - Conformance Checklist
 
@@ -828,7 +828,7 @@ The board later asks whether the district is ready for flood season. Apply its r
 - [ ] The result carries the reason for the cut where the receiving use needs it, including any materially contested exclusion.
 - [ ] A claim about exact `U.ContextSlice` membership in `U.Scope` uses its own evaluation when that claim is required.
 - [ ] The scope identifies material missing premises, any supported narrower claim and any missing input worth obtaining.
-- [ ] Reopening changes the smallest affected dimension and identifies dependent results.
+- [ ] Reopening follows the change through affected dimensions and identifies dependent results.
 - [ ] Any attributed choice, authority or specialist judgement has the basis required by its legal, ethical, safety, scientific, engineering or governance practice.
 
 ### PSDA.2:8 - Common Anti-Patterns and How to Avoid Them
@@ -947,7 +947,7 @@ Locate the source of a material mismatch in the questions, assumptions, meanings
 
 Keep unlike outputs in their own measures. Scenario counts need a probability basis before they can support a probability estimate. When two models draw on one dataset, identify that shared dependence. The account can explain how the models inform one another while retaining their different subjects or assumptions.
 
-Establish how the model results bear on the same decision. When the conclusion depends on several conditions holding at once, establish that they can hold together in the proposed arrangement. A conclusion across mutually exclusive cases can instead follow from showing it for each case and establishing that the cases cover the promised range. For a succession of operations, establish how one output becomes a later input. To compare alternatives, use the circumstances the comparison calls for and preserve the features that differ between the alternatives. A service may cover either of two calls separately while needing the same crew for both. Apply a model of their joint use if both calls are permitted together. Taking the worst value for each component can give a safe bound without giving an attainable joint outcome. Carry what the bound establishes back to the decision.
+Establish how the model results bear on the same decision. When the conclusion depends on several conditions holding at once, establish that they can hold together in the proposed arrangement. A conclusion across mutually exclusive cases can instead follow from showing it for each case and establishing that the cases cover the promised range. For a succession of operations, establish how one output becomes a later input. To compare alternatives, use the circumstances the comparison calls for and preserve the features that differ between the alternatives. A service may cover either of two calls separately while needing the same crew for both. Apply a model of their joint use if both calls are permitted together. To use the worst component values as a bound, show that their combination bounds the result throughout the permitted range. One sufficient reason is that moving each component in its adverse direction can only worsen the result or leave it unchanged. Such a bound can be safe even if the extremes cannot occur together. Carry what the bound establishes back to the decision.
 
 #### PSDA.3:4.5 - Match assurance to the claim being used
 
@@ -979,7 +979,7 @@ Ask which claims need a model, what each selected model contributes and which di
 
 #### PSDA.3:5.1 - Flood-pump models that answer different questions
 
-In this illustrative continuation of the flood-pump inquiry, the board needs a pre-season decision-support return about permanent pumps, mobile capacity, maintenance, staffing, and access. The current formulations distinguish capacity shortage, deployment reliability, unequal service, and transferred downstream consequences. The scope includes the next flood season and preserves relocation rights and long-term watershed change as material exclusions.
+In this illustrative continuation of the flood-pump inquiry, the board needs a pre-season decision-support return about permanent pumps, mobile capacity, maintenance, staffing, and access. The current formulations distinguish capacity shortage, deployment reliability, unequal service, and transferred downstream consequences. Consider downstream effects and any rights affecting this season. Leave permanent relocation and watershed redesign open.
 
 The team builds the following account from the assumptions of the example.
 
@@ -999,7 +999,7 @@ Return the narrowed answer: another road could remove the access delay, while pu
 
 #### PSDA.3:5.2 - Development advice across two holders
 
-An adviser compares a training direction for two service teams. A skills map suggests similar learning needs, but each team's queue model uses its own demand and staffing evidence. The combined account keeps those holders separate: an improvement simulated for Team A supplies no performance claim for Team B.
+Two service teams appear to need the same training. To estimate the effect on queues, model each team’s own demand and staffing. Suppose the adviser has those data only for Team A.
 
 For Team B, retain the plausible training direction with its unknown demand and performance contribution; Team A's benefit estimate does not transfer. A trial is a further choice whose attainable contribution must warrant its burden. More detailed modeling of Team A would not repair the absent Team B evidence.
 
@@ -1073,7 +1073,7 @@ Models are complementary when their contributions jointly answer a question that
 
 **Use this when** you need to establish whether a proposed way of conducting an inquiry can produce its intended result with the available participants, expertise, evidence and resources. Also use it when several Methods could contribute and it is unclear how their results would fit together.
 
-Identify the result the inquiry needs. Assess an existing or proposed Method against its conditions. Where a choice remains open, compare the serious alternatives, including a combination if one Method cannot supply the necessary contributions. Return the supported finding, selection or unresolved condition.
+Identify the result the inquiry needs. Assess an existing or proposed Method against its conditions. Where a choice remains open, compare the serious alternatives, including a combination if one Method cannot supply the necessary contributions or combining Methods could improve the choice. Return the supported finding, selection or unresolved condition.
 
 A **Method** (`U.Method`) is a reusable way of doing under stated conditions, with identifiable participants, intended effects and limits. Ask which way fits this inquiry and whether a proposed combination works as a whole. A description sets out the way of working, a plan schedules intended work, and a capable performer enacts it on an occasion that can be evidenced separately.
 
@@ -1138,7 +1138,7 @@ If an important premise cannot be established in time, identify the supported pr
 
 #### PSDA.4:4.4 - Combine contributions through explicit joins
 
-Use one method when it supplies the required result at acceptable effort. Combine methods when their contributions are needed together or when the commission calls for them. For a proposed combination, identify what each operation or outside provider must supply for the whole result. The method may require a result and permit it to come from earlier work. If the brief requires fresh performance, commission or carry out that work. For an independent opinion, establish who formed it and on what basis. An earlier opinion may qualify when the brief permits reuse and its grounds still apply. Some parts pass an output to another part. Others contribute separately under a rule that combines their results. Establish which relation the whole requires, what makes the results usable together and how a failed contribution affects the answer. Compare the remaining preparation, time and expertise with what is available.
+For one adequate answer, use a sufficient method directly. When choosing the best approach, include combinations that could improve on it. Honour any required combination. For a proposed combination, identify what each operation or outside provider must supply for the whole result. The method may require a result and permit it to come from earlier work. If the brief requires fresh performance, commission or carry out that work. For an independent opinion, establish who formed it and on what basis. An earlier opinion may qualify when the brief permits reuse and its grounds still apply. Some parts pass an output to another part. Others contribute separately under a rule that combines their results. Establish which relation the whole requires, what makes the results usable together and how a failed contribution affects the answer. Compare the remaining preparation, time and expertise with what is available.
 
 An attributed concern map can supply candidate objectives. To turn them into numerical weights, use weights set by the authorized rule or decision where they apply. If the intended weights must express the participants’ preferences, establish the relevant value assumptions and use qualified elicitation evidence. A qualitative scenario supplies an analysis condition. Its probability needs separate grounds. Where a conversion lacks those inputs, keep the results in their original meanings.
 
@@ -1557,7 +1557,7 @@ The constraints are linear in the unknown contributions. Use direct algebra for 
 
 ##### PSDA.6:4.5.4 - Distinguish an open answer from a failed construction
 
-First check whether at least one model satisfies the joint constraints. For a small interval family, exhibit an admitted parameter; for a larger system, obtain a feasible witness or a justified infeasibility result. A solver timeout leaves this question unanswered.
+First check whether any model satisfies the joint constraints. A single verified parameter choice settles feasibility even if the solver later times out. To establish infeasibility, exclude the whole family. Without either result the question stays open.
 
 If the family is empty, locate a conflicting subset of the elicited rows and form assumptions. Check transcription, units, profile meanings and attribution against the available sources. Seek clarification from the holder where the intended judgement remains uncertain. Two opposite weak comparisons may express indifference; they are not a contradiction. A strict preference for `x` over `y` together with `y` no worse than `x` under the same conditions conflicts with the claimed preference relation. Other failures can arise because the chosen form cannot express otherwise coherent judgements. Do not resolve either failure by silently deleting a row or returning the best fitting weights. Revise a judgement only with its holder, change the form with an explicit basis, or return the unresolved conflict. An approximate fit needs an admitted error interpretation before it can support advice.
 
@@ -1627,7 +1627,7 @@ The analyst replaces a generic “service quality” score with this account:
 
 The analyst removes a second “reliability benefit” entry that merely repeats the same pumping-service hours. Reachable assistance stays separate even if failures often occur in the same storms.
 
-If the board adopts a trade-off between operating-service hours and budget units for a narrow analytical slice, the account names that value judgement, range, and limit. It does not present the slice as the residents' common value function. If the association and the other group reject a common trade-off, the return carries separate accounts and a stated disagreement; another hydraulic simulation cannot resolve that disagreement.
+If the board adopts a trade-off between operating-service hours and budget units for a narrow analytical slice, the account names that value judgement, range, and limit. It does not present the slice as the residents' common value function. If the association and the other group reject a common trade-off, keep their positions separate. They can agree on that refusal. Establish any disagreement from their expressed judgements.
 
 #### PSDA.6:5.2 - Development directions do not share a universal improvement score
 
@@ -1689,9 +1689,9 @@ Later the same manager states that C is no worse than A. Its new row is `45 + 3r
 
 Consider a different continuation from the original `[10,20]` family. The manager additionally says that `(20,5)` is no worse than `(44,2)`. In the affine form this yields `20 + 5r <= 44 + 2r`, or `r <= 8`. That row and the first original row `r >= 10` cannot hold together. Return this specific conflict; the former comparison no longer has a compatible affine basis.
 
-Ask whether the equal-increment assumption still expresses the manager's values. They may care much more about reducing two hours to one than about reducing five hours to two. For example, a curved time-loss contribution taking values `0,20,28,36,44` at times `1,2,3,4,5`, with loss `c + h(t)`, satisfies all three profile comparisons: `60 <= 64`, `56 <= 80` and `64 <= 64`. This constructed witness proves only that those three judgements need not contradict one another. It is not an elicited curve and supplies no recommendation by itself.
+Does the manager value the hour saved from two to one more than any single hour saved between five and two? Try a loss `c + h(t)` with `h` equal to `0,20,28,36,44` at times `1,2,3,4,5`. The first increment costs 20 and each later one 8. All three comparisons hold (`60 <= 64`, `56 <= 80` and `64 <= 64`). This proves their compatibility. We have yet to elicit the manager’s curve.
 
-If the manager withdraws constant time increments but retains addition, §4.5.3 constructs the whole compatible monotone family at the relevant levels. If the manager instead states the noncompensatory two-hour rule in §4.5.1, that different value account prefers A to B and C directly. Either change needs its stated basis; neither is a convenient parameter adjustment inside the old affine model. If no clarification is available, retain the attributed comparisons, D's independently established exclusion and the exact failed form. Return the numerical ranking as unresolved.
+If the manager withdraws constant time increments but retains addition, §4.5.3 constructs the whole compatible monotone family at the relevant levels. If the manager instead states the noncompensatory two-hour rule in §4.5.1, it favours A over B and C but reverses two comparisons. Does the manager now prefer `(60,2)` to `(20,4)` and `(44,2)` to `(20,5)`? If no clarification is available, retain the attributed comparisons, D's independently established exclusion and the exact failed form. Return the numerical ranking as unresolved.
 
 #### PSDA.6:5.7 - Separate an uncertain result from its value
 
@@ -1843,7 +1843,7 @@ Use a qualified result within its limits. If a material premise remains missing,
 
 Trace shared data, common causes, assumptions and dependencies where they affect the comparison. Treat repeated use of one dataset as a shared source. To combine independent or dependent judgements, state the aggregation Method, its assumptions and their fit.
 
-Keep incompatible assumptions separate until a direct result supports their combination. For example, a scenario with a failed access route and a scenario with a functioning route can test different claims; combining their most favorable outcomes produces no realizable case. Ask what the recipient needs to infer from the remaining possibilities. Uncertainty about which participant will need help can leave the total needed known. To promise help by a deadline, preserve who can select the response and what they will know at that time. If either of two permitted calls can occur alone, providing for one call may suffice. If both can occur together, check the joint demand.
+Keep incompatible assumptions separate until a direct result supports their combination. For example, the same road cannot be open and closed to the same vehicles at the same time. Ask what the recipient needs to infer from the remaining possibilities. Uncertainty about which participant will need help can leave the total needed known. To promise help by a deadline, preserve who can select the response and what they will know at that time. If either of two permitted calls can occur alone, providing for one call may suffice. If both can occur together, check the joint demand.
 
 For disagreeing models, locate the overlapping claim and examine scope, input, representation, mechanism and evidence. Explain a mismatch where its source is established, or retain the distinct supported assumptions or models. A discriminating measurement can be worth obtaining when it would improve the intended result.
 
@@ -1892,7 +1892,7 @@ A later qualified deployment result can narrow the arrival range and change the 
 
 #### PSDA.7:5.2 - Development evidence with three different limits
 
-Suppose a service is considering moving one of its two responders to oversight of a new detector for ninety days. A skills assessment records which incidents each responder diagnosed with the handbook. A queue model estimates waits with both responders on calls. An offline benchmark records which alerts the tested detector missed. Use the queue estimate as the baseline. To estimate waits on the proposed rota, account for the calls that still need a person and the time the responder would spend checking alerts. If the existing model and observations cover that workload, compare the two waits. Otherwise report the baseline and identify the missing arrival or handling-time estimate. If the recommendation also relies on unaided diagnosis later in service or on a different detector version, check the evidence for that skill or version.
+Suppose a service is considering moving one of its two responders to oversight of a new detector for ninety days. A skills assessment records which incidents each responder diagnosed with the handbook. A queue model estimates waits with both responders on calls. An offline benchmark records which alerts the tested detector missed. Use the queue estimate as the baseline. To estimate waits on the proposed rota, account for the calls that still need a person and the time the responder would spend checking alerts. If the existing model and observations cover the new routing, timing and interruptions, compare the two waits. Otherwise report the baseline and identify the missing model relation, operating rule or data. If the recommendation also relies on unaided diagnosis later in service or on a different detector version, check the evidence for that skill or version.
 
 #### PSDA.7:5.3 - A bounded input to SensorCo's strategic commitment
 
@@ -2121,13 +2121,13 @@ The practitioner interviews the participants separately and constructs these rel
 | A usable specialist answer needs the reader's question, an accessible relevant collection, and competent librarian work together. | The service definition and a sample of completed requests support this necessary combination. Availability of the collection alone does not produce an answer. |
 | The librarian depends on the reader providing enough detail before preparation can start. | The reader supplies the question; the librarian explains which missing details prevent preparation. The booking confirmation itself is not that provision. |
 | Booking online or through the staffed telephone can obtain a slot. | Either route suffices for reserving an available slot; they are not mutually exclusive. Neither establishes that the reader can attend. |
-| Advance detail and protected preparation help answer quality under A. Walk-in interruptions under B impair preparation for difficult questions. | Librarians can identify the interrupted work in the sample. This supports the direction, not a population-wide effect size. |
+| Advance detail and protected time allow preparation under A. Walk-ins under B interrupt it. | Librarians identify the interrupted work. Check the answers themselves to establish any difference in quality. |
 | B permits a visit without a prior appointment; A requires attendance at a booked time. | The governing service rules establish this difference. Shift workers explain why the appointment condition can obstruct their access. |
 | Reminders under A might improve attendance. | No evidence yet says whether these readers receive a reminder in time or can act on it. The effect is investigated but unknown. |
 
-Now evaluate A. The necessary resources and work arrangement are supported; answer quality has favorable grounds. Telephone booking provides another way to reserve a slot. Shift workers explain that this helps booking but does not establish their ability to attend at the fixed time. The reminder effect remains unknown, so overall accessibility is unresolved.
+Now evaluate A. The resources and working arrangements support preparation. Answer quality remains open. Telephone booking provides another way to reserve a slot. Shift workers explain that this helps booking but does not establish their ability to attend at the fixed time. The reminder effect remains unknown, so overall accessibility is unresolved.
 
-Evaluate B on the same four-week basis. Unscheduled access is supported, while preparation for complex questions has adverse grounds. Triage may help preparation, but the librarian says it cannot remove interruptions under this staffing arrangement. The comparison consequently contains a supported trade-off plus one unresolved effect:
+Compare B over the same four weeks. Readers can come without booking during desk hours. Triage may help, but the librarian still expects interruptions with this staffing. Compare preparation and access. Answer quality remains open for both services.
 
 | Consequence | A — booked consultations | B — walk-in triage |
 | --- | --- | --- |
@@ -2137,11 +2137,11 @@ Evaluate B on the same four-week basis. Unscheduled access is supported, while p
 
 There is no supported overall winner. The manager cannot substitute one aggregate satisfaction label for these differences. The return identifies a discriminating question: can the shift-worker group obtain help through A when its schedule changes, and under what continuation?
 
-Work backward from the manager's joint requirement to preserve preparation and offer help after a shift change. For A, ask whether a reader can move a booked appointment in time. For B, compare the hours available to the reader after the change with the hours the desk is staffed. A reader who can reach the open desk can request help without rebooking, but the librarian still lacks protected preparation time. A possible combination is a booked service with staffed same-day rescheduling and protected preparation. Check whether the readers could use the available new slots and whether staff could handle the changes while protecting preparation.
+Can the service protect preparation while helping readers after a shift change? Work backward. For A, ask whether a reader can move a booked appointment in time. For B, compare the hours available to the reader after the change with the hours the desk is staffed. A reader who can reach the open desk can request help without rebooking, but the librarian still lacks protected preparation time. A possible combination is a booked service with staffed same-day rescheduling and protected preparation. Check whether the readers could use the available new slots and whether staff could handle the changes while protecting preparation.
 
-Suppose a bounded trial shows that changed shifts overlap the booked appointments, preventing those readers from attending; reminders arrive after the changes, and appointments cannot be moved during the four-week service. This new ground settles one relationship: reminders do not restore access for the observed shift-worker situations. Rerun A's access branch and the joint-requirement test. Retain A's independently supported preparation advantage and B's existing profile. If access after a schedule change was declared a protected condition, A now fails that condition for this scope; if it was a negotiable value, the result is a clearer trade-off, not automatic exclusion. The trial supports neither a claim about all readers nor the untested combined candidate.
+Suppose a bounded trial shows that changed shifts overlap the booked appointments, preventing those readers from attending; reminders arrive after the changes, and appointments cannot be moved during the four-week service. This new ground settles one relationship: reminders do not restore access for the observed shift-worker situations. Reassess access under A. Retain A's independently supported preparation advantage and B's existing profile. If access after a schedule change was declared a protected condition, A now fails that condition for this scope; if it was a negotiable value, the result is a clearer trade-off, not automatic exclusion. The trial supports neither a claim about all readers nor the untested combined candidate.
 
-The manager receives the explained comparison, the conditions defeating one access route and the missing premise of the new candidate. A service change requires a decision by the responsible holder.
+Tell the manager where access fails and what must hold for the combined proposal. To assess quality, compare the answers to questions of similar difficulty under the two arrangements. How well could readers use them? Compare coverage too, counting requests that got no answer. A service change requires a decision by the responsible holder.
 
 ### PSDA.8:6 - Bias-Annotation
 
@@ -2273,7 +2273,7 @@ Use this small test when the response to a varying input may make a central esti
 
 1. Name the input and the response it affects. Fix the arrangement, affected subject, time window, other relevant conditions, response unit and preferred direction. Choose a central input `x` and displacement `h > 0` so that `x-h`, `x` and `x+h` lie within the account's admissible domain. Equal input differences and averaging the responses must be meaningful on their respective scales; numerical labels alone do not suffice.
 2. Obtain the three comparable response values from the qualified model or suitable observations. For response `r`, calculate the endpoint mean and its difference from the central response: `D = (r(x-h) + r(x+h))/2 - r(x)`. The equal weights define this constructed test. Calling the mean a real-world expectation requires a separately qualified probability model.
-3. Interpret `D` on the declared response coordinate. A positive difference means the endpoint mean exceeds the central response: worse for a loss, better for a benefit whose higher value is preferred. For a target-valued response, use its declared preference rule. Zero means no midpoint gap at these three points; it does not prove linearity or robustness over an interval. Examine each tested response against any independently justified threshold as well.
+3. Interpret `D` on the declared response coordinate. A positive difference means the endpoint mean exceeds the central response: worse for a loss, better for a benefit whose higher value is preferred. Use the declared preference rule. For a target on individual results, calculate each loss before averaging. For a target on the mean, assess the mean itself. Zero means no midpoint gap at these three points; it does not prove linearity or robustness over an interval. Examine each tested response against any independently justified threshold as well.
 4. Widen the displacement or test another consequential condition when the model supports the altered inputs and the further result could change a needed finding or decision enough to justify the work. Report the tested values and gaps; do not turn one finite comparison into a regional convexity, derivative or global robustness claim.
 
 If the response model or scale is inadequate, identify the resulting limit. Give a conditional calculation or qualitative comparison where its assumptions support one. Assess the value of further observations if they are being considered.
@@ -2295,7 +2295,9 @@ The result may be a robust retained set, a conditional preference, several non-d
 
 Identify an attainable observation, calculation or interpretation that could change the requested finding, its grounds, eligibility or the action available. Compare its expected contribution with the cost and delay. A large change in a numerical output may leave the relevant conclusion unchanged.
 
-For an expected-utility comparison, use MMP.16:4.2–4.5 to model the records the proposed observation could produce. For each record, find the highest conditional expected utility among the actions then available. Weight these values by the probabilities of the records, and compare their sum with the best expected utility available without the observation. For a record with a continuous distribution, use the corresponding expectation. Include collection cost, delay, any change to the system and lost opportunities in the consequences of the compared options. Subtract a cost directly from expected utility only if it is additive on that scale and has not already been counted. Use PSDA.6:4.5.6 if a required utility account must be constructed. If several probability and utility accounts are compatible, report the comparisons within each account or the supported range. Averaging accounts needs separate grounds. Perfect information can bound the benefit of information under the same actions and conditions. Several observations may supply overlapping information.
+For a known probability and utility account, use MMP.16:4.2–4.5. Let `R` be the record the decision maker would receive and `A(R)` the actions still available. Compare `E_R[max_{a in A(R)} E(U(a) | R)]` with `max_a E(U(a))` for the actions available without observing. This assumes an attainable choice at each step. Include delay, collection, interventions and lost opportunities once, in the corresponding consequences. Subtract a cost directly only when additive on the utility scale. For constructing utilities see PSDA.6:4.5.6. Under the same actions and conditions, perfect information can bound the benefit. Several observations can overlap.
+
+**Would you know how to use the observation?** Different accounts can favour different responses to the same record. If you cannot tell which account applies, compare feasible response rules `a(R)` on the information you will have (§4.6). Assess the same rule under each account, including rules that forgo observation. Apply the decision criterion to these comparisons. Optimising separately assumes you can tell which response to make. Report results by account. A range of gains needs comparable units, an average also needs grounds for the weights.
 
 If the probabilities lack support, report the result under the specified conditions and what a feasible observation could resolve. Calculate an expected value on stipulated probabilities only for an explicitly conditional question.
 
@@ -2391,7 +2393,7 @@ Winner-protection bias selects narrow ranges or convenient criteria. Scenario-co
 - [ ] Sampled behavior, analytical region claims, and unsupported extrapolation are distinguished.
 - [ ] A paired-response test states its admissible inputs, comparable response scale, construction weights, preferred direction and exact finite result; no midpoint gap or constructed mean is overread as global robustness or an actual expectation.
 - [ ] Holding regions, ties, reversals, failures, and gaps are reported for the conditions the evidence covers.
-- [ ] Information priorities concern attainable results that can change a needed finding, its evidence or a decision and include cost or feasibility limits.
+- [ ] Any recommended observation can change the finding, evidence or choice enough to warrant its cost. Any recommended response uses distinctions then available to the decision maker.
 - [ ] Adaptive claims account for observation, lead time, response feasibility, and later authority.
 - [ ] The conclusion states what the robustness evidence establishes and any further grounds needed for a recommendation, authorized action or claim of effect.
 
@@ -2498,9 +2500,9 @@ Identify the decision or work that can use the result, the subject, horizon, par
 
 #### PSDA.11:4.1 - Name the receiving use before the problem statement
 
-In ordinary language, identify the result, its user, subject, intended use and horizon. For an engagement that informs a later decision, include who holds it. The following engagement illustrates this use.
+Specify what the adviser will deliver, for whom, about what and by when. If the advice informs a later choice, name the person or body responsible for it.
 
-> Make **[kind of decision-support return]** available to **[recipient]** about **[holder or subject]** for **[receiving decision or Work]** within **[horizon]**; **[choice owner]** retains the later choice.
+> Make **[kind of decision-support return]** available to **[recipient]** about **[holder or subject]** for **[receiving decision or Work]** by **[time needed]**, considering consequences over **[horizon]**. **[choice owner]** retains the later choice.
 
 Establish what the recipient needs to be able to do with this return. Have they asked for the assessment of a supplied proposal, for a workable design, or for help making their own choice? Decide who will choose the means and what remains theirs to decide. If several recipients rely on the result, establish what each is entitled to receive, when they can use it and which parts must work together. A narrower finding can finish the engagement if it settles the agreed use. Changing an outstanding commitment requires the agreement or authority governing it. An exploratory, research, learning or communication task can have a sufficient direct result.
 
@@ -2548,7 +2550,7 @@ Give enough information for the result to be used within its declared scope.
 | Result position | Required content |
 | --- | --- |
 | intended return | The decision-support result needed for the agreed use, including any joint or separately commissioned contributions. Identify the part a constraint or missing premise prevents. |
-| Recipient and use | Who uses the result, the question, decision or work it informs, and the relevant horizon. |
+| Recipient and use | Who uses the result, the question, decision or work it informs, when they need the answer and how far ahead the consequences matter. |
 | holder or subject | Name what the question concerns. When the answer depends on a configuration, place, population or interval, give that condition as well. A place or period can itself be the subject when the question concerns it. |
 | Participant positions | Who prepares the result. For a decision, who holds it. Include the assignments and authority on which this use depends. |
 | current boundary | Included concerns and consequences, important exclusions, and why that cut is usable now. |
@@ -2557,7 +2559,7 @@ Give enough information for the result to be used within its declared scope.
 
 For a decision with an outstanding prerequisite, a short account may suffice.
 
-> Prepare **[result]** about **[subject]** for **[recipient and decision]** over **[horizon]**. **[decision holder]** retains the choice. **[missing fact or authority]** is needed to settle **[specific part of the question]**.
+> Prepare **[result]** about **[subject]** for **[recipient and decision]** by **[time needed]**, looking ahead over **[horizon]**. **[decision holder]** retains the choice. **[missing fact or authority]** is needed to settle **[specific part of the question]**.
 
 
 
@@ -2651,7 +2653,7 @@ Generic FPF patterns already govern outside-practice results, evidence, permissi
 
 | Practice question | Best-known line | Serious alternative or default | Defect overcome and pattern mutation | Source roles and limits | Reopen condition |
 | --- | --- | --- | --- | --- | --- |
-| How should a practitioner open an ill-structured or contested decision-support situation? | The best-known line is to bind inquiry to a named receiving use while keeping framing plural, contextual, and revisable before committing to one PSM, model, or formulation. | A fixed sponsor brief or Method-first workshop is the serious default; an unbounded “include everything” inquiry is the opposite default. | Both defaults hide the decision-support return: one naturalizes the first frame, the other cannot stop. **Adapt:** `PSDA.11:4.1`–`4.4`, the flood-pump case, and the first seven checklist rows require a receiving use and provisional boundary, with plural-formulation and local reopening branches where they can change Method choice. | Smith and Shaw's [2019 PSM review](https://doi.org/10.1016/j.ejor.2018.05.003) is a best-known-line candidate for the continuing PSM branch and its differing characteristics; Kogetsidis's [2025 review](https://doi.org/10.1108/IJOA-08-2024-4746) is an application comparator. Kelly and Gero's [2022 framing review](https://doi.org/10.1017/dsj.2022.25), Litster, Cardoso, and Hurst's [2024 systems-mapping study](https://doi.org/10.1017/S089006042400012X), and Nickel, Hurst, and Duimering's [2024 contextual trade-off study](https://doi.org/10.1017/dsj.2024.34) support explicit candidate framing, contextual comparison, and revision. The reviews are non-exhaustive; the studies establish neither one framing ontology, universal Method, shared frame, prevalence, nor superiority. | Reopen if comparative practice shows a lower-effort opening that preserves the same receiving-use, plurality, authority, stop, and revision value, or if a source changes the conditions under which framing must be reopened. |
+| How should a practitioner open an ill-structured or contested decision-support situation? | The best-known line is to bind inquiry to a named receiving use while keeping framing plural, contextual, and revisable before committing to one PSM, model, or formulation. | A fixed sponsor brief or Method-first workshop is the serious default; an unbounded “include everything” inquiry is the opposite default. | Both defaults hide the decision-support return: one naturalizes the first frame, the other cannot stop. **Adapt:** `PSDA.11:4.1`–`4.4` and the first seven checklist rows require a receiving use and provisional boundary, with plural-formulation and local reopening branches where they can change Method choice. | Smith and Shaw's [2019 PSM review](https://doi.org/10.1016/j.ejor.2018.05.003) is a best-known-line candidate for the continuing PSM branch and its differing characteristics; Kogetsidis's [2025 review](https://doi.org/10.1108/IJOA-08-2024-4746) is an application comparator. Kelly and Gero's [2022 framing review](https://doi.org/10.1017/dsj.2022.25), Litster, Cardoso, and Hurst's [2024 systems-mapping study](https://doi.org/10.1017/S089006042400012X), and Nickel, Hurst, and Duimering's [2024 contextual trade-off study](https://doi.org/10.1017/dsj.2024.34) support explicit candidate framing, contextual comparison, and revision. The reviews are non-exhaustive; the studies establish neither one framing ontology, universal Method, shared frame, prevalence, nor superiority. | Reopen if comparative practice shows a lower-effort opening that preserves the same receiving-use, plurality, authority, stop, and revision value, or if a source changes the conditions under which framing must be reopened. |
 | How should decision-support advice remain useful without becoming the later choice? | The best-known current FPF line is result-first and authority-bounded: name the receiving decision, reuse or request only the outside-practice result it needs, return the recommendation as a premise, and let the authorized chooser produce the separate `ChoiceResult`. | Expert-report, approval, score, or model-output language treated as the decision is the serious default. | The default transfers authority by format and hides blockers. **Adopt:** `PSDA.11:4.1`, `4.2`, `4.5`, the development-direction case, and the authority checks keep performer, recipient, holder, outside-result owner, and choice owner distinct. | Current `A.15.9` supplies the smallest bounded-result return and supplier/receiver authority split; current `C.11` supplies choice over an already-available option set. Neither pattern bounds a professional problem-structuring and decision-support engagement or selects its next field-specific branch. | Reopen if direct choice or outside-result guidance gains the complete engagement-boundary move at equal or lower effort, or if practitioner use shows that the current separation prevents rather than improves a necessary authorized combined role. |
 
 ### PSDA.11:12 - Relations
@@ -2785,11 +2787,11 @@ For the emergency investment board's pre-season pump decision, the team begins w
 
 An `A.1.CSD` pass distinguishes observed basement flooding and pump downtime from possible displacement, access failure, downstream transfer, and ecological change. The team attributes each resident contribution by district and channel and checks the scope of the association’s mandate before speaking of wider representation. Emergency responders hold operational knowledge and duties but do not thereby own the investment choice. A no-new-purchase concern remains visible beside capacity, equity, maintenance, safety, and environmental concerns.
 
-The returned account names inaccessible evening meetings and missing mobility-service evidence as participation gaps. It is adequate to open `PSDA.1`, because the recovered concerns support materially different formulations. It does not declare consensus or recommend a pump.
+Residents who cannot attend evening meetings describe the obstacle. The team still lacks evidence on mobility services. The concerns already justify comparing several formulations (`PSDA.1`). Consensus and a choice of pumps remain open.
 
 #### PSDA.12:5.2 - Affected System without a speaking participant
 
-Suppose a monitoring desk gives overnight alerts their first scheduled review at 08:00 and the proposed design moves that review to 09:00. For a patient’s alert logged at 07:50, the scheduled wait rises from ten minutes to seventy. The alert and the two schedules give this result even if the patient cannot attend the meeting. Use the service roster and routing instructions to identify which other patients’ alerts follow that route. A clinician can explain how the route works. To report a patient’s preference, use their account or identify the basis on which someone speaks for them. A question about this alert’s waiting time can be answered directly.
+Suppose a monitoring desk gives overnight alerts their first scheduled review at 08:00 and the proposed design moves that review to 09:00. For a patient’s alert logged at 07:50, the scheduled wait rises from ten minutes to seventy. The alert and the two schedules give this result even if the patient cannot attend the meeting. Use the service roster and routing instructions to identify which other patients’ alerts follow that route. A clinician can explain how the route works. To report a patient’s preference, use their account or identify the basis on which someone speaks for them. The schedules settle the planned wait. To establish the actual delay, find when staff reviewed the alert.
 
 #### PSDA.12:5.3 - Cheap non-use
 
@@ -2852,7 +2854,7 @@ Use `A.1.CSD` to find who or what could be affected, distinguishing a supported 
 | Practice question | Best-known line | Serious alternative or default | Defect overcome and pattern mutation | Source roles and limits | Reopen condition |
 | --- | --- | --- | --- | --- | --- |
 | How should participation be recovered in an ill-structured decision-support situation? | The continuing PSM branch, including facilitated modeling and multi-method arrangements documented for ill-structured situations. | A sponsor-built stakeholder list or open workshop is the serious default; universal recruitment is the opposite default. | A sponsor's list can hide consequential absence, while universal recruitment supplies no usable stop. **Adapt:** `PSDA.12:4.1`–`4.5` returns a use-bounded participation and concern account whose omissions and dissent remain visible. | Smith and Shaw's [2019 PSM review](https://doi.org/10.1016/j.ejor.2018.05.003) and Kogetsidis's [2025 review](https://doi.org/10.1108/IJOA-08-2024-4746) support the continuing branch, differing Methods, and documented facilitated or multi-method use. They do not establish representativeness, universal facilitation sufficiency, or comparative superiority. Use the evidence for attribution, representation limits and material absences to bound the findings about participation. Current `A.1.CSD` separately supplies consequence-bearer discovery. The resulting combined PSDA rule is an adaptation, not an externally demonstrated best participation protocol. | Reopen if newer comparative evidence changes the conditions under which facilitated participation is adequate, the direct FPF contribution changes, or a material bearer or participation condition is discovered. |
-| How should affected Systems enter without turning participation into proof? | Use current `A.1.CSD` to recover actual Systems or intended referents, direct relations or modal paths, possible changed characteristics, evidence, uncertainty, and receiver connection; then use PSDA.12 only for the participation-specific account. | Attendance, complaint volume, or generic impact language is the serious default. | It confuses reports, bearers, paths, changes, and authority. **Adopt:** `PSDA.12:4.2` and the non-speaking-bearer case keep those claims separate. | Current `A.1.CSD` is the direct FPF source for affected-System consequence discovery. Each obtaining claim remains with its direct relation pattern; `A.6.REL` adds occurrence identity only when later use must distinguish occurrences of the same relation kind. These contributions do not recruit participants, establish representation, facilitate inquiry, or rank concerns. Domain safety, legal, ethical, and scientific practices retain their own Methods and thresholds. | Reopen if the direct patterns acquire the full participation-and-concern move at equal or lower effort, or if evidence changes a relied-upon bearer, path, or consequence. |
+| How should affected Systems enter without turning participation into proof? | Use current `A.1.CSD` to recover actual Systems or intended referents, direct relations or modal paths, possible changed characteristics, evidence, uncertainty, and receiver connection; then use PSDA.12 only for the participation-specific account. | Attendance, complaint volume, or generic impact language is the serious default. | It confuses reports, bearers, paths, changes, and authority. **Adopt:** Distinguish the affected party from whoever reports the change (`PSDA.12:4.2`). | Current `A.1.CSD` is the direct FPF source for affected-System consequence discovery. Each obtaining claim remains with its direct relation pattern; `A.6.REL` adds occurrence identity only when later use must distinguish occurrences of the same relation kind. These contributions do not recruit participants, establish representation, facilitate inquiry, or rank concerns. Domain safety, legal, ethical, and scientific practices retain their own Methods and thresholds. | Reopen if the direct patterns acquire the full participation-and-concern move at equal or lower effort, or if evidence changes a relied-upon bearer, path, or consequence. |
 
 ### PSDA.12:12 - Relations
 
@@ -2971,7 +2973,7 @@ Participants can see how their claims were represented when the disclosure terms
 
 ### PSDA.13:5 - Archetypal Grounding
 
-#### PSDA.13:5.1 - A flood-pump return that retains disagreement
+#### PSDA.13:5.1 - A flood-pump return that keeps both service concerns visible
 
 In this illustrative inquiry, the board's current engagement terms reserve the investment choice to the board. The participation account distinguishes the residents' association from a separately consulted group of mobility-constrained residents; neither represents all district residents. Operations staff supply their current technical assumptions, while the selected Method calls for attributed service claims and conditional technical analysis.
 
@@ -2979,13 +2981,13 @@ The facilitator presents three proposed conclusions and obtains these correction
 
 | Proposed conclusion | What inquiry establishes | Returned claim |
 | --- | --- | --- |
-| “The pumps can protect the district.” | The technical calculation concerns nominal capacity under stated inflow and availability assumptions. It does not establish deployment access or every resident's protection. | The conditional capacity claim is shared by the responding participants; the broader protection claim is unsupported. |
+| “The pumps can protect the district.” | The technical calculation concerns nominal capacity under stated inflow and availability assumptions. It does not establish deployment access or every resident's protection. | Respondents confirm that they endorse the conditional capacity claim. The broader claim remains unsupported. |
 | “Residents want the least expensive pumping option.” | Association representatives emphasize property protection and cost. The separately heard group asks how assistance remains reachable when roads fail. No complete cost comparison or district-wide endorsement is available. | Preserve the two attributed service concerns; do not claim a common preference or a chosen option. |
-| “The mobile branch is acceptable if capacity is sufficient.” | Operations staff cannot yet support its arrival-time premise under the road-loss condition. The mobility concern remains material even if nominal capacity is adequate. | Keep the branch conditional on access evidence and retain the service disagreement for alternatives and recommendation. |
+| “The mobile branch is acceptable if capacity is sufficient.” | Operations staff cannot yet support its arrival-time premise under the road-loss condition. The mobility concern remains material even if nominal capacity is adequate. | Keep the branch conditional on access evidence and retain both concerns when building and recommending alternatives. |
 
 The board receives a shared conditional reading of nominal capacity, the unresolved access premise for the mobile branch, and the separately attributed concerns about property protection and reachable assistance. Endorsement of an investment and the board’s commitment remain separate from these findings.
 
-The facilitator sends the wording back through the available channels for attribution correction. Where no reply is available, leave the requested confirmation open. A later verified access result can close that technical question without resolving the value difference; a participant's corrected service meaning reopens only the affected claim and its downstream use.
+The facilitator sends the wording back through the available channels for attribution correction. Where no reply is available, leave the requested confirmation open. A later verified access result can close that technical question while leaving open how to weigh the two concerns. A participant's corrected service meaning reopens only the affected claim and its downstream use.
 
 #### PSDA.13:5.2 - A manager's summary is not a team's consent
 
@@ -3040,7 +3042,7 @@ Facilitation lets participants examine claims and their differences. Closure is 
 | Practice question | Best-known line | Serious alternative or default | Defect overcome and pattern mutation | Source roles and limits | Reopen condition |
 | --- | --- | --- | --- | --- | --- |
 | How can facilitation make different meanings usable? | Examine the interaction: elicit concrete contributions, test formulations with participants, and revisit how the developing model carries their meanings. | Following a workshop script or completing a shared diagram is treated as sufficient evidence of common understanding. | **Adapt:** `PSDA.13:4.2`–`4.3` and `4.6` add targeted meaning and attribution checks within the same interaction. The extra attention is accepted for a material difference, without requiring a full recording or research study. | Franco and Greiffenhagen's [2018 facilitated-modeling analysis](https://doi.org/10.1016/j.ejor.2017.08.016) supplies a bounded empirical account of situated OR practice, not a universal script. Zimmermann and Curran's [2023 microlevel study](https://doi.org/10.1002/sdr.1743) supplies the more specific candidate line on facilitator questions, references to contributions, and recursive development of shared meaning in one heritage-science workshop. Neither establishes universal transfer, consensus, or causal effectiveness for every engagement. | Reopen when participants cannot recognize the returned meaning, the channel suppresses material contributions, or stronger comparative practice supplies the same fidelity with less effort. |
-| How should inquiry close when disagreement remains? | Return attributed common claims, material dissent, and the exact missing evidence or authority result. | A unanimous summary is manufactured, or all disagreement postpones every useful return. | **Adapt:** `PSDA.13:4.4`–`4.6` and both substantive cases separate meaning, support, truth, consent, and choice. This accepts a less simple summary in exchange for preserving a difference that matters to the finding or its use; an already-clear factual correction takes the cheap exit. | Current `A.2.9` supplies receiving-use judgement and the distinction between communication, response, achievement, consent, and authority. Current `A.6.REL` supplies occurrence distinction only when needed; direct predicates and evidence establish obtaining relations. Retaining material dissent is the PSDA solution constraint for contested decision support, not an empirical claim that disagreement always improves decisions or grants a veto. | Reopen when a direct rule changes the effect of dissent, new evidence resolves a disputed claim, attribution is corrected, or the receiving use can no longer preserve the unresolved difference honestly. |
+| How should inquiry close when disagreement remains? | Return attributed common claims, material dissent, and the exact missing evidence or authority result. | A unanimous summary is manufactured, or all disagreement postpones every useful return. | **Adapt:** Use `PSDA.13:4.4`–`4.6` to separate meaning, support, truth, consent, and choice. This accepts a less simple summary in exchange for preserving a difference that matters to the finding or its use; an already-clear factual correction takes the cheap exit. | Current `A.2.9` supplies receiving-use judgement and the distinction between communication, response, achievement, consent, and authority. Current `A.6.REL` supplies occurrence distinction only when needed; direct predicates and evidence establish obtaining relations. Retaining material dissent is the PSDA solution constraint for contested decision support, not an empirical claim that disagreement always improves decisions or grants a veto. | Reopen when a direct rule changes the effect of dissent, new evidence resolves a disputed claim, attribution is corrected, or the receiving use can no longer preserve the unresolved difference honestly. |
 
 ### PSDA.13:12 - Relations
 
@@ -3191,7 +3193,7 @@ A committee asks a separate advisory team which direction to consider for ninety
 
 An operations account, an account of responsibilities and interfaces, and a strategy priority are available. They leave the ranking of the three whole arrangements open for this horizon and these protected conditions. The advisory team can explain which directions the committee can still consider and what it could not establish about their relative merits. A published Method for obtaining a comparison supplies no client-specific ranking. If the committee has already commissioned that comparison, return the supported advice now and obtain the outstanding result under the agreement. For a discretionary request, weigh the decision it could change against the full cost of obtaining and using it.
 
-For a separate continuation, suppose qualified results now cover allocation and security for all three directions. They exclude the specified provider configuration and keep internal development feasible. The committee’s immediate question about the mixed arrangement concerns timely restoration after a critical incident. Its proposal explains what the trial can distinguish, its exposure, feasible cost and when to stop. Compared with committing now or obtaining the same information another way, the case supports the trial’s information value at its cost and delay. The adviser can therefore recommend considering the trial first while retaining internal development. Its outcome remains open. Even knowing how quickly the service recovers would leave its failure frequency and the effects on throughput to be assessed for a deployment decision.
+For a separate continuation, suppose qualified results now cover allocation and security for all three directions. They exclude the specified provider configuration and keep internal development feasible. The committee’s immediate question about the mixed arrangement concerns timely restoration after a critical incident. Its proposal explains what the trial can distinguish, its exposure, feasible cost and when to stop. Suppose comparison with immediate commitment and other ways to learn favours the trial after allowing for its cost and delay. The adviser can therefore recommend considering the trial first while retaining internal development. Its outcome remains open. Even knowing how quickly the service recovers would leave its failure frequency and the effects on throughput to be assessed for a deployment decision.
 
 This continuation does not promote an earlier I/H-only comparison into full-set closure. A different provider, a materially different probe, or model configuration B needs its own qualification. If the mixed result covered only configuration A, advice about B retains that qualification gap or a blocker while independently qualified internal-development content can still be returned. The committee's later choice and probe WorkPlan are separate.
 
@@ -3351,7 +3353,7 @@ Use the following questions to trace a premise into its intended use.
 
 A **signpost** is an observation that can reveal a material change. A **reconsideration condition** specifies when the observation warrants reopening a particular question. If an operational rule requires a response, establish its applicability, the response and who may carry it out.
 
-Choose timing from the consequence of late knowledge. If collecting and interpreting the observation, and providing any required response, would take longer than the receiving window allows, move the observation earlier, choose a feasible proxy with its limits, change the arrangement, or return that the promised follow-up is not adequate.
+Choose timing from the consequence of late knowledge. If collecting and interpreting the observation, and providing any required response, would take longer than the receiving window allows, move the observation earlier only if it can still reveal the relevant change, choose a feasible proxy with its limits, change the arrangement, or return that the promised follow-up is not adequate.
 
 #### PSDA.15:4.3 - Generate and compare follow-up arrangements
 
@@ -3381,7 +3383,7 @@ State whether the requested result is a proposal with conditions, an arrangement
 
 When evidence arrives, establish the subject, configuration, interval, provenance, Method, uncertainty and permitted use that matter to its interpretation. Use A.10 if the source-to-use grounds need reconstruction. An adequate existing interpretation can support the answer. If more is needed, identify what remains open. Obtain a separately commissioned specialist result under its agreed terms. For a discretionary inquiry, weigh its attainable contribution against the full burden within the receiving window under A.15.9 and C.11.DUA.
 
-Compare the qualified evidence with the exact condition it was meant to test. Distinguish a change in the world, a changed source claim, an expired reliance window, a changed value judgement, a revised model and a merely changed representation. A diary review date is not by itself an expired reliance window. When meaning, applicability and access remain compatible, a repaired reference may finish the source update without renewed advice, multi-use search or another result record. An expired qualification or missing required observation limits the use that depends on it.
+Identify the premise the evidence supports or calls into question, including when the evidence was unsolicited. Compare what it establishes with that premise. Distinguish a change in the world, a changed source claim, an expired reliance window, a changed value judgement, a revised model and a merely changed representation. A diary review date is not by itself an expired reliance window. When meaning, applicability and access remain compatible, a repaired reference may finish the source update without renewed advice, multi-use search or another result record. An expired qualification or missing required observation limits the use that depends on it.
 
 When the source changes from configuration A to B, check which grounds transfer to B. Preserve the earlier result for its earlier subject and conditions. State which conclusion about B the available evidence leaves unsupported. For additional evidence, apply the agreed undertaking or the discretionary inquiry decision above. Similarly, failure to observe a threshold crossing proves nothing unless the observation coverage and sensitivity support that inference.
 
@@ -3415,7 +3417,7 @@ If follow-up also serves a commissioned or otherwise required review of decision
 
 ### PSDA.15:5 - Archetypal Grounding
 
-The examples use stipulated arrangements, authorizations, observations and specialist results. Each supports a different part of the follow-up conclusion.
+Use these cases to see how to trace a change to the advice it affects. The arrangements, authorizations, observations and specialist results are stipulated.
 
 #### PSDA.15:5.1 - Follow a blocked flood-pump recommendation without inventing a decision
 
@@ -3686,7 +3688,7 @@ This boundary applies equally to new software support and AI-assisted practice. 
 
 Keep the supporting sources and conditions of use available to practitioners who rely on the repertoire. Reopen an entry when new evidence, a source claim, changed Method semantics, participation or authority conditions, support, qualification window or receiving need can change its offering. A new publication date or a file rename alone is not such a change.
 
-For a changed claim, identify which repertoire entries relied on it. Determine which claims remain supported, which need narrower conditions or further evidence, and which uses should be withdrawn. Preserve independent entries and the earlier evidence for its original conditions. If applicability remains unresolved, state the uncertainty rather than assigning an unsupported negative or positive status.
+For new evidence, recover which claims it bears on, then find all entries that rely on them. Determine which claims remain supported, which need narrower conditions or further evidence, and which uses should be withdrawn. Preserve independent entries and the earlier evidence for its original conditions. If applicability remains unresolved, state the uncertainty rather than assigning an unsupported negative or positive status.
 
 A changed service rule might restrict the human career-advising branch without changing the corresponding findings about organizations or software. A new AI configuration may invalidate evidence for a software-assisted offering without changing the manual Method. If the reusable decision-support action itself changes, identify and assess that semantic change rather than hiding it as maintenance.
 
@@ -3702,7 +3704,7 @@ The following cases illustrate a source description, a proposed change, a constr
 
 A public decision-support practice serves flood-investment engagements. It maintains an identified one-session inquiry Method: elicit and attribute concerns, compare the admitted alternatives with qualified inputs, record material dissent, and close the session with a bounded return. The Method presumes that all decision-bearing contributions needed for that return are available within the session. The practice has nevertheless offered it as the sole inquiry option for these engagements, including ones in which necessary input can arrive later.
 
-The `PSDA.15` pump follow-up case supplies a changed mobile-deployment premise and the resulting blocker. That alone is not a Method defect: the follow-up correctly prevented an unsupported investment use. The follow-up therefore supports retaining that stop under the stated conditions.
+In the pump follow-up (`PSDA.15`), the changed access premise undermines advice about mobile deployment. Withholding that advice protects the board from relying on it. Retain that safeguard.
 
 A separate examination of the one-session offering finds the action-changing mismatch. Engagements in this service can receive a qualified access correction after the meeting, while the reusable closing rule provides no way to bring it into the same pending recommendation. The practice must not advertise that offering as sufficient for such engagements.
 
@@ -3712,7 +3714,7 @@ The third proposal changes a reusable join and closing condition by allowing a r
 
 In the constructed case, the practice tests the two rules in an exercise. The investment decision remains with its holder. Both the incumbent and proposed rule are examined on the same two realistic situations: all required inputs available at the meeting, and a material access correction arriving afterward. Participants' access, analyst time and the receiving deadline are made explicit. The test is whether the correction changes the exact affected comparison while preserving dissent and independent usable claims.
 
-In the illustration, the incumbent gives an adequate bounded return when the inputs are available at the meeting. Its closing rule excludes a material correction received later even if the investment decision still lies ahead. That exclusion follows wherever the same rule closes the only permitted intake before a required correction arrives. The proposed rule can preserve the correction and its unresolved consequence where someone can receive and qualify it and return its effect in time to inform the decision. The additional work needs analyst and facilitator capacity. If the decision was already made, the recipient faces a different question about reconsidering it. The exercise establishes feasibility in its stated conditions. Actual adoption elsewhere and any effect on public decisions remain separate empirical questions.
+With all inputs available, the incumbent gives an adequate answer. Its closing rule excludes a later correction even while the investment choice remains open. Any rule that closes the sole channel before required information arrives has that limitation. In the exercise the facilitator obtained the correction and the analyst revised the affected comparison in time, retaining the independent calculation and the residents’ objection. The proposed rule was feasible with that support. If the board has already decided, ask whether to reconsider. Use elsewhere and effects on public decisions remain open.
 
 The practice reaches the following conclusions for this service.
 
@@ -3903,7 +3905,7 @@ Establish whether one contribution weakens a condition another needs. Simultaneo
 
 Trace an interference to the conclusion or work it affects. It may exclude an alternative, change an attributed value, invalidate evidence use, hide dissent, prevent participation or exceed the remit. Distinguish technical limits, value differences, evidence gaps and authority disputes so that the recipient can use each finding.
 
-Establish what the activities share and whether sharing impairs either contribution. This might be an individual’s attention, a model, source data, access to participants, a decision horizon or a closing rule. A common source may support independent work without either activity consuming the other’s capacity. A practitioner may trace the interaction directly or use an available specialist result that answers the missing question.
+Establish what the activities share and whether sharing impairs either contribution. This might be an individual’s attention, a model, source data, access to participants, a decision horizon or a closing rule. Check whether all corrections can be prepared, heard and incorporated together before the decision closes. Several can fit in pairs and exceed the available time together. A common source may support independent work without either activity consuming the other’s capacity. A practitioner may trace the interaction directly or use an available specialist result that answers the missing question.
 
 If the interaction is uncertain, assess what can be concluded now. When a further answer could change the requested finding, its grounds or a feasible next action, compare its likely contribution with the cost, delay and displaced work under `C.11.DUA`. Use `A.15.9` for a needed external contribution. A qualified existing observation may settle the question. Limit the unsupported claim and preserve independently supported work.
 
@@ -4175,7 +4177,7 @@ Keep the choice local. A team may change its own case discussion, mentor arrange
 
 Match the basis to the decision. A reversible exercise with non-sensitive material may proceed on a stated mechanism hypothesis and modest evidence. A consequential service change may need stronger grounds for capability, professional practice, participant protection and governance. Use applicable existing results. Obtain missing support or state the condition preventing the change.
 
-Retain any serious alternative and expected loss that matter to the choice. The useful return can be “try one receiving exercise for this cohort, keep the present route for experienced staff, and do not extend the change until an independent receiving use has been observed.” That is a completed bounded decision even though its later effect remains unknown.
+Retain serious alternatives and likely losses. An adviser might propose “Try one guided exercise with this group, keep the current approach for experienced staff and await independent observation of later use before extending the change.” If the team with authority adopts the proposal, it has made that decision. Its effect remains open.
 
 #### PSDA.18:4.5 - Perform and observe only the intervention that was chosen
 
@@ -4258,7 +4260,7 @@ East and West consider the following alternatives.
 | Keep sending the existing packet | Cheap and adequate for already experienced practitioners; the observed interpretation gap remains for this receiving group. |
 | Add one guided qualification exercise using an explanation-rich case packet | West must explain what the comparison supports, what remains unclosed and why. This may address the observed gap, at the cost of experienced facilitator time. |
 | Keep separate receiving routes | Experienced staff continue with the compact packet; practitioners needing the explanation use the exercise. This preserves differentiated support but requires clear entry conditions. |
-| Stop the transfer attempt for this case | Necessary if source qualification, protected information, receiving capability or facilitation support cannot be secured. |
+| Set aside a proposed transfer route | Do this if a condition that route requires cannot be secured. Loss of the facilitator rules out the guided exercise. Look for another way to resolve the receiving group’s difficulty before abandoning transfer. |
 
 Within their remits, the teams choose the guided exercise for this group and keep the compact route for experienced staff. They test the exercise and packet together. Attributing any improvement to the packet alone would require evidence that distinguishes its contribution.
 
@@ -4275,8 +4277,8 @@ The observations support the following claims about the named groups and period.
 | Claim | Supported result or gap in this case |
 | --- | --- |
 | Generation and memory | The new receiving exercise and explanatory packet can be recovered with their source and intended use. Admission of a new decision-support Method remains open. |
-| Transmission and receiving use | The teaching interaction conveyed the qualified-return distinction, and West's later observed inquiry followed the attributed-inquiry and conditional-analysis Method under the stated conditions. |
-| Recognition and selection | The exercise feedback recognized preservation of the conditional comparison and honest gaps. West selected that way for the named April engagement; this is not selection by the whole service or profession. |
+| Transmission and receiving use | West preserved the distinction during the exercise and used the attributed-inquiry and conditional-analysis Method in the observed April inquiry. |
+| Recognition and selection | Who recognised the merit of West’s work? Who chose the method for April? The observations leave both questions open. |
 | Retention and loss | One later receiving use is observed. Continuation beyond that interval, use by other teams and loss elsewhere remain unproved. |
 | Intervention consequence | The intended distinction appeared in the receiving return. The evidence does not isolate the contribution of the exercise from prior skill, added attention or other conditions, and supplies no investment-effect claim. |
 
@@ -4286,17 +4288,17 @@ The observations support retaining the receiving arrangement for one further coh
 
 A non-contested development-advising service is considering a change to its case library. The display currently promotes the most-viewed positive recommendations. The service suspects that this makes a decisive-looking answer easier to copy than a warranted request or blocker.
 
-The access records establish which cases were viewed and how often. The display may shape what newcomers imitate, or familiarity may account for the greater number of views. The visibility finding can answer the present question. Receiving use and the display’s effect on it remain open. Select a study if obtaining that answer warrants the work.
+The counts establish which cases were viewed and how often. What newcomers copy and why remain open. Compare their advice with the cases and ask how they used them. If the effect of the display matters, decide whether a comparison with different displays would justify the work.
 
-One proposed arrangement pairs a positive example with a qualified non-choice return and asks a receiving practitioner to explain the difference. Retaining the current display is the cheaper alternative; removing the automated promotion rule is a possible fallback. The service must establish its own deciding System, remit, professional conditions and permission before changing the live arrangement; the flood-service authority does not transfer.
+One proposal puts a recommendation beside advice that justifiably stops short of choosing. Ask new advisers to explain the difference. Keeping the display would cost less. Removing automatic promotion is another option. Establish who can change the display under this service’s remit and professional obligations.
 
-The library's constructed client is the Northbank service organization. It needs reliable incident recovery over the next ninety days. Internal development would train its existing recovery team and rehearse revised procedures. The alternatives are an external recovery provider and the existing team assisted by AI configuration B for diagnosis. Critical-service coverage, the customer-data boundary and a capped probe budget remain protected.
+**Try the distinction before reading the advice.** What can you tell Northbank now? What would you still need to rank the three options for reliable incident recovery over ninety days? Northbank could train its team and rehearse revised procedures. It could hire a provider. Or its team could use AI configuration B for diagnosis. Protect critical coverage, the customer-data boundary and the limit on trial costs.
 
-For this teaching case, assume a qualified allocation result confirms that two recovery engineers are available for four hours each per week for twelve weeks of training and rehearsal, with the required on-call shifts still fully staffed. This establishes that Northbank has staff time for that internal-development programme under the stated coverage condition. Whether the programme will improve recovery remains unverified.
+Assume a verified staffing plan frees two recovery engineers for four hours each per week over twelve weeks of training and rehearsal. All required on-call shifts remain staffed. The AI evaluation covers configuration A. B uses different tools. The provider’s arrangement has yet to be assessed.
 
-The available AI evaluation covers configuration A, while B uses different tools; it does not qualify B for this use. The external provider's arrangement has not been assessed. Report the supported staffing finding: Northbank can allocate those two engineers to the programme while maintaining on-call coverage. Retain the separate gaps in recovery effectiveness, B's qualification and the provider assessment, and leave the three-way ranking unresolved. Check whether B’s evaluation is already due. If Northbank is free to decline it, use A.15.9 to compare its likely contribution with its full cost.
+**How to reach the advice.** Match each finding to the option and to the question it answers. The plan establishes staff time for internal development under the coverage requirement. It leaves the effect on recovery open. The evaluation of A cannot qualify B on that evidence. With the provider assessment also missing, leave the ranking open. Check whether evaluation of B is due. For an optional evaluation compare what its answer could change with the full cost of finding out (A.15.9).
 
-The exercise tests reconstruction of the distinction under its stated conditions. Actual client use or continued practice needs receiving evidence. If the library lacks qualification for configuration B, use a suitable available evaluation, seek it when warranted or correct the library’s claim to reflect the gap. Changing the display would leave B’s qualification open.
+Check whether the adviser can explain why the staffing conclusion survives while the ranking stays open. To establish later use, observe another inquiry. If the library promises a qualified assessment of B, obtain one or correct that claim. Changing the display cannot supply the assessment.
 
 The culture at issue is the advisers' way of handling evidence and returns. The human client's learning, an organization's allocation capability, an AI configuration's performance and a population's evolution remain separate subjects. Better teaching of their boundaries supplies none of those domain conclusions.
 
@@ -4496,7 +4498,7 @@ PSDA.14 supplies the bounded recommendation when that question is current. The l
 
 #### PSDA.19:4.7 - Return the boundary and preserve actual closure duties
 
-Lead with what can be offered now and the most important condition. For example, the following return establishes the limits for Mira and her employer.
+Lead with the help available and its main limit. In Mira’s case, distinguish what the adviser can offer her from what the employer may receive.
 
 > We can help Mira compare review-development directions for her own four-month choice; the employer receives only the agreed service summary, not her private assessment material. A recommendation remains conditional on the missing representative-practice and transfer results, while the employer retains its separate assignment decision.
 
@@ -4524,7 +4526,7 @@ The adviser first separates the intended uses.
 | Personal assessments | Use within the qualified purpose and permitted disclosure basis. Employer funding leaves access to assessments a separate question. |
 | Employer-facing return | An agreed service summary, with no private assessment content unless a separate applicable basis permits it. |
 
-In this case the adviser is competent for the bounded career service. Specialist development and transfer assessments lie outside that competence. Mira accepts the service and the employer agrees to the disclosure limit. Existing information identifies both directions. The proposed transfer to independent review lacks qualified support. The adviser can return the service boundary in `:4.7` with that substantive limit. Seek an HCD result when its attainable contribution warrants the cost. A course recommendation still needs its own grounds.
+In this case the adviser is competent for the bounded career service. Specialist development and transfer assessments lie outside that competence. Mira accepts the service and the employer agrees to the disclosure limit. Existing information identifies both directions. The proposed transfer to independent review lacks qualified support. The adviser can return the service boundary in `:4.7` with that substantive limit. Obtain any HCD assessment the service agreement requires. For a proposed extension weigh its attainable contribution against the cost. A course recommendation still needs its own grounds.
 
 The employer then requests raw assessment notes for staffing. That use and audience fall outside the agreed summary. The adviser withholds release until an applicable basis permits it and revisits the affected terms. Mira’s earlier assessments retain their established scope. Mira holds her development choice and the employer its staffing decision.
 
@@ -4542,7 +4544,7 @@ If the sponsor demands a concealed provider preference, identify the independent
 
 In a constructed AI case, an authorized operations team asks a separate advisory arrangement whether to tune a model, change its retrieval support, or alter human–AI allocation. The team receives the advice; the changed model or composite arrangement is the subject. The advisory service still needs its own scope and qualified technical inputs.
 
-The evaluation covers configuration A. The proposed configuration B changes tools and oversight. Return the supported result for A and identify the evaluation and safety conditions still unverified for B. Seek B-specific evidence when its attainable contribution warrants the cost. A deployment recommendation needs grounds for that configuration. The adviser’s drafting tool leaves the client’s information-use restrictions in force.
+The evaluation covers configuration A. The proposed configuration B changes tools and oversight. Return the supported result for A and identify the evaluation and safety conditions still unverified for B. Obtain any evaluation of B already owed. For extra work, weigh its contribution against the cost. A deployment recommendation needs grounds for that configuration. The adviser’s drafting tool leaves the client’s information-use restrictions in force.
 
 For contrast, “tell this unmanaged biological lineage which direction it should choose” supplies no lineage-local recipient or chooser. Return that attribution gap to the evolutionary account. A research team asking about a proposed intervention is a different recipient-owned case requiring its scientific, ethical, safety, and governance basis.
 
@@ -4719,9 +4721,9 @@ Return the conditional comparison in the terms of the car-park inquiry.
 | --- | --- | --- |
 | Can it provide useful counts? | Supported only while the stated inspection, freshness, staffing and publication conditions hold. | Supported conditionally on the proposed installation and sensing performance. |
 | What happens to work and cost? | Inspection remains a recurring demand. | Some inspection may be displaced, but acquisition, transition and operating costs remain to be established. |
-| Does it meet the concerns behind reputation? | Better count information addresses one concern; protection of cars needs its own grounds. | The same limit applies; a better sensor is not evidence of protection. |
+| Does it meet the concerns behind reputation? | If fewer indications mislead drivers than under the current arrangement, one concern is addressed. Protection needs its own grounds. | The same limit applies; compare errors with current counts at the time drivers use them. |
 
-The comparison identifies a possible service improvement under its assumptions. Installation timing and total cost remain open, so it leaves the investment decision unresolved. Return the conditional comparison if that answers the question. Seek the missing facts when their attainable contribution warrants the work.
+The comparison identifies conditions for useful counts. To claim an improvement, establish the corresponding baseline and compare under like demand. Installation timing and total cost remain open, so it leaves the investment decision unresolved. Return the conditional comparison if that answers the question. Seek the missing facts when their attainable contribution warrants the work.
 
 #### PSDA.20:4.5 - Use surprising results to discover a different problem
 
@@ -4764,7 +4766,7 @@ If the analysis is difficult to interpret, try a small question whose expected a
 
 A community archive proposes automatic transcription for a public website so that visitors can search thirty oral-history stories in either of two languages before an exhibition opens. The access rules, source states and capacities below are stipulated for this constructed example.
 
-The curator needs visitors to find the relevant approved story. Speakers have agreed to public use of approved excerpts; the raw recordings remain restricted. The proposed service requires an approved excerpt in both languages for each of the thirty stories. The permitted use protects the speakers’ conditions for sharing. Coverage in both languages for all thirty stories defines the proposed service. Faster search cannot authorize release. Would transcribing and publishing the recordings supply what the curator needs?
+The curator wants visitors to find the right story. Only approved excerpts may be made public, whether as text or as recordings. Speakers have withheld permission for the rest. The proposed service requires approved excerpts in both languages for all thirty stories. Could the archive meet that need simply by transcribing the recordings and publishing the transcripts?
 
 Recover the provision before choosing software. The curator needs approved bilingual excerpts from an editorial contributor. That contributor needs permitted access to source material, a usable translation and the approval required for that use. The archive custodian can supply permitted material, while the speakers supply approval under the stipulated arrangement. A transcription tool can propose text; it does not supply permission, translation competence or the speakers' approval.
 
@@ -4888,7 +4890,7 @@ Select the entry that answers the current question. Reuse adequate results. When
 | Working question | Start here | First useful return |
 | --- | --- | --- |
 | What useful future contribution could be possible? | [Opportunity-construction Method (FPF C.40.OCN:1)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40ocn1---problem-frame) | A candidate opportunity, dependencies, bounded reachability rationale and next question; no adviser is required. |
-| Who is asking for what advice, and on what terms? | [Bound the advising engagement](#psdaadvising3---bound-the-advising-engagement), using PSDA.11 | A recipient/holder/horizon question and service boundary, or the missing condition. |
+| Who is asking for what advice, and on what terms? | [Bound the advising engagement](#psdaadvising3---bound-the-advising-engagement), using PSDA.11 for the question and [PSDA.19](#psda19---bound-the-development-direction-advising-engagement) for the service terms | A recipient/holder/horizon question and service boundary, or the missing condition. |
 | Which facts about the developing subject affect the answer or its grounds? | [Recover only the relevant holder premises](#psdaadvising4---recover-only-the-relevant-holder-premises) | The holder's current configuration and facts or gaps that affect the requested conclusion. |
 | Which specialist result is missing? | [Use the direct result-acquisition Method](#psdaadvising5---use-the-direct-result-acquisition-method) | A qualified answer and its limit, a request for work due or worth adding, or a specific obstacle. |
 | Which directions are actually live, and how do they compare? | [Keep a qualified live candidate set](#psdaadvising6---keep-a-qualified-live-candidate-set) and [Compare for this receiving use](#psdaadvising7---compare-for-this-receiving-use) | A bounded set, comparison, partial order or discriminating question. |
@@ -4904,7 +4906,7 @@ Use a qualified opportunity as a candidate basis for PSDA.5. PSDA.6, PSDA.7, PSD
 
 Identify the recipient, the subject whose development is in question, the horizon and the intended use. Establish who will prepare the advice and who, if anyone, holds the choice it serves. Here the adviser is distinct from the recipient. In a self-directed inquiry, identify the contribution needed for the practitioner’s own work.
 
-If the engagement question or authority boundary needs work, use [PSDA.11](#psda11---bound-the-decision-support-engagement-and-authority-boundary). Distinguish client, sponsor, developing holder, recommendation recipient and chooser only where the difference changes the advice, disclosure, protection or decision. An employer paying for a person's career service does not thereby become the recipient of every personal assessment; a sponsor preferring a provider does not settle the committee's choice.
+For the question use [PSDA.11](#psda11---bound-the-decision-support-engagement-and-authority-boundary). For the terms of the service and authority see [PSDA.19](#psda19---bound-the-development-direction-advising-engagement). Distinguish client, sponsor, developing holder, recommendation recipient and chooser only where the difference changes the advice, disclosure, protection or decision. An employer paying for a person's career service does not thereby become the recipient of every personal assessment; a sponsor preferring a provider does not settle the committee's choice.
 
 For advice within the service, establish the applicable service scope, competence, conflicts, confidentiality, permitted reliance and referral or closure conditions. These are professional relationship questions in addition to generic permission. The [ICMCI competence framework v4.0, C.1.1–2, C.2.1 and E.3.5](https://www.cmc-global.org/sites/default/files/public/icmci_cmc002_competence_framework_version_4.0_1.pdf) supports agreed engagement content, client involvement and disclosure of material interests in management consulting. It does not authorize every adviser or prove that advice works.
 
@@ -4921,7 +4923,7 @@ Open PSDA.12, PSDA.1, PSDA.2, PSDA.3, PSDA.4, PSDA.13 only when a participant, b
 
 ## PSDA.Advising:4 - Recover only the relevant holder premises
 
-Identify which facts about the developing subject and configuration affect a direction, protected condition, comparison or return. Use established facts and label assumptions. If a needed fact remains unknown, identify the conclusion it limits. Seek further evidence when its expected value warrants the burden.
+Identify which facts about the developing subject and configuration affect a direction, protected condition, comparison or return. Use established facts and label assumptions. If a needed fact remains unknown, identify the conclusion it limits. Obtain what the engagement requires. For further evidence weigh its expected value against the burden.
 
 | Developing holder | Premises that can matter | What cannot substitute |
 | --- | --- | --- |
@@ -4974,7 +4976,7 @@ Return the ordering the evidence supports, including an unresolved or partial or
 
 Human consent and transfer, organization continuity and AI safety remain unlike premises. A protected condition cannot be compensated away by a favorable total score. When its own justification is disputed, use [PSDA.6 §4.4](#psda6---represent-values-and-trade-offs) and C.11.DUA to compare the protected outcome, causal and measurement basis, threshold, additional protection and full burden. Carry the requirement recommendation and its actual amendment limit in the advice; current force still governs available action. Likewise, a comparison of internal development and one mixed arrangement does not rank an unexamined provider, another model version or a materially different probe.
 
-When evidence is thin, first ask whether the missing distinction could change the advice or the grounds for it and whether obtaining it is worth its burden and delay. A small request naming the missing result, a retained set or a blocker may be more useful than another elaborate model. Use the comparison as evidence for the advice. A choice requires an act by its authorized holder.
+When evidence is thin and further inquiry is optional, ask whether the missing distinction could change the advice or the grounds for it and whether obtaining it is worth its burden and delay. A small request naming the missing result, a retained set or a blocker may be more useful than another elaborate model. Use the comparison as evidence for the advice. A choice requires an act by its authorized holder.
 
 
 
@@ -4992,7 +4994,7 @@ Use [PSDA.14](#psda14---prepare-and-return-a-decision-support-recommendation) to
 | Blocker | A missing, stale, inapplicable or unauthorized premise prevents the requested responsible recommendation. | What is missing, which stronger conclusion is blocked and which independent content remains usable. |
 | Abstention | The requested recommendation premise fails or the service cannot responsibly supply that kind of advice. | The failed premise and appropriate receiving account or referral, without an invented adverse factual judgment about the holder. |
 
-A mixed return may retain two directions and leave their complete ranking open. Add a request about a third direction only when the expected contribution warrants obtaining it. Name the subset and the conclusion each part supports.
+You can retain two directions while leaving the ranking open. Name the options and what the comparison establishes. Obtain a comparison already owed. For an optional inquiry into a third direction, weigh what an answer could change against its full cost and delay.
 
 Include the information the recipient needs to understand and use the particular recommendation or limit.
 
@@ -5069,9 +5071,9 @@ Use any current result that covers the stated use and protected conditions. If t
 
 Now consider a separate hypothetical continuation. A qualified whole-arrangement comparison and security result cover the three named directions. They exclude the specified provider configuration because it cannot preserve the security boundary. Internal development remains feasible. In deciding whether to probe the mixed arrangement, the committee gives priority to a component of reliability that it can investigate within the budget. It asks whether permitted assistance can improve timely restoration for critical incidents without disproportionate verification effort or weaker fallback.
 
-The supplied probe account covers the mixed configuration being considered, its bounded exposure and resource budget. It makes the distinguishing observations recoverable: restoration by the agreed deadline for comparable critical incidents, verification burden and fallback performance under the protected continuity condition. These conditions support proposing the probe. Its effect on recovery remains open. Compared with committing directly to either development direction, the probe can resolve that specific uncertainty at the bounded cost while preserving internal development as an alternative. The advice can therefore be:
+Specify the evidence that could change the choice. Compare restoration by the agreed deadline for similar critical incidents, verification effort and fallback performance. Suppose the team has established feasibility, bounded exposure and a stopping rule. Against immediate commitment and other ways to learn, the expected gain from revising the choice in time justifies the trial’s cost and delay. Internal development remains available.
 
-> Consider the bounded mixed-arrangement probe first, retaining internal development. The supplied allocation, probe-feasibility and security results support this information-gaining return for the ninety-day reliability question. Critical-service reliability and throughput under the proposed arrangement still need separate support. Preserve service continuity, security and the probe budget; reconsider when representative recovery evidence or a relied-on premise changes.
+> Consider a bounded trial of the mixed arrangement first. We can still choose internal development if the checks take too long or fallback suffers. Protect continuity, security and the budget. Reconsider when representative evidence arrives or a premise changes. Recovery in the trial will still leave interruption frequency and effects on throughput to assess.
 
 The security finding excludes this provider configuration. The whole-set return draws on that finding as well as the internal/mixed comparison. A different provider, mixed configuration or probe needs its own applicable premises. Distinguish the committee’s choice, an authorized WorkPlan and performed Work.
 
@@ -5086,7 +5088,7 @@ Establish what the representative later Work would involve. A qualified demand a
 
 If only attendance and a course catalogue are available, return the missing intervention or transfer premise; do not prescribe the course or assert reachability. If qualified premises support both directions but not their order, retain them and name the distinguishing question, such as which representative Work the person can validly try within available support and time. The human branch uses current career information critically, as in [NCDG 2024, CD2 and CD3](https://www.ncda.org/aws/NCDA/pt/sp/ncdg_home_page); it does not infer learning transfer from career-information quality.
 
-Before any separate advice request, the same person may independently use the [opportunity Method's human example (FPF C.40.OCN:5.2)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40ocn52---a-person-exploring-future-engineering-work). That entry does not require the distinct adviser assumed here.
+An engineer can [explore possible contributions independently](https://fpf.tools/C.40.OCN:4). [C.40.OCN §5.2](https://fpf.tools/C.40.OCN:5.2) illustrates how to tell a missing assessment of ability from missing access to practice and feedback. Neither question requires a separate adviser.
 
 
 
@@ -5204,7 +5206,7 @@ The team uses [PSDA.14](#psda14---prepare-and-return-a-decision-support-recommen
 
 > Retain fixed and mobile pumping for the stated comparison of service loss and cost. Their order changes with the declared assumptions. Access when the road fails, reachable assistance, the distribution of protection and the baseline, staged and other material options still limit a whole-investment recommendation. Include the separately attributed service concern in the board’s return.
 
-This answers the question at the stated scope. If further inquiry is under consideration, use A.15.9 to compare an obtainable access or consequence result with proceeding on the available answer, narrowing the action, deferring or stopping. Request the result if its expected contribution before the board’s deadline warrants the work of obtaining and using it. The supplying practice qualifies its result for the named configuration and flood period. Establishing access can leave the value disagreement open.
+This answers the question at the stated scope. If further inquiry is under consideration, use A.15.9 to compare an obtainable access or consequence result with proceeding on the available answer, narrowing the action, deferring or stopping. Request the result if its expected contribution before the board’s deadline warrants the work of obtaining and using it. The supplying practice qualifies its result for the named configuration and flood period. Establishing access leaves open how much weight to give to each service concern.
 
 The board could separately commission an access study. Receiving the recommendation, authorizing the study, funding a pump and deploying it are different events.
 
@@ -5230,7 +5232,7 @@ The constructed PSDA.18 case specifies the service assignments of the East and W
 
 During the exercise, West distinguishes the usable F/M calculation from the unresolved staging and assistance questions. An independent observer later sees West carry a corrected concern and the limits of the comparison into one inquiry. This establishes that later use under its observed conditions. Long-term retention, profession-wide adoption, teaching effectiveness and flood outcomes each need evidence at the scope claimed. The late-correction method remains a proposal.
 
-The board can use the calculation now, with an account of the affected groups, their service requirements, the other options and the operating conditions the calculation omits. How another team uses the advice is a separate practice question when that use matters.
+For the board after the access finding (§1.6), the old comparison explains the earlier advice. The fixed-pump result remains usable under its stated conditions. The April observation establishes one use by West. It leaves the choice of method and its wider adoption open.
 
 
 
@@ -5252,7 +5254,7 @@ For advice, use the engagement and authority already established for the service
 
 An engineering-services unit hears that a new model can handle long records. It treats adoption as a possibility to investigate. The unit has ninety days to explore related uses, technologies and characteristics within its confidentiality, independent-acceptance and service-continuity requirements.
 
-The unit develops two possible opportunities.
+Who needs to find what in a long record, and what will they do with it? Change the reader and the decision. The unit finds two possibilities worth comparing with what people can already do without the model.
 
 | Candidate opportunity | Worthwhile receiving question | Dependency and first return |
 | --- | --- | --- |
@@ -5285,7 +5287,7 @@ The engineer can make their own choice. Their employer holds its assignment deci
 
 A committee asks an advisory team to compare internal development, an external provider and a mixed human–AI arrangement for a service organization. The committee receives the advice and holds the later decision under its mandate. Over ninety days it gives reliability priority over throughput and protects critical-service continuity, security and the approved budget for a reversible probe.
 
-An operating account identifies the recovery work. A separate account explains existing positions and interfaces, and the priority statement establishes what matters to the committee. These sources leave the whole-arrangement comparison open. The adviser uses [the profile’s guidance on obtaining a needed result](#psdaadvising5---use-the-direct-result-acquisition-method) to apply an adequate existing result or return the supported conclusion and its limits. Seek a further contribution where feasible and worth its full acquisition cost.
+An operating account identifies the recovery work. A separate account explains existing positions and interfaces, and the priority statement establishes what matters to the committee. These sources leave the whole-arrangement comparison open. The adviser uses [the profile’s guidance on obtaining a needed result](#psdaadvising5---use-the-direct-result-acquisition-method) to apply an adequate existing result or return the supported conclusion and its limits. Obtain a comparison already owed. For an optional extension weigh what its answer could change against the full cost and delay.
 
 The adviser can already return the following comparison limit.
 
@@ -5295,11 +5297,11 @@ The committee can use this account of the remaining directions and the compariso
 
 In a separate hypothetical continuation, qualified arrangement and security results cover the three directions. They exclude the specified provider because it cannot preserve the security boundary. Internal development is feasible. A bounded trial of the mixed arrangement could show whether comparable critical incidents are restored by the agreed deadline without excessive checking or a weaker fallback. The committee chose recovery time as its first question about the mixed arrangement. A shorter queue of routine incidents could leave critical recovery unchanged. To compare total service availability over the ninety days, it would also need the frequency and duration of interruptions.
 
-The case also supplies the trial question, the observations that could distinguish the alternatives, resources, exposure and stop conditions. Compared with committing now, a feasible trial can obtain the needed information at acceptable cost while internal development remains available. The team has addressed a disclosed provider interest under the service agreement.
+Suppose the team has secured resources, limited exposure and agreed when to stop. The trial can change the choice while internal development is still available. Compared with committing now or learning another way, the expected benefit justifies the trial’s cost and delay. The team has addressed a disclosed provider interest under the service agreement.
 
 The adviser draws on [PSDA.6](#psda6---represent-values-and-trade-offs) through [PSDA.9](#psda9---test-robustness-and-sensitivity-of-decision-alternatives-and-their-comparison) for the comparisons needed here. With [PSDA.14](#psda14---prepare-and-return-a-decision-support-recommendation), the adviser explains the advantage, the feasible rival, the uncertainty and the protected conditions.
 
-> Consider the bounded mixed-arrangement probe first and retain internal development. The supplied arrangement, probe and security results support this information-gaining recommendation for the named reliability use. The effects on critical-service reliability and on throughput remain open. Preserve continuity, security and the budget; reconsider when representative recovery evidence or a relied-on premise changes.
+> Consider testing the mixed arrangement first. We can still choose internal development if the trial reveals a slower recovery or a weaker fallback. Preserve continuity, security and the budget. Reconsider when representative evidence arrives or a premise changes. Effects on overall reliability and throughput remain open.
 
 The separate security result excludes this provider. The internal/mixed comparison covers the two remaining directions for this use. Another provider or a materially different trial needs its own basis. The committee can receive the advice before considering or authorizing a probe. Evidence that the probe ran and produced an effect would concern later work.
 
@@ -5392,7 +5394,11 @@ Turning a blank field green changes the recorded indication. Applying a correcte
 
 A qualitative distinction may answer the question. For a quantitative causal effect, use [MMP.15](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp15---identify-an-intervention-effect-from-available-data) to determine what the model and available information identify. Choose adjustment, front-door, transport or another suitable argument according to its actual assumptions.
 
-For an instrumental-variable argument, distinguish the assigned offer of help from the help used. With binary offer and use, the Wald ratio divides the difference in mean outcomes between offer groups by their difference in use rates. Give the grounds for relevance, exclusion and instrument exchangeability. With monotonicity and the applicable consistency and interference conditions, the ratio identifies the average effect among those whose use changes with the offer. That group need not include everyone who accepted, and its effect need not equal the effect of universal use. An invitation that teaches the work independently of use breaks exclusion. A small difference in use rates makes the ratio unstable. MMP.15:4.3.1 derives the local effect, :5.4 distinguishes offer, local-use and population effects, and Hernán and Robins give the assumptions in [*Causal Inference: What If*, Chapter 16, §§16.1–16.6](https://miguelhernan.org/whatifbook). Return the target effect, instrument, supported expression or remaining bounds and relevant uncertainty. If the identified effect differs from the requested one, state the difference and what further information or intervention could resolve it.
+Would using clarification help reduce assignment delay? Suppose eligible planners are randomly offered help. The offer can affect whether they use it. If the invitation itself teaches planners how to correct an identifier, it can also reduce delay without their using the service. That defeats the exclusion assumption.
+
+For a binary offer and binary use, define one delay outcome per planner over the same period, observable whether or not they use help. Use the same planner population and weighting for both contrasts. Divide the difference in expected delays between offer groups by the difference in use probabilities, in the same order. A zero denominator leaves the ratio undefined. In a sample use means and proportions. A small denominator makes this estimate unstable. Assume the offer induces some to take up help and deters nobody. With exchangeability of the offer, exclusion, consistency and the required conditions on interference, the population ratio gives the mean effect for those induced to use help. What warrants each assumption? Others may use help anyway. Extending the effect to them needs further grounds. [MMP.15 §4.3.1](https://fpf.tools/MMP.15:4.3.1) derives this result. [§5.4](https://fpf.tools/MMP.15:5.4) distinguishes it from the effects of offering help and of universal use. See Hernán and Robins, [*Causal Inference: What If*, Chapter 16, §§16.1–16.6](https://miguelhernan.org/whatifbook).
+
+Report the requested effect, the proposed instrument and what the evidence identifies or bounds, with its uncertainty. Even a valid local effect of help leaves the effect of restoring the former rule open. What observation or intervention would distinguish the two accounts of the rule change?
 
 For an unresolved question that warrants research, use [RMP.1](RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp1--decide-whether-a-question-needs-research-and-when-to-stop) to define it and the available basis. With [RMP.2](RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp2--choose-a-criticism-bearing-research-design-or-stop), compare a feasible study with answering on existing evidence or commissioning no study. A rule comparison must address differences in load, information availability, timing and selection that could defeat the inference. A proposal establishes the study design. To report its execution or findings, establish what work was done and what follows from the evidence, including suitable archival observations where applicable.
 
@@ -5469,11 +5475,11 @@ For this report, the intervention aid can distinguish the following responses.
 
 Keeping the current arrangement remains an option when its consequences meet the applicable criteria. A combination needs its own feasibility assessment. Temporary clarification can accompany a correspondence repair if the helper’s available time covers the combined demand and the other relevant conditions hold.
 
-When follow-up is needed, specify **what will be examined, by whom and for which use**. Before the planning decision, the assigned observer can check which identifiers reached the planner, when they arrived and how much clarification time has already elapsed. Once an assignment is made, its timestamp and the agreed start of the interval give its actual delay. An outstanding item can be reported as still waiting at the observation time. Use the preceding table to decide whether the finding changes a measurement, the account of execution, a proposed mechanism or the value comparison. Before-and-after observations describe change. Attribution to the intervention needs suitable causal grounds.
+When follow-up is needed, specify **what will be examined, by whom and for which use**. Before the planning decision, the assigned observer can check which identifiers reached the planner, when they arrived and how much clarification time has already elapsed. Once an assignment is made, its timestamp and the agreed start of the interval give its actual delay. An outstanding item can be reported as still waiting at the observation time. Use the table in §3.5 to decide whether the finding changes a measurement, the account of execution, a proposed mechanism or the value comparison. Before-and-after observations describe change. Attribution to the intervention needs suitable causal grounds.
 
 **Apply the aid to a constraint question.** Two promised Friday sessions require three and two hours of the same room. The exercise gives a four-hour window, no preparation time and no option to overlap or shorten the sessions. Since 3 + 2 > 4, the two commitments cannot be met as stated. That calculation answers the feasibility question.
 
-For the feasibility finding, give the two commitments, the room and the available window. If the coordinator must make the sessions possible, examine which conditions can change. Moving the two-hour session to Saturday needs a suitable slot and the relevant agreements. A second room needs suitable access for two hours at an acceptable cost. Under the original Friday constraints, a preference score cannot create the missing room-hour.
+For the feasibility finding, give the two commitments, the room and the available window. If the coordinator must make the sessions possible, examine which conditions can change. Moving the two-hour session to Saturday needs a suitable slot and the relevant agreements. A second room must be available for a whole session. The organisers must allow concurrent sessions and have separate staff and participants available during the overlap as well as affordable access. Under the original Friday constraints, a preference score cannot create the missing room-hour.
 
 For a chosen alternative, establish the booking and the session requirements it must preserve. The arithmetic already establishes the original incompatibility. Saturday attendance requires its own evidence. If the second room is unavailable, retain the Friday finding and reconsider alternatives when the task needs a remedy.
 
@@ -5492,7 +5498,7 @@ If the question is what a learner can recognize or choose before a particular cu
 
 Mira prepares release-review handovers and has four months to improve that work. Her first idea is to learn more patterns. The needed contribution is to recognize when a specialist result already answers the question, identify a worthwhile missing result and check applicability before using a result for a changed configuration.
 
-For this case, an HCD practitioner establishes the later-work demand and examines Mira’s representative performance with her checklist and technical reference, using qualified criteria from the target practice. She adequately qualifies three of five uses. In the two changed configurations she relies on unsupported transfer. These observations describe those tasks with those supports. Independent performance elsewhere needs its own evidence.
+For this case, an HCD practitioner establishes the later-work demand and examines Mira’s representative performance with her checklist and technical reference, using qualified criteria from the target practice. She adequately qualifies three of five uses. In the two changed configurations she accepts the technical handover by relying on unsupported transfer. These observations describe those tasks with those supports. Independent performance elsewhere needs its own evidence.
 
 With C.40.OI, Mira defines the later work, four-month horizon and first direction question due Friday. Two short discussions are available, but the support provider cannot establish capacity this week. The existing HCD result already supports conditional personal-practice and review-support directions. Mira can return these now and identify capacity as unresolved. Seek further evidence when an attainable answer would justify the work for the intended use.
 
@@ -5638,7 +5644,7 @@ The designated holder has authority over deployment or a trial. If the adviser u
 
 A laboratory-platform owner asks which change could improve access to a shared instrument while preserving calibration and safety. With C.40.OI, specify the facility configuration, receiving experiments, users, horizon, downtime, resources and protected conditions. Consider changes to scheduling, support, interfaces, a component or a provider.
 
-Suppose the new scheduling screen exposes a two-hour instrument slot that the old screen hid. The reservation ledger shows the slot is free. A researcher who has access to the facility successfully books it for an experiment covered by the instrument’s current calibration. The researcher can now reserve that slot through this screen. To claim a shorter wait, compare it with the booking route the researcher could previously use. To claim a wider measurement range or smaller uncertainty, consult the instrument’s measurement and calibration evidence for the proposed conditions. The booking result is already enough to answer the access question.
+Suppose the new scheduling screen exposes a two-hour instrument slot that the old screen hid. The reservation ledger shows the slot is free. A researcher who has access to the facility successfully books it for an experiment covered by the instrument’s current calibration. The researcher can now reserve that slot through this screen. To claim a shorter wait, compare it with the booking route the researcher could previously use. To claim a wider measurement range or smaller uncertainty, consult the instrument’s measurement and calibration evidence for the proposed conditions. The booking establishes access to this slot through the new screen. A gain in access depends on what the previous routes allowed.
 
 
 ### PSDA.Application:6.4 - Research programme or body of knowledge

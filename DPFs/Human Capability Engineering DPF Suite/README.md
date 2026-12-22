@@ -6,7 +6,7 @@ The person is the holder whose capability changes. A teacher, AI assistant or pr
 
 Within a **shared human–AI culture of thinking and acting**, this Suite develops the human capabilities needed for joint practice and further development. People may learn with AI contributions while retaining the judgements and skills their own roles require. Changing an AI agent’s capabilities or execution conditions calls for engineering methods. The [Library account of this culture](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) connects these different contributions.
 
-Framework and method links open readable text on fpf.tools; **Markdown** links open the repository source. GitHub previews can truncate large files. Check the [displayed source edition](https://fpf.tools/status) when the version matters.
+Framework and method links open readable text on fpf.tools or Markdown sources in the repository. GitHub previews can truncate large files. For fpf.tools, check the [displayed source edition](https://fpf.tools/status) when the version matters.
 
 ## How this Suite is organized and why
 
@@ -24,14 +24,14 @@ Framework and method links open readable text on fpf.tools; **Markdown** links o
 
 Choose an entry by the work it will let you do. For example, a performance can settle whether to accept today’s result. To assign a person the next job, identify the actions they must take with the support they will have. To design practice, identify the action learners must perform, the choices entrusted to them and the conditions the work requires. A task with a fixed partner can be practised as given. If later work includes a change of partner or setting, establish what the learner must be able to adjust. When the result depends on several contributions, trace [how the participants’ actions work together (HCE.Reference:3)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference3---how-do-the-contributions-meet-in-a-whole-action).
 
-Read the full conditions and cases, including the competence needed to provide the teaching. A course, completed exercise or another performer's output alone does not show the person's capability in later work.
+For teaching, [check who has the expertise to choose tasks, recognise performance and offer a useful correction (HCE.Reference:4.2)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference42---connect-subject-expertise-learning-design-and-teaching). A course, completed exercise or another performer's output alone does not show the person's capability in later work.
 
 ## Frameworks in this Suite
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.265 |
-| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.081 |
+| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.263 |
+| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.082 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
 
@@ -55,7 +55,7 @@ Developing an AI or robot requires its own mechanisms; a common capability quest
 
 ## Reading, use and reuse
 
-Read [Using FPF Library](../../USING-FPF.md) before applying the methods, with or without an AI assistant. Start from the contribution your work needs; the order of files is not a project sequence. Read a selected pattern's conditions, explanation and worked cases.
+Read [Using FPF Library](../../USING-FPF.md) before applying the methods, with or without an AI assistant. Start from the contribution your work needs. Apply a familiar method where its conditions hold. For an open choice, read its reasoning and conditions, including any case that supplies them.
 
 Anatoly Levenchuk, with AI-assisted development and review. These publications continue to evolve; check the edition when relying on a particular result. Original content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), subject to the [licensing terms](../../LICENSING.md). For a method, cite its framework, edition and complete PatternID.
 

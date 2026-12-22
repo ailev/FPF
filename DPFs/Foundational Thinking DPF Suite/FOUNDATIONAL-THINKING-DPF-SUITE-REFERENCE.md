@@ -98,7 +98,7 @@ Knowing a formula can leave its use unresolved. A mathematically valid calculati
 
 Section 5 describes the current repertoire. Choose a method by the contribution the working question needs; combining methods adds value when one result supplies what another requires.
 
-When a Core argument uses a formal construction, identify the premise needed for the particular conclusion. A disputed derivation belongs with the method that established it. If the derivation holds but a measurement disagrees, reopen the physical interpretation and its conditions. A moved publication calls for repairing its reference. These diagnoses tell the reader where to look even when the same passage serves several inquiries.
+When a Core argument uses a formal construction, identify the premise needed for the particular conclusion. A disputed derivation belongs with the method that established it. If a measurement disagrees, check the observation procedure, what the model predicts for that observation (MMP.14), the computation and the physical assumptions. A moved publication calls for repairing its reference. These diagnoses tell the reader where to look even when the same passage serves several inquiries.
 
 **Methodology connects the contributions to ways of working.** A mathematical construction can describe how operations combine. A physical or computational result can make a different working arrangement possible. Core supplies the general requirements, construction and comparison of ways of working; [MMP.21](MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp21---compare-interacting-operations-through-mathematical-models) and [MMP.22](MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp22---construct-a-way-of-working-through-mathematical-transformation) develop the mathematical comparison and transformation when those are needed. Together these contributions support changes in observation, action and division of work without making general methodological development a sixth constituent discipline.
 
@@ -139,7 +139,7 @@ The discipline parts are the knowledge and reusable practices described by the f
 
 **A mathematical entry need not proceed to physics.** In [§3.5](#foundationalreference35---continue-and-distribute-thinking) we prove why a deterministic choice from an unordered pair cannot respect renaming. Introducing an order changes the input. Requiring equal probabilities changes the guarantee. To coordinate two choices, we must also decide which outcomes may occur together.
 
-**An algorithmic entry can change what mathematics must retain.** In the [answer-under-limits case (CMP — CP-ANSWER-UNDER-LIMITS - Obtain the answer the work needs within available resources)](COMPUTATIONAL-THINKING-DPF.md#cp-answer-under-limits---obtain-the-answer-the-work-needs-within-available-resources), asking for every optimum rather than one optimum changes the permitted pruning and the contents of a shared table. The optimum value may stay the same. The needed witness information and computational representation do not. This is a connection among answer meaning, representation and effective construction.
+**An algorithmic choice can change which distinctions must survive calculation.** Take the four options in [CMP.Reference §4](COMPUTATIONAL-THINKING-DPF.md#cmpreference4---worked-connection---one-best-selection-becomes-every-best-selection). Change the request from one optimal selection to all of them. Use the recurrence’s value table and original options. Follow every branch attaining that value, recomputing where needed. Keeping only the cheapest selection for each value would lose a tied answer. With many options, listing the answers alone can take longer than finding the optimum value.
 
 A proof of a transformation rule can outlast a calculation. A new experiment can overturn its physical premises. A change of notation can expose an operation that other readers need to examine. See §3 for physical prediction and the comparison of operating arrangements.
 
@@ -291,7 +291,7 @@ The [CMP Architectural Reference](COMPUTATIONAL-THINKING-DPF.md#cmpreference1---
 
 [CMP.1](COMPUTATIONAL-THINKING-DPF.md#cmp1---solve-one-problem-through-another-or-transfer-a-limit-computational-reduction) builds effective conversions and answer recovery when another solver can help. [CMP.2](COMPUTATIONAL-THINKING-DPF.md#cmp2---derive-a-recursive-procedure-from-a-problem-decomposition) constructs a recurrence and sufficient returns; CMP.3 chooses reuse and order. These are selected obtaining methods within the broader reasoning. A new observation can change the appropriate unit before a recurrence or storage choice is settled.
 
-**Let the receiving result govern what can be discarded.** The [connected CMP selection example](COMPUTATIONAL-THINKING-DPF.md#cp-answer-under-limits---obtain-the-answer-the-work-needs-within-available-resources) shows how a relaxed bound can finish a search for one best selection. Asking for every equally good selection changes which branches may be discarded and what a shared table must retain. CMP.4 supplies the exclusion rule, CMP.5 the bound and CMP.10 the representation comparison. The mathematical optimum can remain unchanged while its obtaining and output procedure changes.
+**Let the receiving result govern what can be discarded.** In the [connected CMP selection example](COMPUTATIONAL-THINKING-DPF.md#cp-answer-under-limits---obtain-the-answer-the-work-needs-within-available-resources) a bound can finish a search for one best selection. A branch tied with the best can still contain another selection the reader needs. CMP.4 supplies the exclusion rule, CMP.5 the bound, CMP.3 the recovery of ties and CMP.10 the representation comparison.
 
 If a weaker answer is acceptable, CMP.8 constructs an approximation and its error account. CMP.9 constructs a random procedure for the needed law or estimate. If the question concerns every algorithm under given access operations, CMP.11 constructs a lower bound rather than extrapolating the cost of one implementation. A changed input promise, primitive or tolerated error can reopen that limit. Conversion, retained state, communication, interpretation and output remain part of the relevant total cost.
 
@@ -430,7 +430,7 @@ An indirect encoding inserts another performed operation: inherited material gen
 
 If retaining only the best-so-far controller removes access to materially different continuations, retain an executable collection. In [MAP-Elites](https://arxiv.org/pdf/1504.04909), evaluate a candidate's task quality and behavior descriptor, place it in the corresponding region of a defined archive, retain the better candidate for an occupied region, and generate further candidates from retained material. The descriptor decides which differences survive this local competition. Keep each stored controller and the conditions needed to execute it. [Chapter 5](https://neuroevolutionbook.com/) explains related choices, including novelty, local competition, ensembles and reuse of acquired material. C.40:4.12 connects those differences to a consequential later use rather than treating diversity as an automatic benefit.
 
-Uncertain measurements can change which candidate deserves a place, and changing the descriptor changes the archive's distinction. Re-evaluate the relevant stored material when that difference matters. If the receiving question asks for one adequate controller, retaining a large repertoire may add needless work. If it asks for alternatives across energy, speed or another objective, bounded multiobjective retention is a different construction: [NSGA-II](https://homes.cs.washington.edu/~sagarwal/nsga2j.pdf) selects among nondominated fronts and can discard members when capacity is exhausted. Neither an archive nor a nondominated set proves that every retained controller is suitable for deployment.
+Uncertain measurements can change which candidate deserves a place, and changing the descriptor changes the archive's distinction. Reconsider the entries whose placement or selection could change. Use adequate stored results and repeat trials only where needed. A displaced candidate may now be needed. Recover it or qualify the coverage of the rebuilt archive. If the receiving question asks for one adequate controller, retaining a large repertoire may add needless work. If it asks for alternatives across energy, speed or another objective, bounded multiobjective retention is a different construction: [NSGA-II](https://homes.cs.washington.edu/~sagarwal/nsga2j.pdf) selects among nondominated fronts and can discard members when capacity is exhausted. Neither an archive nor a nondominated set proves that every retained controller is suitable for deployment.
 
 
 
@@ -475,7 +475,7 @@ Use this construction when participants' information needs change during a task 
 
 Use a common embedding function for the need and offer descriptions, then normalize each nonzero vector to length one. Obtain that function from a suitable computational provider and check whether its matches preserve the distinctions that change this work. The function and descriptions are inputs to examine, not a guarantee that semantic proximity denotes an available, true or relevant result. A missing descriptor or unusable vector returns to its preparation.
 
-**Construct the incoming edges.** For consumer i's normalized need q and another participant j's normalized offer k, compute their dot product. Retain the directed edge j → i when that cosine similarity is strictly greater than the selected threshold; omit self-links. For several consumers repeat this operation with each current need. The following executable illustration receives vectors; it does not generate the descriptions or embeddings.
+**Construct the incoming edges.** For consumer i's normalized need q and another participant j's normalized offer k, compute their dot product. Retain the directed edge j → i when that cosine similarity is strictly greater than the selected threshold; omit self-links. For several consumers repeat this operation with each current need. This code compares rounded scores. To guarantee a comparison on the original values, bound the numerical error (CMP.8). If the uncertainty can change threshold membership or order, refine the comparison or leave it open.
 
 ```python
 from math import fsum, isfinite, sqrt
@@ -484,10 +484,12 @@ def unit_vector(values):
     v = tuple(float(x) for x in values)
     if not v or not all(isfinite(x) for x in v):
         raise ValueError("obtain a finite nonempty descriptor vector")
-    length = sqrt(fsum(x * x for x in v))
-    if not isfinite(length) or length == 0:
+    scale = max(map(abs, v))
+    if scale == 0:
         raise ValueError("obtain a finite nonzero descriptor vector")
-    return tuple(x / length for x in v)
+    scaled = [x / scale for x in v]
+    length = sqrt(fsum(x * x for x in scaled))
+    return tuple(x / length for x in scaled)
 
 def incoming_routes(consumer, need, offers, threshold=0.7):
     if not isfinite(threshold) or not -1 <= threshold <= 1:
@@ -513,7 +515,7 @@ edges = incoming_routes("A", (1, 0), offers)
 
 These stipulated two-dimensional vectors make the construction inspectable. They are not measured embeddings of the example sentences. Scores 0.8 and 0.6 at threshold 0.7 select B alone. A smaller threshold could admit both. Each additional message needs a receiving check; inspect whether its contribution is useful. No universal threshold follows from this example or the paper.
 
-**Deliver, then consume.** Freeze the workers' outputs for round r. After all workers finish, place the selected messages in each recipient's round-r+1 inbox in the selected order. A message generated in r cannot depend on reading another newly generated r message under this convention. Cycles in the route graph therefore do not require finding a same-round topological execution order. If same-round dependency is required, construct that different interaction under [CMP.14](COMPUTATIONAL-THINKING-DPF.md).
+**Deliver, then consume.** Freeze the workers' outputs for round r. If a worker fails to finish within the allowed wait, end the round unresolved or justify a different rule for partial results. Once all finish, place the selected messages in each recipient's round-r+1 inbox in the selected order. A message generated in r cannot depend on reading another newly generated r message under this convention. Cycles in the route graph therefore do not require finding a same-round topological execution order. If same-round dependency is required, construct that different interaction under [CMP.14](COMPUTATIONAL-THINKING-DPF.md).
 
 In the example, B's message reports available stock 7 for the requested scope. A checks its interpretation, source basis and applicability, then consumes 7 in `max(0, 10 - 7)` and proposes 3. [Engineering.Reference:27](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference27---construct-and-reuse-an-exchange-for-a-receiving-decision) supplies a complete envelope, interpretation and consuming function, including a change from available stock to gross stock. Routing ends at an eligible edge; this receiving use determines whether the edge delivered a useful contribution.
 
@@ -525,7 +527,7 @@ If neither offer crosses the threshold, the next result is an unresolved need. C
 
 **Develop the routing choice across attempts.** Compare the constructed arrangement with a direct request or fixed route on the same required results and stopping conditions. Include descriptors, embeddings, all pairwise matches, messages, receiving checks and any repair in the burden. Test a changed need and an attractive but unusable offer as well as a successful match. If changing the threshold or matching function produces a better complete result, retain that executable choice and its use conditions through :3.10's development method. Changing routes during one task does not by itself train the workers' models or demonstrate that a person acquired their Method.
 
-The manager may choose another round only while a useful unresolved contribution can still be obtained within the permitted effort. At the round limit, report which input is still missing.
+Bound both rounds and the wait for delivery within a round. Continue only while the manager can still obtain a useful contribution within the remaining effort. Report any unresolved need.
 
 
 

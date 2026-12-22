@@ -112,7 +112,7 @@ After a decision, use [CGOV.13](#cgov13---monitor-corporate-performance-and-requ
 
 A new director can interpret a forecast when given the papers, but a portal change delivers them after the vote. Restore timely access under the existing powers. More instruction does not repair that access failure.
 
-Change the case: the papers now arrive on time, but the director treats income conditional on an unconfirmed customer renewal as secured. An explanation can be repeated, yet the relevant assumption is missed in a different proposal. The next move changes to targeted explanation and practice with varied proposals, using permitted specialist help. The receiving test is whether the director can use that dependency in the board's deliberation. Repeating the example establishes a narrower result.
+Now the papers arrive on time, yet the director treats revenue conditional on an unconfirmed renewal as secured. Check access to that premise and the opportunity to use it. If the director can repeat an explanation but cannot use the dependency in a new proposal, try targeted practice with permitted help. Look for its use in deliberation.
 
 Ask which actions contribute to the decision while it is being made and which supply results from earlier work. For example, identifying an assumption can be part of explaining a forecast while that explanation is part of deliberation on a corporate decision. The board's question determines which assumption matters; the director's ability to interpret it limits the contribution to the whole. Specialist analysis can help, while the director retains the participation and judgement required by the governing rules. [CGOV.16](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) explains how to recover this connection.
 
@@ -163,7 +163,7 @@ To determine how a corporate body made a decision, identify the procedure it use
 
 For example, consider how counting votes contributes to deciding a resolution. In a counted-vote procedure, the arithmetic contributes to applying the governing decision rule while that procedure is part of making the corporate decision. The encompassing rule determines who counts and which denominator applies.
 
-In a constructed case, four eligible directors participate: two vote in favour, one against and one abstains. The first rule excludes abstentions from votes cast and requires more than half of those votes; two of three is sufficient. Under a rule requiring more than half of all four eligible participants, two is insufficient. Correct arithmetic using the first rule would answer the second question incorrectly. The condition of the encompassing work changes the constituent operation.
+The voting rule supplies the denominator in [CGOV.16 §5.1](#cgov1651---correct-addition-wrong-decision-denominator). Counting the same ballot marks correctly under a different rule can reverse the decision.
 
 An explanation has a similar connection. A financial analyst supplies a conditional forecast. A director's interpretation of the assumption contributes to deliberation, while deliberation contributes to deciding the corporate matter. If the director can repeat the numbers but cannot identify the assumption, competent analysis and a correctly convened meeting can coexist with the missing intermediate capability.
 
@@ -413,7 +413,7 @@ For the chosen matter, apply its voting or allocation rule to eligible rights. U
 
 Follow indirect relations one link at a time. Identify what each link transmits. Proportional economic participation, voting instruction, nomination and a veto are not interchangeable operations. When a coalition matters, distinguish an enforceable or otherwise established agreement from an assumed willingness to cooperate.
 
-State the resulting abilities separately. For example: the holder can block this amendment; the two holders together could pass this resolution under the supplied conditions; the board still has the power to decide the operating transaction. A right to influence who sits on the board does not by itself give the holder the board's powers.
+Distinguish what holders can do alone or together. To show that a holder can block an otherwise attainable act, establish a route with their support and rule out every permitted route without it. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
 
 #### CGOV.2:4.4 - Return the decision-relevant account
 
@@ -432,7 +432,7 @@ Consider a constructed corporation whose supplied, legally applicable terms are:
 | Founder | 40 class A | 10 per share | One equal unit per share in an ordinary distribution |
 | Investor | 60 class B | 1 per share | One equal unit per share in the same distribution |
 
-The founder has 40% of the units in that distribution but 400/(400 + 60), approximately 86.96%, of the eligible votes on this resolution. The investor has 60% of those economic units and approximately 13.04% of those votes. These fractions determine the entitlements for the stipulated distribution. To say how much a holder received, establish what distribution was made and what reached the holder.
+The founder has 40% of the units in that distribution but 400/(400 + 60), approximately 86.96%, of the eligible votes on this resolution. The investor has 60% of those economic units and approximately 13.04% of those votes. The respective shares of economic units determine the entitlements for the stipulated distribution. To say how much a holder received, establish what distribution was made and what reached the holder.
 
 Now include the supplied term that new borrowing above 50 requires class B consent. A proposed borrowing of 80 falls within it. Even if the general resolution receives enough votes, its passage alone leaves that consent unresolved. Use CGOV.3 also to establish which corporate organ may authorize the borrowing. The founder's voting weight answers neither question by itself. If the sole class B holder votes in favour and that vote also counts as class consent, it supplies the class consent and contributes 60 votes to the general tally. Whether the general resolution passed depends on the whole tally and its rule. One certified record may establish both outcomes.
 
@@ -541,7 +541,7 @@ In a constructed corporation, the supplied rules and effective instruments estab
 - Dana's appointment as a director takes effect on 1 October.
 - The board can validly decide the present matter with its existing eligible members; no other consent is required in this case.
 
-On 25 September, a purchase of 120 is proposed. Applying the amount condition sends the decision to the board. Dana's future appointment supplies no present participation right. After a valid board decision, the purchasing officer can sign under the signing authority. The officer's ability to sign did not authorize the purchase.
+On 25 September, an ordinary equipment purchase of 120 is proposed. Applying the amount condition sends the decision to the board. Dana's future appointment supplies no present participation right. After a valid board decision, the purchasing officer can sign under the signing authority. The officer's ability to sign did not authorize the purchase.
 
 Change the purchase to 80 with the other conditions unchanged. The existing delegation lets the operations director approve it without a separate board decision.
 
@@ -642,17 +642,17 @@ Show how the participants will obtain the necessary contributions by the time th
 
 Return the selected allocation with its reasons, unresolved conditions and required corporate acts. An existing arrangement may be retained with one repaired information path. A changed power may require an amendment or delegation by the authorized organ.
 
-Distinguish that design from its adoption and later use. Appointment, access, resources and competence must support the contributions when they are performed. Reopen the affected design if its intended result repeatedly fails to reach its receiver or if the corporation's powers, business or participants materially change.
+Distinguish design, adoption and use. Check appointment, access, resources and competence where the work is performed. Reopen the affected design when its basis changes or a failure reveals an uncovered requirement. One failure under conditions promising success on every occasion defeats that guarantee.
 
 ### CGOV.4:5 - Archetypal Grounding
 
-#### CGOV.4:5.1 - A board receives an investment after the choice has been made
+#### CGOV.4:5.1 - Management prefers a supplier before the board sees alternatives
 
 In a constructed manufacturer, investment above 500 is reserved to the board. Management may investigate alternatives. It prefers a supplier for a proposed investment of 700. The supplier has offered a delivery date and the corporation has made no binding purchase commitment. The board has yet to see a smaller option or the consequences of postponement.
 
-The missing contribution is preparation for a real choice. The repaired design has management bring the alternatives, financial consequences and unresolved technical assumptions while the board can still choose. A relevant specialist answers the technical question. The board considers the reserved investment; management selects the implementation details within the resulting decision and its existing authority. If management has already bound the corporation, first establish the effect of that commitment and what the board may now decide. Changing the procedure for future investments cannot by itself reverse the earlier act.
+While the board can still choose, management brings the alternatives, their financial consequences and the unresolved technical assumptions. A specialist answers the technical question. If the board approves the investment of 700, management chooses how to implement it within that decision and its existing authority.
 
-The proposed arrangement leaves the decision on the investment of 700 with the board. If the board approves it, management handles implementation within the decision and its existing authority.
+If management has already bound the company, first establish the effect of that commitment and what the board can still decide. Changing the procedure for future investments cannot by itself reverse the earlier act.
 
 #### CGOV.4:5.2 - One person contributes as executive and director
 
@@ -728,7 +728,7 @@ State the matter or recurring class of matters, the expected oversight result an
 
 Where alternatives are permitted, compare the existing board arrangement, a repaired committee, focused specialist support and a new standing or temporary committee. For a single acquisition, a temporary arrangement may be sufficient. A recurring audit responsibility may require a standing body under the applicable rules.
 
-Return early if the current arrangement can supply the result under adequate conditions.
+An adequate arrangement settles sufficiency. For a choice between arrangements, compare the gains still available against the cost of the change.
 
 #### CGOV.5:4.2 - Define remit and relation to the responsible organ
 
@@ -982,7 +982,7 @@ A design for the review can be delivered before the review takes place. An indep
 
 In a constructed company, Arun's business offers a warehouse for 120. The supplied rules exclude Arun from deliberation and voting after factual questions. The remaining two directors form the eligible quorum, the board retains the purchase decision, and an independent valuation is required. No other consent is required in this case.
 
-A valuer with the relevant competence and no identified disqualifying relationship is commissioned on a fee that does not depend on approval. With adequate property information, the valuer returns a range of 115–125 conditional on the stated occupancy assumption. The price of 120 lies within that range.
+The valuer meets the company’s competence and independence requirements. The fee is independent of approval. With adequate property information, the valuer returns a range of 115–125 conditional on the stated occupancy assumption. The price of 120 lies within that range.
 
 The required review is available under its stated condition. The two eligible directors can now consider the purchase and alternatives under their decision rule. The report neither makes the decision nor establishes that the occupancy assumption is true. A material contrary fact about occupancy must reach their deliberation.
 
@@ -1105,7 +1105,7 @@ A missing financial assumption may limit a forecast while the ownership informat
 
 In a constructed company, a proposed one-year supplier maintenance contract costs 60 and requires a shareholder vote. The supplied rules entitle all shareholders to a summary of its scope, price, material related-party interest and principal financial assumptions at least five days before the vote. Customer personal data must not be released to them. No right to the raw customer list is supplied.
 
-The draft says only that the price is attractive. The underlying analysis assumes renewal of two major customer contracts, and a director owns part of the supplier. The handler puts the one-year maintenance scope, price of 60, director's interest and renewal assumption in the summary. The author of the analysis supplies an explanation of how failed renewal would affect the financial assessment. The handler includes that consequence, removes customer identifiers and delivers the permitted summary to every shareholder at least five days before the vote.
+The draft says only that the price is attractive. The underlying analysis assumes renewal of two major customer contracts, and a director owns part of the supplier. The handler puts the one-year maintenance scope, price of 60, director's interest and renewal assumption in the summary. The author of the analysis supplies an explanation of how failed renewal would affect the financial assessment. The handler includes that consequence, checks that no customer personal data remain and delivers the permitted summary to every shareholder at least five days before the vote.
 
 The delivered summary provides the required terms within the supplied timing and privacy conditions. Shareholders can use that information when deciding how to vote. If the renewal assumption changes before the vote, the handler returns to the applicable update duty instead of leaving the attractive-price statement unqualified. For a change one day before the vote, a fresh five-day entitlement would postpone it. A rule permitting a supplement that day could preserve the date.
 
@@ -1191,9 +1191,9 @@ Retain the conditions that matter: transaction population, authority, technology
 
 #### CGOV.9:4.2 - Choose a useful control and response
 
-For each important exposure, determine what action would prevent it, detect it soon enough or limit and correct its consequences. Name who performs the action, what information it uses and what happens when it identifies an exception.
+For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. Cover the permitted timing of releases, detection and response delays.
 
-Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Remove a discretionary duplicate that adds no useful protection or information.
+Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Before dropping discretionary controls, check the protection and information left after all proposed removals together.
 
 Where duties should be separated, check the actual access and influence. Two names on a chart do not provide separation if the same agent controls both approvals. Trace who can exercise each permission, including when a service submits an approval on behalf of a unit. When separation is impractical, identify an allowed alternative and the exposure it leaves. If an applicable rule requires separation, a cheaper alternative needs the appropriate authorized change before it can replace that requirement.
 
@@ -1209,7 +1209,7 @@ A design may be the first useful result when implementation has not been assigne
 
 #### CGOV.9:4.4 - Examine operation and interaction
 
-Determine whether the control works in the circumstances for which reliance is proposed. A walkthrough can reveal a missing step or access conflict. Observed executions can show whether the action was performed. Different claims require different support; one successful demonstration does not establish sustained effectiveness.
+Establish what warrants reliance in the intended circumstances. A walkthrough can reveal a missing step or access conflict. An observed action establishes performance on that occasion. Sustained effectiveness needs grounds covering continued use.
 
 Examine combinations as well as individual steps. Does the first operation give the next one usable information? Could one participant bypass both controls? Does the response arrive within the interval in which it can still help? Does the incentive arrangement encourage participants to hide the exception?
 
@@ -1333,7 +1333,7 @@ When several providers contribute, identify their different coverage and any jus
 
 #### CGOV.10:4.4 - Read what was concluded
 
-Recover the opinion’s subject, criteria, period and strength. Distinguish an adverse finding, a qualified conclusion, inability to conclude and a matter outside the engagement. When the board asks a different question, identify what the opinion contributes to it. If an issued opinion satisfies a renewal condition, the signed opinion can establish issuance. If the condition requires receipt by a named participant by a given date, establish that receipt. A copy bearing a sufficient receipt record may establish both events. A judgement about a different activity requires a premise that connects the opinion to that activity.
+Recover the opinion’s subject, criteria, period and strength. Distinguish an adverse finding, a qualified conclusion, inability to conclude and a matter outside the engagement. When the board asks a different question, identify what the opinion contributes to it. If renewal requires issue of an opinion, a signature suffices where signing constitutes issue. If the condition requires receipt by a named participant by a given date, establish that receipt. A copy bearing a sufficient receipt record may establish both events. A judgement about a different activity requires a premise that connects the opinion to that activity.
 
 Carry assumptions and limitations into the board paper or other receiving communication. Settle a material ambiguity from the engagement terms, report or competent explanation where those grounds suffice. Seek the provider’s clarification or amended opinion when the question or an applicable duty calls for that provider’s own act. Carry any unresolved limit into the receiving decision. Neither a short summary nor a confidence label should enlarge the report's scope.
 
@@ -1378,7 +1378,7 @@ Does the engagement answer the corporation's stated question? Are provider compe
 - **One favourable audit is used for every corporate claim.** Match each reliance to the report's subject and scope.
 - **A design review is called evidence of sustained operation.** Obtain the relevant operating basis or retain the narrower conclusion.
 - **Several reports are counted as independent evidence.** Trace the sources of each report and check for shared evidence or reliance on another report.
-- **The board edits out the qualification.** Preserve it through the receiving decision and seek clarification from its author.
+- **The board edits out the qualification.** Preserve it through the receiving decision and seek clarification from its author where needed.
 
 ### CGOV.10:9 - Consequences
 
@@ -1483,7 +1483,7 @@ OrnaCo's supplied rules reserve purchases above 100 to its board. For this matte
 
 They consider a purchase of 120. The valuation depends on renewal of a customer contract. Both approve the purchase only if that renewal is obtained in writing before commitment, with a price ceiling of 120. Under the supplied meeting procedure, that vote makes the conditional decision. Renewal has not yet been obtained.
 
-The draft minute says only “purchase approved”. Recovering the actual act exposes the missing condition. Correct the minute and the instruction to the authorized signatory to preserve renewal before commitment and the ceiling. The existing decision supports preparatory work; it does not permit immediate commitment. No new valuation is needed merely to restore the condition already used in deliberation.
+The draft minute says only “purchase approved”. Recovering the actual act exposes the missing condition. Correct the minute and the instruction to the authorized signatory to preserve renewal before commitment and the ceiling. Proceed only with preparation covered by existing authority. Commitment must wait. No new valuation is needed merely to restore the condition already used in deliberation.
 
 If the directors instead wish to commit without renewal, they must consider that changed proposal through its applicable decision route. The minute cannot be edited to manufacture their changed judgement.
 
@@ -1590,7 +1590,7 @@ Where the basis is uncertain, state the bounded question that changes the next a
 
 #### CGOV.12:4.2 - Preserve the choice before it expires
 
-Recover notice, information, participation and exercise deadlines for this right. Determine which actions remain available. The company may need to provide corrected information or reopen a choice under the applicable rule; the holder may need to submit an exercise notice or seek a competent interim response.
+Recover notice, information, participation and exercise deadlines for this right. Work back from the event the rule requires. Allow time for delivery and any necessary consent to determine which actions remain available. The company may need to provide corrected information or reopen a choice under the applicable rule; the holder may need to submit an exercise notice or seek a competent interim response.
 
 Do not assume that a complaint pauses the transaction or extends a deadline. Determine the effect of the selected action under the procedure that governs it. Preserve the relevant existing communications and facts where they will be needed.
 
@@ -1618,7 +1618,7 @@ Determine what has occurred: the information was provided, the choice reopened, 
 
 Return any operative restrictions to the corporate decision or implementation they affect. Follow a remaining deadline or condition when it is needed to complete the chosen action. Reconsider the route if a new fact changes its availability, burden or usefulness.
 
-Recognizing a plausible rights concern is enough to identify a useful protective next move. Claiming an enforceable entitlement, valid waiver, effective suspension or completed exit requires the basis appropriate to that stronger conclusion.
+Recognizing a plausible rights concern warrants looking for protection. Check that the proposed response remains available to this holder. Claiming an enforceable entitlement, valid waiver, effective suspension or completed exit requires the basis appropriate to that stronger conclusion.
 
 ### CGOV.12:5 - Archetypal Grounding
 
@@ -1755,7 +1755,7 @@ Where legal liability, dismissal, a contested duty or a remedy is at issue, obta
 
 #### CGOV.13:4.4 - Select and perform the governing response
 
-When a decision falls to the governing organ, choose a response to the finding within its powers. Possible responses include accepting continued performance within the stated uncertainty, requiring a correction and later account, limiting commitments under an existing rule, revising a decision, or asking the competent organ to change an arrangement.
+For a decision within the organ’s powers, trace which obligations still bind and which new acts the finding precludes. Compare what continued performance, correction, limits on new commitments or a revised decision can still achieve in time. Take any necessary change beyond the organ’s powers to the competent body.
 
 If the executive already has the duty and authority to correct the problem, leave that work with the executive. The board may need only the observation prescribed by its oversight duty. Changing a queue, allocating available capacity or fixing a report need not change positions, delegation or corporate instruments. Conversely, asking a manager to act beyond their power does not repair the arrangement.
 
@@ -1899,7 +1899,7 @@ Use a sufficient current answer directly. Where a material rule is ambiguous or 
 
 Compare the live alternatives at the scope of the difficulty. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. Reuse OCE.14 when its comparison of organizational revisions supplies the needed analysis.
 
-If retaining the current arrangement or repairing its operation answers the difficulty, return that choice and any needed execution repair. Continue below only for a selected arrangement change.
+Retaining the arrangement or repairing its operation can resolve a difficulty. If asked to improve it, compare the benefit of changing it with the burden of transition and continued use. Continue below for a selected change.
 
 For the selected change, explain the new powers or contributions, protected conditions, required means and affected pending matters. Determine how current delegations, unfinished decisions and relevant records will be treated. Preserve obligations whose discharge or alteration needs a separate act.
 
@@ -1917,7 +1917,7 @@ If a condition remains unsatisfied, return the achieved result and the next need
 
 Provide the operative wording and its practical consequences to those who rely on it. Update the affected instructions, assignments, permissions, services and records. Explain how a pending matter should proceed and who answers a remaining authority question.
 
-To assess the arrangement before use, establish which capabilities the organ needs and whether the participants can draw on them together on the terms promised. An authoritative record can establish that the corporate act took effect. When the conclusion depends on its constituent operations or they are themselves under review, trace those required by the procedure, such as casting and counting votes in the matter. An earlier explanation of a limit may inform the vote. A secretary’s ability to give that explanation can remain available on a day when the vote is cancelled. A representative trial can resolve a remaining question about the arrangement.
+Before use, check whether participants can exercise the required capabilities together on the terms promised. A representative trial may settle a remaining doubt. An authoritative record can establish that a corporate act took effect. Trace its constituent operations, such as casting and counting votes, when they are in question or the conclusion depends on them.
 
 Correct an operating defect through the appropriate method. Do not treat an unchanged software limit as the law, or a changed software limit as a grant of authority.
 
@@ -2012,11 +2012,11 @@ CGOV.13 follows the consequence and required response. CGOV.16 helps recover con
 
 Use this pattern when the conditions of a class of matters call for a different way of preparing, deciding, overseeing or accounting for a corporate matter. A board may receive every required paper yet repeatedly discover decisive assumptions only after commitment. A procedure borrowed from a widely held company may overlook a controlling shareholder's interest in the transaction. Changed law or ownership may defeat a previously useful way of working.
 
-Begin with the contribution that fails and the conditions under which it must be obtained. Recover the existing operations, compare a useful alternative, and decide what to retain or change.
+Start from what the organ needs and where the present method fails or could improve. Recover the existing operations, compare alternatives and decide what to retain or change.
 
 The result is a usable choice of method, with its operations, applicable corporate conditions, supporting observations and unresolved limitations. When later reuse is needed, maintain those distinctions in the available repertoire. A proposal can finish before implementation; an assignment to introduce the method continues through the authorized change and its use.
 
-Use an adequate existing method directly. Repairing an inaccessible board paper or a misleading description may leave the method unchanged. Changing a governing instrument requires CGOV.14; choosing how to work under it is the question here.
+An adequate existing method can settle a question of sufficiency. Repairing an inaccessible board paper or a misleading description may leave the method unchanged. Changing a governing instrument requires CGOV.14; choosing how to work under it is the question here.
 
 ### CGOV.15:2 - Problem
 
@@ -2061,7 +2061,7 @@ Use A.3.1.MV, Construct and Maintain a Method Variant, for distinguishing reusab
 
 #### CGOV.15:4.3 - Construct and compare the relevant alternatives
 
-Keep the adequate parts of the existing method. Locate the missing operation and identify ways to supply it. Current corporate practice, another company's method or a newly constructed combination can provide an alternative; establish why its operations answer this difficulty.
+Work back from when the organ needs the contribution. For a proposal, start with the last chance to challenge or revise it. Try changing when a material premise arrives, who can question it or how the answer returns. Keep adequate operations. For a missing one, examine current practice, another company’s method or a new combination. Establish why it could supply the needed contribution here.
 
 Compare the alternatives in the receiving situation. Ask what information reaches deliberation, which participants can contribute, what conditions are preserved, what result becomes obtainable, and what effort or delay follows. Use CGOV.4–CGOV.10 for the particular contribution, oversight, conflict, information, control or assurance work that an alternative needs.
 
@@ -2073,7 +2073,7 @@ Where several alternatives make different worthwhile trade-offs, retain more tha
 
 Use existing cases, observations and source explanations that bear on the proposed operations. Distinguish a recommendation, an observed use, a comparison and a causal claim about consequences.
 
-An inspection of past papers may establish that an assumption was unavailable to directors. A rehearsal may show whether a revised preparation step brings it into discussion. Neither alone proves improved investment returns. Preserve the narrower useful finding.
+An assumption missing from the papers may have reached directors another way. Check what they knew before the vote. A rehearsal can show how a revised preparation step brings the assumption into discussion. Improved investment returns would require separate evidence.
 
 Obtain another inquiry or trial when its attainable answer can change the choice enough to justify the whole burden, or when an applicable duty requires it. C.11.DUA governs that decision. A method can be selected with acknowledged uncertainty; mandatory rights, participation or approval conditions still have to be satisfied for the acts performed.
 
@@ -2277,7 +2277,7 @@ The count of marks is correct. To determine the decision, classify the four part
 
 Now change only the approval rule to more than half of all eligible participants. The same two favourable votes among four eligible participants no longer pass. The encompassing rule changes the input to the threshold comparison without changing the ballot marks.
 
-A secretary who divides by the same denominator in both cases needs the rule-to-calculation connection restored. A new calculator would not supply that understanding. A tool can calculate once given the proper inputs; the work still needs a competent determination of those inputs and the institutional result.
+If the secretary uses the same denominator twice, trace which rule was applied, how the count reached the calculation and what the calculator did with it. Repair the interpretation, the input or its use accordingly. The corporate procedure still governs who determines the outcome.
 
 #### CGOV.16:5.2 - A participant can hear the original proposal but not the amendment
 
@@ -2309,7 +2309,7 @@ The worked examples emphasize decisions because their participation and counting
 | --- | --- | --- |
 | Treating the reporting structure as the composition of the work. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
 | A correct constituent is assumed to establish the whole. | Eligibility, interpretation or coordination conditions can still fail. | Carry the whole's conditions into the constituent operation. |
-| Training covers each operation only in isolation. | The performer cannot coordinate them under the real governing conditions. | Practise or obtain the contribution within the needed combination. |
+| Training covers each operation only in isolation. | Coordination under actual conditions remains untested. | Practise or obtain the contribution within the needed combination. |
 | Every diagnosed failure triggers governance redesign. | A local execution or capability repair is displaced by a larger project. | Select the smallest supported correction that restores the required performance. |
 
 ### CGOV.16:9 - Consequences
@@ -2385,7 +2385,7 @@ Recover the applicable responsibilities, powers and information conditions. Use 
 
 Start with what the commission asks about the practice. An acknowledgement identifying the case, receiving committee and time can establish timely receipt. It can also establish the team’s escalation if it identifies the team as the sender or other grounds connect the transfer to that team. To find where escalation broke down, trace the preparation and transfer of the notice for that same case. A record of preparation in one case and receipt in another can leave both histories incomplete. For a claim about an individual’s capability, establish the work that person carried out under the help conditions in question, including their own choices where the assignment requires them.
 
-Keep the cultural claims distinct. Distribution shows that material was sent. A demonstrated receiving use can show a transferred operation. Continued use within an observed period supports a claim about that period. Selection or rejection of a method needs its own basis. C.36 supplies these distinctions.
+Distribution shows that material was sent. For transfer, trace the recipient’s use of an operation to what was supplied. Establish continued use over the period claimed. For selection or rejection, recover who made the choice and on what grounds (C.36).
 
 The observations need only answer the current question. A known departure can justify arranging a replacement contributor without a study of the entire board's culture. A broader claim about persistence or consequences may remain open.
 
@@ -2437,7 +2437,7 @@ This is a constructed case. CairnCo appoints three new directors. Its rules requ
 
 The board's guide instructs readers to identify assumptions that could change an investment judgement. An outgoing director usually did this aloud. New directors can repeat the instruction but, in an induction case, do not connect a proposed facility's first deliveries with the expiry of the customer's current contract.
 
-The gap concerns use of the reasoning operation. The chair arranges a demonstration of how an assumption changes the proposed judgement. The newcomers then examine a different proposal with the company's analyst available for calculations.
+The chair marks the first delivery after the contract expires. Without renewal, which forecast sales would need another buyer? Could losing them change the decision? The directors see how the chair finds the assumption and asks the analyst to estimate its effect. They try that reasoning on a different proposal with the analyst available for calculations.
 
 In the next board matter, the directors identify that the forecast relies on renewal of an unconfirmed customer contract. They ask for the consequence of non-renewal and use the analyst's answer in deliberation. The board makes its decision under the existing procedure.
 
