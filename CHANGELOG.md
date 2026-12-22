@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — What would give me a reason to look again?
+
+[Previously](https://github.com/ailev/FPF/blob/4f2ece17f0a03994781037126715cf2840540941/CHANGELOG.md#L5-L9) we varied a successful search. [What might I never think to check?](https://fpf.tools/Library.Reference:9.4.6) [Challenge the reason for skipping a source](https://fpf.tools/B.5.PI:4.1). Could you still reach and use it in time? [Practise the missing first move](https://fpf.tools/Library.Reference:9.3.2.2). [To test independent inquiry](https://fpf.tools/C.39.RQ:4.1.1), preserve an attempt before the hint.
+
 ## 22 December 2026 — How can I change a search that keeps succeeding?
 
 [What kept the result right?](https://fpf.tools/Library.Reference:9.1.1.1) Was anything corrected? If so, [use the correction to invent another method](https://fpf.tools/C.39:4.3.4.4). Otherwise [vary what has always worked](https://fpf.tools/C.40:4.6). [Choose what to keep](https://fpf.tools/C.40:4.2) so another investigator can develop a rival and compare the two. [Can the next synthesis author discover what your explanation left to a specialist?](https://fpf.tools/C.39.SMS:4.6.1)

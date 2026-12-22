@@ -35691,31 +35691,25 @@ A shared word can suggest a method. What would it do here?
 
 #### A.15.11:4.3 - Place the cue where it can be encountered
 
-Choose an existing occasion: preparing a plan, receiving a result, changing a tool, estimating an addition or revisiting a commitment. Put the cue in material used at that occasion, or arrange an intervention by a participant who already attends to it.
+**A cue inside the source I would never open.** Follow an ordinary attempt up to the last time the performer could turn to the source. What do they already encounter? Put the cue there or have a participant give it. A comparison in view, a specialist at a meeting or an event sent to an AI agent may suffice. [Which decision can cut off the evidence](https://fpf.tools/B.5.PI:4.1)?
 
-A visual comparison can help a person notice a relation. A team might bring a specialist into its regular review. A software event can bring instructions to an AI agent. The means can differ even when they serve the same purpose.
+**How selective can the cue be?** Start from a missed occasion. What could trigger the cue then? When else would the same trigger occur? If a further distinction would avoid costly interruptions, can the person or device issuing the cue detect it independently? The source might send a signal. A reader who never opens it cannot use its contents to decide whether to look.
 
-A short execution checklist is one possible cue. Give it an occasion and user, express each check as something that user can inspect, and say what to do when a condition is unmet or cannot be determined. Distinguish checking a known condition from discovering whether the chosen method and its result fit the work.
+Suppose help must arrive every time the performer needs it. At the last chance to send the only timely cue, can the issuer rule out a need for it? If not, silence risks a miss. Earlier, can the issuer wait for better evidence? Could another channel cover that need? Can the recipient act on so many cues? If that help would settle the recipient’s choice, try drawing attention to an earlier decision shared by different answers. Check what the recipient already knows.
 
-A pattern's Conformance Checklist can supply content, but copying it does not automatically produce a usable execution aid.
+A short [checklist](https://fpf.tools/C.41:4.2) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](https://fpf.tools/B.5.PI:4.3) even before you can put them into words (B.5.EA). Use a pause or quiet pointer where explanation would disrupt a movement. Stay within authorised access.
 
-For example, before using a calculated amount in a quotation, a check can ask whether the amount is defined for these inputs and means what the quotation requires. An unresolved item leads to examination of that case, not a forced tick.
+**Could the occasion itself give away the answer?** Take a yes-or-no question. What can the performer already tell? Where both answers are possible, would both remain possible after any signal, including its timing or silence by a deadline? Even then the odds may change.
 
-Keep a way to raise a consequential concern that none of the listed checks expresses; use B.5.PI to develop the question and B.5.EA when a participant cannot yet put the difference into words. Passing the listed checks establishes only what those checks support.
-
-An explanation mid-movement can disrupt the very action it would help. Consider an agreed pause or a quiet pointer. Stay within authorized observation and access.
-
-**Could the occasion itself give away the answer?** Name the choice the performer should make. A cue can make one answer more likely without revealing it. To leave both answers to a yes-or-no question possible, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
-
-Suppose a known rule gives one fixed signal per case. If only one case in a group has the answer “no”, give the same signal throughout that group. Any other signal reveals “yes”. Apply the same reasoning with the answers reversed. Repeat for each possible starting point. When two groups each require a single signal and share a case, both groups must use the same signal. If this rules out selective help, consider a common cue or wait for the first attempt where time permits. Keep urgent help and assess independent choice on another occasion. For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
+Suppose the cue follows a known rule. Among the situations the performer sees as alike, just one requires “no”. If the signal there is fixed, every other signal reveals “yes”. To keep both answers open, use that same signal throughout. Reverse the answers and repeat for other performers. Where two groups each require a constant signal and overlap, a signal observed alike by both performers must be the same throughout both groups. If they see different parts of a message, check what each can tell. If necessary, offer common help or [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
 
 #### A.15.11:4.4 - Make the next operation attainable
 
-Ensure that the recipient can interpret the cue and reach enough instruction to begin. A familiar pattern name may be sufficient for an experienced practitioner; another recipient may need a small contrast showing why the method fits.
+What will let the recipient start? A colleague’s answer, a pattern name or a contrast showing why the method fits may suffice.
 
-Must recipients recognize the relation themselves? Check what they can see with the aids allowed. Give access to a missing fact. For a person, explain the distinction or demonstrate what to notice. Arrange practice if needed or commissioned. For a deployed agent, compare what reaches the running system in each case and whether its selection policy can use the difference. Check performance on the intended work before attributing a capability gain to new instructions or routing.
+For independent recognition, check what is visible with the aids allowed. Give access to a missing fact. Teach a distinction if needed. With a deployed agent, can the running system use the difference that reaches it? Check performance on the intended work before crediting instructions or routing with a capability gain.
 
-What does the task require? A clearer cue or a colleague’s answer may suffice. For repeated use, the performer may need a method or practice under changed conditions. If they recognize the need but cannot act, find the missing capability, resource or contribution (E.23.CDI).
+For repeated use, consider practice under changed conditions. If the recipient recognizes the need but cannot act, find the missing capability, resource or contribution (E.23.CDI).
 
 #### A.15.11:4.5 - Try the intended arrangement
 
@@ -49980,33 +49974,21 @@ An unresolved question can have a stable address. Its address makes it referable
 
 #### B.5.WN:4.3 - Make the connection do reasoning work
 
-Find an earlier thought that could change the new one or be changed by it. Search by the problem and possible contribution as well as by subject vocabulary. A note about obtaining a usable result may matter in testing, review and delivery although their local words differ.
+What could change this thought, or change because of it? Search by use as well as subject. Compare the two thoughts with their grounds. Can I use one to supply a premise, find a contrary case, carry a relation across or expose a gap in both? Check conditions before claiming agreement, conflict or transfer.
 
-Read the two thoughts with their grounds. Try the relevant operation:
+**How could I find a question I never thought to ask?** Bring together notes that led to the same decision. Hide that decision. Take a reason I gave in one and try to use it in the other. Where does the inference stop? Did I use another reason, rely on something I left out or never obtain what I would have needed? Look for the first difference in what I did to find out. Would either way have kept me from noticing what the other revealed?
 
-- compare their meanings and conditions before treating them as agreement or contradiction;
-- use one as a premise and attempt the inference the other needs;
-- use a contrary case to test a general claim;
-- carry a relation into another case and identify what makes that transfer applicable; or
-- expose an unresolved dependency that neither thought supplies.
+**Change the arrangement.** Group by that earlier move. What became easy to find? What can I no longer see together? Restore a useful connection. An arrangement can suggest a distinction. Return to the source to establish it. Did a colleague retrieve the material, choose the pair, suggest a reason or draw the inference? Try applying their reason before they name a match. To invent a reason yourself, try before hearing theirs.
 
-State the relation that survives this attempt. “Related to note N” can be enough for a familiar return; otherwise add the reason for the connection. For example, “This second attempt defeats the earlier assumption that one job has one occupation interval; the earlier two-job calculation is unchanged.” The relation tells the later reader what to reconsider.
-
-A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. **Who put these notes together?** A colleague might have retrieved them, selected the pair or drawn the inference. To take over the first choice they supplied, try using their reason to find alternatives before you know which applies.
-
-Use B.5.QD when the result changes the question and B.5.RR when a changed premise must be carried through dependent reasoning. Use the relevant subject method for the inference, experiment or construction. A new arrangement can make a missing premise visible without supplying it.
+Keep the reason for a connection where “related” would leave a future reader guessing. A conjecture can fail while the observations remain useful. Use B.5.QD to revise the question, B.5.RR for a change of premise and the subject method to settle the inference.
 
 #### B.5.WN:4.4 - Provide entries for future occasions
 
-**How do I find this thought again before I know I need it?** What question or difficulty would you recognise before you had the answer? If you have an earlier draft, look for words or marks you used then. Start an entry from there. Keep the later discovery at the other end of the link.
+**What would make me open the note?** Start with words or marks I used before I knew the answer. Keep the discovery at the other end. Could I pass even that entry without noticing it? [Find where I decide I know enough](https://fpf.tools/B.5.PI:4.1). Put the comparison there.
 
-For instance, “apparent speed differences with different completion events” records the diagnosis. At “which was faster?” put the accounts of finishing side by side. With comparable starts, would timing both to the same finish still give that order? The earlier question can bring you to the comparison even when the apparent advantage is real ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4)).
+At “which was faster?” bring together what counted as finishing. With comparable starts, would timing both to the same finish preserve the order? “Different definitions of completion” works as an entry once I suspect the cause ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4)).
 
-Keep a short overview where it helps to find the connections. Distinguish what they establish from analogies and open questions.
-
-A journal preserves sequence and contemporaneous context. A note network can expose relations across episodes. A project file holds what one undertaking uses. They may refer to the same observation. Keep one observation's identity and grounds recoverable across these uses; displaying it in several views creates no additional observation.
-
-Use the access arrangement available. A link that only the author can open does not supply another reader with the note. When a collection becomes too difficult to find or maintain, the relevant knowledge-access, notation or integration method can improve that arrangement. A working pair of notes does not require that engineering work in advance.
+Use a journal for sequence, a network of notes for relations across episodes or a project file for one undertaking. Keep grounds distinct from analogies and questions. Several views of one observation still give one observation. Check the intended reader’s access. Improve the overview, notation or means of finding material when the connections become too costly to use or maintain.
 
 #### B.5.WN:4.5 - Develop or defer the emerging question
 
@@ -54120,27 +54102,29 @@ The difficulty is to let ordinary work generate a question without requiring a p
 
 ### B.5.PI:4 - Solution
 
-**At an ordinary work occasion, recover the use and what it takes; compare; keep what the account misses; form a question or retain the cue; obtain a worthwhile next contribution; return to the whole work.** These moves form one connected method. Enter where a contribution is missing, return when a comparison changes the question, and stop when the receiving use is settled. The links below supply operations, not an obligatory chain of pattern applications.
+**Where will the result be used? → What had to happen for that to work? → What could my way of looking miss? → Which question would change what we do? → Who can supply the next contribution? → How will we use it?** Start where the difficulty arises. Keep a cue when the question eludes you. Stop when the intended use is settled.
 
 #### B.5.PI:4.1 - Give the work an occasion to become a question
 
-Select a bounded occasion for inquiry before anyone has to report trouble. At a handover, ask the producer to show what the recipient needed and how they obtained it, including useful work omitted from the official account. In preparing a handover, trace the intended result into its next use. A drawing or description can let you locate a question that would change the proposed work.
+**Where would I get a reason to look?** Pick a consequential choice. Before the answer, what would I take for granted? Try carrying the result into its next use. What might someone have to add, undo or decide afresh? Ask the recipient to show you. You can try this alone, even on a drawing.
 
-Choose an occasion with some prospect of a useful comparison: a consequential decision, a result passed to another performer, a recurrent activity whose effort is poorly understood, or an available contrasting case. A small agreed sample can expose something that reviewing only failures would miss. Do not require every occurrence to undergo this examination. Keep the immediate work and its constraints in view.
+**Could I go on being wrong without finding out?** Imagine I had misunderstood what was wanted. What else might I set out to achieve? Work from each aim to the first thing I would do differently. Now follow my usual actions. Whom would I ask? What would I never see? If both aims fit everything I would encounter, even perfect work along that route can leave the mistake undiscovered.
 
-Choose the occasion in light of what you have been asked to find. One handover can yield a worthwhile question when you are free to explore. For a question about why a difficulty recurs in the practice, follow the work that produced the result and what happened when others received it. The same visible outcome might arise from a fixed constraint, a choice by the producer or a recipient's adjustment. Look for something that distinguishes these explanations, such as the information available before a choice or how the result was used. A rule covering all the relevant work can explain a recurring dependency. Its use on a particular occasion and the frequency of an outcome call for grounds about that work.
+**Change how the evidence reaches you.** Finish the thought “I can skip that source because …”. What change could defeat the reason? Look where it would have an effect, perhaps in another participant’s use of the result. Or try the operation that the usual reading rules out. What would you expect to see under each reading? If useful evidence is already there, arrange to see it. If the difference would arise only in response, [make that exchange possible](https://fpf.tools/Library.Reference:7.3.3.1). Under which reading would a trace have been made, kept and found in this search? Only then can its absence rule that reading out.
 
-A performer may adopt this as a habit; a teacher, team or tool maintainer may make it available through A.15.11. For example, an existing handover conversation can include “Show what the recipient can do with this, and what you had to add to make that possible.” This question does not anticipate a specific error. A publication alone does not establish the habit or supply the conversation. If a result, its use or an attentive participant is unavailable, identify which comparison or conclusion needs that access. Use what the occasion already establishes, or preserve the cue when that is all it supports.
+**Before anyone suspects trouble**, look where a choice closes off a source of evidence. Compare a proposal we kept with one we rejected. How could we learn what the rejected proposal could do? An agreed sample drawn before selection can reveal a question. [Give the work an occasion](https://fpf.tools/A.15.11:4.3) suited to the cost and consequence. Then return to the work.
+
+**Why does this keep happening?** Trace a handover through both sides. What did the producer decide? What did the recipient repair? Was either move forced? A standing constraint can explain a recurring dependency. Establish separately when it applied and how often the repair occurred.
 
 #### B.5.PI:4.2 - Compare before deciding what is wrong
 
-Connect the intended use with an accessible episode. Try using the result, ask its recipient to demonstrate the use, compare an available prediction with what occurred, or work through a nearby case whose consequence can be established. Include the adjustments that made a successful outcome possible. Keep observations, memories and constructed cases distinct.
+Try the intended use (§4.1), compare prediction with outcome or work through a nearby case. Include what made success possible. Keep observations, memories and constructed cases distinct.
 
-Ask what makes an apparent difference acceptable or inevitable. “This always happens” states frequency; it does not establish adequacy. “The procedure was followed” supports conformance; it does not establish that the procedure answered the receiving question. Conversely, unfamiliarity does not make a result defective. A symbol that looks like a numerical answer may be an agreed status marker; an adjustment may preserve a necessary constraint.
+Was the difference acceptable or inevitable? Frequent occurrence or compliance with a procedure leaves fitness for use open. Something unfamiliar can be quite in order. A number can mark a status. An adjustment can protect a constraint.
 
-Use subject knowledge to interpret the comparison. When that knowledge is missing, the question may concern what the result means or which conditions justify its use. Do not invent the missing observation or explanation. If the available account explains the difference and supports the intended use, continue the work without creating a problem.
+What does it mean here? Which conditions warrant its use? Seek missing grounds in the field. When the account explains the difference and supports the use, carry on.
 
-An **anomaly** is a difference relative to an account, expectation, comparison class or intended use that merits consideration. Make that reference clear when it affects the next move. Statistical rarity, a breached requirement, a felt mismatch and an unused possibility are different reasons to look. **Problematization** develops or questions what is taken for granted so that a consequential question becomes possible. It can change the comparison itself: something previously normal can become questionable under a better account. Anomaly detection therefore need not be completed before problematization starts.
+An **anomaly** is a difference worth investigating. Compared with what? An expectation, similar work or a requirement may suggest different questions. **Problematization** can begin even earlier. Challenge the grounds for taking something for granted (§4.1). The new comparison can make an unused possibility visible where everything looked normal.
 
 ##### B.5.PI:4.2.1 - Use a mantra to look for an unrecognized problem
 
@@ -54190,13 +54174,11 @@ If no worthwhile improvement is available, retain the adaptation where continuat
 
 #### B.5.PI:4.6 - Keep the opening usable while the whole work continues
 
-After use, examine whether this occasion brought something consequential into consideration and whether the result justified its burden. Change an unhelpful question, move a disruptive occasion, obtain a missing response, or remove a ritual that produces only ticks. Passing an execution checklist can support selected claims; it does not close concerns outside those claims. A known-condition checklist is designed through A.15.11, while the present method keeps a way to question what that list leaves unexamined.
+Could someone use the answer? A worker denied access to outcomes cannot inspect them. If raising a concern draws a penalty, change the conditions of joint work. Consider a pause, replay or another observer where a question could interrupt a bodily action or cost a choice.
 
-Make it possible to respond. A worker with no access to receiving outcomes cannot inspect them. A request that nobody can answer does not supply assistance. When raising a concern is punished, changing the conditions of joint work may be necessary; asking for greater personal vigilance does not repair those conditions. Choose support the participants can use when the question arises. Weigh what the observer would supply against the effort of observing, asking and following up. A continuing arrangement can be worthwhile when the need recurs.
+What did the occasion bring to light? What did it cost to notice and act? Move a disruptive question, replace one nobody could answer or drop a ritual. Use [C.41](https://fpf.tools/C.41:4.2) for known checks. Keep a way to find what they omit.
 
-One action can produce a result, keep it usable and help its performer learn. To decide whether an inquiry forms part of the prescribed Method, inspect its construction rule under B.1.5. To explain what the worker actually did during this job, identify the action and its contribution under B.1.5.EW. A separate claim that the worker can repeat the inquiry under other conditions needs evidence of that capability.
-
-In a time-critical or bodily action, a pause, later replay or another participant's observation may preserve the whole better than an added question during execution. Human learning and changes to an AI system's access, instructions or training require their respective methods. An answer obtained with supplied guidance is not evidence of later independent recognition.
+A single action can deliver a result, preserve it and help the performer learn. Does the Method call for that inquiry (B.1.5)? What part did it play on this occasion (B.1.5.EW)? Could the performer initiate another [without that prompt](https://fpf.tools/C.39.RQ:4.1.1)? An agent might need other access or guidance. Establish changes in human skill or in an AI system’s behaviour on the work in question.
 
 ### B.5.PI:5 - Archetypal Grounding
 
@@ -54299,7 +54281,9 @@ A technical detector is an alternative when a suitable representation and criter
 
 **Examine what successful work required.** Marques et al., [Learning from normal work in complex sociotechnical system—Case in midstream operation](https://doi.org/10.1002/prs.70022) (2025), uses facilitated accounts of ordinary work, adaptations and constraints. This informs the non-incident entry in §4.1 and the handover case. The situated industrial study does not demonstrate spontaneous inquiry by an unsupported performer; neither its interview duration nor a permanent facilitator is prescribed here.
 
-Tucker, Edmondson and Spear, [When Problem Solving Prevents Organizational Learning](https://doi.org/10.1108/09534810210423008) (2002), supplies a historical contrast: local workarounds can sustain output while leaving recurrent conditions unchanged. Retain the adaptation's contribution before deciding whether to alter those conditions.
+Tucker, Edmondson and Spear, [When Problem Solving Prevents Organizational Learning](https://doi.org/10.1108/09534810210423008) (2002), explain how a workaround can sustain output while hiding recurrent trouble. Retain its contribution before changing it.
+
+**How did we choose what to see?** In [Kaanders et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9038198/) (2022), a perceptual choice influenced where participants sought further evidence. Compare what was available, sampled and used. For a decision that determines whether its outcome can be observed, see [Wei](https://proceedings.mlr.press/v139/wei21a.html) (2021) on selective labels. One mechanism can operate without the other. Neither licenses exposing people to harm for a comparison.
 
 **A noticed discrepancy is not yet learning.** Bascandziev, [Thought Experiments as an Error Detection and Correction Tool](https://doi.org/10.1111/cogs.13401) (2024), shows the importance of representation and reasoning in bounded force-and-motion tasks. Theobald et al., [Do reflection prompts promote children's conflict monitoring and revision of misconceptions?](https://www.uni-trier.de/fileadmin/fb1/prof/PSY/SUK/Child_Development_-_2024_-_Theobald_-_Do_reflection_prompts_promote_children_s_conflict_monitoring_and_revision_of.pdf) (2024), distinguishes effects on monitoring from later learning and transfer. These comparisons support separating encounter, interpretation and later capability in §4.6; they do not establish the same learning mechanism in humans and AI systems.
 
@@ -92699,7 +92683,14 @@ One score for “fit” can reward a clear description when nobody can do the wo
 
 ##### C.39.RQ:4.1.1 - What do the tests specify?
 
-**Specify by tests.** Before choosing a design, rehearse acceptance with the user. What will we present? What can the performer know and do, with what help? Which responses would serve the use? What would the examiner see? Agree on what passes, what fails and what remains undecided. Include any required process or provenance. A test can be the first expression of a requirement. Agreement on acceptance still needs a reason to expect the intended benefit.
+**Specify by tests.** A test can be our first statement of what to build. Before choosing a design, rehearse acceptance with the user. What would we present? What could the performer know and do, with what help? Which responses would serve the user? What would the examiner see? Include required process and provenance. Agree on what passes, fails or remains undecided and why passing would matter in use.
+
+**Who sees the test, and when?** In a [Gherkin](https://cucumber.io/docs/gherkin/reference/) acceptance scenario, *Given* sets the context, *When* the event and *Then* the expected outcome. Read the scenario as the performer. What have the words or the occasion already supplied? Read it as the examiner. Could following those cues pass for work the performer must initiate?
+
+* For [checklist](https://fpf.tools/C.41:4.2) use, include the intended help. To establish unaided recognition, preserve a first choice before revealing what to look for. If the record omits when the hint arrived, seek that evidence or limit the claim. If intervention cannot wait, examine independence on other work.
+* To specify a [methodological synthesis](https://fpf.tools/C.39.SMS:4.4), ask what another author should be able to derive and revise across schools. Leave the schools’ answers in place for a moment and withdraw the proposed connection. What becomes harder to derive or change? If nothing does, did someone restore the connection, use other grounds or simply repeat the answers? To test revision, change a premise in one school. Which methods need revising? Which stand on other grounds?
+
+**What did the author discover?** To test invention, leave the connection itself for the author to find. Recover how they got it before any suggestion. To test whether they would [notice a reason to look](https://fpf.tools/B.5.PI:4.1), observe even earlier, before pointing out that anything needs reconsidering.
 
 **Build from the tests.** Try to meet all required tests with one design. Take a rule that repeats its response to the same signal. Include in the signal everything the performer can use, even a cue that the work is under test. For each signal start with the available responses. Keep those that pass all tests presenting that signal. Separate responses that fail a test from those still awaiting a verdict. When evidence is lacking, what could settle acceptance? If a single test rules out every response, check its demands and the available means. If the demands conflict only because situations look alike, what observation, memory or message would let the performer tell them apart in time?
 
@@ -92864,7 +92855,7 @@ Fit depends on the situation, time and evidence. A description can tell us how t
 | Gericke, Eckert, and Stacey, [Elements of a design method](https://doi.org/10.1017/dsj.2022.23) | Intended use, scope, representation, procedure, tool, ecosystem, and adaptation conditions. | The conceptual elements complement rather than replace Method Content Theory and FPF subject placement. |
 | Tsai, Zdravkovic, and Söder, [situational Method Engineering in a digital business ecosystem](https://doi.org/10.1007/s10270-022-01068-z) | Empirical action-research evidence for situational requirements, construction, and selection in an ecosystem. | One action-research setting does not establish a universal criterion set or cross-domain fit. |
 | Bender, [context-specific embedded-analytics process selection](https://doi.org/10.1007/s10257-024-00675-1) | Context-specific requirement and selection questions with practical constraints. | The application population and source-local process terms do not determine Method identity or general applicability. |
-| [Acceptance test driven development](https://agilealliance.org/glossary/atdd/) | Users, testers and developers specify behaviour together before implementation. | Check what the tests leave open (§4.1.1). |
+| [Acceptance test driven development](https://agilealliance.org/glossary/atdd/) and [Gherkin scenarios](https://cucumber.io/docs/gherkin/reference/) | Users, testers and developers agree on behaviour before implementation. Scenarios can express it through observable outcomes. | Check what the scenario gives away and what the passing designs can still do (§4.1.1). |
 | [Interactive program synthesis](https://arxiv.org/abs/1703.03539) | Use feedback to refine an incomplete specification. | What the tests settle depends on the permitted designs. |
 
 Reopen when a source model changes a decision-bearing prompt, a later evaluation exposes a criterion applied to the wrong subject or used for the wrong decision, a recurring architecture failure can be prevented by one affordable criterion, or the situation family, receiving result, variation, evidence window, performer, support, authority, or burden regime changes.
@@ -98329,11 +98320,11 @@ Recover the descriptions used to judge the result and the assumptions connecting
 
 #### C.41:4.2 - Propose questions and test their contribution
 
-Write each candidate as a question with a recoverable subject and distinction. “Is the set ready?” may hide count, wording and assembly. Replace it with questions that can receive different answers where that difference changes the next move. Conversely, combine questions when splitting them creates effort without changing interpretation or action.
+Write a question whose subject and intended distinction a user can recover. “Is the set ready?” might hide count, wording and assembly. Split questions where different answers change the next move. Combine them where that saves work without changing interpretation or action.
 
-Choose how to obtain the questions from the uncertainty that remains. Direct practitioner selection can suffice for a familiar omission. Extract candidate questions from a usable description when the relevant properties are explicit, then ask whether those properties serve this use. Use generated proposals or comparisons between candidate results when they can expose a missing distinction. Compare the alternatives for the same needed coverage, including the effort of examining proposed criteria and removing duplicates. If the missing input is domain knowledge, another round of generation is useful only if it helps obtain that knowledge.
+Which question might be missing? Use a practitioner’s concern or an explicit requirement if it settles what to ask. Otherwise put a useful result beside a plausible failure. What difference matters in use? Turn that into a question. Generating contrasts can help you find one. Use domain knowledge to justify the answer and its reach. Compare the effort of finding, checking and removing duplicate proposals for the same coverage.
 
-Comparing candidate results can reveal a missing question. Put a useful result beside a plausible but inadequate one and identify the consequential difference. Recover why it matters from the work and available domain knowledge; turn that difference into a candidate criterion. A generated contrast helps propose the question but does not establish that its preferred answer or coverage is sound.
+**Will asking change the result?** A checklist can specify what must pass, help someone pass or serve both purposes. Would the performer notice a need only because you asked? To prevent an omission, [ask in time to act](https://fpf.tools/C.41.OF:4.1). To judge independent recognition, [design the test](https://fpf.tools/C.39.RQ:4.1.1) from what the performer will see before choosing. Even the occasion can give a clue.
 
 For each candidate, establish:
 
@@ -98348,7 +98339,7 @@ A question can help prevent a failure, prepare for it or recover. Checking print
 
 “Who will use this result, and why?” invites inquiry. “Have we identified the intended users?” checks its progress. Filling in a seminar canvas can expose a missing connection. Naming participants, activities and support leaves open whether people can attend and learn. Use the practice’s own grounds to judge that.
 
-**Can a checklist answer rule out a result?** Which necessary condition does that protect? Could it exclude another way of satisfying that condition? If passing is also meant to suffice, [work back to the designs the checks permit](https://fpf.tools/C.39.RQ:4.1.1). One failure that passes defeats that guarantee. A derivation can settle coverage. Otherwise compare a sound result and a plausible failure. Do the answers change the decision where needed? To go beyond that pair, trace the other consequential conditions to questions and grounds. Limit use to what these support. Reuse adequate qualification or examine the criterion and means with C.41.QC.
+**Could this answer rule out a usable result?** What necessary condition does it protect? Which other way to meet it might the check reject? If a pass must suffice, [derive what the checks permit](https://fpf.tools/C.39.RQ:4.1.1). A single failure that passes defeats the guarantee. A derivation can settle coverage. Otherwise compare a sound result and a plausible failure. Would the answers change the decision? Trace the remaining conditions to questions and grounds. Reuse adequate qualification or examine the criterion and means with C.41.QC.
 
 #### C.41:4.3 - Select coverage and a useful stopping point
 
