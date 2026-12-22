@@ -100809,7 +100809,7 @@ Two groups can sustain each other yet each need the other to start. Suppose more
 
 Each strict step adds or removes at least one contribution. With explicit rules revisit only those affected. A single feasible start and renewal can suffice. For adoption, establish how participants respond. If two groups need the same tutor at once, test joint access for both initial learning and renewal (C.30.ILC §4) before relying on either calculation.
 
-**When today's learners must also teach.** A way of solving can persist even as the means to teach it disappear. What do learners inherit besides the solution? A teacher who learnt from rival explanations may pass on only the winner. A collection of recordings may preserve the contrast for newcomers even when the last teacher leaves.
+**When today's learners must also teach.** A skill can outlive the means to teach or revise it. A teacher who compared rivals may pass on only the winner. [What can successors learn from the teacher’s own successes](https://fpf.tools/E.23.CDI:4.2.2)? A recording can preserve the contrast for newcomers after the last teacher leaves.
 
 Suppose we need to keep the practice going through successive handovers. Can we keep the ability to pass it on as well as to use it? For a finite account, distinguish the situations that change how participants can work or pass on the practice. Include the available variants, people, records, time and means to replenish them. Where several people must contribute, follow the whole arrangement.
 
@@ -128591,6 +128591,10 @@ Should we teach the operation, change the explanation or provide help? On unfami
 To secure **one particular rule**, show what fits it and rules out each preferred or incomparable rival at least once. It then outranks every other survivor. Conversely, follow preferences upwards from any such surviving rival among the rules that fit. By transitivity you cannot reach the intended rule. Finiteness gives another possible winner.
 
 **What if several rules work?** Judge each over the intended range. Decide whether teaching others is part of the work (C.36.RP §4.6). A demonstration of one sound choice can rule out another if the learner expects to copy the choice exactly. Two teachers can each displace a poor rule alone yet let it win together ([Library.Reference §9.3.2.2](https://fpf.tools/Library.Reference:9.3.2.2)).
+
+**Can a teacher’s successes teach a rule the learner ranks lower?** Suppose one rule produces all the choices shown. Can the learner reproduce them with it on the inputs as shown? If so, it fits any selection that keeps each demonstration’s meaning. A learner taking the first fit on a ranked list that includes it cannot reach a rule further down. Under these conditions with the same ranking at each handover, the rule can only stay put or rise, even towards worse performance.
+
+To teach a lower-ranked rule, find where the two would choose differently. Who else could show the intended choice? Keep the whole lesson consistent with the intended rule and exclude every rule ahead of it. Across languages, recheck the ranking and what counts as a match.
 
 **Which demonstrations must we retain?** From a finite collection $E$ keep $K$ in every lesson. Any of the others may be added in any combination. Hold fixed what each demonstration means and which rules are sound. To secure a sound choice in **every** such lesson, first require at least one rule to fit all of $E$. Otherwise the full lesson leaves no choice. Then for each unsound rule $h$ take **all** the demonstrations it fits, $E_h$.
 

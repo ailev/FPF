@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — What can successors discover from our successes?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/8c629dde30dfc75ef15a48ec82313a90a6e018de/CHANGELOG.md#L5-L9) asked who devised a comparison. Now [work back from who selected the material](https://fpf.tools/Library.Reference:9.3.2.2) to an explanation you might have missed. An editor can hide how one person chose and give away the answer to the next.
+
+[Can a teacher’s successes teach a rule the learner ranks lower?](https://fpf.tools/E.23.CDI:4.2.2) Use the learner’s preferences to find which comparison needs another source. Before replacing a method, [check how its next challenger could get a trial](https://fpf.tools/Library.Reference:9.3.7).
+
 ## 22 December 2026 — Can someone else change the way we search?
 
 [The preceding edition](https://github.com/ailev/FPF/blob/5da65e6986f79fc64e5fa4a797f26996c0a24ac1/CHANGELOG.md#L5-L11) showed how to reopen a choice inside a method. [Compare two variants](https://fpf.tools/Library.Reference:9.1.1.1). Which differences mattered when you chose between them? Even variants that tied can leave the next investigator different ways to test an explanation.
