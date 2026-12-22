@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 22 December 2026 — Can someone else change the way we search?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/5da65e6986f79fc64e5fa4a797f26996c0a24ac1/CHANGELOG.md#L5-L11) showed how to reopen a choice inside a method. [Compare two variants](https://fpf.tools/Library.Reference:9.1.1.1). Which differences mattered when you chose between them? Even variants that tied can leave the next investigator different ways to test an explanation.
+
+[Try both replacements together](https://fpf.tools/C.40:4.2). With a new generator and a new test, can the successor still make and examine a variant that reveals the difference? A newly possible change can also [open a new problem](https://fpf.tools/C.40.OD:4.9) and alter what is worth keeping.
+
 ## 22 December 2026 — How can I change the way I devise methods?
 
 [The previous edition](https://github.com/ailev/FPF/blob/9dd3fb15baa77c8cbfe25ca6df820d70c0c4274f/CHANGELOG.md#L5-L24) explained how to link changes when building a method and separate them when investigating how it works. You can still start from a correction you make almost without thinking. Try omitting it. What did it restore, and when was that needed?
