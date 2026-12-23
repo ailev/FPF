@@ -389,6 +389,8 @@ I see the readings when signing at 11:30. By 11:40 I can check that the recipien
 
 Finally, follow the changed premise to the decision. A new interpretation can call for another calculation on the old reading. A change to the unit can call for other evidence. An agreement may call for a witnessed run even when the technical answer is known. Establish what can be shared before scheduling separate work ([SYSE.19:4.1.2](https://fpf.tools/SYSE.19:4.1.2), [C.2.6:4.1.1](https://fpf.tools/C.2.6:4.1.1), [MNT.15:4](https://fpf.tools/MNT.15:4)).
 
+If a team has to keep the service running while replacing a unit, the new check may itself take a standby unit offline. [Find where they can resume the changeover plan](https://fpf.tools/SYSE.20:4.1.7). Can the operator still call for recovery midway through the check? What must the team have secured before taking the standby out of service?
+
 **Try the argument in reverse.** Keep the old answer and change how it was obtained. Would you act differently now? Which part of the earlier work matters? Keep that work and vary today’s task instead.
 
 * All I received was “ready”. [What did that decision require](https://fpf.tools/C.2.2a:4.10)? Can we [share a grade across uses](https://fpf.tools/C.29.PO:4.2.3)? Which [individual checks](https://fpf.tools/C.29.PO:4.2.4) must I still make? If we [drop a requirement](https://fpf.tools/C.3.4:5), which refusals can we reconsider? [Which checks never ran](https://fpf.tools/C.3.A:7)?

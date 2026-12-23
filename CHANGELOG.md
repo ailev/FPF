@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Can we still use the changeover plan?
+
+You could already [reassess a changed test](https://fpf.tools/SYSE.19:4.1) and [allow time for recovery](https://fpf.tools/SYSE.11:4.1.1). Now [work back from service and change requirements](https://fpf.tools/SYSE.20:4.1.7) to find where the old plan is still usable, how late the test can start, what to arrange earlier and whether the next shift can still respond during it. A longer change window need not solve a shortage of standby capacity.
+
 ## 24 December 2026 — Who will catch the next exception?
 
 [Redesign the work and its backup together](https://fpf.tools/C.32.MWA.PP:4.7.3). Decide which differences to investigate before handing over the work, [which commitments can share the same hour](https://fpf.tools/Library.Reference:9.2.8) and [how successors can find fresh work for others to learn from](https://fpf.tools/C.36.RP:4.6.1).
