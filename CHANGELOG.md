@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Could I still challenge a replacement?
+
+[My first move can change what I learn](https://github.com/ailev/FPF/blob/cbf55072d2aa56c4d6867ae97f55c37979cd16fb/CHANGELOG.md#L5-L9). How can I [devise a comparison](https://fpf.tools/C.39:4.3.4.5) that could overturn my choice? Even an operation that yields only familiar results can reveal a new difference.
+
+[Work back to a rival you might have to build](https://fpf.tools/C.40:4.6). Which [contributions from another school](https://fpf.tools/C.39.SMS:4.4) can you count on? [Reopen the search](https://fpf.tools/C.39.SMS:4.6) if it screened out the origin of the question. [What could you still change for yourself?](https://fpf.tools/Library.Reference:7.3.3.4)
+
 ## 23 December 2026 — Can the work itself tell me what I need to know?
 
 [When I build a method](https://github.com/ailev/FPF/blob/afa51df0b5c61c4482adc9c937296d0c6752ab4b/CHANGELOG.md#L5-L9), I can [change the first action](https://fpf.tools/C.39:4.3.4.4) to reveal a difference or make it immaterial. [Which choices survive the change](https://fpf.tools/C.39:4.3.5) if I also have to explain the starting point?
