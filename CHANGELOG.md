@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — The decision stands. What should I watch now?
+
+[Find what you could miss by saving work](https://fpf.tools/Library.Reference:9.4.6). [Arrange to notice a reason to revise while you can still act](https://fpf.tools/C.39:4.3.4.9). In a search, [decide which rejections to revisit](https://fpf.tools/C.40:4.2.10). In a synthesis, [discover a question left out by your own selection](https://fpf.tools/C.39.SMS:4.6). [Developing methods](https://fpf.tools/C.39:4.3.4) and [continuing a search](https://fpf.tools/C.40:4.2) now give direct access to the choices in each. Trace what the performer could choose and actually used.
+
 ## 23 December 2026 — What did I take for granted when I succeeded?
 
 [Find a question in your own work](https://fpf.tools/Library.Reference:7.3.3.4) even when no one thing was supplied every time. [Find alternatives that together cover all the successes](https://fpf.tools/C.39:4.3.4.7). What could you devise with none of them supplied? [Keep the records needed to ask what was achieved without a given contribution](https://fpf.tools/C.40:4.2.6), even before you choose which to ask about. In a synthesis, [look for evidence of who chose the comparison](https://fpf.tools/C.39.SMS:4.2.1) and what the author could still have invented.

@@ -89385,7 +89385,9 @@ Reopen the search as the question changes. For one performance seek evidence the
 
 **Find a starting operation.** Stop where you expect to recognise, produce or explain something in one go. What have you got just before? What do you count on afterwards? A fact, a choice, a physical change or grounds for a conclusion? We build with a *starting operation* before asking how to implement it. It may be familiar, supplied or still to be invented ([vocabulary](https://fpf.tools/Library.Reference:7.3.3)).
 
-**Even when everything works**, [apply the operation to two things I treat alike](https://fpf.tools/B.5.QD:4.2.2). Can I tell the results apart? Work forward from what I can make and back from the effect. To predict, look inside the step. To investigate, bring out the difference. To design, make it come out as needed. What must stay undisturbed? Which choices could I skip? [What did I take for granted each time](https://fpf.tools/C.39:4.3.4.7)?
+**Even when everything works**, [apply the operation to two things I treat alike](https://fpf.tools/B.5.QD:4.2.2). Can I tell the results apart? Work forward from what I can make and back from the effect. To predict, look inside the step. To investigate, bring out the difference. To design, make it come out as needed. What must stay undisturbed? Which choices could I skip?
+
+**What could success hide?** [What did I receive ready-made](https://fpf.tools/C.39:4.3.4.7)? If I had to devise it, [what could I build and what would my way of thinking rule out](https://fpf.tools/C.39:4.3.4.8)? Try changing the model, the computation and the notation in turn. [How would I notice a reason to change it](https://fpf.tools/C.39:4.3.4.9)? [What would a change of paradigm buy me](https://fpf.tools/C.39:4.3.4.10)?
 
 **Which choices belong together?** Recall or [lay side by side](https://fpf.tools/B.5.WN:4.3) two uses with the same answer. What could make you revise one? Why should the other follow?
 
@@ -89393,13 +89395,19 @@ Reopen the search as the question changes. For one performance seek evidence the
 * **One operation.** When the choice depends on each input, keep the rule. Rules agreeing here can differ elsewhere. Compose them before the inputs arrive. A single correction can change the answers differently.
 * **One occasion?** What could undo the correction? What next use needs it restored? Prevent the disturbance or recognise when to intervene. Even one rule may be needed at different times.
 
-When should I free one use or let it [follow the common choice again](https://fpf.tools/C.40:4.11)? Vary decisions, operations and occasions in turn. What can I discover or build?
+When should I free one use or let it [follow the common choice again](https://fpf.tools/C.40:4.11)? Vary decisions, operations and occasions in turn. [What can I work out before I choose](https://fpf.tools/C.39:4.3.4.16)?
+
+* If I leave choices [to different participants](https://fpf.tools/C.39:4.3.4.11), could parts of successes combine into failure?
+* [Could one action work in all the situations I cannot yet tell apart](https://fpf.tools/C.39:4.3.4.12)? Could a tool respond to a difference I cannot see? How could I change what I observe or escape a recurring difficulty? [What should I record now](https://fpf.tools/C.39:4.3.4.13) and [what can I find out later](https://fpf.tools/C.39:4.3.4.1)?
+* Before I commit, [which choices can I keep open together](https://fpf.tools/C.39:4.3.4.14)? [What could I no longer change and which means would I need](https://fpf.tools/C.39:4.3.4.15)?
 
 **From commands to functions.** Follow an *imperative* program from state to state. If each part finishes and its effect depends only on the incoming state, take that dependence as a *function*. Substitute the outgoing state of `f` for the input to `g`. A third part `h` gives `h(g(f(s)))` under either grouping. Compose before knowing `s`. Exchanging parts may change the result. Could you compose them to cancel an unwanted effect?
 
 Include missing inputs or hold them fixed. Preserve relevant effects, observations and failures. Reopen the commands at points of [intervention](https://fpf.tools/CMP.14:4.2). A revised step can expose the next to [new states](https://fpf.tools/CMP.16:4.4). [What must each part return?](https://fpf.tools/CMP.2:4.3)
 
-**From composition to invention.** Leave the connection open. Relate each part’s possible inputs to its outputs. What intermediate result could the first produce and the second use to finish, in the same circumstances and with the remaining resources? For a failure, hold the actions fixed and seek an explanation. An outcome beyond your control may give a possibility. To rely on it, secure it or provide for the others.
+###### C.39:4.3.4.16 - What can I work out before I choose?
+
+**From composition to invention.** Which two steps am I trying to connect? Leave their connection open. Relate each part’s possible inputs to its outputs. What intermediate result could the first produce and the second use to finish, in the same circumstances and with the remaining resources? For a failure, hold the actions fixed and seek an explanation. An outcome beyond your control may give a possibility. To rely on it, secure it or provide for the others.
 
 **Missing an operation?** Try one construction per use. What tells you which to apply? For a guarantee secure the result throughout the circumstances you cannot distinguish in time. If they demand incompatible actions, expose the difference, let the subject respond to it or redesign a use.
 
@@ -89407,7 +89415,7 @@ Include missing inputs or hold them fixed. Preserve relevant effects, observatio
 
 **Construction.** A *coupling* makes one change go with another. Build the match you would check at inspection into the way you make the parts. For one setting, choose once and make both parts to it. Or find an interaction that changes them together even when you cannot specify the value beforehand ([§5.5](https://fpf.tools/C.39:5.5)). To let the makers choose independently, you need to be able to make every allowed pairing and have it work. If one maker changes a part, what must follow?
 
-**Inquiry.** The very coupling that makes a method reliable can hide why it works. Keep the evidence and premises fixed. Could another contribution compensate for a change in the one you credit? If nobody has supplied rival explanations, invent them (B.5.2). Find a change to one operation that the other need not follow. Deduce what each explanation predicts for the same intervention and [where to observe a difference](https://fpf.tools/C.40:4.2). If two admissible accounts fit and disagree, the evidence leaves that prediction open. To show it is forced, exclude every rival answer. A bound may suffice.
+**Inquiry.** The very coupling that makes a method reliable can hide why it works. Keep the evidence and premises fixed. Could another contribution compensate for a change in the one you credit? If nobody has supplied rival explanations, invent them (B.5.2). Find a change to one operation that the other need not follow. Deduce what each explanation predicts for the same intervention and [where to observe a difference](https://fpf.tools/C.40:4.2.9). If two admissible accounts fit and disagree, the evidence leaves that prediction open. To show it is forced, exclude every rival answer. A bound may suffice.
 
 Could you separate the contributions without disturbing a premise? If you cannot, seek another consequence on which the accounts disagree. Which observations could still change your design? Could you make them in time? After a trial, what action can you rely on under the accounts that still fit?
 
@@ -89421,7 +89429,9 @@ Could you separate the contributions without disturbing a premise? If you cannot
 
 **Would success suffice?** Imagine using the result. If you can act on the same grounds throughout the remaining uncertainty, stop investigating for this purpose. You may still owe an explanation. Otherwise, which situations can share an action? Could you tell them apart in time, or change the action that made the distinction necessary?
 
-**When to switch.** Locate the first operation that would foreclose an alternative, lose evidence or make revision too late. What could alert you early enough to prepare and switch? With the same information and means, compare generating freely and testing with building directly from a requirement. What would each miss? Weigh the gain against the work of changing. To keep several options open, see *I found one way* below.
+**When to switch.** Locate the first operation that would foreclose an alternative, lose evidence or make revision too late. What could alert you early enough to prepare and switch? With the same information and means, compare generating freely and testing with building directly from a requirement. What would each miss? Weigh the gain against the work of changing. Which [options can stay open](https://fpf.tools/C.39:4.3.4.14)?
+
+###### C.39:4.3.4.8 - What can I invent with the operations I know?
 
 **How do I invent a starting operation?** Put two constructions side by side. Keep the operations that match. Where they differ, try leaving a place for an argument of the right kind. Where the same pair of alternatives recurs, try using the *same* argument. Now ask why those choices went together. What would go wrong if you varied one alone? What would become possible?
 
@@ -89463,6 +89473,8 @@ Change the expression. Can I recover the rule and the options that matter? If in
 
 Check applicability, **Claim scope (G)**, the system’s **Work scope** (A.2.6), performance and current evidence. What failed or remains open? Trace surprises (C.32.MWA). Rebuild what depended on a changed task and check fit again. If shared grounds fail, revisit the starting operations.
 
+###### C.39:4.3.4.9 - How would I notice a reason to revise a successful method?
+
 **Why do I keep devising the same kinds of methods?** On a fresh attempt notice what I dismiss or accept. What does a recurring feature [secure](https://fpf.tools/C.39:5.5)? Make it hard to provide. What difference do I expect first? Which outcome of one affordable trial would change my design or the evidence I seek?
 
 * Could the whole achieve what I demand of each part? [What did I rule out too early?](https://fpf.tools/C.39:4.3.4.5) Change a starting operation or how I combine them.
@@ -89482,11 +89494,19 @@ When testing combinations, [try a substitution](https://fpf.tools/C.39:4.3.4.5).
 
 **What might I miss if I carry on as usual?** Even if every answer is right, where do I exclude an alternative, commit all attempts or [lose the means to reconsider](https://fpf.tools/B.5.PI:4.1)?
 
-*What am I about to leave out? → What lets me do without it? → How could that change? → What would I then have to do differently? → How could I notice while I can still act? → What could I keep open until I know?*
+*What work can I now skip? → What lets me do without it? → How could that change? → What would I then do differently? → Where would I meet the first sign? → What must I still be able to do then? → If my answer stands, what should I watch now?*
 
 **Find the question.** What would justify a doubtful step? Undo in thought a correction, a choice made for me or a reliable precaution. What could go wrong first? Compare work where I would keep that move with work where I would change it. Finish “I need never look there because …”. Who varies what I assume? What do they try that I discard? If different contributions did the job, [could I do without all of them at once](https://fpf.tools/C.39:4.3.4.7)?
 
 **Invent a way to notice.** Cover the verdict. Could I tell from the work of keeping the result right? Change what I do or how I represent it. What relation do I see now? Did I create it? It can suggest a requirement. To say it held before, [find grounds that reach back before the change](https://fpf.tools/C.39:4.3.4.4). Vary the requirement too. What else can I see or build?
+
+**What work would I stop doing?** Before dropping a step, try to change its grounds while keeping its answer. In thought I might now recall a conclusion where I once worked out why it held. In writing I might replace several arguments with their common conclusion. Which doubt could arise in doing the old work? Would I still meet anything that could give me that idea? Even a full account I can consult on request may never give me a reason to consult it.
+
+**Work back from the last chance to revise.** Suppose I did get the idea. What would I have to recover, make or ask permission to do? When would I first lose that possibility? Now withdraw the suggestion. Where will the change first affect anything I still do? If only the omitted step could show it, try moving just that observation into an operation I still need. Follow the work forward. Can I [tell enough and still act](https://fpf.tools/C.44:4.2) on the same attempt? The very trial that reveals what to change may consume my only means of changing it.
+
+**What can I safely ignore?** Find sufficient grounds for leaving the step out. What could undo them, including changes that matter only together? Can I meet a sign of every such loss in time, or make the grounds hold? Include losing access to what I would need to revise. That alone can call for action while my conclusion still holds. If the sign comes too late, prepare earlier, retain the means or [devise a continuation that works either way](https://fpf.tools/C.39:4.3.4.12).
+
+When a reason fails, [try the remaining grounds](https://fpf.tools/B.5.RR:4.3). If they suffice, I can still skip the step. **What will now tell me to reconsider?** Will I already notice when those grounds give way? If so, keep that arrangement. Otherwise I could miss the very next loss. [Change how I search](https://fpf.tools/C.40:4.2.10) or [which sources I read](https://fpf.tools/C.39.SMS:4.6). An unforeseen change can defeat the argument for what I can ignore. Where could I look beyond it?
 
 **The agent can do it when asked. What was missing?** Had the agent already intended to act on that occasion? For [prospective memory](https://fpf.tools/A.15.8:4.2.1), follow the intention through the other work. Did the agent notice in time, recover the right action and check whether it was still due? Could it be done? Without a prior intention, what would let the agent discover the use? An AI agent can act on a prompt that supplies the choice. Who noticed, who remembered and who acted?
 
@@ -89496,7 +89516,9 @@ With few corrections, try the cue on fresh work. Look outside the occasions it p
 
 **Turn a check into a construction.** Could you make the assumption hold by design? To spare expensive tests seek an earlier sign, prepare before you can tell or find a response that serves either way. Count the cost of noticing, interrupting and resuming. Try the operation just before a familiar choice you settle too early. What can you build now? If a hint helped, predict where you will next need it and [learn to devise the question](https://fpf.tools/E.23.CDI:4.2.1).
 
-**Would I gain by changing paradigm?** Against the best available way (C.38), what could I now ask, invent or rule out? Could I settle something once for a family? What alternatives would I lose? Try the new expression, skill or tool with the old approach too. Compare preparation, invention, use, checking and revision. Count work to first success if one suffices. Weigh chances of success, what failure might teach, time and cost to resume. What cheap finding would change the choice? [Reassess after trying](https://fpf.tools/C.11.DUA:4.2).
+###### C.39:4.3.4.10 - Would I gain by changing paradigm?
+
+Against the best available way (C.38), what could I now ask, invent or rule out? Could I settle something once for a family? What alternatives would I lose? Try the new expression, skill or tool with the old approach too. Compare preparation, invention, use, checking and revision. Count work to first success if one suffices. Weigh chances of success, what failure might teach, time and cost to resume. What cheap finding would change the choice? [Reassess after trying](https://fpf.tools/C.11.DUA:4.2).
 
 **Combine approaches.** Can I build in a property I know how to prove or test, then check the others? A counterexample can show what to build in or [inherit together](https://fpf.tools/C.40:4.11.1).
 
@@ -89516,7 +89538,9 @@ Across tasks vary goals and means separately. Predict the first difference in wh
 
 When you can already develop the material by varying it, use C.40:4.11. For a missing operation on an expression, use A.6.3.RT.OE. When the difficulty lies in applying a successful construction again, C.39.RO develops the reusable operation.
 
-**I found one way. What freedom of choice would I lose by adopting it?** The following constructions develop that question for independent decisions, the design of an action and its evidence, and the choice of what to retain. Who can decide what, and what can they wait to learn? Can I prescribe one response, must I keep several ways available, or may someone still choose after part of the work is done?
+###### C.39:4.3.4.11 - What must we decide together?
+
+**I found one way. What freedom of choice would I lose by adopting it?** Who can decide what, and what can they wait to learn? Can I prescribe one response, must I keep several ways available, or may someone still choose after part of the work is done?
 
 Which ways of doing the job do you want to keep? Where could you intervene? At each point, what can you observe and what can you do? Include what you remember and any shared information you can use at that point. Consider all the circumstances in which you want to keep each way available. At each point, imagine allowing exactly the actions that occur there on the same evidence in at least one of those ways.
 
@@ -89536,7 +89560,9 @@ For example, suppose at least `q` of `n` colleagues must remain on duty and any 
 
 Check how the performer can use the connection in time, which outcomes the new arrangement allows and whether the work can still be completed. For a related choice in reasoning, ask where several arguments must use the same assumption and how you will keep track of it.
 
-**Design the action and the grounds for continuing together.** *What do I keep having to find out? Could I make the difference apparent, make it immaterial, or do some of each? What would I still owe about the way things were?*
+###### C.39:4.3.4.12 - Design the action and the grounds for continuing together
+
+*What do I keep having to find out? Could I make the difference apparent, make it immaterial, or do some of each? What would I still owe about the way things were?*
 
 Take the starts I cannot yet tell apart. Can I already finish and justify the result the same way throughout? If so, I can stop designing. Otherwise try one action available throughout. Follow each start through it. Keep **what I started with and what I can now do** together. Include changes in my own skills, what I can still observe and any grounds I must give. A list of starts and a separate list of results can lose which led to which.
 
@@ -89573,7 +89599,9 @@ Take two situations you still cannot tell apart. Could the same further changes 
 
 With one action you need no distinction to finish. You may still need evidence. [Can I change the action to dispense with the distinction?](https://fpf.tools/Library.Reference:7.3.3) Use failed attempts to design the observation (§4.3.4.2).
 
-**What can I prepare without knowing the answer?** I can give a note to myself the meaning of a **rule for finishing**. How many marks do I need? What else will I know at use, including what I remember?
+###### C.39:4.3.4.13 - What can I prepare without knowing the answer?
+
+I can give a note to myself the meaning of a **rule for finishing**. How many marks do I need? What else will I know at use, including what I remember?
 
 * Assume one decision, finite alternatives and freely assignable reliable marks with agreed meanings. Writing the mark changes nothing else about observations, actions or effects. For each early observation retain the possible combinations of circumstance and later observation.
 * **Can two or more early observations share a mark?** Pool their combinations. For each later observation find an action serving all remaining cases with that observation. With independent choices this constructs a rule or exposes a conflict. For a unique right answer see [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4). With fixed meanings test the rule the mark conveys. If marks can disappear, pool cases by what actually remains.
@@ -89595,7 +89623,9 @@ Cover all starts, assigning just one rule per mark. Select a covering pair and i
 
 **Return to the design.** With free relabelling, preparations can share a label wherever one rule finishes the job. Count distinct rules after trying to share them. Check that preparations can coexist where they share a setup.
 
-**Which choices can I keep open?** Who decides later, when does the choice bind and when will I learn it? For each preparation list the options I can still honour if I find out in time. Respect earlier commitments.
+###### C.39:4.3.4.14 - Which choices can I keep open?
+
+Who decides later, when does the choice bind and when will I learn it? For each preparation list the options I can still honour if I find out in time. Respect earlier commitments.
 
 * **With only partial information**, try a response to each signal, including silence at the deadline. Keep an option on this list only if the rule works whenever that option is chosen, including late signals. With further decisions work back from what remains possible after each outcome (§4.3.4.1). Try other rules and preparations.
 * **Compare the lists.** Keeping every option of another list and more wins on freedom alone. Cost, time or risk can favour a narrower one. If each offers something the other lacks, try to construct a preparation and rule serving both. [What can I settle once?](https://fpf.tools/C.39:4.3.4.4)
@@ -89621,9 +89651,11 @@ For a finite proposal remove options while failure persists. When each single re
 
 **Can I replace the arrangement?** For each offer I could make before, find one way to prepare and respond under the replacement that covers the whole offer. This suffices for every part and is necessary when I can promise the whole. Check just the offer required if fixed. If the successor cannot tell which offer was made, find one rule for all the possibilities.
 
-**What can I no longer change?** Work from the new conflicts instead. Include as commitments what to keep, what to change and what I must leave untouched. Keeping a result may allow a new rule. Keeping a rule fixes its response to the same input, even one never received.
+###### C.39:4.3.4.15 - What can I no longer change?
 
-* With the same meanings and background conditions, suppose any subset of a finite set of commitments may be requested and dropping one only relaxes the demand. Take a minimal conflict under the replacement. Could I honour those commitments together before? Constructing the old solution exposes the lost choice. Lifting any one of the commitments now suffices to meet the rest of that conflict.
+Compare what I can commit to under two arrangements. Start with the new conflicts. Include as commitments what to keep, what to change and what I must leave untouched. Keeping a result may allow a new rule. Keeping a rule fixes its response to the same input, even one never received.
+
+* With the same meanings and background conditions, suppose any subset of a finite set of commitments may be requested and dropping one only relaxes the demand. Find a request that no available method can meet under the replacement. [Drop commitments while failure persists](https://fpf.tools/C.39:4.3.4.14). When removing any one would restore feasibility, I have a **minimal conflict**. Could I honour those commitments together before? Constructing the old solution exposes the lost choice. Lifting any one of the commitments now suffices to meet the rest of that conflict.
 * If every such conflict already failed before, I lost nothing in this range. Any lost request would contain one and its old solution would cover that part. Reverse the comparison to discover a new opportunity. With restricted requests look for an allowed, formerly feasible request containing the conflict. Recheck the argument if changing the offer changes what I learn or can do.
 
 **Which means must I keep?** Take a finite family of lists for each arrangement. I can retain any subset of the same means. Suppose each arrangement works exactly when I retain at least one member of each of its lists. Losing a whole list is a conflict.
@@ -89787,7 +89819,7 @@ If all pairs are marked, pick any two possibilities and use their solution. On e
 * **Rebuild something I can work on.** To reuse a fixed procedure, which inputs would ensure an acceptable result? Which can I build from the account? To commit to one input in advance, find one that serves every promised request. To rule this out, find a defeating request for each candidate. Could I wait and build a different input for each request?
 * **What can I prepare even for changes I haven’t thought of?** Build any permitted source that yields the summary I have. Even for a new revision, if [all sources yielding this summary give the same result](https://fpf.tools/C.29.1:4.4), applying the revision to this source gives that result too. I still need evidence for what actually happened.
 
-Can I [express one construction for all the accounts I might get](https://fpf.tools/C.39:4.3.4.5) and carry it out in time? Include the right to use the result, the effects of making it and [the choices still to come](https://fpf.tools/C.40:4.12.1). To find a revision I lost, [work back from choices that now conflict](https://fpf.tools/C.39:4.3.4).
+Can I [express one construction for all the accounts I might get](https://fpf.tools/C.39:4.3.4.5) and carry it out in time? Include the right to use the result, the effects of making it and [the choices still to come](https://fpf.tools/C.40:4.12.1). To find a revision I lost, [work back from choices that now conflict](https://fpf.tools/C.39:4.3.4.15).
 
 **What should I learn?** Try the same method on fresh work of comparable difficulty with and without the arrangement. If it brings a move to mind, can I devise it myself? If I recognise the move but cannot perform it, practise or change means. If its effect disappears before use, change what preserves it. [When is one explanation enough?](https://fpf.tools/Library.Reference:7.3.3.4) [Who can still revise the search?](https://fpf.tools/Library.Reference:9.1.1.1)
 
@@ -89799,7 +89831,7 @@ Can I [express one construction for all the accounts I might get](https://fpf.to
 
 **When each change seems to need the other**, what must wait?
 
-* **Making.** If neither can start without the other’s product, postponing judgement cannot help. Obtain the part needed first, leave room for the rest or [make both together](https://fpf.tools/C.39:4.3.4). Planning a fit still leaves it to be made.
+* **Making.** If neither can start without the other’s product, postponing judgement cannot help. Obtain the part needed first, leave room for the rest or [make both together](https://fpf.tools/C.39:4.3.4.16). Planning a fit still leaves it to be made.
 * **Use.** If only use requires a fit, prepare each separately and admit both together. Protect ongoing uses. A condition binding from the start must hold throughout.
 * **Justification.** Conjectures can suggest each other. For independent grounds, what could I observe or deduce without assuming the other? A provisional choice can suggest [where to look](https://fpf.tools/C.39.SMS:4.6). Revisit it afterwards.
 
@@ -90316,6 +90348,8 @@ Material development also has a different immediate operation. C.40 can begin wi
 ### C.39:11 - SoTA-Echoing
 For construction and connection beyond retrieval, compare operations and assumptions. [Stacey et al. (2025), §§2.4 and 4.4](https://doi.org/10.1017/dsj.2025.9) explain method knowledge as explicit how-to knowledge that connects inputs, reasoning and outputs while relying on its users and context. **Adapt** that connected explanation in §§4.3 and 4.5; keep the FPF distinctions among Method, description and Work. The source's situated method-in-use terminology is not adopted as an identification of these objects.
 
+**When can I leave work out?** In incremental builds, [Curtsinger and Barowy, *Riker* (2022), on forward build systems](https://www.usenix.org/system/files/atc22-curtsinger.pdf#page=4), include dependencies on absence. In §4.3.4.9 ask what the last decision relied on finding absent. What would tell me if it appeared? Repeating the work may recover an answer. It may be too late to recover the means of revising it.
+
 [OMG Essence 2.0 beta2](https://www.omg.org/spec/Essence/2.0/Beta2/PDF) is a concrete alternative when practices represented in its language can be composed using its common elements and merging rules. **Use** such qualified domain machinery where it answers the receiving problem. The general branch here also permits independently sourced operations and ordinary descriptions; their shared words or source units do not establish valid Method composition.
 
 [Ralyté, Koutsopoulos and Stirna (2025, published online)](https://doi.org/10.1007/s10270-025-01304-2) distinguish correctness of a modeling method, fit to its domain and practical worth. **Adapt** those different questions in §4.5, without requiring separate studies or making a modeling-method procedure universal. [Cash, Daalhuizen and Hekkert (2023)](https://doi.org/10.1016/j.destud.2023.101204) supplies the complementary connection from need and development decisions to content and claims; an end-result test alone can leave those grounds missing. Neither source establishes the effectiveness of the studio construction.
@@ -90658,11 +90692,11 @@ Count actual replacements separately from possible savings. Charge the argument,
 
 **Can I still revise one school’s contribution?** Which claim do I want to keep? Which other conclusion should I be able to challenge? Separate a change in evidence, withdrawal of the inference rule and loss of the right to edit that rule. In the last case the rule still operates. Before combining explanations, keep a way to vary each independent ground. If a second argument masks the difference, [find conditions under which the first matters](https://fpf.tools/B.5.RR:4.3.1).
 
-**Try this on the synthesis itself.** Keep the finding that a comparison distinguishes two methods. Withdraw the attribution of that comparison to the practitioner. The outcomes can still establish the difference even if someone else supplied the comparison. If an entry credits or withholds both together, I cannot express that revision in the entry. [Could I make and justify it before](https://fpf.tools/C.39:4.3.4)? Can I still do it from what remains?
+**Try this on the synthesis itself.** Keep the finding that a comparison distinguishes two methods. Withdraw the attribution of that comparison to the practitioner. The outcomes can still establish the difference even if someone else supplied the comparison. If an entry credits or withholds both together, I cannot express that revision in the entry. [Could I make and justify it before](https://fpf.tools/C.39:4.3.4.15)? Can I still do it from what remains?
 
 A reviewer can now ask who first proposed the comparison. Recode what the published evidence distinguishes. Reopen the search if it required the author of the comparison to be the one who performed it. To give the practitioner that choice, keep the rival explanations and withhold the proposed comparison. What evidence could favour one? Can the practitioner devise a way to obtain it? One separation changes both the search for evidence and the design of the activity. It leaves authorship of the earlier work to be established from its records (§4.6).
 
-**Does a new dependence matter?** For a finite collection of sources, find each conclusion’s [minimal losses of sources](https://fpf.tools/B.5.RR:4.3.1) that defeat all its proofs. With reusable evidence, independent withdrawals and proofs that survive additions, these are the [lists to meet](https://fpf.tools/C.39:4.3.4). Set aside all sources on one new list. If every required finding still follows the old way, recover the missing argument or qualify the replacement.
+**Does a new dependence matter?** For a finite collection of sources, find each conclusion’s [minimal losses of sources](https://fpf.tools/B.5.RR:4.3.1) that defeat all its proofs. With reusable evidence, independent withdrawals and proofs that survive additions, these are the [lists to meet](https://fpf.tools/C.39:4.3.4.15). Set aside all sources on one new list. If every required finding still follows the old way, recover the missing argument or qualify the replacement.
 
 One proof may do. For a choice recover each route, its evidence and permissions. Where more permissions can only help, cover the minimal sufficient bundles in a finite list. Can practitioners recognise and use the route in time? What if a partner first needs a contribution no other school asked for?
 
@@ -90718,7 +90752,7 @@ If choosing training tasks belongs to each method, let it choose and count the c
 
 **How far does the argument reach?** Compare the tasks found with those practitioners face. Justify coverage, overlaps and choices left open. One construction can show feasibility. Exclusion needs grounds for the class.
 
-**Could practitioners act?** A guarantee needs [one move across indistinguishable cases](https://fpf.tools/C.39:4.3.4) and the same test at later choices. Could timely information let a service [reuse codes](https://fpf.tools/B.5.MPC:5.1) or a technician [wait for a course](https://fpf.tools/E.23.CDI:4.2.1)? What depends on command geometry or course dates? Under risk, consequences, grounds for likelihoods and acceptable exposure may warrant another action.
+**Could practitioners act?** A guarantee needs [one move across indistinguishable cases](https://fpf.tools/C.39:4.3.4.12) and the same test at later choices. Could timely information let a service [reuse codes](https://fpf.tools/B.5.MPC:5.1) or a technician [wait for a course](https://fpf.tools/E.23.CDI:4.2.1)? What depends on command geometry or course dates? Under risk, consequences, grounds for likelihoods and acceptable exposure may warrant another action.
 
 **What did we lose?** Separate results recovered on old grounds, claims to correct and contributions left outside. What question would bring one back?
 
@@ -90746,7 +90780,7 @@ In [knowledge accumulation](https://fpf.tools/Library.Reference:9.1.1.1) a devel
 
 **Try entering the argument twice.** Given one practitioner’s findings, which answer from the other field could change the decision? Starting with that answer, how could its author discover the use? Preserve this dependence when shortening.
 
-**How could I have found the other school?** Pick a verb. What does it assume? [Work back from a correction](https://fpf.tools/C.39:4.3.4) to what you could notice earlier. Even on success, who varies what you take as fixed or sees a consequence you miss ([§4.3](https://fpf.tools/C.39.SMS:4.3))?
+**How could I have found the other school?** Pick a verb. What does it assume? [Work back from a correction](https://fpf.tools/C.39:4.3.4.9) to what you could notice earlier. Even on success, who varies what you take as fixed or sees a consequence you miss ([§4.3](https://fpf.tools/C.39.SMS:4.3))?
 
 *What did I choose? → Which rival still fits? → Where would we disagree? → What could tell against either? → How would I notice? → Where could I look?* [Find or make the comparison](https://fpf.tools/C.39:4.3.4.5) (§4.6, B.5.WN §4). Could both methods always agree? Derive what selection fixes for parts and whole. For attribution seek contemporary evidence. If time runs out, [seek an earlier sign or one move for both](https://fpf.tools/C.39:4.3.4.1). Would sentence order preclude joint action?
 
@@ -90778,7 +90812,11 @@ Teach how you found the question. To observe discovery give access to the origin
 * **Change the selection.** In *critical interpretive synthesis* let the work change the question. Did I exclude studies where practitioners set their own requirements? Reopen exclusions and seek contrary evidence.
 * **Change both.** Where could one achievement occur without another always credited with it? Seek work there and try the new reading. Recoding can miss the work. Wider search can still hide the achievement. Revisit both schools’ exclusions. Keep their grounds or search afresh.
 
-**What should make me reopen the search?** What could change my categories or eligibility, including who assigned the work? Where could I notice it **before** applying either? Consult an independent source, inspect rejects or change initial selection. Allow for recovery when [choosing what to notice](https://fpf.tools/C.44:4.2.1). If too late, keep the material at hand.
+**What should make me reopen the search?** What could change my categories or which reports qualify? Where would I notice that before classifying or excluding a report? [What work did the synthesis let me stop doing](https://fpf.tools/C.39:4.3.4.9)? Which school’s question used to arise in that work? Where could I now notice a reason to ask it?
+
+* A review of outcomes may omit accounts of how the task was set. In a synthesis about devising methods, those accounts may tell me who supplied the very choice I attribute to the practitioner (§4.2.1). Could I discover this from anything the review still selects? Look before the omission, in another source or in the work that uses the result. If the old search could never retrieve such accounts, change it and search earlier work too.
+* Turn the question back on my own selection. Which distinctions did my search terms already supply? Had I searched by what the practitioner was trying to do, which other school might have suggested a different division of the work? Try its terms on my sources and mine on its sources. Which operation could I now derive for both?
+* If the conclusion survives on other grounds, [will I notice when those give way](https://fpf.tools/C.40:4.2.10)? The same result can now depend on who set the task. Where would I encounter a change of assignment while I can still recover the reports, revise the attribution and change the method? If too late, secure access earlier or keep the material at hand. [Allow time to use it](https://fpf.tools/C.44:4.2.1).
 
 **Could I have stopped earlier?** What would I miss under the old decisions? Change the question. Could equal verdicts hide differences in eligibility affecting the conclusion or grounds? Recover evidence or reopen the unresolved group. Stop where it makes no difference. Reassess stopping rules calibrated on old verdicts.
 
@@ -90788,7 +90826,7 @@ Teach how you found the question. To observe discovery give access to the origin
 * **Which report should I reopen?** I may know of an exception yet be unable to locate it. If I can reopen just one report, consider each available one. Could it fail to decide the issue on a reading still compatible with this account? If every choice can fail, could I do better before? Which intermediate translation still told me where to look? Keep enough to choose in time, consult more sources or devise a different comparison.
 * **What loss have I overlooked?** [Find readings now possible together](https://fpf.tools/C.39:4.3.5) that no earlier account left open together. For each, which attribution becomes indefensible? Could I always defend at least one of these claims before, perhaps a different one each time? If so, and each now faces an unresolved objection, I have lost a choice. Verify the readings and the need in the school.
 
-**Who discovered the question?** Start before the index, selection or suggestion (§4.2.1). Supplying a pair settles which to try but can leave judgement open. Use sufficient reports, reopen exclusions or [find where the achievements could come apart](https://fpf.tools/C.39.SMS:4.2). If no study made the comparison, [design an opportunity](https://fpf.tools/C.39.SMS:4.6.1) that leaves the choice open. This can [suggest a source](https://fpf.tools/C.39:4.3.4). For authorship recover evidence of that earlier work (§4.2), correct attributions and [restore the choice](https://fpf.tools/C.39:4.3.4.3). [Follow the turn from review to design](https://fpf.tools/C.39.SMS:5.1).
+**Who discovered the question?** Start before the index, selection or suggestion (§4.2.1). Supplying a pair settles which to try but can leave judgement open. Use sufficient reports, reopen exclusions or [find where the achievements could come apart](https://fpf.tools/C.39.SMS:4.2). If no study made the comparison, [design an opportunity](https://fpf.tools/C.39.SMS:4.6.1) that leaves the choice open. This can [suggest a source](https://fpf.tools/C.39:4.3.4.9). For authorship recover evidence of that earlier work (§4.2), correct attributions and [restore the choice](https://fpf.tools/C.39:4.3.4.3). [Follow the turn from review to design](https://fpf.tools/C.39.SMS:5.1).
 
 **Can I revise either method separately?** Change categories during an exclusion, then readmit. Reverse the order. Recoding only what I have can restore an obsolete judgement. Recode exclusions too or retain access and apply the current reading on return. Revisit dependent conclusions. If reading changes the question, reopen selection.
 
@@ -90942,6 +90980,8 @@ Practitioners gain several ways into one argument. They can revise a particular 
 A method makes some choices and relies on others. Each school may have good grounds for fixing a different part of the problem. Making those choices available to one another can turn a premise of one method into a design question for another. Their dependence then explains both how the earlier methods succeeded and how to act when their original conditions change. Applying this reasoning to the choice of source material itself lets an author revise the way the synthesis was built.
 
 ### C.39.SMS:11 - SoTA-Echoing
+
+**Reopening the search.** When eligibility widens, [Hodder and colleagues, *Cochrane Handbook* (2026), §21.3.1.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21), recommend reconsidering the search strategy, including retrospective search where necessary. In §4.6 also ask how a contribution excluded under the old question could first suggest the wider one.
 
 [Kitcher, *Explanatory Unification*](https://web.mit.edu/bskow/www/215-S12/kitcher_explanatory-unification.pdf#page=12), pp. 519–522 and 527–528, examines how the form of an argument and restrictions on substitution contribute to unification. Section 4.3 asks who can establish a restriction or arrange for it to hold. [Weiskopf, *Trading Evidence*](https://doi.org/10.1017/psa.2025.14), §§4–6, shows how models support the use of data from another field while the explanations can remain distinct.
 
@@ -93709,7 +93749,9 @@ Several variations can share one pass when they answer the same local question a
 
 *What succeeded? → What kept it working? → Where would we have seen a difference? → How could we bring it out? → What shall we change in the way we generate or judge variants? → What could that hide? → Who can try another way and teach others to do so?*
 
-**What passes between attempts?** A *variant* can be a construction or explanation. “Always works” and “usually works” are different *hypotheses* about one construction. Runs with identical outcomes are separate *trials* (A.15.1). Grounds connecting an outcome to a claim make it *evidence* (A.10). Trace actual use (A.22 §4.1). One failure can supply material for two revisions. A technique can spread without its rationale or be rediscovered independently.
+**What passes between attempts?** A *variant* can be a construction or explanation. “Always works” and “usually works” are different *hypotheses* about one construction. Runs with identical outcomes are separate *trials* (A.15.1). Grounds connecting an outcome to a claim make it *evidence* (A.10). One failure can supply material for two revisions. A technique can spread without its rationale or be rediscovered independently.
+
+**Who used what?** [Work back from the action](https://fpf.tools/A.3.1.MR:4.2.1). What reached the performer before the choice? Where would following a suggestion and judging for oneself lead to different actions? Seek the first attempt before correction and [grounds for actual reliance](https://fpf.tools/A.10:4.6). To find missed occasions, start before selection. Which could leave no trace among the results?
 
 **Where can I find a new question?**
 
@@ -93717,6 +93759,8 @@ Several variations can share one pass when they answer the same local question a
 * Given a variation, [carry the old test through it](https://fpf.tools/B.5.QD:4.2.2). Which old successes might now part company? [Make prediction the new task](https://fpf.tools/C.40:4.6).
 * Given tomorrow’s test, [work back through the change](https://fpf.tools/C.39:4.3.4.4). Which property of the parent would settle the result? Select for it where justified. Could we build it into generation? What would we lose the chance to see?
 * Given several successes, [what did I receive ready-made](https://fpf.tools/C.39:4.3.4.7)? What if I had to devise it? [Which records should I keep](https://fpf.tools/C.40:4.2.6)?
+
+Can I [devise a test from successes](https://fpf.tools/C.40:4.2.9), [learn from uncertain observations](https://fpf.tools/C.40:4.2.8) or [keep what a new comparison could require](https://fpf.tools/C.40:4.2.7)? If an option disappeared, [could I still make it and would it pass](https://fpf.tools/C.40:4.2.10)?
 
 **When scores improve but the work does not**, seek a false success and a useful reject. What would a better test reward?
 
@@ -93733,7 +93777,9 @@ A singer follows the cue or recalls the usual starting pitch. The predictions ag
 
 Separate the Pareto front of undominated contenders from the diversity archive. Choose features by what we could generate or learn. Decide separately what to keep, develop and try next (C.18, C.19, §4.12).
 
-**Which contrasts can we still show?** Group usable variants by what the comparison holds fixed ([C.39.SMS §4.2](https://fpf.tools/C.39.SMS:4.2)). Take one finite group. Suppose a variant qualifies if its score meets or exceeds a threshold chosen later. Scores can tie. To preserve every value of a feature above every threshold keep one representative of each maximal score **within each value** ([C.29.PO §4.2](https://fpf.tools/C.29.PO:4.2)). Every qualifying variant then has a substitute at least as good with that value. The same argument works for test results in [A.15.9 §4.3](https://fpf.tools/A.15.9:4.3). Fewer failures in the sense of set inclusion give a higher score.
+##### C.40:4.2.7 - Which contrasts can we still show?
+
+Group usable variants by what the comparison holds fixed ([C.39.SMS §4.2](https://fpf.tools/C.39.SMS:4.2)). Take one finite group. Suppose a variant qualifies if its score meets or exceeds a threshold chosen later. Scores can tie. To preserve every value of a feature above every threshold keep one representative of each maximal score **within each value** ([C.29.PO §4.2](https://fpf.tools/C.29.PO:4.2)). Every qualifying variant then has a substitute at least as good with that value. The same argument works for test results in [A.15.9 §4.3](https://fpf.tools/A.15.9:4.3). Fewer failures in the sense of set inclusion give a higher score.
 
 **What if any contrast will do?** With totally ordered scores keep a winner and the best variant with a different feature value, if any. The two highest scorers could agree. Whenever two values qualify, at least one differs from the winner’s. The retained alternative scores at least that high.
 
@@ -93745,7 +93791,9 @@ Visit the distinct scores from greater to lesser, in either order for incomparab
 
 Lower and incomparable scores cannot help here. Higher scores already have to preserve their answers. Taking their union fixes what they can supply here. This proves minimality, score by score. Every other threshold takes a union of these answers too. So teams can merge just their archives and repeat the reduction. A withdrawal, changed grouping or new scoring rule can require material we dropped.
 
-**Which trial next?** If equal A readings always imply equal B readings of the same unknown, each A reading determines its B reading (C.39.SMS §4.3.1). Can we get A and derive B in time at no greater cost than B alone? With other effects equal, that makes A sufficient for every decision B could inform. If B alone supplies material for variation, reconsider both and their combinations (C.19 §4.2, C.11).
+##### C.40:4.2.8 - Which trial next?
+
+If equal A readings always imply equal B readings of the same unknown, each A reading determines its B reading (C.39.SMS §4.3.1). Can we get A and derive B in time at no greater cost than B alone? With other effects equal, that makes A sufficient for every decision B could inform. If B alone supplies material for variation, reconsider both and their combinations (C.19 §4.2, C.11).
 
 **When observations are uncertain.** If two models predict identical distributions of observation histories under each available policy, those observations cannot favour either over the other. Different distributions allow evidence without ensuring a verdict. In **active inference** a policy shapes what we can learn. Are we inferring states, learning parameters or comparing models? After observing the result, what can we update? What survives a reset? A model that predicts observations need not give us a way to invent a rival.
 
@@ -93755,7 +93803,7 @@ For a [one-step comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC8956124/) f
 
 Here `q(s)` and `q(o)` are the marginal sums and `C` a fixed positive preference distribution. Sum over those entries to get mutual information plus expected log preference. With just these terms a larger sum means lower approximate expected free energy.
 
-Take the two hypotheses about the singer as equally probable states. Suppose the singer follows one rule exactly and we observe the starting pitch. Giving the customary cue yields pitch x either way. Cueing a different pitch y reveals the state, gaining ln 2. The change in expected log preference is `½ ln(C(y)/C(x))`. With these terms alone, the revealing trial wins exactly when `C(y) > C(x)/4`. If the aim is simply to start together on x, giving x can settle the matter without identifying the rule.
+Suppose a singer follows the cue exactly or recalls the customary pitch x regardless of the cue. Give the two rules equal prior probability. Observe the starting pitch. Giving the customary cue yields pitch x either way. Cueing a different pitch y reveals the state, gaining ln 2. The change in expected log preference is `½ ln(C(y)/C(x))`. With these terms alone, the revealing trial wins exactly when `C(y) > C(x)/4`. If the aim is simply to start together on x, giving x can settle the matter without identifying the rule.
 
 **What can we discard?** Under one policy two models give probabilities p(x), q(x) for finitely many records after selection. Omit records impossible under both. A group preserves the likelihood ratio exactly when its pairs are proportional. Summing proportional pairs preserves their ratio. Otherwise one report would need different ratios (C.29.1 §4.4).
 
@@ -93763,7 +93811,17 @@ Test `p(x)q(y) = p(y)q(x)` against one member y per group. If a new policy or ri
 
 Read the result back in engineering. Two failures can favour one model by the same factor. Save just the factor and we may lose both inputs to the next construction.
 
-**When every attempt looks familiar.** *What do we keep fixed? → Who could vary it? → What could we now build or ask? → Who could try it? → Would that be worthwhile? → What must we generate, recognise and retain?*
+##### C.40:4.2.9 - How do I invent a test when I have seen only successes?
+
+*What do we keep fixed? → Who could vary it? → What could we now build or ask? → Who could try it? → Would that be worthwhile? → What must we generate, recognise and retain?*
+
+**What always came together?** A task and a prompt can both suggest the right answer. Or a later correction can make either answer look right.
+
+What if no single shortcut was supplied every time? [Find a group](https://fpf.tools/C.39:4.3.4.7) from which at least one was. Could I still succeed with **none** of those supplied? Where we used to receive a test or rivals, try devising both (§4.6). What could reach trial and what could it tell us (§4.2.1)? Keep the requirements for success.
+
+* **Exchange partners.** Take two successful pairings with different responses. Keep one contribution from the first and borrow its companion from the second. Dependence on the first alone predicts the first response, dependence on the second alone the second. One exchange separates those predictions if feasible, with the relevant background fixed and the responses distinguishable. If neither fits, investigate their interaction. An exchange may itself break a necessary connection. To explain the earlier success, establish that the revealing response survives the intervention. Keep a necessary pairing or [develop interchangeable partners](https://fpf.tools/C.40.OD:4.9).
+* **Find the correction.** Where could the responses first differ? Observe there or follow the difference to a later effect. Even with one success, what kept it from going wrong? Try predicting the **work of keeping it right** (§4.2.5). A cue can teach the answer during the test ([C.36.RP §4.4](https://fpf.tools/C.36.RP:4.4)).
+* **Build the trial.** Start with a reply one account excludes. What could elicit it under the other? Check the move under both accounts, including whether you could choose it before knowing which holds. Which parent allows that change? Which filter could stop it? For uncertain replies [compare what we can learn](https://fpf.tools/C.40:4.2.8).
 
 **From invention to a new problem.** Transposition preserves intervals. Could groups with different ranges sing a piece together? In *C–K design theory* this is a concept while the answer remains open. Add a property. Each group keeps its part (C.40.CD).
 
@@ -93771,13 +93829,7 @@ For each part find the lowest and highest feasible shifts in whole semitones. If
 
 **Return to selection.** Fidelity to the original key could exclude the only workable arrangement. A winning key alone cannot guide reassignment. Pass on ranges or how to establish them. Can the arranger generate the alternatives? Distinguish improving a variant, enlarging a repertoire and changing how to improve either (C.18 §4.3a, C.40.NP, C.40.OD).
 
-**How do I invent a test when I have seen only successes?** What always came together? A task and a prompt can both suggest the right answer. Or a later correction can make either answer look right.
-
-What if no single shortcut was supplied every time? [Find a group](https://fpf.tools/C.39:4.3.4.7) from which at least one was. Could I still succeed with **none** of those supplied? Where we used to receive a test or rivals, try devising both (§4.6). What could reach trial and what could it tell us (§4.2.1)? Keep the requirements for success.
-
-* **Exchange partners.** Take two successful pairings with different responses. Keep one contribution from the first and borrow its companion from the second. Dependence on the first alone predicts the first response, dependence on the second alone the second. One exchange separates those predictions if feasible, with the relevant background fixed and the responses distinguishable. If neither fits, investigate their interaction. An exchange may itself break a necessary connection. To explain the earlier success, establish that the revealing response survives the intervention. Keep a necessary pairing or [develop interchangeable partners](https://fpf.tools/C.40.OD:4.9).
-* **Find the correction.** Where could the responses first differ? Observe there or follow the difference to a later effect. Even with one success, what kept it from going wrong? Try predicting the **work of keeping it right** (§4.2.5). A cue can teach the answer during the test ([C.36.RP §4.4](https://fpf.tools/C.36.RP:4.4)).
-* **Build the trial.** Start with a reply one account excludes. What could elicit it under the other? Check the move under both accounts, including whether you could choose it before knowing which holds. Which parent allows that change? Which filter could stop it? For uncertain replies compare the evidence as above.
+##### C.40:4.2.10 - Where did an option disappear and how could we get it back?
 
 **What to keep and what to pass on.** Work back from the next choice. Timely regeneration can replace storage where the new result will do. A copy may suffice for redesign while a customer needs the very item tested. Try proposed losses [together](https://fpf.tools/Library.Reference:1.1.7).
 
@@ -93792,6 +93844,15 @@ What could losing a method cost? For costs linear in one weight on two workloads
 **Where did an option disappear?** [Who competed](https://fpf.tools/C.40:4.8.4)? Do we need any satisfactory answer, a particular one or a choice of continuations (C.22.1:9)? An editor may reach every position while preserving a relation we need to vary. Can we meet the requirements while changing one contribution alone? Even if everything passes, [look for a missing edit and a change the tests could miss](https://fpf.tools/B.5.QD:5.3). Check conflicts sharing decisions (B.5.QD.CF §4.3). A refusal naming an incompatible pair can guide the next child (§4.11.1). Does its proof tell us where to intervene (C.39.RO §4.6)?
 
 **Could two obstacles hide each other?** Inspect what the generator offers before filtering. Can we recover a withheld variant? If the construction itself excludes it, change the operation (§4.11) or generator. Independently give the examiner a suitable variant. If none is at hand, examine their rules separately. Could a design [break a rule of either method yet meet the requirements](https://fpf.tools/C.39.SMS:4.4)? A fruitless sample leaves this open.
+
+**Can I stop generating a whole family?** Find a requirement every member must meet and a property that makes meeting it impossible. Establish the property for all starting variants and [show why each allowed construction preserves it](https://fpf.tools/C.39:4.3.4.8). Include borrowing from another family. If the exclusion holds, where could a change to the requirement or to construction first show up? It need never appear among survivors.
+
+**Which changes should I watch?** Suppose a proposal qualifies exactly when it passes every applicable check. Begin with the proposals already examined. For each reject pick one failure. Several rejects may share a reason. While those failures remain applicable and decisive, every reject still fails. Any newly eligible proposal must have lost its chosen reason.
+
+* At a change, inspect the proposals that lost that protection. Could another check still rule one out? Establish it on the current proposal. Would I already notice its loss? If necessary, change what I watch even if the verdict stands. Changes to unwatched checks can have accumulated. If none rules it out and some remain open, settle them before admission. Deal separately with new proposals and changes that could disqualify a survivor.
+* Can we [find out in time](https://fpf.tools/C.39:4.3.4.9) **and** still recover the proposal, test it and put it to use? If we rely on being able to regenerate it, what could take that away? Before losing the last suitable parent, keep a substitute, make the variant or reconsider dropping it. Compare that work with repeating the search.
+
+This settles eligibility for the stated checks. A newly eligible rival may change the ranking of the rest. What if the missing proposal would have suggested a **new check**? Look for a difference the reasons for exclusion ignore. Vary it in a rejected proposal. Could that change what we should reward? [Try the pairing that both selections hid](https://fpf.tools/C.40:4.6).
 
 With stock at most a metre wide, a generator varying only a single sheet’s width cannot span two metres. An estimator rejecting every joint would discard even a sound assembly supplied directly. Permit joining two metre-wide panels and admit joints that passed the required load test. Neither change alone suffices. A weak joint tests the load check. A requirement for a continuous sheet rules out the substitution.
 
@@ -93820,7 +93881,7 @@ Given only the outcomes, these individual trials are necessary if booked in adva
 **How do I change the selection?** Use the known rules or choose one revision that works for every installation consistent with the outcomes. I can replace a whole rule without reading it. Count that intervention even if the answers match. I can prescribe answers independently across editable steps and their rows.
 
 1. **Mark** every row needed by a required case, separately from the old underlines. Each step that could refuse a marked row must change. With only outcomes any row without an underline could refuse. If any such step is fixed, the guarantee fails. Otherwise replace each of these rules by [passing just the marked rows](https://fpf.tools/E.13:4.5.1).
-2. For each forbidden case surviving those replacements, could all its unchanged rows pass together? Use T above if needed. If so, list the remaining editable steps where it has an **unmarked** row. An empty list rules out the revision. [Different required cases can force its passage](https://fpf.tools/C.39:4.3.4).
+2. For each forbidden case surviving those replacements, could all its unchanged rows pass together? Use T above if needed. If so, list the remaining editable steps where it has an **unmarked** row. An empty list rules out the revision. [Different required cases can force its passage](https://fpf.tools/C.39:4.3.4.11).
 3. Change at least one step on every list, again passing just the marked rows. These steps already passed all marked inputs under every possible old rule. Each change can only stop more cases. Conversely, miss a list and some compatible old rules pass that case at every unchanged step. Every replacement on its path must pass it to retain the required cases.
 
 **Which permissions suffice?** Give each compulsory step a singleton list. For a feasible revision only the steps listed alone are indispensable. For any other step every list has an alternative. One change may serve several lists. Try sets in increasing size until one meets all lists (B.5.QD.CF §4.3). For an unknown next choice use §4.2.3, for a response to findings §4.2.4.
@@ -93930,7 +93991,7 @@ Suppose I need at least one of two reports. Each of two proposals keeps a differ
 
 **Which permissions suffice?** Start with known rules on both sides. Learn the target before setting the rules. Each permission lets me set every row of a step independently or leave it alone. Freeze other steps at their actual settings.
 
-* With ordinary vetoes on both sides, to recover **all** the original selections, use the old P and the selections left by one refusal as targets. Require each target exactly. Collect the permission lists of §4.2.1 across the targets. An impossible target defeats transfer. Meet every list. I buy the rights once and can exercise them differently for each request. Compare two such offers by [setting aside the rights on one list](https://fpf.tools/C.39:4.3.4).
+* With ordinary vetoes on both sides, to recover **all** the original selections, use the old P and the selections left by one refusal as targets. Require each target exactly. Collect the permission lists of §4.2.1 across the targets. An impossible target defeats transfer. Meet every list. I buy the rights once and can exercise them differently for each request. To compare offers with freely selectable rights, [find a new list containing no whole old list](https://fpf.tools/C.39:4.3.4.15). Can I retain everything outside it? That would meet all the old demands and miss this one. For rights sold together test the available combinations.
 * **Which choices disappear if a rule freezes?** For specified rights recompute P and the refusal groups on each side. Keep track of which step could make each refusal even when another could replace it today (B.2.3 §5.2).
 * **Invent a request that exposes the loss.** Take an old selection the replacement cannot deliver. If a new fixed rule blocks a required case, ask to keep just that case. Otherwise take one unwanted case forced through. For each editable step keep one required case forcing passage at that input. Ask to keep those cases and bar the unwanted one. The old selection still works. The replacement cannot oblige. Which step needs a new distinction or permission (§4.2.4)?
 
@@ -94028,7 +94089,7 @@ If credit cannot be divided, try the joint source as a unit on both sides or kee
 
 **I may want to question a different contribution tomorrow.** [What came ready](https://fpf.tools/C.39:4.3.4.7) on each attempt? For comparable attempts with complete records ask only “Did any attempt achieve at least these things with none of those contributions supplied?” Take any subsets, even empty ones, of fixed lists of achievements and contributions.
 
-* Use the [threshold argument](https://fpf.tools/C.40:4.2) for two sets. Score each attempt by **what it achieved** and **what had not been supplied by the time of the choice**. One score covers another if both its sets include the corresponding sets of the other. In a finite collection keep one record per distinct [maximal score](https://fpf.tools/C.29.PO:4.2). Every score is covered by one of these. Each is indispensable if we keep only original records. Ask for both its sets in full. Only that score qualifies. Merge reduced collections and trim again since any witness comes from one of them.
+* Use the [threshold argument](https://fpf.tools/C.40:4.2.7) for two sets. Score each attempt by **what it achieved** and **what had not been supplied by the time of the choice**. One score covers another if both its sets include the corresponding sets of the other. In a finite collection keep one record per distinct [maximal score](https://fpf.tools/C.29.PO:4.2). Every score is covered by one of these. Each is indispensable if we keep only original records. Ask for both its sets in full. Only that score qualifies. Merge reduced collections and trim again since any witness comes from one of them.
 * For one fixed achievement keep one success per minimal set of contributions supplied. If a particular prompt must stay, compare only attempts with it. If I can require any contributions present as well as any absent, I can ask for each exact list and may need them all.
 
 Changing the question or terms can require discarded records. Who used what, how often and which [parents](https://fpf.tools/C.40:4.12.1) could produce a new trial?
@@ -94076,7 +94137,7 @@ If the required outcome or evaluation procedure changes, use E.23:4.1a and A.19.
 **How do we find a new challenge when everything works?** How might two parents tied on our readings respond differently to the same edit? If only one would still pass, [what could I learn](https://fpf.tools/B.5.QD:4.2.2)?
 
 * **Select.** For one predictable edit, access to a suitable parent suffices. Explanation may need both. For later edits [keep the means to try and judge](https://fpf.tools/C.40:4.12.1).
-* **Predict which will pass.** Can I tell before consuming the material? If the predictor sees them alike before the edit and only one will pass, no rule on that evidence is always right. Seek an earlier sign. A different preparation or [an edit that works either way](https://fpf.tools/C.39:4.3.4) can leave prediction open.
+* **Predict which will pass.** Can I tell before consuming the material? If the predictor sees them alike before the edit and only one will pass, no rule on that evidence is always right. Seek an earlier sign. A different preparation or [an edit that works either way](https://fpf.tools/C.39:4.3.4.12) can leave prediction open.
 * **Generate for discovery.** Seek or make such pairs, including rejects. Selecting successes alone can hide prediction errors. Obtain outcomes independently and test a learnt rule on fresh comparisons. Which evidence would selection by that rule cut off?
 
 **Design both sides of the comparison.** In coevolution a solver can help select challenges as well as compete on them. Switch what you hold fixed and what you seek.
@@ -94145,7 +94206,7 @@ A forecast helps select trials. Judge proposals by what they produce. For predic
 
 A training loss guides updates. The intended use supplies the criterion. A higher loss or slower early learning can still yield a better model. Repair faulty assessment (A.19.ECS, E.23) before optimising against it. If the requirement changed, revisit the task (C.40.CD).
 
-**Why have useful proposals stopped appearing?** Try one known to qualify. If the recipient can use it, [check generation and assessment separately and together](https://fpf.tools/C.40:4.2). What displaced a proposal that passed? Repair the comparison or reference collection if it missed a useful contribution. If work still cannot start, check knowledge, access, authority and means. One successful repair can leave other obstacles. Compare with the cheapest sufficient repair.
+**Why have useful proposals stopped appearing?** Try one known to qualify. If the recipient can use it, [check generation and assessment separately and together](https://fpf.tools/C.40:4.2.10). What displaced a proposal that passed? Repair the comparison or reference collection if it missed a useful contribution. If work still cannot start, check knowledge, access, authority and means. One successful repair can leave other obstacles. Compare with the cheapest sufficient repair.
 
 For the next trial distinguish novelty against the archive, current suitability and promise for development. Promise may justify a trial. Credit an advance for what the construction or trial establishes, including its cost.
 
@@ -94338,7 +94399,7 @@ Return to the first conflict in your own search. Can someone retain the required
 
 **Did my way of inventing change?** I may have learnt to invent different proposals, notice ones I overlooked or compare them differently. A published winner could even be an editor’s choice. Whose decision matters? [What would have left a trace?](https://fpf.tools/A.16.0:4.3)
 
-**Which repair would help?** [Devise a missing alternative](https://fpf.tools/Library.Reference:7.3.3). Change what I can express (§4.11), how I search for it or what I admit. [Inspect proposals before screening and try the screen separately](https://fpf.tools/C.40:4.2). Supplying a rival bypasses inventing it. If it competed and lost, [what displaced it](https://fpf.tools/C.40:4.7)? Reconsider the grounds for preferring the winner (§4.8.3). I may still be able to make the rival and let it compete without knowing the history. Seek earlier evidence when the choice still depends on it.
+**Which repair would help?** [Devise a missing alternative](https://fpf.tools/Library.Reference:7.3.3). Change what I can express (§4.11), how I search for it or what I admit. [Inspect proposals before screening and try the screen separately](https://fpf.tools/C.40:4.2.10). Supplying a rival bypasses inventing it. If it competed and lost, [what displaced it](https://fpf.tools/C.40:4.7)? Reconsider the grounds for preferring the winner (§4.8.3). I may still be able to make the rival and let it compete without knowing the history. Seek earlier evidence when the choice still depends on it.
 
 **Revealed preference.** Could the highest contender under one strict ranking without ties have won each time? Take a finite list, including proposed new rivals. Compare like prospects, including costs and future uses. For each win recover the possible sets of actual contenders (consideration sets). Each includes the winner. Start where the sets can vary independently between choices.
 
@@ -94392,7 +94453,7 @@ Use the chosen parent or retained set to make the next feasible variation throug
 
 What can a person recognise, demonstrate or explain that your search cannot affordably obtain? Use their contribution to change a candidate, its training material, an examination or the branch you pursue. A direct correction, an existing construction or ordinary comparison may suffice.
 
-**How can a search learn when to ask for help?** Recover an intervention that saved a promising variant. What would the search have seen just before discarding it? Keep a rival it was right to discard. If both look alike, [start an inquiry](https://fpf.tools/C.39:4.3.4) on that evidence. For a guarantee against overlooking a need for review, include every variant indistinguishable at pruning from any needing it. If you cannot inspect them all, seek earlier evidence, defer pruning or narrow the promise. To invent a new observation, ask what the contributor changed to expose the promise. Can the search try that change itself on a copy and recognise the effect before pruning?
+**How can a search learn when to ask for help?** Recover an intervention that saved a promising variant. What would the search have seen just before discarding it? Keep a rival it was right to discard. If both look alike, [start an inquiry](https://fpf.tools/C.39:4.3.4.9) on that evidence. For a guarantee against overlooking a need for review, include every variant indistinguishable at pruning from any needing it. If you cannot inspect them all, seek earlier evidence, defer pruning or narrow the promise. To invent a new observation, ask what the contributor changed to expose the promise. Can the search try that change itself on a copy and recognise the effect before pruning?
 
 For the present task protect a variant if losing it would cost the last affordable way to make or judge that change. Once the search can spot the need, try giving it a new job. Can it choose when to call on the contributor using only what it will observe? Reconsider the cost of the extra trials, losses on unfamiliar variants and which lines reach the contributor. Examine discarded variants too. Reviewing survivors alone can conceal every missed opportunity.
 
@@ -94437,7 +94498,7 @@ Share editable or executable work and conditions for resuming it. Let recipients
 * **Separate a decision** where the answers must be free to diverge. Preserve the old value on separation. For exceptions, let a local choice take precedence while present. Even an exception equal to the current default blocks its next change. Restore inheritance by withdrawing the local choice ([§5.14](https://fpf.tools/C.40:5.14)).
 * **Preserve fit** through bindings, input and output kinds, stopping conditions or jointly admissible parameters. Recombine by role, binding or history. Carry required inputs and meanings, make forced replacements (§4.11.1), resolve clashes and keep a usable parent until you examine the child. [Which tests still apply?](https://fpf.tools/C.40:4.11.2)
 
-**How far can I share?** Suppose each use always copies one editable value verbatim from a fixed source. You have the exact values required now and after each proposed revision. Group uses that agree now. Split each group wherever a revision requires different values. Feed each remaining group from one choice. This works if you can set those choices together for each revision and deliver them unchanged. Fewer choices with fixed groups would force agreement where you found a difference. Refine the groups as you read the revisions. You need no list of all possible groupings. This minimum covers the values examined. If an independent choice must survive even while values agree, keep it separate. For several acceptable values seek a joint choice. With local transformations, different answers may still come from one input. When uses are free to combine their options, [check the combinations](https://fpf.tools/C.39:4.3.4).
+**How far can I share?** Suppose each use always copies one editable value verbatim from a fixed source. You have the exact values required now and after each proposed revision. Group uses that agree now. Split each group wherever a revision requires different values. Feed each remaining group from one choice. This works if you can set those choices together for each revision and deliver them unchanged. Fewer choices with fixed groups would force agreement where you found a difference. Refine the groups as you read the revisions. You need no list of all possible groupings. This minimum covers the values examined. If an independent choice must survive even while values agree, keep it separate. For several acceptable values seek a joint choice. With local transformations, different answers may still come from one input. When uses are free to combine their options, [check the combinations](https://fpf.tools/C.39:4.3.4.11).
 
 **Can I prepare a variation without sacrificing what works?** In [refactoring](https://martinfowler.com/bliki/DefinitionOfRefactoring.html) preserve observable behaviour while changing the reach or cost of edits. A new choice for callers goes further. In [genetic programming](https://www.cs.mun.ca/~banzhaf/papers/GPTP_2016_Hu_2017.pdf#page=5) a neutral change can preserve a phenotype while altering what a later mutation can produce. Equal fitness need not preserve that phenotype. Can we obtain the change, keep it and actually [reach a useful descendant](https://fpf.tools/C.40:4.12.1) within budget?
 
@@ -94772,7 +94833,7 @@ To [choose a reserve](https://fpf.tools/C.18:4.4.3), request each such combinati
 
 On a finite map of `n` points at most `n²` pairs can be lost. Splitting takes at most `n` rounds including the last check. To split, sort and deduplicate each list. Pairwise comparison scans each list at most `n` times per round. Allow for building the map. A missing arrow may mean nobody tried. Keep the material and means for each distinctive edit or a way to recover them.
 
-[Where did one edit settle two choices?](https://fpf.tools/Library.Reference:7.3.3.4) [Separate them](https://fpf.tools/C.40:4.11), try the new variation on earlier rejects and reconsider selection. Recheck the matches when the repertoire changes. If chance selects the child, compare distributions (§4.11). If the editor cannot tell which point was reached, [derive a choice on the information available](https://fpf.tools/C.39:4.3.4) first.
+[Where did one edit settle two choices?](https://fpf.tools/Library.Reference:7.3.3.4) [Separate them](https://fpf.tools/C.40:4.11), try the new variation on earlier rejects and reconsider selection. Recheck the matches when the repertoire changes. If chance selects the child, compare distributions (§4.11). If the editor cannot tell which point was reached, [derive a choice on the information available](https://fpf.tools/C.39:4.3.4.12) first.
 
 **Which parent should I try after moving group boundaries?** Return to the trials in §4.12. Suppose every attempt changes one parent and the selection rule uses past admissions. Assign each attempt to the **new group of the parent actually tried**, even for a parent long since displaced. Recover its features at selection, before the edit. Count success by whether its child entered the collection **at that attempt**. If the same parent feature determines all new intervals along one axis, keep attempts and successes at each distinct parent value. Sum within the new intervals. Moving a boundary past just one value recovers its two numbers by subtraction, so exact answers at every such boundary require those distinctions.
 
@@ -95206,6 +95267,8 @@ Coupled development adds problem construction and target-tested transfer to that
 C.39 remains separate because an obtaining explanation can finish before any variation is feasible. An archive or a continuation policy likewise has a useful independent result, but neither supplies the changing operation.
 
 ### C.40:11 - SoTA-Echoing
+
+**Which rejections should I revisit?** [Gent, Jefferson and Miguel, *Watched Literals for Constraint Propagation in Minion* (2006), §3](https://sites.cs.st-andrews.ac.uk/people/ipg1/papers/CP06WatchedLiteralsPublishedVersion.pdf#page=4), move a watch when another value can take over. Adapt this idea in §4.2.10. What justifies skipping work? When that changes, renew the grounds or do the work. In a search we may also have to recreate the very proposal we need to inspect.
 
 The [Lila research synthesis](https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness) proposes connecting generation, recognition of promising ideas and subsequent investigation. Sections 4.7 and 4.11 supply separate tests for those contributions. [Creative Priming](https://arxiv.org/html/2611.11740v1) changes how a fixed responder is prompted. [The Value of Not Knowing](https://arxiv.org/html/2611.11725v1) varies a generator's training and then adds a knowledgeable reviser. [Unified Factored Organizers](https://arxiv.org/html/2611.11862v1) changes the training pressure on a network's internal representation. [Lehman and Stanley](https://arxiv.org/html/2611.11020v1) study how a later change interacts with the existing representation and update. These experiments justify testing different components when current outputs agree. Evidence that the complete research practice sustains further development also requires an attainable next problem, means of investigation and a consequential use of the result.
 
