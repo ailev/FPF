@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — What can a synthesis help me change for myself?
+
+[Evaluate and improve a synthesis](https://fpf.tools/C.39.SQ). Judge what its users can explain, derive together and change for themselves. [Which scales apply?](https://fpf.tools/C.39.SQ:4.4) [Did the revision help?](https://fpf.tools/C.39.SQ:4.5)
+
+[Previously](https://github.com/ailev/FPF/blob/017297a3f7493cd835ae898adebc5fa179576877/CHANGELOG.md#L5-L9) we asked what might prompt a new inquiry. [Specialise a method](https://fpf.tools/Library.Reference:7.3.3.4) while preserving the ability to revise it. [Find what is worth learning](https://fpf.tools/E.23.CDI:4.2.1) when a shortcut changes what you get to practise. [Which parts of a synthesis](https://fpf.tools/C.39.SMS:4.6) can several schools learn together?
+
 ## 22 December 2026 — What would give me a reason to look again?
 
 [Previously](https://github.com/ailev/FPF/blob/4f2ece17f0a03994781037126715cf2840540941/CHANGELOG.md#L5-L9) we varied a successful search. [What might I never think to check?](https://fpf.tools/Library.Reference:9.4.6) [Challenge the reason for skipping a source](https://fpf.tools/B.5.PI:4.1). Could you still reach and use it in time? [Practise the missing first move](https://fpf.tools/Library.Reference:9.3.2.2). [To test independent inquiry](https://fpf.tools/C.39.RQ:4.1.1), preserve an attempt before the hint.
