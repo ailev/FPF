@@ -1549,7 +1549,7 @@ The exact reader preserves edition and table context, and the analyst distinguis
 
 A method library contains pattern bodies, Prefaces, explanations, examples, reference material and relations. An index is an entry aid. A request about an unrecognized difficulty may match an example or a distinction that no title names. Prepare original-body retrieval and exact reading for those units, preserving their position and source edition. Cards and skill descriptions can supplement that access; they do not exhaust the library's knowledge.
 
-For FPF, the current applicable USING-FPF instruction supplies the ordinary finding/reading entry. F.1 supplies question-relative source selection. E.11.PUR supplies applicability, recommendation and coordination, and E.11.PUA supplies ordinary pattern use and a first useful result. These contributions retain their public owners and can be used without implementing this DPF. KCAE explains the engineering arrangement that makes larger-scale or repeated access obtainable.
+For FPF, the current applicable USING-FPF instruction supplies the ordinary finding/reading entry. E.11.FIND, Find a Pattern for Your Work, shows how to discover which sources matter, including a participant’s additional framework or the local practice at the point of use. F.1 supplies question-relative source selection. E.11.PUR supplies applicability, recommendation and coordination, and E.11.PUA supplies ordinary pattern use and a first useful result. These contributions retain their public owners and can be used without implementing this DPF. KCAE explains the engineering arrangement that makes larger-scale or repeated access obtainable.
 
 ### KCAE.Application:3.2 - A success that hides missing knowledge
 

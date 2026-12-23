@@ -24,7 +24,7 @@ If only this delivery is needed and a qualified contractor can supply it, buying
 
 ## Start with your work
 
-Bring a situation and a decision, result or opportunity worth exploring. You can also bring an ordinary piece of work and ask what merits attention. Choose an entry below or search in the words you use at work. **What if I don’t know what to search for?** Where would you have to guess? If the first answer assumes you can already do that part, ask how to do it. [The search mantra in Using FPF Library, Choose what to read](USING-FPF.md#choose-what-to-read).
+Bring a situation and a decision, result or opportunity worth exploring. You can also bring an ordinary piece of work and ask what merits attention. Choose an entry below or search in the words you use at work. **What if I don’t know what to search for?** Where would you have to guess? If the first answer assumes you can already do that part, ask how to do it. [Using FPF Library, Choose what to read](USING-FPF.md#choose-what-to-read) gives you a start. For the search mantra and how to find a method across practices, see [E.11.FIND, Find a Pattern for Your Work](FPF-Spec.md#e11find---find-a-pattern-for-your-work).
 
 | What you are trying to do | Where to begin |
 | --- | --- |
@@ -81,7 +81,7 @@ Recent editions and what they change for readers are recorded in the [FPF Librar
 
 ## What is available
 
-**FPF Core** contains 413 patterns in 20.827 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 414 patterns in 20.866 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
@@ -124,7 +124,7 @@ When you write a guide or a pattern, start with the work its reader should be ab
 
 For a precise reference, retain the complete PatternID or section address and enough context to identify the publication. [Using FPF Library: resolve a portable reference](USING-FPF.md#resolve-a-portable-reference) explains how this works across files, search and MCP. You need not learn document codes before choosing what to read.
 
-For an [issue or proposed improvement](https://github.com/ailev/FPF/issues), identify the publication and passage, the working situation, what failed or remains unavailable, and the change you propose. Use the relevant Architectural Reference to understand the current design. The broader FPF ecosystem can include independently authored DPFs, local frameworks (LPFs), guides, tools and services; this repository publishes FPF Library.
+For an [issue or proposed improvement](https://github.com/ailev/FPF/issues), identify the publication and passage, the working situation, what failed or remains unavailable, and the change you propose. Use the relevant Architectural Reference to understand the current design. The broader FPF ecosystem can include independently authored DPFs, local frameworks (LPFs), guides, tools and services; this repository publishes FPF Library. See [Uses and community projects](https://fpf.tools/in-use) for a selection with links to the sources. It is neither a complete list nor a statement of inclusion in the Library.
 
 **Which research question could your case help answer?** The [MIM research programmes](https://github.com/MimEcoSys/mim-strategy) describe proposals for the Library in Russian. For example, an agent can now revise a decision. What changed? The agent may have devised a new way to generate and test alternatives. A tool may have made a familiar operation easier. Even with the same tools and method, the agent may have spotted the occasion to act or received a reply in time. MIMDEV57 §8.7 considers how to distinguish explanations like these. MIMDEV58 §13 asks how to compare assistance with what the agent can do independently.
 

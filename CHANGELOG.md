@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Could I keep every answer and lose a choice?
+
+[Last time](https://github.com/ailev/FPF/blob/ee0121818df6dff4dd6fb2c106ba8ef132b59fd3/CHANGELOG.md#L5-L9) we looked for a reason to reopen a question. Before rewriting your notes or changing what you measure, [find a decision you could lose](https://fpf.tools/C.39:4.3.5). Would you still know [which source could settle an objection](https://fpf.tools/C.39.SMS:4.6) or [which parent you could adapt](https://fpf.tools/C.40:4.12)? [Design edits](https://fpf.tools/C.37.MM:4.4) that preserve the work you can do even when you cannot restore the original model.
+
+**Where should I look if I don’t know what to ask for?** Start with [what you would have to guess](https://github.com/ailev/FPF/blob/main/USING-FPF.md#choose-what-to-read). [Find a Pattern for Your Work](https://fpf.tools/E.11.FIND) follows that choice into the Library, a partner’s domain framework or the local practice you need to consult. [Judge the search advice separately from what readers can find with it](https://fpf.tools/E.11:4.6.3).
+
 ## 23 December 2026 — How would I know what to look for?
 
 [Last time](https://github.com/ailev/FPF/blob/2518c6d3d0081f00da7bdc01c1570fdb1a088792/CHANGELOG.md#L5-L9) a correction suggested a better method. [What if everything seems fine?](https://fpf.tools/Library.Reference:9.1.1.1) [Find the question](https://fpf.tools/C.39.SMS:4.2.1) that would bring a discarded contribution back into consideration. [When can I finish without asking?](https://fpf.tools/C.39:4.3.4.1) If I could ask and you could warn me, [who can leave which jobs alone?](https://fpf.tools/C.44:4.2)
