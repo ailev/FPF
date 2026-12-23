@@ -2,6 +2,14 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What will this sign lead someone to do?
+
+[Design how signs guide thought and action](https://fpf.tools/C.45). Find what a familiar reading keeps you from noticing. [Develop a distinction you cannot yet name](https://fpf.tools/C.45:4.4) or work out [what a new partner will need](https://fpf.tools/Library.Reference:7.3.3.1). Decide [which judgement to leave to the learner](https://fpf.tools/C.45:4.7).
+
+## 23 December 2026 — What does a good answer leave open?
+
+[Try the next decision](https://fpf.tools/E.11.FIND:4) before extending a search. Decide [what help earns its cost](https://fpf.tools/E.11:4.6.3). When an explanation needs testing, [try to build a rival that fits the evidence](https://fpf.tools/B.5.RR:4.3.2) or find what rules it out. Learn [when separate changes suffice](https://fpf.tools/C.40:4.11), [which choices a translation may hide](https://fpf.tools/C.39.SMS:4.2) and [what to keep for a later revision](https://fpf.tools/C.39.SMS:4.4).
+
 ## 23 December 2026 — What can I learn once and use across practices?
 
 [Find what several methods share](https://fpf.tools/Library.Reference:1.1.2) and [work out what to revise together](https://fpf.tools/E.4.PFAD:4.1.1). Decide [when that changes a discipline or a Suite](https://fpf.tools/E.4.DPF:4.0.1) and [which questions a revision left unanswered](https://fpf.tools/C.39.SQ:4.5). In human capability development, distinguish [finding the problem from solving one already chosen](https://fpf.tools/HCD.12:4.2). Check [what the invitation to act changed](https://fpf.tools/HCE.Reference:7).
