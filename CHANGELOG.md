@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — What can I invent from rejected drafts?
+
+[Which alternatives might I have missed?](https://fpf.tools/Library.Reference:7.3.3) [Previously](https://github.com/ailev/FPF/blob/49f987879e4ea2c665cc332894469e8fcff9bfb1/CHANGELOG.md#L5-L9) we traced what reached comparison. Now use a [refusal](https://fpf.tools/C.39:4.3.4.5) to find what a draft needs and what it can already supply. [How many unfinished steps must I allow?](https://fpf.tools/C.40:4.11.1)
+
+[One working note](https://fpf.tools/B.5.WN:4.3) can start the search. [Change the question and the reading together](https://fpf.tools/C.39.SMS:4.6) to find a contribution both missed. [Can the next teacher](https://fpf.tools/C.36.RP:4.6) arrange for someone else to discover the need?
+
 ## 23 December 2026 — Which alternatives never reached comparison?
 
 [What have I already decided by making proposals this way?](https://fpf.tools/Library.Reference:7.3.3) Try [a rival explanation](https://fpf.tools/B.5.2:4.2), recover [what a rejected variant could help make](https://fpf.tools/C.18:4.3) or [find a school that dispenses with an operation](https://fpf.tools/C.39.SMS:4.2.1) I took for granted.
