@@ -2179,6 +2179,8 @@ Which preparation does this motion need? Disturbances needing incompatible comma
 
 **Thinking alone.** Can I [generate the revised form directly](https://fpf.tools/C.39:4.3.4.4)? If that rules out my original I can miss where it would have been right. [Keep a way to compare](https://fpf.tools/C.40:4.2.5).
 
+**What can I still revise?** Pick a decision the shorter explanation settles for me. What should I still be able to vary while keeping the rest? [Find commitments that now conflict](https://fpf.tools/C.39:4.3.4). Could I honour them together before? Try keeping a finding while [reopening who deserved credit](https://fpf.tools/C.39.SMS:4.4), or changing which proposals I keep while [leaving one selection rule untouched](https://fpf.tools/C.40:4.2.3).
+
 **How would I know when to look something up?** The answer might be in a book I would never open. Start from a choice I am about to lose.
 
 *What do I always leave out? → What lets me do without it? → Who can change that? → Could I tell in time? → What should I look for now? → What can I leave open?*

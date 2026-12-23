@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Which choices did I lose when I combined the explanations?
+
+[Keep one decision and try to revise another](https://fpf.tools/Library.Reference:9.1.1.1). [Work back from a conflict](https://fpf.tools/C.39:4.3.4) to a request you could meet before. In a search, [find the proposals that force a refusal or prevent one](https://fpf.tools/C.40:4.2.3) and [decide which rules you need to change](https://fpf.tools/C.40:4.2.1). In a synthesis, [reopen the attribution while keeping the finding](https://fpf.tools/C.39.SMS:4.4). The same argument reveals which withdrawals of evidence or permissions would change your options.
+
 ## 23 December 2026 — What can I still revise from a shorter account?
 
 [Start with a decision the instructions made for you](https://fpf.tools/Library.Reference:7.3.3.4). What else could you choose? [Derive the change or rebuild an input for the old procedure](https://fpf.tools/C.39:4.3.4.4). One reconstruction can serve even for future revisions whose exact results follow from what you kept. When several results would do, a different start for each request may be easier to find than one for all of them. Use this to [recover an editable parent](https://fpf.tools/C.40:4.11) or [decide which findings need rereading when revising a synthesis](https://fpf.tools/C.39.SMS:4.6).
