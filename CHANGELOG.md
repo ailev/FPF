@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Can the work itself tell me what I need to know?
+
+[When I build a method](https://github.com/ailev/FPF/blob/afa51df0b5c61c4482adc9c937296d0c6752ab4b/CHANGELOG.md#L5-L9), I can [change the first action](https://fpf.tools/C.39:4.3.4.4) to reveal a difference or make it immaterial. [Which choices survive the change](https://fpf.tools/C.39:4.3.5) if I also have to explain the starting point?
+
+Use that question to [design what to generate before replacing a candidate](https://fpf.tools/C.40:4.12) and to [find out what a shared account owes to its author](https://fpf.tools/C.39.SMS:4.2). Which [selections](https://fpf.tools/C.40:4.2.3) and [challenges to a translation](https://fpf.tools/C.39.SMS:4.6) can a successor still make?
+
 ## 23 December 2026 — Every attempt fails somewhere. Can I make one method that works?
 
 [Before setting a method aside](https://github.com/ailev/FPF/blob/2136d173acc693134aeac12117631dc33da0a37e/CHANGELOG.md#L5-L9), ask what you could do with its answer. Can you [choose between procedures or combine their proposals](https://fpf.tools/C.39:4.3.4.6)? If you must [repeat the work](https://fpf.tools/C.39.RO:4.3), would you build the method differently? What [smaller reserve](https://fpf.tools/C.40:4.12.1) could you build it from?
