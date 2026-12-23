@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Must I make the same choice again?
+
+[Invent a way to continue when the old grounds for choosing are out of reach](https://fpf.tools/Library.Reference:7.3.3.3). [Find what must agree and what can vary](https://fpf.tools/C.39:4.3.5). Use the result to [change a teaching target](https://fpf.tools/C.40:4.7), [prepare a successor](https://fpf.tools/C.36.RP:4.4) or [ask what two schools could independently recommend](https://fpf.tools/C.39.SMS:4.3.1). [What did the help already supply?](https://fpf.tools/Library.Reference:9.1.1.1)
+
 ## 23 December 2026 — What will I still be free to invent?
 
 [Find where a new method could take away a later choice](https://fpf.tools/C.39:4.3.4.17). Work back to what you could change while you still have the means. [Which edits can I guarantee if I can choose the operation but not its result?](https://fpf.tools/C.40:4.12.1) [Can the next group teach without us?](https://fpf.tools/C.36.RP:4.6) [Derive both decisions and apply the same reasoning to a synthesis](https://fpf.tools/C.39.SMS:4.6.1). [What should I pass on so the next author can discover a question?](https://fpf.tools/Library.Reference:9.1.1.1)
