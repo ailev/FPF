@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Should I change the result or the way I make it?
+
+[Last time](https://github.com/ailev/FPF/blob/07c4297632fabab1a1c08873ade232ec47e5cc6e/CHANGELOG.md#L5-L9) a successful workaround suggested a new problem. Now [start from a recurring correction](https://fpf.tools/Library.Reference:7.3.3). [Trace it to a choice](https://fpf.tools/C.39.RO:4.3) and [try a different start](https://fpf.tools/C.39:4.3.4.4). Should I [change the generator or the selection](https://fpf.tools/C.40:4.2.5)?
+
+[Can I still change either choice separately?](https://fpf.tools/C.37.MM:4.4) In a synthesis [revise an explanation](https://fpf.tools/C.39.SMS:4.4) and [recover what you need to reread](https://fpf.tools/C.39.SMS:4.6) when you bring work back into consideration.
+
 ## 23 December 2026 — What could I discover if I had to do without it?
 
 [Previously](https://github.com/ailev/FPF/blob/301d7546e218d19d78fdea7544f2cdfa3defee22/CHANGELOG.md#L5-L9) a rejected draft suggested another use. Now a success can reveal [what has become indispensable](https://fpf.tools/B.5.RR:4.3.1). [Invent a challenge](https://fpf.tools/C.40:4.6.1) that keeps the move possible and closes other routes. [What does joining the schools give us?](https://fpf.tools/C.39.SMS:4.4)

@@ -88912,17 +88912,25 @@ To **act**, check means, capability and authority. A role assignment needs a sys
 
 Trace a changed observation, edition or interpretation to the conclusions and actions that use it. Reestablish the affected answers under the relevant conditions, obtaining a new check when needed or commissioned. Identify earlier evidence by edition. Return the consequences to the recipient and inform others as required.
 
-**What can we change separately?** Work back from each requested result. Which other results must hold? Which merely display consequences we can recompute? Find one attainable revision satisfying all requirements or locate the conflict or open dependence. Reread the models. Can the successor make the changes together? Retain independent observations.
+**What can we change separately?** Work back from each requested result. What must hold elsewhere? Which consequences can we recompute? [Find one change](https://fpf.tools/C.39.RO:4.3) that meets the requirements together or locate the conflict or open dependence. Reread the models. Can the successor make the changes? Keep independent observations.
 
-**Can we try different settings in any order?** A setting is what we choose in one view. Which other choices in the source must survive? Separate the record of our trials from the model we intend to restore ([C.39 §4.3.4.3](https://fpf.tools/C.39:4.3.4.3)).
+**Can we try different settings in any order?** A setting is a choice in one view. Decide what belongs to the source model we promise to restore. Keep the [history of trials](https://fpf.tools/C.39:4.3.4.3) separately.
 
-Suppose an editor must produce one definite model for any setting from any admitted model. Reading back must give the chosen setting. Selecting the current setting must leave the model alone. Two successive selections must leave exactly what selecting the last one directly would have left. Then we can build the editor around **one reference setting**.
+Suppose an editor must give one definite model for any setting from any admitted model. Reading back must give the chosen setting. Selecting the current setting must do nothing. Two selections must leave exactly what choosing just the last would have left.
 
-Select the reference setting. Keep the model you obtain. Selecting your old setting now gives you back your model, since selecting it directly would have changed nothing. Conversely, starting at the reference, choosing your setting and returning leaves that reference model intact. So the two moves pair the models one to one.
+**Choose a reference setting.** Switch a model to it and keep the resulting partner. Switching back must restore the original since choosing its old setting directly changes nothing. The same holds starting at the reference. So the models at each setting pair one to one with the reference models. Fewer models at one setting in a finite design? Retain a dormant choice, restrict changes or [branch](https://fpf.tools/C.40:4.7).
 
-To build the editor, devise such pairings for each setting, pairing each reference model with itself. Switch via the same reference model each time. This gives all three properties. Preserve meanings and check that you can compute the matches. In [bidirectional programming](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8), the setting is the view and its partner at the reference represents the constant complement.
+To build the editor, devise such pairings. Pair each reference model with itself. Switch by keeping the same partner. This gives all three properties. The partner represents the [constant complement](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8).
 
-So if one setting admits fewer models than another in a finite design, the promise fails. Can you retain a dormant choice, limit the changes or [start another branch](https://fpf.tools/C.40:4.7)? When revising the model should itself depend on what we learnt along the way, decide which history to keep.
+**Several independently editable choices.** Suppose we want these properties for each of finitely many choices. An edit must leave the other settings alone. Can we make the edits in either order and get the same **source**, including what the views hide?
+
+1. Can we [combine the settings freely](https://fpf.tools/C.31:4.1.1)? If so, take one complete list as reference. Seek pairings between the models at each list and the models at the reference list, as above.
+2. For lists differing at one choice, can we move **both ways** between models with the same partner by a permitted edit of just that choice? Find pairings that work together on all these links. In a finite design start a group at each reference model. Extend each group to take one model per list. Reject a placement that breaks a link or reuses a model. Reconsider earlier placements if stuck. Account for every model. If an editor for one choice is fixed, keep each model together with all the models that editor takes it to. Any two orders forced to end at different models for the same list defeat independence.
+3. Use the matching edit. Reselecting a setting must allow leaving the model unchanged. Every edit keeps the partner, so order cannot matter. The reference is a way to find the matches. No intermediate visit to it is required.
+
+**Why must this work if any such editor exists?** Exchange adjacent edits to different choices until edits to each choice come together. Keep only its last edit. Supply the current setting for untouched choices. Thus any sequence ending at the same list from the same model has the same effect. The single-setting argument applies to the entire list and gives exactly the required pairings. For an existing editor, checking the individual laws and each pair in both orders from every admitted model therefore covers arbitrary finite sequences.
+
+Check meanings, access and the cost of finding and carrying out the edits. Where earlier trials should change the next model, decide what learning to keep. [Reconsider the promise of independence](https://fpf.tools/C.39.SMS:4.6).
 
 **Which differences are already settled?** On a common additive scale, link quantities by their known exact differences. Link a known value to zero. Add differences along a path, subtracting in reverse. The intermediate values cancel. If paths disagree, revisit the measurements and the identification of the quantities. With consistent differences and unrestricted shifts, a path settles the difference between its ends. Without a path, shift a whole connected group free of zero to change it while keeping the recorded differences. One known value per group suffices to recover all values.
 
@@ -88960,7 +88968,7 @@ The needed method concerns the relations required by the receiving use. C.13 gov
 
 ### C.37.MM:11 - SoTA-Echoing
 
-Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks whether an update took effect. Partial requests leave some values free. Restoring one link can undo an earlier choice. Section 4.4 derives which changes are jointly possible and reopens that question when a convention or purpose changes.
+Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks an update. Partial requests leave values free. [Lens independence, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) relates independence to exchanging updates. Section 4.4 uses this to choose compatible edits when only certain source changes are allowed. Revisit the links when purposes or conventions change.
 
 [Singer](https://web.math.princeton.edu/~amits/publications/angular_synchronization.pdf#page=1) gives a path argument for exact angular differences. There the values wrap around. In §4.4 differences add on a line.
 
@@ -89698,9 +89706,9 @@ Try a different operation from the recovered start. Which differences left by th
 
 **Invent the subject of your next thought.** Take the earlier questions together. Which answers would let you dispense with everything else you were tracking? Try two starts agreeing on those answers and vary the next action. Can it change a later answer differently or cease to be available in one? If so, work that difference back too. To use these answers as a state, establish that they settle the available actions and the next answers throughout the intended work. Include possible outcomes together or their probabilities where needed. Can you initialise, update and read that state? See [A.3.3 §4.4.1](https://fpf.tools/A.3.3:4.4.1). Try a disputed action first. If the questions keep growing, keep the original within reach or restrict the claim. You need no inventory of every possible future to try a better way on today’s work.
 
-**How can my corrections teach me to invent?** What did I notice only after trying? When could I have known? Find an occasion where I should keep my first move. Turn an available difference into a cue (§4.3.4). If acting reveals it, build discovery into the method.
+**How can my corrections teach me to invent?** When could I have seen the need? Where would I keep my first move? Turn an available difference into a cue (§4.3.4). If acting reveals it, build discovery into the method. Does the act bring about the difference? Then I may have invented a way to produce it. To claim it was there before, seek independent grounds.
 
-**Change what I take as one operation.** Could I generate the revised form directly? Sharing a choice in my notation lets one edit correct two uses. What would prompt me to split them? Can I still change just one?
+**I keep correcting the result.** In thought, undo the correction. Change the way I started. Which later choices now take care of themselves? Where does someone still have to intervene? [Change the method](https://fpf.tools/C.39.RO:4.3) so that I can make the revised form directly. Sharing one choice can correct two uses. Where should I still be able to change just one? [What would I stop noticing?](https://fpf.tools/C.40:4.2.5)
 
 **How can I acquire an operation I need in order to invent it?** I can imagine using it before I know how to make it. What would I work on? How would I combine the results? What would convince me? Borrow those answers from a different paradigm. Now use them on the design of the operation itself.
 
@@ -90512,15 +90520,13 @@ Two minimal submissions can use opposite sources throughout, so their intersecti
 
 **How does this apply to synthesis?** Both a reviewer revising a search and a designer constructing an assignment can separate two achievements previously credited together (§5.1). The shared operation replaces two explanations of how to find the contrast. A new assignment can create an opportunity to observe the distinction. It cannot tell us what an earlier study established. Keep the search available for that purpose. For [methods competing for development](https://fpf.tools/C.40:4.12.2), distinguish which opportunities each keeps open.
 
-**What else did I just make easier?** *Which steps can I now take as one? → Where else could I use that move? → What would I take for granted? → Where would the two ways disagree? → What must I still notice or change? → What should survive that change? → If I express it directly, what can I still recover (§5.1)?*
+**What else did I just make easier?** *Which steps can I take as one? → Where else could I use that move? → What would I take for granted? → Where would two ways disagree? → What must I still notice, change or recover (§5.1)?*
 
-Invent a rival by changing when we combine results (C.29.1 §4.3).
+**Does one explanation suffice?** Invent a rival by changing when we combine results (C.29.1 §4.3). List the proposed explanations from which I can recover the first achievement (A) and the second (B). Identify explanations by their premises and operations across both uses (§4.3). To choose one now, look up entries from the shorter list in the other until a match or exhaustion.
 
-**Can I defer choosing the course?** Let A and B list courses qualifying me for two fields respectively. Let N mean “nonempty”. I must choose one course now and qualify whichever field comes up. I need N(A ∩ B). The rival test N(A) and N(B) works for a different promise. I may choose after learning the field and the courses remain available. Both tests agree for nested lists. Two yes answers fit identical or disjoint nonempty lists. To choose now, look up names from the shorter list in the other until a match or exhaustion. Try commands before or after a reading (§5.2).
+Writing N for “nonempty”, I need N(A ∩ B). If I can wait to learn which achievement is wanted and keep both lists available, N(A) and N(B) suffice. Both tests agree for nested lists. Two yes answers fit identical or disjoint nonempty lists. Try choosing a command before or after a reading (§5.2).
 
-**Could shortening favour the rival?** Where the two tests answer the same question, let `g` be the rival’s length minus ours. For rival saving `r` and our saving `t`, the gap becomes `g − (r − t)`. The rival wins on length exactly when `r − t > g`. Saving `d` per call to N gives the rival an extra `d`. Shortening intersection favours the first test. Elsewhere a shorter test can tempt readers to answer the wrong question (E.23.CDI §4.2.2). What else would learning the operation enable?
-
-An equally charged definition cancels here. For the library subtract its cost and restoration costs from the total saved (kd for k uses saving d each). Can one argument recover all achievements? Each school having *some* argument leaves this open. Match their premises, vary them and trace where one conclusion supplies another premise (§4.3).
+**Which question becomes cheaper to ask?** Saving d per call to N gives the rival an extra d. Shortening intersection favours the joint test. Where both serve, let g be the rival’s length minus ours. Savings r and t respectively leave a gap of g − (r − t). The rival wins on length exactly when r − t > g. An equal definition charge cancels. For the library subtract definition and recovery costs from total savings (kd for k uses saving d each). Elsewhere brevity can favour the wrong question (E.23.CDI §4.2.2). What else could learning the operation enable?
 
 **What new capability did the synthesis supply?** Let specialists combine their earlier methods from the same starting resources. For finite rules close the original facts under all old rules with the same meanings for shared terms. Can the synthesis supply a fact they could not obtain? Give them that fact too. What can they now derive? This separates learning how to obtain evidence from learning how to use it. Give the earlier combination credit where it suffices.
 
@@ -90532,7 +90538,9 @@ If choosing training tasks belongs to each method, let it choose and count the c
 
 **Could practitioners act?** For a guarantee they need [one move for all cases still indistinguishable](https://fpf.tools/C.39:4.3.4) with continuations they can choose by the same test as they learn more. Could timely information let a service [reuse codes](https://fpf.tools/B.5.MPC:5.1) or a technician [wait for a specialist course](https://fpf.tools/E.23.CDI:4.2.1)? Which part of the argument depends on the command geometry or course schedule? For decisions under risk use consequences, grounds for likelihoods and acceptable exposure. They can warrant a different action.
 
-**What did we lose?** Distinguish results recovered on their old grounds, claims needing correction and contributions outside the synthesis. Which question would bring an excluded contribution back? Explain each correction. Compare fixing one technique with revising the principle. Where would decisions differ? Repair a recurring dependence at its source and revisit its uses. Keep local repairs local.
+**What did we lose?** Separate results recovered on their old grounds, claims needing correction and contributions outside the synthesis. Which question would bring an excluded contribution back?
+
+**Change the technique or the synthesis?** Where would the two repairs disagree? Take the correction back to the school’s own terms. Which premise, distinction or operation must change? If the correction defeats a shared premise, revise it or limit its scope even if only one school revealed the fault. Derive the methods again. Where a school still needs the old move, find what decides between the two. [Keep a repair local](https://fpf.tools/C.39.RO:4.3) when the common account still yields all the promised methods on their proper grounds. Explain what warrants each correction.
 
 Even if the synthesis fails, return useful connections, incompatibilities and open questions. What work can proceed with each account? A workflow, a clearer explanation or rival hypotheses may help.
 
@@ -90578,7 +90586,11 @@ Teach how you found the question. To see who can find it, leave the choice open 
 * **Change the selection.** In *critical interpretive synthesis*, revise the question in the light of the work. Which excluded reports might now matter? Seek contrary evidence too.
 * **What if neither change alone helps?** Take two achievements credited as one. Where could a practitioner secure one without the other? Seek work there and try the new reading on it. Recoding the old collection misses the work. Widening the search alone can admit it and still hide the achievement. Reopen exclusions in both schools. Keep their grounds or search afresh.
 
-**Does the connection matter here?** If practitioners always had a ready comparison, new categories might suffice. If the reports we need were excluded, what would tell us to look again? Use the distinction the new reading requires to choose where to search. Use what the search uncovers to correct the reading. An index prepared using that very distinction can do the joining for us. Can we find the link from the original material?
+**Does the connection matter?** Try reading the selected reports with the new categories. If the comparison you need is missing, use the new distinction to reopen selection and use what turns up to revise the reading. Could we find that connection from the original material? An index prepared with the distinction can make it for us.
+
+**Can I still change either method separately?** Change the categories while a report is excluded. Readmit it. Now start again, readmit first and recode. If recoding touches only the reports on hand, the first order can bring back an obsolete judgement. Keep the report accessible and apply the current reading on return. Or keep the excluded report coded too and revise its coding with the rest. In both orders revisit conclusions using that judgement.
+
+This works when eligibility and interpretation are separately chosen and the same material and instructions settle the judgement. To [try further changes in either order](https://fpf.tools/C.37.MM:4.4), restore the grounds for those too. If reading the report alters the question itself, reopen selection. Which of the earlier comparisons can we still make?
 
 **Who discovered what to compare?** Seek work *before* the suggestion. Supplying a pair settles which pair to try. It can still leave the judgement open. [Design a new opportunity](https://fpf.tools/C.39.SMS:4.6.1) if needed. It may [suggest an earlier source](https://fpf.tools/C.39:4.3.4). For past authorship we still need evidence from the time. Correct attributions and [recover the choice](https://fpf.tools/C.39:4.3.4.3).
 
@@ -91857,86 +91869,68 @@ B.1:4.4 follows the composition of a holon. B.5.MR:4.2.2 constructs an abstracti
 
 ### C.39.RO:1 - Problem frame
 
-Use this pattern when a worked way of obtaining a result should become available for changed inputs, another case or combination with other operations, and its reusable part is unclear. A correction works for three timing markers but its numbers have been copied into the next recording. A partition has been found for one set of conflicts, while the next project has different participants. A physical action succeeds once, while the conditions for repeating it remain implicit.
+Use this when a construction that worked once must serve a changed use or supply a step in another operation. You may be [correcting the result](https://fpf.tools/C.39.RO:4.3) on every run, regrouping activities when conflicts change, or trying to repeat a physical action that worked once. What could you build into the way you make it?
 
-The subject is the obtaining operation being developed: what it takes, what it does, what it returns and the conditions under which that result follows. Start from a construction whose useful steps can be recovered. B.5.RC and B.5.RA help when those steps or their reasons are missing.
+**First move.** Change one input you expect to vary. Which choice would you make differently? What led you to it? On a new recording the timing offsets can change. You can still centre the smallest and largest offsets.
 
-**First useful move.** Choose one foreseeable change of input. Identify which values belonged to the earlier case and which relations made its construction work. For a timing correction, the offsets can change while the operation remains “center the smallest and largest offsets.”
+Develop just the missing operation. Give the next practitioner its inputs, how to obtain the result and when to rely on it. Choose a usable formula, procedure, diagram or demonstration. Use an adequate operation as it stands.
 
-The result is an operation that another use can instantiate, together with its meaningful inputs, result and application conditions. A formula, procedure, diagram or demonstrated action can express the needed contribution. Select the expression that the receiving practitioner can use.
-
-Use an existing adequate operation. Develop only the part whose reuse is missing. When the question is what happened in several observed performances, A.3.1.MR supplies Method recovery. When a formal U.Method or MethodDescription claim is needed, A.3.1 and A.3.2 govern that claim after the obtaining operation has been made clear.
+Recover missing steps or reasons with B.5.RC and B.5.RA. For a method inferred from observed performances see A.3.1.MR. For formal U.Method and MethodDescription claims see A.3.1 and A.3.2 once the operation is clear.
 
 ### C.39.RO:2 - Problem
 
-A successful case mixes reusable relations with its values, available resources and incidental choices. Copying the whole case can fail when any of those particulars changes. Replacing all its nouns with variables can fail as well: the result may have depended on a fixed geometry, an allowed operation or a physical condition that the generalized description has erased.
-
-The practitioner needs to expose what another use may vary while retaining how the result is obtained. This work can also reveal a useful limit: the generalized operation may return an obstruction or an unattainable tolerance for some inputs.
+Copying the correction keeps the answer for the old recording. Making every number variable can lose a fixed geometry, a permission or a physical condition the construction needs. How can I tell what to vary, how to vary it and when the same construction can tell me only why my target is out of reach?
 
 ### C.39.RO:3 - Forces
 
 | Force | Tension |
 | --- | --- |
-| Reuse | A useful operation should accommodate the intended variations while retaining the conditions that made the construction work. |
-| Construction cost | Exposing one needed reusable step can be worthwhile when building a whole library would add little to the receiving use. |
-| Explanation | A short expression is easy to carry, but the next practitioner needs the meaning of its inputs and result. |
-| Justification | A derived conditional result and an empirical expectation support different uses and further inquiries. |
-| Composition | An output can feed another operation only when its meaning and conditions meet that operation's input needs. |
-| Development | A changed case can improve the operation or expose a new question, while unaffected uses remain available. |
+| Reuse | Expose what can vary. Keep what makes the operation work. |
+| Cost | One missing step may justify development before a whole library would. |
+| Explanation | Short expressions travel easily. What must the recipient know to use one? |
+| Grounds | A deduction and an empirical expectation warrant different uses. |
+| Composition | A result must meet the next operation’s conditions and mean what it needs. |
+| Revision | A failure can change the operation or the question and leave other uses intact. |
 
 ### C.39.RO:4 - Solution
 
-Recover the working construction, choose the intended variation, expose an operation under retained conditions, and establish what it returns over the intended range of use.
-
-**Recover the case → choose what may vary → construct the operation → justify its result → resolve any consequential change of use → retain, narrow or develop it.**
+*How did I get it? → What will vary? → How will I make that choice again? → Why will it work? → Where could it fail? → What can I keep, restrict or improve?*
 
 #### C.39.RO:4.1 - Recover the useful construction
 
-Follow how the existing case obtained its result. Identify the material or values used, the operations performed, their dependencies and the reason the result answered the question.
-
-Select a receiving use that needs more than the original answer. It may need the same transformation on another input, an intermediate result for another operation, or a way to adjust the construction. If the original result suffices, use it and stop.
-
-A trace can reveal that the apparent reusable step depended on an unreported contribution. Recover that contribution through B.5.RC or the relevant subject Method before building on it.
+What does the next use need? The same transformation on new material, an intermediate result or a way to adjust the construction? If the old answer suffices, stop. Otherwise trace the materials, operations and dependencies that produced what you need. Why did it serve? Recover hidden contributions with B.5.RC or the subject Method.
 
 #### C.39.RO:4.2 - Separate case values from application conditions
 
-Choose which parts should vary in the receiving use. Give each variable part a meaning, such as a finite set of offsets in milliseconds, a collection of activities or a requested volume. Retain the relations among them.
-
-Identify the conditions that stay in force: a common time reference, symmetric pairwise conflicts, an allowed constant correction, or a physical rate over the relevant interval. A case value becomes a parameter only when the proposed operation explains how it uses different admissible values.
-
-Examine a boundary of the proposed input. A procedure that takes a minimum and maximum needs a nonempty set. A partition procedure needs the conflict relation that it handles. State a useful failure result when an input can be understood but the requested outcome is impossible.
+Choose what the receiving use may vary. Give each input a meaning. Timing offsets can vary in milliseconds while sharing one time reference. Keep the relations the operation needs. Can you take extremes of an empty set? Does the conflict partition assume symmetric conflicts? Who can apply a constant correction? Would flow stay steady throughout? Explain how to use changed values and what to report when a valid request cannot be met.
 
 #### C.39.RO:4.3 - Construct the reusable operation
 
-Replace case-specific choices with operations on the selected inputs. Preserve their order and dependencies wherever changing them would change the result.
+* **Parameterise.** Replace “subtract 42.5 milliseconds” with “subtract the midpoint of the extreme offsets.”
+* **Compose.** Prepare the inputs, perform the operation and interpret its result. Check meanings at the joins. Keep the order where it affects the result.
+* **Replace.** When a step fails under variation, find another that gives its successor what it needs. Keep the steps whose conditions hold. Develop a missing step with C.39 or put theory to work with B.5.TU. What can you already get?
 
-Three common constructions can help:
+**I keep making the same correction. Where should I change the method?** Start where you know what is wrong. Which result must change? What must stay right? What may change with it? Keep the reasons and the freedom to revise that the next use needs.
 
-- **Parameterize a choice.** Replace “subtract 42.5 milliseconds” with “subtract the midpoint of the smallest and largest observed offsets.”
-- **Compose available operations.** Convert the receiving data into a form an existing operation accepts, perform that operation, and interpret its result for the receiving use. Check the intermediate meaning at each connection.
-- **Replace a constituent operation.** When the intended variation invalidates one step, find a substitute that supplies the result its successor needs. Retain the other steps whose conditions hold.
+1. Work back one operation. Try changing the inputs, the operation or both. For an input you cannot set directly, repeat at its source until you reach a choice you can make. Can you still obtain the inputs together? Keep whole combinations where choices depend on each other. A different input and a different rule can give the same improvement. [What can you work out without trial?](https://fpf.tools/Library.Reference:7.3.3.3) Where would you still want the old rule?
+2. Follow each proposed change forward into **other uses of the same choice**. Bring their requirements back too. A single revision must work for them together. Try the revised construction from the start. It can now take a path you never traced.
+3. If a common choice fails, find the uses that pull it apart. Can you tell them apart when you choose? Use the difference as a new input (§5.3). Otherwise delay the choice, separate the operations or keep a local correction. If **no** permitted combination of inputs can produce what you need, change what the operation can do (§4.5).
 
-Use the subject practice to construct a missing constituent. C.39 helps find such a way; B.5.TU helps make an available theory operative. If the desired result is unsupported, name the unresolved step and the smaller result already obtainable.
+**Could I just fix it at the end?** Take the same request and everything the finisher can see. Would one available repair serve all the beginnings still possible? If so, compare its repeated cost with changing the source. If their needs conflict, preserve what would distinguish them or intervene earlier. In either place the practitioner must be able to find a suitable repair and carry it out in time. [Can the next repair still be made separately?](https://fpf.tools/C.37.MM:4.4)
 
 #### C.39.RO:4.4 - Explain what the operation supports
 
-Recover the reason for the output over the proposed input range.
+For a deduction leave the inputs variable. Follow the branches, premises, exceptions and conditions for finishing. A bound may settle both the result and its optimality for a given criterion (§5.1).
 
-For a deductive construction, follow the argument with the case values left variable. State the premises used and inspect the branches, exceptional inputs and termination conditions that matter. A short bound can establish both an operation's result and its optimality for a stated criterion, as in :5.1.
-
-For an operation proposed from observations, identify the observed support and the conditions under which repeatability is expected. Use an available subject model when it supplies that connection. A changed physical setting may leave the mathematical operation intact while invalidating its application to the setup.
-
-Keep the conclusion at that supported scope. Choose further proof, model development or observation when the receiving use needs it and the obtainable contribution warrants its cost.
+For an empirical expectation give the observations and conditions for repetition. A physical change can invalidate the application of a sound calculation. Obtain further grounds by proof, modelling or observation where the receiving use needs them and the gain warrants the cost.
 
 #### C.39.RO:4.5 - Examine a changed use
 
-Use the argument for the commissioned range. Where its assumptions leave a consequential alternative open, choose a changed input that distinguishes it and interpret what the operation returns. Work through an additional use when the recipient needs the demonstration or has commissioned a trial. With stipulated physical conditions, a calculation can give a required setting, a bound or a prediction. To report what an apparatus actually delivered, use evidence from that run, such as a calibrated measurement of the delivery.
+Use the grounds for the requested range. If a consequential doubt remains, choose an input that would distinguish the alternatives. Demonstrate where readers need it and conduct commissioned trials. Calculation under a physical model gives a setting, bound or prediction. For actual delivery obtain evidence from the run, such as a calibrated measurement.
 
-Compare the result with what the recipient needs. If a premise no longer holds, repair the operation that depends on it or limit where you use it (§5.3). A single failed attempt can leave the rest of the family open.
+Would the result serve? Repair the dependent step or restrict its use when a premise fails (§5.3). One failure may leave other attempts open. To exclude a family find what defeats **every** member. A worked case can reveal a defect. A general conclusion needs its argument or empirical grounds.
 
-If the operation rules out a whole family of answers, which assumption did every member share? Could you keep the part of the construction that works and change where you use it? For instance, a rule that gives one answer for a whole run may still give the best answer within each part. You now need an operation for deciding where to divide the run. Check what happens at the joins. If the assumption is compulsory, use the impossibility result to reconsider the proposed action or the question.
-
-A worked changed case can expose a defect in the proposed operation. The scope of a general conclusion comes from its argument or empirical basis. B.5.RR supplies local revision of that reasoning; B.5.QD develops a new question when the result calls for one.
+Can you keep the operation but change where you use it? The best setting for a whole run may disappoint. Try the same rule on parts. How will you divide the run and handle the joins? If the limiting assumption is compulsory, reconsider the action or the question. B.5.RR revises the affected reasoning and B.5.QD develops a new question.
 
 ##### C.39.RO:4.5.1 - How often must we change a setting?
 
@@ -91954,14 +91948,14 @@ For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. With the second g
 
 #### C.39.RO:4.6 - Make the operation usable at the receiving point
 
-What will the next practitioner do with the operation? To apply it, the practitioner needs to know what the inputs mean, which conditions to check, how to obtain the output and what decision the output supports. Sometimes a justified bound or an impossibility result already settles that decision. Give the practitioner the grounds and the conditions under which they hold.
+To **apply**, give the meaning of the inputs, the conditions to check, how to obtain the output and what it settles. Include grounds for a sufficient bound or impossibility result. To **adapt**, show why it works, what the change affects and what can stay.
 
-To adapt the operation, the practitioner also needs to know why it works, which assumptions the new use affects and which parts can still be used. To establish who constructed it, identify which choices the practitioner made and which an example, tool or colleague supplied. Seeing a practitioner apply a supplied operation establishes that performance. Evidence of the practitioner independently making the construction choices can establish authorship. Another practitioner's proof can establish that the operation works over the required range. If the commission also asks the author to justify those choices, obtain the author's reasoning.
+To credit **invention**, recover choices the practitioner made independently. What did a tool, colleague or example supply? Using a supplied operation shows application. Someone else can prove it works. If the author must justify the choices, obtain the author’s reasoning.
 
-**Would even a proof of the old result be enough?** Fix the next developer’s task. Vary the inputs while preserving everything the developer will receive, including the reason for the earlier refusal. What could the developer still guarantee?
+**Would even proof of the old result suffice?** Keep everything the next developer receives, including the grounds for any refusal. Vary the inputs.
 
-* Take each possible case as if fully known. Could the developer construct the required result with the available means in time? A proof of impossibility can settle a feasibility question. To obtain the result itself in that case, something in the work must change.
-* If each case allows a construction, can the developer choose and carry out one that works across the whole group? If so, the missing detail may be dispensable. Otherwise, look for observations that separate the cases in time to choose. Repeat the test on the entire group left open by each possible report (C.43:4.2). C.39:4.3.4.2 shows how to choose observations when each can be made in advance without changing the work. Where would it be easier to make the choice, and who there has the means and authority to act?
+* With each situation known, could the developer construct the result in time? Impossibility can settle feasibility. To deliver the result there, change the work.
+* If each situation allows a construction, can the developer choose and execute one that works across the whole group? Then the missing details may be dispensable. Otherwise seek a timely observation. Reconsider the **whole** group left by each report (C.43:4.2). C.39:4.3.4.2 treats observations available in advance without changing the work. Where is the choice easier? Who has the means and authority?
 
 **Should I ask for finished variants or learn how to make them?** Start with a choice the successful construction made for you. Change it and follow everything the retained requirements force you to change with it (B.5:4.2). Can you prove that the resulting operation keeps those requirements and that it can reach a suitable variant for every promised revision? If a supplier must finish the variants in advance, ask which revisions the *same* variant can serve.
 
@@ -92031,21 +92025,15 @@ Suppose we expect one new conflict. We have yet to learn which, and the recipien
 
 #### C.39.RO:5.3 - Retain a physical condition when reusing a dispensing operation
 
-A dispenser supplied 50 millilitres during a 2.5-second open interval. A proposed reusable operation would dispense a requested volume V by opening for V/20 seconds.
+A dispenser delivered 50 millilitres in 2.5 seconds. Should we change all its opening times? That observation alone says what happened once. Suppose instead we have grounds for steady flow of 20 millilitres per second, allowing for opening and closing. For a request of 80 millilitres, open for 4 seconds.
 
-A subject model can justify that operation under a constant flow of 20 millilitres per second over the chosen interval, with the opening and closing effects already accounted for. Under that model, a request for 80 millilitres gives 4 seconds.
+At a new steady rate of 10 that would deliver 40. Doubling the time for the next attempt repairs the setting and spoils the old one if applied there too. Work back from the volume to the choice of duration (§4.3). Use the rate of the setup as an input. At steady positive rate q deliver V by opening for V/q seconds, here 8. Obtain the rate in time to set the duration.
 
-Suppose the receiving setup instead has a stated constant flow of 10 millilitres per second. Keeping the old four-second action would supply 40 millilitres. Exposing flow q as an input repairs the construction to duration V/q, for positive q under the stated constant-flow conditions; 80 millilitres then takes 8 seconds.
-
-When flow changes during discharge, V/q with an unqualified constant no longer supplies the volume-duration relation. C.16.MR can construct the measurement relation, and A.3.3.TR can supply the changing-state account. The useful outcome here may be the identified missing relation and continued use of the earlier operation where its original conditions hold.
-
-The numerical cases instantiate supplied models. The single 50-millilitre observation supports that observed outcome; a repeatability claim for the real apparatus needs its corresponding physical basis.
+These predictions need physical grounds for reuse. When flow varies during discharge, retain the steady rule where it applies and develop the missing relation elsewhere (C.16.MR for measurement, A.3.3.TR for changing state).
 
 ### C.39.RO:6 - Bias-Annotation
 
-Under E.3's five Principle-Taxonomy lenses (Gov, Arch, Epist, Prag and Did), this Method favors constructions whose steps and conditions can be recovered. Its mathematical and programming examples show how to recover those steps and conditions. Skilled bodily or collective practice may need demonstrations, observation or other descriptions to expose the same operational dependencies.
-
-People and computational agents can contribute different parts of this work: recovering a case, deriving a relation, testing an implementation or supplying a physical condition. Their division of work follows the operations and available capability.
+Under E.3’s Gov, Arch, Epist, Prag and Did lenses, this Method favours recoverable steps and conditions. A mathematical or programming illustration can help a reader follow one step. Skilled bodily or collective work may need observation, demonstration or another account. Divide recovery, derivation, implementation trials and provision of physical grounds among people and computational agents by what each can do.
 
 ### C.39.RO:7 - Conformance Checklist
 
@@ -92070,39 +92058,27 @@ People and computational agents can contribute different parts of this work: rec
 
 ### C.39.RO:9 - Consequences
 
-The practitioner can now apply the operation to other inputs and combine it with other operations under the retained conditions. When a condition changes, revisit the dependent step. A proof that no allowed input can meet a request lets the practitioner rule it out.
+Apply and combine the operation under the retained conditions. A proof that no allowed input works rules out the request on those terms. Reopen just the dependencies affected by a change of meaning, condition, operation or required result.
 
-The added effort is recovering the construction, choosing the intended variation and establishing its scope. It is justified when another use needs the operation. A broader library, a new publication or a fully automated implementation may remain unnecessary for that use.
-
-Reopen the construction when an input meaning, application condition, constituent operation or receiving result changes in a way its account cannot handle.
+Recovering a construction, choosing the variation and establishing its scope cost work. Another use can warrant that work without needing automation, a publication or a whole library.
 
 ### C.39.RO:10 - Architectural Rationale
 
-Case recovery and reusable-operation construction have different results. Recovery makes an existing construction available; this Method changes how it can be instantiated or combined. Stating the receiving variation prevents expansion into a general library-design task.
+Recovery tells us how it was done. A reusable operation lets us do it with changes. Parameterising exposes a choice, composing connects contributions and replacement restores a needed step. The receiving work determines what can travel together. Extreme offsets bound residuals on any recording’s markers. A workshop organiser can group compatible activities without preserving their order. An editor needs consecutive groups. A dispenser operator needs grounds for steady flow.
 
-Meaningful inputs and conditions hold the proposed scope together. Parameterization exposes variation, composition connects available contributions, and replacement repairs a constituent that no longer serves the use. Their subject arguments explain why the resulting operation works.
-
-From the extreme offsets a developer can derive a bound for any recording’s markers. The workshop organiser can group compatible activities freely. The recording editor needs consecutive groups of markers. The dispenser operator needs grounds for assuming a steady flow. Each transfer depends on what the mathematical construction preserves for the receiving operation.
-
-An operation can be described in different forms. Its use depends on recoverable meaning and available performance, while formal Method and description classifications are governed by their own patterns.
+Whatever the expression, recover what it means and who can perform it. For formal classifications see §1.
 
 ### C.39.RO:11 - SoTA-Echoing
 
-For the question “How does a useful construction become an operation another use can vary?”, the selected line combines constructive generalization with application conditions and examination of a changed use. It exposes the obtaining step and its scope before investing in a larger reusable library.
+[Mayer, Kunčak and Chugh, *Bidirectional Evaluation with Direct Manipulation*, §§1–2](https://lara.epfl.ch/~kuncak/papers/MayerETAL18BidirectionalEvaluation.pdf#page=2) find candidate program repairs from output edits. Recalculation saves storing a trace at the cost of time. Section 4.3 brings back requirements from other uses of a shared choice. Check the resulting operation on its intended range.
 
-For the timing case, compare carrying the earlier 42.5-millisecond correction with carrying the midpoint operation. Both use the same available marker data. Copying the constant is sufficient for the unchanged case; after the 48-millisecond marker is added it leaves a largest residual of 5.5 milliseconds.
-
-Computing the new extremes costs a scan of the markers and yields the best constant correction, with a 4-millisecond residual bound and a proof that the 3-millisecond target is unattainable. Adopt the operation when changed data or a feasibility question makes that additional work useful.
+In §5.1 copying 42.5 ms suffices on the original data. Adding the 48 ms marker leaves 5.5 ms at worst with that correction. Scanning the same markers for the extremes earns its cost when we need the new optimum (4 ms worst residual) or grounds to rule out 3 ms.
 
 For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). After joining positions that must stay together, each incompatible stretch of blocks requires a switch in the interval of gaps it spans. Choose the last allowed gap of the first interval to end. With unrestricted shifts the two extreme offsets detect a conflict without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
 
 Section 4.6 applies the bipartite cover theorem of Harary, Hsu and Miller, [*The biparticity of a graph*](https://doi.org/10.1002/jgt.3190010208) (1977). Each extra procedure separates the pairs across one cut. The colours distinguish what must be kept apart as in C.29.1:4.4. Here reading a bit position down the table prescribes a construction. With a restricted catalogue, check whether the permitted columns can attain the bound (§4.6).
 
-[Grand et al., LILO (2024), §3 and §4.1–4.2](https://arxiv.org/html/2310.19791v2) connect reusable program components with further synthesis. Their comparison also shows that components can be hard to use when their names obscure their operations; generated explanations can introduce semantic errors. Adapt this contribution in :4.3/:4.6: expose the operation and describe its meaning. Their experiments concern three programming benchmarks and earlier language models.
-
-[Ahmed et al., TheoryCoder-2 (2026 preprint), §2.2–3](https://arxiv.org/html/2602.00929v1) connect abstract operators with predicates, a lower-level world model and executable actions, then reuse the operators across related game environments. Adapt the connection between proposed effect and obtaining operations in :4.3/:4.4. The reported transfer uses those representational assumptions and game settings.
-
-The source synthesis supports constructive reuse without requiring the whole automated learning system for an individual operation. Reopen the selected approach when another available Method already supplies the intended reusable result more affordably, when the operation's explanation obstructs its use, or when the receiving variation exposes an unsupported condition.
+[Grand et al., LILO (2024), §§3–4](https://arxiv.org/html/2310.19791v2) reuse program components. Across three programming benchmarks with earlier language models, names can obscure the operation and generated explanations can err. [Ahmed et al., TheoryCoder-2 (2026 preprint), §§2.2–3](https://arxiv.org/html/2602.00929v1) connect operators, predicates, a world model and executable actions across related games. In §§4.3–4.6 recover both meaning and means of performance. Outside those settings check what supports them. An individual operation can be reused without adopting the whole learning system. Revisit reuse if another method costs less, the account hinders use or the new variation lacks support.
 
 ### C.39.RO:12 - Relations
 
@@ -93820,9 +93796,13 @@ Even an unchanged rule can generate new behaviours from different starting mater
 
 For deliberate change hold the design fixed and vary the means, then reverse the comparison. Where they depend on each other try changing both. What must survive? Distinguish a design feature, an agent’s capability (A.2.2) and the effort required (C.25 §15.4). Physical possibility can still leave a device to invent and a way to restore it for repeated use. A new operation can make a change possible, a familiar cue make it frequent and a new problem make it valuable.
 
-**How could two ways of changing give the same result?** Look for compensation. One contribution changes and another offsets it. Keep the achievement fixed and follow what had to adjust. For a known correcting operation, work back from the accepted result. Could two different first attempts require the same recorded correction and leave the same result? If so, seek an earlier reading. Otherwise the result and correction identify the first attempt among the possibilities. A record that an editor replaced a passage need not say what it replaced.
+**Where did the improvement occur?** Look for compensation. Hold the achievement fixed. When one contribution changes, what has to adjust? If the recorded correction and result fit just one first attempt, reconstruct it. If several fit, seek an earlier reading. Recording that an editor replaced a passage can lose what it replaced.
 
-**Turn correction into variation.** Which change recurs? Try generating the corrected form directly. Where would the old proposal have been better? Use that difference to invent a test. If the new generator can no longer produce the old form, make the correction optional for study or preserve another source. Keep necessary protection in use. An improved generator can otherwise deprive its successor of the very comparison that would reveal when to revise it.
+**Change the generator or the selection?** What do I keep correcting? Find where the original should still win. Put both proposals within reach of selection on both tasks if possible.
+
+* If the corrected form never arises, [work back](https://fpf.tools/C.39.RO:4.3) to material and operations that can produce it. If both arise, follow them up to the first rejection. Which difference can the selector use there?
+* If one proposal must strictly beat the other on the first task and lose on the second, compare the features supplied for each proposal across tasks. If neither changes, no single weighting of those features can give both rankings. Find what the correction responds to. Add that distinction or change where you draw it. Can you vary it while keeping a rival explanation fixed? A correction can suggest several new grounds for choice.
+* If the generator now supplies only the corrected form, its success can hide the need to reconsider it. Preserve another source or make the correction optional in protected trials. Maintain necessary protection in use. Can the next investigator recover the alternative, recognise when it matters and alter the generator again?
 
 **Distinguish what formed the response from what sustains it now.** Compare different preparations in common conditions of use. Now keep the preparation and change those conditions. Where each preparation works in its own setting, exchange settings. If the better performer changes with the setting, compare keeping both with making one adaptable. A single exchange can refute universal superiority. It need not establish a reversal. To explain the difference, account for who survived to be compared, what they brought with them and what they learnt during comparison.
 
@@ -94989,6 +94969,8 @@ C.39 remains separate because an obtaining explanation can finish before any var
 The [Lila research synthesis](https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness) proposes connecting generation, recognition of promising ideas and subsequent investigation. Sections 4.7 and 4.11 supply separate tests for those contributions. [Creative Priming](https://arxiv.org/html/2611.11740v1) changes how a fixed responder is prompted. [The Value of Not Knowing](https://arxiv.org/html/2611.11725v1) varies a generator's training and then adds a knowledgeable reviser. [Unified Factored Organizers](https://arxiv.org/html/2611.11862v1) changes the training pressure on a network's internal representation. [Lehman and Stanley](https://arxiv.org/html/2611.11020v1) study how a later change interacts with the existing representation and update. These experiments justify testing different components when current outputs agree. Evidence that the complete research practice sustains further development also requires an attainable next problem, means of investigation and a consequential use of the result.
 
 For §4.2.5, [Uller et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6063245/) and [Gilbert, Bosch and Ledón-Rettig](https://doi.org/10.1038/nrg3982) explain how development shapes the variation available to selection. [Hinton and Nowlan](https://www.cs.toronto.edu/~hinton/absps/evolution.htm) show in a model how learning can guide evolution without copying the learnt solution. Compare the routes of influence. Establish the actual inheritance mechanism in each field.
+
+For correction in robot learning, [Bobu et al.](https://proceedings.mlr.press/v87/bobu18a.html) question whether the available objectives can explain the intervention. [Lee et al., Flex (2026 preprint), §4](https://arxiv.org/html/2610.28893v1#S4) add, generalise or mask features from language corrections before planning. In §4.2.5 ask separately which variants arise, which distinctions the selector can use and what else the revision changes.
 
 [Gallotta, Arulkumaran and Soros, *Surrogate Infeasible Fitness Acquisition FI-2Pop*](https://ieee-cog.org/2022/assets/papers/paper_155.pdf#page=1) rank infeasible parents using predicted fitness of feasible offspring weighted by the chance of producing one. Keep the distinction between selection for breeding and for delivery. In §4.11.1 derive how far beyond a single generation we may need to look under specified edits. This gives no probabilities for a particular search.
 
