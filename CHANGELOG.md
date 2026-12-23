@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — What could I discover if I had to do without it?
+
+[Previously](https://github.com/ailev/FPF/blob/301d7546e218d19d78fdea7544f2cdfa3defee22/CHANGELOG.md#L5-L9) a rejected draft suggested another use. Now a success can reveal [what has become indispensable](https://fpf.tools/B.5.RR:4.3.1). [Invent a challenge](https://fpf.tools/C.40:4.6.1) that keeps the move possible and closes other routes. [What does joining the schools give us?](https://fpf.tools/C.39.SMS:4.4)
+
+[Give the next group room to discover](https://fpf.tools/C.36.RP:4.6). [When can I help?](https://fpf.tools/C.27.RTA:4.4) [What does the offer itself reveal?](https://fpf.tools/C.44:4.6) [Return to your own search](https://fpf.tools/Library.Reference:9.1.1.1).
+
 ## 23 December 2026 — What can I invent from rejected drafts?
 
 [Which alternatives might I have missed?](https://fpf.tools/Library.Reference:7.3.3) [Previously](https://github.com/ailev/FPF/blob/49f987879e4ea2c665cc332894469e8fcff9bfb1/CHANGELOG.md#L5-L9) we traced what reached comparison. Now use a [refusal](https://fpf.tools/C.39:4.3.4.5) to find what a draft needs and what it can already supply. [How many unfinished steps must I allow?](https://fpf.tools/C.40:4.11.1)
