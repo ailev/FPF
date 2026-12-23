@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Which alternatives never reached comparison?
+
+[What have I already decided by making proposals this way?](https://fpf.tools/Library.Reference:7.3.3) Try [a rival explanation](https://fpf.tools/B.5.2:4.2), recover [what a rejected variant could help make](https://fpf.tools/C.18:4.3) or [find a school that dispenses with an operation](https://fpf.tools/C.39.SMS:4.2.1) I took for granted.
+
+[Previously](https://github.com/ailev/FPF/blob/620df6f19d278dd12a638fb45eb77343b883fc80/CHANGELOG.md#L5-L9) we asked how to invent a missing operation. [How much of my earlier choice can I recover](https://fpf.tools/C.40:4.8.4) if I know the winner but only some rivals? [How many different tests](https://fpf.tools/C.22.1:7.2) might we select now if one ranking still has to explain those choices?
+
 ## 23 December 2026 — How can I make the means to change my method?
 
 [Start from the work the new operation would make possible](https://fpf.tools/Library.Reference:7.3.3.3). What part could I obtain just once and use to build the rest? [Find a way to start](https://fpf.tools/B.1.1:4.4), [develop the operation](https://fpf.tools/C.39:4.3.4.4) and [see what remains possible when help ends](https://fpf.tools/C.36.RP:4.6). An author can [use a provisional distinction to find the sources needed to revise it](https://fpf.tools/C.39.SMS:4.2).

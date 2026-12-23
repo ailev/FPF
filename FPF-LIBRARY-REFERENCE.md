@@ -1779,6 +1779,18 @@ For these naming decisions (F.17) the `ReferenceScheme` is `DevisingMethods`. Fo
 
 **What helps me think for myself?** Even before writing, I can recall attempts by result, then by what I did. When did one action have different effects? [Rearrange working notes](https://fpf.tools/B.5.WN:4.3) to see what I might learn by [looking elsewhere](https://fpf.tools/Library.Reference:9.4.6). [Which arrangement lets me invent the next question?](https://fpf.tools/Library.Reference:7.3.3.4)
 
+**Which alternatives might I have overlooked?** What do even my most different proposals take for granted? Go back to the move that settled it. What job did that do? *Keep the job. Vary how I do it. Can I even remove the need? Could I make the rival? Would it reach comparison? What else could I now set out to do?*
+
+Repeated agreement gives me a suspicion. To [show that my way of inventing excludes an alternative](https://fpf.tools/C.39:4.3.4), find a feature of the starting material that every move preserves and the alternative lacks. If the old method produced even one proposal lacking that feature, reconsider the diagnosis. Did I search too narrowly or screen it out?
+
+An idea can serve **as a contender** and **as material**. It must reach comparison to lose. Yet even an idea set aside earlier may let me invent the winner. Before discarding it, can I recover the move that made the difference?
+
+* In [abduction](https://fpf.tools/B.5.2:4.2), comparing only explanations that share an assumption never pits it against a rival. Could the way I selected evidence account for the agreement? A rejected explanation may still suggest a decisive observation.
+* In [evolutionary search](https://fpf.tools/C.18:4.3), vary what all surviving parents inherited. An offspring refused entry to the archive may supply the edit to try on another parent.
+* In [synthesis](https://fpf.tools/C.39.SMS:4.2.1), ask how another school secures the achievement. Even if I reject its explanation I may learn to dispense with an operation I assumed essential.
+
+**How do I change my way of inventing?** Where else did I settle that choice in advance? Try the move there before anyone supplies the alternative. If I can devise how to obtain what I used to demand as an input, I can undertake jobs where nobody supplies it. [What can I infer from my earlier choices?](https://fpf.tools/C.40:4.8.4)
+
 **Neurosemiotic programming.** Read my words as a suggestion for what to do first. What will that lead me to inspect? Which mistake in my understanding could then go undetected? Change the sign. Correct an assumption. Which uses would I revisit even if my answer stayed the same? Now change just one purpose. Can I still [separate the uses](https://fpf.tools/C.39:4.3.4) from my notes?
 
 **What can I do with a description?** What is given? What can I choose? What must I invent?
@@ -2670,7 +2682,9 @@ Either of the first two lessons alone leaves a sound rule first. **Together they
 
 **What must survive?** Allow any of these lessons to be added. Keep the third or we could be left with the first two. With the third, rule 1 wins unless we also have the second. Suppose users of rule 4 can teach unaided and users of rule 1 can teach only with a working recording. To [secure another handover](https://fpf.tools/C.36.RP:4.6) keep the second too or supply a working recording for users of rule 1. Check who can teach and who can renew that support.
 
-**What are we selecting for?** Move each chosen picture to the front and rule 3 fits again. Recover the order before editing to investigate the original choice. Instead of exact copying, judge whether each choice separates the predictions. All sound rules survive however many such displays we add.
+**What are we selecting for?** Move each choice to the front and rule 3 fits again. Recover the order before editing. If success means separating the predictions, all the sound rules survive however many such displays we add.
+
+**Did the demonstrator change preferences?** If both pictures competed both times, the first two choices [exclude one strict ranking](https://fpf.tools/C.40:4.8.4) by shape and colour alone. Each would outrank the other. If only the first picture competed, either ranking fits. Who actually noticed the second picture?
 
 [Watch agents prepare a new lesson](https://fpf.tools/B.5.PI:4.1). [Vary the order](https://fpf.tools/A.15.11:4.3) while alternatives remain available. Who seeks a disagreement before a hint? What do they put first for others? A learner, archivist and AI drawing tool might together renew an opportunity none could supply alone. [Which rules spread?](https://fpf.tools/C.36:4)
 
