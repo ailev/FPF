@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — How can I pass on the ability to invent a method?
+
+[Build a method and a challenge together](https://fpf.tools/C.40:4.6). The same move helps an author [separate two achievements](https://fpf.tools/C.39.SMS:4.2), a practitioner [design a checklist](https://fpf.tools/C.41:0.1) and a teacher [reveal what preparation made possible](https://fpf.tools/E.23.CDI:4.2.2).
+
+[Previously](https://github.com/ailev/FPF/blob/be44f3e0a94794c3b54913010c69957716d177db/CHANGELOG.md#L5-L9) we kept a choice open after a change. [Who can still invent the comparison](https://fpf.tools/Library.Reference:9.1.1.1) after translation? [Choose what to teach or redesign](https://fpf.tools/C.36.RP:4.4) before the original contributors leave.
+
 ## 23 December 2026 — What should I keep for an invention I cannot yet name?
 
 [Compare arrangements of working material](https://fpf.tools/Library.Reference:7.3.3.4). [Invent a question from notes](https://fpf.tools/B.5.WN:4.3), [choose parents for further variation](https://fpf.tools/C.40:4.12.1) and [reopen a synthesis](https://fpf.tools/C.39.SMS:4.4). Where would a replacement make you choose before you had learnt enough?
