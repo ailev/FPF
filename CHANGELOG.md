@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — Every attempt fails somewhere. Can I make one method that works?
+
+[Before setting a method aside](https://github.com/ailev/FPF/blob/2136d173acc693134aeac12117631dc33da0a37e/CHANGELOG.md#L5-L9), ask what you could do with its answer. Can you [choose between procedures or combine their proposals](https://fpf.tools/C.39:4.3.4.6)? If you must [repeat the work](https://fpf.tools/C.39.RO:4.3), would you build the method differently? What [smaller reserve](https://fpf.tools/C.40:4.12.1) could you build it from?
+
+[Two sound proposals can disagree](https://fpf.tools/C.29.1:4.4.3). Can you use what they agree on and still [lose the evidence you need](https://fpf.tools/C.40:4.2.3)? In a synthesis, [could each pair of schools share a meaning, yet no one meaning serve them all](https://fpf.tools/C.39.SMS:4.3.4)?
+
 ## 23 December 2026 — What can I stop doing without losing the chance to reconsider?
 
 [Last time](https://github.com/ailev/FPF/blob/8f40232aa1b2eec5fad578ef4db9b5f35bd57d8a/CHANGELOG.md#L5-L9) we asked what you could still choose after revising a record. [Try to overturn your last reason for stopping](https://fpf.tools/C.39:4.3.4.4). Which [rejected candidates](https://fpf.tools/C.18:4.4.6) could change the next selection? What must you keep within reach? If you can retrieve the rest, [choose what to watch for](https://fpf.tools/C.44:4.2.1) in time to do it.
