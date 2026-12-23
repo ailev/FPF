@@ -6,7 +6,7 @@
 HCD is a pattern language for deriving human capability demand from later Work, designing and sustaining development arrangements, judging human contribution, transfer and retention, and evaluating instructional material under stated audience, task, support and time conditions.
 
 > **Author:** Anatoly Levenchuk with AI-assisted development and review.
-> **Edition:** Twenty-nine-pattern edition dated 22 November 2026
+> **Edition:** Twenty-nine-pattern edition dated 23 December 2026
 > **Status:** Eternal alpha: used in working development projects and open to continuing correction.
 > **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content; third-party material retains its own terms.
 > **Publication:** [FPF Library repository](https://github.com/ailev/FPF). [Citation](#hcdsources3---citation).
@@ -3996,13 +3996,17 @@ Use work unfamiliar to this person in the respect at issue, including a suitable
 
 **Who chose the kind of thing to reason about?** “Treat the instrument as a measuring system” supplies a classification the person may use well. To see who brings a transdisciplinary distinction to the project, start with a genuine unresolved question and ordinary access. What do they identify, where do they seek grounds and what answer follows? Credit another defensible classification when it works. If the brief supplies the distinction, credit its use.
 
+**Who found the problem?** A supervisor can select every case that reaches the learner. Perfect performance on those cases leaves open whether the learner would notice the need or find anyone who could use the result. For transfer to an assigned task, you can give the task. If recognition of the occasion matters, start with the work where it could arise, before anyone points it out. Who first noticed the occasion, found a possible recipient and [identified the difficulty](https://fpf.tools/C.40.PC:4.1)? Who proposed the work? If securing a first assignment matters, what did they agree to do together? A learner’s justified decision to refrain can show recognition. If the recipient declined, judge the proposal on its grounds. Neither outcome shows execution. Check access and authority before treating a missed opportunity as a lack of skill.
+
+How could you know what was missed? The same selected cases could come from work with or without other needs. Seek [opportunities independently of the selections](https://fpf.tools/C.44:4.6), including occasions on which restraint was appropriate. Establish what could be noticed and acted on in time. When the evidence begins with a referral, limit the claim to what the person could still decide.
+
 Where the work requires both action and restraint, include cases with and without enough evidence. For a broader claim justify coverage. Keep incidental difficulty stable where feasible. If tool and problem both change, is that the intended question? If not, separate the changes or qualify the inference.
 
 Set domain criteria and expected consequences before observing a planned attempt. For existing work identify any criterion chosen after seeing the answer. Report consequential disagreements and leave claims that depend on them open.
 
 #### HCD.12:4.3 - Observe the first attempt under its declared conditions
 
-For independent recognition, present the work problem before naming the method or decisive feature, or establish that order from the existing record. The person can use the ordinary sources and tools permitted for the target. Establish whether a person, tool or task cue supplied the selection being judged.
+Observe the person while the relevant choice is still open, or establish that sequence from the record. To test independent selection of a method for a given problem, present the problem before naming the method or decisive feature. For an earlier choice start as in §4.2. Allow the ordinary sources and tools of the target work. Who or what, including the wording of the task, supplied the selection? Give needed help in time. Credit the choices still left [after the help](https://fpf.tools/E.23.CDI:4.2) and preserve evidence of any earlier attempt.
 
 Distinguish the relevant contributions as far as the observations allow.
 
@@ -4134,6 +4138,8 @@ To judge transfer, relate the person's demonstrated earlier contribution to the 
 **Serious alternatives.** Repetition under new labels can practise execution. Evidence for adaptation requires a consequential change. A resource-free task can test a contribution that the person must supply unaided, while a task with a source can test learning with that source. With comparable task time, choose a variation that exposes the operation in question and state the resource conditions.
 
 The historical [Schwartz and Martin preparation-for-future-learning study](https://aaalab.stanford.edu/assets/papers/2004/Inventing_to_prepare_for_future_learning.pdf) found that access to a later learning resource distinguished outcomes missed by a resource-free test in ninth-grade statistics. Section 4.5 adapts this design distinction. To claim that a particular adult programme accelerates learning, compare learning time and performance under conditions applicable to that programme.
+
+[Schwartz and Arena (2009, pp. 1, 19, 32–35)](https://aaalab.stanford.edu/assets/papers/2009/Choice_based_assessments_for_the_digital_age.pdf) propose assessing choices learners make. Sections 4.2–4.3 ask which choices the designer has already made for them. If the person must discover a need, even giving the right task can remove that choice.
 
 Use a task whose criteria distinguish the contribution the transfer claim concerns. Reopen the comparison if prior exposure defeats the novelty claim, the variant changes an unacknowledged prerequisite, or source access and feedback cannot be separated from the claimed independent contribution.
 
@@ -8159,7 +8165,7 @@ HCD.2 and HCD.5–HCD.10 use the following sources for programme comparison, met
 | Tullis, Goldstone, and Hanson ([2015; `COG-11`](https://doi.org/10.1080/00222895.2015.1008686)), Dell’Acqua and colleagues ([`AI-03`](https://doi.org/10.1287/orsc.2025.21838)), and Bastani and colleagues ([2025; `AI-04`](https://doi.org/10.1073/pnas.2422633122)) | Assisted and later unassisted performance, human checking, and AI-support conditions remain distinct; laboratory, consulting-task and school-mathematics results establish neither a universal support schedule nor an adult workplace effect or AI ban. |
 | Macnamara, Hambrick, and Oswald ([2014; `BEH-02`](https://doi.org/10.1177/0956797614535810)), Nurse and colleagues ([2024; `BEH-03`](https://doi.org/10.1080/10503307.2024.2308159)), and Sheeran and colleagues ([2020; `MOT-01`](https://doi.org/10.1037/ccp0000501), [2024; `MOT-03`](https://doi.org/10.1080/10463283.2024.2334563)) | Limits on universal deliberate-practice doses, bounded focused-practice ingredients, target engagement, and conditional if–then planning; no fixed hours threshold, cross-domain causality or professional transfer guarantee. |
 
-The source uses for HCD.11–HCD.14 were qualified on **3 September 2026**. The table identifies the assessment or revision contribution of each.
+The comparison for HCD.11–HCD.14 dates from **3 September 2026**. The addition on choice in HCD.12 dates from **23 December 2026**.
 
 | Source | Contribution and limit used here |
 | --- | --- |
@@ -8169,6 +8175,7 @@ The source uses for HCD.11–HCD.14 were qualified on **3 September 2026**. The 
 | [Carpenter, Pan and Butler, 2022](https://www.nature.com/articles/s44159-022-00089-1) and [Yang and colleagues, 2021](https://pubmed.ncbi.nlm.nih.gov/33683913/) | Retrieval/testing can affect learning under specified conditions; no universal delay, engineer effect size or all-domain transfer guarantee. |
 | [Bastani and colleagues, 2025](https://pubmed.ncbi.nlm.nih.gov/40560616/) | Assisted practice and later unassisted performance can differ; school-mathematics evidence is not adult occupational transfer or long retention. |
 | [Schwartz and Martin, 2004](https://aaalab.stanford.edu/assets/papers/2004/Inventing_to_prepare_for_future_learning.pdf) | Historical design evidence for distinguishing learning with a new resource from performance without it; not a claim that this programme accelerates learning. |
+| [Schwartz and Arena, 2009](https://aaalab.stanford.edu/assets/papers/2009/Choice_based_assessments_for_the_digital_age.pdf) | Choosing what to do as a subject of assessment. Identifying the opportunities missed before a referral takes additional evidence (§4.2 of HCD.12). |
 
 The applied-learning source uses for HCD.15–HCD.17 were qualified on **1 September 2026**. The cultural-continuation comparison was checked on **24 August 2026**. The table identifies the work each source informs.
 
@@ -8202,7 +8209,7 @@ The [Human Capability Engineering DPF Suite (HCE)](HUMAN-CAPABILITY-ENGINEERING-
 
 **Author:** Anatoly Levenchuk with AI-assisted development and review.
 
-**Edition:** Twenty-nine-pattern edition dated 22 November 2026
+**Edition:** Twenty-nine-pattern edition dated 23 December 2026
 
 **Status:** Eternal alpha: used in working development projects and open to continuing correction.
 
@@ -8214,7 +8221,7 @@ Each pattern body states its status and the scope of its claims. For a conclusio
 
 ## HCD.Sources:3 - Citation
 
-Levenchuk, Anatoly, with AI-assisted development and review. *Human Capability Development Principles Framework*. Twenty-nine-pattern edition, 22 November 2026. [FPF Library repository](https://github.com/ailev/FPF).
+Levenchuk, Anatoly, with AI-assisted development and review. *Human Capability Development Principles Framework*. Twenty-nine-pattern edition, 23 December 2026. [FPF Library repository](https://github.com/ailev/FPF).
 
 For a specific pattern, include its PatternID. When its wording matters, give a permanent link to the file at the commit you used or to an accessible archived copy.
 

@@ -231,6 +231,8 @@ RHY can specify a rhythmic variation, assess what performers did or help them re
 
 A **methodological synthesis** lets us learn one explanation and recover several schools’ methods from it, each with its own grounds. Two schools may use the same reasoning on different subjects. They can then share the explanation even if neither needs the other's results. When one can supply or change a condition of the other, look also for a method you can build together.
 
+**What do I need to learn?** To use a method, start with the decision you face. To adapt it, find which premise must still hold. To [change what several methods share](https://fpf.tools/E.4.PFAD:4.1.1), ask what you would have to work out separately without their common argument. [How do I find the affected methods?](https://fpf.tools/Library.Reference:10)
+
 * **From a difficulty**, find the first choice you still cannot make. What must you tell apart? Could you change the method so the distinction no longer matters?
 * **When I see no difficulty**, what will I put beyond reconsideration by carrying on? Who can change what I take for granted? [Find a question I would never have asked](https://fpf.tools/C.39.SMS:4.2.1).
 * **From a school**, take a recommendation you trust. Change a premise. Who can keep the recommendation sound? Or [try one school’s move and ask another’s question](https://fpf.tools/C.39.SMS:4.3). What can you now tell apart?
@@ -3089,6 +3091,11 @@ A theoretical question can justify such inquiry on its scientific merits. Establ
 The Library's boundaries follow useful constructions and their subjects. A new topic or an awkward folder location is a reason to inspect the architecture, not a sufficient reason for another framework.
 
 [FPF E.4.DPF](FPF-Spec.md#e4dpf---domain-and-local-principle-frameworks-whether-and-how-to-author-and-publish) and [FPF E.4.PFAD](FPF-Spec.md#e4pfad---principle-framework-architecture-decision) compare the recurring problems, available full Methods, their connections and the independently useful result. That comparison can retain an adequate supplier, improve its explanation, add a missing Method, regroup a developed field or identify another field. Existing elementary operations do not prevent a new composition; a useful summary does not establish one.
+
+**Is a synthesis a unit of the architecture?** Keep together what you can [derive, reuse and revise together](https://fpf.tools/E.4.PFAD:4.1.1). [Find the affected methods](https://fpf.tools/C.39.QR:4.6). Where have we relied on the same observation, choice or assumption, perhaps under another name? Follow it through intermediate conclusions into decisions, including uses outside the original questions. Work back independently from each promised decision to its grounds. Follow any further uses this reveals. Say which you could check and where the answer now rests on different grounds. Count a shared derivation once for the methods and conditions it covers, however many places explain it. State which questions remain open and [what changed when the accounts split or merged](https://fpf.tools/C.39.SQ:4.5).
+
+* **What could selection have hidden?** The same selected results can survive with or without a missed opportunity. A reviewer may need to [reopen the exclusions](https://fpf.tools/C.39.SMS:4.6). A teacher may need to [observe who spotted the need](https://fpf.tools/HCD.12:4.2) before offering a task. If an invitation also changes what a partner could perceive, [reconsider the joint action](https://fpf.tools/HCE.Reference:7). A change in how a review admits evidence need not change that action.
+* **Can I substitute equal expressions?** Changing how often a quantity is obtained can require [revising notation and execution](https://fpf.tools/Foundational.Reference:2.2) together while leaving the arithmetic intact. This connection explains a family of decisions. A claim about the [whole discipline](https://fpf.tools/Foundational.Reference:2.3) needs grounds for the rest of its work as well.
 
 | Proposed contribution | What gives it the corresponding boundary |
 | --- | --- |

@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — What can I learn once and use across practices?
+
+[Find what several methods share](https://fpf.tools/Library.Reference:1.1.2) and [work out what to revise together](https://fpf.tools/E.4.PFAD:4.1.1). Decide [when that changes a discipline or a Suite](https://fpf.tools/E.4.DPF:4.0.1) and [which questions a revision left unanswered](https://fpf.tools/C.39.SQ:4.5). In human capability development, distinguish [finding the problem from solving one already chosen](https://fpf.tools/HCD.12:4.2). Check [what the invitation to act changed](https://fpf.tools/HCE.Reference:7).
+
 ## 23 December 2026 — Which revisions can I leave to others?
 
 [I keep reopening the same question](https://fpf.tools/Library.Reference:7.3.3.4). Find what one change can undo and [build a way to finish and start again](https://fpf.tools/C.39:4.3.4.17). Derive [what each author needs to know about the other’s work](https://fpf.tools/C.31:4.1.1). Use it when [revising a synthesis](https://fpf.tools/C.39.SMS:4.6), [developing both sides of a comparison](https://fpf.tools/C.40:4.6) or [preparing another teacher](https://fpf.tools/C.36.RP:4.6).
