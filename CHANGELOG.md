@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — What can I stop doing without losing the chance to reconsider?
+
+[Last time](https://github.com/ailev/FPF/blob/8f40232aa1b2eec5fad578ef4db9b5f35bd57d8a/CHANGELOG.md#L5-L9) we asked what you could still choose after revising a record. [Try to overturn your last reason for stopping](https://fpf.tools/C.39:4.3.4.4). Which [rejected candidates](https://fpf.tools/C.18:4.4.6) could change the next selection? What must you keep within reach? If you can retrieve the rest, [choose what to watch for](https://fpf.tools/C.44:4.2.1) in time to do it.
+
+In a synthesis, a [report without results](https://fpf.tools/C.39.SMS:4.2.1) could change what you can conclude from two other reports. Would your search ever find it? In open-ended development, [could you still build the challenge](https://fpf.tools/C.40:4.12) that would reveal the value of a discarded approach?
+
 ## 23 December 2026 — Could I keep every answer and lose a choice?
 
 [Last time](https://github.com/ailev/FPF/blob/ee0121818df6dff4dd6fb2c106ba8ef132b59fd3/CHANGELOG.md#L5-L9) we looked for a reason to reopen a question. Before rewriting your notes or changing what you measure, [find a decision you could lose](https://fpf.tools/C.39:4.3.5). Would you still know [which source could settle an objection](https://fpf.tools/C.39.SMS:4.6) or [which parent you could adapt](https://fpf.tools/C.40:4.12)? [Design edits](https://fpf.tools/C.37.MM:4.4) that preserve the work you can do even when you cannot restore the original model.

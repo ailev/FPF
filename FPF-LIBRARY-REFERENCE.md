@@ -237,7 +237,7 @@ A **methodological synthesis** lets us learn one explanation and recover several
 * **From a general method**, assign the roles in its argument to the objects and operations of your practice. What observation, construction or agreement establishes the relation you need? Can you use it while the choice is still open?
 * **To judge a proposed synthesis**, start with a difference the recipient has to notice. Could the demonstration still succeed if the account lost it? Use [C.39.SQ §§4.1–4.3](https://fpf.tools/C.39.SQ:4.1) to find the break, [§4.4](https://fpf.tools/C.39.SQ:4.4) to judge its extent and [§4.5](https://fpf.tools/C.39.SQ:4.5) to compare revisions.
 
-**How to synthesise methods of synthesis.** [Separate achievements](https://fpf.tools/C.39.SMS:4.2) that have always occurred together. What would preserve one without the other? This tells reviewers what to seek in earlier work and designers what they could enable. Where the evidence survives, revisit the interpretation. Where it was excluded, reopen the search. [What if I need to revisit both the categories and the exclusions?](https://fpf.tools/C.39.SMS:4.6) Where the opportunity was missing, design a task that offers it. [Follow the author’s reasoning in a worked synthesis](https://fpf.tools/C.39.SMS:5.1).
+**How to synthesise methods of synthesis.** [Separate achievements](https://fpf.tools/C.39.SMS:4.2) that have always occurred together. What would preserve one without the other? This tells reviewers what to seek in earlier work and designers what they could enable. Where the evidence survives, revisit the interpretation. Where it was excluded, reopen the search. [What if I need to revisit both the categories and the exclusions?](https://fpf.tools/C.39.SMS:4.6) Where the opportunity was missing, design a task that offers it. [Follow the author’s reasoning in a worked synthesis](https://fpf.tools/C.39.SMS:5.1). [Could my search exclude the very reason to change it?](https://fpf.tools/C.39.SMS:4.2.1)
 
 Can learners find material on which two criteria disagree? Give them both criteria and leave the material open. To assess who can devise the criteria, leave those open too. [What must the test itself supply?](https://fpf.tools/C.39.RQ:4.1.1) This can change [which variants we keep](#libraryreference9111---accumulating-knowledge-in-search).
 
@@ -2033,6 +2033,8 @@ The interpretation above is the reference scheme for `SenseCell.Explanation.Reas
 #### Library.Reference:7.3.5 - What should I keep from an unsuccessful attempt?
 
 *Could I build on what I got? Could I use this method just where it works? What would I need to [learn in advance](https://fpf.tools/Library.Reference:9.3.2.2) to choose it? If the whole approach fails, what defeats every attempt?*
+
+**Can I stop now and still know when to come back?** What might I need from this attempt when new material arrives? It could [change the choice between two other candidates](https://fpf.tools/C.18:4.4.6) or [let me build the challenge](https://fpf.tools/C.40:4.12) that would make me reconsider. If I can fetch it later, [what would I notice soon enough](https://fpf.tools/C.44:4.2.1)? What would I have to keep doing to notice even that? I may need to [change how I start](https://fpf.tools/C.39:4.3.4.4).
 
 **Building a method or ruling out a family?** For construction, keep where each attempt works and what I could do where it fails. To rule out a family, look for what every allowed operation preserves. One record can serve both if I can read it both ways.
 
