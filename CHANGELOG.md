@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — How can I make the means to change my method?
+
+[Start from the work the new operation would make possible](https://fpf.tools/Library.Reference:7.3.3.3). What part could I obtain just once and use to build the rest? [Find a way to start](https://fpf.tools/B.1.1:4.4), [develop the operation](https://fpf.tools/C.39:4.3.4.4) and [see what remains possible when help ends](https://fpf.tools/C.36.RP:4.6). An author can [use a provisional distinction to find the sources needed to revise it](https://fpf.tools/C.39.SMS:4.2).
+
+[Previously](https://github.com/ailev/FPF/blob/96db921553555cb37fe28ef622164f236afd5f5d/CHANGELOG.md#L5-L9) we asked how to pass on the ability to invent. [What can be left out of a check](https://fpf.tools/C.41:4.2) once the answer follows? Distinguish [making a substitute work](https://fpf.tools/Library.Reference:9.1.1.1) from explaining the earlier success.
+
 ## 23 December 2026 — How can I pass on the ability to invent a method?
 
 [Build a method and a challenge together](https://fpf.tools/C.40:4.6). The same move helps an author [separate two achievements](https://fpf.tools/C.39.SMS:4.2), a practitioner [design a checklist](https://fpf.tools/C.41:0.1) and a teacher [reveal what preparation made possible](https://fpf.tools/E.23.CDI:4.2.2).
