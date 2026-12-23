@@ -1974,6 +1974,8 @@ Take two [notes supporting the same decision](https://fpf.tools/B.5.WN:4.3). Exc
 
 **Try the change inside the method.** Where do I interpret a sign, compute a value, infer a claim, rewrite an instruction or act on it? Can I revise the inference separately even if the value stays the same? [Which operation did I lose](https://fpf.tools/Library.Reference:7.3.3)?
 
+**I keep reopening the same question.** What could I rule out last time that I cannot rule out now? If I change how I search, can I still see why I [changed my reading](https://fpf.tools/C.39.SMS:4.6)? If I change how I read, will I still seek the evidence that could upset it? [Which revisions can I leave to others](https://fpf.tools/C.39:4.3.4.17)? Check [what the unchanged work could undo](https://fpf.tools/C.31:4.1.1) before giving each author freedom to change a step.
+
 **Can I revise a method after shortening its description?** [Derive the change](https://fpf.tools/A.3.1:4.5.1) or [rebuild an input](https://fpf.tools/C.39:4.3.4.4) for the old procedure. Can I carry it out? If I must [update the original](https://fpf.tools/NOT.5:4.6), what must stay fixed? Where would preparing one inquiry rule out another? Share preparation while both remain possible. Otherwise I may need both preparations and a timely way to choose.
 
 * In [evolutionary design](https://fpf.tools/C.40:4.11), which parents can I still make? I can reach each intended descendant yet have to choose a lineage before seeing the first edit’s effect. Seek [one child still open to the competing variations](https://fpf.tools/C.40:4.12.1). Can I [make a rival](https://fpf.tools/C.40:4.6) to reveal a difference?
