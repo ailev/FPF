@@ -1,6 +1,8 @@
 # Using FPF Library
 
-Use this guide whenever your work relies on FPF Library methods, including when you develop or review the frameworks. Paths below are relative to the folder containing this file.
+Use this guide whenever your work relies on FPF Library methods, including when you develop or review the frameworks. **Don’t know what to search for?** Where would you have to guess? Start with [Choose what to read](#choose-what-to-read).
+
+Paths below are relative to the folder containing this file.
 
 When configuring a software agent for a project, include this guide in its standing instructions. Attach the file or link it from `AGENTS.md` or the environment's equivalent. A link in a past conversation does not establish that the current performer can retrieve and apply it. Reuse a current reading while the instruction and access conditions remain unchanged; return to the relevant section when they change or the instruction is no longer available in working context.
 
@@ -77,13 +79,29 @@ When writing an FPF pattern, use [E.8, FPF Authoring Conventions](FPF-Spec.md#e8
 
 ## Choose what to read
 
-If a pattern is already named, find its body directly. Otherwise search the available publications together, using terms for the difficulty and needed result. Include English technical terms when the user's language differs from the sources. You can find an individual method or a connected application without first choosing a Suite, Reference or pattern file.
+**A long mantra for finding a method in FPF**
 
-When sources or terminology are uncertain, [FPF F.1:4.4](FPF-Spec.md#f144---find-candidate-material-when-sources-or-terminology-are-uncertain) explains how to construct and adapt a search from the available access, preserve the original question, inspect candidates and return consequential limits. Use F.1's source-selection branch when a justified basis over several sources is needed. A sufficient known source can be used directly.
+*What are we trying to do? → Where would we have to guess? → What difference would settle that? → Who else faces that choice? What words do they use? → What does the answer give us, and what does it assume? → Can we use the answers together here? → If not, what’s missing, and where could we get it?*
 
-Inspect a promising passage with its enclosing heading. A pattern body supplies its method; a Reference answer can explain how several contributions work together; a README or contents row helps locate that explanation. Open the substantive source and the conditions needed for the present use. When exploring the repertoire without a useful search phrase, start with Core Part headings or the corresponding Suite overview, then retrieve selected entries. Search a large Table of Contents as text and read the matching rows; do not load it in full merely to begin a lookup. Its technical terms, practical questions and dependencies can help reformulate the search.
+Start with the part you know. Use a sufficient known answer directly. If a pattern is named, open its body. If you’re unsure where to look, what words the sources use or whether you can reach the passage, use [F.1 §4.4](FPF-Spec.md#f144---find-candidate-material-when-sources-or-terminology-are-uncertain). Here is how the questions work together.
 
-Apply a familiar method directly where its known conditions hold. To learn how it works, check its applicability or use a specified edition, consult the description and the related sections the task needs. Read the specified material afresh when that reading is itself commissioned. For a particular technique, use its section with the conditions on which it depends. Apply it to the facts and constraints of the task. If a candidate method presupposes a result you still need to obtain, search for that earlier result or operation rather than silently treating it as given. For example, resolving a known conflict does not by itself explain how to notice a difficulty in ordinary work. A later method's scope limit is not evidence that the earlier contribution is absent from the framework.
+**What would an answer let you do?** Even when everything works, try handing the result on. What does the next person have to supply, correct or decide afresh? If the work depends on that extra contribution, what would you need to know about it? See how to uncover a question before you feel a difficulty ([B.5.PI:4.2.1](https://fpf.tools/B.5.PI:4.2.1)). If a familiar label hides what bothers you, describe the episode without that word ([B.5.EA:4.2](https://fpf.tools/B.5.EA:4.2)). Which difference would change what you could do next? Ask how to tell the difference or bring about the result. If you already know enough to continue, you can stop here.
+
+**How might someone else describe that work?** Ask who has to make the same distinction or supply that result. Search the available publications together for a distinctive part of what you have, what you want to do with it or where that fails. Include English terms when working in another language. No useful words yet? Browse a Core Part heading or Suite overview that looks close. Look for a familiar action in a contents row or example. Borrow its wording to [search the texts](#search-and-read). You need not pick a framework first. In a large table search for matching rows rather than loading the whole table.
+
+**What could every search so far have missed?** Try the full text if titles hide the condition that matters. If every query named your preferred solution, who gets the needed result without it? Ask in their terms ([C.39.SMS:4.2.1](https://fpf.tools/C.39.SMS:4.2.1)). Changing words can widen the search. It leaves the job unchanged.
+
+**What does the passage give you?** Open it under its heading. A README or contents row can point the way. A pattern body supplies its method. A Reference can explain how several contributions work together. Try taking the result back into your work. What must already be true for you to use it? Before relying on it, open the source and check all the conditions your choice depends on, including those left out of the search.
+
+**Where would you still have to guess?** If the answer settles a neighbouring question, bring back what would make your choice different. Advice on resolving a conflict assumes you noticed one. If that is the hard part, look for how to recognise a conflict in ordinary work. A limit of the method you found says little about what else the Library offers.
+
+Two partial answers may suffice together. Two methods that work separately can require incompatible conditions. Work back from what each needs and forward from what the others actually provide. Can the intended person use that result, in that form, in time? Can the conditions hold together? If they clash, look for another way to obtain the needed result or for a way to change the conditions ([E.11.PUR:4.3](https://fpf.tools/E.11.PUR:4.3)).
+
+For instance, finding enough hours of expert help still leaves a question: can the expert and each learner meet before the learner needs the answer? Look for a way to [schedule the visits (HCD.27:4.3)](https://fpf.tools/HCD.27:4.3). If you now need people’s actual availability, ask them. Another search of the Library cannot tell you their hours. Given the times, can you fit the visits in? If the learners need only written feedback before next week, the question of meeting times can disappear.
+
+**Can you continue?** Stop looking when you have what the original work calls for. When you need to apply a pattern, take its result back to that work ([E.11.PUA:4.1](https://fpf.tools/E.11.PUA:4.1)). If a reading reveals a mistaken premise or a different question, explain what changed for the original work. Revisit dependent choices, including sources you set aside. If no remaining route could change the result at an acceptable cost, say what you could inspect and what is still missing. Distinguish a text you cannot reach, permission you need, a local fact to obtain and a method you may have to develop. Use [F.1 §4.2](FPF-Spec.md#f142---source-selection-method) when you need to justify a selection across sources.
+
+Apply a familiar method directly where its known conditions hold. To learn how it works, check its applicability or use a specified edition, consult the description and the related sections the task needs. Read the specified material afresh when that reading is itself commissioned. For a particular technique, use its section with the conditions on which it depends. Apply it to the facts and constraints of the task.
 
 Use the applicable parts of a conformance checklist to inspect the result. Where a requirement is unmet, use the relevant operation to address it.
 
@@ -138,7 +156,7 @@ IDs also occur in contents tables and cross-references. Match a heading at the s
 
 ## Search and read
 
-Use `rg` (ripgrep) or another search tool with regular expressions. Run these commands from the public distribution folder or prepend its path to the file arguments.
+How do I choose the words? See [Choose what to read](#choose-what-to-read). The commands below illustrate a lookup once you have a lead. Use `rg` (ripgrep) or another search tool with regular expressions. Run these commands from the public distribution folder or prepend its path to the file arguments.
 
 Here `.` means the public distribution root. In a source checkout replace it with the selected publication files. Give a directory only if it contains just those publications. An older draft in the same directory can give a second answer for the same PatternID.
 

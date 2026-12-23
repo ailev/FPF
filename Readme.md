@@ -24,7 +24,7 @@ If only this delivery is needed and a qualified contractor can supply it, buying
 
 ## Start with your work
 
-Bring a situation and a decision, result or opportunity worth exploring. You can also bring an ordinary piece of work and ask what merits attention. Choose an entry below or search the publications in the words you use at work.
+Bring a situation and a decision, result or opportunity worth exploring. You can also bring an ordinary piece of work and ask what merits attention. Choose an entry below or search in the words you use at work. **What if I don’t know what to search for?** Where would you have to guess? If the first answer assumes you can already do that part, ask how to do it. [The search mantra in Using FPF Library, Choose what to read](USING-FPF.md#choose-what-to-read).
 
 | What you are trying to do | Where to begin |
 | --- | --- |
@@ -81,7 +81,7 @@ Recent editions and what they change for readers are recorded in the [FPF Librar
 
 ## What is available
 
-**FPF Core** contains 413 patterns in 20.818 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 413 patterns in 20.827 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 

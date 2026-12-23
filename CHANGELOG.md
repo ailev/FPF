@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — How would I know what to look for?
+
+[Last time](https://github.com/ailev/FPF/blob/2518c6d3d0081f00da7bdc01c1570fdb1a088792/CHANGELOG.md#L5-L9) a correction suggested a better method. [What if everything seems fine?](https://fpf.tools/Library.Reference:9.1.1.1) [Find the question](https://fpf.tools/C.39.SMS:4.2.1) that would bring a discarded contribution back into consideration. [When can I finish without asking?](https://fpf.tools/C.39:4.3.4.1) If I could ask and you could warn me, [who can leave which jobs alone?](https://fpf.tools/C.44:4.2)
+
+[Start a search without a pattern name](USING-FPF.md#choose-what-to-read). [Evaluate the guidance and the find separately](https://fpf.tools/E.11:4.6.3). Can another group [discover the need in time to teach the next one](https://fpf.tools/C.36.RP:4.6)?
+
 ## 23 December 2026 — Should I change the result or the way I make it?
 
 [Last time](https://github.com/ailev/FPF/blob/07c4297632fabab1a1c08873ade232ec47e5cc6e/CHANGELOG.md#L5-L9) a successful workaround suggested a new problem. Now [start from a recurring correction](https://fpf.tools/Library.Reference:7.3.3). [Trace it to a choice](https://fpf.tools/C.39.RO:4.3) and [try a different start](https://fpf.tools/C.39:4.3.4.4). Should I [change the generator or the selection](https://fpf.tools/C.40:4.2.5)?
