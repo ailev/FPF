@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Who will catch the next exception?
+
+[Redesign the work and its backup together](https://fpf.tools/C.32.MWA.PP:4.7.3). Decide which differences to investigate before handing over the work, [which commitments can share the same hour](https://fpf.tools/Library.Reference:9.2.8) and [how successors can find fresh work for others to learn from](https://fpf.tools/C.36.RP:4.6.1).
+
 ## 24 December 2026 — What will this sign lead someone to do?
 
 [Design how signs guide thought and action](https://fpf.tools/C.45). Find what a familiar reading keeps you from noticing. [Develop a distinction you cannot yet name](https://fpf.tools/C.45:4.4) or work out [what a new partner will need](https://fpf.tools/Library.Reference:7.3.3.1). Decide [which judgement to leave to the learner](https://fpf.tools/C.45:4.7).
