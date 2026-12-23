@@ -49920,15 +49920,15 @@ C.2.8 concerns the structure a reader can recover. C.11.DUA governs whether an a
 
 ### B.5.WN:1 - Problem frame
 
-Use this pattern when useful observations, reading or tentative thoughts recur across occasions, but keeping them has not yet made them available for developing a question or argument. You remember an interesting distinction without its grounds, find a relevant note without knowing why it matters, or repeatedly start an explanation whose missing connection remains hidden.
+**Use this when** a thought keeps recurring. I can find my note, yet I have lost the grounds or still cannot see how to develop the argument.
 
-This is a branch of reasoning practice: developing thought through addressable notes and meaningful relations between them. Its material is an evolving formulation, the grounds it uses and the connections through which another occasion of reasoning can continue it. A note can be handwritten, an addressable block or a separate file. The method concerns what the practitioner does with that material; storage and retrieval engineering remain further work when the available means are inadequate.
+**What makes a working note useful?** Take an observation, passage or rough idea. Say what it lets me claim or ask. Compare it with an earlier thought. Record the connection that matters, even an unresolved difference.
 
-**First move.** Take one available observation, source passage or rough note. Say what it lets you claim or ask, then compare that formulation with one relevant earlier thought. Write the consequential relation, including an unresolved difference when that is what the comparison produces.
+Give the thought an address so I can reason from it again, on paper, in a block of text or in a separate file. If I cannot store or retrieve what I need, I also have an engineering problem.
 
-The first result can be a better question, a counterexample, a missing premise or a usable continuation. A final publication topic need not be known. An assigned topic also provides an entry: follow the part of its argument that the available material cannot yet support.
+A sharper question, counterexample or missing premise can start an inquiry. For an assigned topic, begin where the argument lacks support.
 
-Use a sufficient project record when it supports the next action. A longer-lived note network is worthwhile when later comparison, recombination or development warrants the work of keeping it usable. Routine recording, factual retrieval and recovery of a specified interrupted action can end without building such a network. Learning to reason independently and obtaining a useful argument with assistance are different purposes.
+For routine capture, lookup or resumption the project record may suffice. Build a lasting network only when further comparisons or combinations warrant its upkeep. Decide whether you need the argument with help or the ability to reason unaided.
 
 ### B.5.WN:2 - Problem
 
@@ -49949,11 +49949,9 @@ The opposite repair also fails: demanding a polished, correctly classified perma
 
 ### B.5.WN:4 - Solution
 
-Develop the note through its use in reasoning. Recover its meaning, formulate the thought, test a meaningful connection, follow what that connection changes, and leave a usable way to return. These operations can recur in a different order as the work reveals another gap.
+**Recover a thought → put it in your own words → try one useful connection → follow what it changes → leave a way back.**
 
-**Recover a thought → make one useful connection → follow what it changes → leave a usable return.**
-
-A collection becomes useful through these continuations.
+Revisit any of these operations as a gap appears.
 
 #### B.5.WN:4.1 - Enter through available material
 
@@ -49975,13 +49973,15 @@ An unresolved question can have a stable address. Its address makes it referable
 
 #### B.5.WN:4.3 - Make the connection do reasoning work
 
-What could change this thought, or change because of it? Search by use as well as subject. Compare the two thoughts with their grounds. Can I use one to supply a premise, find a contrary case, carry a relation across or expose a gap in both? Check conditions before claiming agreement, conflict or transfer.
+What could change this thought or change because of it? Look for a use across subjects.
 
-**How could I find a question I never thought to ask?** Bring together notes that led to the same decision. Hide that decision. Take a reason I gave in one and try to use it in the other. Where does the inference stop? Did I use another reason, rely on something I left out or never obtain what I would have needed? Look for the first difference in what I did to find out. Would either way have kept me from noticing what the other revealed?
+**How do I find a question I never thought to ask?** Put together notes that led to the same decision. Hide the decision. Try using one note’s grounds in the other. Where does the inference stop? Did I use another reason, omit a premise or never obtain what I needed?
 
-**Change the arrangement.** Group by that earlier move. What became easy to find? What can I no longer see together? Restore a useful connection. An arrangement can suggest a distinction. Return to the source to establish it. Did a colleague retrieve the material, choose the pair, suggest a reason or draw the inference? Try applying their reason before they name a match. To invent a reason yourself, try before hearing theirs.
+**What can I invent by rearranging a working note?** Group observations by how I obtained them. Did either procedure keep me from noticing what the other revealed? For a gap in the record, seek the missing evidence. If the procedure itself hid the difference, which action could I borrow? What did it require? Can I provide that condition here or invent another way to observe the difference? Check against the source. Agreement may stand.
 
-Keep the reason for a connection where “related” would leave a future reader guessing. A conjecture can fail while the observations remain useful. Use B.5.QD to revise the question, B.5.RR for a change of premise and the subject method to settle the inference.
+**Which arrangement should I keep?** What can I now see together? What have I lost? Can I follow the old connections and still decide how to regroup afterwards? Try the reverse. I may need only one set of notes with two ways of arranging them ([§7.3.3.4](https://fpf.tools/Library.Reference:7.3.3.4)). Keep why each connection matters. A “related” link can hide a premise, analogy, objection or gap. Check its conditions. Observations can outlive a failed conjecture.
+
+Who found the material, chose the pair, supplied a reason or drew the inference? To try inventing a reason, start before hearing a colleague's. To try applying theirs, start before they name a match. Reframe with B.5.QD, revise premises with B.5.RR and settle the inference by the subject method.
 
 #### B.5.WN:4.4 - Provide entries for future occasions
 
@@ -50135,21 +50135,17 @@ B.5.QD develops a question from a result, B.5.RR revises dependent reasoning, an
 
 ### B.5.WN:11 - SoTA-Echoing
 
-**Practice question.** How can retained material develop thought across occasions without making capture and organization the whole activity?
+**How can notes develop thought?** Adapt Sönke Ahrens, *How to Take Smart Notes* (revised edition, 2022), chapters 2 and 10–13. Formulate what you understand, connect it and draft to expose gaps. The appendix allows abbreviated and unresolved notes. Stable addresses leave classification open.
 
-**Selected line.** Adapt the connected practice in Sönke Ahrens, *How to Take Smart Notes*, revised and expanded edition (2022): source understanding and own formulation, meaningful connections, questions that develop through work, and composition that exposes missing argument. Chapter 2's overview, chapters 10–12's reading and connection work and chapter 13's development of a written contribution supply that account. The appendix qualifies historical practice: an addressable note can remain abbreviated or unresolved. Stable routine arrangements enable comparison without making substantive classification final.
+[Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) describe designers discovering unintended relations in sketches. In §4.3 rearrange notes to invite another reading. Whether it prompts a useful discovery remains to be seen.
 
-**Comparable alternatives.** Compare a sufficient chronological project record, a persistent note network and direct drafting for a fixed question. In :5.1 the project record preserves the bench events and supports its immediate calculation. The additional note and problem-based entry cost formulation and maintenance; they make the later cross-case comparison available without requiring the writer to remember the bench episode. If no such continuation is needed, retain the project record alone.
-
-In :5.2 an assigned question starts the work; the existing theorem and two constructed cases suffice. Building a larger collection before writing would add no needed premise.
-
-In :5.3 the case record supplies same-case resumption, while the connected note carries a question developed across unlike episodes. The comparison retains both the useful transfer and the no-network alternative; changed operational conditions require their own qualification.
+**Alternatives.** A chronological record suffices for the bench calculation (§5.1). A linked note costs work but can prompt a later comparison without recalling the bench. For the assigned question in §5.2, draft directly from the theorem and two cases. In §5.3 resume from the case record. Use the network to pursue the question across cases and establish what transfers under the changed conditions.
 
 Luhmann's 1981 account, [*Kommunikation mit Zettelkästen*](https://ckrybus.com/static/papers/luhmann1981.pdf), is a historical example of sustained practice. Andy Matuschak's [daily working log](https://notes.andymatuschak.org/Daily_working_log) and [writing strategy](https://notes.andymatuschak.org/Executable_strategy_for_writing) provide inspectable digital-practice alternatives. Their descriptions are method accounts, not controlled efficacy comparisons.
 
-**Decision and cost.** Adopt stable addressability and recoverable source returns when later reasoning uses them. Adapt note unity to independent use and connected inference, and retain temporary project views when their argument develops differently. Reject a universal promotion ladder or note-count target: neither selects the useful result in these cases. The accepted burden is selective formulation and connection in exchange for an available later continuation.
+**Decision and cost.** Give independently usable thoughts stable addresses and a return to source. Keep project views where arguments develop differently. Relate the work of writing and linking to the inquiry it enables. Neither note counts nor a fixed sequence of promotions decides that.
 
-Reopen the arrangement when useful thoughts repeatedly remain unfindable, mandatory structure suppresses a needed distinction, maintenance exceeds the contribution to work, or a simpler available practice supports the same continuation with less effort.
+Reconsider the arrangement when thoughts remain hard to find, a required form hides a distinction, upkeep outweighs use or a simpler practice supports the same inquiries at lower total cost, including the changeover.
 
 ### B.5.WN:12 - Relations
 
@@ -90418,15 +90414,15 @@ Order the n requested choices. Get one witness design per pair. For each consecu
 
 #### C.39.SMS:4.4 - Establish the gain and its reach
 
-Compare with the strongest available combination of methods, including what specialists already share. Can one explanation now replace several? Can practitioners now do something they could not? Either gain can occur alone.
+**How has synthesis quality changed?** Compare with the strongest combination already available. What can practitioners now derive together or do for the first time? What must a successor supply? [Judge each gain on its evidence](https://fpf.tools/C.39.SQ:4).
 
-**Which revision can we rely on?** If two accounts recover the same answers, change a premise in one practice. What should the other practice reconsider, and why? Use [C.39.SQ §4](https://fpf.tools/C.39.SQ:4) to compare what each account lets the next practitioner derive, what has to be supplied and what the evidence warrants.
+**Which knowledge became more compact?** Set aside each school’s derivation in turn, then [all proposed repetitions together](https://fpf.tools/Library.Reference:1.1.7). Recover the methods from shared operations and local premises. Supply neither the answer nor a choice of inputs that depends on it. Change one common premise, then one local one. Which revisions follow together? Which need separate work?
 
-**Which knowledge became more compact?** Set aside each school’s derivation in turn to expose dependencies. Now [remove all the proposed repetitions together](https://fpf.tools/Library.Reference:1.1.7). Recover each method from the shared operation and the school’s own premises. Supply neither the answer nor a way of choosing inputs that depends on it. Change a shared premise, then a local one. Which revisions can practitioners work out together? What would each school still have to derive on its own?
+Distinguish possible savings from actual replacements. Charge the common argument, concepts, local knowledge, translation and lookup including external sources (§4.6). Count shared work once. Compare single uses too. A shorter collection can demand more work per use.
 
-Distinguish an argument you *could* retire from one you *have* replaced. Weigh the saved reasoning against the common proof, new concepts, local knowledge, translation and lookup, including outside sources (§4.6). Count shared material once. Compare one use too. A smaller collection can demand more work per use.
+**Can successors still choose their grounds?** One derivation may settle the question. For a choice of proofs, reconstruct each route with its evidence and permissions. Can practitioners recognise and use it in time? If extra permissions can only help, covering the minimal sufficient bundles in a finite list covers the larger ones.
 
-**Can the successor still choose the proof?** Start with what each school could establish. If all it needs is the conclusion, one sound derivation can suffice. To preserve a choice of grounds, name the alternative sources and operations. Reconstruct each promised route under the permissions and evidence it actually had. Can the successor tell when to use it and obtain what it needs? If more permissions can only help, covering the minimal sufficient bundles covers every larger one in a finite list.
+**Can they revise the common concepts?** Translate one school's explanation into another’s terms. Which observation could support one interpretation and challenge the other? If the translation forces agreement where the schools could disagree, recover the distinction it erased. Ask what each school can still vary after making the comparison ([C.40 §4.12.1](https://fpf.tools/C.40:4.12.1)). A single word for two achievements may hide who can change them separately. Separate the contributions. If changing one leaves the other intact, give the school that makes the change a way to express it in the common language. Use the distinction to reread earlier findings, reconsider exclusions or design a missing comparison (§5.1). Check the common explanation again with both operations available.
 
 **How can I check a whole body of rules?** With reusable premises and results that survive additions, start with each old rule’s premises and derive its conclusion using the replacements alone. Substitution then preserves whole chains (B.1.1 §4.4). Justify additions separately. For equivalence on the same terms test both ways.
 
@@ -90669,7 +90665,7 @@ A method makes some choices and relies on others. Each school may have good grou
 
 [Kitcher, *Explanatory Unification*](https://web.mit.edu/bskow/www/215-S12/kitcher_explanatory-unification.pdf#page=12), pp. 519–522 and 527–528, examines how the form of an argument and restrictions on substitution contribute to unification. Section 4.3 asks who can establish a restriction or arrange for it to hold. [Weiskopf, *Trading Evidence*](https://doi.org/10.1017/psa.2025.14), §§4–6, shows how models support the use of data from another field while the explanations can remain distinct.
 
-[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question.
+[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question. [France and colleagues, eMERGe, phase 5](https://link.springer.com/article/10.1186/s12874-018-0600-0) ask how translation preserves context and addresses disagreement in meta-ethnography. Section 4.4 uses the opportunity to challenge a translation when deciding what to keep.
 
 [Mingers and Brocklesby](https://kar.kent.ac.uk/3820/) discuss combining methodologies across paradigms. [Gottschalk and colleagues](https://doi.org/10.1007/s10270-022-01018-9) examine the construction of methods from parts. Section 5.1 uses the distinction between combining available techniques and having to develop a missing condition. A workable combination can still leave practitioners with separate explanations to learn.
 
@@ -90713,7 +90709,7 @@ C.39:4.3.3 develops the common method when the achievements are known. F.0.2 and
 
 ### C.39.SQ:1 - Problem frame
 
-**Use this when** you asked for a synthesis or someone claims to have one. What can the schools explain or do together? They may need every one of their old arguments to achieve it. They may also be able to replace several explanations with one. What could a colleague work out, invent or correct from the new account? Use the answers to decide what to rely on, what to repair and whether a revision actually helped.
+**Use this when** judging synthesis quality. What can several schools now explain or do together? Which of their old arguments could one explanation replace? What can a colleague derive, invent or correct? A synthesis can enable new work even if all the old arguments remain necessary. Decide what to rely on, what to repair and whether a revision helped.
 
 Start with a choice your colleague will still face. *What could change the right answer while leaving the demonstration just as convincing?* Suppose every team in a handbook was chosen for the reader. The instructions may explain admirably how to check a team. Where would the reader get a team to check? If selection was part of the job, you already know one question to put to the author.
 
@@ -94440,23 +94436,29 @@ Return the material and how to use it again. A sufficient direct answer may make
 
 ##### C.40:4.12.1 - Which parents can replace one another?
 
-*What can each parent produce? Which change can I choose and carry out? If I keep one parent, can I still make the next change from the result I actually get?*
+*What can I make with this parent? Which edits can I choose? Could I still choose the next one on the child I actually get?*
 
-Two parents can meet the same criterion, even match in every feature used for selection, and leave different continuations (§5.15). Start with the missing change. If renaming the parts carries every permitted edit to a permitted edit with the corresponding result, and back, carry a whole sequence across one edit at a time ([C.29.1 §4.3](https://fpf.tools/C.29.1:4.3)). Does the renaming also carry the right to edit a particular part ([C.3.5 §9](https://fpf.tools/C.3.5:9))?
+Parents alike on selection features can differ in what they let me vary (§5.15). Does an edit tie two features together? Try making that coupling adjustable. Reconsider which parents belong in the same niche. A renaming that carries permitted edits and results across and back translates whole sequences ([C.29.1 §4.3](https://fpf.tools/C.29.1:4.3)). Does it carry [permission to edit](https://fpf.tools/C.3.5:9)?
 
-**One goal already known.** Suppose you have a finite graph of the actual choices. A point gives the material and everything needed to determine its subsequent opportunities. Each arrow gives one selectable edit with its result, at unit cost. A child you can deliver but cannot use as a parent may be a goal. Give it no further edits. If the whole collection determines this, use collections as points.
+**Which changes must I preserve?** Describe the available choices. A point describes the material, rights and other conditions determining what you can observe and do next. Use whole collections if the edits need them. Draw an arrow for each edit you can choose with that result. A deliverable child barred from reproduction has no outgoing edits.
 
-Mark the goal states zero. From each layer give the next number to every unmarked point with an arrow into that layer. Each first mark is the least number of edits needed. Any shorter route would have entered an earlier layer. Keep a next edit towards the goal at each mark. With incoming lists, one scan of points and arrows suffices. Keep a starting point with the lowest mark if only the shortest route matters. If no starting point is marked, look for an edit into the marked region or another starting point. Unmarked means unreachable only with complete coverage.
+**One goal known.** For a finite map with equal edit costs, mark goals zero. From each layer number the unmarked predecessors one higher and keep an arrow into the layer. First marks give shortest distances since a shorter path would reach an earlier layer. Prefer the lowest marked start for speed at equal time per edit. With incoming lists one scan suffices. If no start reaches a goal, seek another start or an edit into the marked region. An unmarked start rules out a route only if the map covers its possible continuations.
 
-**The next edit may be chosen later.** To preserve the available kinds of edit and where each can lead at every step, label each arrow by the kind of edit. The developer must be able to choose the actual arrow within that kind. Begin by grouping points with the same required observations.
+**I want to decide as I go.** Can I discard a parent in favour of one with further possibilities? Agree which effects and observations matter. Label edits by the change required. Extra choices must be safe to ignore. A route to every planned descendant can still force me to choose the second edit when making the first.
 
-1. For each point list the distinct pairs (edit label, group reached). Include an empty list for a dead end. Split each group by equality of these sets. Ignore order. Use the old groups throughout the round.
-2. Repeat to stability, or for just the number of edits to be protected. The initial groups separate observations. A first split exposes a difference in moves to them. A later split can trace back to a difference several changes away. Use it to find the missing edit, permission or intermediate.
-3. At stability any member of a group can match a step from any other into the same next group. **From the actual result**, find its own matching step. This proves preservation for every finite sequence. For a fixed horizon, after each edit use the groups from one round earlier. They match the remaining number of steps. No grouping with the required observations and this matching property can avoid any split. Inductively, matching into its own groups also matches into the coarser groups of the preceding round.
+1. Pair each old point with every proposed replacement that supplies its required observations.
+2. Try each old edit. Can I choose an edit with the same label on the replacement and land on a pair still listed? If any request has no match, cross out the starting pair. Consult the list from the start of the round.
+3. Stop after the number of edits to protect. On a finite map you can instead continue to stability. A surviving pair lets me take the requested step, then choose again on the **actual result** using the preceding round's list. At stability reuse the same list indefinitely. Each loss has a reason. Follow the unmatched request. For each proposed reply follow its earlier loss. The next defeating request can depend on the reply.
 
-For `n` points and `m` arrows, allow at most `n` rounds including the last check. For a small graph, sort the pairs in each list, remove duplicates and compare lists within each group. Pairwise comparison scans each list at most `n` times per round. Budget for storing the graph and obtaining the arrows first. If only positive records survive, a missing arrow can mean that no one tried the change. Protect the distinct parents pending inquiry or rely on verified routes only.
+This one-way test is called **simulation**.
 
-This comparison preserves selectable alternatives. Sampling a child, matching the chance of obtaining it, and acting without knowing which parent you have are different questions. To use this result after handover keep the working material or a way to reconstruct it and the means to perform the matching edits.
+**Which parents can I drop together?** Suppose I must supply one replacement for any requested parent before hearing the first edit. Choose from the original finite collection. Use the same edit labels, observations and horizon throughout. Require equal readings. Each parent works alone, is reusable and can be used without consulting discarded material. Replacement chains work because I can match each move along the chain and still match the next. Group parents that can replace each other. Keep one per group that no outside parent can replace. Each such group must be represented. From any other, following strictly more capable replacements ends at one of these groups. This gives the fewest parents for this use. If I can wait for the first edit, different parents can cover different requests. If parents need one another, compare whole collections.
+
+**Must matched children themselves be interchangeable?** For a grouping that stays interchangeable after matching, require both directions on the *same surviving pairs* in every round. Two separate simulations can match into different groups. Start with equal observations. Split groups by the set of (edit label, previous destination group) pairs, empty at a dead end. Equal sets give exactly the two matches. No grouping with this property can avoid a split since matching into its own groups also matches into the preceding coarser ones.
+
+On a finite map of `n` points at most `n²` pairs can be lost. Splitting takes at most `n` rounds including the last check. To split, sort and deduplicate each list. Pairwise comparison scans each list at most `n` times per round. Allow for building the map. A missing arrow may mean nobody tried. Keep the material and means for each distinctive edit or a way to recover them.
+
+[Where did one edit settle two choices?](https://fpf.tools/Library.Reference:7.3.3.4) [Separate them](https://fpf.tools/C.40:4.11), try the new variation on earlier rejects and reconsider selection. Recheck the matches when the repertoire changes. If chance selects the child, compare distributions (§4.11). If the editor cannot tell which point was reached, [derive a choice on the information available](https://fpf.tools/C.39:4.3.4) first.
 
 **Which parent should I try after moving group boundaries?** Return to the trials in §4.12. Suppose every attempt changes one parent and the selection rule uses past admissions. Assign each attempt to the **new group of the parent actually tried**, even for a parent long since displaced. Recover its features at selection, before the edit. Count success by whether its child entered the collection **at that attempt**. If the same parent feature determines all new intervals along one axis, keep attempts and successes at each distinct parent value. Sum within the new intervals. Moving a boundary past just one value recovers its two numbers by subtraction, so exact answers at every such boundary require those distinctions.
 
@@ -94950,7 +94952,7 @@ For §4.11.4, **adapt** [Goldstein et al., *The Search for Constrained Random Ge
 
 For useful retained diversity in :4.12, **adapt** the production, local comparison and archive-reuse connection in [MAP-Elites (2015), §3](https://arxiv.org/pdf/1504.04909) and [Cully and Demiris's modular QD account (2017), §III](https://arxiv.org/pdf/1708.09251). The latter separates collection organization from parent selection and repairs an archive replacement that can erode the retained range. These historical algorithms supply constructions, not a universal requirement for grids or behavioral distance. [AURORA, §IV](https://arxiv.org/html/2106.05648), extends the line to learned descriptors and rebuilding the affected collection. [Extract-QD (2025), §§2–3](https://arxiv.org/html/2502.06585), adds budgeted reexamination, removal and reinsertion under uncertain quality and descriptors. **Adapt** those returns; the numerical parameters remain implementation choices. [Lin et al. (2026), §§2–3 and 5](https://arxiv.org/html/2602.00478v1) supplies a different set-optimization construction when differentiable quality and descriptors are available. A finite direct construction, or one conditioned way with its needed planner as in [Batra et al. (2024), §§2 and 4](https://arxiv.org/html/2407.17515v1), remains a cheaper alternative. The controller's storage bound does not establish the whole planner's cost. Reopen when changed descriptors, noise, lost intermediates or complete cost changes which collection and continuing operation are useful.
 
-Section 4.12.1 **adapts** [partition refinement for strong bisimulation](https://arxiv.org/pdf/2203.07158#page=4) to the developer's choice of edit. A [symmetry of the search problem](https://fai.cs.uni-saarland.de/hoffmann/papers/icaps17d-tr.pdf#page=6) can establish correspondence without listing all the states. For choosing parents, compare [counts per parent and per cell](https://arxiv.org/pdf/2104.08781#page=3) with [moving boundaries](https://arxiv.org/pdf/1904.10656#page=4). We derive what to keep when regrouping old attempts. The comparison by fractions uses no exploration bonus.
+For selectable edits §4.12.1 **adapts** [simulation](https://arxiv.org/pdf/2307.04235#page=2) for replacement and [strong bisimulation](https://arxiv.org/pdf/2203.07158#page=4) for grouping. A [symmetry](https://fai.cs.uni-saarland.de/hoffmann/papers/icaps17d-tr.pdf#page=6) can spare enumeration. For [counts per parent and per cell](https://arxiv.org/pdf/2104.08781#page=3) with [moving boundaries](https://arxiv.org/pdf/1904.10656#page=4), we derive what to retain for regrouping. The fraction comparison uses no exploration bonus.
 
 Section 4.12.2 uses the inclusion test for [minimal supporting assumptions](https://dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf#page=18) with permissions that enable constructions. We derive the rival and boundary tests for a fixed population. The [sliding boundaries](https://arxiv.org/pdf/1904.10656#page=4) can depend on the observed distribution. The [pyribs implementation](https://docs.pyribs.org/en/latest/_modules/ribs/archives/_sliding_boundaries_archive.html) remaps the current archive and its buffer. Keeping possible winners alone need not preserve the data to set a boundary.
 
@@ -97241,53 +97243,45 @@ Retain an opportunity when its expected use or learning value justifies the burd
 
 #### C.40.OP:4.1 - State why and for how long something is retained
 
-Name the subject, receiving use, protected conditions, and the horizon or horizons that affect this inquiry. Use the horizon needed by the opportunity; do not impose universal near-, medium-, and long-term buckets. When horizons differ, preserve that difference rather than merging their anticipated results into one comparison.
+**What do we want to keep possible, for whom and for how long?** Use the horizon of each opportunity. Separate horizons where the consequences differ. State the protected conditions.
 
-For each retained opportunity, keep its contribution and support configuration, present qualification, source or parent candidate, retention reason, material retention burden, and revisit or discard condition recoverable. Name who will reconsider it when someone has accepted that responsibility. A source pointer may suffice for an unchanged description.
+Recover the contribution, its parent, support, present qualification and what warrants the upkeep. Who agreed to reconsider it, on what occasion, and when could we let it go? A pointer can recover an unchanged account. Who will secure the provider, renew data rights, maintain the skill or keep equipment ready? Leave the option conditional where resources or authority are missing.
 
-Distinguish preserving an account from preserving an obtainable option. Saving a direction in a note does not reserve a provider, renew data rights, maintain a skill, or keep equipment ready. If retention needs resources or continuing Work, identify that burden and the authority or arrangement. Without it, retain a conditional possibility or description, not a claim that the option remains available.
+Once those grounds are clear, a reminder can suffice.
 
-When the grounds, costs and authority are understood, a reminder may suffice.
-
-> Keep the permitted manual-review route as the current reference and the retrieval-assisted route as conditional on representative data use and evaluation. Revisit the second when those results arrive or at the end of the ninety-day inquiry; saving its description reserves no data, supplier time, or implementation budget.
+> Keep manual review as our permitted baseline. Reconsider retrieval assistance when representative data use and evaluation are reported, or after ninety days. No resources reserved.
 
 #### C.40.OP:4.2 - Make each stepping-stone claim testable
 
-Name the later option or reachable region, the proposed enabling transition, and the evidence connecting the step to that later use. Ask what becomes possible, less costly, or better qualified because of this step, and what could show that the connection fails.
+**What would this step enable?** Name the later use, what would make it possible, cheaper or better supported and what supports the connection. What could defeat it? An answer about data access can tell us which evaluations are feasible. It grants no access or warrant for model capability.
 
-When a later opportunity is unknown, a smaller retention claim may suffice: keep an examined construction for an affordable next question. [C.40](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) supplies the development and continuation Method. Preserve the material, operation and conditions that let someone try that continuation. Judge its burden against what the next answer could change; do not invent a distant payoff or call this a qualified path to an unnamed opportunity.
+**What if the next task is unknown?** Keep the means for an affordable inquiry whose answer could change a choice ([C.40](https://fpf.tools/C.40)). To retire one construction in favour of another, [try continuing from each change](https://fpf.tools/C.40:4.12.1). Can you still choose the next inquiry when you know what the change revealed? This can justify retention without predicting a distant payoff.
 
-Keep a *candidate stepping stone* distinct from one whose retention is justified under the stated policy. A plausible connection may justify a bounded inquiry, but does not by itself justify performing the step. State the value, burden, delay, uncertainty, and protected conditions that make retention worthwhile for this use.
-
-A data-access question can be a candidate stepping stone toward representative evaluation. Its possible answers change which evaluation routes remain available. The question itself grants no access and establishes no model capability. A useful course, preliminary project, archive variant, or “zone of proximal development” label likewise needs the enabling relation and holder-owned evidence.
-
-Do not require immediate dominance. Retention can be justified by later reachability, coverage, learning, or reversibility even when another candidate has a stronger current result. Conversely, novelty or diversity alone is not proof of future usefulness.
+For a course, preliminary project or archive variant, get evidence for the holder's actual opportunity. A “zone of proximal development” label, novelty or variety cannot establish it. Learning, coverage, reach or reversibility can outweigh current performance. Weigh value, delay, burden, uncertainty and conditions to protect. You may have grounds only to investigate.
 
 #### C.40.OP:4.3 - Construct paths from their stage-specific configurations
 
-For every material step in a path or branch, name its own starting configuration, finite change, and resulting candidate configuration. Write `S_i -> Δ_i -> S_i+1` only as compact notation for those three descriptions, not as evidence that the transition is feasible.
+For each branch, start where the preceding change leaves you. Which capabilities, support, access, ongoing work, costs and uncertainties carry over? Keep the start conditional until secured. What decides the branch? Where must you stop if none is supported?
 
-Recover what the starting configuration inherits: established or conditional capability, support, access, ongoing Work, resource demand, remaining uncertainty, and effects of earlier choices. If the earlier step has not occurred, the later starting configuration is conditional too. If the path can branch, name the condition that distinguishes the continuations and the stop when neither is supported.
+In `S_i -> Δ_i -> S_i+1` describe the start, finite change and its result. Charge the transition and assess reversibility and later choices. Credit only the gain over that start. In [C.11.CRC](https://fpf.tools/C.11.CRC) keep results, resources, effects on affected systems and their distribution, and protected conditions on their respective scales with their own directions. Relate horizons and scenarios on common grounds or compare separately.
 
-State each step's transition burden, reversibility, and effects on later options. Do not repeatedly credit the full difference from the original configuration as each later step's contribution. Use [C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for finite comparisons with the complete relevant result, resource, affected-System/distributional, and protected coordinates. Each coordinate keeps its own scale and polarity under the common comparison basis. When step horizons or scenarios differ, obtain an adequate mapping or keep those comparison claims separate.
+Check the whole path with C.40.JF, including timing, shared resources and inherited obligations. A path stays conditional where the steps only work separately. Seek missing holders, access, support or implementation through A.15.9.
 
-Use C.40.JF to qualify the jointly necessary transitions, shared resources, timing, and inherited obligations. A sequence of individually plausible steps remains a conditional path until the necessary joint basis exists. Return a missing holder, access, support, or implementation result through A.15.9. Do not substitute a path diagram for the supplying practice's conclusion.
-
-A path can preserve alternatives without selecting a programme. Human capability-development programme composition and comparison remain with the applicable programme-design Method; authorized participants retain programme choice, and learning-material production Methods support realizing the selected programme and pattern contributions as a Guide.
+In human capability development, use programme design to compose and compare programmes. The authorised participants choose. Learning product methods help realise their choice and the relevant patterns in a Guide.
 
 #### C.40.OP:4.4 - Keep the set inspectable without forcing a winner
 
-Preserve materially different candidates, including conditional directions and a useful baseline, when their retention reasons remain current. Keep a candidate ruled out for this use outside its live opportunity set, with enough explanation to avoid rediscovering the same defeated claim. Preserve other uses separately when their basis remains supported. A historical record can remain useful without being a live option.
+Retain distinct directions, conditions and a useful baseline while their grounds hold. Record why you ruled a candidate out of this use. It may still serve another.
 
-**Did we reject the part or the combination?** Take a contribution missing from every arrangement you kept. Could it meet its own requirements but have no place alongside the other contributions? Try changing just the condition you expect to reconsider. Look for a combination that would now work. Which earlier test tells you that each part can do its share? A record of complete solutions can omit that evidence even if it includes every former solution.
+**Did we reject the part or the combination?** Take a contribution absent from every retained solution. Change one condition you may reconsider. Try building a solution with that contribution. Which tests show each part can do its share? Even a record of every previous solution can omit those qualifications.
 
-For example, only two specialists are available for two simultaneous jobs. Each must take one job for which they qualify. Ana qualifies for both jobs. Ben qualifies only for the second. So Ana takes the first job and Ben the second. Now Ben qualifies for the first job too. Can he take it? Yes, because Ana can take the second. The old assignment alone would tell you nothing about that qualification. C.32.MWA.PP §4.7.1 shows how to find the chain of reassignments when more people are involved.
+Only Ana and Ben are available for two simultaneous jobs. Each must take one. Ana qualifies for both, Ben only for the second, so Ana takes the first. When Ben qualifies for the first too, can they swap? We need Ana’s unused qualification for the second (C.32.MWA.PP §4.7.1).
 
-**Test what you plan to keep.** Name the change a successor may need to make, such as using the newly qualified specialist for the first job while covering both jobs. Could two different sets of eligible contributions leave exactly the same record and give opposite answers about that change? If so, recover what distinguishes them while you still can. Even when the answer is yes in every situation the record leaves open, could the successor construct one arrangement that works throughout? If that fails, what would let them choose in time (C.39 §4.3.4)?
+**Test what you plan to keep.** Could the same record conceal opposite answers about a proposed change? Recover the distinction while you can. Even if a change is always possible, can a successor make one arrangement that works throughout, or learn enough to choose in time ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4))?
 
-Use a comparison for the question it answers. To establish non-domination, identify the eligible rivals and the declared comparator. For each rival, use supported values, bounds or another justified comparison to rule out its dominating the candidate. Name any rival whose unresolved comparison could change front membership. A useful stepping stone can be retained on the strength of what it enables. Different premises or horizons may support only a partial comparison.
+To establish non-domination under a stated comparison, rule out domination by each eligible rival using supported values, bounds or another justified comparison. Name unresolved rivals that could affect membership. Different premises or horizons may allow only partial comparison. A stepping stone can earn its place through what it enables.
 
-Make resource interactions visible when retention itself competes for scarce attention, expertise, access, or maintenance. If the available retention allowance cannot support the set, return the needed allocation or reduction decision to its authorized owner. Meanwhile, describe only what the available maintenance supports. Do not silently make every member “available” by naming it in the portfolio.
+Which options compete for attention, expertise, access or upkeep? Return an unaffordable allocation to whoever can change it. Count only what current maintenance supports.
 
 Stop expanding the account when the next missing result belongs to a holder practice, a pool-treatment decision, or a local choice. The inquiry can return a useful partial set.
 

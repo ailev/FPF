@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 23 December 2026 — What should I keep for an invention I cannot yet name?
+
+[Compare arrangements of working material](https://fpf.tools/Library.Reference:7.3.3.4). [Invent a question from notes](https://fpf.tools/B.5.WN:4.3), [choose parents for further variation](https://fpf.tools/C.40:4.12.1) and [reopen a synthesis](https://fpf.tools/C.39.SMS:4.4). Where would a replacement make you choose before you had learnt enough?
+
+[Previously](https://github.com/ailev/FPF/blob/c874dc8a99e8a6dd8e6f053577b4af7a3d4386d4/CHANGELOG.md#L5-L9) we considered how to change a prepared method. [What can we retain](https://fpf.tools/C.40.OP:4.2) when even the next task is open?
+
 ## 23 December 2026 — What can a synthesis help me change for myself?
 
 [Evaluate and improve a synthesis](https://fpf.tools/C.39.SQ). Judge what its users can explain, derive together and change for themselves. [Which scales apply?](https://fpf.tools/C.39.SQ:4.4) [Did the revision help?](https://fpf.tools/C.39.SQ:4.5)
