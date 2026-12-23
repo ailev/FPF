@@ -89385,7 +89385,7 @@ Reopen the search as the question changes. For one performance seek evidence the
 
 **Find a starting operation.** Stop where you expect to recognise, produce or explain something in one go. What have you got just before? What do you count on afterwards? A fact, a choice, a physical change or grounds for a conclusion? We build with a *starting operation* before asking how to implement it. It may be familiar, supplied or still to be invented ([vocabulary](https://fpf.tools/Library.Reference:7.3.3)).
 
-**Even when everything works**, [apply the operation to two things I treat alike](https://fpf.tools/B.5.QD:4.2.2). Can I tell the results apart? Work forward from what I can make and back from the effect. To predict, look inside the step. To investigate, bring out the difference. To design, make it come out as needed. What must stay undisturbed?
+**Even when everything works**, [apply the operation to two things I treat alike](https://fpf.tools/B.5.QD:4.2.2). Can I tell the results apart? Work forward from what I can make and back from the effect. To predict, look inside the step. To investigate, bring out the difference. To design, make it come out as needed. What must stay undisturbed? Which choices could I skip? [What did I take for granted each time](https://fpf.tools/C.39:4.3.4.7)?
 
 **Which choices belong together?** Recall or [lay side by side](https://fpf.tools/B.5.WN:4.3) two uses with the same answer. What could make you revise one? Why should the other follow?
 
@@ -89484,7 +89484,7 @@ When testing combinations, [try a substitution](https://fpf.tools/C.39:4.3.4.5).
 
 *What am I about to leave out? → What lets me do without it? → How could that change? → What would I then have to do differently? → How could I notice while I can still act? → What could I keep open until I know?*
 
-**Find the question.** What would justify a doubtful step? Undo in thought a correction, a choice made for me or a reliable precaution. What could go wrong first? Compare work where I would keep that move with work where I would change it. Finish “I need never look there because …”. Who varies what I assume? What do they try that I discard?
+**Find the question.** What would justify a doubtful step? Undo in thought a correction, a choice made for me or a reliable precaution. What could go wrong first? Compare work where I would keep that move with work where I would change it. Finish “I need never look there because …”. Who varies what I assume? What do they try that I discard? If different contributions did the job, [could I do without all of them at once](https://fpf.tools/C.39:4.3.4.7)?
 
 **Invent a way to notice.** Cover the verdict. Could I tell from the work of keeping the result right? Change what I do or how I represent it. What relation do I see now? Did I create it? It can suggest a requirement. To say it held before, [find grounds that reach back before the change](https://fpf.tools/C.39:4.3.4.4). Vary the requirement too. What else can I see or build?
 
@@ -89845,6 +89845,19 @@ A free choice for every list of proposals gives a rule by lookup ([C.29.1 §4.4.
 **Can I promise this for any collection?** Try to defeat the promise by making the proposals themselves the only inputs. For every possible list of `d+1` proposals, make a separate demand for each requirement that at least `d` entries meet. Keep distinct demands even on identical inputs. Any `d` demands or fewer can be met by copying one fixed input. Each rules out at most one position. A procedure meeting *all* demands is precisely the operation we sought. Thus if these jobs and copying are allowed, proving the operation impossible with the given means yields a collection with all the small successes and no common procedure. A particular collection can still have a direct solution.
 
 [What can I now discard?](https://fpf.tools/C.40:4.12.1) If I have to run a procedure again for each use, [what will it cost](https://fpf.tools/C.39.RO:4.3)? If acting on a proposal changes the next job or consumes another attempt, follow [what each move leaves possible](https://fpf.tools/C.39:4.3.4.1).
+
+###### C.39:4.3.4.7 - What did I take for granted when I succeeded?
+
+Which choice could I skip? What had I settled earlier, in thought, in my notes or in arranging the work? What did someone else supply? Pick the choice you want to investigate. Whose contributions will you compare? Count only what was supplied by then.
+
+*What did I achieve? → What did I get ready-made? → Can I find a group from which I got at least one item every time? → Could I achieve it with none of those given? → What would I have to invent? → Where could I find out?*
+
+* List what was supplied in each comparable success. Use the same distinctions. For this argument take one or more complete lists from a finite collection. Leave uncertain cases open. An empty list already shows success with none of these contributions supplied.
+* Otherwise start with an empty group. At each list add one item from it if the group has none from that list. Drop items while the group still meets every list. For all minimal groups use [the same operation as for losses of evidence](https://fpf.tools/B.5.RR:4.3.1).
+* For each item left, some success came with just that one **of the group**. Otherwise I could drop it too. Start there. What job, if any, did that item do? Could I do it another way, arrange for the need to disappear or leave the choice open?
+* So far I know only what accompanied the successes I examined. Does the task require at least one? Does my method always supply one? Did I select only work that had one? Seek a success with none supplied. [Another practice](https://fpf.tools/C.39.SMS:4.2.1) may have to make what I always receive.
+
+For **use**, trace what I used. For **invention**, recover what I devised. Even withholding help can suggest the question. [What can I afford to discard](https://fpf.tools/C.40:4.2.6)?
 
 ##### C.39:4.3.5 - Tracking structural coordinates in reasoning
 
@@ -90361,6 +90374,8 @@ For exact answers §4.3.4.6 uses the Baker–Pixley argument ([Burris and Sankap
 
 [Raynal and Sander, *ADAPTER* (2025)](https://doi.org/10.1002/wcs.70005) propose that familiar categories influence how people represent a situation and which analogies they retrieve. In [Hashemi and Tubau, Studies 2–3](https://doi.org/10.3758/s13421-025-01817-7), drawing a diagram helped participants transfer a solution in some comparisons after a hint. Those asked to invent an analogy showed more transfer before a hint than participants in the earlier studies. **Adapt** the distinction between noticing an occasion and acting on a suggestion. Test any prediction about what a particular agent will devise in that agent’s work. The studies concern human analogical transfer.
 
+For §4.3.4.7, [Borchmann and Ganter (pp. 1–2)](https://arxiv.org/pdf/1511.06191#page=2) use *attribute exploration* to ask about a regularity consistent with the cases but still to be justified. [Yang and Lee (§6)](https://arxiv.org/pdf/2607.01773#page=8) describe limits of checking against retrieved evidence. **Adapt** the first move to alternative contributions. Ask whether at least one must be supplied. The argument in [B.5.RR §4.3.1](https://fpf.tools/B.5.RR:4.3.1) applies to the lists. Only evidence about the work can tell us what the contributions did.
+
 For the question “How can an unexplained way become usable enough for the next decision?”, the selected line is source-guided constructive explanation with target-condition testing and bounded refinement. Trace a relevant professional operation on target material, make the missing connecting action explicit, and refine the explanation while that refinement can change the next decision. This exposes what label generation or source retrieval alone can leave hidden. One sufficiently explained way can finish the search.
 
 The alternative is retrieval of an already adequate Method; it wins when it returns the whole answer more cheaply. The [Puranam, Sen and Workiewicz v1 abstract](https://arxiv.org/abs/2505.00603v1) supplies bounded evidence for separating retrieval of a strategic analogy from matching its causal structure. **Adapt** that separation in section 4.2; **reject** treating successful retrieval as target support. The reported comparison concerns human participants and GPT-4 on the study's strategic-analogy tasks.
@@ -90514,7 +90529,13 @@ Try the borrowed words where they could mislead. Which alternatives, if any, doe
 
 **How would I know to search for a distinction I haven't made?** Look at what my evidence takes as given. Who chose the material, set the criterion or supplied the comparison? Try making that choice part of the achievement. Who teaches it, studies how it goes wrong or designs a way to dispense with it? Use their verbs to search. What else did they leave to somebody else?
 
-**What might both searches miss?** If both schools select on the finished result, seek the work *before* selection. What could I learn from a report I would turn down? Does it let me vary what was always supplied? Before dismissing the question or the report, [try them together](https://fpf.tools/C.40:4.6). In turn, what would its author now ask of the first school? Reopen admission on both sides (§4.6).
+**Try this on your own synthesis.** [What came ready each time](https://fpf.tools/C.39:4.3.4.7) you distinguished the achievements of two schools? Suppose you always got a question naming the difference or a pair of sources chosen to reveal it, sometimes just one, sometimes just the other. You may have devised the explanation. Could you also have found what needed explaining?
+
+* When given just the question, how could you have framed it yourself? When given just the pair, how could you have selected it? Did either give away the distinction?
+* Look for work begun with neither. Who chose what to compare **and** what to ask of it? How? Recover what they had before each choice. To leave both to the next author, check what your selection itself reveals.
+* Bring the question from learning to search. If a developer always receives a test or the methods to compare, how could the developer invent both? Bring an operation back from search. Try [two rejected contributions together](https://fpf.tools/C.40:4.6). Could one report tell you what the learners were shown and the other what they achieved **on that same attempt**?
+
+**What might both searches miss?** If both schools select on the finished result, seek the work *before* selection. Could a report you would exclude let you vary what was supplied? Before dropping either, try the report with a question you might set aside. What would its author now ask of the first school? Reopen admission on both sides (§4.6).
 
 **What can I stop checking?** Take the last report you set aside. One failed requirement can settle exclusion from a count. Leave other unexamined requirements open. If that reason falls, which will you still need to check? Now ask what the report could tell you about the work you accepted. A report with no outcome may identify the trials, the assignment or the help given. It may show that two findings come from one attempt or that a choice credited to the practitioner was made by the investigator. Success can still establish performance with that help. To credit someone with devising the method, what evidence would you now need? [Keep that contribution available](https://fpf.tools/F.1:4.2), even when the report will never qualify as a source of outcomes.
 
@@ -90749,7 +90770,7 @@ Teach how you found the question. To observe discovery give access to the origin
 
 **Turn this on my own method.** Did I admit only studies with a requirement given in advance? Suppose someone else set it. Suppose instead the investigator proposed it. If all the retained evidence fits both histories, it cannot settle who devised it. Where did someone first learn to see a difference and then make it a goal? Look for the earlier attempts. Could a successor recognise that gap if I passed on only the resulting goals?
 
-**What did I settle for both schools?** Could one leave a choice open? Find two decisions behind a [shared instruction](https://fpf.tools/C.39:4.3.4.4). Supply the answer to one. What could the practitioner still devise? Now leave that one open and supply the other. Where could I look for each achievement separately (§5.1)?
+**What did I settle for both schools?** Could one leave a choice open? Find two decisions behind a [shared instruction](https://fpf.tools/C.39:4.3.4.4). Supply the answer to one. What could the practitioner still devise? Now leave that one open and supply the other. Where could I look for each achievement separately (§5.1)? [Keeping only the least help given](https://fpf.tools/C.40:4.2.6) can lose the very attempt where one choice was supplied and the other left open.
 
 **I need concepts to select sources. Where do I start?** [What do I need the concept for first?](https://fpf.tools/C.39:4.3.4.5) Try one school's words (§4.2.1). A report rejected as evidence of success may still reveal a distinction its authors made.
 
@@ -93695,6 +93716,7 @@ Several variations can share one pass when they answer the same local question a
 * Given an effect, propose [rival explanations](https://fpf.tools/B.5.2:4.2). What would each predict if we could vary one contribution alone? Keep the means of exposing that difference.
 * Given a variation, [carry the old test through it](https://fpf.tools/B.5.QD:4.2.2). Which old successes might now part company? [Make prediction the new task](https://fpf.tools/C.40:4.6).
 * Given tomorrow’s test, [work back through the change](https://fpf.tools/C.39:4.3.4.4). Which property of the parent would settle the result? Select for it where justified. Could we build it into generation? What would we lose the chance to see?
+* Given several successes, [what did I receive ready-made](https://fpf.tools/C.39:4.3.4.7)? What if I had to devise it? [Which records should I keep](https://fpf.tools/C.40:4.2.6)?
 
 **When scores improve but the work does not**, seek a false success and a useful reject. What would a better test reward?
 
@@ -93750,6 +93772,8 @@ For each part find the lowest and highest feasible shifts in whole semitones. If
 **Return to selection.** Fidelity to the original key could exclude the only workable arrangement. A winning key alone cannot guide reassignment. Pass on ranges or how to establish them. Can the arranger generate the alternatives? Distinguish improving a variant, enlarging a repertoire and changing how to improve either (C.18 §4.3a, C.40.NP, C.40.OD).
 
 **How do I invent a test when I have seen only successes?** What always came together? A task and a prompt can both suggest the right answer. Or a later correction can make either answer look right.
+
+What if no single shortcut was supplied every time? [Find a group](https://fpf.tools/C.39:4.3.4.7) from which at least one was. Could I still succeed with **none** of those supplied? Where we used to receive a test or rivals, try devising both (§4.6). What could reach trial and what could it tell us (§4.2.1)? Keep the requirements for success.
 
 * **Exchange partners.** Take two successful pairings with different responses. Keep one contribution from the first and borrow its companion from the second. Dependence on the first alone predicts the first response, dependence on the second alone the second. One exchange separates those predictions if feasible, with the relevant background fixed and the responses distinguishable. If neither fits, investigate their interaction. An exchange may itself break a necessary connection. To explain the earlier success, establish that the revealing response survives the intervention. Keep a necessary pairing or [develop interchangeable partners](https://fpf.tools/C.40.OD:4.9).
 * **Find the correction.** Where could the responses first differ? Observe there or follow the difference to a later effect. Even with one success, what kept it from going wrong? Try predicting the **work of keeping it right** (§4.2.5). A cue can teach the answer during the test ([C.36.RP §4.4](https://fpf.tools/C.36.RP:4.4)).
@@ -93999,6 +94023,15 @@ Rescoring the same successors on a comparable scale adds `Σⱼ qⱼ (wⱼ − v
 If credit cannot be divided, try the joint source as a unit on both sides or keep just its dependencies. Do not invent ancestry for an independent discovery. For an unassigned share `rⱼ = qⱼ − Σᵢ cᵢⱼ ≥ 0`, centre all scores on the predecessor mean. Add `Σⱼ rⱼ vⱼ` in these centred scores to the right side. The assigned and unassigned terms now use the whole successor share. Missing attribution alone cannot establish independent discovery. If the scores no longer mean the same thing, name the newly possible change (§4.3).
 
 **Across timescales**, what did the fast adjustments leave in the more persistent structure? Two histories can give the same present performance and leave different ways of adapting again. Can the retained state stand in for the history? For histories grouped together, check that the same choices and information remain available to the chooser. For each choice, derive the possible pairs of next observation and next retained state, or their joint probabilities when those matter. If they agree across those histories at every reachable step, the same update gives the same possibilities or probabilities for any finite continuation under the same rules of choice. This covers the distinctions the comparison preserves. Include hidden costs or loss of capability when the conclusion depends on them. At a divergence, recover the missing distinction (A.3.3.PI §4.2.1, C.40 §4.12.1). Reconsider the comparison when a new operation becomes available.
+
+##### C.40:4.2.6 - Which records show what succeeded without a given contribution?
+
+**I may want to question a different contribution tomorrow.** [What came ready](https://fpf.tools/C.39:4.3.4.7) on each attempt? For comparable attempts with complete records ask only “Did any attempt achieve at least these things with none of those contributions supplied?” Take any subsets, even empty ones, of fixed lists of achievements and contributions.
+
+* Use the [threshold argument](https://fpf.tools/C.40:4.2) for two sets. Score each attempt by **what it achieved** and **what had not been supplied by the time of the choice**. One score covers another if both its sets include the corresponding sets of the other. In a finite collection keep one record per distinct [maximal score](https://fpf.tools/C.29.PO:4.2). Every score is covered by one of these. Each is indispensable if we keep only original records. Ask for both its sets in full. Only that score qualifies. Merge reduced collections and trim again since any witness comes from one of them.
+* For one fixed achievement keep one success per minimal set of contributions supplied. If a particular prompt must stay, compare only attempts with it. If I can require any contributions present as well as any absent, I can ask for each exact list and may need them all.
+
+Changing the question or terms can require discarded records. Who used what, how often and which [parents](https://fpf.tools/C.40:4.12.1) could produce a new trial?
 
 #### C.40:4.3 - Coupled problem-and-solution search
 
