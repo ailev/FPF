@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What can we hand over and still put right?
+
+[Work back from a change you may need to make](https://fpf.tools/C.32.MWA.PP:4.5.1). [Either source can tell us that the draft missed a revision. What if we give up both?](https://fpf.tools/C.32.MWA.PP:5.7.3) [What will the next performer need to learn?](https://fpf.tools/C.40.JD:4.4)
+
 ## 24 December 2026 — What work will the measure favour?
 
 [Design how goal measures guide the choice of work](https://fpf.tools/GOALS.10). When would one order of priorities work for every shift? When does a tie let an assistant drop part of an answer? For a different decision, [bound the number of recipients who got both parts of the result](https://fpf.tools/GOALS.2:4.3), even when you only have totals.

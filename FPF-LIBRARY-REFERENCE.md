@@ -2282,6 +2282,8 @@ A transformation-flow network claim uses the distinct flow and network rules in 
 
 Compare complete arrangements, not office names. The same development work might be performed through ordinary managers and workplaces, a specialist development office, a common service for several masteries, a federation, an external provider or an extensive AI arrangement. Methods, capability, resources and powers must be connected without assuming that their structures coincide.
 
+**What can we hand over and still put right?** Start with what could make you change a decision. [Find out who will still get to see the grounds, question the answer and act](https://fpf.tools/C.32.MWA.PP:4.5.1). If the work itself gave a participant that ability, [reconsider what to teach, what to supply and who should do the next job](https://fpf.tools/C.40.JD:4.4).
+
 Suppose an engineering division and its supplier introduce a diagnostic method. For a decision about what to assign now, determine which judgements the division can make or obtain under its normal supplier agreement. Use evidence available now, such as comparable previous work. A later fault can inform a future assignment. Assess a software agent at the configuration and with the tools intended for the assignment. For a claim that the division or agent acquired the capability, also establish what that same performer, with the relevant support, could do or obtain before. If its earlier capability is unknown, the current assignment can still be justified. A sound supplier report can establish the reported result. Which capability it helps demonstrate depends on whose work the commission concerns and which judgements that performer must make.
 
 Personal development can also include delegated work. An engineer can use an AI assistant with an exocortex to retrieve past trials and suggest alternatives. When the aim is to learn to interpret observations, examine the person’s interpretation on a new case with the help intended for later use. Temporary coaching and a permanent assistant give different conditions for that judgement.
@@ -2692,6 +2694,8 @@ What would let you finish? Try supplying a missing fact (§9.2.1). If each part 
 
 **Who gets a chance to spot an exception?** AI handles routine cases and a manager handles exceptions. What can the learner see and decide before anyone reveals which is which? They may already have time to judge the incoming work for themselves. If only exceptions reach them, let them try on a mix of cases before seeing the classification. Allow time to check and correct their decisions. [Who can cover a miss](https://fpf.tools/C.32.MWA.PP:4.7.3) without revealing the answer in advance? Recalculate the manager's workload before counting the transfer as a saving.
 
+If the manager must catch cases the AI missed, practice on last week's cases will not tell them which case the AI missed today. [What could still reach the manager independently of the selection?](https://fpf.tools/C.32.MWA.PP:4.5.1)
+
 **Who should get the cue?** If I point out a difficulty you can practise solving it. To see whether you notice it, route the extra cue to me alone. Keep your usual tools and evidence. Work back from when you need the result. Allow time to ask, answer and act, including a fallback if no one replies (OCE.18:4.2). If we cannot wait, secure the work and seek [earlier evidence](https://fpf.tools/Library.Reference:9.2.7) or another chance to practise.
 
 **Can we promise both jobs by Friday?** A planner and an AI assistant count the same eight hours twice. Each job takes six hours of the same specialist. Either can go first, hours are interchangeable, work is separate and nothing else limits delivery. After six hours only two remain.
@@ -2851,6 +2855,8 @@ For a decision about a whole order, start with the agreement and the records of 
 If the dispute concerns a guarantee, distinguish what the parties agreed from what the provider could do ([A.6.C:4.3](https://fpf.tools/A.6.C:4.3), [A.2.2:3](https://fpf.tools/A.2.2:3)). Where a customer was promised a choice, check whether it remained available for the agreed time, even when the customer received the result eventually selected ([F.12:4](https://fpf.tools/F.12:4)).
 
 For an AI participant, establish whether it acts within an accepted organizational undertaking, is authorized to make a bounded commitment through a protocol, or merely proposes a continuation for an authorized party. Name the party or organization responsible for the relevant consequence. This preserves useful technical agency without inferring human social or legal status from fluent dialogue.
+
+**Could either party still call for a change of delegate?** [Follow the evidence needed to make that choice](https://fpf.tools/C.32.MWA.PP:4.5.1) and the time needed to put it into effect. A right to change suppliers can outlast the means of doing so.
 
 Apply reciprocal scrutiny. A delegate may conceal missing capability, misuse access or substitute its own easier target. A principal may make an infeasible demand, withhold agreed conditions, move the acceptance criterion or exploit dependence. The recipient of help may be harmed by a sponsor's objective; the helper may be pressured to certify an unsupported success. Preserve an evidence-based objection and return the contested authority or condition to the appropriate decision.
 
