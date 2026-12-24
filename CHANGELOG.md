@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What does learning add to a ready design rule?
+
+A different job can need a new design even though the old calculation works. [Find which changes defeat a common preparation](https://fpf.tools/C.40:4.7.1). [Work back from the feasible designs](https://fpf.tools/Foundational.Reference:7.4) to what someone must still be able to observe, remember or learn. [What can another workshop use without learning again?](https://fpf.tools/Library.Reference:4.3)
+
 ## 24 December 2026 — Can we still use the changeover plan?
 
 You could already [reassess a changed test](https://fpf.tools/SYSE.19:4.1) and [allow time for recovery](https://fpf.tools/SYSE.11:4.1.1). Now [work back from service and change requirements](https://fpf.tools/SYSE.20:4.1.7) to find where the old plan is still usable, how late the test can start, what to arrange earlier and whether the next shift can still respond during it. A longer change window need not solve a shortage of standby capacity.
