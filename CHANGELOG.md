@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Which work would we have to cut to take another order?
+
+[Find the combinations of time and resources that would suffice](https://fpf.tools/MA.10:4.2.1). We may already have a way to deliver. If a change is needed, [who can keep the time available](https://fpf.tools/Management.Reference:4.1) as others take up the service? [What would have happened without the change](https://fpf.tools/Library.Reference:1.1.9) can differ from what was possible then.
+
 ## 24 December 2026 — What does learning add to a ready design rule?
 
 A different job can need a new design even though the old calculation works. [Find which changes defeat a common preparation](https://fpf.tools/C.40:4.7.1). [Work back from the feasible designs](https://fpf.tools/Foundational.Reference:7.4) to what someone must still be able to observe, remember or learn. [What can another workshop use without learning again?](https://fpf.tools/Library.Reference:4.3)

@@ -39,7 +39,7 @@ Management Accounting develops and uses economic knowledge of an organization's 
 | 7 | [MA.7 - Explain a Cost or Margin Difference](#ma7---explain-a-cost-or-margin-difference) | Stable | Variance; intermediate accounts; mix; volume; usage; price; causal explanation | MA.1–MA.4 for comparable meanings; the relevant response method. |
 | 8 | [MA.8 - Account for Customer and Product Economics Over Time](#ma8---account-for-customer-and-product-economics-over-time) | Stable | Cohort age; calendar time; acquisition; product life; later obligations; future difference | MA.1–MA.5; FDM for missing financial terms; finance for valuation. |
 | 9 | [MA.9 - Design and Examine the Use of Management Accounting Information](#ma9---design-and-examine-the-use-of-management-accounting-information) | Stable | Decision information; shared consequences; reporting timing; unit-cost target; incentive | MA.1–MA.8 for consequences; OCE for a wider organizational change. |
-| 10 | [MA.10 - Develop an Activity Design from an Economic Requirement](#ma10---develop-an-activity-design-from-an-economic-requirement) | Stable | Target cost; economic feasibility; offer and process redesign; funded service; whole-life consequence | Relevant MA accounts; MKT.2; SYSE.2 and SYSE.8; ECO.2–ECO.4; OPS.14 and OPS.19; FIN.2 and FIN.6. |
+| 10 | [MA.10 - Develop an Activity Design from an Economic Requirement](#ma10---develop-an-activity-design-from-an-economic-requirement) | Stable | Target cost; economic feasibility; offer and process redesign; funded service; work to reduce for a new commitment; whole-life consequence | Relevant MA accounts; MKT.2; SYSE.2 and SYSE.8; ECO.2–ECO.4; OPS.14 and OPS.19; FIN.2 and FIN.6. |
 
 # Management Accounting Readme
 
@@ -143,7 +143,7 @@ The combined capacity, dates and remaining uncertainty determine whether the who
 - **Start with:** [MA.10 - Develop an Activity Design from an Economic Requirement](#ma10---develop-an-activity-design-from-an-economic-requirement). It connects the requirement to changeable dependencies and helps the responsible participants construct and examine alternatives.
 - **Stop or return:** If supported alternatives already exist, use the adequate account and receiving comparison directly. Return an unresolved technical, market, resource or funding condition to the practice that can establish it.
 
-MA.10:5 contrasts a product and support redesign with a funded service whose access and qualified capacity constrain the possible changes.
+MA.10:5 contrasts a product and support redesign with a funded service whose access and qualified capacity constrain the possible changes. A specialist’s schedule shows when we can take another order without reducing the total hours needed for the same output.
 
 ### MA-E6 — Information needed before a joint commitment
 
@@ -1671,7 +1671,7 @@ MA.1–MA.4 explain resource and account effects; MA.5–MA.6 clarify forecasts,
 
 ### MA.10:0 - Use this when
 
-Use this method when an intended product, service or other activity must satisfy an economic requirement, but no adequately supported arrangement yet does so. Examples include an offer that cannot earn the required return at an acceptable price, a service that exceeds available funding, or an improvement whose local savings leave the whole activity uneconomic.
+Use this method when an intended product, service or other activity must satisfy an economic requirement, but no adequately supported arrangement yet does so. Examples include an offer that cannot earn the required return at an acceptable price, a service that exceeds available funding, or an improvement whose local savings leave the whole activity uneconomic. To find which work to reduce before taking a further order, start at §4.2.1.
 
 Develop the alternatives from what the offer, work and provision actually require. Involve their designers where the alternatives depend on a contribution still to be made. The result is an economically explained design or set of alternatives, with the conditions needed for its use. If you establish that the available arrangements cannot deliver the required result under its conditions, report the incompatibility to the recipient of the assessment and identify who can reconsider the requirement, scope or provision. Seek a further decision when the commission or an existing obligation calls for it. Launching a design or changing others’ work requires the applicable authority.
 
@@ -1714,6 +1714,26 @@ Construct the current or proposed activity's economic account at sufficient deta
 Locate the dependencies that make the proposed arrangement miss the requirement. Is the problem unnecessary work, a feature that requires expensive provision, poor yield, an indivisible supply block, low demand relative to an initial commitment, or terms that place a payment before funding is available? Distinguish a resource mechanism, a commercial term and an accounting assignment. Changing an allocation does not change the underlying burden unless the changed use of information also changes action.
 
 Work back from the gap to dependencies that participants can change. A support cost may depend on failure modes established in product design; travel may depend on the service promise and location of provision; a capacity payment may depend on combining or separating workloads. Use those dependencies to locate the design questions. An apparently expensive activity can be necessary for the result or can prevent a larger cost elsewhere.
+
+##### MA.10:4.2.1 - Which work would we have to cut to take another order?
+
+Add the proposed order to the work we must honour. Keep its terms fixed while asking what would make it possible. A change of schedule may suffice. If it does, show the schedule. There may still be a good reason to reduce the work, but we could already take the order.
+
+*Try the old ways of doing the whole job. Find what each would lack. Free what one way needs, where and when it needs it. Who can keep it available as use changes?*
+
+**Find alternative requirements before assigning savings.** Work with the people who supply the service. Which ways of doing all the work would meet the terms if the scarce resources were available? For each, locate the shortfalls together. Who needs which qualification, machine or material, where and by when? If a supplier lacks permission to act or learns the specification too late, more hours alone may never suffice. Pursue that change on its own terms.
+
+Suppose the only limits left are independent capacities. Within each place and time window the units of a given capacity are interchangeable. Keep the work, assignments and access for each plan fixed as capacity increases. In each plan subtract the capacity available to the work from the load on it. Keep each positive difference as a requirement for extra capacity. An addition suffices exactly when it covers **every shortfall of at least one plan**. Cover them and that plan works. Conversely, any successful arrangement must be among the plans considered for this conclusion, and the extra capacity must cover its shortfalls. For a limited search the answer holds only for those plans.
+
+The smallest shortage of each resource taken separately may come from different plans. Keep the alternative combinations. In a finite list, a combination requiring at least as much of everything as another adds no possibility **for the same freely usable additions**. Keep its plan for redesign. It may contain the only operation you can shorten. For overlapping shifts, a stock carried forward or competing claims on one specialist, establish what can be supplied together before treating any units as independent.
+
+**Turn a shortage into a design question.** Find operations that use the scarce contribution in time to release it. Can we prevent the need, do less or move part of the work? [C.42](https://fpf.tools/C.42:4.5) follows the work that remains. For a transfer, [C.32.MWA.PP](https://fpf.tools/C.32.MWA.PP:4.7) works back to the saving needed after briefing and checking. Rebuild the loads on both sides, including transition, correction and support. A saving helps only the plans in which it is available. A change of method, timing or rights can admit entirely different plans. Find the shortfalls afresh.
+
+**How much further use could we allow?** Count the proposed order once. For a workable plan, subtract all the resulting loads from usable capacity. Can we fit further requests into the time and space left? Suppose independent capacities with interchangeable units still give the only limits, and each further request adds the same fixed loads. For each resource with a positive extra load, divide the remaining capacity by that load. If none has an extra load, these resources set no finite limit. Otherwise the smallest quotient, rounded down for whole requests, is the limit for that plan. Every request needs all those contributions, and under these assumptions the totals suffice. With timing or access constraints, the same totals may give only an upper bound. If a consultation needs an uninterrupted hour, two separate half-hours will not do. Find slots that fit together instead. For several kinds of request, fit their combined loads rather than offering each its separate maximum. Recalculate when a batch triggers another shift or changes the work per request.
+
+Who can notice an approaching limit and protect the promised use in time? A lower price may attract other users. Establish who can reserve time, set priority or obtain more support and what agreement and effort this takes ([ECO.7](https://fpf.tools/ECO.7:4.2), [ECO.8](https://fpf.tools/ECO.8:4.2)). For a guarantee, cover the demands that could still arise under those terms. One preparation must allow a response to each, using only information available when each choice is due. If it cannot, change the provision or the offer before committing.
+
+**What did the change make possible?** For savings, compare with what we **would** have done without the change. [ECO.10](https://fpf.tools/ECO.10:4.1) separates the saving at that output from the effect of changed use. For a newly feasible promise, compare with what we **could** have done. Keep the same outside opportunities, allow for how use responds to each arrangement, show one way that now works and rule out all the ways previously open (§4.6). If both the method and access changed, try each change alone where possible. If you can establish only that the combination works, leave open whether both changes were needed.
 
 #### MA.10:4.3 - Construct joint alternatives with the responsible participants
 
@@ -1773,6 +1793,14 @@ Judge the proposal against the access condition and the work required of its par
 
 Work back from the allowance to the design choices that commit later costs. In a commercial offer protect the required margin. For this service meet funding, qualified capacity and access conditions together.
 
+#### MA.10:5.3 - Which day needs the hour?
+
+A specialist has one continuous six-hour window on Monday and one on Tuesday. The routine work takes four hours each day. A new order would add an hour each day. Both jobs require that day's inputs and must finish the same day. A two-hour review must take place in one sitting on either day. Only the specialist's time constrains delivery. The specialist can arrange the work freely within each day.
+
+With the order, a Monday review means seven hours on Monday and five on Tuesday. A Tuesday review gives five and seven. The two days have enough hours in total. Yet we need one more hour on Monday **or** one more on Tuesday. Half an hour on each day leaves both plans short. If we were free to split the review evenly, we could already accept the order.
+
+Suppose the team can shorten Monday's routine by an hour without losing the result. Put the review on Monday. Six hours on Monday and five on Tuesday leave room for two further half-hour consultations on Tuesday. If the shorter routine requires an hour of follow-up on Tuesday, no consultation fits. We can still take the order, even though the change saves no time overall at the same output. If existing users can claim Tuesday consultations, settle their access or arrange cover before promising the order.
+
 ### MA.10:6 - Bias-Annotation
 
 A stated target can anchor attention on cost reduction and obscure a better result, a changed offer or declining the proposal. Designers can underestimate later support; accountants can mistake a monetary assignment for an avoidable resource burden. Include the relationships that can change the judgement, with appropriate evidence and alternatives.
@@ -1782,6 +1810,7 @@ A stated target can anchor attention on cost reduction and obscure a better resu
 - The intended result, economic criterion, scope and authority to change them are distinguishable.
 - When an improvement is proposed, it changes an explained relationship, work arrangement or term. Its consequences can be traced through the estimate.
 - The combined account retains shared-resource constraints, dates, surviving obligations and material effects on other participants.
+- If a change makes a new promise possible, what prevented every previous arrangement from meeting it? Who can preserve the required capacity as use changes?
 - Technical, operating, market and financial conditions have adequate results or remain explicit conditions of use.
 - Changed evidence can be traced to the design, requirement and dependent account it would reopen.
 
@@ -1805,7 +1834,9 @@ A forward account answers what follows from an arrangement. The inverse question
 
 ### MA.10:11 - SoTA-Echoing
 
-[ACCA’s target and life-cycle costing explanation][TARGET] connects an economic allowance with design and later costs. Which costs this design commits, and how one costing method compares with another, need evidence for the case. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices. [The 2023 Global Management Accounting Principles][GMAP] provides a broader professional context.
+[ACCA’s target and life-cycle costing explanation][TARGET] connects an economic allowance with design and later costs. Which costs this design commits, and how one costing method compares with another, need evidence for the case. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices.
+
+For choices of how to perform and schedule work by a deadline, [Gerhards, §2](https://link.springer.com/article/10.1007/s00291-020-00595-9) distinguishes peak demand on renewable resources from total use of nonrenewable ones. Where we can buy extra capacity and only its cost distinguishes acceptable schedules, the least costly one suffices. If we must change the work, keep other plans in view: only one of them may contain an operation we can shorten. If easier access attracts more work, the demands used to select the schedule have changed. Compare the plans again with that work included. [Bleukx and colleagues, §§4.3.1–4.3.2](https://drops.dagstuhl.de/storage/00lipics/lipics-vol340-cp2025/LIPIcs.CP.2025.6/LIPIcs.CP.2025.6.pdf#page=9) contrast relaxing selected constraints with rescheduling work to resolve a conflict. In §4.2.1 a possible relaxation directs a question to whoever can change the work or the terms. The calculation gives nobody the right to relax a commitment.
 
 ### MA.10:12 - Relations
 
