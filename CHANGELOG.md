@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What should I leave for the learner to do?
+
+[The preceding edition](https://github.com/ailev/FPF/tree/739cd60746a101db2acfc1920f1ba5bc96cb0924) explained how to keep a choice open. [When the usual help changes](https://fpf.tools/HCE.Reference:4.3), decide which choices a person still needs to learn to make and how to cover the work in the meantime.
+
+[Should learners try first or study someone else's attempt?](https://fpf.tools/HCD.6:4.2.2) Use what they can already do to [give them back the next decision](https://fpf.tools/HCD.9:4.4). For a [course](https://fpf.tools/HCD.28:4.3), work out who can tell which help is needed in time. When passing on a teaching practice, [check who can start and who can resume](https://fpf.tools/HCD.17:4.7).
+
 ## 24 December 2026 — What does the next offer of help add?
 
 In [the preceding edition](https://github.com/ailev/FPF/tree/d890c0d145e706410d8dfda1d2f6b1d1a3bb6557), [IS.3](https://fpf.tools/IS.3:4) already helped recipients and providers construct a workable form of support. [C.46](https://fpf.tools/C.46) starts with what the recipient could do if they declined the rest. [What made that possible?](https://fpf.tools/C.46:4.2) The answer can change what you make available before anyone has to commit, even on a single job.
