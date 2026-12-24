@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What work will the measure favour?
+
+[Design how goal measures guide the choice of work](https://fpf.tools/GOALS.10). When would one order of priorities work for every shift? When does a tie let an assistant drop part of an answer? For a different decision, [bound the number of recipients who got both parts of the result](https://fpf.tools/GOALS.2:4.3), even when you only have totals.
+
 ## 24 December 2026 — Which work can we cancel when one order changes?
 
 [Find out when one job can serve several recipients](https://fpf.tools/OPS.11.1:4.4.1) and what the dispatcher must know before starting another. [Which cancellation frees the station’s 11:00 slot?](https://fpf.tools/OPS.11.1:5.7)
