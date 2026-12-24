@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Could all the studies agree for the wrong reason?
+
+[The preceding edition](https://github.com/ailev/FPF/tree/e86652c2bce95fefcbdf483d45387927d22ad1e4) asked what we could still learn after giving advice. When one inquiry can shape what the others will find, [design studies that can challenge one another](https://fpf.tools/RMP.12). Decide what to share, what to vary and which evidence to keep before it disappears.
+
+For work already done, [find what the missing records could change](https://fpf.tools/RMP.5:4.2.1), [separate changes of material and analysis](https://fpf.tools/RMP.6:4.6.1) and [follow a disputed premise through the findings](https://fpf.tools/RMP.7:4.2). [Locate the correction](https://fpf.tools/RMP.9:4.1) before replacing a sound method.
+
 ## 24 December 2026 — Should I ask before giving advice?
 
 [The preceding edition](https://github.com/ailev/FPF/tree/d13c8db824f56011e9a02922b050fea0c7c1c846) considered what the learner still needs to do. Asking for an attempt can itself suggest an answer. [Would the advice add as much without the question?](https://fpf.tools/C.28.CM:4.6.2)

@@ -5,26 +5,26 @@
 > Use these research methods to frame a question, choose and conduct an inquiry, assess what its results support and communicate the answer. You can also use them to assess or improve a research method.
 
 - **Author:** Anatoly Levenchuk, with AI-assisted development and review
-- **Original edition:** 24 October 2026. Revised 24 November 2026. For the version used, see [RMP.Sources:3](#rmpsources3---citation).
-- **Status:** Eternal alpha. This working framework is open to correction as methods, sources and uses change. RMP.1–RMP.11 include ways to use an existing answer, stop an inquiry and improve a research method.
+- **Original edition:** 24 October 2026. Revised 24 December 2026. For the version used, see [RMP.Sources:3](#rmpsources3---citation).
+- **Status:** Eternal alpha. This working framework is open to correction as methods, sources and uses change. RMP.1–RMP.12 include ways to use an existing answer, stop an inquiry and improve a research method.
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content. Third-party material retains its own terms.
 - **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
 
-Begin with what you or another recipient needs to understand, decide or do, and the material already available. Choose the unit, comparison and stopping point from the research question. A worked case can help you see why those choices matter. You may need help interpreting a request, using a source that already answers it, choosing a design or specifying how to carry it out. Other entries help you reconstruct what researchers did, assess a claim or a threat to its credibility, synthesize disputed evidence, revise a knowledge account and return it to its users, or assess and improve a Method. Find the question or PatternID in the Table of Contents. The Readme gives worked introductions, the Architectural Reference explains connections among the eleven contributions, and the applications show how to use them together. To refer to this edition, use the [Citation](#rmpsources3---citation).
+Begin with what you or another recipient needs to understand, decide or do, and the material already available. Choose the unit, comparison and stopping point from the research question. A worked case can help you see why those choices matter. You may need help interpreting a request, using a source that already answers it, choosing a design or specifying how to carry it out. Other entries help you reconstruct what researchers did, assess a claim or a threat to its credibility, synthesize disputed evidence, revise a knowledge account and return it to its users, or assess and improve a Method. Find the question or PatternID in the Table of Contents. The Readme gives worked introductions, the Architectural Reference explains connections among the twelve contributions, and the applications show how to use them together. To refer to this edition, use the [Citation](#rmpsources3---citation).
 
 
 # Table of Contents
 
 Find a pattern by question or PatternID. The Readme gives examples. Each pattern describes its Method, worked cases, evidence limits and conditions for stopping.
 
-The PatternIDs RMP.1–RMP.11 give the methods stable addresses. The six Parts provide a reading order. Enter at any method whose inputs your question and existing records supply.
+The PatternIDs RMP.1–RMP.12 give the methods stable addresses. The § column shows reading order across the six Parts. RMP.12 follows RMP.2 because you may need it before the first study starts. Enter at any method whose inputs your question and existing records supply.
 
 ## Public units
 
 | Unit | Reader use |
 | :--- | :--- |
 | [Research Method Practice Principles Framework Readme](#research-method-practice-principles-framework-readme) | Follow a research question through to a supported answer, a correction or a reason to stop. |
-| [Research Method Practice Principles Framework Architectural Reference](#research-method-practice-principles-framework-architectural-reference) | Find how to use the eleven Methods separately or together, what each requires and how the repertoire compares with alternatives. |
+| [Research Method Practice Principles Framework Architectural Reference](#research-method-practice-principles-framework-architectural-reference) | Find how to use the twelve Methods separately or together, what each requires and how the repertoire compares with alternatives. |
 | [RMP.Reference:1](#rmpreference1---the-practical-question-behind-research-and-engineering) | The practical question behind research and engineering |
 | [RMP.Reference:2](#rmpreference2---forces-that-shape-the-first-result) | Forces that shape the first result |
 | [RMP.Reference:3](#rmpreference3---research-membership-is-not-institutional-status) | Research membership is not institutional status |
@@ -65,40 +65,41 @@ The PatternIDs RMP.1–RMP.11 give the methods stable addresses. The six Parts p
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [RMP.1 — Decide Whether a Question Needs Research and When to Stop](#rmp1--decide-whether-a-question-needs-research-and-when-to-stop) | Stable | Does the question need research? Can an available source answer it, does another practice have the answer, or does some part remain open? | question and available sources, F.1, F.0.1 and A.10 for source use, E.8 for comparison with current practice, and relevant domain contributions |
 | 2 | [RMP.2 — Choose a Criticism-Bearing Research Design or Stop](#rmp2--choose-a-criticism-bearing-research-design-or-stop) | Stable | What does existing evidence answer? If more is needed, is a suitable inquiry worth doing, does a missing condition prevent the choice, or can we finish with the limits of the evidence? | a ResearchQuestionBrief from RMP.1 or equivalent input, a qualified current frame, and relevant findings about the domain, measurement, access, ethics, safety and authority |
+| 3 | [RMP.12 - Design Studies That Can Challenge One Another](#rmp12---design-studies-that-can-challenge-one-another) | Stable | Could all the inquiries mislead us for the same reason? What should we share and what should we change to find out? Triangulation, common bias, complementary sources. | the distinction needed, feasible ways to obtain evidence and the grounds for comparing them, with RMP.2 for selection and RMP.6–7 for existing results |
 
 **Part II - Operationalization and Research Trace**
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 3 | [RMP.3 - Operationalize the Research Design without Replacing the Question](#rmp3---operationalize-the-research-design-without-replacing-the-question) | Stable | How can we carry out the design so that the observations still answer the question and admit the intended criticism? Which failed premise needs attention? | a compatible brief and design from RMP.1/RMP.2 or another source, relevant domain results and conditions of practice, and RMP.4 for the record of actual work |
-| 4 | [RMP.4 - Preserve a Criticism-Ready Research Trace](#rmp4---preserve-a-criticism-ready-research-trace) | Stable | Which claims or checks does the available material support, given what was recorded, reconstructed, changed, lost or kept under restricted access? | an ongoing or inherited inquiry and the intended examination, surviving plans and records, relevant findings from RMP.1/RMP.2 and plans from RMP.3 when available, and FPF A.10 and C.16 |
+| 4 | [RMP.3 - Operationalize the Research Design without Replacing the Question](#rmp3---operationalize-the-research-design-without-replacing-the-question) | Stable | How can we carry out the design so that the observations still answer the question and admit the intended criticism? Which failed premise needs attention? | a compatible brief and design from RMP.1/RMP.2 or another source, relevant domain results and conditions of practice, and RMP.4 for the record of actual work |
+| 5 | [RMP.4 - Preserve a Criticism-Ready Research Trace](#rmp4---preserve-a-criticism-ready-research-trace) | Stable | Which claims or checks does the available material support, given what was recorded, reconstructed, changed, lost or kept under restricted access? | an ongoing or inherited inquiry and the intended examination, surviving plans and records, relevant findings from RMP.1/RMP.2 and plans from RMP.3 when available, and FPF A.10 and C.16 |
 
 **Part III - Analyze Claims and Choose Credibility Work**
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 5 | [RMP.5 - Analyze and Criticize the Research Claim under Its Method](#rmp5---analyze-and-criticize-the-research-claim-under-its-method) |  Stable  | What claim does the material support under the method used? How does a relevant criticism affect that conclusion? | material, analysis, claim and intended use, relevant plans from RMP.3 and actual history from RMP.4, returns to RMP.1/RMP.2 for identified questions, and RMP.6 if a credibility test warrants consideration |
-| 6 | [RMP.6 - Choose a Credibility Test That Bears on the Research Claim, or Answer without New Testing](#rmp6---choose-a-credibility-test-that-bears-on-the-research-claim-or-answer-without-new-testing) |  Stable  | Does existing evidence answer this threat? If a test would help, can we obtain it at an acceptable cost? What can we conclude if we stop or if a necessary choice remains open? | claim, basis, use and threat from RMP.5 or an equivalent input, applicable methods and criteria, those responsible for the conditions of inquiry, and RMP.2/RMP.3/RMP.4 as needed |
+| 6 | [RMP.5 - Analyze and Criticize the Research Claim under Its Method](#rmp5---analyze-and-criticize-the-research-claim-under-its-method) |  Stable  | What claim does the material support under the method used? How does a relevant criticism affect that conclusion? | material, analysis, claim and intended use, relevant plans from RMP.3 and actual history from RMP.4, returns to RMP.1/RMP.2 for identified questions, and RMP.6 if a credibility test warrants consideration |
+| 7 | [RMP.6 - Choose a Credibility Test That Bears on the Research Claim, or Answer without New Testing](#rmp6---choose-a-credibility-test-that-bears-on-the-research-claim-or-answer-without-new-testing) |  Stable  | Does existing evidence answer this threat? If a test would help, can we obtain it at an acceptable cost? What can we conclude if we stop or if a necessary choice remains open? | claim, basis, use and threat from RMP.5 or an equivalent input, applicable methods and criteria, those responsible for the conditions of inquiry, and RMP.2/RMP.3/RMP.4 as needed |
 
 **Part IV - Synthesize Evidence and Revise the Exact Contribution**
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 7 | [RMP.7 - Synthesize a Research Evidence Corpus](#rmp7---synthesize-a-research-evidence-corpus) |  Stable  | What does this body of evidence establish? Where do shared evidence, different targets or missing material limit the conclusion? | a compatible question, synthesis design, operations and actual history, relevant returns to RMP.1–RMP.6, and RMP.8 when another claim or use depends on the result |
-| 8 | [RMP.8 - Use Research Results to Retain or Revise an Episteme's Claims and Return Bounded Evidence](#rmp8---use-research-results-to-retain-or-revise-an-epistemes-claims-and-return-bounded-evidence) | Stable | Which claim or part of a model can we keep or revise? What evidence and limits does its user need? | analysis, criticism or synthesis from RMP.5–RMP.7 or another source, FPF accounts of epistemes and affected uses, and the criteria and authority for the intended use |
+| 8 | [RMP.7 - Synthesize a Research Evidence Corpus](#rmp7---synthesize-a-research-evidence-corpus) |  Stable  | What does this body of evidence establish? Where do shared evidence, different targets or missing material limit the conclusion? | a compatible question, synthesis design, operations and actual history, relevant returns to RMP.1–RMP.6, and RMP.8 when another claim or use depends on the result |
+| 9 | [RMP.8 - Use Research Results to Retain or Revise an Episteme's Claims and Return Bounded Evidence](#rmp8---use-research-results-to-retain-or-revise-an-epistemes-claims-and-return-bounded-evidence) | Stable | Which claim or part of a model can we keep or revise? What evidence and limits does its user need? | analysis, criticism or synthesis from RMP.5–RMP.7 or another source, FPF accounts of epistemes and affected uses, and the criteria and authority for the intended use |
 
 **Part V - Improve and Refresh Research Methods and Practice**
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 9 | [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](#rmp9--decide-whether-and-how-to-improve-research-methods-and-practice) |  Stable  | What should we retain or correct in this research method or practice? Would a further comparison justify the work and resources it requires? | a difficulty with an existing Method or a change in its research use, relevant Core Methods and field criteria, qualified existing evidence, and returns to affected RMP.1–RMP.8 contributions |
+| 10 | [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](#rmp9--decide-whether-and-how-to-improve-research-methods-and-practice) |  Stable  | What should we retain or correct in this research method or practice? Would a further comparison justify the work and resources it requires? | a difficulty with an existing Method or a change in its research use, relevant Core Methods and field criteria, qualified existing evidence, and returns to affected RMP.1–RMP.8 contributions |
 
 **Part VI - Reconstruct Practice and Explain Method History**
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 10 | [RMP.10 - Reconstruct a Candidate Method Account from Practice Evidence](#rmp10---reconstruct-a-candidate-method-account-from-practice-evidence) | Stable | What account of the method does the surviving evidence support? What could an observation, critical-incident account or event log add? | ordinary recovery under A.3.1.MR, a research question and evidence strategy, RMP.2–4 where their results are missing, and A.3.1 for Method identity |
-| 11 | [RMP.11 - Explain Method History with Discriminating Evidence](#rmp11---explain-method-history-with-discriminating-evidence) | Stable | How did methods or their relationships change? Which records distinguish the competing explanations, and how far do they support a descriptive or causal conclusion? | an identified Method or variant or an established family relation, source history from RMP.4 and corpus findings from RMP.7 when available, and C.28 for a causal claim |
+| 11 | [RMP.10 - Reconstruct a Candidate Method Account from Practice Evidence](#rmp10---reconstruct-a-candidate-method-account-from-practice-evidence) | Stable | What account of the method does the surviving evidence support? What could an observation, critical-incident account or event log add? | ordinary recovery under A.3.1.MR, a research question and evidence strategy, RMP.2–4 where their results are missing, and A.3.1 for Method identity |
+| 12 | [RMP.11 - Explain Method History with Discriminating Evidence](#rmp11---explain-method-history-with-discriminating-evidence) | Stable | How did methods or their relationships change? Which records distinguish the competing explanations, and how far do they support a descriptive or causal conclusion? | an identified Method or variant or an established family relation, source history from RMP.4 and corpus findings from RMP.7 when available, and C.28 for a causal claim |
 
 # Research Method Practice Principles Framework Readme
 
@@ -107,6 +108,8 @@ The PatternIDs RMP.1–RMP.11 give the methods stable addresses. The six Parts p
 Start with the question that matters to the inquiry and the evidence you have. A design specifies what the observations must distinguish. The way you collect or recover material determines which comparisons you can make. Analysis, criticism and synthesis can support an answer, identify a limit or expose a premise of an earlier step that needs revision.
 
 If your task is to frame an inquiry yourself, begin here before reading a worked case. Start from an observation to explain or a decision in your own work. What could a different finding change in the explanation, in the decision or in how a recipient uses the result? Choose what to investigate, how far the evidence must reach and what it must distinguish. Work out how you could obtain or recover that evidence. Keep an earlier attempt if it shows those choices. Could the material you plan to collect fit two situations that require different answers? Would the observation be more likely in one than the other? If you already have a proposed answer, consider what evidence could defeat it. Use the methods below to repair a missing connection or explain why the original design suffices. A supplied question, unit or comparison remains available when the work is to apply or criticize it.
+
+**Could several studies agree for the wrong reason?** Before committing the first, try to explain how the same mistake could survive them all. [RMP.12](#rmp12---design-studies-that-can-challenge-one-another) helps you decide what to keep comparable and where the mistake would reveal itself. If the results are already in, [RMP.6 §4.6.1](#rmp6461---what-explains-agreement-or-disagreement) asks what the same analysis on different material, or different analyses on the same material, could establish.
 
 If the available results leave part of the research question open, use FPF B.5, **Choose the Next Reasoning Contribution**, to identify what another contribution would add. [RMP.Reference:6](#rmpreference6---pattern-relations-do-not-prescribe-a-research-lifecycle) explains how to connect the research methods and when a change warrants revisiting earlier work.
 
@@ -169,7 +172,7 @@ In the [historical application](#rmpapplication3---app-rmp-03--factory-closure-h
 
 Begin with the question and evidence available to you. An existing source may answer it. You may instead need to decide whether an inquiry is worthwhile, specify a design, recover what researchers did, assess a claim or its credibility, synthesize a body of evidence, revise a particular knowledge claim, assess a Method or explain how it developed.
 
-Use RMP.1 to establish whether the question needs research. RMP.2 helps decide whether evidence suffices, a design is worth pursuing, a missing result prevents a needed choice or the work can finish with an evidence limit. RMP.3 turns the selected design into operations that preserve the question. RMP.4 keeps or recovers the records an examination needs. RMP.5 assesses the claim under its method, and RMP.6 considers further credibility work. RMP.7 synthesizes a body of evidence. RMP.8 helps retain or revise the particular claim or model contribution and return it to its users. RMP.9 distinguishes a defect in implementation from a question about the research Method and follows the consequences of any correction. RMP.10 reconstructs a candidate account of a Method when ordinary recovery leaves a question open. RMP.11 uses records and rival explanations to investigate Method history. Each contribution can enter where its inputs are available.
+Use RMP.1 to establish whether the question needs research. RMP.2 helps decide whether evidence suffices, a design is worth pursuing, a missing result prevents a needed choice or the work can finish with an evidence limit. RMP.12 develops a way for several inquiries to test one another. RMP.3 turns the selected design into operations that preserve the question. RMP.4 keeps or recovers the records an examination needs. RMP.5 assesses the claim under its method, and RMP.6 considers further credibility work. RMP.7 synthesizes a body of evidence. RMP.8 helps retain or revise the particular claim or model contribution and return it to its users. RMP.9 distinguishes a defect in implementation from a question about the research Method and follows the consequences of any correction. RMP.10 reconstructs a candidate account of a Method when ordinary recovery leaves a question open. RMP.11 uses records and rival explanations to investigate Method history. Each contribution can enter where its inputs are available.
 
 ## RMP.Reference:1 - The practical question behind research and engineering
 
@@ -232,6 +235,8 @@ RMP.1 establishes whether research is needed and what knowledge would answer the
 For an ambiguous request, use [RMP.1:4.0](#rmp140---develop-the-question-from-available-material) if the distinction that would make the answer useful still has to be developed. Use the [qualification procedure](#rmp141---pattern-use-unfolding) to qualify the resulting question when needed. A source-based correction, an ordinary professional result or a specified gap can answer the current request. Where the inquiry meets the research conditions, the ResearchQuestionBrief gives RMP.2 the intended change in knowledge, the criticism to address and a useful point to finish. A colleague’s compatible brief can supply the same result.
 
 With the brief and frame, use the [RMP.2 design comparison](#rmp244---compose-serious-design-or-stop-options). Compare alternatives against the same question while varying how evidence could answer it. For the seal, a mechanism experiment and a field-transfer comparison address different relations. Historical source criticism and corpus synthesis offer another possible contrast. Existing evidence may also suffice. For a selected design, identify the error it could reveal and the threats left open. The [four disposition branches](#rmp247---return-exactly-one-researchdesigndisposition) give the possible conclusions.
+
+**What should the inquiries have in common?** Commissioning two studies independently can lose the observation that would connect them. Requiring identical procedures can reproduce the same omission. In [RMP.12](#rmp12---design-studies-that-can-challenge-one-another), try to get the entire proposed record under an explanation that would change your answer. What do you have to keep common to make the answers comparable? Where can you arrange for the suspect influence to have different consequences? Compare the resulting proposal with a single study in RMP.2. The question may be settled before the new work is commissioned.
 
 RMP.1 can finish when a source answers the question. A commission to perform a specified study can still use that answer as prior evidence and requires its own disposition. RMP.2 can use that source work to compare the evidence with the brief’s answer condition. EvidenceSufficientStop means the evidence answers the question for this use. QualifiedNoNewStudy means no new study is selected and the evidence limit remains. Permission to finish the work can therefore coexist with an unresolved knowledge question.
 
@@ -305,6 +310,7 @@ Question qualification and design selection can be completed separately. Use the
 | Start with the institution, occupation or familiar activity. | It helps place a case for staffing, administration or grant purposes. | Use this approach for an institutional classification. To distinguish routine qualification from inquiry into a disputed mechanism, examine what the work can establish. The same test applies to equivalent questions from citizen groups. |
 | Use a standard design hierarchy or fixed research sequence. | A mature field may have an efficient rule for recurring questions. | Use that rule within its qualified scope. For different questions, examine whether the preferred design preserves source criticism, situated interpretation, transfer limits and useful stopping conditions. Use RMP.2 when that relation needs work. |
 | Carry question and design in one template. | A single account reduces handoffs in a short stable inquiry. | Use it when convenient and keep the question distinguishable from the selected design. If the design quietly changes the question, readers need to be able to find that change. |
+| Choose separate studies and compare their results later. | This leaves each team free to develop the method its subject needs. | Prefer it when the necessary connection will remain available. Use RMP.12 before losing a needed observation or letting a common decision remove a distinction from every study. |
 | Use question qualification by itself. | RMP.1 can use a sufficient answer or direct routine work to the relevant practice. | Finish there when that answers the request. If a seal or stream inquiry still needs to choose whether and how to study a qualified question, RMP.2 supplies the design decision, the reason for a hold or a justified stop. |
 | Finish after question and design. | These may be the complete results needed before a study. | A selected design can settle the pre-study request. To specify detailed actions or preserve records of what researchers did, use RMP.3 or RMP.4 as appropriate. |
 | Use one notebook for protocol and records of the work. | It can reduce paperwork in a small inquiry. | Mark what was intended, what occurred and what was reconstructed later. This lets a later reader assess changes and use inherited work. |
@@ -317,7 +323,7 @@ Use qualified source, evidence and Method contributions for what they establish.
 
 The repertoire helps researchers qualify a question against current knowledge, determine when present evidence is sufficient, identify a missing professional result, compare real design alternatives and decide whether a study is worth pursuing. It also addresses operational choices and records, criticism appropriate to the method, credibility and synthesis, revision of a particular claim, reconstruction and history of Methods, and retention or improvement of a research Method.
 
-For general methods of using sources, measurement, inference, representation, uncertainty, comparison, value or decisions, use the applicable Core or domain contribution. Operating, monitoring, assurance and acceptance work retain their professional criteria and authority. The eleven research patterns rely on the relevant field’s competence, evidence and conditions of use.
+For general methods of using sources, measurement, inference, representation, uncertainty, comparison, value or decisions, use the applicable Core or domain contribution. Operating, monitoring, assurance and acceptance work retain their professional criteria and authority. The twelve research patterns rely on the relevant field’s competence, evidence and conditions of use.
 
 ## RMP.Reference:15 - Intended use and ordinary non-use
 
@@ -386,6 +392,7 @@ The examples show how to reach the bounded results described here. Wider discipl
 | --- | --- | --- |
 | `RMP.1` | Does this request need research, an existing source answer or work under an established professional method? | `ResearchQuestionBrief` when research is warranted, or the supplied answer, professional contribution or source gap that answers the present request. |
 | `RMP.2` | Decide whether evidence is sufficient, a useful feasible design is selected, a particular selection is held, or the current allocation closes with no new study. | One `ResearchDesignDisposition` |
+| `RMP.12` | How can we arrange several inquiries so that a shared mistake can be detected? | A comparison to preserve, an error to expose, what the findings together would settle and where the design falls short. |
 | `RMP.3` | How can the selected design be carried out while preserving its question and intended criticism? | ResearchProtocolAndOperationalizationMap for the supported scope, or the specific blocked operation, design premise or question to revisit. |
 | `RMP.4` | Preserve or recover actual research material for a named examination. | ResearchTracePackage with inspectable connections and explicit access, reconstruction and loss limits |
 | `RMP.5` | Establish what the material supports under its Method and what criticism changes the claim. | Bounded ClaimCandidate with its CriticismRecord |
@@ -396,13 +403,14 @@ The examples show how to reach the bounded results described here. Wider discipl
 | `RMP.10` | What can observations of practice establish about a candidate reusable Method? | Candidate accounts with their scope, variants, evidence and uncertainty, or the narrower result the material supports. |
 | `RMP.11` | How did Methods or their relationships change, and which records distinguish the historical explanations? | An account of the change, surviving rival explanations and evidence limits. Use C.28 for a claim that relies on causation. |
 
-The six Parts group question and design (RMP.1–2), operational choices and records (RMP.3–4), analysis and credibility (RMP.5–6), synthesis and revision (RMP.7–8), Method improvement and retention (RMP.9), and practice reconstruction and Method history (RMP.10–11). Start where the relevant inputs are available. A supplied brief can support design selection, and a selected design can support operationalization. Record evidence during ongoing work or use inherited material before a final protocol or claim exists. Supplied analyses, threats to identified claims, evidence corpora or a changed research use can each provide their own point of entry. Use RMP.10 or RMP.11 directly when a practice or historical question and compatible materials are available.
+The six Parts group question and design (RMP.1, RMP.2 and RMP.12), operational choices and records (RMP.3–4), analysis and credibility (RMP.5–6), synthesis and revision (RMP.7–8), Method improvement and retention (RMP.9), and practice reconstruction and Method history (RMP.10–11). Start where the relevant inputs are available. A supplied brief can support design selection, and a selected design can support operationalization. Record evidence during ongoing work or use inherited material before a final protocol or claim exists. Supplied analyses, threats to identified claims, evidence corpora or a changed research use can each provide their own point of entry. Use RMP.10 or RMP.11 directly when a practice or historical question and compatible materials are available.
 
 ## RMP.Reference:21 - Available repertoire and scope
 
 | Contribution | PatternIDs | Available result and scope |
 | --- | --- | --- |
 | Question, current frame and design | `RMP.1`–`RMP.2` | A source or professional answer, a qualified research question or a specific gap. For design allocation, the result can be EvidenceSufficientStop, ResearchDesignDecision with any genuine PostSelectionNeed, ResearchDesignHold or QualifiedNoNewStudy. |
+| Design for mutual criticism | `RMP.12` | A way to relate inquiries and change what an error would produce, or grounds for doing less or limiting the conclusion. |
 | Operationalization and trace | `RMP.3`–`RMP.4` | Operations that preserve the question or a specified obstacle, and an account of the surviving material and its limits for the intended examination. |
 | Analysis, criticism, and credibility | `RMP.5`–`RMP.6` | A bounded claim with method-appropriate criticism, and a relevant credibility decision with interpretation of an actual test result when supplied. Either can finish the present question. |
 | Synthesis, episteme revision and evidence return | `RMP.7`–`RMP.8` | A justified corpus finding, including a sufficient existing synthesis or a reason to decline a stronger inference. A finding about what to retain or revise, with grounds and limits for the user. |
@@ -410,7 +418,7 @@ The six Parts group question and design (RMP.1–2), operational choices and rec
 | Practice reconstruction | `RMP.10` | What can be recovered about a candidate Method from the evidence of practice. Ordinary recovery may suffice. A larger evidence programme addresses a remaining question when its contribution warrants the work. |
 | Method history | `RMP.11` | Diagnostic historical comparison that preserves source dependence, surviving rivals and separate causal-use conditions. |
 
-These eleven patterns explain how to obtain their results. A particular case also requires its own evidence, competence and authority. If a necessary external contribution is missing, state which part of the answer depends on it and what can still be established.
+These twelve patterns explain how to obtain their results. A particular case also requires its own evidence, competence and authority. If a necessary external contribution is missing, state which part of the answer depends on it and what can still be established.
 
 ## RMP.Reference:22 - Direct result relations and non-lifecycle topology
 
@@ -418,6 +426,7 @@ These eleven patterns explain how to obtain their results. A particular case als
 - RMP.1:4.3.2 compares alternatives when their differences could change the answer. F.1 guides source selection; a claim about the best-known current answer also uses E.8's SoTA distinctions. The comparison can narrow the question, supply a sufficient answer or identify what remains to be investigated.
 - Use a qualified question and its current frame from RMP.1 in RMP.2 when a design decision is needed. A supplied answer, a result from another practice or a specific source gap can finish the RMP.1 request.
 - RMP.2 can finish with EvidenceSufficientStop or QualifiedNoNewStudy, or identify which missing result prevents a necessary selection. Use ResearchDesignDecision or a compatible selected design from elsewhere to begin RMP.3.
+- When RMP.2 needs a comparison across inquiries, RMP.12 supplies the proposed connections, the expected differences and the observations to preserve. Start there directly if the question is how studies can challenge one another. RMP.6 and RMP.7 can supply an unresolved ambiguity and use what the resulting work actually establishes.
 - Use RMP.3 to connect a selected design to operations and record needs. For a blocked operation, identify the particular input or professional result it needs. Return a failed design premise to RMP.2 and a changed question to RMP.1. Use any resulting correction in the operations that depend on it.
 - With RMP.4, begin from ongoing work or inherited material. Trace the records and relevant changes to the examination they can support, even before a final claim exists.
 - Operational choices can guide capture; actual loss or changed conduct can reopen the dependent design or question. Neither connection requires a fixed sequence.
@@ -445,6 +454,8 @@ For operationalization and records, relate choices to the question and make sign
 RMP.4 draws on source criticism and records of searches and computational runs to establish what material was used. CARE, FAIR and responsible-AI guidance contribute questions about rights, permitted access and substantial human or tool contributions. Apply the rules governing retention and disclosure to the particular material, and state which examination remains possible. Keeping everything can expose protected information and still omit a critical choice. A final narrative may omit the timing of that choice. Preserve the evidence that matters to the examination, using an adequate existing protocol and trace when available.
 
 SCORE distinguishes examinations that depend on analytical choices, available computation and the criteria for comparing results. RTARG and AHA supply criteria for interpretive and historical claims. RMP.5 and RMP.6 use these contributions to connect the claim, its remaining threat and what a test could establish. A sufficient existing analysis or a reasoned finding without a new test may answer the question.
+
+In [RMP.12 §11](#rmp1211---sota-echoing), planning for different sources of bias in triangulation meets a question from process tracing: after the first report, what could the second still tell us? One reason to change a design before collecting evidence is that the first inquiry could shape all the later reports. An inquiry into meaning can also require a record of the initial readings before their authors compare them.
 
 For synthesis, Cochrane addresses dependence, the grounds for quantitative models, alternatives and missing evidence. Its qualitative guidance and JBI distinguish integration for a common question from separate syntheses of different aspects. CERQual assesses confidence in a particular review finding. AHA source criticism helps distinguish independent historical evidence and event chronology from the number of narratives. With RMP.7, use the relevant contributions for the corpus question. RMP.8 connects the finding to the claims and uses that depend on it.
 
@@ -1028,6 +1039,8 @@ Use a supplied strategy directly when it fits the question, evidence, criticism 
 
 Explain how the material and operation would expose the relevant error, including any premise whose failure would defeat the comparison. One adequately developed strategy can suffice. Develop another when it could change the choice. Use available professional results directly where they fit. RMP.3 specifies the consequential operations of a selected strategy when that work is required.
 
+If the proposed design relies on several inquiries exposing one another's mistakes, use [RMP.12](#rmp12---design-studies-that-can-challenge-one-another) to work out how they could do so. Which mistake might they share? Keep an adequate arrangement. If the mistake could still pass undetected and it is worth the work, change what one inquiry could reveal or how it relates to the others. Check that the findings would still bear on the question.
+
 For the same brief, compare strategies that differ in what the evidence could establish, their feasibility or cost. Include a current routine where it is a serious option and weigh further research against no new study when that choice is open. If an established source or constraint rules out a proposal, state that reason.
 
 If a single research strategy remains, assess whether it can expose the relevant error, is feasible and contributes enough to justify the full burden when choosing whether to commission it. If the study is already required, report a feasibility or validity problem to whoever can change that commitment. Consider another strategy when it offers a consequential difference in evidence, cost or constraints.
@@ -1286,6 +1299,161 @@ Use RMP.10 when ordinary A.3.1.MR recovery leaves a consequential question about
 - **SRQR, AHA professional standards, Cochrane Handbook and the National Academies account.** Use the family-specific contributions to reporting, source criticism, synthesis, reproduction or replication described in §11.
 
 ### RMP.2:End
+
+## RMP.12 - Design Studies That Can Challenge One Another
+
+> **Status:** Stable
+>
+> **Type:** Research Method Practice practitioner method pattern
+
+### RMP.12:0 - Use This When
+
+**Could we get the same persuasive answer from every study and still be wrong for the same reason?** Use this pattern when you can still decide what several inquiries will share, what each will do differently or what evidence to keep for comparing them. You can start with a question before anyone has an answer. You can also add one investigation to work already done.
+
+The result is a way to arrange the inquiries and interpret their findings together. It can tell you to change the first study before starting the second, to use one adequate source instead, or to leave a particular distinction open.
+
+Use an adequate existing study directly. For what to do next in an inquiry generally, see [B.5](https://fpf.tools/B.5). To choose a check on an existing claim, see [RMP.6](#rmp6---choose-a-credibility-test-that-bears-on-the-research-claim-or-answer-without-new-testing). For what the material already collected establishes, start with [RMP.7](#rmp7---synthesize-a-research-evidence-corpus).
+
+### RMP.12:1 - Problem Frame
+
+A research team can commission further observations, enlist another analyst, draw on a different tradition of inquiry or consult records with another history. The choice includes how far to let the work proceed separately. Sharing a definition can make estimates comparable. Imposing that definition on all the researchers can also prevent anyone from discovering that it misses a distinction the participants make.
+
+### RMP.12:2 - Problem
+
+Which connections between the inquiries will let us detect a mistake we might otherwise repeat? Depart too far from the first inquiry and the second may give a sound answer about something else. Match it too closely and both answers can change together when one assumption fails.
+
+### RMP.12:3 - Forces
+
+* A common source can hold the subject of a comparison steady. It can also leave a gap that nobody working from it can see.
+* A new line of inquiry may reveal the need for an observation that only the first investigator could make. Waiting avoids unnecessary work but can lose that opportunity.
+* Advance expectations make a surprising result easier to recognise. A discovery can change the terms of the comparison itself.
+
+### RMP.12:4 - Solution
+
+*What could fool us together? Keep what lets us compare. Change how the mistake would show up. Can the answers still fool us together? Keep what we can learn, and redesign only where it matters.*
+
+#### RMP.12:4.1 - Find out how we could be misled together
+
+Begin with the difference the answer must preserve. What would you need to conclude differently, explain differently or investigate next? Specify the subject, circumstances and precision that matter. An explanation of a difference across settings needs that variation. An estimate for a single setting may need to exclude it.
+
+Take a promising inquiry. Work backwards from a finding you might rely on. What would lead the investigator to report it? Which observations would count, how would they come to be available, and what would get lost in choosing, recording or interpreting them? Now try to get that same finding with a different answer to the question. Vary a step on which the inference depends. Follow the change through the other steps. A possibility matters here if the known conditions still allow it and the answer or the grounds needed for it change.
+
+Bring the other inquiries into **the same account**. Trace each investigator's material back to its origin. Where do those histories meet? Also ask what a case must be like to be noticed, retained and counted by each investigator. The same exclusion can recur even if the records have no common supplier. Check what the published totals or summaries would conceal.
+
+Where investigators inherit one selection, version, calibration or decision, give it one history and follow its possibly different effects in every study. Using the same rule twice does not make two applications the same event. Vary the rule consistently when testing it. Let the errors in applying it differ wherever they could. If you do not know whether the investigators drew on the same source, consider both possibilities where they matter. Can one account still produce all the findings we would rely on? Two accounts that each explain only part of the evidence cannot jointly defeat a conclusion if they require incompatible histories.
+
+Try this for agreement and for disagreement. A common error can affect the results unequally. Two different errors can cancel. Where the alternative breaks down, identify the relation that ruled it out. That relation is one reason to preserve a connection between studies. Where it survives, look for a way to expose it.
+
+#### RMP.12:4.2 - Choose what to share and what to change
+
+**Make the alternative do more work.** Find the step at which it needs a particular omission, reading or distortion to look like the intended explanation. Where else would the two histories leave different traces? Ask who could still see them and what that observer might also miss. Look on both sides of the suspect step.
+
+* If the difference would already be present in the same material, arrange for another way to read it. Preserve the common passages, units or inputs and the context each reader needs. If it matters what the second investigator would notice unaided, obtain that account before showing the first interpretation. Then let the investigators examine each other's grounds.
+* If the first source could never record the difference, seek material produced under circumstances in which the missing distinction would matter to its maker. Trace how it was made, retained and made accessible. A source created for a different purpose can escape one selection and introduce another. Work out which events both sources could cover.
+* If neither inquiry can avoid the suspected influence, look for a condition under which its effect should change in a known way. Derive how a genuine difference in the subject would appear there too. Choose a condition in which the two changes would leave distinguishable evidence. If both could still produce the same change, look for a separate observation of the influence itself.
+
+**Recover the connection.** For every proposed change establish what each inquiry now answers. What makes the result in one constrain the answer in the other? It may be the same event, a justified transformation, or a relation between parts of an explanation. Carry the uncertainty of that relation into the comparison. Seek an overlap where you can examine the relation itself. If a comparison works only there, keep that limit. If relating the answers would assume the very point at issue, give separate findings. Investigate the missing connection if the original use still calls for it and the expected contribution warrants the work.
+
+A shared source need not disqualify the second inquiry. It can make a comparison of readings possible while providing no second witness to an event. Separate samples can strengthen an estimate under a common assumption without testing the assumption. Name the error each connection helps to reveal and the one it leaves untouched.
+
+#### RMP.12:4.3 - What could we learn only from the combination?
+
+Try to change the answer while preserving the entire record that the investigators could receive in time. First do it for each inquiry alone. Then require a single possible situation to preserve all the records at once. A freedom you needed in the first inquiry may be lost in the second. You have found what the combination contributes if the second constrains that freedom enough to settle a distinction the first left open. To judge whether a particular inquiry is needed in a set, try to recover that distinction from all the others together. Can the rival fit those findings and fail only when you restore the omitted one? If so, the contribution matters to this judgement. When changing the design, work out how omission would change the remaining inquiries too. An investigator deprived of an earlier observation might have to ask a different question.
+
+To guarantee a distinction, establish that each possible joint record under the design permits only answers equivalent for this purpose. Include permitted omissions and the way results are chosen for reporting. A single shared record with incompatible answers defeats the guarantee. Some other records may still be informative. After the work, ask which answers fit the record actually obtained. If none do, reconsider the proposed accounts, the record and the links between inquiries before inferring anything from their joint fit.
+
+**A quantitative way to choose sensitivities.** Suppose two procedures respond to the same quantity θ and the same unknown disturbance b. The measurement model gives readings y₁ = θ + k₁b and y₂ = θ + k₂b, with known sensitivities k₁ and k₂. For now take the relations as exact. With either nonzero sensitivity alone, a change in θ can be offset by a change in b if both are unrestricted. With both readings the same change in b has to work twice. Subtracting the equations gives y₂ − y₁ = (k₂ − k₁)b. So:
+
+* Equal nonzero sensitivities leave the ambiguity intact for compatible readings. Agreement cannot detect that disturbance. If a sensitivity is zero, that procedure already gives θ under this model.
+* Different sensitivities give b = (y₂ − y₁)/(k₂ − k₁) and hence θ = y₁ − k₁b. A useful design choice is to change one sensitivity while keeping θ and b common. Allowing a separate, unrestricted disturbance for each reading with both sensitivities nonzero gives back both opportunities to hide a change in θ.
+
+Can the design resolve the difference that matters? If each reading has additional error of magnitude at most e₁ or e₂ respectively, the error of that calculation of b is at most (e₁ + e₂)/|k₂ − k₁| by subtraction and the triangle inequality. Substituting in the expression for θ gives a bound (|k₂|e₁ + |k₁|e₂)/|k₂ − k₁| on its error, since the coefficients of the readings are k₂/(k₂ − k₁) and −k₁/(k₂ − k₁). Nearly equal sensitivities may be useless at the required precision. The bounds allow every combination of those errors. If their dependence is known, restrict the possible combinations accordingly. If the sensitivities or the common origin of the disturbance are in doubt, repeat the reasoning over the alternatives. With two distinct sensitivities and no further restrictions on θ or b, every pair of exact readings fits the equations. The two readings alone then give no check on that model. An independent limit on b could exclude the required value and change that conclusion.
+
+**When we are weighing explanations.** A finding possible under both accounts can favour one. Ask how surprising the next report would be under each, *given what we have already seen and how this investigation came to be selected*. Under each account, work out which observations would reach the investigator as the same report. Include the possibility that nothing arrives. When the possible observations are discrete and you have grounds for their probabilities, sum the probabilities of the mutually exclusive observations giving that report. The joint probability of two discrete reports under one account is the probability of the first times that of the second given the first. To multiply their marginal probabilities instead for all possible pairs, you need independence under that account. A report known in advance to repeat the first adds nothing about the original event through the repetition. Its existence can still tell us about transmission.
+
+Which reports would favour one account over the other? Compare the conditional distributions of what the investigator can tell apart. Equal means can hide a difference in spread, the probability of a critical event or the way two findings occur together. If the observer receives only a summary, check whether that difference survives the summary. Consider the precision attainable and the chance of an informative result. If the distributions of the available report coincide under both accounts, the report cannot change their relative support. Even when they differ, the actual report need not decide the issue.
+
+Suppose we learn that a specified event occurred. With both accounts still in play and positive conditional probabilities for that event, the account giving it higher probability gains support relative to the other. By Bayes’ rule, each account's previous probability is multiplied by its prediction for the event and divided by the same overall probability of the event. In the odds between the accounts the common divisor cancels. A gain can still leave an account less credible than its rival.
+
+Without grounds for probabilities, use the constraints or reasons you can defend. A source may rule out a sequence of events, or a reading may fail to explain a passage in context. Leave the relative weight open where the evidence warrants only possibilities.
+
+#### RMP.12:4.4 - Protect the comparison before committing the work
+
+What will the second investigator have to know to pursue a finding of the first? Work back to the last time someone can record, withhold, recover or check the needed distinction. There may be a reason to preserve a common sample or a dated version now, to keep an initial judgement separate, or to obtain permission for later comparison before asking for anything. Check whether making that record or asking the first question would change the later evidence. If so, include the change in both accounts. An independent opportunity may require different material and new grounds for relating it.
+
+Before deciding to wait for a first result, group the possible findings by what the person choosing the next inquiry could tell at that time. Include a missing or late report where possible. Within each group, can one feasible response meet the requirements in every situation that is still possible? Compare the responses available in those situations and look for one they all permit. Even if each pair admits a response, different pairs may require incompatible choices. If no common response will do, preserve a distinguishing observation earlier, arrange the necessary work in parallel or say what the design cannot promise.
+
+Compare the proposed arrangement with the best feasible single inquiry, a smaller change to it and using present knowledge. Charge the preparation that makes comparison possible, permissions, risk, work by participants and the opportunities lost through delay. Use [RMP.2 §4.3](#rmp243---expose-selection-changing-inputs) for joint feasibility and the decision to defer. Once a simpler arrangement meets the purpose, ask what further contribution would justify the extra work. Stop if there is none.
+
+#### RMP.12:4.5 - Use the return to change the right inquiry
+
+Before collecting results, say which findings together would change the proposed explanation and why. For an inquiry meant to discover new distinctions, identify what to retain so that a later reading can be examined against the earlier one. Separate expectations formed in advance from those suggested by the material.
+
+Recover what the investigators actually did and what information passed between them. Rebuild the comparison for the inquiries they performed. Where an expected difference disappears, could the same later adjustment, choice of material or rule for reporting have removed it from every account? Where a discrepancy remains, use [RMP.6 §4.6.1](#rmp6461---what-explains-agreement-or-disagreement) to learn which changes matter. A new concept may change which records belong in the comparison. Return to the sources under both readings before replacing one with the other.
+
+If the unresolved difference no longer affects the question, return the common answer with its limits. Otherwise ask what another inquiry would have to do differently to change the answer. Does a rival explanation now require a condition you could check directly? Compare what that check could settle, at what cost and in time for which decision, with a fuller study and with using what you know. When a shared premise fails, trace it into each finding, the comparison and the uses of both. If it linked the studies, first try to recover the link on different grounds. If that fails, retain what each study supports separately. If it also determined what each investigator could observe, reconsider the individual findings too. Ask which decisions needed the joint answer. A decision may stand on independent grounds even when we have to withdraw the comparison. [RMP.8 §4.3](#rmp843---reconcile-the-affected-account) explains how to reach the users of a revised result.
+
+### RMP.12:5 - Archetypal Grounding
+
+The following constructed inquiries illustrate two choices about shared material.
+
+#### RMP.12:5.1 - Would a second register reveal a lost request?
+
+An inquiry asks whether any request handed in at the counter went unacknowledged. The office proposes to compare its receipt register with the acknowledgement log. Both start when a clerk enters the request. A request lost before entry could leave no trace in either. Perfect agreement would still leave the question open.
+
+A second record at handover would help if it identified every distinct request exactly once and the office could match the requests to a complete, accurate account of acknowledgements by the deadline. Even totals would suffice under stronger conditions. Count distinct requests handed in during the period and the acknowledgements issued for them by the deadline. If the totals agree, each acknowledgement covers exactly one of those requests and no request can be acknowledged twice, every request must have been acknowledged. Without the last condition a duplicate could hide an omission. The investigator checks the counting rules before commissioning a second register. A change at the counter tomorrow cannot recover last month's missing requests.
+
+#### RMP.12:5.2 - What did the committee accept?
+
+A historian can compare the committee's minutes with a circular announcing approval. The circular draws on the minutes. Together they can document how the decision was presented. They cannot independently establish that the members understood the same thing by “approval”.
+
+An interviewer proposes to read out the circular and ask what the members meant. The historian asks for accounts of what each member thought could now be done, before introducing the wording of the circular. The interviewer also seeks instructions that members sent to their own staff at the time. Those records may distinguish permission to negotiate from permission to sign. If staff could receive instructions only after the circular, the letters may reflect its influence too. If just one member's instructions survive, they can challenge a claim about unanimity without settling what everyone else thought.
+
+### RMP.12:6 - Bias-Annotation
+
+It is easy to favour sources one knows how to compare. Check whom the common definition or access arrangement leaves out. Preserve dissent in the terms in which the person expressed it. When relating findings would require identifying participants, establish necessity and permission first. A qualified comparison by the holder, a bound or separate findings may suffice.
+
+### RMP.12:7 - Conformance Checklist
+
+* Can another investigator recover the question, how the studies might mislead us together and what each could reveal about that possibility?
+* Which connection makes the comparison meaningful, and what grounds support that connection?
+* What, if anything, could the studies tell us together beyond what we already know or could learn from a simpler feasible inquiry? What might still look the same?
+* Can the investigators obtain the needed evidence in time under the stated conditions? Which conclusion concerns a design, and which rests on work done?
+* If an assumption fails, what survives and who needs the correction?
+
+### RMP.12:8 - Common Anti-Patterns and How to Avoid Them
+
+| Temptation | What can go wrong | How to repair it |
+| --- | --- | --- |
+| Give the work to a different team and count the answer twice | The teams inherit the same exclusions. | Trace which cases could reach each team. Find a route by which an excluded case could leave evidence. |
+| Vary everything to make the work independent | A difference in answers can be a difference in questions. | Derive the connection first or keep the claims separate. |
+| Change the interpretation until every finding agrees | The new reading can hide the very disagreement that called for inquiry. | Preserve the original contrast. Examine the changed reading on material on which the readings have different consequences. |
+
+### RMP.12:9 - Consequences
+
+A limited reanalysis can replace another round of collection. Conversely, retaining comparability can require extra work before collection starts. Limit opportunities for reidentification and the influence of an earlier answer on later judgements. A conclusion about this set of inquiries leaves transfer to a new setting open.
+
+### RMP.12:10 - Rationale
+
+Adding a study can restrict what the earlier material could mean. The restriction comes from a relation that all the findings must satisfy together. If a rival can always fit the new material by choosing a new unrestricted explanation for it, that material cannot rule out the rival. If the rival requires one common source to have had two incompatible histories, the combination excludes it. That is why an investigator may deliberately share one feature, vary another and protect the evidence that will tell which relations actually held. Where the aim is relative support, the analogous question concerns the distribution of the new evidence conditional on the old.
+
+### RMP.12:11 - SoTA-Echoing
+
+**Which differences between studies should we seek?** [Treur and colleagues (2024), steps 4–7](https://doi.org/10.1017/S2045796024000623), plan triangulation around method-specific causal questions, potential biases and expected results. [Gutierrez, Glymour and Davey Smith (2025)](https://link.springer.com/article/10.1007/s10654-024-01194-6) show how changing design or context can address confounding and how the effect itself can vary. Keep that comparison. In §§4.1–4.2 work in both directions: seek a second inquiry that can expose an error and ask what must stay connected for its result to bear on the first.
+
+**When does a numerical combination help?** [Shapland and colleagues (2026)](https://link.springer.com/article/10.1007/s10654-026-01484-1) develop quantitative triangulation for a target effect with explicit judgements about relevance and bias. Their discussion of bias distributions matters when studies need different assumptions. Compare that option with a bound or a qualitative synthesis when the judgements are weak. The calculation in §4.3 uses a different premise: known responses to the same disturbance. The treatment of sensitivity and dependence in [NIST Technical Note 1297, Appendix A](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty) concerns propagation of standard uncertainty. Here the error limits follow directly from the assumed equations. Neither calculation supplies the measurement model.
+
+**What would a second witness add?** [Fairfield and Charman (2017), pp. 370–371](https://doi.org/10.1017/pan.2017.14) explain why the dependence of evidence in process tracing can differ under rival hypotheses. Section 4.3 uses that argument while the observer can still choose which testimony to seek. Section 4.4 asks whether the earlier inquiry will itself shape the testimony. For studies concerned with meaning, [Garside, France and Noyes, chapter 11, phase 5 (2023 draft)](https://www.cochrane.org/authors/handbooks-and-manuals/cochrane-campbell-handbook-qualitative-evidence-synthesis/qeschapter11metv0231023) describe how comparison can develop concepts through similarities and conflicts. Keep the opportunity to revise a reading and its coverage. A prior numerical model may have no place in that work.
+
+Reconsider the design when a new source, changed interpretation, measurement relation, pattern of dependence or condition of access alters what the studies could reveal together. When another way of investigating becomes available, ask what it could settle by itself. If it can replace a study, check what depended on that study's material or on the occasion of gathering it. Reconsider the remaining comparisons before dropping the work.
+
+### RMP.12:12 - Relations
+
+* RMP.2 compares research strategies and the option to stop. RMP.12 constructs a comparison across inquiries. RMP.3 and RMP.4 help preserve it in the operations and records.
+* RMP.5–7 assess the claim, a credibility check or a body of evidence. Use RMP.8 to revise findings and RMP.9 when the way of doing research is itself in doubt.
+* For the consequences of an intervention use [C.28.CM §4.5](https://fpf.tools/C.28.CM:4.5). For what a trial can reveal about a performer's method use [A.3.1.WT §4.1.1](https://fpf.tools/A.3.1.WT:4.1.1).
+
+### RMP.12:End
 
 # Part II - Operationalization and Research Trace
 
@@ -1888,7 +2056,17 @@ Choose an analysis justified for the subject, material and inference. Use the cr
 
 Apply the kind of criticism the claim needs. A descriptive estimate can answer a descriptive question. In a qualitative inquiry, establish the sampling, saturation or reliability criterion from the approach and question where it is relevant. Historical claims can be examined through surviving evidence. If a disciplinary criterion is still needed, identify the claim it limits and a competent source where one is available.
 
-For a finite population, classifications can bound an answer even when the records examined were selected because of a suspected problem. Suppose a complete period contains 40 distinct records. Four of 20 examined satisfy the criterion and the other 16 do not. Among the 20 unexamined records, any count from zero to 20 is possible on the evidence given. The total for the period is therefore 4 to 24. This establishes at least 10%, rules out at least 65% and leaves at least 50% open. Estimating a rate for a later period requires grounds relating the periods, their populations and selection. The past bounds stand without that prediction.
+##### RMP.5:4.2.1 - What can we conclude without seeing all the material?
+
+Work out what could be missing. Reconstruct who or what was eligible, how it could enter the record, which entries concern the same case, what was selected and what the examiner can see. Keep absence from the events, absence from the records and lack of access distinct. To use silence against an account, ask whether under that account the event would have left a trace, whether it would have survived and whether this search could have found it. A well-supported difference in the chance of finding a trace can matter even when discovery is uncertain.
+
+**Try to change the answer while keeping everything known.** Complete the missing part one way that fits all the evidence. Try another that would change the answer. Respect all the constraints together, including shared cases, totals and the reasons entries might be absent. Two compatible completions with different answers show what the visible material cannot decide. To claim a bound, account for all admissible completions. To call an endpoint attainable, give a completion that reaches it or show why one exists. If nothing fits, reopen the conflicting premises. [B.5.RR §4.3.2](https://fpf.tools/B.5.RR:4.3.2) helps construct a rival.
+
+For a fixed set of N distinct units, let a be the number known to meet the criterion and b the number known to fail it. At least a qualify and at most N − b can qualify because the b failures cannot. The lower limit is attainable if all remaining units can fail together. The upper limit is attainable if they can all qualify together. If the frame, classification or overlap is uncertain, vary it too. A claim about a wider population or a later period needs a further argument.
+
+If every admissible answer settles the question the same way, give that conclusion. Otherwise find a difference between the completions that the holder could lawfully examine. Would a count, a bound or a check of which records concern the same case suffice? Ask what each possible reply would leave open before seeking access. Report whose examination supports the result and which part another reader could verify.
+
+**Illustration.** Suppose a complete period contains 40 distinct records. Four of 20 examined because of a suspected problem satisfy the criterion and the other 16 do not. Among the 20 unexamined records, any count from zero to 20 is possible on the evidence given. The total for the period is therefore 4 to 24. Thus at least 10% qualify, fewer than 65% qualify, and the evidence does not settle whether at least half qualify. Estimating a rate for a later period requires grounds relating the periods, their populations and selection. The past bounds stand without that prediction.
 
 #### RMP.5:4.3 - Criticize the consequential inference
 
@@ -2048,6 +2226,10 @@ The 2026 [SCORE analytical-robustness study](https://www.nature.com/articles/s41
 
 The [American Historical Association's professional standards](https://www.historians.org/resource/statement-on-standards-of-professional-conduct/) ground careful use of sources, inspectable interpretation and engagement with contrary evidence. They support distinguishing what an inspected record establishes from an inference about events on which the surviving archive is silent.
 
+In the tradition of partial identification, [Brownstone (1997), §2](https://escholarship.org/uc/item/03f6g5zx), following Horowitz and Manski, bounds what an unobserved group can contribute to a population mean. Section 4.2.1 derives the finite-count conclusion from known membership and classifications. Reopen the limits when the cases, their possible overlap or the constraints on missing classifications change. An assumption about selection needs separate grounds. [Daly-Grafstein and Gustafson (2026)](https://doi.org/10.1002/cjs.70037) show how extra assumptions can narrow the range for missing binary outcomes and how to allow for uncertainty about those assumptions. Such gains depend on the model and the grounds for the restrictions. The finite count here needs neither a distribution for the missing outcomes nor an assumption that response was random.
+
+[Wallach (2019)](https://doi.org/10.1057/s41599-019-0307-9) distinguishes expecting a trace to survive from expecting the search to find it. The reasons to expect material traces in an archaeological setting need not apply to a written record. Section 4.2.1 retains the separate questions for the archive actually used.
+
 The [National Academies' 2019 account](https://doi.org/10.17226/25303) distinguishes computational reproducibility from replicability with new data. A successful rerun supports a claim about the computation under the conditions tested. A claim about transfer to the field needs evidence for that use.
 
 Reconsider an analytical conclusion if new methodological evidence, changed material or a new intended use affects its grounds. Obtain a disciplinary measurement rule, causal evidence or permission from the source that supplies that particular contribution when needed.
@@ -2196,6 +2378,22 @@ For a replication, preserve the estimate, uncertainty, design correspondence and
 
 Return the credibility finding directly when it answers the question. For further work, use RMP.5 to reconsider the affected claim, RMP.2 for a defeated design premise, RMP.3 for an operational mismatch, or RMP.4 for a needed connection to the original work. Frame a materially different research question on its own grounds.
 
+##### RMP.6:4.6.1 - What explains agreement or disagreement?
+
+First recover the question each result answers. Would the difference still need explaining after accounting for the populations, meanings, comparisons, time periods and attainable precision? An apparent disagreement can be two valid answers to different questions. A common label can also conceal incompatible answers. Establish a correspondence before treating one result as a check on the other.
+
+**Which change makes a difference?** Trace the work in each inquiry back from the finding to the interpretation, analysis, observations and selection of material. Locate changes that could matter and what those changes would have to explain. A later step may compensate for an earlier difference. Check the consequences through to the claim. Include common decisions that could make both findings wrong together. [RMP.12 §4.1](#rmp1241---find-out-how-we-could-be-misled-together) explains how to construct that account.
+
+Where both the material and the analysis changed, look for one more result: the first analysis on the second material, or the second analysis on the first material. Use an existing finding or a derivation if it suffices. Establish that the operation has the required meaning and inputs there. With one such result you can compare analyses while keeping material fixed, and compare material while keeping the analysis fixed. Each conclusion holds at the condition you kept fixed. Differences between samples may reflect sampling variation. A change of analysis may also require a different implementation. Identify what the comparison actually changed.
+
+**Would the division change if we took the other path?** For numerical results on a common additive scale, write yᵢⱼ for the result on material i with analysis j. The two paths are ways to decompose the same difference. They need the same meaning and conditions for each yᵢⱼ wherever it occurs. If doing one analysis affects the next, specify the prior information and work too. Compare at a common history where that makes sense, or treat the sequences as different procedures. The calculation below cannot then identify an effect of running one first.
+
+The change y₂₂ − y₁₁ can be written as (y₁₂ − y₁₁) + (y₂₂ − y₁₂), or as (y₂₁ − y₁₁) + (y₂₂ − y₂₁). Switching analysis contributes y₁₂ − y₁₁ on the first path and y₂₂ − y₂₁ on the second. The second contribution minus the first is (y₂₂ − y₂₁) − (y₁₂ − y₁₁). Regrouping gives (y₂₂ − y₁₂) − (y₂₁ − y₁₁): the change in the material contrast across analyses. Account for the joint uncertainty of the contrasts. Without the fourth result or a justified restriction, the observed path need not give a unique division. Even a stable division describes differences under those operations. It does not explain by itself why a researcher chose them.
+
+For an interpretation, ask which distinctions each reading preserves on the same passages and whether they still hold in another setting. If an exchange of methods would destroy the context, seek an earlier record on which the explanations differ, compare the part that does correspond or give the narrower finding. An unavailable comparison leaves its result unknown. It need not prevent a bound under [RMP.5 §4.2.1](#rmp5421---what-can-we-conclude-without-seeing-all-the-material).
+
+When deciding what to repeat, name the uncertainty that could still change the conclusion. If it concerns a shared assumption, repeating the calculation unchanged may establish reproducibility while leaving the assumption untouched. To distinguish a limitation of the method from a defect in its description or use, follow [RMP.9 §4.1](#rmp941---locate-the-question-and-try-the-supported-present-answer).
+
 #### RMP.6:4.7 - When a protective requirement itself is disputed
 
 If the necessity or proportionality of a record, independent check, evidence threshold or participation condition is disputed, consider two questions. What protection does it provide at what cost, and who can change the requirement under the applicable rules?
@@ -2318,6 +2516,8 @@ Which examination could change the support for the claim or clarify its limits, 
 
 The 2026 SCORE [reproducibility study](https://www.nature.com/articles/s41586-026-10203-5) distinguishes data availability from computational reproduction. The [replicability study](https://www.nature.com/articles/s41586-025-10078-y) examines how the criterion for success affects replication findings. The [analytical-robustness study](https://www.nature.com/articles/s41586-025-09844-9) considers defensible alternative analyses. Their results concern the sampled fields, comparisons and tolerances in social and behavioural research.
 
+[Auspurg and Brüderl (2024)](https://doi.org/10.1073/pnas.2404035121) distinguish differences in the effects being studied from variation introduced by the analysis. [Rohrer, Hullman and Gelman (2026), §4.3](https://link.springer.com/article/10.1007/s10182-026-00575-4) explain why many estimates of different quantities do not by themselves establish analytical instability. Section 4.6.1 uses this distinction before separating changes of material and analysis. The arithmetic is the interaction contrast in a [two-factor design](https://itl.nist.gov/div898/handbook/pri/section3/pri333.htm). Reanalysis does not confer experimental control over how material was obtained.
+
 [Braun and Clarke's qualitative guidance](https://www.thematicanalysis.net/editor-checklist/) and their [2024 RTARG account](https://doi.org/10.1177/02692163241234800) explain methodological coherence in reflexive thematic analysis. The [American Historical Association's standards](https://www.historians.org/resource/statement-on-standards-of-professional-conduct/) guide criticism of sources and their integrity in historical inquiry. Apply each kind of examination to the claims it can assess.
 
 [2021 MRC framework](https://www.bmj.com/content/374/bmj.n2061) relates perspective, context and resource consequences to the question in complex-intervention research. RMP.6 uses that contribution when comparing attainable examinations in context.
@@ -2405,6 +2605,10 @@ Identify reports, the underlying studies and material, the authors’ interpreta
 
 Preserve contrary findings and disagreements between reports. If dependence remains uncertain, explain which combinations or narrower comparisons it permits and which conclusions it prevents.
 
+**What rests on the same premise?** For each conclusion identify which observations, selections, transformations and readings it needs. Where could one change reach several of them? Change that premise once across the inquiries, tracing how its effects might differ. Ask separately about each finding and the comparison. On a common additive scale, an equal shift in both values changes each value but cancels in their difference. A change in who counts in each group can instead defeat the interpretation of an unchanged difference. Are the original findings still supported? Does the link you need between findings still hold? Look for an alternative argument that survives the change. Report which argument failed even if the practical answer stands. [RMP.8 §4.3](#rmp843---reconcile-the-affected-account) returns the correction to those who used it.
+
+Separate dependence of observations from reliance on the same inference. Distinct observations can remain usable after a common interpretation fails. Conversely, a new reading of the same material can test an interpretation without adding another observation. Examine what the later source could contribute given the earlier evidence, including how the result was selected for reporting ([RMP.12 §4.3](#rmp1243---what-could-we-learn-only-from-the-combination)). Where a remaining uncertainty would change the synthesis, [RMP.6 §4.6.1](#rmp6461---what-explains-agreement-or-disagreement) helps isolate the comparison that matters.
+
 #### RMP.7:4.3 - Appraise support for the proposed findings
 
 Apply the appraisal criteria for the research approach and the finding. Consider limitations within a study, dependence across contributions, which results became available and whether the evidence applies to the question. Explain which findings each condition affects.
@@ -2431,6 +2635,10 @@ Use a disciplinary method appropriate to the question. Explain any grouping, tra
 Variation among studies can be compatible with a pooled estimate under a justified model. A random-effects model still needs a defensible relationship among the target quantities. A synthesis of effect directions alone does not estimate their magnitude.
 
 For a qualitative synthesis, identify what the participants reported, how the source authors interpreted it and what interpretation the synthesis adds. When GRADE-CERQual fits, assess confidence in each finding from methodological limitations, coherence, adequacy and relevance. The resulting confidence judgement is qualitative and specific to that finding and approach.
+
+**When the meaning changes.** Ask what the people in each setting were doing and what distinction the proposed term preserved for them. Put the readings back into the passages and circumstances from which they came. Which observation is hard to account for under the common reading? Try a narrower interpretation, or distinguish meanings the original grouping combined. Return to the search terms, cases set aside and earlier coding. Which material now belongs, which comparison has changed and what would count against the revised reading? Keep a conflict that the contexts and evidence do not resolve.
+
+**For a claim of historical influence**, separate the date the idea existed, when and how this participant could have encountered that version, what the participant drew on while a choice was still open, and when each source reported it. Trace who could have learned what from whom. What would the participant have done or recorded differently under an independent route to the same action? Look for evidence of that difference, allowing for what each source could preserve. Later testimony can bear on an earlier choice. Later agreement alone may reflect a shared retelling. If only access is established, report access. If use is established, a claim that the action would have differed without the idea still needs a causal argument.
 
 If a required method or decisive premise is unavailable, identify the conclusion that this prevents and give any answer the available material supports.
 
@@ -2882,6 +3090,14 @@ An unresolved comparison can cost time for design, execution and reporting. Esti
 Identify the research use, the question about the Method and the evidence that could affect the answer. Establish the relevant Method, its description, how it was or would be applied, and the receiving conditions as needed to distinguish the object at issue. For a proposed change, identify what its introduction would alter in practice.
 
 Use available evidence to distinguish the reusable Method from its interpretation or implementation, a local deviation, a gap in capability or support, and an affected analysis or claim. If several explanations fit an observed failure, say which remain possible and what each implies.
+
+**How could we tell where to intervene?** Work back from the answer the inquiry needs. Which distinction must the method preserve, what does it require or permit the performer to do, and on what inputs and conditions does that depend? Try to obtain an unacceptable answer while following the method under those conditions. An admissible failure defeats a guarantee. It does not show that every permitted performance must fail, that this failure occurred, or that performance fell short of a statistical standard. For impossibility, account for all the permitted ways to obtain the result. For a rate, establish the relevant occasions and their distribution.
+
+Now recover the instructions and resources available at the disputed choice. Could two competent readers act differently while respecting the description? If the method rules one action out, find what the description or its delivery failed to convey. If the method leaves both open, ask how the choice is meant to be made and whether the necessary discretion and evidence were available. A missing input can prevent the use of a sound rule. A changed question can make the original rule inappropriate.
+
+Reconstruct what the instrument, software and investigator actually did. Find a case or intermediate observation where the explanations predict different results. Compare the implementation with the specified operation on the same inputs. If the implementation could give the required result, check which version, settings, sequence and assistance were used then. To distinguish a need for access from a need for learning, establish what the performer could see and do at the time. Supplying a missing input, suggesting a choice and teaching a new method change different conditions. A success after all three leaves their contributions open.
+
+A diverging step is a place to investigate. Trace it through the later work. Could another step have compensated for it? Could two failures have occurred together? A corrected run can show what the change achieves in that run. To attribute the past failure, use the surviving records of the earlier work. Correct a demonstrated defect where it arose. Reconsider conclusions that depended on it even if another argument still warrants them. If the cause remains open, restrict only the unsupported use and say what could still distinguish the remedies.
 
 Use an adequate existing result within its conditions. It may settle a question about a past application, warrant retention or specify a correction. If a correction is commissioned, check it at the affected object and give the users of its result the conditions on which it depends.
 
@@ -3831,7 +4047,7 @@ Suppose later evidence supports the locking explanation within the tested concur
 
 ## RMP.Sources:1 - Source use and currentness
 
-The following sources inform research membership, the choice of investigation, operationalization and records, inference, credibility testing, synthesis, knowledge revision and Method improvement. RMP.10 and RMP.11 describe their specialist reconstruction and historical sources in their own source sections.
+The following sources inform research membership, the choice of investigation, operationalization and records, inference, credibility testing, synthesis, knowledge revision and Method improvement. RMP.10 and RMP.11 describe their specialist reconstruction and historical sources in their own source sections. [RMP.12 §11](#rmp1211---sota-echoing) relates prospective triangulation, dependence in process tracing, the treatment of sensitivity in measurement and comparison across interpretations.
 
 | Source | Role in the available patterns | Limit preserved |
 | --- | --- | --- |
@@ -3865,13 +4081,13 @@ The [shared-architecture account](#rmpreference23---what-the-sources-contribute-
 
 ## RMP.Sources:2 - Edition return
 
-**Research Method Practice Principles Framework — First Edition** comprises the Readme, Table of Contents, Architectural Reference, eleven pattern bodies in six reading Parts, practical entries, connected applications and source and edition accounts. Use the Table of Contents to locate a method.
+**Research Method Practice Principles Framework — First Edition** comprises the Readme, Table of Contents, Architectural Reference, twelve pattern bodies in six reading Parts, practical entries, connected applications and source and edition accounts. Use the Table of Contents to locate a method.
 
-Enter the eleven-method repertoire where a contribution fits the question. Use disciplinary methods and case-specific findings for the subject in hand, and the relevant authority for a receiving decision. A sufficient finding from one method can finish the inquiry.
+Enter the twelve-method repertoire where a contribution fits the question. Use disciplinary methods and case-specific findings for the subject in hand, and the relevant authority for a receiving decision. A sufficient finding from one method can finish the inquiry.
 
 ## RMP.Sources:3 - Citation
 
-Levenchuk, Anatoly. *Research Method Practice Principles Framework — First Edition*. Original edition, 24 October 2026. Revised 24 November 2026. Developed and reviewed with AI assistance. [Publication](https://github.com/ailev/FPF).
+Levenchuk, Anatoly. *Research Method Practice Principles Framework — First Edition*. Original edition, 24 October 2026. Revised 24 December 2026. Developed and reviewed with AI assistance. [Publication](https://github.com/ailev/FPF).
 
 To identify the version you used, cite a permanent link to this file at the specific repository commit. For a particular method, include its PatternID and title.
 
