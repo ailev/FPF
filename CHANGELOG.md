@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Which work can we cancel when one order changes?
+
+[Find out when one job can serve several recipients](https://fpf.tools/OPS.11.1:4.4.1) and what the dispatcher must know before starting another. [Which cancellation frees the station’s 11:00 slot?](https://fpf.tools/OPS.11.1:5.7)
+
 ## 24 December 2026 — What can each branch change on its own?
 
 [Find the support needed to keep decisions local](https://fpf.tools/STR.16:4.4.1). Two teams may both be free to order a test while only the scheduler can assign a slot. [What can they promise next week if this week's reservation goes unused?](https://fpf.tools/STR.16:5.5)
