@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Multiscale ethics: what am I helping to achieve?
+
+In [the preceding edition](https://github.com/ailev/FPF/tree/23799eb0e8ff25ae71cddc2e0b5101f2f05235d8), D.4:2.1 already compared alternatives under different value judgements. [D.6](https://fpf.tools/D.6) starts before a complaint or dispute. Follow [what the parts and the whole make possible for one another](https://fpf.tools/D.6:4.2). [Could we keep what matters by changing how we work together, or by separating?](https://fpf.tools/D.6:4.4) Distinguish [giving up the end, refusing the means and declining your own part](https://fpf.tools/D.6:4.6).
+
+When the choice turns on who can put a loss right, [work back from the last effective remedy](https://fpf.tools/D.4:2.1.1). If keeping a fact private prevents someone from choosing the right action in time, change who acts or what the service requires. Before relying on fewer complaints, [check who could report a loss and what the missing outcomes could change](https://fpf.tools/D.5:2.1).
+
 ## 24 December 2026 — What can we hand over and still put right?
 
 [Work back from a change you may need to make](https://fpf.tools/C.32.MWA.PP:4.5.1). [Either source can tell us that the draft missed a revision. What if we give up both?](https://fpf.tools/C.32.MWA.PP:5.7.3) [What will the next performer need to learn?](https://fpf.tools/C.40.JD:4.4)
