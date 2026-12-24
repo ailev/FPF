@@ -2,7 +2,7 @@
 
 **DocID:** `IS` within **FPF Library**.
 
-Edition: [Implementation Facilitation, 22 November 2026](#edition-and-use).
+Edition: [Implementation Facilitation, 24 December 2026](#edition-and-use).
 
 # Table of Contents
 
@@ -135,6 +135,8 @@ Keep track of who could have appeared in each report. A rise in the share of off
 The period matters as much as the unit. Two dated jobs can show that a team used the method again. To establish use on every qualifying job, look for evidence covering those jobs, including what the records would show if the team skipped one. During a period with no qualifying jobs, a question about readiness can turn on who was available to do the work with the agreed support. C.36:4 explains how to qualify claims about the groups that carry a practice.
 
 Trace a source when the decision depends on where the practice came from. A dated handover can establish receipt. To establish that another office used the transferred method, identify the operation it took from the source and used in its own work. To judge usefulness, follow the result to the recipient's decision and deadline. One report can arrive in time for one shift and too late for the next decision of another. OCE.13 and CB.10 help establish the benefits and burdens for those affected from adequate existing records or accounts. If asked whether the change improved the service, consider what comparable work would otherwise have delivered. A change of recipients, jobs or recording practice can alter the figures. Use C.28 when the decision depends on distinguishing these explanations.
+
+If the first offer changes who can recognise a need or appear in the records, [compare the same work from before that change](https://fpf.tools/C.46:4.3). An apparent improvement among those who report can accompany a loss among those no longer heard from. [Could their results change the decision?](https://fpf.tools/C.46:4.4)
 
 Use C.11.DUA to judge whether the value of an attainable answer warrants the work, delay and interruption of obtaining it. An existing bounded answer can suffice when the competing explanations leave its conclusion and grounds intact. Mandatory protections stay in force unless an effective authorized change applies.
 
@@ -635,6 +637,8 @@ Use the IS.1 undertaking and IS.2 response or equivalent inputs when available. 
 Establish whether the next use requires a change. If a reference has moved, restoring the route may suffice. When a person needs to acquire an operation, arrange appropriate demonstration, practice and feedback on that person’s work. When the task needs the result, use qualified provision that meets the conditions, or compare available ways if selection remains open. An explanation may help someone use the delivered result. Reconsider an unsuitable target with the practice responsible for it.
 
 Specify the receiving result and horizon for the comparison. A completed task and a promise of later mastery can have different value to the recipient. Compare them against the declared requirements and preferences, and use the appropriate decision authority if a trade-off must be settled.
+
+**What could a recipient do without the rest of our help?** Include anything they can already use, even if the first meeting supplied it. When deciding whether to keep that meeting, [reconstruct the alternatives before it](https://fpf.tools/C.46:4.2). Can a person who never attends discover the need and get a suitable contribution in time?
 
 #### IS.3:4.2 - Generate alternatives by changing the obtaining way
 
@@ -1194,6 +1198,8 @@ Use [FPF C.32.MWA.PP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwap
 
 **Who will select the occasions for help?** A facilitator who notices an exception can supply the result, work with a participant, demonstrate or give feedback. A team may learn to handle every exception the facilitator brings and miss the next one. If [choosing when to intervene](https://fpf.tools/Library.Reference:9.3.2.2) will belong to the team, find out which signals it will have and let it make that choice. Where the service will continue to flag exceptions, secure that contribution.
 
+Before restricting facilitation to requests, find out how a participant could recognise the occasion to ask. If the first contact gives them that ability, [decide what to keep before the choice](https://fpf.tools/C.46:4.5). A useful first contact can reduce subsequent requests.
+
 Match the arrangement to risk and purpose. A qualified AI can compare or explain within its access and authority. Establish grounds before transferring evidence from human facilitation to an autonomous service. Preserve confidentiality, consent and participants’ ability to correct claims attributed to them.
 
 #### IS.7:4.5 - Prepare and perform a bounded change
@@ -1464,7 +1470,7 @@ Use the [supplier-availability account](#isreference11---supplier-availability-a
 
 ## IS.Edition:1 - Edition and citation
 
-**Implementation Facilitation — edition of 22 November 2026.** Framework reference code: `IS`. This revision builds on the edition of 21 November 2026.
+**Implementation Facilitation — edition of 24 December 2026.** Framework reference code: `IS`. This revision builds on the edition of 22 November 2026.
 
 This edition includes seven Methods, a Readme, an Architectural Reference, the Harbor Design application and an account of the sources and related frameworks. Use it when helping a recipient establish, restore, adapt or continue a practice under its working conditions. A practitioner introducing a Method independently can use A.3.1.MI. When the undertaking calls for a result supplied by a service, use a qualified service that can deliver it. When it calls for the recipient to learn an operation, establish what the recipient can do under the promised conditions.
 

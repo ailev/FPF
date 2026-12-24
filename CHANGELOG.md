@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What does the next offer of help add?
+
+In [the preceding edition](https://github.com/ailev/FPF/tree/d890c0d145e706410d8dfda1d2f6b1d1a3bb6557), [IS.3](https://fpf.tools/IS.3:4) already helped recipients and providers construct a workable form of support. [C.46](https://fpf.tools/C.46) starts with what the recipient could do if they declined the rest. [What made that possible?](https://fpf.tools/C.46:4.2) The answer can change what you make available before anyone has to commit, even on a single job.
+
+[Who could be missing from the comparison?](https://fpf.tools/C.46:4.4) Work out when the results of people you no longer hear from could reverse it. Before waiting for requests, [find out who would know to ask](https://fpf.tools/IS.7:4.4). The [Library Reference](https://fpf.tools/Library.Reference:9.2.1) connects the choice with other ways of obtaining help.
+
 ## 24 December 2026 — Multiscale ethics: what am I helping to achieve?
 
 In [the preceding edition](https://github.com/ailev/FPF/tree/23799eb0e8ff25ae71cddc2e0b5101f2f05235d8), D.4:2.1 already compared alternatives under different value judgements. [D.6](https://fpf.tools/D.6) starts before a complaint or dispute. Follow [what the parts and the whole make possible for one another](https://fpf.tools/D.6:4.2). [Could we keep what matters by changing how we work together, or by separating?](https://fpf.tools/D.6:4.4) Distinguish [giving up the end, refusing the means and declining your own part](https://fpf.tools/D.6:4.6).
