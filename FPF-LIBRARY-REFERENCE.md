@@ -535,7 +535,9 @@ Lose the label and the tool together and you still have a working button in eith
 
 **What can a player and a control designer work out the same way?** Derive [compatible commitments](https://arxiv.org/abs/2309.08875) by [matching the preparation to the continuation](#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face). Which hand positions allow the required accents? Which tracking errors allow the promised target shifts? Keep the preparations that allow all the required continuations. To leave another option open, find a single rule for realising it from every state those preparations may leave under the same conditions. Adapt only to cues you can use in time. Compare timings within a passage at one tempo. The slowest preparation and slowest recovery may belong to different passages.
 
-The choice can also arise when changing an assessment. [Can we replace the test first?](https://fpf.tools/B.1.5.RS:4.3) Can a new rule use [old reports still in circulation](https://fpf.tools/E.18.NET:4.7)?
+**From independent purposes to independent decisions.** A laboratory and an instrument maker can each have good reasons to run another test. Does each have the right to call for one? Who can still decide when it will run? [Work back from the choices to the capacity to reserve, then find which decisions that reserve lets each party make](https://fpf.tools/STR.16:4.4.1).
+
+Which parts of an assessment can change independently? [Can we replace the test first?](https://fpf.tools/B.1.5.RS:4.3) Can a new rule use [old reports still in circulation](https://fpf.tools/E.18.NET:4.7)?
 
 #### Library.Reference:1.1.9 - Did the work change, or did different work come to count?
 
