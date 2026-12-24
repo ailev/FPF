@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — The answer stands. Who can act on it?
+
+[The previous edition](https://github.com/ailev/FPF/tree/091fe472a0e908563c3c19ded5e4bf4e4fb1e1a3) explained how studies can challenge one another. When the records fit together in several ways, [find out what each participant needs before acting](https://fpf.tools/SIE.13:4.2.1). You may be able to explain the answer without settling every match. A duty to produce a particular record or to identify who owes a reply can call for [a more specific search](https://fpf.tools/KCAE.COMPOSE:4.2).
+
+After a correction, [trace the shared premise](https://fpf.tools/Engineering.Reference:24.11) and [recover the grounds that matter for each use](https://fpf.tools/SIE.13:4.7).
+
 ## 24 December 2026 — Could all the studies agree for the wrong reason?
 
 [The preceding edition](https://github.com/ailev/FPF/tree/e86652c2bce95fefcbdf483d45387927d22ad1e4) asked what we could still learn after giving advice. When one inquiry can shape what the others will find, [design studies that can challenge one another](https://fpf.tools/RMP.12). Decide what to share, what to vary and which evidence to keep before it disappears.

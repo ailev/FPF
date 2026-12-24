@@ -3427,6 +3427,8 @@ Current permission remains a condition. If access to the old source is revoked, 
 
 ### Engineering.Reference:24.11 - Reconsider the affected reliance and feed discovery back into composition
 
+Start with what each colleague used the source to establish or rule out. If several results depend on one premise, [apply the correction to all of them together](https://fpf.tools/A.10.1:4.4). An unchanged passage can acquire a new exception elsewhere. A change to one match can free a record for another. [Which conclusions, grounds and permissions still hold?](https://fpf.tools/SIE.13:4.7) If a participant needs the grounds before choosing, establish how to supply them in time under current permissions. Reuse an independent result if it still serves the task and its use remains permitted.
+
 Content, addresses and reader implementations can change independently:
 
 | Change | Affected work |
