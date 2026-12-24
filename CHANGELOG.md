@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What must survive a replacement?
+
+A result can depend on something outside the whole. [Find out what belongs to it](https://fpf.tools/A.1:4.2.1) and how the whole itself could become part of a larger one. [Follow the question across different kinds of whole](https://fpf.tools/Library.Reference:1.2).
+
+[The preceding edition](https://github.com/ailev/FPF/tree/14ca9f804fef183c0a911184a83bdd921857fbe5) asked who can act on an answer. When the work calls for a new design, [distinguish keeping a particular whole from keeping its service available](https://fpf.tools/C.32:4). That distinction can change which designs to pursue and which earlier findings you can still use.
+
 ## 24 December 2026 — The answer stands. Who can act on it?
 
 [The previous edition](https://github.com/ailev/FPF/tree/091fe472a0e908563c3c19ded5e4bf4e4fb1e1a3) explained how studies can challenge one another. When the records fit together in several ways, [find out what each participant needs before acting](https://fpf.tools/SIE.13:4.2.1). You may be able to explain the answer without settling every match. A duty to produce a particular record or to identify who owes a reply can call for [a more specific search](https://fpf.tools/KCAE.COMPOSE:4.2).

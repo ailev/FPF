@@ -3065,6 +3065,16 @@ Return the judgment to the original decision. Recognition can supply the systemh
 
 **Historical read path.** Older FPF writing may use `super-holon`. Under `F.13`, read it either as the larger system of which `S` is an admitted part under one part-whole relation, or as the rejected inference that interaction, change, control, teaching, measurement, or repair alone makes such containment obtain. Current FPF does not use that historical expression as a head. `Environment` means the external referents and crossing relations made relevant by a stated system delimitation and use; a medium is named as such only when that medium is the subject. Neither denotes a generic `Context` or identifies a containing whole. A containing-system claim names the larger system and the obtaining part-whole relation.
 
+##### A.1:4.2.1 - How do I find the whole?
+
+*Where does the result come from? → What has to work together? → Which contributors belong to this whole? → What could change while it remains the same whole? → Where could the whole itself serve as a part?*
+
+**From a result to its possible sources.** Trace the result back to the contributions that could produce it together ([B.1 §4.4](https://fpf.tools/B.1:4.4)). Where two arrangements could give that result, try moving a contribution across the proposed boundary. Could an outside source supply it? If so, what would distinguish that exchange from including the source itself? Use the construction rule for this kind of whole. Find a connection or event the rule requires for inclusion and check whether it obtains. If it could be missing while the result stays the same, the result alone leaves the composition open. For a Method, its construction can admit an alternative submethod no one has used yet. To count work as part of a particular performance, establish how the actions combined to make up that performance (§4.3, B.1.5, B.1.5.EW). Even an indispensable input can come from separate work.
+
+**From this whole to a larger one.** Start with a contribution the candidate could make. Find a larger whole that could use it. Under what rule would the larger whole incorporate the candidate itself? Work back from that rule to what the candidate and the other parts must allow. Follow the proposed assembly forward. Do those conditions hold together, and does this very candidate survive as a part? If the construction calls for a substitute, ask which condition forced the substitution and look for another way to meet it.
+
+One admissible construction establishes possibility for condition 6. To rule out participation, find a condition every such construction needs that the candidate cannot meet, or account for all alternatives and show why each fails. A failed attempt rules out only the possibilities its grounds cover. If the evidence leaves several cases open, a construction in each can establish possibility throughout. To commit to a way of assembling before learning which case holds, find one that works across the cases or show how to learn enough and adapt in time. To claim actual inclusion, establish which part relation holds.
+
 #### A.1:4.3 - Admitted Holon Kinds
 
 Current accepted holon-kind examples are:
@@ -81848,9 +81858,9 @@ The pattern adapts BLP-style scale-amenability to architecture: when continued r
 
 ### C.32:1 - Problem frame
 
-Use this pattern when a practitioner has a C.30-grounded architecture question for one described holon and needs to synthesize several candidate architecture configurations across selected structures before comparison, archive or front-policy work, selected-set result declaration, publication, or decision. Keep any obtaining C.30 `ArchitectureRelation` occurrences, the selected `U.Structure` values they relate to the holon, and any candidate, required, desired, or expected structures named only in an `ArchitectureClaim` distinct throughout the synthesis.
+Use this pattern to develop structurally different arrangements for one architecture question grounded in C.30. You may be designing a new whole, changing an existing one or considering a substitute that could meet the same requirements. Build the configurations before comparison, archive or front-policy work, selected-set result declaration, publication or decision. Keep any obtaining C.30 `ArchitectureRelation` occurrences, the selected `U.Structure` values they relate to the holon, and any candidate, required, desired, or expected structures named only in an `ArchitectureClaim` distinct throughout the synthesis.
 
-Primary working reader: an architect or architecture-responsible practitioner preparing alternatives for one described holon before comparison, selection, selected-set result declaration, publication, local choice, or project decision.
+Primary working reader: an architect or architecture-responsible practitioner preparing alternatives for one architecture question before comparison, selection, selected-set result declaration, publication, local choice, or project decision.
 
 Typical entry phrases:
 
@@ -81870,7 +81880,7 @@ Follow one field replacement through removal, fitting and acceptance. Keeping a 
 
 The team can describe these candidates before any field unit has been changed. To decide which to carry forward, establish which sites each can serve and compare the work left to the field team.
 
-The primary `EntityOfConcern` is the candidate architecture palette for one C.30-grounded synthesis question. Its inputs are the described holon, any obtaining `ArchitectureRelation` occurrences and their selected `U.Structure` participants, and any candidate, required, desired, or expected structures stated only in an `ArchitectureClaim`.
+The primary `EntityOfConcern` is the candidate architecture palette for one C.30-grounded synthesis question. For each configuration identify the holon it describes, any obtaining `ArchitectureRelation` occurrences and their selected `U.Structure` participants, and any candidate, required, desired, or expected structures stated only in an `ArchitectureClaim`.
 
 The described holon may be a system, product family, organization-as-system, discipline, AI-agent setup, built asset, episteme, Work occurrence, or another admitted holon kind. Do not admit a source label as a holon.
 
@@ -81884,7 +81894,7 @@ What C.32 buys in practice: a practitioner can build a small set of candidate ar
 
 Ordinary working move: name the selected structures and architecture characteristics that make the question consequential, then construct the structurally different configurations needed by the comparison, with expected gains, relevant preservation or loss, and next receiving use. A supported account that already settles the question can finish without constructing another option.
 
-A completed comparative palette makes at least two structurally different configurations recoverable, with their selected-structure changes, relevant characteristics, expected gains, known losses and next use. A single configuration can be the starting point for that construction; it is not yet the comparative palette. Preserve a source-return condition when omitted detail can change the receiving use.
+A completed comparative palette makes at least two structurally different configurations recoverable, with their selected-structure changes, relevant characteristics, expected gains, known losses and next use. Count across the whole comparison. Two eligible wholes can supply one configuration each if their structures differ in a way that matters to the question. Different names or identities alone supply no structural difference. A single configuration can be the starting point for that construction; it is not yet the comparative palette. Preserve a source-return condition when omitted detail can change the receiving use.
 
 Use C.32 only for candidate palette construction. Do not use it to ground the architecture claim, recover one structure, build characteristic criteria rows, design eval programs, handle architecture-influence correspondence, run archive or front-policy work, declare a selected-set result, publish it to an audience, choose locally, or decide the project architecture.
 
@@ -81902,9 +81912,11 @@ Common exits by claim kind:
 
 The first useful output is the small candidate palette. An adequate ordinary account can carry it; `CandidateArchitecturePalette@Project` is an optional working record. Its name introduces no new `U.*` kind, and the record does not establish selection, publication, evidence, assurance or decision authority.
 
+When several wholes are eligible, use one description per whole and group them under the common question, requirements and intended use. If you use the form below, fill it once for each described holon. Keep its configurations, current relations and proposed changes together under its `describedHolonRef`. Refer to the linked descriptions as one palette. In an ordinary table you can instead name the whole in each row.
+
 For a first pass, identify:
 
-- the described holon, synthesis question and intended palette use;
+- one synthesis question, the intended use of the palette and the described holon for each configuration;
 - relevant actual and proposed structures and what they contribute;
 - the architecture characteristics under pressure;
 - the configurations; and
@@ -82013,7 +82025,13 @@ The palette retains the configurations needed by the receiving question. `Archit
 
 Work in seven steps:
 
-1. Anchor the palette to one described holon or holon family, synthesis question, and intended next use. Name any current C.30 architecture relations and selected structures that can change that question.
+1. State the synthesis question and the intended next use. Which whole is to be organized, and what makes another eligible if the brief allows a replacement? Name any current C.30 architecture relations and selected structures that can change that question.
+
+   **What has to stay the same?** Suppose a different whole could deliver the same result. Which requirement, if any, would it fail? Trace that requirement to the use, agreement or prior finding that makes it matter. Does it call for this particular whole to continue, for a property another whole could also have, or for uninterrupted delivery? Several can be required together.
+
+   Where continuity of a particular whole is claimed or matters to a requirement, right or inference, apply its identity rule at each step and across the transition as a whole ([A.1 §4.2](https://fpf.tools/A.1:4.2), B.2 §4.0). Replacing a part can preserve the whole. If the part itself must continue, test its identity separately. If continuity would fail, locate the change responsible. Could another component take over a function while you keep the connection that preserves identity? Could a different order preserve it throughout? Check delivery during the transition whenever the use requires it.
+
+   If the brief allows different wholes, develop the alternatives for each under the same requirements. A family can delimit the eligible alternatives. Attribute each arrangement to the whole it would organize. Treat the family itself as one holon only when its own construction warrants that claim.
 2. Explain the contributions of the structures needed to explain the choice. Start with the recoverable functional demand and candidate bearer, using `A.6.F` for unresolved function meaning, and constructive module/manufacture or placement/deployment structures when they shape the question. Add control, flow, Method, Work, local-kind or classification, assignment, information, evidence or scale structures only when they change it. Send unresolved claim-bearing role wording through `E.10.ROLE`.
 
    For each candidate treated as feasible, establish which bearers can supply the required functions. A design that fixes an arrangement still has to meet the conditions of its commission. Distinguish a demonstration in one allowed mode from a guarantee over operating conditions or choices that remain open. For a guarantee, establish that the arrangement or a timely way of adapting it covers the required combinations, using the information and authority actually available. Retain unknown or failed feasibility for investigation or repair.
@@ -82026,6 +82044,10 @@ Work in seven steps:
 5. For each candidate, state its selected-structure changes, expected gains, known losses, constraint fit and preserved or hidden structure. Identify material unknowns rather than inventing a gain or loss. Add a source-return condition when omitted distinctions affect the next use.
 
    Identify the event the recipient needs. The work can finish, be accepted and become available to its user at different times. Follow each alternative to that event. A later distribution batch can deliver two accepted versions at the same time. Keep the operating conditions common to the alternatives, including shared resources and any binding acceptance criterion. A gain on one operation can trade against a loss on another. Compare the candidates under each operating condition that the evidence still allows. When the same choice holds throughout, carry it forward with that range of use. If the choice reverses, locate the condition that distinguishes the alternatives. A preference among the candidates examined extends to all eligible configurations only when the comparison covers them or an applicable bound rules the others out.
+
+   **Which earlier findings still apply?** A change can invalidate a finding about the same whole. A result established for a range of arrangements can cover a replacement. Check what the argument or permission covered. Apply all the changes together to the premises it used. What follows for this candidate? If the old argument fails, look for another sufficient one. Give the grounds that now support the conclusion or leave it open. A requirement for a particular proof or approval still needs to be met.
+
+   If continuity is uncertain, retain what follows either way. Where the answer changes, identify what would settle the question. If the brief requires the original whole, a proposal known to replace it could satisfy only a revised brief. For a changed arrangement use the rule for the property at issue. For a single known use of a source, see A.10. To find and reassess uses of a changed source, see [A.10.1](https://fpf.tools/A.10.1).
 6. When a front, archive, search result, or pool-treatment policy is being used, cite `C.18`, `C.19`, or NQD and OEE support as generation or retention support only. Keep the C.32 candidate content separate from archive work, front membership, pool treatment, selected-set result declaration, publication, and local choice.
 7. Stop when the palette supplies the candidate content needed by the receiving question, such as comparison, archive use, selected-set declaration, publication, choice or repair. That content need not perform the receiving operation in advance.
 
@@ -82158,7 +82180,7 @@ These times are consequences of the stated designs. Suppose instead that accepte
 
 ### C.32:6 - Bias-Annotation
 
-**Scope:** Limited to constructing a small candidate architecture palette for one C.30-grounded architecture question about one described holon or holon family. C.32 is not a universal architecting Method, a software-architecture default, a comparison or selection rule, a publication route, or a decision procedure.
+**Scope:** Limited to constructing a small candidate architecture palette for one C.30-grounded architecture question with a described holon for each configuration. C.32 is not a universal architecting Method, a software-architecture default, a comparison or selection rule, a publication route, or a decision procedure.
 
 | Lens | Likely drift | Repair |
 |---|---|---|
@@ -82172,7 +82194,7 @@ These times are consequences of the stated designs. Suppose instead that accepte
 
 | ID | Requirement | Purpose |
 |---|---|---|
-| `CC-C32-1` | The use names one synthesis question, described holon, intended palette use, and the current architecture relations and selected structures that change the question; ClaimScope or a bounded model-use structure is added only when action-changing. | Keeps the palette local without a generic context premise. |
+| `CC-C32-1` | The use names one synthesis question and intended palette use. For each configuration it identifies the described holon and the current architecture relations and selected structures that matter to this question. ClaimScope or a bounded model-use structure is added only when action-changing. | Keeps the palette local without a generic context premise. |
 | `CC-C32-2` | Can the recipient recover what each needed structure contributes to each candidate, under which subject rules and how the contributions fit together? | Prevents one-structure optimization from masquerading as synthesis. |
 | `CC-C32-3` | Architecture characteristics and any quality bundles are named before candidate comparison. | Keeps functional demand distinct from architecture trade-offs. |
 | `CC-C32-4` | Each candidate configuration names selected structure changes, expected gain, known loss, and constraint fit. | Makes the candidate actionable. |
@@ -82291,7 +82313,7 @@ Rows named as lineage, such as TRIZ ideality, information hiding, or mature DSM 
 
 - **P2S docking:** `C.32.P2S` uses C.32 for the candidate-synthesis stages after problem pressure, selected structures, architecture characteristics, and structural uncertainty have been recovered; C.32 continues to define the candidate palette.
 - **Routes to:** `C.32.MWA` when one usable practice-architecture answer must be synthesized from several structures that do not line up one-for-one; C.32 retains general candidate-palette construction.
-- **Boundary:** Use C.32 to construct a candidate architecture palette for one grounded architecture question over selected structures of a described holon. C.35 may support C.32 by recovering a generated or discovered result's kind and assessing its adequacy for candidate-palette use, but C.35 does not select candidates, publish sets, or decide the project architecture. Evidence, assurance, gate, release, work authorization, Method rules, ethical mediation, and causal claims use their own patterns when those claims are being made.
+- **Boundary:** Use C.32 to construct a candidate architecture palette for one grounded architecture question over selected structures, identifying the holon each configuration concerns. C.35 may support C.32 by recovering a generated or discovered result's kind and assessing its adequacy for candidate-palette use, but C.35 does not select candidates, publish sets, or decide the project architecture. Evidence, assurance, gate, release, work authorization, Method rules, ethical mediation, and causal claims use their own patterns when those claims are being made.
 
 
 ### C.32:End
