@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Which alternatives deserve another look?
+
+An objection can change what you expect to happen, how someone values it or the way you could obtain a benefit. [Trace what changes for whom](https://fpf.tools/PSDA.20:4.4) before revising a comparison. If you add a criterion, [find which alternatives can stay out of the Pareto comparison](https://fpf.tools/PSDA.8:4.5) and when you need to recover discarded ones.
+
+[The preceding edition](https://github.com/ailev/FPF/tree/941cab401fbc60e16fc88dc2c69f8b1618368ee7) distinguished keeping a whole from keeping its service. [Follow what each party needs from the others](https://fpf.tools/PSDA.Reference:2) to see whether a different way to supply that service would answer the objection.
+
 ## 24 December 2026 — What must survive a replacement?
 
 A result can depend on something outside the whole. [Find out what belongs to it](https://fpf.tools/A.1:4.2.1) and how the whole itself could become part of a larger one. [Follow the question across different kinds of whole](https://fpf.tools/Library.Reference:1.2).
