@@ -2,6 +2,12 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Should I ask before giving advice?
+
+[The preceding edition](https://github.com/ailev/FPF/tree/d13c8db824f56011e9a02922b050fea0c7c1c846) considered what the learner still needs to do. Asking for an attempt can itself suggest an answer. [Would the advice add as much without the question?](https://fpf.tools/C.28.CM:4.6.2)
+
+[Decide what has to come first](https://fpf.tools/C.11.DUA:4.2.2) while you can still give useful help and obtain evidence. [Arrange follow-up](https://fpf.tools/PSDA.15:4.2) before the first contact when the comparison depends on it. You may have grounds for the advice even when its effect will remain unknown.
+
 ## 24 December 2026 — What should I leave for the learner to do?
 
 [The preceding edition](https://github.com/ailev/FPF/tree/739cd60746a101db2acfc1920f1ba5bc96cb0924) explained how to keep a choice open. [When the usual help changes](https://fpf.tools/HCE.Reference:4.3), decide which choices a person still needs to learn to make and how to cover the work in the meantime.
