@@ -49,28 +49,30 @@ To cite this edition: Anatoly Levenchuk, *Notational Engineering DPF*, [FPF Libr
 | 1 | [NOT.1 - Choose the Distinctions and Operations a Notation Must Support](#not1---choose-the-distinctions-and-operations-a-notation-must-support) | Stable | notation design; reader operation; consequential distinction; expression gallery; requirement. What must a reader distinguish, infer or change using this notation? | C.2.8 for recovered structure; A.6.3.RT.OE for an expression under available rules; NOT.2/.3/.7 for construction and repair. |
 | 2 | [NOT.2 - Define Expression Rules for Recoverable Binding and Composition](#not2---define-expression-rules-for-recoverable-binding-and-composition) | Stable | syntax; grammar; grouping; binding; scope; reference; composition. Which rules let users form expressions and recover their grouping, name bindings and connections? | NOT.1 for the operation; A.6.3.RT for relation and expression distinctions; NOT.3/.4 and CMP.12 for interpretation and transformation. |
 | 3 | [NOT.3 - Give Expressions an Operative Interpretation](#not3---give-expressions-an-operative-interpretation) | Stable | semantics; interpretation; tacit operation; diagram reading; consequence; evaluator. Which operations let a prepared reader obtain a result from these signs? | NOT.2 for formed expressions; MATH.18 for mathematical interpretation; CMP.12 when an effective interpreter is needed. |
-| 4 | [NOT.4 - Construct Transformations of Expressions That Preserve Their Use](#not4---construct-transformations-of-expressions-that-preserve-their-use) | Stable | rewrite; substitution; graph transformation; side condition; preserved observation; equality saturation. Which expression changes preserve the receiving use, and under what conditions? | NOT.2/.3 for binding and meaning; MATH.17/.18 for composition and interpretation; CMP.12 for executable transformation. |
+| 4 | [NOT.4 - Construct Transformations of Expressions That Preserve Their Use](#not4---construct-transformations-of-expressions-that-preserve-their-use) | Stable | rewrite; substitution; graph transformation; side condition; preserved observation; equality saturation. Can I replace this part in context or postpone a repeated correction? | NOT.2/.3 for binding and meaning; MATH.17/.18 for composition and interpretation; CMP.12 for executable transformation. |
 
 ## Part B - Translate, combine and improve notations
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [NOT.5 - Translate between Notations while Tracking Lost Distinctions](#not5---translate-between-notations-while-tracking-lost-distinctions) | Stable | translation; abstraction; many-to-one mapping; information loss; complement; round trip. What can the receiver recover, and which discarded distinctions must accompany the translation? | NOT.3 for the interpretation; MATH.2/.7/.18 for identification and preserved relations; NOT.6 for continued joint use. |
-| 2 | [NOT.6 - Coordinate Complementary Representations through Shared References](#not6---coordinate-complementary-representations-through-shared-references) | Stable | multiple representations; shared reference; linked view; synchronization; update intent; constraint conflict. Which correspondences let readers combine results and propagate an intended change between representations? | NOT.5 for translation limits; MATH.18 and C.29 for correspondence; C.37.MP when representations describe a working method. |
+| 1 | [NOT.5 - Translate between Notations while Tracking Lost Distinctions](#not5---translate-between-notations-while-tracking-lost-distinctions) | Stable | translation; abstraction; many-to-one mapping; information loss; complement; round trip. Which answers, arguments and operations survive translation? What must I keep for a later request? | NOT.3 for the interpretation; MATH.2/.7/.18 for identification and preserved relations; NOT.6 for continued joint use. |
+| 2 | [NOT.6 - Coordinate Complementary Representations through Shared References](#not6---coordinate-complementary-representations-through-shared-references) | Stable | multiple representations; shared reference; linked view; synchronization; update intent; constraint conflict. Do we still need both views? How do I combine views, recover the intended edit and preserve independent observations? | NOT.5 for translation limits; MATH.18 and C.29 for correspondence; C.37.MP when representations describe a working method. |
 | 3 | [NOT.7 - Redesign a Notation around the Reader's Difficult Operations](#not7---redesign-a-notation-around-the-readers-difficult-operations) | Stable | notation redesign; cognitive dimensions; dependency; editing burden; preparation; comparison. Which change makes the difficult operation easier, and where does it move effort? | NOT.1–.6 for requirements and operative rules; C.2.8, EXD and HCD for recovery, explanation and capability questions. |
-| 4 | [NOT.8 - Construct Temporal or Embodied Notation with a Reading Procedure](#not8---construct-temporal-or-embodied-notation-with-a-reading-procedure) | Stable | temporal notation; embodied notation; rhythm; gesture; frame; segmentation; replay; enactment. How can order, duration or movement be expressed with a usable reading procedure? | NOT.1–.7 for design and interpretation; CMP.12 for an effective interpreter; B.5.MPC for physical realization. |
+| 4 | [NOT.8 - Construct Temporal or Embodied Notation with a Reading Procedure](#not8---construct-temporal-or-embodied-notation-with-a-reading-procedure) | Stable | temporal notation; embodied notation; rhythm; gesture; frame; segmentation; replay; enactment. How can I record and read movement or rhythm in time to act? When may I give a cue? | NOT.1–.7 for design and interpretation; CMP.12 for an effective interpreter; B.5.MPC for physical realization. |
 
 # Notational Engineering - Readme
 
 A notation should let its users do something with an expression: derive a consequence, follow a dependency, change an assumption or instruct another performer. The methods in this language connect that work to the expression's structure and interpretation, then help carry the result between forms and through changes. They apply to symbolic, graphical, verbal, gestural and executable expressions. The subject practice supplies what the expressed distinctions mean and which consequences matter.
 
-Bring the work the reader must do and what they will have in hand. An existing expression can locate a reading or editing difficulty. When you are designing a notation from scratch, start from the items the reader will work on and the result they must obtain. Vary how the items are assembled or used, and see which differences a sign or a combination of signs must let the reader recover. Obtain needed subject knowledge from a collaborator where appropriate. Keep conventions that already work. A.6.3.RT.OE supports constructing an expression under adequate existing rules.
+Bring the work the reader must do and what they will have in hand. An existing expression can locate a reading or editing difficulty. When you are designing a notation from scratch, start from the items the reader will work on and the result they must obtain. Vary how the items are assembled or used, and see which differences a sign or a combination of signs must let the reader recover. Obtain needed subject knowledge from a collaborator where appropriate. Keep conventions that already work. If several forms work, [is each worth keeping?](#not6---coordinate-complementary-representations-through-shared-references) A.6.3.RT.OE supports constructing an expression under adequate existing rules.
 
 You can ask an assisting agent, “Explain this and give me your comments in the language of my work, without framework jargon.” For an existing expression, ask for the reading or change and the convention that supports it. If the task is to develop a notation, a capable designer or service can choose the signs, their referents and the operations readers need. Identify what it developed and what the recipient still has to interpret or decide. To practise choosing the conventions yourself, bring the recipient's task and try a representation before requesting a design. Ask the agent to find what a reader could miss with that representation under the actual conditions of use.
 
 ## Practical entries
 
 These selected connections show how results pass between methods. Enter where the difficulty occurs and stop when the needed result is available. The Table of Contents and each pattern's `Use this when` provide direct access for other questions. The [Architectural Reference](#notational-engineering-dpf-architectural-reference) explains the repertoire and develops the first connection in greater detail.
+
+When shortening a calculation or a score, find the first point at which someone might need the missing detail. For a familiar step on the shortened record, try [NOT.4 §4.3](#not443---establish-where-replacement-preserves-the-needed-consequence). For a new way to do the work from what remains, try [NOT.5 §4.4](#not544---expose-distinctions-the-target-collapses). If several people can change the record, first establish which change each meant ([NOT.6 §4.5](#not645---propagate-the-intended-change-and-expose-conflicts)).
 
 ### NT-CHANGE-TOGETHER - Carry a changed request through several representations
 
@@ -128,13 +130,13 @@ A missing inference belongs to the mathematical, physical, computational or othe
 
 ## NOT.Reference:1 - Problem frame and the work of designing a notation
 
-Use this language when an expression's conventions need to be constructed or changed so that its intended users can work with it. The work may involve mathematical reasoning, a model, an algorithm, a diagram of a method, a movement score or another structured expression. Its subject supplies the distinctions and correct consequences; notational engineering supplies ways to make those distinctions expressible and usable.
+Use this language to design or revise conventions so that the intended users can work with an expression. You can also use it to decide which of several working forms to keep. The work may involve mathematical reasoning, a model, an algorithm, a diagram of a method, a movement score or another structured expression. Its subject supplies the distinctions and correct consequences; notational engineering supplies ways to make those distinctions expressible and usable.
 
 A reader can recognize all the signs and still be unable to compose them, recover a dependency or perform the next transformation. Two displays can look consistent while referring to different objects. An abbreviated instruction can rely on preparation that its new reader lacks. These difficulties become especially visible when a new reader has to use a description prepared under different conventions or assumptions.
 
 Begin with what the reader must obtain. For an existing notation, identify the expression and the reading, change or action in question. For a new one, choose what a mark should denote, what an arrangement of marks should express and what the user must be able to infer or do with the whole. When several participants use an expression, establish what each writes, reads or acts on. Two services may read the same marks independently or one may pass a result to the other. Establish which readings and changes must agree and which decisions or observations remain independent. For the same container, correcting its intended destination should update the dispatch views that take the destination from that entry. A receipt recording where the container actually arrived retains its own meaning. Examine a person's own use when the question concerns their interpretation or skill. Obtain the subject rule or result needed to judge those uses. Binding, interpretation, permitted transformations, time references and the performer's available actions enter where the uses require them.
 
-Keep a sufficient notation when its conventions already serve the work. A.6.3.RT.OE in FPF helps construct an expression around a needed operation under available conventions. This DPF becomes useful when the conventions themselves leave a consequential distinction, interpretation or manipulation unsupported. Repair a mistaken subject account at its source; notation design can make that mistake visible without supplying the subject's answer.
+Keep a sufficient notation when its conventions already serve the work. If one form suffices, [NOT.6](#not6---coordinate-complementary-representations-through-shared-references) helps you weigh what a second form adds against the effort of learning it, switching between forms and keeping them in agreement. A.6.3.RT.OE in FPF helps construct an expression around a needed operation under available conventions. Return to the conventions when they leave a consequential distinction, interpretation or operation unsupported. If the notation exposes a mistake in the subject account, correct that account using the relevant subject knowledge.
 
 ## NOT.Reference:2 - Forces that shape the choice
 
@@ -155,15 +157,23 @@ A notation's quality is relative to the work, reader and access conditions. C.2.
 
 [NOT.1](#not1---choose-the-distinctions-and-operations-a-notation-must-support) derives a design requirement from the operation and from cases that need different treatment. [NOT.2](#not2---define-expression-rules-for-recoverable-binding-and-composition) constructs formation, grouping, scope and reference rules. [NOT.3](#not3---give-expressions-an-operative-interpretation) gives the resulting expressions a meaning and a route by which a prepared reader obtains a consequence. These contributions connect what the work needs, what can be written and what the reader can do with it.
 
+Sometimes only the difficulty is known. What would someone have to find, try or change to make progress? Compare how they obtained two similar entries and what they can do next with each. A difference there can suggest an operation to try. Work out how it would treat each entry. What would someone need to record to make that difference usable?
+
+**What counts as a part of the expression?** Try replacing a stretch of writing, a group of strokes or a gesture while leaving its neighbours in place. Under each plausible reading, where does the replacement begin and end? Does a name now refer to another object, a line reach another input or a gesture fall on another beat? Find the first consequence on which the readings differ. Check the convention and the work that produced the marks. A repeated shape may stand for two observations. Two different shapes may refer to one item whose name must change in both places.
+
+**How could a reader recover the intended relation?** Start from what must be changeable separately and what must stay together. Try giving each independently replaceable part a boundary and a way to show how it fits into the whole. A bracket can group an argument, a port can identify its role, a beat can locate a gesture. See which of these relations the reader can already recover from the surroundings. Write another expression under the proposed rule and read it back with the means the reader will have. Can the reader now make the change and predict its effects? If two readings still fit, find what would decide between them. A fact about the work may settle the matter. Where the choice is yours, compare the changes each convention lets the reader make separately with those it forces the reader to make together.
+
 [NOT.4](#not4---construct-transformations-of-expressions-that-preserve-their-use) constructs changes to expressions, with their applicability conditions and preserved observations. A mathematical argument may justify a rewrite. A computational procedure may apply it. A surrounding physical or organizational use determines whether the preserved observation is sufficient. The same marks can therefore admit one transformation in a pure calculation and require another treatment when each occurrence performs an interaction.
 
 ### NOT.Reference:3.2 - Translate, combine and improve notations
 
-[NOT.5](#not5---translate-between-notations-while-tracking-lost-distinctions) constructs a translation with the receiving question in view. It identifies losses, needed supplements and the limits of returning to the source. [NOT.6](#not6---coordinate-complementary-representations-through-shared-references) keeps several useful forms in joint use: it connects their referents and dependencies, then interprets an edit before propagating its consequences. A derived display value and an independently observed value can require different treatment even when they occupy similar cells.
+[NOT.5](#not5---translate-between-notations-while-tracking-lost-distinctions) constructs a translation with the receiving question in view. It identifies losses, needed supplements and the limits of returning to the source. [NOT.6](#not6---coordinate-complementary-representations-through-shared-references) helps decide which forms to use together. It connects their referents and dependencies, then interprets an edit before propagating its consequences. A derived display value and an independently observed value can require different treatment even when they occupy similar cells.
 
 [NOT.7](#not7---redesign-a-notation-around-the-readers-difficult-operations) locates a reading or editing burden, changes the expression or editing arrangement there, and compares both the intended improvement and effort moved elsewhere. [NOT.8](#not8---construct-temporal-or-embodied-notation-with-a-reading-procedure) adds the origins, frames, segmentation and available replay or enactment operations needed when signs unfold in time or bodily action. A temporal score can need the same formation, interpretation, translation and redesign methods as a static diagram.
 
-Enter where the difficulty occurs. A translation loss can lead you back to the original design requirement. An inconsistent update can expose a reference problem. A reading difficulty can require teaching a missing operation rather than another symbol. The working reminder for a longer combination is: **Recover the operation; make references and interpretation usable; carry the intended change; retain useful differences; repair the remaining burden.** The relevant bodies supply the conditions under which each continuation is needed.
+**What must survive a change of notation?** Work back from the next answer or action. Hold fixed everything the participant can use by then, including earlier choices they remember and help they can obtain. Vary how that situation could have arisen. If two possible histories require different exact answers, the participant would have to give both on the same evidence. Find what would let them tell the histories apart in time. If any one acceptable action will do, look for one available move that serves every remaining history. A different good move in each history may leave the participant unable to choose. If another participant is to choose later, keep the alternatives available to them.
+
+Before committing to that move, follow what it makes possible at the next choice. A correction can wait if the intervening work still succeeds. A translation can support a different way to obtain the result. A joint edit may require asking which earlier decision to revise. A cue may make a performance possible while taking a discovery away from the reader. Enter where the difficulty occurs. A loss can send you back to the original requirement, a failed edit to the reference it used. A reader may need to learn an operation before an extra sign can help. Stop when the participant can do the required work with the available means and the remaining differences cannot affect it.
 
 ### NOT.Reference:3.3 - Constituent actions in ongoing work
 
@@ -171,13 +181,15 @@ Defining an operator's binding rule can be part of constructing an expression gr
 
 When a drawing groups several operations in a box, ask what the enclosing box is meant to denote. It may name a reusable method, identify a run that actually took place or simply save space. Decide from the work whether the reader needs to open the box, recover a relation across its boundary, or use its result as a whole. A rule for expanding the box establishes what a reader sees on expansion. A claim about which operations actually ran also needs evidence linking the description to that execution. Use FPF B.1.5.EW or B.1.5.RS when the constitution of the work or replacement of an operation affects the conclusion.
 
+The same question arises for a recorded argument. To check it now, recover the premises, the steps that depend on them and the alternatives left open. To identify how the author found the step, look for evidence from the occasion, including what was supplied and when. Several routes may justify the same line. A later reconstruction can establish one of them without settling which was taken.
+
 ## NOT.Reference:4 - Worked connection - A formula, graph and table must change together
 
 ### NOT.Reference:4.1 - Construct the expressions and their interpretation
 
 A group uses a simple rule, `r(q,b) = q + q + b`, over real numbers. Here q is one supplied input value and b is a shared parameter. The immediate work is to obtain values, inspect dependence on b and change that parameter. Here we stipulate the arithmetic meaning. Applying the rule to a price or a measurement requires a separate subject interpretation.
 
-NOT.1 makes the operations explicit. A list of output values supports lookup at listed inputs. It does not necessarily support changing the rule or obtaining an answer at an unlisted input. NOT.2 fixes the references: both q occurrences use the same supplied value; b denotes the same parameter throughout this use. Parentheses or graph connections determine which operands each addition consumes.
+How should I draw the two occurrences of q? Try changing just one input. If the two places denote successive observations, a change to the second can leave the first intact. Here one supplied value must reach both places. Show the reader which uses a change to that value affects. The same b applies throughout this use of the rule. A list of outputs permits lookup at listed inputs. It can leave open how to change the rule or obtain a value at an unlisted input (NOT.1). Make the references and the grouping of the operands recoverable from parentheses or graph connections (NOT.2).
 
 For an operation graph, connect the input q to both inputs of one addition, then connect its result and b to a second addition. NOT.3 interprets those connections as addition of the supplied real values. With b=1 and q=0, 1 and 2, the outputs are 1, 3 and 5. A reader can obtain them by following the graph without a software implementation.
 
@@ -199,7 +211,7 @@ Now a participant asks that the output at q=1 become 4 while the coefficient 2 r
 
 If another participant also requires the old output at q=0 to remain 1, that requirement gives b=1. It conflicts with b=2 under the retained rule. The useful result is the conflicting pair of requirements and the assumption on which it depends. Silently choosing one edit would conceal the decision that the group must make.
 
-An independent measurement record is different again. If its row says that an observed output was 3, a parameter change does not change that past observation. Keep the record and updated prediction separately so that the difference can inform the subject inquiry.
+An independent measurement record is different again. If its row says that an observed output was 3, a parameter change does not change that past observation. Keep the record and updated prediction separately so that the difference can inform the subject inquiry. Suppose a note at q=1, b=1 says only “3”. The old formula and a reading of 3 could each account for it. Before replacing the entry, find the calculation that produced it or the observation it reports. If its origin remains open, enter the new prediction alongside the note and leave the question of agreement with observation open.
 
 ### NOT.Reference:4.4 - Change the operation and revisit the affected construction
 
@@ -243,7 +255,7 @@ The following sources inform both the methods and their organization.
 | --- | --- |
 | Blackwell and Green's [Cognitive Dimensions account](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf), especially activities and notation/environment distinctions | This historical framework makes the operation being assessed and design trade-offs discussable. NOT.1 and NOT.7 connect those observations to a construction and a comparison. A list of desirable dimensions alone does not decide a redesign. |
 | [NotaScope](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf) and the [2024 Programming User Experience method](https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf) | Matched expression galleries and structured expert observations can expose design differences. The metrics and the small expert study support comparisons within their respective scopes. Neither supplies a universal measure of understanding. |
-| Formal expression, binding and graphical-reasoning sources in NOT.2–.4, including Macbeth, Dutilh Novaes and Piedeleu/Zanasi | Their contributions make the permitted manipulations and the reader's reasoning operations explicit. The synthesis allows syntax and spatial arrangement to support reasoning while requiring the interpretation and applicable rule. A resemblance between drawings alone supplies neither. |
+| Expression rules, binding and graphical reasoning in NOT.2–.4 | Use Dutilh Novaes on how the arrangement of signs enters reading and on practice with external aids. Macbeth shows how to reason through inscriptions. Piedeleu and Zanasi give rules for composing and interpreting a class of diagrams. To justify a particular manipulation, establish the applicable rule and interpretation. |
 | [Bidirectional programming](https://janis-voigtlaender.eu/papers/ThreeComplementaryApproachesToBidirectionalProgramming.pdf) and [partial states](https://link.springer.com/chapter/10.1007/978-3-032-22723-2_2) | These constructions expose information loss, retained complements and different meanings of an update. NOT.5–.6 adapt those questions to coordinated representations; automatic two-way copying is inadequate when a target edit is ambiguous or conflicts with a retained condition. |
 | Ainsworth's [DeFT account](https://www.inf.ufpr.br/alexd/REPRESENTACOES_EXTERNAS/Ainsworth_2006.pdf) and the [recent meta-analysis of multiple representations](https://link.springer.com/article/10.1007/s10648-024-09958-y) | Complementary forms can constrain interpretation and support different operations, but coordination and preparation cost matter. These contributions support a conditional choice of several forms, not an assertion that adding forms always improves learning. |
 | Solkattu, Takadimi, movement-notation and auditory-notation sources compared in NOT.8 | Different conventions reveal the importance of temporal reference, segmentation and the distinction between a score and its realization. The synthesis keeps the different meanings these conventions assign to syllables, gestures and silences. |
@@ -274,7 +286,7 @@ The [Suite Reference (Foundational)](https://github.com/ailev/FPF/blob/main/DPFs
 
 **Use this when** you are choosing or designing a notation and cannot yet say what its users must be able to express, recognize or do with an expression. A candidate may name all the right objects while hiding their order, dependence or duration. Another may express the distinction but make a frequent change require rebuilding the whole description.
 
-Begin with a piece of work the user must perform with the notation, such as composing operations, tracing a dependency or performing a sequence. If the user needs a value, ask whether cases that look alike can require different values. If the user needs a workable action, look for one they can take across all cases that look alike. The proposed expressions and the knowledge available to their reader may already suffice.
+Start from the user's work. If the operation is unclear, compare how two similar entries arose and what the user might need to do with each. Which difference could change the next step? Which cases would look alike to the user? For an exact answer, check whether it could differ within such a group. If any one acceptable action will do, find one the user can take throughout the group. If the user must be free to choose later, preserve the means to identify and take each promised option. The proposed expressions and the knowledge available to their reader may already suffice.
 
 The reader needs enough knowledge of the practice to explain why the cases differ and what a useful result would be. The designer can supply that knowledge or obtain the needed distinctions and inferences from a collaborator or an established source.
 
@@ -306,7 +318,11 @@ A list of concepts leaves the work underdetermined. The same concepts can enter 
 
 Describe what the user starts with, what they do and what they need to obtain. Prefer a question such as “after exchanging these two operations, what changes in the result?” to an aim such as “make the notation intuitive”. The former exposes what an expression must support.
 
-Specify the preparation and access on which the operation relies. A mathematician may use established algebraic conventions; a performer may recognize a learned gesture; a program may receive only serialized text. An AI agent's access to a rendered page, a text extraction and an editor's internal structure are different conditions. Include the context the intended user can access.
+Specify the preparation and access on which the operation relies. A mathematician may use established algebraic conventions. A performer may recognize a learned gesture. A program may receive only serialized text. What can an AI agent inspect? A rendered page, extracted text and an editor's internal structure can expose different relations. Include the context the intended user can access.
+
+**What if the operation is still unclear?** Follow the work to a point where someone has to decide how to continue. If there are no entries yet, make a first sketch of the available information and the possible next moves. Regroup the entries by how they were obtained, by what they concern or by what would change them. What can you answer now that the original arrangement left unclear? Which comparison, substitution or return to an earlier step made a difference? Try a different grouping on the same evidence. If it supports another conclusion, check the competing groupings against the work that produced the entries. Obtain any missing premise from the subject. Where the author can choose, mark the choice and show what would change under the alternative.
+
+Give the next reader the means to perform the operation. If finding the grouping is their task, keep the original entries available for a first attempt before showing the comparison.
 
 One operation can settle a commission limited to that use. For a family of uses, trace each promised use to the distinctions and reading rule it needs. A composition or decoding rule can cover an entire family of expressions. Use contrasting cases when they help uncover a requirement or test a disputed distinction. For a shared expression, vary a local part while keeping the proposed summary fixed. Can another reader still recover the needed effect on their part or on the whole? When several readers can edit the expression, determine which choices they can make separately and which must identify the same item, revision or agreed change. One argument about the shared convention can cover several uses.
 
@@ -314,7 +330,11 @@ One operation can settle a commission limited to that use. For a family of uses,
 
 Start with what the reader must obtain. For an exact answer, see whether two possible situations can give different answers. If the answer is fixed by what the reader already knows, the same expression may serve the entire group. Two arrangements of the same components can have different outputs. Two performances with the same starting times can have different sustained intervals. For a choice of any acceptable action, consider the alternatives that the reader would still group together and the actions each permits.
 
-Try the proposed notation with the context available at the moment of use. For an exact answer, indistinguishable situations with different answers reveal a loss. For one guaranteed action, look for an action that works across the whole group. Three possible editions might allow {A,B}, {B,C} and {A,C}. Every pair allows an action, while no action serves all three. If the work needs this choice, add a distinguishing reference, an accessible query or a reading rule backed by subject knowledge. A context that already identifies an applicable action can be sufficient. [NOT.5:4.4](#not544---expose-distinctions-the-target-collapses) gives the corresponding test when translating an expression.
+Try the proposed notation with the context available at the moment of use. The reader has to work from the same evidence in all the situations they cannot tell apart. Different required answers within that group reveal a loss. If any one acceptable action will do, look for one the reader can take throughout the group. Three possible editions might allow {A,B}, {B,C} and {A,C}. Every pair allows an action, while no action serves all three.
+
+**Who gets to choose?** If the reader must know all the options, the set itself is the exact answer. One common action could conceal a lost alternative. For a promise of free choice, check each option the reader is entitled to take. Can the reader tell when it applies? Using the available signs and controls, can they carry it out in a way that works throughout the group? If the choice comes after an edit, use what will still be available then.
+
+When a needed distinction is missing, add a distinguishing reference, an accessible query or a reading rule backed by subject knowledge. If the context already supplies what the reader needs, the expression can stay as it is. [NOT.5:4.4](#not544---expose-distinctions-the-target-collapses) gives the corresponding test when translating an expression.
 
 Conversely, two visibly different cases may be interchangeable for the present operation. Keep their shared representation if that simplification preserves the needed result. The question determines which differences matter.
 
@@ -346,7 +366,9 @@ An expert walkthrough can establish an explicit loss or a useful candidate chang
 
 Compare candidate notations on the selected operations under comparable conditions. Look for a practical trade-off: a shared definition may make one update cheap while requiring the reader to follow references; expanded expressions may be easy to read locally while repeating changes in several places.
 
-Keep both alternatives when they serve different necessary operations and the correspondence between them can be maintained. NOT.6 develops that arrangement. For a choice among alternatives, compare only characteristics that affect the work and state the selection criterion. A simple contrast can settle the local choice: one notation loses an answer that the other preserves.
+**Would one form suffice?** Try the required operations with each form alone. Try them together where one supplies something the other lacks. Can the reader move between corresponding parts when needed, including after a change? Keep both with a usable correspondence if only the combination supports the work ([NOT.6 §§4.3–4.5](#not643---construct-the-relations-that-let-results-be-combined)). When one form already suffices, what would the second add? Weigh that gain against the cost of adopting it, moving between forms and keeping them in agreement.
+
+State what will decide the choice and compare the alternatives on the characteristics that matter for it. One contrast can settle a local choice when only one candidate preserves a required answer and meets the other requirements.
 
 Another designer can reuse a documented observation when the notation, operation and working conditions still match. To compare two admitted profiles under a declared comparator, use A.19.CPM. A.19.SelectorMechanism governs selecting a set from those results. One notation may make a needed expression easier to read while another makes its next alteration easier to perform. Establish each advantage in the intended work. If the effort for one operation is still unknown and could change the ordering, indicate what remains open. Whoever holds the choice can use an established trade-off to select a notation for the intended work, or retain both for their different uses. A trade-off vocabulary helps identify what to examine. Ground a claim about the reader’s ability in evidence of the operation under its intended conditions.
 
@@ -354,9 +376,11 @@ Trying a candidate can reveal that the original question was incomplete. Revise 
 
 #### NOT.1:4.6 - Retain the decision at the scale needed for the next construction
 
-State the operation to support, the distinction it needs, how a candidate carries it and the burden or unresolved choice that remains. A short explanation beside the candidate can suffice. Keep a contrasting pair when it exposes a lost distinction or helps a reader learn how to check for one.
+State the operation to support, the distinction it needs, how a candidate carries it and the burden or unresolved choice that remains. A short explanation beside the candidate can suffice.
 
-Stop when the next notation construction or choice is clear enough to undertake. Detailed expression formation, interpretation and transformation can then be developed where needed. Revisit the design when a new use requires another distinction.
+Keep the contrasting cases needed to construct, teach or revise the rule. A pair can show why two answers must differ. To show why no single action will do, keep the argument or enough cases to rule out every option. Before dropping a case, try the remaining group. If an action would then work throughout, the case matters to the argument (§4.2).
+
+Stop when the next notation construction or choice is clear enough to undertake. Detailed expression formation, interpretation and transformation can then be developed where needed. Reopen the affected choice when the operation, the distinctions it needs or the conditions for using the notation change. Even for the same operation, could the reader still find the distinction with the means now available?
 
 ### NOT.1:5 - Archetypal Grounding
 
@@ -383,9 +407,11 @@ A notation for a sequence of signals lists their starting times in units of a sh
 
 For the question “when should each signal begin?”, the list `0, 2` suffices. For “is a signal active at time 1.5?”, it does not: the answer is no for A and yes for B. The omitted duration now changes the answer.
 
-Try pairs of `(start, duration)`. Sequence A becomes `(0, 1), (2, 1)`; B becomes `(0, 2), (2, 2)`. The reader adds duration to start and compares 1.5 with the resulting interval. This exposes the needed difference with one simple convention. A timeline with interval bars might make repeated overlap questions easier; the pair notation is easier to transmit as plain text. Their comparative value depends on the operation and access.
+Try pairs of `(start, duration)`. Sequence A becomes `(0, 1), (2, 1)` and B becomes `(0, 2), (2, 2)`. Add each duration to its start and check whether 1.5 falls within the interval. A timeline with interval bars might help with repeated overlap questions. If a text channel strips the spaces that align the bars with the time scale, the pairs still convey the intervals. Check the possible reading advantage of the bars before keeping both forms.
 
-If a performer's action determines the duration later, retain that unresolved value and identify which questions remain answerable. Suppose the first signal's duration is still to be chosen between 1 and 2. Write `(0, d)` with `d in {1, 2}, not yet chosen`. In either permitted case the signal is active at 0.5; at 1.5 the answer remains unresolved. Choosing `d = 2` makes the latter answer yes. The starting-time question remains answerable throughout. The notation must keep that choice open until the work settles it. Temporal and embodied notation design in NOT.8 develops such cases beyond this elementary timing example.
+If a performer's action determines the duration later, retain that unresolved value and identify which questions remain answerable. Suppose the first signal's duration is still to be chosen between 1 and 2. Write `(0, d)` with `d in {1, 2}, not yet chosen`. In either case the signal is active at 0.5. At 1.5 the answer remains open. Choosing `d = 2` makes the latter answer yes. The starting-time question remains answerable throughout.
+
+What if the performer can see both values but the playback device always stops the signal after one pulse? If the performer chooses before playback, give them a duration control and check both settings. If they can decide during the first pulse, check how late the device can still act on their choice. Use [NOT.8 §4.4](#not844---construct-the-readers-route-through-the-expression) to check how much time is available to act.
 
 ### NOT.1:6 - Bias-Annotation
 
@@ -398,11 +424,12 @@ A successful notation for one audience can require unavailable preparation in an
 Use these questions to examine the design decision when its adequacy matters.
 
 - Can the intended user identify the working operation, its starting information and the result they need?
-- Which lost difference would change the exact answer or leave the reader's choices without a common acceptable action? If the cases can safely share an expression, what establishes that for the intended use?
+- Which differences would change the required answer, including the set of options if the reader needs them all? If any one acceptable action will do, which action works throughout each group of cases the reader cannot tell apart?
+- Which choices belong to the reader? Can they recognize and exercise each option in time? What allows different cases to share an expression?
 - Is the necessary information available in the expression, its declared conventions or an accessible interaction?
 - For this task, can the intended reader use the expression and, if needed, change it? For a promise of reuse, how does the reading or editing rule cover the admitted family?
 - Are the subject knowledge and reader preparation needed for that use recoverable?
-- Does the next construction follow from the decision, with remaining uncertainty and displaced work visible where they matter?
+- Is it clear what to construct next, what remains uncertain and who takes on extra work? What would another designer need to check or revise the decision?
 
 ### NOT.1:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -434,12 +461,14 @@ The method derives a notation requirement from the work the expression must supp
 | --- | --- |
 | Blackwell and Green, [Cognitive Dimensions of Notations](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf), historical foundation, especially the activity and system analysis sections | Adopt analysis relative to activity, notation, environment and medium. The method uses concrete operations to expose costs and trade-offs. It retains the source's warning that the dimensions are not a checklist yielding a universally best notation. |
 | Brazauskas and Blackwell, [PUX Explorer](https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf), PPIG 2024, §§2, 4.2 and 6 | Adapt the co-development of design problem and solution and the activity/experience comparison. Its study involved six specialist music-notation researchers. This supports a design aid at that scope, not general performance gains. Its trade-off weights were assigned from textual descriptions; they are not measured universal effects and are not imported here as quality scales. |
-| Ross and colleagues, [Affordances of Sketched Notations for Multimodal UI Design and Development Tools](https://arxiv.org/abs/2508.09342), 2025 preprint, abstract-level contribution | Retain the distinction between isolated-symbol recognition and interpretation of a whole contextual sketch in AI-assisted work. The abstract motivates checking the receiving context. It does not establish a general advantage of a particular design or interpreter. |
-| Kruchten, McNutt and McGuffin, [Metrics-Based Evaluation and Comparison of Visualization Notations](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf), IEEE VIS 2023, §§3–4 | Reuse matched examples and their metrics to locate differences for closer reading when comparing working notations. The method assumes expressions implementing the shared tasks. Its metrics do not capture the whole user experience or supply a universally best notation. |
+| Ross and colleagues, [Affordances of Sketched Notations for Multimodal UI Design and Development Tools](https://arxiv.org/abs/2508.09342), preprint abstract. [VL/HCC 2025, pp. 314–324](https://doi.org/10.1109/VL-HCC65237.2025.00042) | Retain the distinction between isolated-symbol recognition and interpretation of a whole contextual sketch in AI-assisted work. The abstract motivates checking the receiving context. It does not establish a general advantage of a particular design or interpreter. |
+| Kruchten, McNutt and McGuffin, [Metrics-Based Evaluation and Comparison of Visualization Notations](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf), IEEE VIS 2023, §§3–4 and [gallery limitations, PDF p. 9](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf#page=9) | Reuse matched examples and their metrics to locate differences for closer reading when comparing working notations. The method assumes expressions implementing the shared tasks. Its metrics do not capture the whole user experience or supply a universally best notation. |
 
-**Choosing the design move.** When the needed distinction is still unknown, look for indistinguishable cases whose required answer or collectively available actions reveal the loss. A gallery-based comparison already needs expressions that implement chosen tasks; preparing that gallery cannot replace discovering the missing task or distinction. Once several viable notations support a stable family of work, a shared set of examples becomes useful: compare the same readings and edits, use metrics to find costly cases, then inspect those cases. Preparing that comparison takes additional work but can expose repeated-change burdens hidden by one successful example. Reopen the small comparison when that broader burden could change the choice; NOT.7 develops the corresponding redesign. Cognitive Dimensions and PUX can also help discover or reformulate the operations to compare.
+**Choosing the design move.** Cognitive Dimensions and PUX can suggest another activity to try. In §4.1 use the work to find a particular operation within that activity. What could someone do after grouping the entries one way that they could no longer do after grouping them another way? In §4.2 the answer can turn on one missing option even when both arrangements allow a successful next move.
 
-This method adapts those sources to construct requirements from contrasting cases, as illustrated by the function pipeline and signal durations. The method connects notation design to available FPF representation, extraction and problem-development methods.
+A gallery of matched examples lets us look for repeated costs once we know which tasks the examples must support. What work would disappear from the comparison if we kept only tasks already expressed in every notation? Account for that difference before using the gallery. Building it takes work, but it can expose repeated editing costs hidden by a single success. [NOT.7 §4.5](#not745---compare-the-same-operation-and-the-burden-it-moves) shows how to investigate the remaining trade-offs when a single contrast leaves the choice open.
+
+Here we use these comparisons to decide what a notation must support. In §5 the missing order prevents a calculation, while a duration can remain open for some questions. When the question is what a prepared reader recovers, use C.2.8. If trying the notation changes the question itself, use C.40.CD.
 
 ### NOT.1:12 - Relations
 
@@ -533,7 +562,7 @@ Formation rules establish a permitted expression. Whether its described mathemat
 
 #### NOT.2:4.5 - Construct and read the cases that challenge the rule
 
-Build the intended expression from the declared parts. Recover its grouping, resolve the references and identify the component boundaries. Then perform the required operation with the supplied interpretation.
+Read a finite nested expression from the outside in. Find the constructor that governs the whole expression using the grouping and precedence rules. Locate its operands. For each operand, pass on the declarations that apply in that position, including any hiding of earlier names. Repeat inside each operand until you reach elementary expressions. Resolve each reference where it occurs. Reassemble what you found and compare it with the intended structure. If the rules still allow several readings, retain the alternatives that can affect the operation. For a shared or cyclic structure, use the connection rule in §4.4. For the converse task, start with the intended references and build outwards from the parts. Mark grouping or qualify a name where the reader could recover the wrong structure. Read the completed expression under the agreed rules and perform the proposed operation on it.
 
 Establish that the formation and reading rules cover the expressions the user must handle. A contrast can expose a mistaken rule where an alternative reading would change the result. Depending on the chosen construction, change the grouping, reuse a name inside another scope, exchange two ports or introduce a shared component. Select the challenge because its interpretation can change the result.
 
@@ -653,7 +682,7 @@ Different graphical presentations or local names can express the same constructi
 | Gheri and Popescu, [A Formalized General Theory of Syntax with Bindings](https://www.andreipopescu.uk/papers/bindings.pdf), §2 | Constructors alone leave binding positions undecided. Sections :4.1/.3 add the required binding rules; :5.1 works the sum and capture contrast. The source's alpha-equivalence, freshness and substitution theory supports formal development when needed. |
 | Piedeleu and Zanasi, [An Introduction to String Diagrams for Computer Scientists](https://arxiv.org/abs/2305.08768), §2 | Sections :4.2/.4 use typed, ordered interfaces and drawing equivalence under stated equations; :5.2 shows why the same numeric type does not distinguish the two ports’ roles. Symmetric monoidal categories supply one mathematical class of schemes. |
 | Wehmeier, [Binding in classical and dynamic predicate logic](https://link.springer.com/article/10.1007/s10849-026-09472-0), 2026, introduction and §2 | Shared surface syntax can have different semantic binding behaviour. Section :4.3 therefore selects a resolution policy that fits the interpretation. That policy can differ from nearest lexical binding. |
-| Dutilh Novaes, [Formal Languages in Logic](https://doi.org/10.1017/CBO9781139108010), 2012, pp. 53-54 and §5.2.1, historical foundation | Keep diagrammatic formation and work with external inscriptions among the available choices in :4.2/.6. This counters selecting textual syntax merely because it has explicit rules. The resulting convention still has to support the reader's operation; explicitness alone establishes no learning advantage. |
+| Dutilh Novaes, [Towards a Practice-based Philosophy of Logic](https://journals.openedition.org/philosophiascientiae/pdf/719#page=16), 2012, pp. 85–86, historical foundation | A convention can tell readers in what order to scan marks or which spatial relations to read. Consider both when choosing how to express a grouping or connection (§§4.2, 4.6). To tell which drawings form valid expressions, supply the formation rules, as in the diagram calculus above. |
 | Zwaan and van Antwerpen, [Scope Graphs: The Story so Far](https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.EVCS.2023.32), 2023, §§1–2 and 5 | Scopes, references and declarations can be related by paths with visibility and precedence policies. This is a developed alternative when static name resolution crosses nonlexical boundaries. Its expressiveness and execution costs remain relevant. |
 
 **Choosing the rule design.** Retain familiar conventions when they already determine the needed grouping, reference and connection. A constructor list or an implicit layout is cheaper to state, but the sum and ratio cases show the price when it leaves two consequential readings. For that local difficulty, add the missing scope, delimiter or operand role and try the changed expression. This costs more signs or conventions to learn, while preserving a first use through a legend and worked construction.
@@ -731,7 +760,7 @@ For the parts used by the question, specify what they denote or instruct and how
 
 Give the interpretation of a compound expression in terms that permit its use. For a compositional mathematical scheme, interpret the parts and then apply the corresponding operation to their interpretations. MATH.5 and MATH.18 develop that construction and its preservation questions. When context contributes to interpretation, include the relevant context among the inputs.
 
-If the expression admits alternatives or has an unresolved part, specify what can still be concluded. A reader may be able to obtain a common consequence across the alternatives. Another question may have to wait for the missing information. Preserve that distinction instead of silently completing the expression.
+**When can the reader stop early?** Keep the observations already made. Allow every reading of the observed parts and every completion of missing or unread parts consistent with those observations and the rules. Use a bound, a logical implication or the composition rule to find what they settle together. For an exact answer there must be at least one such completion and all must give that answer. For a decision it can suffice that one available action works throughout. If no completion fits, revisit the inputs or the interpretation. If the required answers conflict or the acceptable actions have no common member, compare the completions that make the difference. Inspect what can distinguish them and repeat. If no such evidence is available, give the common consequences and leave the stronger question open.
 
 #### NOT.3:4.3 - Construct the reading operations
 
@@ -739,7 +768,11 @@ Show how the intended reader moves from the expression and available inputs to t
 
 For a formula, this can mean resolving a parameter, evaluating selected subexpressions and combining their values. For a diagram, it can mean identifying a boundary, following the admitted connections and applying the corresponding inference. For a performed notation, it can mean recognizing a cue and executing a learned action. Choose operations that the reader can perform under the stated conditions.
 
-Keep the reasoning behind a manipulation available at the level required by the work. A rule may be applied fluently after training, while changing the rule requires understanding what it preserves. NOT.4 develops expression transformations; B.5.RC and B.5.RA help recover an unfamiliar construction or argument when that is the missing contribution.
+Before omitting the rest, check what reading it would do. An acquisition, notification or required check can still matter after the value is known. If a reading changes what the next one will encounter, follow the permitted execution order and compare the effects too (CMP.12, MMP.22 §4.3).
+
+**What reasoning can I recover?** Start with the conclusion. Find which premises and rules would license each step. Carry the same earlier choices through all the steps that depend on them. An assumption made inside one alternative can justify a step there. Outside that branch, keep the conclusion conditional until you can establish the assumption, justify the conclusion independently or cover every other possible branch with grounds for the same conclusion. To revise a premise, retrace the dependent steps and seek another surviving justification before withdrawing the conclusion (§5.1). See [C.39.SC §4.3](https://fpf.tools/C.39.SC:4.3) for connected steps and [§4.4](https://fpf.tools/C.39.SC:4.4) for results from several branches.
+
+If several arguments fit, give what each would warrant. To attribute a route to a participant, look for a record that distinguishes the routes at the point of choice. Which alternatives were still live then? For an earlier proposal, check whether it had been set aside and whether anything brought it back before the choice. Ask what the participant then had to find and what the notation or someone else had supplied. [A.6.3.RT.OE.LR §4.1](https://fpf.tools/A.6.3.RT.OE.LR:4.1) develops the reconstruction. B.5.RC and B.5.RA help with unfamiliar constructions and arguments. A trained reader may use a rule fluently. To change it, establish what it preserves (NOT.4).
 
 If a mathematical interpretation leaves the required obtaining procedure unavailable, name that remaining problem. CMP.12 constructs effective evaluation when the expression's operations admit it; other CMP methods can help construct the needed algorithm. Denotation alone does not establish computability or affordability. For a human reading or a trained perceptual operation, establish that the intended reader has the necessary capability and access.
 
@@ -790,6 +823,8 @@ The two reading routes expose a choice about obtaining the answer. They agree on
 
 With P false and the values of Q and R not supplied, the whole expression is still false. A request for every intermediate value still needs those missing inputs.
 
+Now let P, Q and R all be true. Either inner operator gives a true result. Withdraw the evidence for Q. With inner `ANY`, P and R still justify the conclusion. With inner `ALL`, we need grounds for Q too. Even a record of the first expression and its true result would leave open whether the reader inspected R. A trace of the tests actually made could settle that question.
+
 #### NOT.3:5.2 - Recover what an interval notation means before using it
 
 A signal plan contains the pair `(2, 4)`. The notation designer must say whether the second component is an ending time or a duration. Under the first interpretation, the planned active interval is `[2, 4)`; under the second it is `[2, 6)`. Half-open intervals include their start and exclude their end.
@@ -814,6 +849,7 @@ When the interpretation needs checking, ask the following questions at the scope
 - Do the used parts, their composition and relevant context have an interpretation?
 - Can the intended reader identify and perform the indispensable reading operations, or locate the missing input or capability?
 - For a reading procedure, do its rules and available premises justify the promised result? For an account of what a reader actually recovered, which indispensable inferences did that reader make with the available help?
+- If a premise is withdrawn, which conclusions still follow? What distinguishes the argument offered now from the one used on the occasion?
 - Does a consequential change lead to the corresponding new result or to a located interpretation question?
 - If several routes are offered, is their agreement or difference established for the observations the user needs?
 
@@ -846,7 +882,7 @@ Several useful readings may expose the same structure differently. Choosing amon
 | Source and contribution | Adoption and limit |
 | --- | --- |
 | Macbeth, [Seeing How It Goes: Paper-and-Pencil Reasoning in Mathematical Practice](https://doi.org/10.1093/philmat/nkr006), 2011, opening discussion and treatment of Peirce's alpha graphs, historical foundation | Adopt the distinction between recording an answer and working through signs to obtain or expose reasoning. Her different readings of a graph motivate retaining useful reading routes. Their mathematical case does not establish equal accessibility to every reader. |
-| Dutilh Novaes, [Formal Languages in Logic](https://doi.org/10.1017/CBO9781139108010), 2012, §5.2, historical foundation | Adapt attention to the operations people perform with external inscriptions and the preparation those operations require. Treat the cited human studies at their studied scope; no general learning gain or cross-agent equivalence follows here. |
+| Dutilh Novaes, [Mathematical Reasoning and External Symbolic Systems](https://logiqueetanalyse.be/archive/issues221-224/221/04dutilh.pdf#page=7), 2013, pp. 51–52 and [p. 58, note 24](https://logiqueetanalyse.be/archive/issues221-224/221/04dutilh.pdf#page=14), historical foundation | Practice with a physical abacus precedes mental use in the account of *anzan*. Place value can ease calculation with symbols. Other systems allow calculation too. Ask what the user can do with the signs and what preparation that takes. A learning advantage or transfer to another kind of agent needs separate evidence. |
 | Piedeleu and Zanasi, [An Introduction to String Diagrams for Computer Scientists](https://arxiv.org/abs/2305.08768), mathematical syntax/semantics account | Use compositional interpretation when the notation and target operations admit it: the whole interpretation follows the specified combination of parts. This offers a formal alternative to a merely demonstrated reading. The required obtaining procedure and the reader's access still depend on the intended use. |
 
 **Choice between approaches.** If a known formal interpretation and an available evaluator already answer the question, use them. When the difficulty is obtaining the consequence from a new notation, the present method supplies that route and locates its tacit requirements. A trained reading can be useful before a full formal calculus exists; a broader preservation or automation claim can justify constructing that calculus through the mathematical and computational suppliers.
@@ -907,9 +943,9 @@ A visually simpler expression can hide a necessary distinction. Reusing a name c
 
 Identify the expression, its interpretation and the next operation that should become easier. The aim may be to see a shared construction, carry out an inference, change one definition, or recover a step in a sequence. A shorter expression is useful only insofar as it helps such work.
 
-State what must remain obtainable. A numeric value, a sequence of actions, the identity of a shared component and an explanation of intermediate steps are different demands. Retain the distinctions the question requires. If users need both a compact result and the derivation, keep the derivation available rather than assuming the result reconstructs it.
+What does the next user have to recover or do? Distinguish obtaining a value from recovering how it was obtained. If someone must change a shared part later, preserve which occurrences depend on that part even when the current values agree.
 
-For a computation or action description, include the effects that matter: taking two measurements can give different inputs from using one measured value twice. CMP.12 develops the corresponding execution-preservation question. A purely mathematical reading may require only equality of values under its stated interpretation.
+If the expression directs work, check what will actually happen. Reusing the result of an operation can suppress another occurrence of that work. Compare the inputs, observations and effects required on each occasion (§5.1). CMP.12 develops the corresponding question for execution. For a purely mathematical reading, equality of values under the stated interpretation may suffice.
 
 #### NOT.4:4.2 - Build a rule from the structure causing the difficulty
 
@@ -917,7 +953,7 @@ Follow the difficult reading or edit and locate the expression structure respons
 
 Describe the matched form and its replacement, including which parts may vary. Preserve the surrounding expression and the connections through which it uses the replaced part. A diagram rule needs the relevant input and output places, not only similar-looking boxes. NOT.2 supplies those structural distinctions.
 
-Introduce a name with a scope that reaches the intended occurrences. If extracting a repeated part, check that its inputs still refer to the same things at the definition. Within a sum you can instead pass the local index as an argument. Choose a fresh name, or rename conflicting bound occurrences consistently, when the new scope would otherwise change an existing reference.
+Where can you define a repeated expression once? Trace each input to its binding at each use. Choose a scope that reaches those uses and a place where the definition gets the right inputs each time it is evaluated. If a local input varies, you can keep the definition within that input’s scope so the value is computed afresh there. To move the definition outside, pass the input at each use if the notation allows it. To avoid capturing a reference, choose a fresh name or rename a conflicting declaration together with just the occurrences it binds. Check separately which evaluations can share a result (§5.1).
 
 For a growing rule family, construct several candidates and reuse previously established laws. Automatic enumeration or an AI proposal can help generate candidates. For each rule you use, establish why it holds under the interpretation or use a derivation from established rules. The search and validation algorithms belong to the applicable computational methods; this method determines the notation operation they must realize.
 
@@ -925,9 +961,23 @@ For a growing rule family, construct several candidates and reuse previously est
 
 Interpret the matched form and the replacement under the same allowed inputs and context. Follow the meaning of their parts and composition far enough to obtain the required agreement. Use a known law where its premises hold; derive the missing law when that is the unresolved mathematical contribution. MATH.17 and MATH.18 supply operations-on-operations and interpretation reasoning.
 
-Check the conditions the proposed rule uses. Freshness of a name matters for introducing a binding; defined division matters for cancellation; an ordered boundary matters for a diagram connection. For a rule such as `x/x -> 1` over real numbers, `x != 0` is necessary. A condition established inside one branch remains local to that branch.
+Where did you establish each condition of the rule? At each occurrence check what the names refer to, whether both operations are defined and which connections must retain their order. If a condition follows from taking a branch, use it only where that branch is known to hold (§§5.1, 5.3–5.4).
 
-When replacement may occur inside a larger expression, show that the relevant enclosing constructors respect the chosen agreement. If the rule preserves a final value but changes an intermediate observation used outside the replaced part, restrict the replacement or retain that observation. A local equality under one assumption is not permission to merge every occurrence of the same printed term.
+**May I replace this part here?** Start with the use of the whole expression. Follow it inwards. Which values, references, effects and conditions does each enclosing operation need from its parts? Work back out. Show that the replacement supplies what the immediate operation needs, so its result still meets the next demand. Repeat to the outside. A difference hidden by this particular enclosure can be harmless here. A reusable rule needs the argument for every enclosure it admits.
+
+For a shared part, follow all its uses together. Replacing two reads by one can change their relation even when either read alone gives an admissible value. For a loop, show that the needed agreement holds at entry, survives each pass and supports the same required exits and effects. Include termination when the work depends on it.
+
+**May I leave a repeated correction until the end?** Compare correcting before every step and once at the end with correcting only at the end. Take a correction `N` that can be made whenever proposed and leaves a corrected record unchanged. Give both runs the same finite sequence of instructions. Each step `f` includes its inputs and has a definite outcome on a given record. We require the same availability of each step and the same final corrected record. For now, nobody uses an intermediate display or depends on a separate effect.
+
+Start from the admitted records. Include the records reachable by the steps and corrections, continuing from the new records too. For every such `x` and every proposed `f`, check that the step is permitted and feasible on `x` exactly when it is on `N(x)`. If the user must distinguish a refusal from a practical obstacle, compare those verdicts separately. Wherever the step is available require
+
+`N(f(x)) = N(f(N(x)))`.
+
+If we may start at any of these records, try any instruction and stop after one step, the comparison itself proves necessity. For sufficiency consider any two records with the same corrected form. Both agree with that form on step availability. After the same available step their results correct to the result of acting on that form and correcting again. Inserting the correction itself leaves the agreement intact. Repeating the argument proves it for any finite sequence. We can even omit some intermediate corrections and keep others (§5.5).
+
+**What if only certain sequences occur?** A failing test outside the promised work need not matter. Start both runs at each admitted start. Advance the records together through each permitted next instruction, correcting at the proposed places in one run. Compare the required verdicts on the way and the corrected records at every possible finish. Carry each reachable pair forward with its remaining instructions. A difference at a compulsory intermediate step may disappear before the first permitted finish.
+
+If a participant chooses the next operation, include the observations and alternatives they need at that point. Can they still recognise the choice, act in time and obtain the required effects? Follow every choice the work leaves open (§5.5, NOT.8 §4.4). To design a different operation on a summary, use NOT.5 §4.4.
 
 For a single bounded use, a direct derivation can suffice. For every expression in a family, establish the corresponding general argument. A separating case can refute the proposed rule; agreement on examples alone establishes a family-wide law only if the examples cover the family. Choose additional checking when uncertainty about the rule can change its permitted use.
 
@@ -935,13 +985,17 @@ For a single bounded use, a direct derivation can suffice. For every expression 
 
 For a commission to construct a transformation rule, establish what may be replaced and why the replacement preserves the required consequence in every admitted context. To deliver a transformed expression, match the rule to the selected expression, instantiate its varying parts, satisfy its side conditions and reconnect the replacement to its surroundings. Carry out the reading or edit as well when it is part of the commission.
 
-For a claim about the work saved, compare the relevant operations before and after. A named definition can remove repeated edits while adding reference-following. An expanded derivation can be longer while making a missing inference accessible. Preserve both forms when they serve different needed operations; NOT.6 develops their maintained correspondence.
+For a claim about the work saved, compare the relevant operations before and after. A named definition can remove repeated edits while adding reference-following. An expanded derivation can be longer while making a missing inference accessible. If only the combination supports all the required operations, keep both forms and make the connections usable through the intended changes (NOT.6). If one form suffices, compare the gain from the second with the cost of adopting it, switching between forms and maintaining their correspondence ([NOT.1 §4.5](#not145---compare-the-work-enabled-and-the-work-displaced)).
 
 If the new form loses information needed to continue, restore that information or narrow the claim to the uses it still supports. Retaining a link to a derivation or an expandable definition can be enough.
 
 #### NOT.4:4.5 - Challenge the condition most likely to fail in reuse
 
-If reuse is intended, identify a binding, assumption, input class or observation whose change could affect it. Derive what the rule still preserves and where its grounds cease to apply. A boundary case can expose a lost condition, as with the changed bindings and local assumptions in :5.1 and :5.3. A derivation that already covers the promised range can settle the question directly.
+If reuse is intended, vary a binding, assumption, input class or observation that might affect the result. Derive what the rule still preserves and where its grounds cease to apply (§§5.1, 5.3). A derivation that covers the promised range can settle the question directly.
+
+**How much must I keep between steps?** Suppose the records and possible instructions form finite sets, each available step has a definite successor, and the record must suffice on its own for any finite continuation. Group records by the corrected result due if we stop now. For each instruction split a group if its members give different required verdicts, differ in availability or lead on success to different groups. Repeat with the finer groups until none splits. Only finitely many splits are possible.
+
+Each separation has a witness. Stop now, try one instruction, or follow that instruction by the test that already distinguished the successor groups. Thus no two surviving groups can share a mark for this task. Conversely, a group determines the report, the required verdicts and the next group for each available step. Keep one mark per group if the user can assign and update it in time. With other evidence or a narrower choice of continuations fewer marks may do (§5.5, NOT.5 §§4.4–4.5).
 
 If a transformation is to run automatically, give CMP.12 the admitted expression structures, matching and replacement rules, and observations to preserve. An algorithm for repeatedly applying rules also needs a search strategy and a stopping condition. The availability of several valid rewrites does not imply that applying them in arbitrary order terminates or finds the most useful form.
 
@@ -949,7 +1003,7 @@ If a transformation is to run automatically, give CMP.12 the admitted expression
 
 Keep the rule, the conditions that matter to its use and a recoverable reason for the preserved consequence. A short explanation beside a simple rule is enough when no larger account is needed. Reopen the affected rule when its interpretation, allowed context or required observation changes.
 
-For a commission to apply the rule to one expression, an adequate transformed expression can complete the work. When committing to one form repeatedly blocks other useful transformations, retain alternatives and defer the choice. Equality saturation is one computational way to represent many equivalent forms and select from them. It requires a suitable expression theory, valid rules, a selection criterion and resource limits.
+For a commission to apply the rule to one expression, an adequate transformed expression can complete the work. When committing to one form repeatedly blocks other useful transformations, retain alternatives and defer the choice. Equality saturation is one computational way to represent many equivalent forms and select from them. It requires a suitable expression theory, valid rules, a selection criterion and resource limits. If parts perform actions, follow the effects through the selected expression. Two attractive parts may require opposite orders for the very same actions. Keep compatible orders together during selection or restrict the search to transformations that already respect the required order.
 
 Compare retained forms by the work they support, using NOT.1's comparison and NOT.7's redesign where needed.
 
@@ -959,7 +1013,9 @@ Compare retained forms by the work they support, using NOT.1's comparison and NO
 
 A reader wants to see and change the repeated construction in `(x + 1) * (x + 1)`. The expression denotes ordinary integer arithmetic with a fixed input x. Introduce a local definition: `let v = x + 1 in v * v`. Here `let` gives v the value of its defining expression within the following body.
 
-At x = 3 the original expression gives `4 * 4 = 16`; the new one first obtains v = 4 and then the same result. For any integer x, substitution of v's definition recovers the original expression, establishing the general equality under this interpretation. To change the repeated construction to x + 2, change the one definition. The new value at x = 3 is 25, and expansion shows both occurrences received that change.
+At x = 3 the original expression gives `4 * 4 = 16`. The new one first obtains v = 4 and then the same result. For any integer x, substituting v's definition recovers the original expression. To change the repeated construction to x + 2, change the one definition. At x = 3 the new value is 25. Expansion shows that both occurrences received the change.
+
+**What if the input changes within the expression?** Sum `(x + 1) * (x + 1)` for x = 1 and x = 2. One local definition suffices, as in `sum(x, 1, 2, let v = x + 1 in v * v)` (NOT.2 §5.1). The two terms use v = 2 and v = 3, giving 13 in all. Outside the sum, x would lose its local binding. If functions are available, you can instead define `f(t) = t + 1` outside and use `f(x) * f(x)` inside. The calls share a definition. Each still receives the x of its own term. Changing + 1 to + 2 in either definition changes the sum to 25.
 
 Now use a larger expression `u + (x + 1) * (x + 1)` with external inputs u = 10 and x = 3. Introducing `let u = x + 1 in u + u * u` is wrong: it turns the external u into a local reference and produces 20 instead of 26. A fresh v gives `let v = x + 1 in u + v * v`, which produces 26. The repair changes the binding choice, not the arithmetic law.
 
@@ -983,7 +1039,7 @@ This notation states cue order. If intervals, accents or bodily actions distingu
 
 For real x, consider `if x != 0 then x/x else 0`. Only the selected branch is evaluated. Within the first branch, division is defined and the quotient is 1, so the expression can become `if x != 0 then 1 else 0`.
 
-At x = 2 both expressions return 1; at x = 0 both return 0 without evaluating the quotient. More generally, the two branches cover all real inputs and give the same result in each. Replacing the whole expression by 1 would fail at zero. Replacing an unrelated occurrence of x/x outside that guarded branch would also need its own domain condition. The useful transformation follows the local assumption through its scope.
+At x = 2 both expressions return 1. At x = 0 both return 0 without evaluating the quotient. More generally, the two branches cover all real inputs and give the same result in each. Replacing the whole expression by 1 would fail at zero. Replacing an unrelated occurrence of x/x outside that guarded branch would also need its own domain condition. The useful transformation follows the local assumption through its scope. This is the scope test in §4.3.
 
 #### NOT.4:5.4 - Reconnect an ordered pair after removing two swaps
 
@@ -1000,6 +1056,14 @@ Both forms return a - b. The replacement makes the source of each subtraction in
 
 The diagram describes pure value operations, and the enclosing operation consumes only the ordered pair. That interpretation justifies this replacement in its context. Physical wire length or signal delay would be additional observations requiring a different preservation argument.
 
+#### NOT.4:5.5 - Decide when to discard part of a duration
+
+A machine log keeps elapsed minutes. The report calls for the number of whole hours in the total. Correction rounds the accumulated duration down to a whole hour. When every addition is a whole number of hours, each increases the corrected total by exactly that number. By §4.3 the clerk can round before each addition or only at the end. If the clerk must also decide at each handover whether fewer than ten minutes remain to the next full hour, a display of whole hours cannot distinguish 45 minutes from 55. Keep the minutes available at handover even though the report can wait.
+
+Now allow additions of fifteen minutes. Starting from 50 minutes and adding 15 gives one whole hour. Rounding before the addition gives zero. The single step refutes the earlier permission. If the order were to count whole hours in each session separately, the clerk could start at zero and add the whole hours of each session. Two half-hour sessions would contribute zero, while the total-duration report would show one hour.
+
+What must the clerk carry forward if the log may start at any whole minute and the clerk may add any number of fifteen-minute periods, one at a time? Keep the complete hours and the number of complete quarters in the remaining minutes. Each addition advances that count by one, carrying an hour after four. The leftover minutes stay below fifteen and never change that carry. For the same hour count, any two different quarter counts can be distinguished. Add just enough quarters to bring the larger to the next hour. The smaller still falls short. All four values can occur, so four marks suffice and fewer cannot work without further information (§4.5). The same record would be insufficient for a request to sound an alarm at the exact minute the next hour is reached. Starting at 45 or 50 minutes gives the same mark but leaves 15 or 10 minutes to go.
+
 ### NOT.4:6 - Bias-Annotation
 
 A familiar algebraic identity can be applied under a different interpretation without notice. Integer or real arithmetic, finite machine arithmetic and effectful actions can admit different replacements. Recover the interpretation that the expression uses before transferring a rule.
@@ -1015,6 +1079,8 @@ When the proposed transformation needs checking, examine the questions that bear
 - Do references, local assumptions and side conditions remain valid at each place where the rule is used?
 - Does the preservation argument cover the stated family, or is the conclusion limited to the instances examined?
 - For a commissioned expression or edit, does the result support its intended use? For a reusable rule, do its construction and grounds cover the expressions and contexts in which it may be applied?
+
+- If a repeated correction is deferred, what makes the same next steps possible and preserves the final result? Who needed an earlier observation? If information is retained between steps, what determines its next value? Which continuations actually require it?
 - If a condition essential to reuse is changed, what restricts the rule or still justifies the result? A boundary case or a derivation under the stated conditions can establish the answer.
 - Can the work stop with this result, or does a stated further use justify retaining or searching additional forms?
 
@@ -1051,10 +1117,13 @@ The retained observation determines the strength of the rule. Identifying expres
 | Willsey and colleagues, [egg: Fast and Extensible Equality Saturation](https://arxiv.org/abs/2004.03082), POPL 2021, §§2.2, 4 and 5 | Use the distinction between committing to one rewrite and retaining equivalent forms for later selection. Conditional rules and binding analysis show why syntax matching alone can be insufficient. An e-graph relies on supplied valid equations; its compact storage does not establish those equations or guarantee affordable saturation. |
 | Hou, Laddad and Hellerstein, [Towards Relational Contextual Equality Saturation](https://arxiv.org/abs/2507.11897), 2025 work in progress, §§1–3 | Retain the distinction between context-local and general equality in :4.3. The proposed contextual reasoning still has implementation and cost questions; it supplies no completed general engine here. In §5.3 cancel only where the guard ensures that the divisor is nonzero. |
 | Pal and colleagues, [Equality saturation theory exploration à la carte](https://arxiv.org/abs/2609.14527), 2026 extended preprint, §6.3.1 and §8 | Rule generation can combine guided search and LLM proposals with separate validity checks and derivability from prior rules. The study remains domain-specific; its discussion leaves conditional rule inference partly open. Plausibility alone does not establish the soundness of a generated rule system. |
+| Flatt and colleagues, [Efficient Extraction for Effectful E-Graphs](https://arxiv.org/pdf/2609.31887#page=2), 2026 preprint, §1 | Their extraction method distinguishes alternatives by the sequences of effects leading to their parts. In §4.6 check that one order works for the whole selection. The algorithm relies on its representation of effects and makes a greedy cost choice. It gives no general cheapest ordering for an arbitrary diagram. |
 
 **Choice of method.** Prefer a directed, justified manipulation when one known operation needs a better expression. An automated search that retains many forms becomes useful when early commitment repeatedly prevents later improvements and the expression theory admits such search. Equality saturation addresses that alternative. Its cost and supplied validity conditions still matter; the current [egglog scheduling tutorial](https://egraphs-good.github.io/egglog-tutorial/04-scheduling.html) shows why deriving a needed condition before expanding alternatives can avoid wasted work. Reopen the choice when the number of interacting rules or repeated uses makes the small direct route inadequate.
 
 Before rewriting, check which bindings, order, branch assumptions and port connections the surrounding expression uses.
+
+**When to correct (§§4.3, 4.5, 5.5).** Checking the present value alone misses distinctions a later operation can expose. We adapt the one-step completeness equation of Giacobazzi, Ranzato and Scozzari, [Making Abstract Interpretations Complete](https://www.math.unipd.it/~ranzato/papers/jacm00.pdf#page=14), Definition 3.2(i). They use closure operators on complete lattices and can use different ones on input and output. Here a step acts on a record we can correct again, so we use the same correction on both sides. The direct argument for finite continuations needs a repeatable correction that leaves its results fixed. It includes feasibility and separates final agreement from decisions along the way. Splitting groups takes extra work but can tell us exactly what to retain when early correction fails. Reconsider that expense when the permitted operations, intermediate observations or available records change.
 
 ### NOT.4:12 - Relations
 
@@ -1082,7 +1151,7 @@ Before rewriting, check which bindings, order, branch assumptions and port conne
 
 **Use this when** work must continue in another notation and you need to construct or repair the translation. A diagram may need a textual form, an ordered performance may need a compact score, or an expression may need a representation accepted by another reader or tool.
 
-Start with the operation the receiving notation must support. Construct its expression from the source's interpreted parts and connections, then use it to answer the source question. Look at the originals that could yield the same target expression. For a value, can it differ between two of them? For a choice, can the recipient find an action acceptable across the whole group? Retain the necessary distinction in the target, supply accessible context or specify the questions this translation supports.
+Start with the operation the receiving notation must support. Construct its expression from the source's interpreted parts and connections, then use it to answer the source question. Look at the originals that could yield the same target expression. For a value, can it differ between two of them? If any one solution will do, can the recipient carry out one that works across the whole group? If they must retain a choice, can they still recognise and exercise each promised option (§§4.3–4.4)? Retain the necessary distinction in the target, supply accessible context or specify the questions this translation supports.
 
 The first result is a usable translation with an answer-recovery procedure, or a demonstrated loss and a concrete way to repair it. Recovering a needed answer, reproducing the source expression and carrying a target edit back are different demands; choose the ones the work requires.
 
@@ -1114,7 +1183,7 @@ A target edit adds another difficulty. There may be several source changes consi
 
 #### NOT.5:4.1 - Choose what must remain possible
 
-Name the source notation, target notation and intended reader operation. Specify the source expressions admitted for this use and the context required to interpret them. A drawing may use position as meaning or only as layout; a spoken sequence may rely on a separately maintained beat. Carry the context that the question uses.
+Name the source notation, target notation and intended reader operation. Specify the source expressions admitted for this use. Which features convey meaning under the relevant conventions? What else must the reader have to interpret them? Include that context (§§5.1–5.2).
 
 Decide what the recipient must return: a value, a construction, an explanation, a reconstructed expression or a proposed change. These demands can require different information. An answer expressed in target units or names needs a way back to the source question.
 
@@ -1124,7 +1193,7 @@ If a source choice is unresolved, preserve the alternatives or the unresolved st
 
 For every kind of source part used by the operation, give its target construction. Then give a rule for translating their composition. Preserve operand order, connections, scope and reference where the interpretation uses them.
 
-Translate an expression by following its construction. For a diagram, this can mean declaring its nodes and translating each directed connection; for a sequence, translating each event while retaining its position or duration. Derive the target composite from those contributions. NOT.2 supplies the formation and reference rules; NOT.3 supplies the reading operations.
+Follow the construction of the source expression. Translate each part together with the relations that identify where it belongs. Use the composition rule to construct the whole. Check references after reassembly (§5.1). NOT.2 supplies the formation and reference rules and NOT.3 supplies the reading operations.
 
 When a source ingredient has no target counterpart, choose an explicit treatment. Extend the target, carry an annotation, leave a visible unresolved part, or limit the admitted source expressions. Make this choice from the receiving operation. Silently deleting the ingredient or guessing its counterpart leaves the recipient unable to locate the loss.
 
@@ -1132,15 +1201,15 @@ For a mathematical interpretation, MATH.18 develops preservation and reflection 
 
 #### NOT.5:4.3 - Perform the receiving operation and recover its answer
 
-Start with what the translation must deliver. For one expression, perform the target operation and interpret its result. For a reusable translation, establish how to recover the required source answer across the admitted expressions, including where expressions are combined. Trace one expression to show the reader how to recover the source answer. If the target gives a list of numbered nodes, say which source nodes those numbers refer to. If it supplies only a bound or a set of possible answers, retain that limitation on return.
+For one expression, perform the target operation and interpret its result. Relate each part of the answer back to the corresponding source item (§5.1). Show the return on an expression the recipient can follow. If the target numbers the parts, let the reader trace those numbers to the parts they identify. A reusable translation must give this return for every admitted expression, including where expressions are combined. If it gives only a bound or a set of possibilities, state what that still lets the recipient conclude.
 
 Compare this result with what follows from the source under its declared interpretation. A mismatch locates a failed translation rule, a missing premise or a target operation that answers a different question. Repair the affected correspondence before relying on that answer.
 
-**Does the translation have to preserve a way of reaching the answer?** If so, start where the next choice is still open. Which participant can make it, using what information? Carry out the corresponding operation in the target notation. It may take several steps. Translate the result back at the next point where someone must choose, justify a step or revise it. Can the same participant still make the intended distinctions without using information that comes later? Follow each choice through its consequences. Two locally plausible translations can rely on incompatible earlier choices.
+**Does the translation have to preserve a way of reaching the answer?** If so, start where the next choice is still open. Which participant can make it, using what information? Carry out the corresponding operation in the target notation. It may take several steps. Translate the result back at the next point where someone must choose, justify a step or revise it. Can the same participant still make the intended distinctions without using information that comes later? Follow each choice through its consequences. Keep the premises and choices carried into each branch with its results. Two locally plausible translations can rely on incompatible earlier choices. Try withdrawing a premise. Can the recipient still tell which steps need repair and which other argument, if any, still works (NOT.3 §4.3)?
 
-Check both directions for the work at hand. Could the translation silently settle a choice the reader needed to make? Could it admit a continuation the source rules out? Keep alternative procedures when the commission leaves the procedure open. [A.6.3.RT.OE:4.3.1](https://fpf.tools/A.6.3.RT.OE:4.3.1) shows how to express and reconstruct the reasoning when that too matters.
+Check both directions for the work at hand. Could the translation silently settle a choice the reader needed to make? Could it admit a continuation the source rules out? Keep alternative procedures when the commission leaves the procedure open. [A.6.3.RT.OE:4.3.1](https://fpf.tools/A.6.3.RT.OE:4.3.1) shows how to express and reconstruct the reasoning when that too matters. Agreement on the answer, or even the ability to reconstruct a valid argument, can leave its origin unsettled. Use [A.6.3.RT.OE.LR §4.1](https://fpf.tools/A.6.3.RT.OE.LR:4.1) when the translation must let a reader distinguish the route actually taken from another possible route.
 
-A target column can store real numbers and still carry whole counts exactly. Check which values the translated model admits and which result the recipient needs. Suppose the source permits counts from zero through three. A calculation over all real numbers from zero through three can establish that every admissible count is below four, because the bound holds throughout the larger range. Finding a value of one and a half in that range supplies no feasible count. To return a feasible choice, show that the proposed value belongs to the source and satisfies its other conditions.
+**Does the target admit extra possibilities?** Check the rule for admitting a target value. A column capable of storing fractions may still be restricted to whole counts. If every source possibility has a corresponding target and the property carries back, establishing it for the entire larger range settles it for the source. To return a particular feasible choice, find an admissible source counterpart for that choice. Extra possibilities can prevent the universal argument from succeeding even when the claim holds throughout the source (§5.1).
 
 One successful expression establishes that case. A reusable translation needs an argument for its admitted family, such as a rule-by-rule construction over expressions. A separating example can refute a proposed general claim. Additional checking is warranted when its result can change the use or repair of the translation.
 
@@ -1150,39 +1219,48 @@ Look for different admitted source expressions with the same target expression. 
 
 If no admitted original fits the target under the supplied conventions, investigate the mismatch. For a value or verdict, show that the answer is the same within each group of source expressions that the recipient cannot tell apart. MATH.2 supplies the construction through equivalence classes when that form is useful. For a request to construct any admissible solution, return one that works for every source possibility in the group. Two originals may allow different sets of solutions with an option in common. Across three or more possible originals, each pair can have a solution in common while no solution works for the entire group. A request for all solutions would require recovering the full set. Establish the necessary property for each group covered by the translation.
 
-Include differences in assumptions, unfinished choices, references and reading context when they can change the answer. Equal visible strings can have different interpretations under different contexts. Conversely, two differently laid out diagrams can express the same directed structure when position has no role in their interpretation.
+Include assumptions, unfinished choices, references and reading context whenever they can change the answer. Compare what the reader can distinguish under the conventions in use. The same visible string can support several readings, and different layouts can support the same one (§5.1).
 
-For several translation stages, follow the information needed by the final operation through each stage. A later, richer format cannot recover a distinction that an earlier stage removed unless another input supplies it.
+**Can I perform the next operation using only the translation?** Fix the instruction and everything the recipient can use by the time a response is due. Group the possible originals accordingly. If the recipient must decide whether the source step is available, that verdict must agree within each group. Include any required distinction between permission and feasibility. A guarantee of valid requests can narrow the group. A recipient asked to check validity cannot assume that guarantee.
+
+For every eligible original, carry out the source step and translate its result. If a single translated answer is due, all the answers in the group must agree. The recipient must give the same answer on the same evidence. Conversely, assign the common answer to that evidence. One can tabulate the assignment in a finite case or calculate with any compatible original when one is obtainable. For a choice among acceptable outcomes, find one that works throughout the group (§5.2).
+
+This gives a rule for the answer. Which available target operation can deliver it? Try the original instruction where it is available. If it is missing or fails the comparison, construct a replacement from the common answers. Check the proposed operation on every group for the answer, effects and timing required. A rule for the answer can exist even when the target provides no permitted means to enact it.
+
+**Will the rule still work after an edit?** Carry forward the choices and obligations left by the edit. Try the next request with only the information that will survive to that choice. A supplement may still describe the old original. Different future demands can share a response. If no response works throughout a group, find what the recipient must be able to tell apart by then (§4.5). For a sequence of choices, check that one procedure works for every permitted sequence, using only what is available at each choice. Include what the editor can observe and update at each step. NOT.4 §§4.3, 4.5 show when the old operation itself still works and how to find the missing distinctions for a finite family. For a chain of translations check each step against the final use. A later format can restore a discarded distinction only with additional information.
 
 #### NOT.5:4.5 - Repair the loss needed by the work
 
 Choose the least burdensome repair that restores the operation. Retain the original expression when an occasional return is enough. Add the missing distinction to the target when that expression must support the operation on its own. When the performer can consult a permitted key or other supplement in time, give them the supplement and a usable recovery rule. A person working independently may use such a key.
 
-Call that supplementary information a *complement* when the target and the supplement together permit the required source recovery. State what it contains and how the return uses it. In :5.2 the position of a cue complements its count. In §5.3 the decision to preserve phase A selects the update policy. Its retained duration lets us compute B.
+A *complement* supplies information that, together with the target, permits the required recovery. Specify what to retain and how to use it. If only some original features must remain fixed after editing, say who can decide what else to change (§§5.2–5.3).
 
-Keep the target and its supplement associated with the same source. If the target is edited, check whether the old supplement still permits the intended reconstruction. A stored position can become invalid after deleting an event. Locate that conflict instead of returning an invented original.
+Keep the target and its supplement associated with the same source. After an edit, check whether the supplement still identifies the intended parts and allows a valid reconstruction. Find out who can revise it. If it must stay fixed, try the same mark through every change. If it can be rewritten, give the editor a way to obtain the next mark from what they will then have. If the rule fails, seek an authorised repair from adequate evidence or state what remains unresolved. Two different earlier choices can lead to the same current display. Try a later request that needs the difference (NOT.6 §4.5).
 
-**Can I decide what to leave out before I know which source will still be available?** A later note can complete a translated record. What will identify the note, its subject and its place in the earlier record? Try losing just that identification. [C.29.1:4.4](https://fpf.tools/C.29.1:4.4) shows how to find pairs you will have to separate now.
+**Can I decide what to leave out before I know which source will still be available?** A later note can complete a translated record. What will identify the note, its subject and its place in the earlier record? Try losing just that identification (§5.4).
 
-**Example of recovering a record from a surviving note.** Take the archive exercise in [NSTD.3:4](https://fpf.tools/NSTD.3:4) and change the task. Ada read a date and a surname directly from a letter. For each entry Ben either read it directly or copied Ada's entry. I can see both source notes now. All four histories are possible. Later I must recover which source Ben used for **each** entry. I will have my mark and exactly one of the two notes. The note will say only which entry it concerns and which source Ben used for it. Either note can survive in every history. I cannot choose which.
+**Which mark will suffice?** For each possible history, identify what the writer can observe when marking and what evidence the reader could have later, including a missing note. Include the later request in that evidence if it can vary. Give the same mark whenever the writer has the same observations. First suppose the choice of mark leaves the other evidence unchanged.
 
-What would defeat a mark that just records the source of the date? I could get the date note again. Vary the surname's source alone. These two histories need different marks. Vary the date's source alone and the same argument works with the surname note. Can I reuse a mark when **both** sources change? Yes. Whichever note I receive will distinguish the histories. Mark whether Ben used the same source for both entries. The labelled note gives me one source. My mark says whether to keep it or switch for the other entry. Two marks suffice and one cannot.
+* **For an exact answer**, including a complete set of options, take any two histories that require different answers but can leave the same later evidence. The writer must distinguish them and give their observations different marks. If the observations coincide, no mark based on them can work. Separating every such pair suffices. Given the mark and the later evidence, all remaining histories then agree on the answer (§5.4).
+* **For any one acceptable action**, try an assignment of marks. For each possible combination of mark and later evidence, collect all the histories that fit both. Which actions work in every one of those histories? If there is one, assign it to that combination. Otherwise every choice fails in some history. Even when every pair shares an action, the whole group can still fail ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4), §5.5).
 
-**Now drop the entry label.** The surviving note says only “direct” or “copied”. A mixed history could give either word. It therefore needs a mark of its own, distinct from that of every other history. There are two mixed histories. The two uniform histories can share a third mark because the word then identifies both sources. If every history also allows both notes to disappear, I need four marks. The same silence could accompany any of the four histories.
+**How many different marks?** For a finite, nonempty list of possible writer observations, suppose you can assign marks freely and decide whether an assignment passes. Try one mark for all, then all assignments with two marks, and so on. The first size that passes is the minimum. One common mark needs no distinguishing message. If even a distinct mark for each observation fails, regrouping can only combine histories the reader already has trouble telling apart. This argument relies on the other evidence staying fixed. If marking affects what is kept, sent or discovered, work out the possible histories and evidence under each proposed rule and test the resulting groups. Check that both participants can use the rule in time.
 
-**Return to the translation.** Could you lose access to the source, or lose the link between a surviving note and its subject? Try a different supplement before deciding you need a full copy. If the record has to teach the reader how to discover a relationship, check what your supplement has already worked out for them ([EXD.3:4.1.1](https://fpf.tools/EXD.3:4.1.1)).
+Could you lose access to the source, or lose the link between a surviving note and its subject? Try a different supplement before deciding you need a full copy. If the record has to teach the reader how to discover a relationship, check what your supplement has already worked out for them ([EXD.3:4.1.1](https://fpf.tools/EXD.3:4.1.1)).
 
-The repair may instead be an explicit narrower use. A cue count remains useful for inventory even when it cannot recover order. Retain that useful result and identify the additional contribution needed by an order-sensitive question.
+A narrower use may already suffice. Retain what the target establishes and identify the extra information needed for a stronger return.
 
 #### NOT.5:4.6 - Establish the return that the work requires
 
-For an unchanged round trip, translate and reconstruct the source at the required level: the same expression, the same interpreted structure or the same needed consequence. State which level is obtained. Recovering a directed graph up to layout does not recover where its boxes were drawn.
+For an unchanged round trip, translate and reconstruct the source at the required level. Must the reader recover the original expression, its interpreted structure or a particular consequence? Show which returns are possible (§§5.1–5.3).
 
-For a target edit, construct a backward update using the edited target and retained source information. Specify what remains fixed and what may change. In the ordinary single-view setting, check two properties: returning the current view of an admitted source leaves that source unchanged; for an accepted edit, translating the updated source yields the requested view. These properties still leave a choice of update policy, worked in :5.3. An incompatible edit can be rejected.
+**Which source change will produce the requested view?** Write the translation rule with the source left open. Substitute the requested values on the view side, leaving fields free where the recipient accepts variation. Work backwards through the rule. For a copied value, constrain its source. For a many-to-one operation, keep all the ways its inputs could produce an acceptable result. Intersect those conditions wherever they concern the same input. Include the source’s own validity conditions and anything the edit must preserve (MMP.10).
+
+If other views also constrain the change, combine their conditions before choosing a revision (NOT.6 §4.5). For an ordinary return with no further change requested, keep a source that already meets the whole request. Where a choice remains, use the agreed update policy or return the choice. A contradiction establishes incompatibility. Reject the incompatible request or seek a change in its requirements. An unsuccessful search alone leaves it open. Translate the selected revision forward and check the requested view. With an unchanged view and no further requirement, this procedure returns the source unchanged. Section 5.3 illustrates the choice of policy.
 
 When several views constrain a shared source, distinguish the user's changed requirement from values merely copied from the earlier view. NOT.6 handles their propagation and possible conflict. An unchanged value in a submitted view is not necessarily an instruction to freeze it.
 
-If conversion performs effects such as asking a reader for missing information or changing external state, include the relevant behavior in the return claim. Recovering the same output value need not undo those effects. CMP.12 supplies the computational correspondence when an executable implementation is required.
+Include any effects of conversion on the reader or the world in the return claim when they matter. Asking a reader for a missing fact can itself suggest the distinction they were to discover. Which effects can be repeated or reversed? A return to the same value alone leaves that question open (§5.3). CMP.12 supplies the computational correspondence for an executable implementation.
 
 Stop once the chosen operation and required return work within their stated conditions. Retain the translation rule, any supplement and the loss that changes later use where the recipient can find them. Reopen the affected construction when the receiving question, source interpretation or admitted edits change.
 
@@ -1209,6 +1287,8 @@ Return to the original drawing with D isolated. A list of node names alone fails
 
 Now suppose horizontal position additionally records a planned start time. The earlier translation still answers the direct-input question, but it cannot reconstruct that timing. Add a start-time value for each node if timing is now needed. That extension follows a changed interpretation or question; it is not evidence that the original drawing already specified times.
 
+**Return a bound or return a plan (§4.3)?** Suppose a planning calculation admits every real value from zero to three for the number of direct inputs. The source permits only whole counts in that range. A proof that every admitted value is below four covers all those counts. A proposed plan using one and a half inputs has no counterpart. Conversely, that value refutes the claim that every value in the calculation is an integer, although every source count is one.
+
 #### NOT.5:5.2 - Keep cue counts and recover order when needed
 
 A toy score is a sequence of four equally spaced cue positions. D and T name two distinct sounds; there are no rests. Translate a score into the counts of D and T. Both `D T D D` and `D D T D` become `D:3, T:1`.
@@ -1217,7 +1297,13 @@ The target answers how many sounds are required: four. It cannot answer which so
 
 For this family with one T, retain its position as a supplement. Counts plus `T-position:2` reconstruct `D T D D`: place T at position 2 and fill the remaining positions with D. This permits both the count and the second-cue question. If the score may contain several T cues, retain their positions, check that they are distinct and within the score, and check that their number agrees with the count. If rests or unequal intervals become relevant, the chosen description needs further distinctions.
 
-The counts remain a sufficient result for inventory. Reconstructing performance order requires the supplement; reconstructing tempo would require a time scale that this toy score never supplied.
+The counts suffice for inventory. Recovering tempo would require a time scale the score never supplied.
+
+**Edit the counts without the score (§4.4).** Suppose the desk knows only the counts. Replacing every D by T changes the counts to zero D and four T for either score. To replace only the second cue by D, the first score requires four D and no T. The second still needs three D and one T. The desk must learn whether T was second. With a single T its position also lets the desk carry the change through to the score. Remove its position from the supplement if no T remains (§4.5).
+
+Now admit “replace the second cue by D” only when that cue is T. The first score permits it and the second does not. A desk asked to check the request cannot do so from the counts. Given `D:3, T:1` and a guarantee of a valid request, the desk can report four D.
+
+Finally rotate the cues by one place. The inventory stays the same for every score. A desk that can edit only counts has no positions to rotate. Leaving the counts alone answers the inventory question. It does nothing to move the cues in the performer’s score.
 
 #### NOT.5:5.3 - Choose what a backward update preserves
 
@@ -1226,6 +1312,26 @@ A plan describes two successive phases by `[A:3; B:5]`, in whole minutes. A summ
 Suppose the work requires A to remain fixed. Retain A's duration, 3, and reconstruct B as `new total - 3`. The requested total 10 gives `[A:3; B:7]`. Returning the unchanged total 8 recovers `[A:3; B:5]`; summing the updated plan returns 10. If instead B must remain fixed, the other update policy gives `[A:5; B:5]`.
 
 Assume phase durations must be nonnegative. A requested total of 2 is incompatible with retaining A at 3. Report that conflict and obtain a changed requirement if the work allows one. Substituting B = -1 would preserve the sum while violating the admitted source plan.
+
+If submitting the edit also sends the team a message, changing the total back to eight cannot by itself recall that message. Check what the team has received and whether it already acted (§4.6).
+
+#### NOT.5:5.4 - Recover the source of each entry from a surviving note
+
+Take the [archive exercise](https://fpf.tools/NSTD.3:5.5) and change the task from [establishing the connection](https://fpf.tools/NSTD.3:4) to retaining it. Ada read a date and a surname directly from a letter. For each entry Ben either read it directly or copied Ada's entry. I can see both source notes now. All four histories are possible. Later I must recover which source Ben used for **each** entry. I will have my mark and exactly one of the two notes. The note will say only which entry it concerns and which source Ben used for it. Either note can survive in every history. I cannot choose which.
+
+What would defeat a mark that just records the source of the date? I could get the date note again. Vary the surname's source alone. These two histories need different marks. Vary the date's source alone and the same argument works with the surname note. Can I reuse a mark when **both** sources change? Yes. Whichever note I receive will distinguish the histories. Mark whether Ben used the same source for both entries. The labelled note gives me one source. My mark says whether to keep it or switch for the other entry. Two marks suffice and one cannot.
+
+**Now drop the entry label.** The surviving note says only “direct” or “copied”. A mixed history could give either word. It therefore needs a mark of its own, distinct from that of every other history. There are two mixed histories. The two uniform histories can share a third mark because the word then identifies both sources. If every history also allows both notes to disappear, I need four marks. The same silence could accompany any of the four histories.
+
+Suppose I see only the date note now. Two histories could differ just in the surname's source and leave me the date note again. I could neither mark them differently now nor distinguish them later. The two-mark construction depended on my access to both notes when writing.
+
+If the reader is to discover whether Ben used different sources, a mark that says “same” or “different” would give the discovery away. Keep the original notes for comparison. Offer the reader that evidence and retain the first attempt before showing the mark. If only one note survives and nothing else bears on the other entry, the reader cannot establish the connection unaided (NOT.7 §4.5).
+
+#### NOT.5:5.5 - How many marks suffice for one acceptable action?
+
+Take the editions in NOT.1 §4.2. I can see which edition is in force. Later you have only my mark. The first two editions allow {A,B} and {B,C}. You can choose B without a message. Admit the third edition, {A,C}. No action now works throughout. Two marks suffice. Keep B for the first two editions and mark the third separately for A. To recover **all** the options you need three marks because the three sets differ.
+
+Suppose you will choose one action and may later have to answer “Is A allowed?” The mark for the first two editions would hide the answer. Could I still use just two marks? Group the first and third editions for A and keep the second for B. Now the first mark also gives “yes” and the second “no”. If I kept only the old mark, I could not always tell which new mark to write.
 
 ### NOT.5:6 - Bias-Annotation
 
@@ -1240,7 +1346,9 @@ When the translation needs checking, use the questions relevant to its declared 
 - Can the target be constructed from the source parts, connections and required context? If the recipient is to construct it, can they do so with the agreed support?
 - Can a target result be returned as an answer to the source question at the stated strength?
 - For an exact value or verdict, could two source cases give the same target and require different answers? For a request to supply any one acceptable solution, does the offered solution work in every source case that the recipient cannot distinguish here?
-- Does a necessary supplement have a usable recovery rule and remain associated with the right source?
+- What can the writer distinguish when choosing a supplement? Given the mark and later evidence, what rule lets the reader recover the required answer or choose one action that works throughout the remaining group? Can they associate the supplement with the right source?
+- Can the recipient carry out the operation with the available means, update the supplement and still make the choices required next?
+- When reasoning matters, can the recipient recover the required dependencies and distinguish a possible argument from evidence of the route taken?
 - Is the round-trip claim about expressions, interpreted structures or selected consequences?
 - For an edited target, is the backward policy explicit, including incompatible edits?
 - Does a changed question or translation stage require a distinction already discarded?
@@ -1266,7 +1374,7 @@ Retained information has an access and maintenance cost. A more restrictive reve
 
 Translation changes the means through which an operation is performed. Its success therefore depends on both interpretation and the receiving operation. Two expressions may be interchangeable for counting and different for performing an ordered sequence.
 
-The constructive loss test gives a local reason for a limit: when one target stands for two sources with different required answers, the target cannot by itself select the answer. Supplementary information repairs that failure only through a defined recovery operation.
+One reading must serve every original the recipient cannot distinguish. An exact answer can fail on a pair. For a choice of action the failure can require a larger group. A supplement helps when the recipient can use it to obtain the required result.
 
 Backward change is a further construction. Keeping one source feature fixed and changing another can realize the same target edit as a different policy. This is why two-way translation needs its own use conditions, and why continuing coordination of shared views belongs with NOT.6.
 
@@ -1277,10 +1385,11 @@ Backward change is a further construction. Keeping one source feature fixed and 
 | Foster, Matsuda and Voigtländer, [Three Complementary Approaches to Bidirectional Programming](https://janis-voigtlaender.eu/papers/ThreeComplementaryApproachesToBidirectionalProgramming.pdf), 2012, §§2–3 | Retain the historical construction of recovery from a view and a complement, and its treatment of partial backward updates. This grounds :4.5–4.6 without requiring complete invertibility of the forward view. Its pure-function setting does not cover every interactive conversion. |
 | Xie, Schrijvers and Hu, [Effectful Lenses: There and Back with Different Monads](https://lirias.kuleuven.be/4268513), ICFP 2025, §§2.1–2.2 and 2.5 | Their effect-sensitive round-trip relations extend the pure setting. Use the consequence in :4.6: state which effects the return claim covers. Recovering the same values need not reverse external actions. Implementing the authors’ formal framework is a separate computational construction. |
 | Matsuda, Nguyen and Wang, [Lenses for Partially-Specified States](https://link.springer.com/chapter/10.1007/978-3-032-22723-2_2), ESOP 2026, §1 | Their shared-source problem shows why a copied value and an intended update constraint differ. Preserve that distinction in :4.6 and return multi-view coordination to NOT.6. The paper's stronger compositional results need its formal partial-state construction; this pattern does not infer them for arbitrary notations. |
+| Meng and Ramamoorthy, [Quantum advantage in zero-error function computation with side information](https://arxiv.org/pdf/2402.01549#page=3), 2025 revision, Definition 1 and [Definition 3](https://arxiv.org/pdf/2402.01549#page=5) | Adapt their classical separation of observations and assignment of labels to a single message of fixed length for an exact answer (§4.5). First check whether the writer's observation and the reader's later evidence together determine that answer. For a choice among acceptable actions use the test for a common action across the group in §4.5. Pairs can miss a conflict (§5.5). This count of marks leaves rates over repeated messages open. |
 
 **Choosing the translation method.** A bijection with transported operations is a strong choice when both notations express the same required information and a suitable inverse exists. It unnecessarily restricts a useful summary that deliberately omits detail. For that case, construct the receiving answer and retain only the information needed by the required return. A lens-style backward policy becomes useful when edits must propagate; it adds conditions and design choices that a one-way question need not carry. The pure view-and-complement account remains adequate for pure single-view conversions. The stronger approaches can help when the return must account for an external effect or an update must reconcile constraints from several views.
 
-This synthesis adapts those computational constructions to notation design by making the reader's operation determine the needed recovery. Reopen the chosen method when a previously harmless loss obstructs a new question, an edit violates its preserved feature, or conversion effects change the relied-on result.
+**Which loss can a later edit expose?** We use the same distinction in both directions. To operate on a summary, find a result that works for all the originals the user still cannot distinguish. If the task calls for every alternative, recover the entire set (§4.4). To change the original, retain every revision meeting the intended requirements until the preservation policy selects among them (§4.6). A correct answer today can leave either return unavailable tomorrow. Reopen the choice when the receiving operation, access to a supplement, edit conditions or external effects change.
 
 ### NOT.5:12 - Relations
 
@@ -1305,15 +1414,15 @@ This synthesis adapts those computational constructions to notation design by ma
 
 ### NOT.6:1 - Problem frame
 
-**Use this when** different representations support different parts of the work, but a reader cannot reliably combine their results or carry a change between them. A formula can support derivation, a table direct lookup and a diagram recognition of a relationship. Their usefulness together depends on knowing what corresponds and which claims each supplies.
+**Use this when** readers need a reliable way to combine results from several representations or carry changes between them. Use it also when deciding whether keeping several forms in use is worth the work. A formula can support derivation, a table direct lookup and a diagram recognition of a relationship. Their usefulness together depends on knowing what corresponds and which claims each supplies.
 
-Start with one operation that needs contributions from two representations. Identify the objects, quantities or relations those contributions concern. Construct the correspondence, perform the combined operation, then follow one relevant change through it.
+Start with a result that draws on several forms or a change that must carry from one to another. Even if either form can supply the answer, what does each make easier to find or check? Identify the objects, quantities or relations involved. Construct the correspondence, try the combined reading and follow one relevant change through it.
 
 The result is a usable combination: readers can obtain the joined answer, locate a disagreement and update the affected contributions. A discovered incompatibility can instead identify the subject decision that must be made before combining them.
 
 The reader needs the interpretations of the participating representations and the subject relations used to connect them. NOT.2 and NOT.3 supply missing formation and reading rules; NOT.5 supplies a needed translation. A name or explicit correspondence beside the two representations can suffice for a small use.
 
-Keep a single adequate representation when another adds no useful operation. Use NOT.5 for a one-time translation whose target alone supports the remaining work. This method is for continuing joint use, including representations that cannot be fully translated into each other. When different uses of a working method need complementary descriptions, C.37.MP relates the claims those uses require; this construction supplies their notational connections.
+If one form suffices, [weigh what the other saves or helps readers avoid](https://fpf.tools/NOT.1:4.5) against the effort of learning it, switching between forms and keeping them in agreement. Keep just the first form if the gain is too small. Use NOT.5 for a one-time translation whose target alone supports the remaining work. This method is for continuing joint use, including representations that cannot be fully translated into each other. When different uses of a working method need complementary descriptions, C.37.MP relates the claims those uses require; this construction supplies their notational connections.
 
 ### NOT.6:2 - Problem
 
@@ -1335,13 +1444,13 @@ Forcing all representations into one form can remove the different operations th
 
 ### NOT.6:4 - Solution
 
-**Choose complementary operations → recover referents → construct correspondences → perform a joined reading → propagate the intended change → retain the useful combination.**
+**Decide what each form contributes → recover referents → construct correspondences → perform a joined reading → propagate the intended change → retain the useful combination.**
 
 #### NOT.6:4.1 - Select representations for the operations they support
 
-Name the working question and the contributions needed to answer it. Use each representation for an operation it supports. A table may expose a recorded value, a formula generate values outside the table, and a graph reveal a shape under a declared scale. State what the reader obtains from each.
+Name the working question and the operations required to answer it. For each candidate representation, show what the reader can obtain directly and what they would have to derive. Which of those contributions does the joint task need (§5.1)?
 
-Keep a representation because it adds a needed distinction, constrains a plausible misreading or enables a useful operation. Do not infer a gain merely from using different media. Try the intended combination before expanding it.
+A representation can add a needed distinction, rule out a plausible misreading or make an operation possible. It can also make the same operation easier or more reliable. Try the work with each form alone and with the proposed combination. Which searches, calculations or checks change? Include the work of finding the corresponding entry and keeping it current. A change of medium alone establishes no gain.
 
 The representations can overlap partially. They need not carry every fact or support identical operations. Identify the overlap needed for this use and the information that remains available only in one of them. Use NOT.5's loss and recovery construction when movement between them needs a translation.
 
@@ -1351,47 +1460,53 @@ For the joined operation, follow the relevant labels, positions and references t
 
 Give the correspondence a form the reader can follow: shared labels with a declared meaning, a small pairing table, a drawn connection or an explicit mapping rule. Use stable identifiers when names or positions can change independently. For a temporary two-item comparison, a direct explanation may be enough.
 
-Include the context that makes the reference determinate. A column named time needs its unit and origin when compared with an axis; a position in a repeated score needs its cycle when several cycles are shown. Distinguish actual, planned and modeled values where they are different claims.
+Include the context that makes a reference determinate. Where a position or value is relative, recover the origin, unit and range in which to read it. To join a table to a plot, match each column to its axis and use the scale and unit on that axis to place or read the point. To match a repeated cue, identify the cycle as well as the position within it. Distinguish actual, planned and modeled values where they make different claims (§§5.2–5.3).
 
 One source item can correspond to several target items, or several items to a summary. Show that multiplicity where it affects the operation. NOT.5 identifies what such a projection loses.
 
 #### NOT.6:4.3 - Construct the relations that let results be combined
 
-Give the reading or construction rule connecting the matched contributions. A formula-to-table relation specifies which inputs generate which cells. A table-to-plot relation specifies axes, units and which cells determine a point. A procedure-to-flow-diagram relation specifies which described actions and conditions each node and connection expresses.
+Give a rule for moving from the contribution in one form to its counterpart in another. Identify the inputs, the relation that supplies the result and the parts of the other form to which it applies. When there is no unique counterpart, keep the possibilities relevant to the next operation (§§5.1–5.3). To use a procedure with a flow diagram, match each instruction to the operation or sequence it describes. Follow inputs and results across the connections, including the conditions on each alternative path. Two uses of the same instruction may consume results from different steps.
 
-Distinguish a derived representation from an independent contribution. Comparing a graph with the table from which it was generated can check the rendering but does not supply an independent observation supporting the table's values. An observed trajectory and a predicted trajectory require the subject correspondence and comparison that relate them; C.29 supplies that modeling use.
+Distinguish a derived representation from an independent contribution. Agreement with its source can test a derivation or rendering. To count it as independent support for the source claim, establish what separate evidence it brings (§5.1). For the correspondence between a prediction and an observation, use C.29.
 
 Decide how a change will be handled. When a value is derived, give its source and transformation. When either side can be edited, give the backward policy or the condition under which a further choice is needed and who can make it. Preserve information that the other representation cannot reconstruct.
 
-For a chain of correspondences, follow the connection through the intermediate representations. If two routes reach what is supposed to be the same result, determine the agreement the work requires. A numerical tolerance can be appropriate for a plot, while an identity-sensitive reference needs the same referent. MATH.18 supplies the mathematical argument when the correspondence compares formal structures.
+For a chain of correspondences, follow the connection through the intermediate representations. If two routes should reach the same result, determine what agreement the work requires. How precise must a value be at its next use? Where identity matters, do both routes identify the same thing (§5.2)? MATH.18 supplies the mathematical argument for formal structures.
 
 #### NOT.6:4.4 - Perform the joined operation
 
-Start with the result the recipient needs and trace each required contribution to what it describes. For a lookup this can mean tracing one item through two forms. For an installation plan, a connector drawing may identify a numbered terminal on one unit while a cable schedule identifies a conductor and its two ends. To specify a connection, follow the declared end-to-terminal relation for the compatible unit and cable revisions. A terminal number used on different units can leave the intended end open unless another available reference identifies it. A request for the documented connection can stop at that relation. To report which connection was installed, relate suitable evidence of installation to those same ends. Carry the needed identities and relations across each switch of representation.
+Start with the result the recipient needs. At each change of representation, establish which references identify the same item, which name different items and which relation connects them. Use revisions valid together for this question. If the claim concerns what happened, identify the evidence of work or observation needed in addition to any specification (§5.3).
 
 If the connection exists only in the author's memory, add the missing reference or operation. If the correspondence is clear but the subject inference is missing, obtain that contribution from the subject method or a collaborator.
 
-A contrast can expose an incorrect match. Two rows may share a label while belonging to different batches, units or versions. For a reusable join, establish which identifiers refer to the same thing over the promised range. If a part number is unique only within its batch, use the batch and part number together when those fields have the same meaning on both sides and identify the required part there. If the user needs every part, also establish that the records cover them.
+For a reusable correspondence, vary the context in which each identifier occurs. Can the same label pick out two different items? Find a difference both records supply, such as the unit or production batch. Check that it has the same meaning on both sides or translate between the two conventions. Add it to the label, then check that across the promised range the combined reference picks out the intended item on each side. If no such difference is available, obtain an explicit correspondence or keep the alternatives open. For a required relation between different items, recover that relation separately. Matching names cannot supply it. If every item must be covered, check completeness as well (§5.3).
+
+When matching events, try exchanging the partners in a proposed match. Would the records still fit? Would you change a different item or credit a different action? Look for an identifier, a timing constraint or another participant's record that settles the pairing. Check who can get it before relying on the match. A swap can reveal ambiguity. To rely on an answer, account for every matching still possible and retain what holds across them (§5.4).
 
 For an immediate use, one established match can settle the question when it supplies the only link the recipient still needs. When three or more representations contribute to one result, trace their references to the same item, revision and conditions wherever the inference requires it. Separate successful matches for each pair can concern different items. A shared key with the required scope, or another justified correspondence, can establish all the matches at once. Whether readers can use the arrangement with their usual preparation is a further question for C.2.8.
 
 #### NOT.6:4.5 - Propagate the intended change and expose conflicts
 
-Identify what changed and what the change asks to preserve. Separate an explicit new requirement from values merely retained in an old display. A change to one coefficient can require several table cells to change even if those cells were not directly edited.
+**What did the editor mean to change?** Start from the forms the editor saw, the change they made and the result they requested. An unchanged entry may fix a decision, display a result to recompute or leave a choice open. Which did the editor intend? To find out what turns on the difference, try a revision that would change that entry. Would it break a requirement, follow from the new inputs or exercise a choice? Keep an independent observation as evidence (§§5.1–2).
 
-Follow the affected references and derivations. Recompute dependent contributions or update their correspondence; leave independent information unchanged unless the subject work calls for its revision. If a representation no longer agrees and cannot yet be updated, make that limitation visible before its next joined use.
+The editor may simply have copied the old entry. Try another action that would leave the same display. Where would its consequences differ? Look for evidence at that point in the instruction, the action record or the editor's account (§5.4). A policy may prescribe what to do with an ambiguous edit. To say what the editor intended still takes evidence.
 
-When edits arrive through several representations, combine their requirements and check whether a compatible result exists. The result can be several admissible revisions or a conflict. Do not manufacture a unique update when the supplied constraints leave a choice; use the declared policy or obtain the missing decision.
+Express each established request as conditions on the underlying subject. Keep the revisions that satisfy it, including less preferred ones. If the intent remains open, ask for the missing distinction or take only a step that every remaining reading admits. Check that it leaves the relevant alternatives open. If the same edit could apply to different originals, check that the person making it has an instruction that works for all the originals they cannot distinguish ([C.37.MM §4.4](https://fpf.tools/C.37.MM:4.4)).
 
-Distinguish changes with the same visible outcome but different meanings. Removing an item from an unfinished-work list can mean completion, cancellation or deletion. The intended action determines which other representations change. A suitable change description can be more informative than comparing two finished displays.
+**Can the edits be made together?** For each view work back to the conditions its request puts on the source (NOT.5 §4.6). Combine those conditions on one source before applying a preference for any single view. Match shared fields by item and revision. A revision must meet them all. A conflict between two preferred updates may disappear if one view admits another update. If the joint conditions are inconsistent and you can decide consistency for each subset, isolate conflicting requirements by testing one requirement at a time and dropping it whenever inconsistency still follows without it. This leaves an irreducible conflict in a finite list of fixed requirements. Other conflicts can involve requirements you set aside. Once removing a requirement would restore consistency, removing it after further deletions would still do so. To decide which requirement to change, restore the full list and check the proposed revision against every remaining obligation (§5.1).
 
-If a model and an observation disagree, return to their governing subject account. Updating the observation to match the model would destroy the independent contribution; changing the model may require a modeling decision. The discrepancy is available if a modeling decision is needed.
+**Apply the choice.** If several joint revisions survive, use the agreed policy or return the choice to the editors. Trace affected references and derivations, revise the correspondence where it has changed and recompute dependent entries. Then read the revised forms together against all the requests. Mark a view that still awaits revision before anyone relies on it. Keep independent contributions unless the subject work warrants their revision.
+
+If a model and an observation disagree, check the object, occasion, conditions and units. Keep the reading and how it was obtained. A new calibration can change the value inferred from it. Return to the subject method to decide what to revise (§5.2).
+
+**Will the next edit still be possible?** Try the next permitted requests from the revised forms. An update that works today can remove a distinction, an editing right or a future choice. For a finite list of choices that can each be reset in any order, one at a time under fixed rules, use [C.37.MM.IE §4.1](https://fpf.tools/C.37.MM.IE:4.1) to determine which combinations must be reachable, what an updater must know and whether different edit sequences ending at the same settings must restore the same source. If a mark can be rewritten after each edit, [§4.4 of that method](https://fpf.tools/C.37.MM.IE:4.4) shows how to count the values it needs when the editor also knows the current model. For a single reconciliation without that promise, check the present requests against the agreed preservation policy.
 
 #### NOT.6:4.6 - Retain the combination at the needed effort
 
 Keep the participating interpretations, references and change rules available where the joint work happens. For a small construction, shared labels, one mapping rule and a worked change can suffice. Repeated edits or many interdependent elements can justify automated propagation, but the software needs the same declared correspondence and conflict behavior.
 
-Stop when the intended joined operation works and the selected change can be handled or its unresolved decision is located. Remove a representation that adds upkeep without enabling a needed operation. NOT.7 helps redesign a connection that is correct but difficult to use.
+Stop when the intended joined operation works and the selected change can be handled or its unresolved decision is located. Before dropping a form, check that every required use will still be possible, including after the planned changes. If so, drop it when its benefits no longer justify the extra work. NOT.7 helps redesign a connection that is correct but difficult to use.
 
 Reopen the affected correspondence when the subject identity, version, unit, interpretation, reader operation or permitted edit changes. Unaffected representations may remain useful for their own questions even when a particular combined answer is temporarily unavailable.
 
@@ -1405,7 +1520,11 @@ The formula supports a value outside the table: f(3) = 7. The table supplies dir
 
 Now the user requests f(1) = 4 while keeping the coefficient 2 fixed. The relation `2*1 + b = 4` gives b = 2. Recompute the table as 2, 4, 6 and move the plotted points accordingly; the formula now gives f(3) = 8. The old values at 0 and 2 were earlier derived values, not constraints freezing those points.
 
-If the user also requires f(0) = 1 and f(2) = 5 to remain, the three requested values cannot belong to a line of this form. f(0) fixes b = 1 and hence f(1) = 3. Expose the conflict. Choosing a different model or dropping a requirement changes the mathematical task; silently moving one representation would only hide it.
+If the user also requires f(0) = 1 and f(2) = 5 to remain, the three requests conflict. Try dropping the last. The first sample fixes b = 1 and the middle one requires b = 2. Keep those two as a conflict that neither creates alone. Would relaxing the first sample settle the matter? Return to all three requests. The last sample still forces b = 1. With the slope fixed the user must relax both end values to obtain the new middle value (§4.5).
+
+**Can two views agree even if their first proposals do not?** Start again and now permit the slope to change. The table requires only f(1) = 4. Its editor prefers to keep the slope and proposes 2x + 2. The plot requires only f(2) = 5. Its editor prefers to keep 2x + 1. For a common line ax + b the requirements give a + b = 4 and 2a + b = 5. Hence a = 1 and b = 3. Both displays can use x + 3 if those preferences can yield (§4.5, NOT.5 §4.6).
+
+Suppose the plot's point at (2, 5) instead records an observation. Its presence alone puts no condition on the line. Requiring the new line to pass through it is an additional request. Preserve the point under either decision and label the predicted value separately.
 
 Finally, the three samples alone do not establish the formula for other inputs. Their generating formula is supplied here. If the table instead contains measurements, recover that different status before treating interpolation as a derivation.
 
@@ -1417,7 +1536,17 @@ The reader can now identify which beam a segment calculation concerns and obtain
 
 An accepted model revision changes B9's adopted length to 2.02 m while keeping twenty equal segments. Update L to 2.02 and recompute the segment length as 0.101 m. The component reference remains B9. A display rounded to hundredths can keep 0.10 if the needed precision remains accessible. Using 0.10 as the segment length in the calculation would still give only 2.00 m.
 
-Suppose instead that 2.02 m is a new observation while the dimension note still describes a nominal 2.00 m design. Those values can coexist. Keep their different meanings and let the modeling work decide whether its adopted L changes. The correspondence does not itself turn an observation into a revised design.
+Suppose instead that 2.02 m is a new measurement of B9. Record the reading and how it was obtained. The nominal length and the length adopted in the model both remain 2.00 m. Each model segment is still 0.100 m. Dividing the measurement by twenty gives 0.101 m, the length a segment would have if the model adopted that measurement. Both results display as 0.10 m to two decimal places. Compare the unrounded lengths. The modeler decides whether to revise L. Keep the original observation in either case.
+
+#### NOT.6:5.3 - Follow a connection across a drawing and a schedule
+
+A connector drawing numbers terminals separately on each unit. Terminal 4 occurs on two units. A cable schedule names both ends of a conductor. A reference to terminal 4 alone still leaves the unit open. The installation plan for the compatible revisions assigns end A of conductor 6 in cable C to terminal 4 on unit U. The drawing and schedule together now identify the requested connection. To say what was installed, the supervisor still needs evidence about those same ends in the installation (§§4.2–4.4). For repeated use include the unit with each terminal number and the cable with each conductor number. If these numbers restart by batch, include the batch on both sides or supply the cross-reference. To check the entire schedule, account for every required end and any conflicting assignment. Finding the one requested end settles only that connection.
+
+#### NOT.6:5.4 - Decide what disappeared from a work list
+
+A job has disappeared from the display of unfinished work. Completion calls for recording the delivered result. Cancellation releases the commitment. Someone could also have deleted the entry in error while the commitment still stands. The display alone settles none of these. Recover the action from the responsible person or a reliable record. Until then the clerk can flag the discrepancy without closing the commitment (§4.5). A log of the deletion establishes which operation removed the row. A signed cancellation instruction tied to that job could establish why it was to be removed. If cancellation was only requested, check whether it took effect before releasing the commitment.
+
+Now two jobs have disappeared. We have one report for each, a completion and a cancellation. Neither carries a job number. Either pairing fits the list. Swapping the reports leaves the count unchanged but changes which customer is due a result. A separate dispatch record tying a delivered result to one job can distinguish the pairings if only the completed job could have generated it. Until then the clerk can report the count of displayed jobs and leave both assignments open.
 
 
 ### NOT.6:6 - Bias-Annotation
@@ -1433,10 +1562,11 @@ When the combination needs checking, ask the questions that can change its use.
 - Does each retained representation support a named operation or needed distinction?
 - Can the reader recover the referents and the relation between their occurrences?
 - Are derived values distinguished from independent contributions and different claim kinds?
-- Can the reader obtain the requested result by following the correspondences? For a recurring use, what makes each required match identify the appropriate items, versions and relations throughout its promised range?
+- Can the reader obtain the requested result by following the correspondences? For a recurring use, what makes each required match identify the appropriate items, versions and relations throughout its promised range? Could a different pairing of events fit the records and change the answer?
 - Does a change preserve the requirements of the intended edit rather than every value copied from an earlier display?
-- Are incompatible edits or interpretations exposed at the affected contribution?
-- Can the work stop with the usable combination, without unnecessary synchronized copies?
+- Which evidence distinguishes the intended change from another change with the same appearance? Can the editor select a joint revision and recover the independent observations afterwards?
+- Are incompatible edits or interpretations exposed at the affected contribution? If further edits are promised, are those choices still available?
+- Can the reader stop with the forms that support the work? Which savings or avoided mistakes justify keeping an extra copy in step with the others?
 
 ### NOT.6:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1457,7 +1587,7 @@ The connections cost interpretation and upkeep. More automatic propagation can r
 
 ### NOT.6:10 - Architectural Rationale
 
-Complementarity concerns operations, not media count. Two textual forms can support different work, while a text and picture can duplicate the same limited information. The useful whole consists of contributions and the relations through which they can be combined.
+Two textual forms can support different work. A text and a picture can carry the same information yet require different searches for the same answer. The useful whole consists of contributions and the relations through which they can be combined.
 
 Reference and derivation are distinct relations. A variable may represent a quantity of a component; a table value may result from evaluating that variable's formula. Retaining those relations allows a change to reach the right contribution without making the representations or their subjects identical.
 
@@ -1467,13 +1597,14 @@ Update intention is also content. A finished state can conceal whether an unchan
 
 | Source and contribution | Adoption and limit |
 | --- | --- |
-| Ainsworth, [DeFT: A conceptual framework for considering learning with multiple representations](https://www.inf.ufpr.br/alexd/REPRESENTACOES_EXTERNAS/Ainsworth_2006.pdf), 2006, §§3–4 and 7.5 | Use the historical distinction between a representation's task contribution and the effort of relating it to another. It informs :4.1 and :4.4. Linked displays do not by themselves show that a reader has learned the correspondence. |
+| Ainsworth, [DeFT: A conceptual framework for considering learning with multiple representations](https://www.inf.ufpr.br/alexd/REPRESENTACOES_EXTERNAS/Ainsworth_2006.pdf), 2006, §§3–4, 5.1.1 and 7.5 | Use the historical distinction between a representation's task contribution and the effort of relating it to another. Even with the same information, grouping related items can ease a search. In §§4.1 and 4.4 compare that gain with the work of moving between forms. Linked displays do not by themselves show that a reader has learned the correspondence. |
 | Rexigel, Kuhn, Becker and Malone, [The More the Better?](https://link.springer.com/article/10.1007/s10648-024-09958-y), 2024, cognitive-load analysis, discussion and limitations | The synthesis reports benefits in studied STEM settings but also heterogeneous effects, publication-bias concerns and a small underlying basis for some load comparisons. Use this to bound the learning claim in :4.4, not to impose a number of representations or promise a gain for every reader. |
 | Matsuda, Nguyen and Wang, [Lenses for Partially-Specified States](https://link.springer.com/chapter/10.1007/978-3-032-22723-2_2), ESOP 2026, §§1–2 | Adapt their distinction between whole displayed state and update intention into :4.5 and :5.1. Partial constraints can expose a compatible propagation or conflict. Their compositional guarantees depend on the formal construction; the ordinary method here does not confer them on arbitrary manual correspondences. |
+| Daniel Wagner, [Symmetric Edit Lenses](https://www.cis.upenn.edu/~bcpierce/papers/wagner-thesis.pdf#page=166), 2014, discussion of deletion across records | Passing the edit along can preserve information lost in the final displays. In his example even the gesture leaves open how to match the resulting record. In §4.5 use the edit as evidence and distinguish an alignment policy from evidence of intent. |
 
-**Choice of coordination.** A single sufficient representation avoids the effort of maintaining correspondence. Several become useful when their operations contribute to the answer needed. Manual labels and a direct rule can then be enough. Repeated edits across shared information can justify a maintained transformation; the 2026 partial-state approach addresses an important failure of replacing whole views indiscriminately. It also requires a model of update intentions and admissible merging. Choose that added construction when propagation and conflicts matter, rather than adopting it merely because several displays exist.
+**Choice of coordination.** A single sufficient representation avoids the effort of maintaining correspondence. Several can supply different parts of the answer or make a recurring operation easier. Manual labels and a direct rule can then be enough. Repeated edits across shared information can justify a maintained transformation; the 2026 partial-state approach addresses an important failure of replacing whole views indiscriminately. It also requires a model of update intentions and admissible merging. Choose that added construction when propagation and conflicts matter, rather than adopting it merely because several displays exist.
 
-The synthesis retains cognitive and computational contributions at their own scopes: a formally consistent update need not be easy to understand, and an easy comparison need not preserve a user's edit. Reopen the chosen arrangement when a useful operation remains inaccessible, navigation or upkeep outweighs its gain, or a changed edit exposes an inadequate correspondence.
+Check the return in the reader’s hands (§4.4). Formal agreement of the views leaves the work of finding the correspondence, understanding it and using it together. A convenient comparison can still lose an intended edit. Reopen the arrangement if a needed operation is inaccessible, the cost of navigation or upkeep outweighs its gain, or an edit exposes a missing distinction (§4.5).
 
 ### NOT.6:12 - Relations
 
@@ -1499,7 +1630,7 @@ The synthesis retains cognitive and computational contributions at their own sco
 
 **Use this when** a notation can express the required content, yet reading or changing that content is unnecessarily difficult. A reader repeatedly loses a dependency, has to reconstruct a grouping, or must change the same assumption in several places. Another symbol or a shorter inscription may leave the difficult operation unchanged.
 
-Begin with the operation whose cost or reliability matters. Find what the reader has to locate, infer, remember or alter. Change the convention or editing arrangement at that point and determine what follows for the requested use. Follow a transferred burden into another operation when that operation is needed. Use actual expressions or observations when they can decide a remaining question.
+Begin with the operation whose cost or reliability matters. Find what the reader has to locate, infer, remember or alter. Change the convention or editing arrangement at that point. Check what the change saves, what it takes to adopt and maintain it and which other required operations may become harder. Try the change on actual expressions or observe a reader at work if that could settle the choice. If you need to know how the reader found a relation, preserve their first attempt before pointing out the connection.
 
 The result is a repaired notation with a reason to prefer it for the intended work, or a decision to retain the existing form. A useful diagnosis may instead identify missing subject knowledge, an unavailable operation or inaccessible content that a notation change cannot supply.
 
@@ -1543,15 +1674,19 @@ Keep the intended result in view. If the reader has correctly recovered the nota
 
 Describe the burden through operations: repeated searching, uncertain grouping, reconstruction of an unstated dependency, simultaneous retention of distant values, or many edits for one intended change. Establish which operations the form requires and which the reader chose in the observed case, when that case is the subject.
 
-Locate the source of the burden. The expression, the construction rule, the editing environment and the reader's preparation can make different contributions. An editor that cannot show two needed passages together may be changed without introducing a new notation. A missing dependency needs expression even when the display is large enough.
+**Where does the extra work first arise?** Are they searching again, holding a result in mind or repairing another entry? What would they need within reach at that point? Look for it in the expression, the rules the reader knows and the operations their tools offer. Can they get it another way under the same conditions?
 
-Use Cognitive Dimensions as a vocabulary for such trade-offs when it helps the design conversation. Its activity-relative descriptions suggest where to look.
+Try a change that would separate two possible causes. If the relation is already expressed, keep the marks and the reading rule fixed and change what the reader can see together. Which search or act of recall would that remove? A change to the editor may suffice. If the same expression and context would still fit two different dependencies, find what distinguishes them in the work before devising a sign for the difference. If the reader needs both a new sign and an explanation of its use, assess that combination (§4.4).
+
+The Cognitive Dimensions framework suggests other costs to look for. In revising an expression, which extra edits repeat the original change? Which restore consistency elsewhere? Making a definition available in one place can remove repeated edits while leaving the work of updating its dependents.
 
 Retain successful uses of the current form. They identify what the repair must preserve and may reveal why an apparently awkward convention exists.
 
 #### NOT.7:4.3 - Construct a change at the source of the burden
 
-Choose a change that alters the difficult operation. The following constructions supply starting points; compare their benefits and costs before deciding which to keep.
+What does the reader have to reconstruct? Can the writer show it at the point of use? Can a tool recover it from the expression when needed?
+
+**Which occurrences should change together?** Trace each to the decision, definition or observation it expresses. If two rules fit the current values, try a later change that would separate them. Check the source or ask the person who can settle the question. If the choice belongs to a later user, keep both options available. Try changing how the notation names the occurrences or how the editor selects them. What can the reader still edit separately? Compare what each alternative asks the reader to do. The following constructions give starting points.
 
 | Difficult operation | Possible construction | Other work to inspect |
 | --- | --- | --- |
@@ -1567,7 +1702,7 @@ Keep the alternative small enough to inspect. If construction reveals that the o
 
 #### NOT.7:4.4 - Preserve what the work needs from the expression
 
-Identify the meaning and operations that must survive the change. A construction or decoding rule may already show that the required differences are recoverable across all admitted expressions. To investigate a possible loss, work through a consequential contrast such as reversing a dependency, inserting a local exception or changing a group. Establish which results the new form supports.
+Identify the meaning and operations that must survive the change. A construction or decoding rule may already show that the required differences are recoverable across all admitted expressions. To investigate a possible loss, work through a consequential contrast such as reversing a dependency, inserting a local exception or changing a group. Establish which results the new form supports. If users must be free to choose, try each promised option under the new rules. Could they still recognize and exercise it after the change ([NOT.1 §4.2](#not142---find-cases-whose-difference-changes-the-work))?
 
 If the repair adds a claim that was absent before, treat it as a content addition. If it supplies a new procedure or teaches a missing convention, include that contribution in the comparison. A useful combined repair is allowed; attribute its effect to the combination used.
 
@@ -1579,13 +1714,19 @@ Compare what the old and new forms let the recipient recover or do under the req
 
 Follow any burden the change could move into another required operation. A shared parameter may make a global change easy and a local exception harder. An outgoing-dependency index may improve downstream search while an incoming-dependency list remains better for finding prerequisites. Try the affected operation if the comparison is unresolved and matters to adoption. An established property of the representation can settle it directly. For work confined to one operation, compare that use and its necessary preparation and upkeep.
 
-In a reader trial, retain the first response before explanation or correction. If the same reader sees both forms, practice can contribute to the second result. For a local decision, that limitation may be acceptable. A general superiority or learning claim requires a comparison that supports that stronger conclusion; EXD.6 and, for instruction intended to develop human capability, HCD.19 supply the corresponding evaluation methods.
+**What did the layout let the reader do?** A shortcut that works throughout the intended use can be a reason to keep the layout. Before a trial, try getting the answer without the operation you want to observe. If you find a shortcut, look for a case within the intended use where the two routes give different answers (§5.1). If they always agree, the answer alone cannot tell you which route the reader took.
 
-A family of alternatives can justify matched examples and computed measures. Use those measures to locate an expression or change that needs inspection. Shorter code, fewer symbols or a smaller edit count does not alone establish better understanding. Do not build a comparison gallery when one bounded contrast can settle the local repair.
+For a trial of the working notation, keep its usual tools and displays available. To see whether readers can discover a relation for themselves, give them the original material and a chance to try before you supply the relation. Check what your selection and grouping of the material already reveal. The observer may need links, a pairing or an answer key to interpret that attempt. If so, give the observer a separate view.
+
+Record what the reader saw and could infer from the arrangement. Retain the first response before explanation or correction (NOT.8 §4.4). A correct answer with links available establishes success under that condition. To find out whether the reader used a link, look for evidence of that step. To examine independent recognition, use the earlier attempt (NOT.5 §5.4). If the same reader sees both forms, practice can contribute to the second result. For a local decision, that limitation may be acceptable. A general superiority or learning claim requires a comparison that supports that stronger conclusion. EXD.6 and, for instruction intended to develop human capability, HCD.19 supply the corresponding evaluation methods.
+
+**When would a gallery help?** If a single contrast settles the local choice, stop there. For a recurring comparison, take the tasks from the intended work. Which tasks can each notation support? A required task that only one notation supports may decide the choice. Keep that difference visible when comparing the tasks they share.
+
+If the comparison warrants building a gallery, match examples by task. For each shared task, hold the inputs, intended result and requested changes fixed across notations. Express the task as a practitioner would in each notation. Include work done in advance or moved to a tool. Use a measure related to the suspected burden to find an unusual expression or edit. Trace what caused the difference. A shorter expression may still be harder to understand. To judge understanding, compare what readers could explain or do under comparable conditions.
 
 #### NOT.7:4.6 - Choose the repair at the needed scale
 
-Retain the change when its demonstrated or reasonably expected contribution is worth the new burden for the work it must support. Include the transition cost. Keep an adequate incumbent if the change offers too little benefit. If different forms serve different important operations, preserve the useful alternatives and their correspondence.
+Weigh the demonstrated or reasonably expected gain against the additional work, including the cost of switching to the new notation. Keep an adequate existing form when the gain is too small. If the reader needs both forms to do the work, preserve both and check that the reader can follow the correspondence through the required changes (NOT.6). If one form suffices, what does the second add? Include the cost of switching between forms and keeping them in agreement ([NOT.1 §4.5](#not145---compare-the-work-enabled-and-the-work-displaced)).
 
 Use the existing contribution and choice methods in C.11.CRC/C.11 when cost or competing improvements affect the decision. When the work needs maintained comparison and selection rules, use A.19.CPM for comparison and A.19.SelectorMechanism for selection. This method supplies notation changes and the differences they make to the reader’s work.
 
@@ -1612,11 +1753,13 @@ This form answers “what does D need?” directly: B and C. The new working que
 
 Construct the reverse index: `A → {B, C}`, `B → {D}`, `C → {D}`, `D → {}`. Here an arrow goes from a supplied input to a task using it. Starting at A, follow arrows and retain newly reached tasks until none remains. The resulting set is {B, C, D}; D is retained once even though two paths reach it.
 
-The repair changes the lookup arrangement and supplies a reading procedure. It does not add a new dependency. It makes the required direction directly available, but finding the immediate inputs of D is now less direct. Keep the original table as a complementary view if that operation remains frequent, using NOT.6 to maintain the connection.
+The repair changes the lookup arrangement and supplies a reading procedure. Every arrow comes from an entry in the original table. To find the immediate inputs of D from the index alone, look for D in the sets on the right. If that search matters, compare the work saved by keeping the table with the work needed to keep both views current (NOT.6).
 
 Now remove C from D's input list. Remove the arrow from C to D as well. A still reaches D through B. A reader who merely drops D from the downstream set has confused removal of one path with removal of every path.
 
 The index gives direct access to dependents. Compare actual reading times on the intended displays before claiming a speedup.
+
+**Could a reader find the dependents without the index?** With the original table, a reader could name every row below A and get the right answer. For a first attempt, give the reader the original table with their usual tools, before showing the index or explaining the search. Ask what may need reconsideration after B changes. The rows below B are C and D. Only D depends on B. Listing every later row would now give a wrong answer. A correct answer still leaves open how the reader found D (§4.5).
 
 #### NOT.7:5.2 - Share a parameter while retaining a local exception
 
@@ -1624,7 +1767,9 @@ Three quoted amounts use the same tariff, 3 units per item, for quantities 2, 5 
 
 To make a common tariff change local, introduce `p = 3` and write `p*2`, `p*5` and `p*7`. A change to p = 4 then gives 8, 20 and 28. There is one tariff definition to change, while a reader of an individual expression now follows p to that definition. The definition must remain accessible.
 
-Instead, suppose only the first and third quotes should rise to tariff 4. A global change of p alone cannot express that request. Write the second expression as `3*5`, with its fixed-tariff meaning stated, while the others remain `p*2` and `p*7`. The amounts are now 8, 15 and 28. If later exceptions acquire their own shared rule, give that rule its own name.
+Instead, suppose only the first and third quotes should rise to tariff 4. Changing `p` alone would change all three. With `p = 4`, keep `p*2` and `p*7` and write the second quote as `3*5` for this calculation. The amounts are 8, 15 and 28.
+
+**What should happen at the next change?** If the second quote has a fixed tariff of 3, record that meaning with `3*5`. If it skips only this increase and then takes the prevailing tariff, mark the exception for this revision and restore the reference to `p` at the next change. If `p` then becomes 5, the second amount will be 15 under the first rule and 25 under the second. The amounts 8, 15 and 28 fit both rules. Check the agreement to find out which applies. If several exceptions follow one rule, give that rule its own name.
 
 For work dominated by common tariff changes, the shared parameter can be useful. For independently negotiated quotes, the assumption of a common tariff may be wrong. The notation repair therefore needs the subject's sharing relation; identical printed numbers alone do not establish it.
 
@@ -1640,9 +1785,9 @@ When the repair needs checking, ask the questions that can change its adoption.
 
 - Is a concrete difficult operation identified, with its intended result?
 - Does the repair change the cause of that difficulty?
-- Can the needed distinctions and references still be recovered?
-- Are content, notation, preparation, help and access changes distinguished where they affect attribution?
-- Has an operation plausibly burdened by the repair been considered?
+- Can readers still recover the needed distinctions and references and carry out each operation the work requires?
+- Are content, notation, preparation, help and access changes distinguished where they affect attribution? Could the arrangement have supplied the very connection the reader was to discover?
+- Which other required operations could become harder? Could these costs, preparation or upkeep change the choice?
 - Does the comparison support the claimed scope of benefit?
 - Can the work stop with a sufficient local repair or a justified choice to retain the current form?
 
@@ -1675,9 +1820,9 @@ The existing characterization and contribution methods compare the relevant gain
 
 | Source and contribution | Adoption and limit |
 | --- | --- |
-| Blackwell and Green, [Notational Systems: The Cognitive Dimensions of Notations Framework](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf), 2003, §§2 and 4 | Historical foundation for activity-relative trade-offs among notation, editing environment and medium. Use it to diagnose burdens in :4.2–.3, not as a universal score or evidence of a particular reader effect. |
-| Kruchten, McNutt and McGuffin, [Metrics-Based Evaluation and Comparison of Visualization Notations](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf), 2023, §§1–4 | Adopt matched examples and computed measures as aids to close comparison in :4.5 when several reusable alternatives warrant that work. The measures do not replace interpretation or establish usability by themselves. |
-| Brazauskas and colleagues, [PUX Explorer and PUX Matrix study](https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf), 2024, §§5–7 | Adapt problem/solution co-development into :4.3 and retain existing benefits during repair. Six specialist music-notation researchers supplied bounded, mixed feedback; the study does not establish universal effectiveness or empirical quality coefficients. |
+| Blackwell and Green, [Notational Systems: The Cognitive Dimensions of Notations Framework](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf), 2003, §§2 and 4 | This historical account relates trade-offs to the activity, medium and tools. Its treatment of viscosity distinguishes repeating the same change from restoring consistency elsewhere (see NOT.7 §4.2). Check which changes the editing environment can already make for the user. Study actual use to establish the effort involved. |
+| Kruchten, McNutt and McGuffin, [Metrics-Based Evaluation and Comparison of Visualization Notations](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf), 2023, §§3–4 and [gallery limitations, PDF p. 9](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf#page=9) | Their comparison of visualization specifications holds the dataset and intended mapping fixed and includes data preparation. In §4.5 we use the same idea to compare reading and editing operations. A gallery covers only the tasks represented in it. Use the metrics to find cases for closer reading. |
+| Brazauskas and Blackwell, [PUX Explorer and PUX Matrix study](https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf), 2024, §§5–7, especially §§6.3–6.4 | Ask which proposed changes the designer would reconsider after trying another way to express the work (§4.3). Three of six specialist music notation researchers reported considering a reformulation. Feedback on finding new issues was mixed. Use such feedback to propose a repair. For a claim about time saved, compare readers’ work under §4.5. |
 
 **Choice of repair method.** A local walkthrough can settle an explicit lost dependency or burdensome edit. Activity-based diagnosis helps discover the trade-off when the trouble is less obvious. Matched galleries become useful for recurring comparisons across a family, but add construction and interpretation cost. Reader trials answer a remaining recoverability question when their outcomes can alter the choice. None of these methods replaces subject correctness.
 
@@ -1736,7 +1881,7 @@ The carrier's behavior also matters. Playing a recording faster changes its audi
 
 ### NOT.8:4 - Solution
 
-**Select the temporal or embodied distinction → establish its references → segment and encode the expression → construct the reading or enactment procedure → establish what the recipient can recover or do under its conditions.**
+*What must I pick out, keep track of or do? Where am I in the movement or cycle? What sets that reference? What can change while I read? What must I still know from earlier? By the time I can tell what comes next, can I still do it? What could I prepare before I know?*
 
 #### NOT.8:4.1 - Select what is expressed and what the reader should do
 
@@ -1744,31 +1889,37 @@ Identify the subject relation and the needed operation. The work may be to recog
 
 Say whether the expression describes an observed occurrence, proposes a future performance or presents a construction for analysis. The same cue sequence can serve these different uses, but a plan does not establish that its events happened.
 
-Separate the sign's physical properties from the represented properties. A sustained tone might represent duration by its length, or merely identify an event kind. A hand position might be an action being performed, a sign for another movement, or a reference against which a different action is timed. Use the convention that supports the selected work.
+Which properties of the sign carry the relation? Change the way of presenting it while keeping the intended meaning. What must the reader adjust for? Distinguish a sign’s identity from the duration or position it may specify. In a demonstration, establish which movements carry instructions, which give a reference and which belong to the performance being taught. A movement can do several of these jobs.
 
-State the reader's available perception and operations. Distinguishing two timbres, maintaining a pulse, recognizing a body part and following a formal event code are different prerequisites. For a computational reader, identify the input representation and interpretation available to it.
+What must the reader already be able to perceive, maintain and coordinate? A reader who can tell two sounds apart in isolation may lose the distinction while keeping a pulse. Check the required discriminations in the combination in which they will occur. For a computational reader, identify the inputs it can receive and the operations it can perform on them.
 
 #### NOT.8:4.2 - Establish the references that locate an occurrence
 
 Give the origin, unit, frame or recurring reference needed to interpret the signs. For cyclic time, identify the cycle and position within it when occurrences across cycles must be distinguished. For movement, identify the participant, body part, spatial frame and starting condition that affect the interpretation.
 
-Choose whether timing is absolute, relative to another event or relative to a maintained pulse. If a tempo change should retain relative positions, preserve that relation when changing elapsed durations. If a deadline is in seconds, a mere proportional rescaling may change the required result.
+**Which time should survive a change of speed?** Identify what fixes the occurrence. If it is a fraction of a cycle measured in elapsed time, multiply that fraction by the duration of that cycle and add its start time. To recover the fraction, subtract the start time and divide by the positive duration. Keep track of the cycle as well as the fraction when counting occurrences. Changing duration preserves the fraction only if the elapsed offset changes in proportion. A deadline in seconds needs a separate check (§5.1).
 
-Give different participants a way to align their references when joint action or comparison needs it. A shared visible pulse, a named event or a common clock can supply alignment under its own conditions. Separately timestamped records do not establish event order unless their clock relation supports that inference.
+A mark can prescribe a position without saying when the current cycle will end. For a live response, use only the timing information that reaches the performer in time (§4.4). For analysis afterwards, a later reference may settle the duration.
 
-Keep the reference identifiable during use. A repeated syllable can denote the same position in successive beats while being a different occurrence each time. A rightward direction can change in room coordinates when its body frame turns.
+**What lets participants align their references?** Find a pulse they can follow together, an event they can each identify or a common clock. With separate records, identify which marks refer to the same occurrence. What relation between the clocks is already known?
+
+Suppose the destination clock advances by a constant positive amount r for each unit on the source clock. If you know r, a simultaneous pair of readings at one shared event fixes the alignment. From any source reading subtract the source reading at that event, multiply the difference by r and add the destination reading at the event. At equal rates, r = 1 and the fixed offset is the destination reading minus the source reading at that event. To find an unknown r from shared events, use two such pairs separated in time. Divide the elapsed destination time by the elapsed source time.
+
+If the rate ratio changes, find what you can establish about its variation over the interval you need. Keep all alignments still possible given the evidence, including uncertainty about when each participant could perceive the event. Infer order from separate records only where all admissible alignments give that order.
+
+**Which way is the frame facing at this step?** Establish the axes at the instant the convention uses. To compare successive displacements in one fixed frame, express each along those fixed axes before adding it. After a turn, update the axes for the next body-relative instruction. Work back from the intended displacement to the available signs when choosing what to write. Can they express the required route from each allowed start? If the writer must choose before knowing the start, try the same sequence from all of them (§5.2).
 
 #### NOT.8:4.3 - Segment and encode the needed relations
 
-Choose recognizable units and a rule for joining them: separate events, intervals, phases, gestures or other parts appropriate to the subject. Mark a beginning, boundary or return to a cycle where losing it would change the reading.
+Choose units the reader can recognize and state how they combine. Mark a beginning, boundary or return to a cycle where losing it would change the reading.
 
 Assign signs and their temporal or spatial arrangement to the selected distinctions. Make order, overlap and duration recoverable when the work needs them. Writing two signs successively does not express simultaneity unless a grouping or interpretation rule supplies it.
 
-Provide a way to distinguish a specified absence from a missing observation. A rest within a known beat and a recording gap can both be silent, but only the former supplies the intended absence. Use a marker, an accompanying record or another recoverable convention where the difference affects the next operation.
+Where absence matters, distinguish an instruction to omit an event from evidence that it did not occur. For the latter, establish whether the observation covered the interval and would have detected the event. Give an uncovered interval a distinct mark or keep a coverage record that the reader can align with it. Can the reader tell these conditions apart (§5.1)?
 
-Inspect discriminability under the intended conditions: speed, overlap, background sound, viewing direction or available sensors. A symbol family that is distinct on a page can become confusable when sounded or gestured. If a needed contrast disappears, change the encoding or the reader’s access. For performance, find the last moment to choose a preparation. Which continuations can still sound or look alike then?
+Try the encoding at the intended speed, with the signs that can overlap and with the actual background sound, viewing direction or sensor coverage. Where a contrast disappears, can the reader get it from another available source? Where the distinction is needed, change the encoding or access until the reader can recover it, or state which uses remain possible. For each possible reading, find the first decision it changes and work back to when preparation for that decision is still possible (§4.4).
 
-Choose detail for the receiving use. A movement score can constrain endpoints while leaving the route open; a different use can require the route, timing or body-part coordination. If carrying out the work requires a choice that the score leaves open, identify the performer or construction method that supplies it.
+Work back from the required result to the constraints on movement. What has to hold along the way? What must hold at the end? What may the performer still choose? Where different realizations would lead to different answers, identify who is to make the choice and what they will know (§5.2).
 
 #### NOT.8:4.4 - Construct the reader's route through the expression
 
@@ -1776,17 +1927,27 @@ State how the reader establishes the reference, identifies the current part, com
 
 For a transient carrier, choose how earlier parts remain usable: replay, a persistent companion record, a repeated reference, trained retention or another available means. Use only what the receiving conditions permit. NOT.6 connects a score, sound and event table when several forms remain necessary.
 
-If the task is performance, connect the decoded instruction to the performer's available method. At each choice try a preparation that keeps a playable continuation for every version still indistinguishable (NOT.1, NOT.5). Can the performer choose again in time with the cues available? If the versions never separate, find a common performance or restore the missing cue. If no preparation works, move the cue earlier or change the tempo or movement within the commission. A person may already know how to realize a gesture or syllable. A machine may need a parser, state representation, control algorithm and physical realization. CMP.12 constructs an effective interpreter; B.5.MPC connects the abstract construction to preparation, execution and interpreted observation.
+**How early must I be able to tell?** Start from the event the performer must bring about. Work back through the movements and preparation it requires. For each available way of acting, which steps can start before the performer knows the instruction? Which have to wait? Include the time to perceive and interpret the cue. Reading a sign correctly when the event is due can be too late.
+
+Try one common preparation at a time. Suppose the prepared performer can wait, and after recognizing an instruction needs a fixed time to carry it out. Suppose the only remaining constraint is when to finish. For each instruction, subtract its execution time from its finish limit. The performer must recognize the instruction by the resulting time, or strictly before it if the finish must precede the limit. To admit any of several instructions at one recognition time, keep times that work for them all. Compare preparations by what they leave possible, including recovery for the next event ([RHY.11 §4.4.1](https://fpf.tools/RHY.11:4.4.1), §5.2).
+
+What if the cue leaves several readings open? Try a next action that works for all of them (NOT.1, NOT.5 §4.4). Follow each possible continuation, including the absence of a cue where possible. At the next choice, group histories again by everything the performer can still tell. They may have lost an earlier distinction. Choose the same next action in histories the performer cannot distinguish. Include what each action reveals or conceals. For a finite task with finite lists of actions and histories, assign actions together at all choices, using only what each participant can distinguish then. Test each assignment on every permitted start and every continuation it can encounter. Any workable rule supplies such an assignment. If none succeeds, reconsider the early preparation, move a cue earlier or change the permitted movement or tempo.
+
+Connect the decoded instruction to a method available to that performer. If keeping the reference and carrying out the movement compete for attention, try practising each separately and then together. Which parts can the performer already supply? What must an interpreter compute, what must it remember and which movements could a controller actually produce? Keep the choice of trajectory with the controller when every admitted route serves. If support or contact along the way matters, encode that constraint or supply it through a linked model and check it during the movement. CMP.12 constructs an effective interpreter. B.5.MPC connects the abstract construction to preparation, execution and interpreted observation.
 
 If a demonstration supplies a missing convention or shows how to apply it, keep it available and specify which step depends on it. Compare readers’ work under the conditions offered. Someone who knows the convention may use the expression without that help.
 
+**When may I give a cue?** A teacher or controller may have to let someone try unaided and still help them make the next move. Which sending times leave the attempt free of help? Include any advance sign that could give the answer away. Work back from the next move to when the performer must understand the cue. With a fixed delay from sending to understanding, subtract that delay. If the cue must be understood strictly before the limit, send it strictly before the resulting time. If equality suffices, sending at that time still works for the next move.
+
+For one cue with no other constraints, mark the sending times that meet both requirements in each possible situation. A single preset time works exactly when it belongs to [all those sets](https://fpf.tools/C.45:4.6). For a finite list of nonempty closed intervals, take the latest opening. Any earlier time would be premature in at least one situation. If this opening falls after any closing, every later time misses it too. Otherwise it works. A sender who can see the attempt end may be able to act on that event instead. Check when the sender can actually tell and how long it takes to respond (§5.1). Where the performer can revise an earlier choice, follow the return signal as well. Find when they could still change course. Allow for detection, matching the signal to the right occurrence, transmission and the performer's response. If the demands conflict, separate the trials or change the timing. Record which help reached the performer before attributing a result to unaided work.
+
 #### NOT.8:4.5 - Challenge the relation with a meaningful change
 
-For a specified signal, derive what the reader can recover from its marks, timing rule and available reference. For a family of signals, establish which distinctions its reading procedure preserves throughout the admitted conditions. When a contrast could resolve a disputed reading, possible tests include shifting a cue while retaining its identity, changing a body's orientation or removing a timing reference. Choose one whose outcome matters to the intended operation.
+For a specified signal, derive what the reader can recover from the marks, timing rule and available reference. For a convention, establish the required distinctions throughout the range claimed. A derivation covering all admitted cases can suffice. If a reading is disputed, choose a change that could distinguish the readings. Try shifting a sign, turning the frame or delaying access to the reference (§§5.1–2). Can two uses requiring different readings still look or sound the same? Can the performer still act if the reference arrives later? Hold the other conditions fixed where possible. Where changes depend on one another, find which combinations can occur and check the reading and action under those conditions.
 
 Distinguish reading from successful physical performance. A correctly decoded sequence can still be infeasible for a particular body or controller. Locate that missing realization contribution rather than changing the meaning until the observed performance appears correct.
 
-When using replay, decide which property it can preserve. Slowing a recording can aid segmentation. It cannot by itself demonstrate that a performer meets the original speed, that two live processes stay synchronized or that a paused physical system stops evolving.
+For replay, establish which relation the replay preserves. A change of speed can aid segmentation. Return to the original timing for claims about speed or coordination. Check what continues to change while the reader pauses. Align the live processes on their own timing evidence before claiming that they stayed together.
 
 A worked interpretation supports its stated use. Claims about human fluency, learning or transfer require their own basis; C.2.8 and the applicable capability-development method characterize the relevant recovery or performance. Use the current sufficient result, and seek an additional trial only when its outcome can change the next choice.
 
@@ -1794,7 +1955,7 @@ A worked interpretation supports its stated use. Claims about human fluency, lea
 
 Keep the reference, segmentation, interpretation and needed reading procedure available with the expression. A short local convention may suffice; reusable performance material may also need a demonstration, an interpreter or an accessible alternative carrier.
 
-State an unresolved performer choice or lost distinction where the next use needs it. A score specifying endpoints can be useful before a motion path is chosen. A recording with an unobserved interval can support the observed segments without settling the missing order.
+Where the expression leaves a choice to the performer, say which alternatives remain available. Where evidence is missing, identify which parts can still be read and what information could settle the rest. Specified endpoints can support a check of the destination while the route remains open. Use the observed segments of a recording and leave the order inside an uncovered interval open unless other evidence settles it.
 
 Stop when the selected operation is supported or the missing contribution is located. Use NOT.7 if the interpretation is determinate but difficult to follow. Reopen the affected convention when the reference frame, timing, medium, required observation or reader capability changes.
 
@@ -1810,13 +1971,19 @@ Choose a beat divided into four equal positions. In the Takadimi convention thes
 | First onset pattern | ta | . | di | . |
 | Shifted onset pattern | . | ka | . | mi |
 
-Establish a steady beat, divide it into four and keep the beat's start identifiable. The first pattern has onsets at 0 and 1/2. A shift of one quarter-beat, within this one-beat example, yields onsets at 1/4 and 3/4. The new syllables identify the new positions. Repeating the same two spoken syllables without their reference would not express this change of placement.
+Following §4.2, establish a steady beat, divide it into four and keep the beat's start identifiable. The first pattern has onsets at 0 and 1/2. A shift of one quarter-beat, within this one-beat example, yields onsets at 1/4 and 3/4. The new syllables identify the new positions. Repeating the same two spoken syllables without their reference would not express this change of placement.
 
 At a beat duration of one second, the first onsets occur at 0 and 0.5 seconds; the shifted ones at 0.25 and 0.75 seconds. At a beat duration of half a second, the corresponding times halve while the relative positions remain. A requirement for an onset at an absolute 0.5 seconds is therefore a different requirement.
 
-If the sound between two known positions is unrecorded, do not replace that gap by a written dot claiming no onset. Preserve the missing-observation status. If the next operation asks how long notes are held, add the needed duration convention: the onset grid alone does not answer it.
+If the sound between two known positions is unrecorded, do not replace that gap by a written dot claiming no onset. Use `?` for an uncovered position in the observation record. Keep the prescribed pattern available separately. If the next operation asks how long notes are held, add the needed duration convention: the onset grid alone does not answer it.
 
-The grid gives the onset positions. Voicing the pattern requires maintaining the beat and coordinating speech. A performer who needs to acquire either skill can practise it.
+A held tone might indicate how long to sustain a movement. Here the syllable locates the beginning of a sound. Stretching the recording changes its audible length. A timestamp in the original record still gives its original time (§4.1).
+
+The grid gives the onset positions. Voicing the pattern requires maintaining the beat and coordinating speech. The teacher can mark the beat by hand while the learner speaks. Then find out which reference the learner can maintain without that help. If a player has to perform the pattern on an instrument, ask how they decided which strokes to use. Correct syllables alone leave that contribution open (§4.4).
+
+**Can I compare two recordings?** Suppose the same beat starts at readings 3 and 10. Calibration tells me that the second clock advances two units for each unit on the first throughout the passage. Reading 5 on the first corresponds to `10 + 2 × (5 − 3) = 14` on the second. Without that calibration the single pair would also fit equal rates and give 12. A second shared beat start would let me work out the ratio (§4.2).
+
+Suppose the learner must first locate a beat without help. A hand signal can then help with a later entry. In one exercise the unaided response is recorded at 0.40 seconds and the signal must be understood by 0.65. In another the times are 0.62 and 0.82. From sending to understanding takes 0.10 seconds. The teacher may signal as soon as the response is recorded. The two windows for sending are 0.40–0.55 and 0.62–0.72 seconds. No single preset time works. A signal 0.05 seconds after each recording fits both. If the teacher can notice the recording and signal that quickly, the learner understands by 0.55 or 0.77 respectively. Waiting 0.12 seconds after recording works in the first exercise but misses the second deadline by 0.02 seconds. An earlier signal could help the entry and spoil the observation.
 
 #### NOT.8:5.2 - Read a movement relative to a changing body frame
 
@@ -1826,7 +1993,11 @@ A performer initially facing north reads `R; F(2)` as an eastward unit displacem
 
 Now the performer starts facing east. The same score yields one unit south and two units east, ending at (2, -1). Treating R as page-right would give a different route. If the intended task is to preserve the original ordered displacements in the grid frame regardless of orientation, the current signs cannot do it. Facing east, neither sign moves north. Use the grid-relative instructions in the Readme or extend the movement vocabulary.
 
-A player can use the score to move a token on the table. For a robot following the same score, its motion method supplies the speed and trajectory left open by each displacement.
+Now allow the performer to turn between displacements. Starting north and turning to face east just after the first move gives (3, 0). The same signs and initial orientation no longer settle the endpoint. To leave the turn free while allowing a reader to reconstruct the result, record the orientation used for the second move (§4.2).
+
+A player can use the score to move a token. A robot following the same instructions needs a trajectory and speed. Suppose it must now carry out just one of the two moves. Its controller learns which at 0.3 seconds and must finish by 0.6. From rest it needs 0.2 seconds for R and 0.4 for F(2). The controller can wait. It must perform just the requested move and may begin as soon as it recognises the cue, never earlier. Recognition by 0.4 works for R, but F(2) needs the cue understood by 0.2. Reading the cue at 0.3 tells the controller exactly what to do and still leaves one command too late.
+
+What if the controller can prepare before the cue? A setting chosen at the start can shorten F(2) to 0.3 seconds while leaving R unchanged. Suppose the setting is ready before recognition and imposes no other constraints. Now the same cue time works for either move. A setting that also slowed R to 0.4 would fail. Compare the whole choice the score is supposed to leave open (§4.4).
 
 ### NOT.8:6 - Bias-Annotation
 
@@ -1844,6 +2015,7 @@ When the expression needs checking, ask the questions that can change its use.
 - Is a specified absence distinguishable from missing information where it matters?
 - Does the reading procedure identify the retained state or replay that it needs?
 - Can the performer perceive and interpret the cue in time to prepare and act, or prepare before the cue and still choose the right continuation?
+- If someone must wait for an unaided attempt, what lets them tell when it is over? Can they still give useful help then?
 - Does a meaningful change preserve the intended relation or reveal the required repair?
 
 ### NOT.8:8 - Common Anti-Patterns and How to Avoid Them
@@ -1875,14 +2047,15 @@ Reading and enactment are connected methods. To connect them, decode what the sc
 
 | Source and contribution | Adoption and limit |
 | --- | --- |
-| Nelson, [Solkattu Manual](https://www.weslpress.org/9780819574480/solkattu-manual/), Introduction, pp. 2–3 | The account connects spoken patterns with recurring hand references and distinguishes spoken from played realization. It informs :4.2 and :4.4. The book explicitly resists a simple one-syllable/one-stroke identification; the method keeps the convention and training on which performance depends. |
-| [Takadimi Basics](https://www.takadimi.net/basics.html) and [Teaching with Takadimi](https://www.takadimi.net/teachingWithTakadimi.html) | In §5.1 maintain the pulse and voice each syllable at its assigned position. Takadimi and Nelson use different conventions. Neither the example nor the stated convention establishes how well the instruction works. |
-| Salaris, Abe and Laumond, [A Worked-Out Experience in Programming Humanoid Robots via the Kinetography Laban](https://doi.org/10.1007/978-3-319-25739-6_16), 2016, §1 and pp. 346–348 | The worked connection distinguishes a score's action constraints from detailed human or robot motion and exposes the control-space contribution. Adapt that distinction in :4.3–.5. The earlier robotic demonstration supplies a constructive anchor, not a claim that any score automatically yields feasible robot motion. |
-| Guerreiro, Amaral and Goulão, [Unleashing the Power of Sound](https://arxiv.org/abs/2304.08654), 2023, §§III and VI.D–E | Adopt the question of audible discrimination and context into :4.3. The UML sound study measures bounded preferences and perceived relevance, with limitations in baseline choice, sample and setting; it does not establish general comprehension, multi-representation integration or universal sound meanings. |
+| Nelson, [Solkattu Manual](https://www.weslpress.org/9780819574480/solkattu-manual/), Introduction, pp. 2–3 | We adapt the distinction between speaking a pattern against a recurring hand reference and learning how to play it. In §§4.2, 4.4 and 5.1 identify who supplies the reference and what still has to be learned for the instrument. A fixed substitution of strokes for syllables would miss that work. |
+| [Takadimi Basics](https://www.takadimi.net/basics.html) and [Teaching with Takadimi](https://www.takadimi.net/teachingWithTakadimi.html) | We adopt the relation between an attack point and its syllable for simple metre in §5.1. In §4.2 distinguish position within a beat from elapsed time. The convention assigns positions. Learning and live coordination still need evidence. |
+| Salaris, Abe and Laumond, [A Worked-Out Experience in Programming Humanoid Robots via the Kinetography Laban](https://doi.org/10.1007/978-3-319-25739-6_16), 2016, §1 and pp. 346–348 | We adapt the move from a scored action in physical space to tasks for a controller. In §§4.3–5 separate what the movement must achieve from the means of producing it. In §5.2 we add a test of cue timing across possible commands. The reported simulation tests the implementation under its model of the humanoid. A physical performance needs its own evidence. |
+| Djukić, Oros, Penčić and Lu, [Application of domain-specific modeling in kinetography and bipedal humanoid robot control](https://pubmed.ncbi.nlm.nih.gov/40567678/), 2025, abstract | The authors extend movement descriptions with details of the foot, sensors and actuators. In §4.4 decide which constraints must reach the controller and which choices it can supply. The construction leaves open whether a particular performer can meet a cue deadline. |
+| Guerreiro, Amaral and Goulão, [Unleashing the Power of Sound](https://arxiv.org/abs/2304.08654), 2023, §§III and VI.D–E | Use auditory context and discrimination to propose alternatives in §4.3. In §VI the baseline was designed to violate the proposed principles. Participants preferred the baseline for Association Class, and the comparison for Composition was inconclusive after adjustment for multiple tests. Test the actual contrasts and timing in use. These judgements of preference and relevance leave comprehension of the sequence open. |
 
 **Choosing a form for the same operation.** In :5.1 the reader must locate and shift two onsets within a beat. Compare a static position grid with a sounded score, for a reader who knows the syllables and can count the four positions. The grid already answers the question and remains available for inspection. Keep it when that is the whole task; adding voiced practice would cost effort without improving this answer. A familiar convention also needs no extra account when its references and reading operations are already available to the reader.
 
-For following the onsets during a performance, both a retained grid and a sounded score still need a way to keep place in the beat. Here we adapt Nelson's recurring reference and Takadimi's positional reading into :4.2 and :4.4: maintain the reference, locate each onset and supply the next cue in time for any preparation that depends on it. This repairs the case in which a sign legend identifies syllables but leaves their positions unavailable. A prepared reader may maintain the reference while reading the grid; a sounded or embodied form is preferable only when its coordination benefit warrants the added perception or practice.
+To follow the onsets in performance, readers of either form must keep their place. In §§4.2 and 4.4 we combine Nelson’s recurring reference with the positional reading of Takadimi. A legend can identify each syllable yet leave the performer unable to locate it in the current beat. A prepared reader may keep the reference while reading the grid. Where a sounded or embodied reference helps, weigh that gain against the attention or practice it requires. Then work back from execution to find when that reference must be available. If the next cue arrives too late, a different preparation can sometimes keep every choice open (§5.2). If the reference reveals a distinction the performer must make independently, when could you give it after their attempt? Which sending times also let the performer understand the cue in time to act (§4.4)? Separate demonstrations can preserve both uses at the cost of another trial.
 
 The beat calculation in :5.1 shows the information gained from the reference; it does not compare human performance speeds. The source table supplies the limits of transferring this reasoning to movement and audible interfaces: a recovered instruction still needs its performer method, and preferred sounds need not improve interpretation. Reopen this choice if a simpler available convention supports the same operation and timing with less burden, or if the chosen reference or reading procedure fails under the receiving conditions.
 

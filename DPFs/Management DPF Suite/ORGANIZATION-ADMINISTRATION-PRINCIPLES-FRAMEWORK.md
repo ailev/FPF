@@ -52,13 +52,13 @@ ADM helps administrators examine administrative requests, give justified refusal
 | B.3 | [ADM.7 - Check the Claim Needed for This Administrative Decision](#adm7---check-the-claim-needed-for-this-administrative-decision) | Stable | Evidence reuse; wrong test; insufficient evidence; unavailable checker | [FPF A.10][A10] for source-to-use recovery; [SYSE.28][SYSE] when check placement needs design. |
 | B.4 | [ADM.8 - Establish and Exercise the Required Permission for an Administrative Action](#adm8---establish-and-exercise-the-required-permission-for-an-administrative-action) | Stable | Standing grant; spending authority; read versus download; conflicting restriction | [FPF A.2.8.PER][PER]; ADM.2–ADM.3 for participant or effective-time questions. |
 | B.5 | [ADM.9 - Provide a Usable Administrative Result](#adm9---provide-a-usable-administrative-result) | Stable | Approved but unusable; failed access; partial effect; safe recovery | ADM.8 for an unresolved permission; [SYSE.26][SYSE] when supported interaction or recovery needs design. |
-| B.6 | [ADM.10 - Reconcile Administrative Obligations, Performance and Records](#adm10---reconcile-administrative-obligations-performance-and-records) | Stable | Unconfirmed payment; obligation; fulfillment; record correction; gross and net | ADM.3–ADM.4 for time and correspondence; ADM.7–ADM.9 for a needed check, permission or provision; [OPS.15][OPS]. |
+| B.6 | [ADM.10 - Reconcile Administrative Obligations, Performance and Records](#adm10---reconcile-administrative-obligations-performance-and-records) | Stable | Unconfirmed payment; obligation; fulfillment; record correction; gross and net. Can we still finish in time without paying twice (§4.4)? | ADM.3–ADM.4 for time and correspondence; ADM.7–ADM.9 for a needed check, permission or provision; [OPS.15][OPS]. |
 
 **Part C - Engineer the Administrative Arrangement**
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| C.1 | [ADM.11 - Join Providers Around the Administrative Result](#adm11---join-providers-around-the-administrative-result) | Stable | Provider handoff; local completion; receiving prerequisites; failed join | [SYSE.8][SYSE] and [OPS.8][OPS]; ADM.2–ADM.3 and ADM.8 for institutional inputs; [SYSE.24][SYSE] for a complete obtaining choice. |
+| C.1 | [ADM.11 - Join Providers Around the Administrative Result](#adm11---join-providers-around-the-administrative-result) | Stable | Provider handoff; local completion; receiving prerequisites; failed join | [SYSE.8][SYSE] for an offering around an engineered result. [OPS.8][OPS] to check which work is ready for the next service. ADM.2–ADM.3 and ADM.8 for institutional inputs. [FPF C.38](https://fpf.tools/C.38) to compare ways to supply the administrative result, [SYSE.24][SYSE] to choose how to obtain an engineering result (ADM.11 §4.5). |
 | C.2 | [ADM.13 - Keep Administrative Records Fit for Their Uses](#adm13---keep-administrative-records-fit-for-their-uses) | Stable | Earlier decision; correction history; retention; disposal; authorized retrieval | ADM.3–ADM.4; [FPF A.10][A10] and [SIE.4 through SIE.6][SIE] for source, meaning and identity questions. |
 | C.3 | [ADM.14 - Connect an Administrative Control to Its Purpose and Competent Decision](#adm14---connect-an-administrative-control-to-its-purpose-and-competent-decision) | Stable | Control purpose; rule owner; wrong proxy; qualified check; remedy | [SYSE.9][SYSE] and [SYSE.28][SYSE]; ADM.6–ADM.8 for case use; ADM.15 for consequences. |
 
@@ -66,8 +66,8 @@ ADM helps administrators examine administrative requests, give justified refusal
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| D.1 | [ADM.15 - Judge Administrative Consequences](#adm15---judge-administrative-consequences) | Stable | Usable result; mistaken refusal; pre-entry failure; T+N; shifted effort | ADM.1 and ADM.7–ADM.10; [OPS.12 through OPS.15][OPS] and [OCE.13][OCE] for the relevant consequence question. |
-| D.2 | [ADM.16 - Decide Whether and How to Change an Administrative Arrangement Without Losing Open Cases](#adm16---decide-whether-and-how-to-change-an-administrative-arrangement-without-losing-open-cases) | Stable | Consequences for open claims, old and new terms, transition authority, retention, independent handling | ADM.13–ADM.15; [SYSE.29][SYSE] for technical transition; [FPF A.3.1.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) for method variants; [FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) for Method Engineering culture. |
+| D.1 | [ADM.15 - Judge Administrative Consequences](#adm15---judge-administrative-consequences) | Stable | Usable result; mistaken refusal; pre-entry failure; T+N (§4.3, §5.3); shifted effort | ADM.1 and ADM.7–ADM.10; [OPS.12 through OPS.15][OPS] and [OCE.13][OCE] for the relevant consequence question. |
+| D.2 | [ADM.16 - Decide Whether and How to Change an Administrative Arrangement Without Losing Open Cases](#adm16---decide-whether-and-how-to-change-an-administrative-arrangement-without-losing-open-cases) | Stable | Consequences for open claims, old and new terms, transition authority, retention, independent handling | ADM.13–ADM.15. [SYSE.29][SYSE] for technical transition. [FPF A.3.1.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) for method variants. [FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) to trace how staff learn, change and pass on a way of handling cases. |
 
 **Source return**
 
@@ -100,7 +100,7 @@ Use the Table of Contents for other questions. If you involve an assisting agent
 1. **Match the basis to the intended use.** In the constructed archive case, the supplied appointment begins on 1 October and the rule requires an effective appointment. It therefore does not satisfy that condition for 25 September. A directory entry made earlier does not advance the effective date. This settles whether the appointment satisfies the eligibility condition on 25 September. To decide whether reading was permitted that day, consider the applicable grants and standing rules. A prohibition covering every permitted route can settle that question. Whether the researcher could open D also depends on the access provided.
 2. **Pass the established conditions to provision.** Change the requested use to 2 October. Suppose the appointment now covers the work, an accepted identity result exists, and the custodian has granted reading of document D that day. [ADM.8 - Establish and Exercise the Required Permission for an Administrative Action](#adm8---establish-and-exercise-the-required-permission-for-an-administrative-action) supplies the bounds for the actual performer and action. The appointment supports eligibility. The credential is one technical means the researcher uses to attempt the read. Whether D opens depends on the provision under the custodian’s grant.
 3. **Find the failed provider contribution.** If the researcher cannot open D, [ADM.9 - Provide a Usable Administrative Result](#adm9---provide-a-usable-administrative-result) uses the grant and failed attempt to direct recovery. In its case, the provider corrects an account mapping and the researcher then opens D. That result supports the named use; an administrator's successful login would not establish the same fact. A permitted alternative reading channel may suffice, while a download falls outside a read-only grant.
-4. **Reconsider changed conditions.** On 4 October revisit the grant for 2 October. Now add another mapping request. If each needs the same specialist’s exclusive attention for two hours in one two-hour window, [ADM.11 - Join Providers Around the Administrative Result](#adm11---join-providers-around-the-administrative-result) exposes the four-hour demand. Priority allocates the time. To cover both, find a permitted method requiring less of that specialist or agree to different terms. Apply the terms for performance and remedy. Recheck the appointments and grants where the change affects them.
+4. **Reconsider changed conditions.** If recovery moves the intended use to 4 October, check permission for that date. A grant limited to 2 October cannot cover the later use. Now add another mapping request. If both mappings are assigned to one specialist and each requires two hours of exclusive attention in the same two-hour window, [ADM.11 - Join Providers Around the Administrative Result](#adm11---join-providers-around-the-administrative-result) exposes the four-hour demand. A priority rule can decide which request gets that time. Do the terms allow another qualified specialist to take one request, and is that person available in that window? If substitution falls short, look for a permitted way to fit both requests into the available time or seek agreement to change the terms. Apply the terms for performance and remedy. Recheck the appointments and grants where the change affects them.
 
 ### ADM-E3 — One party says “payment” and the other says “receipt”
 
@@ -115,8 +115,8 @@ Use the Table of Contents for other questions. If you involve an assisting agent
 - **Stop or return:** Retain both correct accounts of one event. Correct a record through its authorized procedure, supply established missing performance under the applicable permission, or preserve an unknown effect before a potentially duplicate action.
 
 1. **Determine what each account asserts.** An outgoing payment and an incoming receipt can describe one transfer from different positions. An issued instruction, a credited amount and discharge of an obligation are different facts. ADM.4 establishes the correspondence using the participants, event evidence, amount, time and relevant local meanings; the shared word “paid” cannot supply it.
-2. **Ask for the fact that can change the next action.** In the constructed case of 1,000 units owed, 600 are confirmed credited and a second instruction for 400 has an unknown effect. [ADM.7 - Check the Claim Needed for This Administrative Decision](#adm7---check-the-claim-needed-for-this-administrative-decision) isolates the missing claim: whether that second attempt credited the intended account. Uploading the original payment instruction again or a changed status label would not answer it. Use a sufficiently reliable confirmation tied to this attempt and account if one is available. Otherwise use ADM.9 to take the unresolved question and original reference to a provider able to answer it.
-3. **Use the recovered effect under the actual terms.** [ADM.10 - Reconcile Administrative Obligations, Performance and Records](#adm10---reconcile-administrative-obligations-performance-and-records) applies the supplied rule that credited amounts discharge the corresponding obligation. Confirmed credit of the full 400 establishes fulfilment. For partial credit subtract it from the outstanding 400. Before paying any remainder check whether the earlier instruction could still deliver it. Confirmed failure before credit leaves 400 outstanding and permits the applicable authorized continuation. Continued uncertainty establishes neither full fulfillment nor a definitely unpaid 400.
+2. **Ask for the fact that can change the next action.** In the constructed case of 1,000 units owed, 600 are confirmed credited and a second instruction for 400 has an unknown effect. [ADM.7 - Check the Claim Needed for This Administrative Decision](#adm7---check-the-claim-needed-for-this-administrative-decision) isolates the missing claim: how much the second attempt credited to the intended account and what it can still deliver. Uploading the original payment instruction again or a changed status label would not answer it. Use a sufficiently reliable confirmation tied to this attempt and account if one is available. Otherwise use ADM.9 to take the unresolved question and original reference to a provider able to answer it.
+3. **Use the recovered effect under the actual terms.** [ADM.10 - Reconcile Administrative Obligations, Performance and Records](#adm10---reconcile-administrative-obligations-performance-and-records) applies the supplied rule that credited amounts discharge the corresponding obligation. Confirmed credit of the full 400 establishes fulfilment. Subtract confirmed partial credit from 400 once. Include any other credit that may have occurred without a report and any that may still arrive. How much is assured by the deadline and how much could arrive in all ([ADM.10 §4.4](https://fpf.tools/ADM.10:4.4))? A final failure without credit leaves 400 outstanding and permits the applicable authorized continuation. Continued uncertainty establishes neither full fulfillment nor a definitely unpaid 400.
 4. **Preserve the history needed for correction.** A provider report arriving on 12 September can establish that credit occurred on 10 September. [ADM.13 - Keep Administrative Records Fit for Their Uses](#adm13---keep-administrative-records-fit-for-their-uses) preserves the earlier grounds, later evidence and their correspondence. Correcting the account neither repeats the credit nor changes its event time. A new fee or allocation dispute returns to the terms and competent interpretation it affects.
 
 ### ADM-E7 — A new policy starts while earlier cases remain open
@@ -132,7 +132,7 @@ Use the Table of Contents for other questions. If you involve an assisting agent
 - **Stop or return:** Finish the selected change with the promised provision and continued support for the earlier cases that still need it; identify any unresolved cases and their next responsible action. A new form, successful data import or quiet old queue does not settle a grant, obligation or required historical use.
 
 1. **Use service consequences to judge the proposed change.** [ADM.15 - Judge Administrative Consequences](#adm15---judge-administrative-consequences) separates usable provision, correct and mistaken refusal, unresolved effects and work shifted to applicants. Its access-service case has 70 closures among 80 registered requests, but only 60 confirmed provisions; twenty additional requests failed before registration. Such an account can justify correcting an established defect without waiting for a general effectiveness study. A proposed policy change still needs its own grounds and competent decision.
-2. **Apply the adopted transition to the fact that selects the regime.** In ADM.16's constructed allowance case, the ordinary rule assigns receipt-based terms to journeys authorized before 1 November and the allowance to those authorized from that date. Authorization on 28 October places the journey in the earlier cohort, even if performed on 3 November and claimed on 6 November. A valid election before disbursement, with the required confirmation, can change the terms for that journey. Unknown authorization or election facts remain specific questions, not guesses from the form version. Pay on common grounds if both regimes authorize the same payment now, including any required prior checks and protection of the right to elect. Identifying which regime governed, or completing a separately required check, can still require the missing date or election.
+2. **Apply the adopted transition to the fact that selects the regime.** In ADM.16's constructed allowance case, the ordinary rule assigns receipt-based terms to journeys authorized before 1 November and the allowance to those authorized from that date. Authorization on 28 October places the journey in the earlier cohort, even if performed on 3 November and claimed on 6 November. A valid election before disbursement, with the required confirmation, can change the terms for that journey. Unknown authorization or election facts remain specific questions, not guesses from the form version. If both regimes authorize the same payment now, the authorized payer can make it on those common grounds once the checks required before payment are complete and the right to elect is protected. Identifying which regime governed, or completing a separately required check, can still require the missing date or election.
 3. **Turn that decision into usable handling.** [ADM.5 - Design Reusable Instructions for Administrative Requests](#adm5---design-reusable-instructions-for-administrative-requests) uses the policy and its transition conditions to specify the minimum request, necessary checks, competent decision, provider action, completion evidence and exceptions. ADM.11 obtains the provider contributions and resolves their joins. If a control gives the wrong response, [ADM.14 - Connect an Administrative Control to Its Purpose and Competent Decision](#adm14---connect-an-administrative-control-to-its-purpose-and-competent-decision) distinguishes a defective test or implementation from a policy requiring authorized change.
 4. **Establish usable handling and preserve unresolved effects.** Establish which uses change under the new terms. For this allowance transition the selected rehearsal covers an old-regime case, a new-regime case and a consequential election or unknown-payment branch. For another change, use sufficient earlier evidence and the applicable rule, and perform a trial when it is required or can settle a consequential uncertainty at a justified cost. The recipient must obtain the promised result; a converted record is only one input. For an unchanged use, reuse adequate existing observations. Use a new staff exercise when its attainable result about independent handling or required support justifies the work. ADM.9 guides recovery of an earlier payment effect before another payment or conversion that could duplicate it; ADM.10 guides reconciliation with the obligation and records when that question remains open. ADM.13 retains the grounds needed for active disputes and legitimate historical use. Ending new requests through an old form does not by itself authorize disposal of those records.
 
@@ -164,7 +164,7 @@ For example, a researcher asks for archive access on 25 September to prepare an 
 
 If the researcher separately claims an earlier appointment whose decision and scope are unavailable, that is a different unresolved basis. The issuing appointment office receives the specific question of whether that appointment covers the researcher, relevant work and September date. For a request on 2 October, an effective appointment and valid read grant may already be supplied; if login fails, the next task is to repair provision under that grant.
 
-These results also supply administrative inputs to wider work. ADM.5 helps a service owner design a repeatable instruction for receiving, checking, deciding, providing and recording requests. During handling, the authorized decision holder decides the particular request and the provider supplies the result. Use OPS.5–OPS.6 for unresolved admission or situated continuation questions. When a project must choose how to obtain replacement provision, SYSE.24 compares the complete arrangements using adequate administrative permissions, responsibilities and provider conditions. A routine request through an established provider can use its existing instruction directly.
+These results also supply administrative inputs to wider work. ADM.5 helps a service owner design a repeatable instruction for receiving, checking, deciding, providing and recording requests. During handling, the authorized decision holder decides the particular request and the provider supplies the result. Use OPS.5–OPS.6 for unresolved admission or situated continuation questions. When a project needs alternatives, use [FPF C.38](https://fpf.tools/C.38) to compare complete ways of providing the same administrative result. Check permissions and responsibilities, what providers have undertaken and what they can deliver together (ADM.11 §4.5). Use SYSE.24 if the project must choose how to obtain a supporting engineering result. A routine request through an established provider can use its existing instruction directly.
 
 The same distinction matters when a record says “paid” but an earlier payment's effect is unknown. ADM.7 identifies the missing effect claim, ADM.9 recovers the provider attempt, and ADM.10 applies the actual fulfillment rule to the evidenced credit. Use a confirmed result for the question it settles. A sent instruction or a corrected record cannot create a missing credit.
 
@@ -192,7 +192,7 @@ In an ordinary request or note, name the action or condition, the participants i
 
 For a consequential use, examine whether the result distinguishes the requested condition from its evidence, identifies who may resolve a missing condition, and makes clear any limitation on the conclusion or the next action. A claim of completed provision needs the promised usable effect. A supported relation claim needs the applicable rule and facts. A common event account needs enough correspondence to distinguish it from another event. These are different questions. An adequate answer can be reused for the question it resolves.
 
-Elapsed delay, labor and money also answer different questions. The laboratory's T+N shorthand needs an explicit starting event and administrative result; reducing that delay can still worsen correctness or shift effort to the applicant. Include relevant unfinished and pre-entry cases before treating a portal indicator as the service outcome. A bounded observed defect may support a correction while a general effectiveness or causal claim remains unresolved.
+Elapsed delay, labor and money also answer different questions. The laboratory's T+N shorthand requires a choice of starting event and administrative result ([ADM.15 §4.3](https://fpf.tools/ADM.15:4.3), [§5.3](https://fpf.tools/ADM.15:5.3)). Reducing that delay can still worsen correctness or shift effort to the applicant. Include relevant unfinished and pre-entry cases before treating a portal indicator as the service outcome. A bounded observed defect may support a correction while a general effectiveness or causal claim remains unresolved.
 
 This approach can reduce repeated checking, opaque refusals and unnecessary reconciliation. Use the sources that bear on the question, including participants' evidence when the portal omits their failed attempts or the extra work they did. A participant's account can remain unresolved when a needed source or qualified decision is unavailable. State the missing result and who can supply it; useful administrative framing can finish with that actionable gap.
 
@@ -232,10 +232,10 @@ The cited methods retain their own scope. Use the named contribution when it ans
 | [Semantic Integration Engineering (SIE)][SIE], SIE.4–SIE.6 | Supplies alignment, cross-source identity and claim composition when the administrative accounts cannot be combined directly. |
 | [FPF C.32.MWA — Practice-Architecture Synthesis from Several Structures][MWA] | Compares several structures when their differing boundaries or relations change the practice decision. |
 | [FPF B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work][EW] | Recovers how an operation performs encompassing work and which conditions connect them. ADM.3:5.4 applies it to temporal checking within request examination. |
-| [Systems Engineering (SYSE)][SYSE], SYSE.24 §§4.1–4.9 | Compares complete obtaining arrangements for a project result. Adequate administrative permissions, responsibilities and provider conditions are inputs; the choice does not itself perform the later provision. |
+| [FPF C.38](https://fpf.tools/C.38) and [Systems Engineering (SYSE)][SYSE], SYSE.24 §§4.1–4.9 | C.38 compares complete ways to supply an administrative result. SYSE.24 guides the choice of how to obtain an engineering result. Both use the applicable permissions, responsibilities and provider conditions. Choosing an arrangement leaves its implementation to the responsible parties. |
 | [Systems Engineering (SYSE)][SYSE], SYSE.26 §§4.1–4.5 and SYSE.28 §§4.1–4.5 | SYSE.26 supplies supported interaction, usable result and recovery of uncertain effects. SYSE.28 supplies check placement, condition-bound reuse and distinct outcomes. ADM.7 and ADM.9 can reuse adequate results directly. |
 | [Systems Engineering (SYSE)][SYSE], SYSE.8–SYSE.9 and SYSE.29 | SYSE.8 develops provider arrangements with distinct contributions and undertakings; SYSE.9 uses adequate expert results or qualifies worthwhile missing contributions. SYSE.29 supplies actual-use transition, coexistence, recovery and retirement. ADM.11, ADM.14 and ADM.16 connect these results to institutional conditions. |
-| [Core Method-development patterns (FPF.Reference:16.7)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference167---develop-and-use-methods-with-distinct-claims-and-results), A.3.1.MV and C.36.MC §§0, 4.1 and 4.4 | A.3.1.MV distinguishes actual method variants from changed descriptions, support or other governed objects. C.36.MC governs Method Engineering practice. ADM.16:4.5 adapts its population, interval, independent-use, supported-continuation and selective-inquiry distinctions to administrative case handling, retaining their evidence limits. Direct C.36.MC use concerns a Method Engineering culture question. |
+| [Core Method-development patterns (FPF.Reference:16.7)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference167---develop-and-use-methods-with-distinct-claims-and-results), A.3.1.MV and C.36.MC §§0, 4.1 and 4.4–4.6 | A.3.1.MV distinguishes actual method variants from changed descriptions, support or other governed objects. Use ADM.16 §4.5 to judge continued handling under the applicable rule. Use C.36.MC to trace what participants learnt from others and what they can retain and pass on with the help that will remain. This can concern handling cases or developing methods. |
 
 ## ADM.Reference:8 - Enabling provision and decision accounts
 
@@ -689,7 +689,7 @@ A handler might instead compare 25 September with the directory's 22 September e
 
 The reservation case in §5.2 changes the connection: its supplied rule makes registration at 13:00 decisive. Copying the appointment case's treatment of registration would now produce the wrong condition. Being able to compare times does not supply the ability to identify their institutional meaning.
 
-The date comparison is part of the same handler’s examination of the request. Count that work once. A permission decision may use its temporal conclusion. After a valid grant, arrange configuration. If Mara opens the document, that establishes access. Whether she read it remains a separate question.
+The date comparison is part of the same handler’s examination of the request. Count that work once. A permission decision may use its temporal conclusion. If the service must provide access under an applicable grant, the authorized provider arranges any configuration still needed. If Mara opens the document, that establishes access. Whether she read it remains a separate question.
 
 ### ADM.3:6 - Bias-Annotation
 
@@ -712,7 +712,7 @@ The same result can be reused while the relation, time, governing conditions and
 
 ### ADM.3:8 - Common Anti-Patterns and How to Avoid Them
 
-**Treating future registration as present eligibility.** A directory shows next month's appointment. Apply the effective date to the intended action.
+**Treating a future appointment as already effective.** A directory shows next month's appointment. Apply the effective date to the intended action.
 
 **Assuming that every record merely reports.** A reservation rule expressly requires entry in a designated registry before the reservation is effective. Inspect that constitutive condition rather than copying an appointment example's different rule.
 
@@ -1005,7 +1005,7 @@ For potentially duplicate actions, include recovery of the earlier attempt befor
 
 #### ADM.5:4.6 - Exercise and publish the usable instruction
 
-From the service terms find which differences change the response, decision holder or deadline. For requests the handler cannot yet tell apart, find a permitted next step that keeps a timely response open for all of them. Apply overlapping requirements together. Before relying on a later ruling, check when it can reach the handler and whether the remaining time suffices. If none works, arrange earlier information or revise the promise. For overlapping obligations check whether the permitted responses can be supplied together.
+From the service terms find which differences change the response, decision holder or deadline. At each choice, use only what the participant authorized to make it can tell by then. If every request must receive a timely response, find one permitted next step for the cases that participant still cannot tell apart. Follow the remaining choices in the same way through to a timely response in each case. For a promised proportion or an accepted risk, assess the timely responses against that criterion and check any individual obligations (ADM.11 §4.4). Can the participants meet overlapping requirements together? Before relying on a later ruling, check when it can reach whoever must act and whether the remaining time suffices. If the arrangement falls short, consider earlier information, different preparation or another authorized participant who could act in time. Refer any proposed change of promise to those entitled to make it.
 
 When a walkthrough is needed, use a representative case to check whether the instruction identifies each participant’s next action. A human handler can explain what they would do, and an automated handoff can be examined against its stated inputs and outputs. Repair missing handoffs and unnecessary requests. To establish that a person or service can perform the work and that the provider can deliver the promised condition, use applicable evidence of performance or a trial that covers the claimed result.
 
@@ -1106,7 +1106,7 @@ A handler is working on a particular request for an administrative condition. Th
 
 The obstacle belongs to a particular question. A missing identity result, an unresolved eligibility rule, an unavailable authorized decider and an unknown payment effect call for different work. They can occur in one case without becoming interchangeable reasons to “escalate”.
 
-Resolution also has several possible stopping points. Finding the competent source creates an actionable request; receiving its answer may settle the condition; actual provision, when required, remains with its authorized provider. The handler states which result is actually available.
+Resolution also has several possible stopping points. The handler may know whom to ask before the request is ready. A request is ready when the handler can put an answerable question to that source through a permitted channel and arrange for the answer to reach whoever needs it (§4.4). A person challenging a reply may need only its reference to request a review without learning whether a source record exists. Check that the authorized reviewer can trace the reply and recover its grounds in time even for a challenge at the end of the allowed period ([SIE.9 §4.1, step 8](https://fpf.tools/SIE.9:4.1)). The source’s answer may settle the condition. Actual provision, when required, remains with its authorized provider. The handler states which result is actually available.
 
 ### ADM.6:2 - Problem
 
@@ -1336,7 +1336,7 @@ The existing appointment decision covers Elena and the trip date. The handler re
 
 The payment log contains an earlier instruction for the same expense, but its effect is unknown. The missing claim is now precise: was that expense already reimbursed by this attempt? A bank or payment-provider effect inquiry can answer it. Another receipt upload cannot.
 
-The provider confirms that the earlier instruction failed before any credit. That result supports the negative answer to “already reimbursed by this attempt”; the handler still checks the actual policy's required coverage of any other possible reimbursement. Suppose the adequate case records establish none. The finance approver can now make the required decision. The provider then performs any authorized payment.
+The provider confirms that the attempt failed before any credit. That answers the question about this attempt so far. The handler also checks for reimbursement by any other route the policy covers. Suppose the records establish none. Before authorizing a new payment, the finance approver establishes that no earlier instruction can still pay for this expense ([ADM.10 §4.4](https://fpf.tools/ADM.10:4.4)). The provider performs the authorized payment.
 
 If the earlier effect remains unknown, the handler preserves that uncertainty. A potentially duplicate payment waits for recovery under ADM.9–ADM.10.
 
@@ -1592,11 +1592,13 @@ A blind retry can make matters worse. An unobserved payment may already have occ
 
 ### ADM.9:4 - Solution
 
+*Who needs to be able to do what, when and under whose authority? → Who can provide it? → What would show that this recipient can use it? → What has the first attempt done, and what could it still do? → Which recovery is permitted? → What can the recipient use now?*
+
 #### ADM.9:4.1 - Recover the promised usable condition
 
 Name the recipient, condition, relevant time and intended use. Use existing evidence of the applicable authorization and provider assignment. Identify anything still missing for the promised work. Use ADM.1 or ADM.8 only for an actual unresolved framing or permission question.
 
-Describe completion so the handler and recipient can distinguish it from a preparatory step. “The researcher can retrieve the permitted document on the intended day” is different from “the administrator entered an access rule”. Conversely, when the requested result is a reservation that can later be used, occupied accommodation is not the immediate completion criterion.
+What would the recipient be able to do once the provider had kept the promise? Work back to the condition that makes that possible. The promise may end with a right the recipient can exercise later. Establish when and how they can exercise it. Where the provider owes the use itself, follow the work through to that use (§5.1).
 
 State any prerequisite whose absence still prevents provision. An approved service plan does not establish that a provider has been assigned or can deliver it.
 
@@ -1612,7 +1614,9 @@ Find who can establish or repair the effect. A support link is useful here when 
 
 If provision remains due, the provider performs it under the applicable authorization. To establish the promised effect, the handler uses evidence such as a recipient's successful use, a qualified provider confirmation or another observation accepted by the applicable arrangement.
 
-Match that evidence to this beneficiary, resource, amount, configuration and time where those distinctions matter. A successful test with an administrator's account cannot automatically establish the beneficiary's access. One document successfully opened establishes only the scope that the observation and supporting conditions carry.
+If provision went to the wrong destination, recover the intended recipient, subject and authority independently of the disputed address. Confirm the corrected effect for that recipient. Separately, what did the other recipient obtain or become able to do? Route any remaining consequence to the party able to contain or reverse it. Correcting the address can leave the earlier effect in force.
+
+Match the evidence to this beneficiary, resource, amount, configuration and time. Could the observation be the same while the promised use failed? Vary the relevant condition or obtain evidence that the difference cannot affect use. If you tested only part of the promise, establish what warrants extending the conclusion to the rest (§5.1).
 
 Keep the result proportionate. An ordinary confirmed delivery need not provoke a new independent test unless the promise or actual uncertainty requires it. An “instruction accepted” response cannot establish a downstream effect that the provider has not yet observed.
 
@@ -1628,13 +1632,13 @@ Locate what actually happened before choosing recovery.
 | The effect may have occurred or still occur but cannot yet be established | How can the provider recover the earlier attempt's actual state before a potentially duplicate action? |
 | The promised condition is usable | Does the available evidence support the requested completion statement within its scope? |
 
-A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its present and possible later effects, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule.
+A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its present and possible later effects, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule. If the earlier effect is uncertain, ask what remains due under every possibility and what can be supplied without interfering with any of them (§5.2).
 
 For a payment, ADM.10 connects the recovered effect to the obligation and records. If data or software must be restored, use the appropriate engineering recovery procedure.
 
 #### ADM.9:4.5 - Recover a permitted path and return the actual result
 
-Apply an adequate existing recovery instruction or permitted alternative. Confirm that it supplies the promised condition within the same relevant authorization. An alternative read channel can be sufficient; sending a downloadable copy may be outside the read grant.
+Apply an adequate existing recovery instruction or permitted alternative. Check separately whether it supplies the promised use and whether the grant covers what the alternative would enable (§5.1).
 
 If the action, amount, recipient, resource or effective time changes materially, check whether the existing grant covers the proposed use. Use ADM.8 for any permission question that remains open. An expired grant cannot be extended by treating the later use as completion of an earlier support ticket.
 
@@ -1648,13 +1652,13 @@ Use [SYSE.26][SYSE] when the supported interaction or failure recovery itself ne
 
 A researcher has an effective appointment, an accepted identity result and a valid grant to read document D from archive R on 2 October. The provider has been assigned to supply that access. These prerequisites are stipulated as adequate for the example.
 
-An administrator installs the expected access rule and marks the request complete. The researcher attempts to open D under their actual account and receives an access error. The installation is an observed provider action; the promised condition is still unavailable.
+By §4.1 the promise is that the researcher can retrieve D on 2 October. An administrator installs the expected access rule and marks the request complete. Even a successful test under the administrator’s own account would not establish that the researcher could retrieve D. The researcher attempts to open D under their actual account and receives an access error. The installation succeeded and the promised use failed. Compare a service that promises a usable reservation for later accommodation. There the handler can establish completion before the guest occupies the room.
 
-The existing support instruction lets the archive provider inspect the account/resource mapping for that attempt. The provider finds that the rule was associated with a different account identifier. It corrects the mapping under its authority. Check whether it exposed D to another account and refer any resulting incident to the responsible party. The researcher then opens D through the permitted channel, and the evidence supports completion for the named document and time.
+The existing support instruction lets the archive provider inspect the account/resource mapping for that attempt. The provider finds that the rule was associated with a different account identifier. It corrects the mapping under its authority. By §4.3 the provider still has to check whether the first mapping exposed D to another account and refer any incident to the responsible party. The researcher then opens D through the permitted channel, and the evidence supports completion for the named document and time.
 
 If the service promise instead covered a larger collection, this single opening would need the applicable additional evidence of that scope.
 
-If the ordinary channel remains unavailable, a supplied authorized attended-reading route may provide the same permitted use. A downloadable copy is not a substitute when the grant excludes downloading. If the usable access cannot be supplied until 4 October, the grant for 2 October does not cover that later use; the permission question reopens.
+By §4.5, if the ordinary channel remains unavailable, a supplied authorized attended-reading route may provide the same permitted use. A downloadable copy is not a substitute when the grant excludes downloading. If the usable access cannot be supplied until 4 October, the grant for 2 October does not cover that later use. The permission question reopens.
 
 #### ADM.9:5.2 - A payment response disappeared
 
@@ -1662,7 +1666,7 @@ Treasury is authorized to transfer 400 units to a specified recipient. The payme
 
 The handler preserves the original attempt reference and requests its effect through the provider's authorized inquiry channel. The provider confirms credit to the intended account. Under the supplied payment terms, that evidence establishes the promised effect; no second payment is needed.
 
-If the provider instead confirms that the attempt ended without credit and can no longer take effect, treasury can use its applicable authorized retry instruction. If the effect remains unknown, the handler returns that uncertainty and the effect-recovery task. ADM.10 determines what can then be said about the obligation and records.
+If the provider instead confirms that the attempt ended without credit and can no longer take effect, treasury can use its applicable authorized retry instruction. If the effect remains unknown, the handler reports that uncertainty and who can investigate it. Suppose credit in full and no credit are both possible. By [ADM.10 §4.4](https://fpf.tools/ADM.10:4.4), even a partial repeat could overpay in the first case, while withholding all 400 could leave the whole obligation unpaid in the second. The failed connection alone cannot tell treasury which course to take.
 
 ### ADM.9:6 - Bias-Annotation
 
@@ -1750,6 +1754,8 @@ A handler may treat missing evidence as a reason to repeat a payment. The record
 
 ### ADM.10:4 - Solution
 
+*What was owed, to whom and by when? → Which records concern the same act? → What does that act count for under the agreed terms? → What might already have happened without our knowing? → What could still happen, even after the deadline? → Which correction or further provision is warranted, and who can authorize it? → What would show what the recipient received?*
+
 #### ADM.10:4.1 - Fix the obligation and the question being answered
 
 Identify who owes what to whom, for which subject, quantity or usable condition, purpose and relevant time. Recover the operative agreement, decision or rule and its actual fulfillment condition. Include a change, suspension, allocation or permitted offset only when it matters to this obligation.
@@ -1762,13 +1768,13 @@ If the fulfillment rule is unavailable or disputed, use a sufficient existing de
 
 Recover what each record asserts and what evidence supports actual performance. Establish event identity and participant correspondence through ADM.4 when needed. Use [SIE.4 through SIE.6][SIE] for an unresolved source-meaning or identity question.
 
-Match quantities, units, direction, gross or net basis, allocation, observation time and coverage where those distinctions can change the conclusion. A debit from the payer and a credit to the recipient may be different observations of a transfer. Two identical amounts may instead belong to two different transfers.
+Match quantities, units, direction, gross or net basis, allocation, observation time and coverage where those distinctions can change the conclusion. Could several entries describe one act, or identical entries describe separate acts? Use the evidence that links the entries to those acts. For each matching consistent with the evidence, count each effect once under §4.3. If no matching fits, resolve the conflict before relying on the records. Otherwise which totals or bounds hold across them all (§5.2)?
 
 [OPS.15][OPS] supplies comparison of observations for matching subjects and bases when that operational comparison is needed. It does not determine the obligation's fulfillment rule. Once the claims are adequately aligned, compare the observations on that basis.
 
 #### ADM.10:4.3 - Apply the fulfillment rule to established performance
 
-Determine which evidenced effects satisfy which part of the obligation under the supplied rule. Keep the actual event, evidence of it and institutional consequence distinct. A later report can improve knowledge of an earlier credit without making the credit occur on the report date.
+Determine which evidenced effects satisfy which part of the obligation under the supplied rule. Establish when performance took place, when it took effect under the rule and when each participant could know of it. What could they conclude then? What can we now establish about the same period (§5.1)?
 
 Use the following distinctions where they affect the reconciliation or the next action:
 
@@ -1786,7 +1792,20 @@ A known fulfilled part and an uncertain remainder can coexist. Report each with 
 
 When correction of a recording defect is required and performance is adequately evidenced, use the authorized correction procedure and retain the needed connection to the original event and prior account. Correcting a description does not undo or repeat the historical action. If the governing rule gives a recording act a constitutive effect, apply that rule explicitly.
 
-What remains due at the cutoff? What could existing instructions still deliver? Choose a way to complete performance that neither duplicates nor disrupts their effect. For a divisible payment, deduct possible pending credits from the outstanding amount to find how much is free for a new instruction. Protect it against concurrent approvals. Establish who may act (ADM.8) and how to obtain the result (ADM.9). Permission to edit a case record alone gives no authority to issue payment or amend the obligation.
+What was still due at the cutoff? What could earlier instructions already have delivered without a report? What could they still deliver? Choose a way to complete performance without duplicating or disrupting their effect.
+
+**How much can we add?** Suppose we owe an exact quantity by a deadline, with no excess allowed even later. Count deliveries as nonnegative amounts in the same units that add without reversals. We can deliver one additional amount in full by the deadline without affecting earlier instructions. Under the agreed terms, how much has already counted towards timely fulfillment? For a financial obligation, establish [how much the events discharge](https://fpf.tools/FDM.4:4.4). Deduct the confirmed part once. Call the remainder `R`. For each possible history consistent with the evidence, count the other deliveries under earlier instructions, including those that may already have occurred without a report and those still to come, even if assured. Include any excess. Establish that at least one history fits. Adding the most each instruction could deliver can combine incompatible histories.
+
+* **How much is free for a further instruction?** From `R` subtract the greatest possible total of those other deliveries, including late ones. This gives the most we can add without risking an excess. If the result is negative, even adding nothing may leave an excess.
+* **How much do we need in time?** From `R` subtract the least those deliveries can supply by the deadline. Any smaller addition risks a shortfall. Use [the time of the effect, even if the report comes later](https://fpf.tools/FDM.4:4.3).
+
+Use [tight bounds](https://fpf.tools/FPF.Reference:16.10) if either extreme need not be attained. For **exact fulfillment**, try working back from a proposed addition `x ≥ 0`. The other deliveries must supply exactly `R − x` by the deadline and nothing later. So one addition settles the quantity in every possible history exactly when those deliveries have the same total in all of them, that total is at most `R` and all of it arrives on time. Subtract that common total from `R` to find the addition. We may still be unsure which instruction did the work.
+
+Check that the amount is permitted and deliverable. Reserve it against concurrent approvals. For a service that cannot be divided, check the available whole alternatives. Establish who may act (ADM.8) and how to obtain the result (ADM.9). Permission to edit a case record alone gives no authority to issue payment or amend the obligation.
+
+**Would confirmation help?** First test each history on its own. A positive amount arriving late makes the addition needed by the deadline too large for the final balance, even with perfect information (§5.1). Could we bring the delivery forward, stop it or replace the instruction? Establish the effect of any change before counting on it. Where deliveries can be reversed or the new action affects earlier ones, follow each proposed course through the deadline and any later effects.
+
+If each history permits one exact addition, who must fix the amount? Use what that party can learn by the time it must choose. Include the possibility of no reply. Histories still possible together must require the same amount. Otherwise one decision would have to supply two amounts. Agreement suffices if the party can choose and deliver that amount in time. If the issuer can authorize a provider to decide, check the mandate on what the issuer knows and the amount on what the provider will know. Check earlier reservations, instructions and approvals together across the outcomes they must serve. See [C.43 §4.2](https://fpf.tools/C.43:4.2) when the obligation allows a range.
 
 For an unknown earlier effect, use applicable evidence about the same attempt or seek it through the provider when that result is missing. Reconcile any effect already obtained. Hold only the action that could duplicate a pending or uncertain effect. Establish how to resolve that uncertainty. Once an earlier instruction can no longer take effect, use the authorized continuation for its unfulfilled part.
 
@@ -1796,7 +1815,7 @@ Resolve a dispute about the obligation or its interpretation from an applicable 
 
 Give the participants the bounded conclusion, material basis and any unresolved difference. Retain each participant's correct account and explain its correspondence where a common event is used.
 
-A small case may finish with a short note: the named obligation was fulfilled by the confirmed effect at the relevant time, and the record has been corrected by the authorized handler. An unresolved case needs the precise missing claim, any source or authority able to resolve it, and the conclusion or action that depends on it.
+When the account is settled, a brief statement can identify the obligation, the effect that fulfilled it, the time and any authorized correction to the record. For an unresolved case state the precise missing claim, any source or authority able to resolve it, and the conclusion or action that depends on it.
 
 Reopen only the affected conclusion when new evidence, a corrected meaning, a valid changed obligation or a relevant effective-time fact arrives.
 
@@ -1808,18 +1827,25 @@ Organization P owes supplier Q 1,000 units for invoice I. The supplied terms say
 
 Evidence confirms a 600-unit credit to that account. A second instruction for 400 units was issued, but its effect is unknown. The case record says “paid 1,000” because both instructions were sent.
 
-The confirmed 600 discharges that portion under the supplied terms. Issuing the second instruction establishes the attempt. Let the amount actually credited from it be x, from 0 to 400 units. The outstanding amount is 400 − x. A ceiling of 400 is already established. An exact balance or a decision to issue the remainder calls for grounds about x. Closing the case record supplies no such grounds.
+The confirmed 600 discharges that portion under the supplied terms. Issuing the second instruction establishes the attempt. Let the amount actually credited from it be x, from 0 to 400 units. The outstanding amount is 400 − x. A ceiling of 400 is already established. An exact balance at that time calls for grounds about x. To issue the remainder, also establish what the instruction can still deliver. Closing the case record supplies no such grounds.
 
 For the exact balance, establish how much of the second instruction reached the designated account. A qualified statement of credit tied to this attempt can suffice. If that contribution is missing, the handler uses the original reference to ask the provider. The possible returns have different consequences.
 
 | Provider result | Reconciliation and next action |
 | --- | --- |
 | The 400 was credited to Q's designated account | The supplied terms establish full fulfillment. The authorized handler corrects the account or evidence linkage as needed; there is no remaining payment to issue. |
-| The attempt failed without a credit | The available evidence establishes 400 still outstanding under the stated assumptions. The competent participants arrange the properly authorized remaining provision. |
-| Only 150 of the second instruction was credited | At the cutoff 250 remains. Before issuing any of it check what the earlier instruction could still deliver. Prevent concurrent approvals from committing the same remainder. |
+| The attempt failed without a credit and can no longer take effect | The available evidence establishes 400 still outstanding under the stated assumptions. The competent participants arrange the properly authorized remaining provision. |
+| Exactly 150 of the second instruction had been credited by the cutoff | At the cutoff 250 remained. Before issuing any of it, check for credits since then and for any still to come. Prevent concurrent approvals from committing the same remainder. |
 | The effect still cannot be established | Retain the confirmed 600 and the 400-unit uncertainty. Keep any potentially duplicate payment on hold. Pursue the effect inquiry while an authorized, attainable route remains. |
 
-Suppose the confirmed second credit occurred on 10 September but the provider's report arrived on 12 September. The event time remains 10 September. A report made on 11 September with only the earlier evidence should have stated uncertainty. The later evidence supports a better historical account, not a new credit on 12 September.
+Apply §4.3. Suppose the confirmed second credit occurred on 10 September but the provider's report arrived on 12 September. The event time remains 10 September. A report made on 11 September with only the earlier evidence should have stated uncertainty. The handler can now correct the record to show the credit on the 10th.
+
+Return to the partial credit of 150. P must pay exactly by the due date, with no overpayment even later. Credits are final. Treasury can still arrange one authorized payment by the deadline without affecting the earlier instruction. At the cutoff, `R = 1,000 − 600 − 150 = 250`. The provider now promises just one future credit of 100, on time. Has Q received anything between the cutoff and that promise? If another 100 arrived without a report, exactly 50 would settle the invoice. If nothing arrived, it would take 150. While both histories remain possible for treasury, no fixed amount chosen by treasury guarantees settlement (§4.4).
+
+What if the provider accounts for **the entire period after the cutoff**? In each alternative below, treasury knows what the provider guarantees. The guarantee covers every credit under the earlier instruction since the cutoff, including any made before the reply reaches treasury, and any yet to come.
+
+* **One credit of 100 and no other credit.** Adding more than 150 risks an excess. If the 100 is credited by the deadline, adding 150 in time settles the invoice exactly. If it comes later, P needs 250 by the deadline. That would leave 100 extra after the late credit. Finding out the date can settle which problem we have. In the late case we need a different way to complete the payment.
+* **Either 100 by the deadline or nothing at all, with no late credit in either case.** Treasury needs to add 150 or 250 respectively. When could treasury still complete either payment? Could it tell the outcomes apart in time? Use any report together with treasury’s own evidence. Choose a time that leaves both payments possible. If notice of every failure to credit would have reached treasury by then, silence then tells it to add 150. If both outcomes remain possible whenever treasury could still cover the shortfall, adding 150 avoids overpayment but can leave 100 unpaid. No fixed amount chosen by treasury guarantees exact settlement. Could it authorize the provider to settle the shortfall up to 250? If the provider can establish the final outcome in time, that one instruction works with funds and authority in place for either amount (§4.4).
 
 #### ADM.10:5.2 - Compare debit, credit and fee before deciding fulfillment
 
@@ -1827,7 +1853,7 @@ In a different case, P's account shows a 1,000-unit debit, while Q's account sho
 
 If the supplied terms require a net 1,000 credit to Q, the 990 credit alone does not establish full performance of that condition. If a different applicable term assigns the fee differently, its competent interpretation determines the institutional consequence. The two record totals cannot choose the term.
 
-Likewise, a 1,000-unit receipt allocated to another invoice cannot automatically close I. The handler needs the actual allocation basis and authority before applying the receipt to this obligation.
+A receipt of 1,000 allocated to another invoice cannot by itself close I. Establish the allocation rule and authority. In a separate case two instructions for 100 each concern I and one for 100 concerns J. Each successful transfer credits 100 to the invoice named in the instruction. Two succeeded and one for I failed definitively. Whichever instruction for I succeeded, we can credit 100 to each invoice (§4.2).
 
 ### ADM.10:6 - Bias-Annotation
 
@@ -1893,7 +1919,7 @@ Use this pattern when you need to establish, assess or repair how several provid
 
 Start where one provider depends on another. What does the receiver need for its next action, and which contribution is available? Identify the working connection and any responsibility for recovery. If the service cannot yet deliver, identify the missing contribution or undertaking and, where known, who can provide it.
 
-Use an adequate existing connection directly. If the open question is which complete arrangement a project should use to obtain provision, use SYSE.24 with the relevant administrative conditions; this pattern supplies those conditions and identifies gaps.
+Use an adequate existing connection directly. If you need to compare complete ways to supply the administrative result, take the provider conditions and gaps to [FPF C.38](https://fpf.tools/C.38) as described in §4.5. Use [SYSE.24][SYSE] if the project must choose how to obtain a supporting engineering result.
 
 ### ADM.11:1 - Problem frame
 
@@ -1961,7 +1987,7 @@ Terms and capacity can settle feasibility. Trace the handoff where the connectio
 
 A bounded operational trial can establish actual transfer, performance and use under its observed conditions. A reliability claim needs evidence covering the providers and conditions to which it applies.
 
-Return the usable join, its governing undertakings and limitations, or the missing provider result. If the existing arrangement cannot supply the condition and a complete obtaining choice is now live, pass these administrative facts to [SYSE.24][SYSE]. That comparison may retain, adapt or replace the arrangement; the join diagnosis does not predetermine centralization or outsourcing.
+Report which join works, under what undertakings and with what limitations, or identify the result a provider still needs to supply. If a missing contribution calls for alternatives or a comparison is due, use [FPF C.38](https://fpf.tools/C.38:4) to compare complete ways to supply the same administrative condition. Work back from the recipient’s need. For each option, establish who may do what, include any work that cannot be delegated and check that the providers can meet the terms together in time. If the project must choose how to obtain an engineering result such as the supporting platform, use [SYSE.24][SYSE] for that choice and carry its result back into the comparison of administrative options along with the remaining service work. If only an appraisal was requested, return it with any unresolved conditions. If a choice among available options is due, use [C.11](https://fpf.tools/C.11) where it applies. Distinguish advice to the decision maker, the authorized act or procedure that makes a choice effective, and actual provision. The parties may retain, adapt or replace the arrangement. A failed join alone does not settle whether to centralize or outsource provision.
 
 ### ADM.11:5 - Archetypal Grounding
 
@@ -2026,7 +2052,7 @@ The working question is how separate providers supply one administrative conditi
 
 [SYSE.8][SYSE] distinguishes ways to arrange provision. [OPS.8][OPS] relates readiness to the receiving action, and [OPS.13][OPS] distinguishes forecasts, objectives and commitments. [GOV.UK Service Standard point 2][GOVUK] offers a comparison with solving a whole user problem. The authority and commitments for a particular service come from its participants and governing rules.
 
-Use an adequate direct provider arrangement. A central portal can improve entry but does not necessarily repair result correspondence or failure responsibility. Sections 4.2–4.4 retain those joins; use SYSE.24 when choosing how to obtain the complete service.
+Use an adequate direct provider arrangement. A central portal can improve entry but does not necessarily repair result correspondence or failure responsibility. Sections 4.2–4.4 retain those joins. Where a comparison is needed, §4.5 uses [FPF C.38](https://fpf.tools/C.38) for complete ways of providing the service and [SYSE.24][SYSE] for the project’s choice of how to obtain an engineering result.
 
 Reopen an affected join when a provider, required input, permission, commitment, capability or recipient use changes. The examples illustrate the supplied arrangements. Establish any cost saving from the resources and work compared in the service concerned.
 
@@ -2034,7 +2060,7 @@ Reopen an affected join when a provider, required input, permission, commitment,
 
 ADM.1 supplies the administrative condition; ADM.2–ADM.4 supply participants, effectivity and correspondence when unsettled. ADM.5 carries reusable handling, and ADM.6 returns a provider gap to its competent resolver. The authorized providers use ADM.7–ADM.10 for needed checks, permission, provision and reconciliation.
 
-[SYSE.8][SYSE] develops provider concepts, [OPS.8][OPS] supplies operational joins, and [SYSE.24][SYSE] helps the responsible participant compare complete ways to obtain the service when that choice is needed. ADM.15 examines the resulting consequences; ADM.16 governs an actual institutional transition.
+[SYSE.8][SYSE] develops provider concepts for engineered results and [OPS.8][OPS] supplies operational joins. Use [FPF C.38](https://fpf.tools/C.38) to compare complete ways to supply the administrative result (ADM.11 §4.5). Use [C.11](https://fpf.tools/C.11) when comparing available options can change the choice. Use [SYSE.24][SYSE] if the project must choose how to obtain an engineering result. ADM.15 examines the resulting consequences. ADM.16 governs an actual institutional transition.
 
 ### ADM.11:End
 
@@ -2282,7 +2308,7 @@ Retain the present arrangement when the comparison supports it. For a justified 
 
 Reuse adequate results where the control claim, relevant conditions and receiving use still match. For the claims affected by a selected change, exercise the supported, violating, uncertain or unavailable-check cases needed to settle the remaining questions. Include a changed subject or post-check change when it can defeat reliance. Use the qualified domain procedure for the assurance claim at issue.
 
-For a claim about operating use, establish that the participant making the decision receives the required result and that any required failure response reaches a participant able to act. A desk comparison supports the design account; a trial of the real implementation supports only the behavior actually observed.
+For a claim about operating use, establish that the decision maker receives the required result and can use it when deciding. For each failure or uncertainty (§4.4), check that the required response reaches someone authorized and able to [act in time for the intended effect](https://fpf.tools/C.27.RTA:4.4). A desk comparison supports the design account. A trial of the real implementation supports only the behavior actually observed.
 
 Return the supported judgement about the control, the grounds and any remaining gaps. Distinguish a proposed repair from one authorized or put into use. Use ADM.5 for an affected reusable handling instruction and ADM.16 when the authorized change alters open cases, grants or records.
 
@@ -2396,13 +2422,15 @@ Financial and time claims can drift too. Freed staff minutes are reported as cas
 
 ### ADM.15:4 - Solution
 
+*Who needs to decide what? → Whose attempts could the records miss? → What did each participant receive or have to do? → Which events start and end the wait? → What would change the comparison? → What can we conclude or remedy now?*
+
 #### ADM.15:4.1 - Identify the question, service result and affected population
 
 State who needs the answer, the claim or choice it concerns, the period it covers and when it is needed. Recover the applicable service promise, eligibility and permission conditions, protected interests and actual condition the recipient needs.
 
 Define the cases or attempts relevant to that use. Include unfinished and abandoned cases, repeated attempts and pre-entry failures where omitting them changes the conclusion. For a count, state its unit and link repeated attempts when the unit is the request.
 
-Use available evidence of what the service record omits. When a missing observation depends on a participant’s experience, ask the affected participant. An account of repeated form failure may identify a missing population even before its size is established. Preserve that limited observation while deciding which further evidence matters.
+Use available evidence of what the service record omits. When a missing observation depends on a participant’s experience, ask the affected participant. Evidence of one omitted attempt can disprove completeness before we can estimate how many are missing. Preserve that limited finding while deciding what further evidence matters (§5.1).
 
 #### ADM.15:4.2 - Choose observations for the requested finding or decision
 
@@ -2423,20 +2451,15 @@ Use the qualified domain result for a substantive correctness or protection clai
 
 For each chosen quantity, recover the subject, unit or category, observation period, inclusion rule and source. Ratios need a numerator and denominator; durations need a start, end and treatment of unfinished cases. OPS.15 supplies this observation discipline.
 
-For the laboratory shorthand `T+N`, choose the start T for the receiving question. For need-to-result delay, use evidence of when the recipient needed the result, such as the person’s account in the example below. For registered handling, use the time the identified request entered the service’s register. Name the selected event, its source and its supported time or interval. Keep the time of a report separate from the onset it reports. If the question instead concerns delay after a request became eligible or an action became permitted, identify the applicable rule, relevant facts and event that met its condition. A reported need alone does not establish that condition.
+For the laboratory shorthand `T+N`, choose the start T for the receiving question. For need-to-result delay, use evidence of when the recipient needed the result. For registered handling, use the time the identified request entered the service’s register. Name the selected event, its source and its supported time or interval. Keep the time of a report separate from the onset it reports. If the question instead concerns delay after a request became eligible or an action became permitted, identify the applicable rule, relevant facts and event that met its condition. A reported need alone does not establish that condition.
 
-Define the usable ending condition and the evidence for its time. State the time unit and calendar; retain a missing time as unknown or as a supported bound. For an unprovided result, report elapsed time to a stated observation cutoff with its unfinished status. N measures elapsed time, not the sum of provider and recipient labor.
+On a common clock, when both durations end at the same event, subtract registered handling time from need-to-result time. The common end cancels, leaving registration time minus the onset of need. If times are uncertain, take the range of this difference over jointly possible pairs of starts. Treating the same uncertain end as two independent observations can widen the range unnecessarily. If the end events differ, calculate both durations in each possible history and compare them there. Which part of the difference comes from the choice of end?
 
-For a constructed access example, the owner wants to see how much delay a registered-handling report leaves outside its scope. Use elapsed hours on a 24-hour calendar; all dates are in October 2026 and all times are UTC+03:00. In an interview at 16:00 on 5 October, Noor reports that the need for document D began between 09:00 and 10:00 that day. The portal log records registration at 09:00 on 6 October. The selected usable end is the first confirmed successful read under Noor's valid grant: a test with Noor and the archive log establish it at 12:00 on 7 October. If the commission instead concerns readiness to read, the successful read establishes availability by that time. Earlier configuration evidence could establish an earlier start of availability.
+Define the usable ending condition and the evidence for its time. State the time unit and calendar. Retain missing times as unknowns or give supported bounds. For an unprovided result, report elapsed time to a stated observation cutoff with its unfinished status (§5.3). N measures elapsed time. Account separately for provider and recipient labor (§5.2).
 
-| Duration question | Selected start and source | Elapsed time to that usable end |
-| --- | --- | --- |
-| Need-to-result | Noor's reported onset, 5 October 09:00–10:00, retained separately from the interview's 16:00 timestamp. | 50–51 hours, conditional on that reported onset interval. |
-| Registered handling | Portal registration, 6 October 09:00, from the request log. | 27 hours; the 23–24 hours from reported need to registration are outside this clock. |
+Could a new recording rule shorten the measured interval with no change in the service? Keep the history of the recipient’s need and the provider’s work fixed. Apply both rules to that history and compare which cases and which parts of their delay each includes (§5.3).
 
-To answer how much elapsed time registration left out, compare the two starts. The difference is 23–24 hours for any common ending event. If the need is known only to have arisen no later than registration, its time to the confirmed read is at least 27 hours, even though the exact duration remains open. If the access test instead established that provision was still unfinished at the 7 October 12:00 cutoff, the account would show 50–51 hours since the reported need and 27 hours since registration, both to that cutoff. Neither would be reported as a completed-result duration.
-
-To judge an improvement, interpret a shorter duration alongside relevant correctness, protection, recovery and effort. Changing the portal’s registration time can shorten its recorded interval while leaving the recipient’s whole delay unchanged. If immediate provision is proposed, judge its feasibility and value under the service’s conditions.
+To judge an improvement, interpret a shorter duration alongside correctness, protection, recovery and effort. If immediate provision is proposed, judge its feasibility and value under the service’s conditions.
 
 Align definitions and conditions before comparing arrangements or periods. Preserve material differences in case mix, eligibility, staffing, concurrent changes and missing observations. Recalculate on a common basis when the source permits; otherwise state the narrower comparison.
 
@@ -2450,7 +2473,7 @@ Keep a walkthrough estimate, observed count, participant report, forecast and ca
 
 #### ADM.15:4.5 - Return the supported consequences for their intended use
 
-Report what the available evidence establishes about the service and affected participants. When comparing arrangements or periods, state what improved, worsened, stayed the same or remains unknown. Preserve valid restrictions and obligations before comparing optional gains. A shorter queue does not compensate for a protected condition by arithmetic.
+Report what the available evidence establishes about the service and affected participants. When comparing arrangements or periods, state what improved, worsened, stayed the same or remains unknown. Preserve valid restrictions and obligations before comparing optional gains. If an alternative would violate a required condition, identify who could change it, if anyone, before counting that alternative as available (§§5.1–5.2).
 
 For a financial choice, use [OPS.14][OPS] with the alternatives and horizon of that choice. Freed capacity has a financial consequence only through the relevant avoided payment, supported additional use or other qualified receiving account. A revised forecast does not grant spending authority.
 
@@ -2462,7 +2485,7 @@ Stop collection when unresolved detail cannot change this use and no other ident
 
 #### ADM.15:5.1 - The portal reports closure and misses twenty requests
 
-For a constructed weekly account, a service owner identifies 100 distinct access requests from the portal, help channel and a bounded requester follow-up. Repeated attempts are linked to their original request. The account's cutoff is the requested-use date for this cohort.
+A requester reports repeated failure to submit the access form. That alerts the service owner to requests missing from the portal (§4.1). How many distinct requests are there? For a constructed weekly account, a service owner identifies 100 distinct access requests from the portal, help channel and a bounded requester follow-up. Repeated attempts are linked to their original request. The account's cutoff is the requested-use date for this cohort.
 
 Eighty requests reached the portal. Sixty received the promised usable access. Ten received refusals; a qualified case review under policy P establishes that six followed P and four were mistaken. Ten other registered requests remained open without provision at the cutoff. Twenty additional requests encountered entry failure and never reached the portal; their eligibility and possible eventual outcomes are not established by that failure.
 
@@ -2476,7 +2499,7 @@ Eighty requests reached the portal. Sixty received the promised usable access. T
 
 A report of 70 closed portal requests out of 80 is arithmetically consistent with the local closure convention. The broader evidence supports 60 confirmed provisions and six correct refusals as different result kinds.
 
-The service owner can act on the four established mistaken refusals through the applicable case procedure and investigate the entry failure affecting the omitted group. The evidence still does not establish that the portal caused every failure or that the next cohort will have the same proportions.
+The service owner can act on the four established mistaken refusals through the applicable case procedure and investigate the entry failure affecting the omitted group. The evidence still does not establish that the portal caused every failure or that the next cohort will have the same proportions. Shortening the queue would still leave the obligation to address those refusals (§4.5).
 
 #### ADM.15:5.2 - Freed provider time and additional applicant work
 
@@ -2486,7 +2509,20 @@ Under that estimation basis, provider effort falls by 4 minutes while applicant 
 
 Suppose no staffing payment changes within the decision horizon. The freed provider time may still be useful for another supported service, but it is not automatically a cash saving. OPS.14 asks what actual payment or displaced use changes. The authorized owner compares that consequence with applicant burden and the service's required conditions.
 
-The walkthrough estimates the effects under the stated assumptions. Use adequate evidence to select or retain an arrangement. If important uncertainty remains, weigh what a feasible observation could establish against the burden of obtaining it.
+Return to §§4.3 and 4.5. The walkthrough estimates the effects under the stated assumptions. Use adequate evidence to select or retain an arrangement. If important uncertainty remains, weigh what a feasible observation could establish against the burden of obtaining it.
+
+#### ADM.15:5.3 - How much waiting does the register omit?
+
+For a constructed access example, the owner wants to see how much delay a registered-handling report leaves outside its scope. Use elapsed hours on a 24-hour calendar. All dates are in October 2026 and all times are UTC+03:00. In an interview at 16:00 on 5 October, Noor reports that the need for document D began between 09:00 and 10:00 that day. The portal log records registration at 09:00 on 6 October. The selected usable end is the first confirmed successful read under Noor's valid grant: a test with Noor and the archive log establish it at 12:00 on 7 October. If the commission instead concerns readiness to read, the successful read establishes availability by that time. Earlier configuration evidence could establish an earlier start of availability.
+
+| Duration question | Selected start and source | Elapsed time to that usable end |
+| --- | --- | --- |
+| Need-to-result | Noor's reported onset, 5 October 09:00–10:00, retained separately from the interview's 16:00 timestamp. | 50–51 hours, conditional on that reported onset interval. |
+| Registered handling | Portal registration, 6 October 09:00, from the request log. | 27 hours. The 23–24 hours from reported need to registration are outside this clock. |
+
+To answer how much elapsed time registration left out, compare the two starts. The difference is 23–24 hours for any common ending event. If the need is known only to have arisen no later than registration, its time to the confirmed read is at least 27 hours, even though the exact duration remains open. If the access test instead established that provision was still unfinished at the 7 October 12:00 cutoff, the account would show 50–51 hours since the reported need and 27 hours since registration, both to that cutoff. Neither would be reported as a completed-result duration.
+
+Suppose the portal starts registering requests only when a handler first takes them up, in this case at noon on 6 October. The registered duration drops from 27 to 24 hours. Noor waited just as long. Return to §4.3 before crediting the service with a gain of three hours.
 
 ### ADM.15:6 - Bias-Annotation
 
@@ -2618,9 +2654,9 @@ For a claim of provision, establish that the receiving participant obtained the 
 
 When the remaining question concerns staff handling the administrative cases independently or retaining that ability later, name the handling practice, staff, applicable rule and interval. State the behavior the evidence must establish: correct ordinary disposition, recognition of the relevant legitimate exception, and a usable return for an unresolved condition, including the competent source where known.
 
-Reuse adequate existing observations within their scope. Seek further evidence at your discretion only if what you could learn warrants its cost for this decision. Publication, attendance and coached performance leave independent later handling and the cause of improvement open.
+Reuse adequate existing observations within their scope. When you have a choice, weigh what further evidence could change in your finding about staff performance or your decision to extend the change against the cost of obtaining it. Publication, attendance and coached performance leave independent later handling and the cause of improvement open.
 
-The instructions for administrative staff adapt the population, interval, independent-use and inquiry conditions of [FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) §§4.1 and 4.4. C.36.MC itself governs Method Engineering practice. Use it directly when the question concerns how method engineers transmit or retain their practice of constructing, checking or revising methods; apply the administrative instruction above to staff handling the cases.
+For the decision about continuing the service, use the evidence above. To establish how staff acquired, changed or passed on a way of handling cases, use [FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) §§4.4–4.6. Two handlers can reach the same decision by learning from one another, following a common instruction or working it out independently. What could each learn from each source before deciding? Compare the attempts you can recover before and after any contact. Trace the step in question into later work, including what reached the next shift. If support changes, ask which decisions it previously supplied. What can staff now decide and what part of the practice can they pass on with the help that will remain?
 
 #### ADM.16:4.6 - Complete the selected scope and state what remains
 
@@ -2638,7 +2674,7 @@ A service owner proposes replacing receipt-by-receipt handling with a travel all
 
 - Journeys authorized before 1 November retain the earlier receipt-based terms.
 - Journeys authorized from 1 November use the specified allowance.
-- A pre-November journey may use the allowance only through a recorded election before disbursement, with the confirmation required by the adopted transition rule.
+- For a journey authorized before 1 November, the allowance requires a recorded election before disbursement and the confirmation specified by the transition rule.
 - Existing unresolved payment effects and disputed claims retain their applicable recovery and record conditions.
 
 The expense-policy owner’s decision establishes the applicable terms. The service owner now arranges how providers will handle the cases under them.
@@ -2647,7 +2683,7 @@ The expense-policy owner’s decision establishes the applicable terms. The serv
 | --- | --- |
 | Journey authorized on 28 October, performed on 3 November, claim submitted on 6 November | Use the earlier terms when there was no effective election. Apply the allowance for a valid election. If the election records are unavailable, keep the regimes still possible for this case. The submission date does not select the new regime. |
 | Journey authorized on 2 November | Use the allowance instruction with its applicable eligibility and payment conditions. |
-| Earlier journey with a valid recorded election and required confirmation before disbursement | Apply that authorized variant; it is not an erroneous workaround merely because the ordinary earlier terms differ. |
+| Journey authorized before 1 November with a valid recorded election and required confirmation before disbursement | Apply the allowance. When reviewing the handling, distinguish this permitted exception from an error in applying the receipt rule. |
 | Authorization date or election basis cannot be established | Check the authorized action, amount, timing and required records under the regimes still possible. If all support the same payment and the terms permit proceeding, provide it. Seek further evidence when the disposition differs or when identifying the governing regime is itself due. |
 | Payment instruction already issued, effect unknown | Recover evidence of that attempt’s effect. Hold a further payment or conversion that could duplicate it while the effect remains unknown. |
 
@@ -2701,7 +2737,7 @@ The laboratories and ADM source pack distinguish changes to rules, service instr
 
 This administrative transition draws on the instructions for use, coexistence, receiving results and retirement in [SYSE.29][SYSE], with ADM's explicit grants, obligations, case cohorts and competent transition decision. [FPF A.3.1.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) preserves the distinction between a method variant and changes to description, support or other governed objects.
 
-[FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) supplies source distinctions about a bounded population and interval, independent-use evidence, sufficient continuation and worthwhile inquiry. Section 4.5 adapts them to administrative case handling under the governing rule; C.36.MC's full method remains a direct return for a Method Engineering practice question. The adaptation preserves the limits on claims of later retention or causal improvement.
+[FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) §§4.1 and 4.4 help establish who can do which work over what interval and with what assistance. ADM.16 §4.5 applies these distinctions to case handling under the governing rule. An account of how the practice spread can need revision even when the service can continue unchanged. When further inquiry is optional, weigh what it could establish for the explanation or decision against its cost (C.36.MC §4.3). Present success can leave later retention and the effect of a change open. Use C.36.MC §§4.5–4.6 to study transmission among administrative staff. The same inquiry applies in Method Engineering when practitioners share ways of constructing, checking and revising methods.
 
 Retaining the arrangement can suffice on adequate current evidence. A technical cutover on one date can support several regimes. Apply the authorized terms separately where authorization dates, valid elections, unresolved effects or record duties distinguish cases, as in §§4.2–4.6.
 
@@ -2711,7 +2747,7 @@ The historical TameFlow contributions are reused through qualified operations in
 
 ADM.14–ADM.15 supply control and consequence questions; ADM.2–ADM.3 establish relevant participants and effectivity. ADM.5 carries the changed reusable instruction, ADM.11 connects providers, and ADM.13 preserves required record uses. Use ADM.6–ADM.10 to continue individual cases under the terms that govern them.
 
-[SYSE.29][SYSE] governs technical transition and retirement; [SYSE.24][SYSE] answers a still-open complete obtaining choice. [FPF A.3.1.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) helps maintain a method variant when the change concerns the method itself. Section 4.5 adapts selected [FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) distinctions to administrative independent handling; direct C.36.MC use concerns Method Engineering practice. These contributions leave the institutional transition decision with its competent owner.
+[SYSE.29][SYSE] governs technical transition and retirement. If alternative providers or arrangements need comparison, use [FPF C.38](https://fpf.tools/C.38) to compare complete ways to obtain the administrative result (ADM.11 §4.5). Use [SYSE.24][SYSE] for the project’s choice of how to obtain an engineering result. [FPF A.3.1.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) helps maintain a method variant when the change concerns the method itself. Use ADM.16 §4.5 to assess independent handling and [FPF C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) to investigate how a way of working spread or persisted in the practice. These contributions leave the institutional transition decision with its competent owner.
 
 ### ADM.16:End
 

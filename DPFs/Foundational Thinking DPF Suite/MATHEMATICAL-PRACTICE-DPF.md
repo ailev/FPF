@@ -52,7 +52,7 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Thinking DPF*, [FPF Libra
 | 1 | [MATH.16 - Choose a Mathematical Construction from Its Required Maps (Universal Property)](#math16---choose-a-mathematical-construction-from-its-required-maps-universal-property) | Stable | universal property; product; coproduct; pullback; function object; currying. What maps should a new object support, and how can that requirement select a construction? | MATH.2 for quotients; MATH.5 for generator extensions; MATH.7 for reversible representations; C.29 for interpretation in another subject. |
 | 2 | [MATH.17 - Construct Mathematical Spaces of Operations and Operations on Them](#math17---construct-mathematical-spaces-of-operations-and-operations-on-them) | Stable | operations as objects; admissible functions; closure; higher-order operation; transformation law. How can a rule be constructed, combined or changed while retaining the consequence its use needs? | MATH.16 for function objects; MATH.1/.2 for retained steps or identification; MATH.18 for interpretation between accounts; C.29 for a working-method application. |
 | 3 | [MATH.1 - Build a Mathematical Structure of Composable Paths](#math1---build-a-mathematical-structure-of-composable-paths) | Stable | generators; paths; endpoints; identity; associativity. Which elementary steps can be composed? When do different sequences need to remain distinct? | MATH.2 when paths will be identified; C.29 when the construction represents another subject. |
-| 4 | [MATH.2 - Treat Objects as the Same While Preserving Operations (Quotient)](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) | Stable | quotient; congruence; equivalence; partial operation; refinement. Can these objects be treated as the same without losing a later operation or result? | MATH.1 when paths first need construction; MATH.6 for a counterexample to the proposed identification. |
+| 4 | [MATH.2 - Treat Objects as the Same While Preserving Operations (Quotient)](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) | Stable | quotient; congruence; equivalence; partial operation; refinement. Can these objects be treated as the same without losing a later operation or result? How much must I remember to keep answering after each change? | MATH.1 when paths first need construction; MATH.6 for a counterexample to the proposed identification. |
 | 5 | [MATH.5 - Extend a Generator Assignment While Preserving Operations (Homomorphism)](#math5---extend-a-generator-assignment-while-preserving-operations-homomorphism) | Stable | generators; relations; homomorphism; free structure; extension. How can a choice on generators determine an operation-preserving map on everything they generate? | MATH.1 for paths; MATH.2 when an extension must descend to a quotient. |
 | 6 | [MATH.7 - Transport a Mathematical Structure Through a Bijection](#math7---transport-a-mathematical-structure-through-a-bijection) | Stable | bijection; transport; inverse map; isomorphism; domain of operation. How can a useful operation, law and answer be carried through a change of representation? | MATH.2 when identification is proposed instead of a bijection; C.29 for interpretation in another subject. |
 | 7 | [MATH.18 - Compare Mathematical Accounts through Interpretations](#math18---compare-mathematical-accounts-through-interpretations) | Stable | interpretation; primitive operation; preservation; reflection; round trip; equivalence. Which constructions, equations and maps transfer between two mathematical descriptions, and what can be recovered? | MATH.5 for generated interpretations; MATH.7 for bijective transport; MATH.2 for quotients; MATH.17 for transformations of operations. |
@@ -166,7 +166,7 @@ To choose the objects, work back from a change the recipient would have to notic
 
 [MATH.1](#math1---build-a-mathematical-structure-of-composable-paths) starts with permitted elementary connections and constructs finite paths, identities and composition. Retaining a path can preserve the order and history that its final effect forgets. [MATH.5](#math5---extend-a-generator-assignment-while-preserving-operations-homomorphism) starts with assigned values for generators and obtains values for their composites while preserving the operations.
 
-When several descriptions should count as the same input, [MATH.2](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) tests whether the required operation is independent of the representative. For a partially available operation, its availability can matter as much as its output. A failed test supplies a distinction to restore.
+When several descriptions should count as the same input, [MATH.2](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) tests whether the required operation is independent of the representative. For a partially available operation, its availability can matter as much as its output. Follow the further equalities forced by the operations. If they conflict with a required answer or with availability, trace the conflict back to the identifications that forced it. Separate the inputs and retest where you have that freedom. Otherwise decide which requirement, if any, you can revise.
 
 [MATH.7](#math7---transport-a-mathematical-structure-through-a-bijection) addresses a reversible change of representation. It constructs the operations in the new representation and carries results back. Renaming the elements while keeping an unsuitable operation can change the problem; the transported operation supplies the repair.
 
@@ -412,7 +412,7 @@ Turn the use into a requirement by comparing the proposed object with arbitrary 
 3. Seek an object P with the maps through which it will be used. Ask how an allowed instance should relate to P: should its data assemble into P, or should processing extend from P to a destination? Draw that comparison map in the corresponding direction.
 4. Combine the comparison map with P's use maps in the order their domains require, and equate the resulting routes with the original maps. Require a comparison map for every allowed instance, and uniqueness when the supplied data should determine it completely.
 
-This specifies the behavior a construction must realize. If the intended use leaves the maps or agreements undecided, return to that choice before asking for a universal object. The prepared-function case in :5.4 follows these steps for a use beyond pairing or tagging.
+This specifies the behavior a construction must realize. If the intended use leaves the maps or agreements undecided, return to that choice before asking for a universal object. Section 4.3 derives the prepared function from its later use. Section 5.4 shows how to apply it.
 
 Suppose the question requires two recoverable components in A and B, and those components must determine the entire result. A and B are fixed; a trial source X supplies maps to both. Seek an object P with projections `pA:P -> A` and `pB:P -> B`.
 
@@ -455,6 +455,10 @@ For a coproduct of sets, distinguish the two input branches with tags 0 and 1:
 `S=({0} x A) union ({1} x B)`.
 
 The injections are `iA(a)=(0,a)` and `iB(b)=(1,b)`. Define `[f,g](0,a)=f(a)` and `[f,g](1,b)=g(b)`. Every element has one of these forms, which establishes existence and forces the rule uniquely. Even when A and B are the same set, the tags keep the two branches distinct. For `A=B={0}`, handlers `f(0)=0` and `g(0)=1` therefore extend to a function taking `(0,0)` to 0 and `(1,0)` to 1.
+
+**How do I construct an object I can apply later?** In sets, suppose a setting x in X and an input a in A give the result `eX(x,a)` in B. After receiving x we want to pass on the prepared operation. Two operations count as the same here when they give the same result on every input. This tells us what to retain for x, namely the function taking a to `eX(x,a)`.
+
+Take `E=B^A`, the set of all functions from A to B, and define evaluation by `ev(k,a)=k(a)`. For every `eX:X × A → B`, set `h(x)(a)=eX(x,a)`. Then `ev(h(x),a)=eX(x,a)`. This equation specifies the value at every argument, so h is unique. This conversion is called **currying**. If cost or the manner of obtaining an answer matters, recover that part of the procedure separately (MATH.17, CMP.12).
 
 **Additional structure -- groups and topology.** Establish that the object and maps have the chosen structure. For groups, define product multiplication componentwise. If f and g preserve multiplication, then their paired map does too, because each coordinate does. For a pullback of group homomorphisms, the compatibility equation is preserved by multiplication and inverses. A construction with continuous maps requires the appropriate topology and continuity arguments.
 
@@ -526,17 +530,7 @@ If the connection imposes a 2 V drop from the first terminal to the second, a pa
 
 #### MATH.16:5.4 - Construct an object that can itself be applied
 
-A function can be prepared by supplying a setting, then used with different inputs. We want a mathematical object representing the prepared function. Fix the input set A and output set B. A possible set of settings X supplies behavior `eX:X x A -> B`: it returns an output for a setting x and input a. Different X and eX describe different ways to prepare such behavior.
-
-Seek a set E of prepared functions and an evaluation rule `ev:E x A -> B` for applying them. Preparing from a setting should give a map `h:X -> E`. To retain the original behavior, require:
-
-`ev(h(x),a)=eX(x,a)` for every x and a.
-
-Here prepared functions are equal when they give the same answer for every input. Thus the behavior specified by eX should determine h completely. Require a unique such h for every X and eX.
-
-Construct `E=B^A`, the set of all functions from A to B. Define `ev(k,a)=k(a)`, and let `h(x)` be the function sending a to `eX(x,a)`. The required equation follows by evaluation. Any other proposed value for `h(x)` must give that same answer at every a, so it is the same function. This proves uniqueness.
-
-For example, take A, B and X to be the integers and `eX(n,a)=n+a`. Then `h(3)` is the function that adds 3; `ev(h(3),6)=9`. The construction allows us to pass, apply and compare that function as an object. The conversion from a two-input function to a function returning a function is called **currying**. Distinguishing procedures with the same answers but different costs requires a further computational description of those procedures.
+Take integers for X, A and B. For `eX(n,a)=n+a`, preparing at `n=3` gives `h(3)`, the function that adds 3. The recipient can use it at any input. Applying the evaluation rule of §4.3 gives `ev(h(3),6)=9`. A table could supply the same answers on a restricted domain. A finite table by itself leaves its values at other integers open.
 
 ### MATH.16:6 - Bias-Annotation
 
@@ -645,7 +639,7 @@ Formulate the intended operation on rules. It might take two operations and comp
 
 For each relevant pair A, B, specify `Adm(A,B)`, the collection of operations allowed from A to B. Give a condition that can be used to establish membership. Examples include preserving an order, maintaining a relation between components, or mapping a designated subset into itself.
 
-When the operations are functions, MATH.16 supplies the function object and evaluation `ev(f,x)=f(x)`. Restrict that object by the required condition. A rule with several inputs can be represented by a function on their product when a tuple contains all the inputs it needs.
+When the operations are functions, MATH.16 §4.3 constructs the function object and evaluation `ev(f,x)=f(x)`. Restrict that object by the required condition. A rule with several inputs can be represented by a function on their product when a tuple contains all the inputs it needs.
 
 For a partial operation, include its domain of definition. If f is defined on D within A and g on E within B, their composite is defined on `{x in D | f(x) in E}`. Whether this is an acceptable domain belongs to the current question.
 
@@ -994,9 +988,9 @@ Section 3.2.2, pp.84-85, supplies the later option of imposing path equations; M
 
 ### MATH.2:1 - Problem frame
 
-Use this pattern when you want to treat several mathematical objects as one because a working question appears not to distinguish them. You still intend to apply operations to the resulting classes. The recurring difficulty is that two apparently interchangeable inputs can produce different classes of output, or permit different next operations.
+Use this pattern when you want to treat several mathematical objects as one because a working question appears not to distinguish them. You still intend to apply operations to the resulting classes. The recurring difficulty is that two apparently interchangeable inputs can produce different classes of output, or permit different next operations. You can also start with the operations and answers you must preserve and [find how much you need to remember](https://fpf.tools/MATH.2:4.3.1).
 
-Start with the proposed identification and one operation the receiver will use. Find two identified inputs and apply that operation. A differing output class, or availability after only one input, is already a useful counterexample. Repair the identification or change the intended use before calculating with the classes.
+If you have a proposed identification, start with it and one operation the receiver will use. Find two identified inputs and apply that operation. A differing output class, or availability after only one input, is already a useful counterexample. Find out which condition, if any, you may change (§4.3).
 
 The method constructs a quotient: a set of equivalence classes with operations inherited from the original objects. You need elementary sets, relations and functions. It applies to specified total operations, and to partial operations under the additional domain condition in :4.3. When individual objects already support the question economically, use them directly.
 
@@ -1017,7 +1011,7 @@ There is a second loss to check: even a mathematically sound quotient may discar
 
 ### MATH.2:4 - Solution
 
-**Local mantra:** choose what may be identified; test the operations; repair the distinction; form the classes; answer only what those classes determine.
+**Local mantra.** What must count as the same? Which answers and operations must survive? Follow the equalities they force. Revise an optional identification or show which requirements conflict. Form the classes and use the answers they preserve.
 
 #### MATH.2:4.1 - Specify the carrier, operations and receiving question
 
@@ -1049,9 +1043,11 @@ For a partial operation, first require agreement about whether it can be applied
 
 Where both tuples are in the domain, require equivalent outputs as above. This pattern uses the resulting quotient convention in which availability is independent of the representative. A set-valued or approximate account that deliberately combines differing possibilities is another construction.
 
-Use an algebraic argument for a general claim, or exhaustive checking when the specified carrier is finite. A few successful examples can suggest the relation; one failure is enough to refute compatibility.
+**Which equalities do the proposed identifications force?** For total operations of finite arity, start with the pairs that must be equal. Add identical pairs, reversals and pairs joined by chains. Whenever the corresponding arguments are related, relate the outputs of the same operation. Respect the sorts throughout. Continue to closure. Every congruence containing the starting pairs must contain each added pair. Conversely the closure satisfies the equivalence and operation laws, so it is the least such congruence. For a finite set of possible pairs and a finite list of operations the additions stop. In general, the pairs with finite derivations already form the closure, since each rule uses only finitely many premises.
 
-If the test fails, keep the distinguishing information in the objects or narrow the operation/question being claimed. For a finite partition, split the failing class using the exposed distinction and retest the affected operations. This is a local repair.
+For partial operations, add output pairs only where both applications are defined. If forced equalities ever identify tuples with different availability, no further merging can restore the required agreement. Likewise a difference in an answer that must be preserved can rule out a proposed identification. One such failure suffices. For a positive claim give an argument for arbitrary equivalent inputs, or check every relevant tuple for every operation when the tables are finite and available.
+
+If a required equality or one forced by it conflicts with a required answer or with availability, trace the conflict back to the requirements. Splitting the class would break at least one of them. Which identification, operation or question, if any, can you change? When the identification was optional, keep the distinguishing information. For a finite partition, split the failing class along that distinction and retest the affected operations. If you narrow the intended use instead, state which operations and answers the construction still supports.
 
 ##### MATH.2:4.3.1 - Find the coarsest classes that preserve answers after every change
 
@@ -1088,7 +1084,7 @@ A cover is a set of responses offering at least one workable response for each r
 
 Records 1 and 4 force a and c. With just two groups, 2 must join 1 and 3 must join 4. This is the only partition with two groups that works. Yet I can also put 2 and 3 together and use b, leaving 1 and 4 separate. Given that middle group's mark I cannot tell which of the two marks I would have received in the unique minimum. The chain connects all four records and no response works for all four.
 
-**Back to the assumptions.** If I must recover **every** permitted response, different lists must stay distinct ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4)). If a response is a way to finish later, include how to interpret each later observation. Check that the recipient can still follow the selected rule. Losing the mark can put earlier choices back together. A rule for each group in isolation might then be impossible to follow ([A.6.3.RT.OE:4.5](https://fpf.tools/A.6.3.RT.OE:4.5)). With restrictions on what can be sent, test which partitions can actually be made. Even step 1 relied on freedom to group just one pair.
+**Back to the assumptions.** If I must recover **every** permitted response, different lists must stay distinct ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4)). If a response is a way to finish later, include how to interpret each later observation. If any needed information can disappear, pool the histories that leave the same evidence at the decision. You may still know the mark but have forgotten which question it answered. The earlier choices must permit one finish in each resulting group. Otherwise the separate rules cannot be used together ([A.6.3.RT.OE:4.5](https://fpf.tools/A.6.3.RT.OE:4.5)). A [different early action](https://fpf.tools/C.39:4.3.4.12) may remove the need to remember the difference. With restrictions on what can be sent, test which partitions can actually be made. Even step 1 relied on freedom to group just one pair.
 
 **Which pairs did you join?** Here a link means that one response works for both records. In [C.29.1:4.4](https://fpf.tools/C.29.1:4.4) a link means that two observations need **different** marks for an exact answer given a later report. If several responses are acceptable, each pair of records can share a response without any one response working for all of them. Check each proposed group as a whole.
 
@@ -1176,11 +1172,12 @@ Compression can also look like improvement simply because there are fewer classe
 ### MATH.2:7 - Conformance Checklist
 
 - Are the carrier, the receiving query and the operations that must remain available on its classes grounded in the intended use? For an answer on a single supplied class, can the requested conclusion already be obtained there?
-- Does the relation used to form classes satisfy equivalence, rather than only resemblance or proximity?
+- Does the relation used to form classes satisfy equivalence, rather than only resemblance or proximity? Does it contain every required identification, including those forced by the operations?
 - Do equivalent input tuples give equivalent outputs for every operation claimed on the quotient?
 - For each retained partial operation, is availability also independent of the representative?
 - Does the quotient definition return one class without requiring an unstated representative choice?
 - Is the requested value constant on each relevant class, or can an action permitted across that class already settle the question? Where required distinctions were lost, is there enough information to restore them or to return the requested range?
+- If you claim a minimum, what rules out fewer classes or memory states with the same information and freedom of action?
 - Has a changed operation or query been checked at the condition it changes?
 
 A counterexample closes a failed proposed identification. It does not require a completed replacement quotient before it can be useful.
@@ -1217,7 +1214,7 @@ Test the proposed identification. Broader search for an optimal quotient, automa
 
 **Question:** when can operations be inherited by classes without depending on an arbitrary representative?
 
-**Adopt** congruence and quotient algebra from Burris and Sankappanavar, [*A Course in Universal Algebra*, corrected 2012 edition](https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf), Chapter II §5, pp.35-36. The compatibility condition and quotient definition supply :4.3-:4.4 for total operations.
+**Adopt** congruence and quotient algebra from Burris and Sankappanavar, [*A Course in Universal Algebra*, corrected 2012 edition](https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf), Chapter II §5, pp. 35–38. The compatibility condition and quotient definition supply §§4.3–4.4 for total operations. See Theorem 5.5 and Definition 5.6 for closure on pairs and generated congruences. The additional check of availability in §4.3 concerns partial operations.
 
 The serious alternative is an equivalence relation chosen only by a shared property. It costs less to state, but the absolute-value example cannot support the required addition. The compatibility argument adds work where the quotient operation is claimed and resolves that ambiguity.
 
@@ -1728,6 +1725,8 @@ Decide the strength of the needed conclusion. Transferring one equation, constru
 #### MATH.18:4.2 - Construct the interpretation
 
 Specify the source objects' target counterparts and the operations or relations that interpret each required primitive. Give a construction rather than a matching name. If an operation is to be recovered through a defining condition, establish that a result exists and is determined to the degree required by the source.
+
+To find an interpretation, leave the images of the primitives open. Translate the defining laws into conditions on those images in the target. Use the target’s operations to solve them together. If several assignments satisfy the laws, ask which further requirements distinguish them. One assignment can witness existence. A conclusion meant to survive an unspecified choice must follow for every admitted assignment.
 
 Respect the domains and arities. A binary operation needs two admitted inputs; a relation needs the participants on which it is asserted. When the source uses equivalence classes, establish that different representatives give equivalent interpreted results. MATH.2 supplies the detailed quotient test.
 
@@ -2835,7 +2834,9 @@ Choose a construction whose relation to the unknown can be proved with available
 
 Other constructions can use symmetry, a conserved quantity, a norm inequality or a comparison theorem. Select the property that supplies the missing direction. A familiar shape or similar-looking value is a candidate for investigation until that relation is established.
 
-A comparator can be a different kind of object from the result. In :5.1 the edge inequalities give p(t)−p(s) as a lower bound on the length of every path from s to t.
+**How can local comparisons bound every path?** For additive path cost assign a potential to each vertex. Require each edge cost to be at least the rise in potential along the edge. Summing gives a lower bound `p(t)−p(s)` for every path from s to t because all intermediate values cancel. For a finite graph with nonnegative costs start with zero potentials. At a vertex other than s with incoming edges from other vertices, raise its value by at most the smallest slack on those edges. This preserves their inequalities and relaxes outgoing ones. Self-loops are unchanged. To raise a whole set excluding s, use the edges entering it. A path attaining the bound proves optimality (§5.1).
+
+**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. For a compatible vector and induced operator norm, `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
 
 #### MATH.20:4.3 - Establish the bound over its claimed domain
 
@@ -4189,7 +4190,7 @@ These are different constructions of the convergence requirement. Use their defi
 
 Give the approximating rule and establish the relations needed for the requested conclusion. When building an infinite word by extending compatible prefixes, show that later prefixes retain earlier entries and that lengths grow without bound. A bounded nondecreasing real sequence has a limit by completeness. Its first N equal terms may still precede a jump, however late N is chosen. For a numerical approximation with a promised error, bound the unresolved remainder or enclose the limit within the required width. For a procedure that must stop, also show how it can recognize that accuracy in the available information.
 
-The same argument must cover the stages used by the conclusion. A finite sample can suggest a bound or expose a failure; a claimed statement about all later stages needs the corresponding argument.
+For a continuous strictly increasing function on a closed interval, suppose its endpoint values bracket the target. Compare the midpoint value with the target. Stop at equality or keep the half that still brackets the target. The nested closed intervals shrink to one point by completeness. Continuity gives the target value there and strict increase gives uniqueness. Each halving halves the width, so the required input accuracy gives a stopping rule. To execute it, supply a reliable comparison or an enclosure that can settle the receiving question even if the sign remains unknown.
 
 When the candidate limit is not yet available, a Cauchy condition can express progress using only the approximations. In a metric space it says: for every positive epsilon there is N such that d(x_m,x_n)<epsilon whenever m and n are at least N. This compares the entire remaining tail.
 
@@ -4215,7 +4216,9 @@ For every operation used next, establish the relevant interchange. If F is conti
 
 Check the property the next operation needs. A limit of objects in a closed subset remains in that subset. Other properties can disappear: finite words padded with zeros can converge to an infinite word with infinitely many ones.
 
-For a function limit, distinguish a claim about its values from a claim about integration or differentiation. The required limit theorem may ask for uniform control, domination, or another hypothesis specific to the operation. In :5.3 a uniform value bound supports integration over a finite interval, but it does not support differentiating the approximations to obtain the limiting derivative.
+To pass a limit through integration on a finite interval, suppose the functions and their limit are integrable. A uniform bound on the absolute difference bounds the absolute error of the integral by that bound times the interval length. If the bound tends to zero, the integrals converge.
+
+For differentiable functions on an open interval, pointwise convergence of values and locally uniform convergence of derivatives suffice to differentiate the limit. For real functions, take a closed subinterval around an interior point and apply the mean value theorem to the difference of two late functions. The difference of their secant slopes is bounded by any uniform upper bound on the absolute difference of their derivatives there. Pass one function to the limit at the two endpoints of the secant. The limiting function’s secant slope is now as close to the other function’s slope as the derivative bound allows, uniformly in how short the secant is. Hold that late function fixed and shrink the secant to the point. Since the derivative bound can be made arbitrarily small, the limiting derivative is the limit of the derivatives. Uniform control of values alone leaves this step open (§5.3).
 
 When an interchange fails, retain the established limit and repair the affected operation. Strengthen the convergence condition, choose another family, restrict the domain, or calculate that operation by a different argument. Select the repair from the receiver's need.
 

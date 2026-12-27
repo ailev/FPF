@@ -25,12 +25,12 @@ The framework belongs to the [Management DPF Suite](https://github.com/ailev/FPF
 | CGOV.Reference:1 | [Problem frame - Governing a corporation through particular acts](#cgovreference1---problem-frame---governing-a-corporation-through-particular-acts) |  |
 | CGOV.Reference:2 | [Problem and forces - Joining competent contributions into an effective act](#cgovreference2---problem-and-forces---joining-competent-contributions-into-an-effective-act) |  |
 | CGOV.Reference:3 | [Solution - Choose the receiving result and connect the necessary methods](#cgovreference3---solution---choose-the-receiving-result-and-connect-the-necessary-methods) |  |
-| CGOV.Reference:3.1 | [How actions combine in a corporate decision](#cgovreference31---how-actions-combine-in-a-corporate-decision) |  |
+| CGOV.Reference:3.1 | [How actions combine in a corporate decision](#cgovreference31---how-actions-combine-in-a-corporate-decision) | Who identified a reason to question the proposal, and how was it used? |
 | CGOV.Reference:4 | [Archetypal grounding - A bounded pilot commitment](#cgovreference4---archetypal-grounding---a-bounded-pilot-commitment) |  |
 | CGOV.Reference:5 | [Bias, limitations and consequences](#cgovreference5---bias-limitations-and-consequences) |  |
 | CGOV.Reference:6 | [Questions for use and recurrent failures](#cgovreference6---questions-for-use-and-recurrent-failures) |  |
 | CGOV.Reference:7 | [Architectural Rationale](#cgovreference7---architectural-rationale) |  |
-| CGOV.Reference:8 | [SoTA-Echoing - Source contributions and their limits](#cgovreference8---sota-echoing---source-contributions-and-their-limits) |  |
+| CGOV.Reference:8 | [SoTA-Echoing - Source contributions and their limits](#cgovreference8---sota-echoing---source-contributions-and-their-limits) | How can independent oversight draw on the people whose work it examines? |
 | CGOV.Reference:9 | [Relations, dependency and refresh](#cgovreference9---relations-dependency-and-refresh) |  |
 
 ## Part I - Corporation, rights and powers
@@ -46,18 +46,18 @@ The framework belongs to the [Management DPF Suite](https://github.com/ailev/FPF
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [CGOV.4 - Design Board and Executive Contributions](#cgov4---design-board-and-executive-contributions) | Stable | board; executive; contribution design; information; monitoring. Who should prepare, challenge, decide and follow the matter? | CGOV.3 for powers; OCE.4 for contribution design and OCE.5 where positions need design. |
-| 2 | [CGOV.5 - Choose an Arrangement for Independent Corporate Oversight, with or without a Committee](#cgov5---choose-an-arrangement-for-independent-corporate-oversight-with-or-without-a-committee) | Stable | committee; remit; oversight; independence; resources. What arrangement can supply the required oversight contribution? | CGOV.3 and CGOV.4 for powers and contributions; OCE.4 for arrangement design. |
+| 2 | [CGOV.5 - Choose an Arrangement for Independent Corporate Oversight, with or without a Committee](#cgov5---choose-an-arrangement-for-independent-corporate-oversight-with-or-without-a-committee) | Stable | committee; remit; oversight; independence; resources. When can the board conduct the review itself? When does it need a committee? Can the same people cover all the permitted calls in time (§4.3)? | CGOV.3 and CGOV.4 for powers and contributions; OCE.4 for arrangement design. |
 | 3 | [CGOV.6 - Expose Conflicts and Related-Party Interests](#cgov6---expose-conflicts-and-related-party-interests) | Stable | conflict of interest; related party; duty; participation. Which interest affects this matter and what changes in its handling? | CGOV.1 and CGOV.3 for the matter and duties; FPF A.6.REL for participants and conditions. |
-| 4 | [CGOV.7 - Arrange Independent Review and a Disinterested Corporate Decision](#cgov7---arrange-independent-review-and-a-disinterested-corporate-decision) | Stable | independent review; valuation; eligibility; quorum. What review is needed, and who can make the decision? | CGOV.6 for the conflict; CGOV.8 for information; CGOV.11 for the subsequent corporate act. |
+| 4 | [CGOV.7 - Arrange Independent Review and a Disinterested Corporate Decision](#cgov7---arrange-independent-review-and-a-disinterested-corporate-decision) | Stable | independent review; valuation; eligibility; quorum. What review is needed, and who can make the decision? Whose participation or judgement must we revisit if an interest changes (§4.2)? | CGOV.6 for the conflict; CGOV.8 for information; CGOV.11 for the subsequent corporate act. |
 
 ## Part III - Information, control, assurance and decision
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [CGOV.8 - Provide Corporate Information under Applicable Rights and Duties](#cgov8---provide-corporate-information-under-applicable-rights-and-duties) | Stable | disclosure; information rights; confidentiality; timely access. What must this recipient receive, and has provision occurred? | CGOV.1 and CGOV.3 for the corporate basis. Where needed, ADM.2 identifies the parties and their relations, and ADM.8 tests permission to read or disclose the material. |
-| 2 | [CGOV.9 - Establish and Operate Internal Control](#cgov9---establish-and-operate-internal-control) | Stable | internal control; exposure; operation; response; effectiveness. How does this control change the exposure, and can it operate? | CGOV.3 for authority; OPS.18 where an operating-control contribution is needed. |
-| 3 | [CGOV.10 - Obtain and Use a Scoped Audit or Assurance Conclusion for Corporate Governance](#cgov10---obtain-and-use-a-scoped-audit-or-assurance-conclusion-for-corporate-governance) | Stable | audit; assurance; professional conclusion; independence; scope. Does this report support the conclusion needed here? | CGOV.8 for provision; specialist engagement methods and applicable standards. |
-| 4 | [CGOV.11 - Make and Record a Corporate Decision](#cgov11---make-and-record-a-corporate-decision) | Stable | corporate decision; deliberation; eligible participation; vote; resolution; record. How do authorized participants perform this decision? | CGOV.1 and CGOV.3 and any needed CGOV.6–CGOV.10 results; PSDA.14 may supply advice. |
+| 2 | [CGOV.9 - Establish and Operate Internal Control](#cgov9---establish-and-operate-internal-control) | Stable | internal control; exposure; operation; response; effectiveness. How does this control change the exposure, and can it operate? Which checks could expose an error in a shared record (§4.4)? | CGOV.3 for authority; OPS.18 where an operating-control contribution is needed. |
+| 3 | [CGOV.10 - Obtain and Use a Scoped Audit or Assurance Conclusion for Corporate Governance](#cgov10---obtain-and-use-a-scoped-audit-or-assurance-conclusion-for-corporate-governance) | Stable | audit; assurance; professional conclusion; independence; scope. Does this report support the conclusion needed here? What does a second report add (§4.3)? What still holds when the period or activity changes (§4.4)? | CGOV.8 for provision; specialist engagement methods and applicable standards. |
+| 4 | [CGOV.11 - Make and Record a Corporate Decision](#cgov11---make-and-record-a-corporate-decision) | Stable | corporate decision; deliberation; eligible participation; vote; resolution; record. How can authorized participants consider an objection and reach a decision in time? | CGOV.1 and CGOV.3 and any needed CGOV.6–CGOV.10 results; PSDA.14 may supply advice. |
 
 ## Part IV - Rights, consequences and renewal
 
@@ -65,9 +65,9 @@ The framework belongs to the [Management DPF Suite](https://github.com/ailev/FPF
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [CGOV.12 - Protect Corporate Minority Holders' Rights and Enable Contest or Exit](#cgov12---protect-corporate-minority-holders-rights-and-enable-contest-or-exit) | Stable | minority; protection; contest; exit; deadline. What right can the holder exercise, and what must be done before it expires? | CGOV.2, CGOV.3 and CGOV.8 for relevant rights, powers and information; the applicable remedy or transaction method. |
 | 2 | [CGOV.13 - Monitor Corporate Performance and Require an Account](#cgov13---monitor-corporate-performance-and-require-an-account) | Stable | performance; undertaking; accountability; denominator; response. What happened, who must account, and what response is permitted? | CGOV.3 and CGOV.11 for powers and undertakings; OCE.13 when organization-change comparison is needed. |
-| 3 | [CGOV.14 - Decide Whether and How to Change Corporate Governing Instruments and Arrangements](#cgov14---decide-whether-and-how-to-change-corporate-governing-instruments-and-arrangements) | Stable | constitution; amendment; adoption; registration; effectivity. Which acts make the proposed arrangement effective and usable? | CGOV.3 and CGOV.11 for powers and corporate acts; OCE.14 for a substantive arrangement revision. |
+| 3 | [CGOV.14 - Decide Whether and How to Change Corporate Governing Instruments and Arrangements](#cgov14---decide-whether-and-how-to-change-corporate-governing-instruments-and-arrangements) | Stable | constitution; amendment; adoption; registration; effectivity. Which acts make the proposed arrangement effective and usable? Who handles a pending objection through the change? | CGOV.3 and CGOV.11 for powers and corporate acts; OCE.14 for a substantive arrangement revision. |
 | 4 | [CGOV.15 - Decide Whether and How to Change Corporate-Governance Methods](#cgov15---decide-whether-and-how-to-change-corporate-governance-methods) | Stable | method change; preparation; alternatives; variant; reuse. Which way of governing can meet the conditions of this class of matters, and what should be retained or changed? | C.32.MWA.PP when architectural alternatives need comparison; A.3.1.MV for variants; FPF C.11.DUA for optional inquiry. |
-| 5 | [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) | Stable | constituent work; encompassing work; capability; simultaneous enactment. Why can a competent local action fail its contribution to the whole? | FPF B.1.5.EW for constituent/encompassing enactment; relevant corporate decision or operating method. |
+| 5 | [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) | Stable | constituent work; encompassing work; capability; simultaneous enactment. Why can a correct action fail to serve the decision? Who actually exercised judgement (§4.3)? | FPF B.1.5.EW for constituent/encompassing enactment; relevant corporate decision or operating method. |
 | 6 | [CGOV.17 - Deliberately Continue and Change Corporate-Governance Culture](#cgov17---deliberately-continue-and-change-corporate-governance-culture) | Stable | culture; succession; transmission; access; assistance; receiving work; retention. How can participants obtain and use the governing method? | FPF C.36 and C.36.RP for cultural relations and continuation; CGOV.16 for a missing constituent contribution. |
 
 # Corporate Governance Principles Framework Readme
@@ -92,15 +92,17 @@ When involving a collaborator, commission the contribution your governance quest
 - **Question:** Which contributions must come together so that eligible participants can decide the actual proposal?
 - **First useful result or blocker:** A usable answer to the unresolved authority, conflict or information question; an actual corporate decision when that is the assignment and its conditions can be met.
 - **Start with:** [CGOV.1](#cgov1---frame-the-corporate-matter-and-its-governing-rules) to identify the act; use [CGOV.6](#cgov6---expose-conflicts-and-related-party-interests) for the interest and its consequences, [CGOV.7](#cgov7---arrange-independent-review-and-a-disinterested-corporate-decision) for warranted independent review and eligible participation, [CGOV.8](#cgov8---provide-corporate-information-under-applicable-rights-and-duties) for information provision, and [CGOV.11](#cgov11---make-and-record-a-corporate-decision) for deliberation and decision. Existing sufficient contributions can be reused.
-- **Stop or return:** Stop the affected decision when its participation or other required condition fails. Return only the missing contribution; preparation may remain possible.
+- **Stop or return:** Stop the affected decision when its participation or other required condition fails. Recover the missing contribution and recheck the work that depends on it. Permitted preparation can continue.
 
 Suppose the supplied rules reserve the transaction to the board, exclude the interested director from deliberation and voting, and require both remaining directors to approve. They also require a shareholder summary before the decision. Those are this case's inputs, not universal corporate rules.
 
 The conflict account identifies the participation conditions. The information account specifies what the summary must convey and what confidential detail can be withheld. A specialist's valuation helps the directors judge terms under its assumptions. Under [CGOV.7](#cgov7---arrange-independent-review-and-a-disinterested-corporate-decision), the existing valuation can suffice when the directors have what they need to judge the terms and no rule requires another report.
 
-Now separate a preparatory commitment from a proposed live deployment. The case permits preparation but requires a technical release for deployment. The board may authorize preparation after the corporate conditions are met; the favourable valuation supplies neither the corporate act nor the technical release. If either of the two directors whose approval is required cannot participate, the existing advice remains usable while the decision awaits a permitted participation arrangement. If shareholder disclosure lacks a material assumption, repair that disclosure rather than commission a replacement valuation.
+Now separate a preparatory commitment from a proposed live deployment. The board may authorize preparation after the corporate conditions are met. Deployment needs its own authority and technical release. If one of the two eligible directors cannot participate, the board needs a permitted way for the required participants to decide. Retain the valuation if its grounds still hold. If a newly disclosed interest also calls the selection of evidence into question, [reconsider who can make that selection](https://fpf.tools/CGOV.7:4.2). If the only defect is an omission from the shareholder summary, correct the disclosure. The existing valuation can still suffice.
 
 After a decision, use [CGOV.13](#cgov13---monitor-corporate-performance-and-require-an-account) to follow the undertaking and any required conditions. [CGOV.14](#cgov14---decide-whether-and-how-to-change-corporate-governing-instruments-and-arrangements) is useful when the governing arrangement itself needs amendment.
+
+**Several reports agree. What could they have missed?** Take one reason for committing the company. Find out [who could question it](https://fpf.tools/CGOV.7:4.1), [what might reveal a common error](https://fpf.tools/CGOV.9:4.4) and [what each provider examined](https://fpf.tools/CGOV.10:4.3). If the evidence is adequate but the objection cannot reach the board in time, [compare a direct hearing with committee review](https://fpf.tools/CGOV.5:4.1). Check [how the board dealt with the objection](https://fpf.tools/CGOV.5:4.4) even when the vote went as expected.
 
 ### CGOV-RECEIVING-WORK - Restore useful participation after a change of directors
 
@@ -112,7 +114,7 @@ After a decision, use [CGOV.13](#cgov13---monitor-corporate-performance-and-requ
 
 A new director can interpret a forecast when given the papers, but a portal change delivers them after the vote. Restore timely access under the existing powers. More instruction does not repair that access failure.
 
-Now the papers arrive on time, yet the director treats revenue conditional on an unconfirmed renewal as secured. Check access to that premise and the opportunity to use it. If the director can repeat an explanation but cannot use the dependency in a new proposal, try targeted practice with permitted help. Look for its use in deliberation.
+Now the papers arrive on time, yet the director treats revenue conditional on an unconfirmed renewal as secured. Check access to that premise and the opportunity to use it. If the director can repeat an explanation but cannot use the dependency in a new proposal, try targeted practice with permitted help. Look for its use in deliberation. If the director needs to recognize such an assumption unaided, find out [who first spotted it](https://fpf.tools/CGOV.16:4.3).
 
 Ask which actions contribute to the decision while it is being made and which supply results from earlier work. For example, identifying an assumption can be part of explaining a forecast while that explanation is part of deliberation on a corporate decision. The board's question determines which assumption matters; the director's ability to interpret it limits the contribution to the whole. Specialist analysis can help, while the director retains the participation and judgement required by the governing rules. [CGOV.16](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) explains how to recover this connection.
 
@@ -142,7 +144,11 @@ The language keeps inquiry proportional to the decision it can change. Use an ex
 
 ## CGOV.Reference:3 - Solution - Choose the receiving result and connect the necessary methods
 
-Start from the corporate result the recipient needs. Find the body and power involved, who qualifies for this particular act, which contributions have to reach whom, and what the governing rule requires of them separately or together. A group of people may supply separate advice, cast votes in one decision or act for several corporations under different mandates. Preserve the distinctions that change this act. A threshold can be settled before every vote is known if all permitted completions give the same outcome. When the commission also asks how each person voted, the individual acts remain part of the answer. The Parts below identify the methods that can supply these different results.
+Start from the corporate result the recipient needs. Find the body and power involved, who qualifies for this particular act, which contributions have to reach whom, and what the governing rule requires of them separately or together. A group of people may supply separate advice, cast votes in one decision or act for several corporations under different mandates. Preserve the distinctions that change this act. A threshold can be settled before every vote is known if all permitted completions give the same outcome. When the commission also asks how each person voted, the individual acts remain part of the answer.
+
+**Why might the board need a judgement of its own?** Whoever proposes or carries out a transaction may know most about it and stand to gain even if the company loses. Start with the company whose assets or obligations would change. What must its directors protect under the duties that apply here? Who can shape the proposal, select the evidence or keep an alternative off the agenda? These answers help the board decide what to question, whose account to seek and where it needs an independent way to find out (§8).
+
+Where the matter needs independent scrutiny, [test the reasons for acting](https://fpf.tools/CGOV.7:4.1). For oversight of performance, [examine what could escape the controls and the report to the board](https://fpf.tools/CGOV.9:4.1). If a concern is about the board itself, [establish who can examine its work and act on the finding](https://fpf.tools/CGOV.5:4.4).
 
 | Part | Working contribution | How its result is used |
 | --- | --- | --- |
@@ -151,7 +157,7 @@ Start from the corporate result the recipient needs. Find the body and power inv
 | III — Information, control, assurance and decision | Use CGOV.8–CGOV.10 to provide or qualify needed information, controls and professional conclusions; use CGOV.11 to make the corporate decision. | Advice and operating findings enter judgement under their limits; the corporate act has its own participation and exercise conditions. |
 | IV — Rights, consequences and renewal | Use CGOV.12 to protect or exercise rights, CGOV.13 to follow undertakings and CGOV.14–CGOV.17 to change arrangements or methods, reconcile constituent work and continue governance practice. | An actual defect determines the correction; an ordinary completed matter need not activate every renewal method. |
 
-Begin where the required inputs are already available. A routine commitment within an established delegation can use the ordinary delegated procedure. A question about a committee's remit can begin with [CGOV.5](#cgov5---choose-an-arrangement-for-independent-corporate-oversight-with-or-without-a-committee). An audit opinion offered as support for a forecast can begin with [CGOV.10](#cgov10---obtain-and-use-a-scoped-audit-or-assurance-conclusion-for-corporate-governance).
+Begin where the required inputs are already available. Use an adequate existing procedure within its delegation. For oversight with or without a committee, including its remit and support, start with [CGOV.5](#cgov5---choose-an-arrangement-for-independent-corporate-oversight-with-or-without-a-committee). For the use of an audit opinion beyond its original question, start with [CGOV.10](#cgov10---obtain-and-use-a-scoped-audit-or-assurance-conclusion-for-corporate-governance).
 
 Keep the result's kind visible through the connection. An account of authority identifies a power and its conditions. A proposal recommends an arrangement. An effective appointment, consent or amendment changes what can be done. A performed decision exercises a power. Subsequent execution implements what was decided.
 
@@ -161,33 +167,41 @@ Results also have different recipients. Shareholders may have information and co
 
 To determine how a corporate body made a decision, identify the procedure it used and the actions by which its members carried it out. Check how the rule for the whole decision governs those actions.
 
-For example, consider how counting votes contributes to deciding a resolution. In a counted-vote procedure, the arithmetic contributes to applying the governing decision rule while that procedure is part of making the corporate decision. The encompassing rule determines who counts and which denominator applies.
+Follow each decisive action into the operation it helps perform. Which corporate rule governs it there? Find where the participants applied that rule, what they took from the action and what other work they had to do before they could act for the corporation.
 
-The voting rule supplies the denominator in [CGOV.16 §5.1](#cgov1651---correct-addition-wrong-decision-denominator). Counting the same ballot marks correctly under a different rule can reverse the decision.
+Even a correct count can give the wrong answer if the rule requires a different denominator. Follow the change from the rule to the inputs and back to the outcome in [CGOV.16 §5.1](#cgov1651---correct-addition-wrong-decision-denominator).
 
-An explanation has a similar connection. A financial analyst supplies a conditional forecast. A director's interpretation of the assumption contributes to deliberation, while deliberation contributes to deciding the corporate matter. If the director can repeat the numbers but cannot identify the assumption, competent analysis and a correctly convened meeting can coexist with the missing intermediate capability.
+When participants rely on a judgement, distinguish the work of supplying the analysis from the work of interpreting and questioning it. Who had to understand its assumptions? What did they have to be able to explain or challenge while the decision was still open? For a claim that a participant spotted a doubtful assumption unaided, look for their question before anyone drew attention to it.
 
-[CGOV.16](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) uses FPF B.1.5.EW to recover these connections in both directions. Earlier information delivery is also needed, but its earlier-result dependency is different from these constituent actions. An audit running alongside a meeting is separate work unless the claimed constituent connection can be established.
+[CGOV.16](#cgov16---reconcile-constituent-and-encompassing-corporate-governance-work) uses FPF B.1.5.EW to recover these connections in both directions. Receiving a result from earlier work can be necessary. To count an action as part of this decision, establish which part of deciding it performed. Neither the order of the two actions nor their overlap establishes that relation (§4).
 
 Reading, calculation, analysis, explanation and communication can be shared among the participants able to do the work. Give them the information access and support they need, and retain any participation or judgement the applicable rules assign to a particular person or organ. [CGOV.17](#cgov17---deliberately-continue-and-change-corporate-governance-culture) addresses how those contributions become obtainable in practice. The framework describes part of this work. To carry it out, the participants need the corresponding capabilities and resources.
 
 ## CGOV.Reference:4 - Archetypal grounding - A bounded pilot commitment
 
-This constructed case uses assumed corporate rules to show how the methods work together.
+Consider a proposal to commit resources to preparation. [STR.11 §4.3](https://fpf.tools/STR.11:4.3) helps distinguish a retained possibility from authorized work. This constructed case supplies the corporate rules for making that distinction in a board decision.
 
-SensorCo proposes a service pilot with a supplier in which one director has a material interest. The supplied corporate rules reserve the pilot commitment to the board, exclude that director from deliberation and voting, require both remaining directors to approve, and require a shareholder summary before the decision. The summary must include scope and the material interest, with personal identifiers and supplier trade secrets redacted. No separate shareholder consent is required for the preparatory scope.
+SensorCo proposes a service pilot with a supplier in which one director has a material interest. The supplied rules reserve to the board both the commitment to prepare and any subsequent commitment to run the pilot. The interested director is excluded from deliberation and voting. Both remaining directors must approve. Shareholders must receive a summary before the decision. The summary must include scope and the material interest, with personal identifiers and supplier trade secrets redacted. No separate shareholder consent is required for the preparatory scope.
 
-An operational rule additionally requires a technical release before live plant control. Preparation and an offline simulation are permitted before that release. Finance has supplied a funding and consequence account for preparation, and an adviser recommends proceeding.
+An operational rule additionally requires a technical release before live plant control. It allows preparation and offline simulation before that release, subject to corporate authorization. Finance has supplied a funding and consequence account for preparation, and an adviser recommends proceeding.
 
 1. [CGOV.1](#cgov1---frame-the-corporate-matter-and-its-governing-rules) separates the preparatory commitment from live deployment. Existing rights and delegation information answers the relevant [CGOV.2](#cgov2---distinguish-shareholding-voting-power-and-control)–[CGOV.3](#cgov3---establish-authority-for-corporate-appointments-removals-and-decisions) questions.
-2. [CGOV.6](#cgov6---expose-conflicts-and-related-party-interests) helps determine the director's disclosure and participation conditions. [CGOV.7](#cgov7---arrange-independent-review-and-a-disinterested-corporate-decision) connects any warranted independent contribution with eligible decision participants; the relationship alone creates no requirement for a further supplier report in this case.
+2. [CGOV.6](#cgov6---expose-conflicts-and-related-party-interests) helps determine the director's disclosure and participation conditions. [CGOV.7](#cgov7---arrange-independent-review-and-a-disinterested-corporate-decision) connects any warranted independent contribution with eligible decision participants. The relationship alone creates no requirement for a further supplier report in this case.
 3. Use [CGOV.8](#cgov8---provide-corporate-information-under-applicable-rights-and-duties) to provide the required summary to its recipients, preserving its material content and confidentiality conditions. The financial account retains its preparation-only scope. An audit question, if one arises, returns to [CGOV.10](#cgov10---obtain-and-use-a-scoped-audit-or-assurance-conclusion-for-corporate-governance).
 4. With these conditions met, the two eligible directors deliberate and approve the preparatory commitment through [CGOV.11](#cgov11---make-and-record-a-corporate-decision). They record the authorization for preparation on the terms the board approved.
 5. Use [CGOV.13](#cgov13---monitor-corporate-performance-and-require-an-account) to follow the authorized undertaking and the condition that can change its continuation. The responsible participant can require an account and perform a permitted response when performance diverges.
 
-The board can proceed with preparation. Before live deployment, establish both the technical release and corporate authority for deployment. An earlier corporate decision may already authorize deployment when the release arrives. The preparation-only approval in step 4 leaves that corporate decision open. If a required director cannot participate, the corporate decision waits for a permitted arrangement; the usable financial analysis and permitted preparation of materials remain. If the assignment was only to identify the conflict conditions, its result can stop after step 2.
+The board can proceed with preparation. Before live deployment, establish both the technical release and corporate authority for deployment. An earlier corporate decision may already authorize deployment when the release arrives. The preparation-only approval in step 4 leaves that corporate decision open. If a required director cannot participate, the decision must await a permitted arrangement. Retain the financial analysis where its grounds still hold. The team may still prepare papers under existing authority. If the assignment was only to identify the conflict conditions, its result can stop after step 2.
 
 A shareholder's protected challenge can proceed through [CGOV.12](#cgov12---protect-corporate-minority-holders-rights-and-enable-contest-or-exit) without treating every challenge as a veto. A genuine arrangement defect can require [CGOV.14](#cgov14---decide-whether-and-how-to-change-corporate-governing-instruments-and-arrangements).
+
+**What did the directors contribute in step 4?** Suppose the financial analyst’s case for the service depends on customer renewal. Two summaries describe renewal as agreed. Both rely on the same sales entry. The presenting director can repeat the figures. Asked what the company has to lose without renewal, the director cannot yet say.
+
+The other director asks the account manager for the customer’s actual response. In the reply the customer agrees only to discuss terms. The account manager checks directly with the customer’s authorized representative, who confirms that the parties have made no further agreement. Both summaries overstate the evidence. The directors can reach the account manager directly and have time to question the analyst together. The rules permit direct scrutiny here. If the interested director could withhold the reply, [the board would have to address access](https://fpf.tools/CGOV.5:4.3) before relying on this check.
+
+After consulting the analyst, the presenting director shows what happens if the customer leaves. The forecast loses that customer’s revenue and SensorCo may never recover the cost of preparation. The directors have the summaries and the sales entry corrected. They ask who else relied on that entry. Both directors judge the limited cost worth risking to find out whether a trial is feasible. They authorize preparation alone. If renewal had been a required condition for preparation, their willingness to take the risk would not have sufficed.
+
+The analyst supplied a calculation. Explaining its dependence on renewal was part of presenting the proposal in this deliberation (§3.1). Counting the votes was part of applying the decision rule. If an audit report had informed that explanation, using its findings would have been part of the deliberation. Conducting the separate audit, even at the same time, would still have been the auditor’s work.
 
 ## CGOV.Reference:5 - Bias, limitations and consequences
 
@@ -216,6 +230,7 @@ Use existing answers when their relied-on conditions remain adequate. The questi
 | --- | --- | --- |
 | Treat the parent's instruction as the subsidiary's decision. | The wrong corporation's power appears to authorize the act. | Recover the entity and effective delegation with CGOV.1–CGOV.3. |
 | Treat an expert's favourable conclusion as approval. | The corporate act or an unmet condition disappears. | Retain the professional scope and perform the required decision through CGOV.11. |
+| Count agreeing reports as independent observations. | A wrong entry can survive every review. | Trace what could contradict it with CGOV.9 §4.4 and what each provider established with CGOV.10 §4.3. |
 | Read a charter, control description or training record as performed work. | Needed access, operation or capability can remain absent. | Follow the affected provision, control or receiving use through CGOV.8, CGOV.9 or CGOV.17. |
 | Fix a decision problem solely by correcting its minute. | A missing constitutive act or participation condition remains. | Recover what the applicable procedure makes constitutive with CGOV.11; correct the record within that account. |
 
@@ -240,11 +255,15 @@ The framework synthesizes comparative corporate-governance guidance, actual rule
 | [G20/OECD Principles of Corporate Governance](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en.html) | Shareholder rights, disclosure, board responsibilities, conflicts and accountability as connected corporate questions. | Comparative principles do not supply a corporation's applicable rule. A whole assessment can use a wider question set than one matter needs. |
 | [OECD Corporate Governance Factbook](https://www.oecd.org/en/publications/oecd-corporate-governance-factbook-2025_f4f43735-en/full-report/global-public-markets-and-corporate-ownership_c5012184.html) and [IFC methodology](https://www.ifc.org/en/what-we-do/sector-expertise/corporate-governance/cg-methodology-tools) | Differences in ownership and company setting change the relevant problems and comparison. | A company classification or ownership statistic does not determine the best method for a particular matter. |
 | [FRC Corporate Governance Code Guidance](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/corporate-governance-code-guidance/) | Board and executive contributions, committees, information, challenge, development and contextual review. | Guidance serving the UK Code is used for its stated contributions; local applicability and intervals are not universalized. |
+| [Research on boards and committees](https://fpf.tools/CGOV.5:11) | How oversight can affect willingness to share information, and how specialization can separate the people who need it. | The trade-offs guide a comparison of arrangements. They leave actual access and conduct to be established. |
 | [COSO Internal Control framework](https://www.coso.org/internal-control) | Design, functioning, interaction and limits of controls; findings that warrant correction. | CGOV.9 uses a matter-specific control question. A policy catalogue alone does not establish operation or effectiveness. |
-| [IIA Three Lines Model](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) | Management, specialist and internal-audit contributions can be coordinated while retaining required independence. | The receiving question and engagement scope determine what the professional conclusion supports. |
+| [PCAOB evidence requirements and inspection findings](https://fpf.tools/CGOV.9:11) | Test the basis for relying on information, including how the cases to examine were selected. | Audit evidence can reveal a coverage gap. The corporate decision determines which exposure needs a response. |
+| [IIA Three Lines Model](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) and [Global Internal Audit Standards](https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf) | Coordinate management, specialist and internal audit work. Examine who can act objectively and on what grounds one provider can use another’s work. | The receiving question and engagement scope determine what the professional conclusion supports. |
 | [UK model articles](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares) and [Companies House change guidance](https://www.gov.uk/make-changes-to-your-limited-company/constitution-and-articles-of-association) | Bounded examples of powers, participation, decisions and acts needed to change instruments. | Their legal setting is retained. An example of registration being constitutive does not make every filing constitutive. |
 
-The conceptual synthesis joins these domain contributions to result-sensitive selection and constituent/encompassing work. It is an authored methodological proposal. Source provenance, a constructed demonstration, actual use and a causal effectiveness finding support different claims.
+**When can the board rely on agreement between reviewers?** Keep the decision rule fixed and follow an objection back to someone who could know why the proposal is wrong. Suppose the underlying entry is wrong. Would that person still have the grounds, access and time to challenge it? Now keep the evidence fixed and suppose the reviewer has acquired an interest in the transaction. Could the reviewer still choose the comparisons and report an unwelcome answer? Check that the findings concern the same proposal, rest on compatible assumptions and together cover what the decision requires. Establish separately who is eligible and empowered to act. A new reviewer can restore independence while leaving an error undetectable. A direct check with the customer can expose the error while leaving the board short of a quorum.
+
+This way of combining the contributions is proposed here for decisions such as §4. To judge whether an actual arrangement worked, follow the challenge and response through the participants’ work ([CGOV.5 §4.4](https://fpf.tools/CGOV.5:4.4)). Attributing an improvement to the arrangement needs a further comparison ([CGOV.14 §4.6](https://fpf.tools/CGOV.14:4.6)).
 
 ## CGOV.Reference:9 - Relations, dependency and refresh
 
@@ -254,11 +273,12 @@ The following methods are supplied by other [FPF Library](https://github.com/ail
 
 | Supplier | Receiving use |
 | --- | --- |
-| [Organization Change Engineering (OCE)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | OCE.4 and OCE.5 support contribution and position design in CGOV.4 and CGOV.5. OCE.13 and OCE.14 support CGOV.13 and CGOV.14 when organization-change comparison or revision is needed. OCE.6 uses a corporate authority result. |
-| [FPF C.32.MWA.PP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) and [FPF A.3.1.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) | C.32.MWA.PP supports CGOV.15 and CGOV.16 when alternative connections of contributions need comparison; A.3.1.MV supports the variants maintained through CGOV.15. |
+| [Organization Change Engineering (OCE)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | OCE.4 and OCE.5 support contribution and position design in CGOV.4 and CGOV.5. OCE.13 and OCE.14 support CGOV.13 and CGOV.14 when organization-change comparison or revision is needed. OCE.18 helps distinguish what the participant did with and without assistance in CGOV.16. OCE.6 uses a corporate authority result. |
+| [FPF C.32.MWA.PP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) and [FPF A.3.1.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) | C.32.MWA.PP supports CGOV.5 on appointments and shared support and CGOV.15–CGOV.16 on alternative arrangements. A.3.1.MV supports the variants maintained through CGOV.15. |
 | [Operations Management (OPS)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | OPS.18 supplies operating-quality or reliability interventions needed by CGOV.9. Allocation under existing powers remains operating work. |
-| [Organization Administration (ADM)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-ADMINISTRATION-PRINCIPLES-FRAMEWORK.md) | ADM.2 identifies participants and organizational relations for administrative action connected to CGOV.3, CGOV.8 and CGOV.12; the corporate basis supplies the right or authority. |
+| [Organization Administration (ADM)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-ADMINISTRATION-PRINCIPLES-FRAMEWORK.md) | ADM.2 identifies participants and organizational relations for administrative action connected to CGOV.3, CGOV.8 and CGOV.12. The corporate rules determine the right or authority. ADM.10 reconciles performance with the obligation in CGOV.9. |
 | [Decision Design (PSDA)](https://github.com/ailev/FPF/blob/main/DPFs/DECISION-DESIGN-PRINCIPLES-FRAMEWORK.md) | PSDA.13 and PSDA.6 support claim or value comparison where relevant to CGOV.6 and CGOV.7; PSDA.14 supplies advice usable in CGOV.11 under its limits. |
+| [Strategy (STR)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/STRATEGY-PRINCIPLES-FRAMEWORK.md) | STR.11 distinguishes retained alternatives and proposed commitments. CGOV.11 establishes what the authorized participants decided. |
 | [Corporate Finance (FIN)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md) | FIN.1, FIN.11 and FIN.16 supply financial framing, comparison or advice when needed. Use CGOV.2 and CGOV.3 to identify the relevant rights and powers. |
 | [Systems Engineering (SYSE)](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | SYSE.4 supplies a scoped engineering conclusion when CGOV.10's matter needs it; the corporate audit engagement has its own method. |
 
@@ -720,57 +740,79 @@ Concentrated attention can improve oversight but also isolate it from the rest o
 
 ### CGOV.5:4 - Solution
 
-Configure oversight around its needed contribution and applicable rules. Compare feasible arrangements before selecting participants and meeting routines.
+*Which judgement must reach whom before they decide? → What arrangement do the rules require? → Who can question the proposal independently? → What information and help can they all call for? → Can we supply it in time? → Who can act on the answer?*
 
 #### CGOV.5:4.1 - Identify the needed contribution and permitted alternatives
 
-State the matter or recurring class of matters, the expected oversight result and its receiver. Recover any requirement concerning the committee's existence, composition or powers. Use the corporation's actual rules, including relevant listing or sector requirements; a committee found in another company's charter is only a possible model.
+State the matter or recurring class of matters, the expected oversight result and its receiver. Recover any requirement concerning the committee's existence, composition or powers. Use the corporation's actual rules, including relevant listing or sector requirements. Establish which of them apply before borrowing an arrangement from another corporation.
 
-Where alternatives are permitted, compare the existing board arrangement, a repaired committee, focused specialist support and a new standing or temporary committee. For a single acquisition, a temporary arrangement may be sufficient. A recurring audit responsibility may require a standing body under the applicable rules.
+Work back from the decision or corrective action the judgement should inform. What could an informed objection uncover, who could raise it and when would an answer still matter? Identify where the present arrangement would lose the question, the evidence or the time to act.
 
-An adequate arrangement settles sufficiency. For a choice between arrangements, compare the gains still available against the cost of the change.
+Where the rules allow a choice, could earlier access or specialist advice remove the obstacle on the existing board agenda? What could a committee already empowered to hear the matter investigate and bring back? If the examination needs protected access, sustained attention or powers that the participants lack, compare changing an existing remit with establishing a temporary or standing committee. Match the term and capacity to the frequency and duration of the work and any continuing requirement (§§5.1–5.2).
+
+Compare on the same matter, authority and deadline. A smaller group may be able to investigate earlier. Allow for the work of getting the evidence to it and bringing reasons and dissent back to those who must judge. A direct hearing may let them pursue a question the smaller group missed. One workable design shows that the board can arrange the review. To choose between designs, weigh the additional benefit of each change against its full cost.
 
 #### CGOV.5:4.2 - Define remit and relation to the responsible organ
 
-Specify the matters covered, the questions to examine, the expected return and its timing. Establish what the committee may request, investigate, recommend or decide. Distinguish a power it holds from a proposed delegation.
+Specify the matters covered, the questions to examine, the expected return and its timing. Establish what the board, committee or individual acting under the arrangement may request, investigate, recommend or decide. Distinguish an effective power from a proposed delegation.
 
-Name the recipient's response: consider a recommendation, make a reserved decision, remedy an information gap or act on a material exception. State how an urgent or unresolved matter reaches that recipient.
+Identify the response the recipient owes. They may need to consider a recommendation, make a reserved decision, remedy an information gap or act on a material exception. State how an urgent or unresolved matter reaches that recipient.
 
-Coordinate overlaps with other committees. One body may examine financial consequences while another examines technical exposure. Identify which result each needs from the other and who reconciles their implications for the corporate decision.
+Coordinate overlapping remits. Identify which result each body needs from the others and who reconciles their implications for the corporate decision. Trace their findings back to the evidence. Would an error in a shared source survive all their checks ([CGOV.9 §4.4](https://fpf.tools/CGOV.9:4.4))?
+
+Recover which facts each conclusion assumes about the same activity, terms and date. If two conclusions rely on the same premise, change it once and follow the change into both. Vary assumptions together where they can change together. Can a recommendation survive on independent grounds? If different assumptions remain tenable, return the conclusions that go together under each. Combining the favourable part of each may promise an outcome neither supports (§5.1).
 
 #### CGOV.5:4.3 - Make membership and support workable
 
-Choose members against the contribution: relevant competence, available time and the required independence or eligibility. State independence from whom and for what matter; use the governing criteria and examine relationships that could defeat the intended judgement.
+Choose members for the competence, time and eligibility the contribution requires. Independent of whom and for what matter? Examine the relationships that could affect judgement under the governing criteria. For a particular conflict, use [CGOV.7 §4.2](https://fpf.tools/CGOV.7:4.2).
 
-Provide access to needed information, specialists and protected ways to raise a concern. Where independent advice is warranted, arrange a usable way to commission and receive it. A member who is formally eligible but cannot obtain the necessary facts may be unable to perform the task.
+Provide access to needed information, specialists and protected ways to raise a concern. If a concern implicates the person setting the agenda, identify an eligible recipient and check that the person raising it can reach them without going through the person implicated. Where independent advice is warranted, arrange a usable way to commission and receive it. A member who is formally eligible but cannot obtain the necessary facts may be unable to perform the task.
 
-Check capacity across the arrangement. The same two directors on every committee may have neither the time nor the range of knowledge the combined work needs. When judging their capacity, check the time and expertise available across all their assignments. Several committees may each have access to an expert and still hold rights to separate confidential hearings in the same hour. Check what the combined arrangements permit the committees to demand and when someone can resolve conflicting calls. If a single agreed hearing serves them all, count the expert’s time once.
+**Could they serve together?** For each permitted combination of demands, include the members’ other assignments and the specialist work they can call for. Count a shared contribution once only if one performance may serve all the recipients and reaches each in time. Allow for separate delivery, protected hearings and any judgement a member has to make personally. Who can resolve competing calls and when (§5.2)?
+
+For simultaneous appointments to a fixed set of posts needing distinct members, list the candidates who could qualify, take office and serve in time for each post. When appointments bind, keep only pairings that work in every situation still possible on the appointing body’s information. For finite lists, if these individual conditions and distinctness are the only restrictions, [try a full assignment](https://fpf.tools/C.32.MWA.PP:4.7.1). To use a shortage as proof, account for everyone who could serve. If the candidates available across a group of posts are fewer than the posts, that group cannot be filled. The assignment procedure either fills all posts or finds such a group.
+
+If joint interests, calls on shared help or the timing of appointments constrain the whole, test the proposed membership with its support. A different assignment can work where the first fails. To make a commitment before the demands are known, find one preparation that permits a timely response to every combination, with each participant acting on what they can know then ([C.32.MWA.PP §4.7.3](https://fpf.tools/C.32.MWA.PP:4.7.3)). If the timetable depends on a committee surrendering its right to call for help, first secure a permitted agreement or change of rule.
 
 #### CGOV.5:4.4 - Return the arrangement and its use conditions
 
-Return a design that the authorized participants can adopt. Identify any needed appointment, delegation, access provision or resource commitment. The responsible participants carry out those acts under the applicable procedures. Confirm the resulting conditions before relying on the arrangement. If four independent members are required and at most three can qualify by the deadline under every permitted arrangement, the deadline is infeasible. Where qualification is still open, report the missing condition and the choices it affects.
+Return a design that the authorized participants can adopt. Identify any needed appointment, delegation, access provision or resource commitment. The responsible participants carry out those acts under the applicable procedures. Confirm the resulting conditions before relying on the arrangement.
 
-Keep the expected contribution distinct from a performed review. Examine whether the recipient can use the actual returns, whether important matters escape the remit and whether the burden remains justified. Repair the remit or support when needed; retire a temporary arrangement when its work is finished and the applicable rules permit.
+To rule out the deadline, establish why every permitted arrangement fails. An upper bound on the number who can qualify and serve together by then suffices if it falls below the required minimum (§5.2). A short list of confirmed names alone leaves open who else could qualify. Report any missing condition and the choices it affects.
+
+**Did the arrangement work?** Establish who may review the board or committee and who can act on a finding about its members. Check the independence and access required for that review. Reconstruct what should have come before the body from the transactions and from people entitled to raise concerns. Compare this with the agenda and recorded responses. If those under review select every case, seek a permitted way to check for omissions or limit the conclusion to the cases examined.
+
+For a material objection, who could have found the grounds, raised it and obtained an answer? Compare what those participants could do with what they actually did. Follow the answer or the unresolved objection to the responsible organ while it could still act. A board may consider and reject an objection. Look for the board’s reasons and the action taken, including any follow-up still due.
+
+If ordinary work leaves a consequential doubt, try a permitted exercise in which an objection would change the advice. Check whether it gets through, where it could be lost and what the exercise leaves unexamined in ordinary work. Compare the contribution with the burden, repair the remit or support as needed and retire a temporary arrangement when its work is finished and the rules permit.
 
 ### CGOV.5:5 - Archetypal Grounding
 
 #### CGOV.5:5.1 - An acquisition review without a new permanent committee
 
-In a constructed corporation, the board may establish an advisory committee, but the acquisition decision remains reserved to the board. No rule requires a permanent acquisitions committee. A proposed acquisition needs financial analysis, a technical assessment and scrutiny of a director's relationship with the seller.
+In a constructed corporation the board may appoint a temporary advisory committee. The board retains the acquisition decision. The proposal needs financial and technical assessment and scrutiny of a director’s relationship with the seller. The board needs an independent challenge to the assumptions behind the funding request, with time for the specialists to revise their advice before the vote.
 
-The design uses two eligible directors with access to financial and technical specialists. Its remit is to examine the proposal, alternatives and identified conflict conditions and return the findings before the board deliberates. It can request information and recommend changes; it cannot approve the acquisition. A material unresolved finding goes to the board rather than waiting for a routine committee report.
+The decision meeting is the board’s only remaining session before the offer expires. Under the supplied rules, only the board in session or a committee it appoints may question the specialists on the protected records. Circulating their summaries would leave no way to pursue a discrepancy in time. Two eligible directors can be appointed now, hear the specialists together tomorrow and obtain a revised assessment before the meeting. No existing committee is available. A standing committee would add continuing duties with no further acquisitions in prospect. The board chooses a temporary committee. With an earlier board hearing and the same access it could save the appointment and reporting work by hearing the specialists itself.
+
+The design uses two eligible directors with access to financial and technical specialists. Its remit is to examine the proposal, alternatives and identified conflict conditions and return the findings before the board deliberates. It may request information and recommend changes. A material unresolved finding goes straight to the board.
 
 This design requires the authorized appointment and access arrangements.
 
-After the appointments and access arrangements take effect, the financial assessment assumes production starts three months after purchase; the technical assessment requires six months for commissioning. The two committee members ask the specialists to reconcile these assumptions. On the six-month basis, the financial specialist's revised assessment raises the pre-production funding requirement from 12 to 18 million currency units; the technical specialist finds no supported way to bring commissioning forward. The committee returns that common timing basis and revised funding requirement to the board, retaining the unresolved conflict conditions. This uses the existing advisory remit: the membership and powers stay unchanged, and the board still has to decide whether the acquisition should proceed.
+After the appointments and access arrangements take effect, the finance team assumes production starts three months after purchase. The technical assessment requires six months for commissioning. The two committee members ask the specialists to reconcile these assumptions. On the six-month basis, the financial specialist's revised assessment raises the pre-production funding requirement from 12 to 18 million currency units. The technical specialist finds no supported way to bring commissioning forward. The committee returns that common timing basis and revised funding requirement to the board, retaining the unresolved conflict conditions. The existing advisory remit suffices. The board still has to resolve the participation question and decide whether to proceed. Splitting the work between a finance committee and a technical committee would still leave the board needing compatible assumptions (§4.2).
 
-When the acquisition work ends, the temporary arrangement can end with it.
+Suppose the board still approves. Did the review reach the eligible directors in time (§4.4)? A record of their discussion before the vote could show them examining how to finance the extra six million and explaining why they accepted the revised requirement. If the report arrived after the vote, ask whether the committee conveyed the findings earlier by a permitted route. The vote alone tells us little about how the directors used the findings. Close the temporary arrangement when the rules permit and its work and any required handover are complete.
 
 #### CGOV.5:5.2 - A required committee with missing capability
 
 A company's applicable rules require an audit committee and specify its composition. Its members meet those requirements but cannot interpret a new reporting issue. Eliminating the committee is not an available response under the current rule.
 
-The design question concerns the missing contribution: obtain appropriately qualified support, give members enough time and access to understand the issue, and preserve the committee's own oversight responsibilities. Hiring an adviser supplies an input; it does not transfer the committee's duties to that adviser.
+The design question concerns the missing contribution: obtain appropriately qualified support, give members enough time and access to understand the issue, and preserve the committee's own oversight responsibilities. Hiring an adviser supplies an input. It does not transfer the committee's duties to that adviser.
+
+Two of the audit committee directors also sit on a second committee. Can they do both jobs? By §4.3 check their time and expertise across both assignments. Even if the directors can attend at different times, suppose separate subgroups of the two committees can insist on an hour with the same specialist at the same time. One hearing can serve both if the rules permit sharing the evidence, the specialist can cover both questions in that hour and both subgroups can attend and accept it. If each can require a separate confidential hearing, neither an available director nor an extra meeting room frees the specialist. Before promising both hearings, secure different times on permitted terms or arrange a second qualified adviser if substitution is acceptable. If each can insist on a separate hearing with that very specialist during the same hour, the two promises are incompatible.
+
+Now suppose the next term requires four independent members and the appointing body establishes that under each permitted arrangement no more than three can qualify and serve together by then. Different arrangements can admit different people. That rules out the date (§4.4). Consider instead a list of four available candidates. If one director is the only eligible person for each of two distinct seats, those seats alone defeat the proposed assignment. Seek another eligible person for at least one of them, then check the whole membership again.
+
+In a separate appointment there are two candidates. Tomorrow’s disclosure will disqualify exactly one. The appointing body does not yet know which. Neither appointment can guarantee coverage if made irrevocably today. If appointment can wait until after disclosure and the remaining candidate can take office in time, the body can then appoint that candidate.
 
 ### CGOV.5:6 - Bias-Annotation
 
@@ -778,7 +820,7 @@ An impressive committee catalogue can hide duplicated work and overloaded member
 
 ### CGOV.5:7 - Conformance Checklist
 
-Which oversight result was commissioned? Does the design meet the applicable conditions for remit, powers, information and capacity, including demands the members must meet together? If no arrangement can meet the deadline, does the ground cover the permitted alternatives? For a claim that the arrangement took effect or performed its work, which appointments or oversight acts establish that particular result?
+Which oversight result was commissioned? Does the design meet the applicable conditions for remit, powers, information and capacity, including demands the members must meet together? If no arrangement can meet the deadline, does the ground cover the permitted alternatives? For a claim that the arrangement took effect or performed its work, which appointments or oversight acts establish that particular result? What was missed, and could the responsible organ still act when it heard an objection?
 
 ### CGOV.5:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -797,9 +839,11 @@ A remit, effective appointments and resources can equip a committee for oversigh
 
 ### CGOV.5:11 - SoTA-Echoing
 
-The [G20/OECD Principles, V.E.2](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) discusses committee remits, support and proportionality while preserving the board's responsibility unless the legal arrangement provides otherwise. The [FRC guidance, paragraphs 87–95](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/corporate-governance-code-guidance/) adds practical treatment of committee composition, terms, capacity and coordination. Its provisions must be read in their UK Code context.
+The [G20/OECD Principles, V.E.2](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) discuss committee remits, support and proportionality while preserving the board's responsibility unless the legal arrangement provides otherwise. The [FRC guidance, paragraphs 87–95](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/corporate-governance-code-guidance/) adds practical treatment of committee composition, terms, capacity and coordination. For reviewing the body itself, paragraphs 172 and 179–180 discuss feedback and access to the work of the board. The guidance concerns the UK Code setting.
 
-Design the arrangement around the oversight its recipient needs and the conditions for doing the work. The worked cases illustrate possible arrangements. Where the rules permit, the full board can consider the matter directly or obtain focused outside support.
+Which matters justify a separate hearing? [Chen and Wu, *The Structure of Board Committees*, §§2 and 4.2.1](https://www.hbs.edu/ris/download.aspx?name=17-032.pdf) examine specialization and the risk of separating information. They find that directors serving on several committees tend to sit on related ones. That association does not tell this board whether joint membership would help. In §§4.2–4.3, consider appointing one director to both committees where they can share information. Compare what that person can convey and the competing calls on their attention with direct board scrutiny or an agreed exchange between committees. Reconsider the choice when access, disclosure limits or workloads change.
+
+[Adams and Ferreira, *A Theory of Friendly Boards*](https://personal.lse.ac.uk/FERREIRD/1970.pdf) model why an executive seeking advice may withhold information that would also enable closer monitoring. [Duchin, Matsusaka and Ozbas, *When Are Outside Directors Effective?*](https://www.sciencedirect.com/science/article/abs/pii/S0304405X09002529) find different performance effects of adding outside directors at different costs of obtaining information. Neither result establishes anyone’s conduct here. When closeness supplies access but impairs independent challenge, retain the knowledgeable participant as a source where permitted and give the reviewer a separate way to investigate (§4.3).
 
 ### CGOV.5:12 - Relations
 
@@ -942,37 +986,43 @@ The decision needs useful judgement within its time and resource constraints. In
 
 ### CGOV.7:4 - Solution
 
+*Which question requires independent judgement? → From whose influence, on what grounds? → Who has the competence, time and access? → How can the reviewer report an adverse answer? → What can the eligible participants decide now?*
+
 Establish what judgement the matter requires and who is authorized to decide. One disinterested committee may have power to evaluate the evidence and decide in one reasoned act. Where these responsibilities belong to different participants, arrange for the evidence to reach those who can act on it.
 
 #### CGOV.7:4.1 - Establish the required contribution
 
 Recover the matter, the decision maker's powers and the conflict conditions. Under the rule governing this matter, identify any required specialist opinion, independent review, abstention, separate consent or eligible composition.
 
-State the question the reviewer must answer. For a transaction it might concern a valuation assumption, alternative terms or consequences for the corporation. A general request to “approve the deal” hides both the substantive question and the authority boundary.
+**Whose interests must the decision makers consider?** Establish this from their duties and the rights at stake. When testing the case for a transaction, compare its consequences with those of the available alternatives, including refusal where that choice remains open. What terms could the company obtain from an unrelated party, if any? Trace who gains, who gives up an opportunity and who bears the risk. Which differences might the proposer have an interest in leaving out (§5.3)?
+
+Start with a reason for taking the proposed action. Which difference in fact, assumption or available alternative could defeat that reason? Who could know it, including someone whose interests differ from the proposer’s? Ask how they could bring it to the attention of an eligible participant while the choice is open. Set the question for the reviewer accordingly. State what they must assess independently, what they may take as given and which decision the corporation reserves (§5.1).
 
 Reuse an existing result when its qualifications meet the need and the applicable rules allow it. For optional additional review, compare its attainable effect on the decision with its full burden, including access, interpretation, delay and displaced work. Further inquiry can be declined without treating an unresolved material condition as satisfied.
 
 #### CGOV.7:4.2 - Choose reviewers and eligible decision participants
 
-Determine the relevant independence: from the counterparty, proposer, interested director, controlling holder or another influence named by the matter and its rules. Examine appointments, fees, prior involvement, material relationships and dependence where they affect the judgement. Being external is not a sufficient test of independence.
+Identify whose influence could impair this judgement. Consider the counterparty, proposer, interested director, controlling holder and anyone else specified by the applicable rules. Examine appointments, fees, prior involvement, material relationships and dependence where they affect the judgement. Who could determine the terms of an outside engagement, restrict a search, suppress an objection or penalize the person raising it? Meet the applicable independence criteria and establish how the reviewer can exercise judgement under those conditions.
 
 Select the needed competence and capacity as well. A disinterested reviewer who cannot examine the technical or financial claim does not supply that examination. A specialist can supply analysis to eligible directors without acquiring their decision power.
 
-Establish who may commission the work, receive findings and decide. Recover composition, exclusion, quorum and consent conditions where they apply. Use a suitable existing committee or direct arrangement; establish a new one only when the matter or rule needs it. A proposed replacement member needs an effective appointment.
+Establish who may commission the work, receive findings and decide. Apply the participation rules to each act. A person who may supply facts may have to withdraw before deliberation. After each exclusion determine who counts towards the quorum, who can vote and what consents remain necessary. Could the eligible directors examine the matter directly? Could an existing committee undertake the review? Where both are permitted, [compare what each could establish in time and at what cost](https://fpf.tools/CGOV.5:4.1). Set up a new arrangement only where the matter or rule requires it. If the remedy needs a replacement, establish when the appointment takes effect.
+
+**If an interest changes or comes to light**, establish when it arose and what work it could have affected. Recheck the inquiry as well as the vote. Who set the question, selected the evidence and heard the objections? Replace an ineligible participant where permitted. Give the eligible reviewer access to the underlying material so they can make the affected choices independently. Preserve unaffected work where allowed and observe any requirement to repeat the review (§5.2). Repeat this inquiry if the matter or the appointment changes.
 
 #### CGOV.7:4.3 - Provide access and obtain a usable review
 
-Give the reviewer the question, relevant material, binding assumptions, proposed alternatives and known limitations. If the board commissions the reviewer to choose which parts of a transaction belong in the valuation or which alternatives to compare, give access to the underlying transactions and leave that judgement to the reviewer. A valuation under a stipulated loading or price can instead use those fixed terms directly. Where an interested participant controls the information, provide a way to seek clarification or report a limitation to the eligible recipient.
+Give the reviewer the question, relevant material, proposed alternatives and known limitations. Which assumptions and terms of comparison are fixed for this review? Which must the reviewer choose or test? If the reviewer must decide which parts of a transaction to value, which transactions to include or which alternatives to compare, arrange permitted access to the records needed to find and assess candidates, including those omitted from the proposal. Leave the selection to the reviewer. An accurate account of someone else’s selection can hide what they left out. Where an interested party controls the information, enable the reviewer to seek clarification and to report limitations directly to the eligible recipient. Use [CGOV.8 §4.3](https://fpf.tools/CGOV.8:4.3) for protected information.
 
-Specify what the review will return: its answer, reasons, scope, material assumptions and unresolved issues. The substantive analysis follows the relevant domain method. A financial valuation and a technical assessment may be needed for the same matter without either answering the other's question.
+Specify what the review will return, including the answer, reasons, scope, material assumptions and unresolved issues. The substantive analysis follows the relevant domain method. For several contributions, check which of their assumptions can hold together ([CGOV.5 §4.2](https://fpf.tools/CGOV.5:4.2)).
 
-Allow the reviewer to report an adverse or incomplete result. If needed access is refused or the work cannot answer the question in time, return that limitation and its effect. A signature cannot supply the missing analysis.
+Ensure the reviewer can report adverse evidence and dissent to an authorized recipient even over the proposer’s objection. Who can seek an answer and return it to the participants in time? Check what actually reached them, including any qualifications dropped in a summary. If needed access is refused or the work cannot answer the question in time, return that limitation and its effect. A signature cannot supply the missing analysis.
 
 #### CGOV.7:4.4 - Connect findings to the corporate decision
 
 Give eligible decision participants the findings with their conditions and material dissent. Determine whether the required review has been obtained and whether remaining gaps permit the proposed deliberation or act. Return an affected gap to the relevant practitioner, adjust the proposed act or limit reliance as the governing rules allow.
 
-Preserve what each result establishes. A price opinion can inform deliberation without approving the transaction. A valid participation arrangement enables a decision without predicting its merits. A conditional opinion remains conditional when included in the board papers.
+Establish separately what each finding supports, whether eligible participants may decide and what they actually decide. Preserve a condition on the opinion wherever participants rely on it (§5.1).
 
 A design for the review can be delivered before the review takes place. An independent opinion can finish the reviewer’s assignment before the board votes. If the assignment includes a decision, establish the act of the authorized participants. Where the board must exercise its own judgement, establish the decision it reached. A required opinion may have been obtained even when the board rejects the transaction on another sufficient ground. Trace its use where the procedure requires it or the question asks what informed the decision.
 
@@ -982,15 +1032,25 @@ A design for the review can be delivered before the review takes place. An indep
 
 In a constructed company, Arun's business offers a warehouse for 120. The supplied rules exclude Arun from deliberation and voting after factual questions. The remaining two directors form the eligible quorum, the board retains the purchase decision, and an independent valuation is required. No other consent is required in this case.
 
-The valuer meets the company’s competence and independence requirements. The fee is independent of approval. With adequate property information, the valuer returns a range of 115–125 conditional on the stated occupancy assumption. The price of 120 lies within that range.
+The valuer meets the company’s competence and independence requirements. The fee is independent of approval. With adequate property information, the valuer returns a range of 115–125 conditional on the stated occupancy assumption. The price of 120 lies within that range. The board stipulated occupancy. The valuer can use that figure directly to answer the conditional question. Suppose the valuer must choose comparable sales. If Arun sends accurate figures only for the highest sales, the valuer needs a way to find the others and decide which to use (§4.3). Assume the valuer had that access and made the selection independently.
 
-The required review is available under its stated condition. The two eligible directors can now consider the purchase and alternatives under their decision rule. The report neither makes the decision nor establishes that the occupancy assumption is true. A material contrary fact about occupancy must reach their deliberation.
+The required review is available under its stated condition. The two eligible directors can now consider the purchase and alternatives under their decision rule. The report neither makes the decision nor establishes that the occupancy assumption is true. Material evidence against that assumption must reach the directors before they decide.
+
+Suppose a tenant has given notice. The lease administrator can bring the notice to the eligible directors through the company secretary even if Arun omits it. Check the date and effect of the notice. If it defeats the occupancy assumption, the board needs a revised valuation to judge the price on the new terms. If the board also needs an assessment of the structure, ask the engineer about that. Check whether the valuation assumes a different usable floor area. Return to §4.4 before using those contributions in the vote.
 
 #### CGOV.7:5.2 - Independence or a further report that adds nothing
 
-Change the proposed valuer's terms: its entire fee is payable only if the purchase is approved. That dependence is relevant to the required independent opinion. Assess whether that interest is permitted under the applicable independence criteria and whether any permitted safeguard suffices. If it is disqualifying, change the engagement or select a qualified independent reviewer.
+Suppose the proposed valuer would receive the entire fee only if the purchase were approved. That dependence is relevant to the required independent opinion. Assess whether that interest is permitted under the applicable independence criteria and whether any permitted safeguard suffices. If it is disqualifying, change the engagement or select a qualified independent reviewer. Revisit §4.2 even if the property and proposed price are unchanged.
+
+Return to the original fee and an independently selected set of sales. After the valuation one of the two eligible directors discloses a newly acquired interest in the seller. Suppose the same exclusion applies and the quorum remains two. The other director cannot decide alone. An unaffected valuation can still inform a properly constituted board. Suppose instead the interest existed earlier and that director restricted the sales the valuer could see. Restoring the quorum would still leave the comparison open. Restore access and have a qualified independent valuer make the selection afresh.
 
 Alternatively, retain the adequate first opinion and suppose a participant asks for a second one “for assurance.” No rule requires it, and the existing result already answers the valuation question under sufficient conditions. The eligible directors can use the first valuation and proceed to the decision.
+
+#### CGOV.7:5.3 - The parent saves interest. Who bears the risk?
+
+In the [guarantee case](https://fpf.tools/CGOV.1:5.1), suppose the parent would borrow more cheaply with its subsidiary’s guarantee and the subsidiary is free to decline. The subsidiary would have to pay if the parent defaulted. Under the rules in this example the subsidiary’s directors must justify the guarantee by its expected benefit to that company. Even an accurate estimate of the group’s savings leaves their question open.
+
+What would the subsidiary gain for taking the risk? Suppose the parent offers a fee and promises reimbursement. The parent’s proposal counts the promise at face value. Ask a reviewer independent of the parent to examine what the subsidiary could actually recover in the circumstances in which the parent might default. If reimbursement depends on the very receipts whose loss would cause default, the directors need grounds for counting on another source of repayment. They can seek separate security, reconsider the fee in light of the exposure or decline the guarantee (§4.4).
 
 ### CGOV.7:6 - Bias-Annotation
 
@@ -998,7 +1058,7 @@ More reviewers can appear safer even when they examine the same assumption and d
 
 ### CGOV.7:7 - Conformance Checklist
 
-Can the recipient identify the independent judgement and the corporate decision, including who may make each? Are the competence, information, independence and participation conditions established to the extent needed for the commissioned design, opinion or act?
+Can the recipient identify the independent judgement and the corporate decision, including who may make each? Are the competence, information, independence and participation conditions established to the extent needed for the commissioned design, opinion or act? After a withdrawal, who can still challenge the proposal, and who can still decide?
 
 ### CGOV.7:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1018,9 +1078,11 @@ Review, participation and corporate decision are connected operations with diffe
 
 ### CGOV.7:11 - SoTA-Echoing
 
-The [G20/OECD Principles, II.F](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-5.html) describes varied related-party approval arrangements, including independent review and restrictions on interested participation. [Section V.E](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) connects independent judgement to relationships and corporate responsibilities. These principles compare arrangements across jurisdictions.
+The [G20/OECD Principles, II.F](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-5.html) describe varied related-party approval arrangements, including independent review and restrictions on interested participation. [Sections V.A and V.E](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) connect independent judgement to corporate responsibilities, including duties within a group. Section II.F distinguishes the case for the transaction from the fairness of its terms. These principles compare arrangements across jurisdictions.
 
-This method combines those distinctions with bounded inquiry and explicit transfer of specialist findings. Direct deliberation under an adequate existing arrangement remains an alternative when permitted. The legal basis, actual independence and technical warrant of each opinion need their own support. A change to any condition material to the receiving decision reopens the affected contribution.
+Who should choose the comparisons? In the [TaskUs merger proxy, 8 August 2025, “Opinion of Evercore” and the attached opinion](https://www.sec.gov/Archives/edgar/data/1829864/000119312525176997/d111106ddefm14a.htm), the special committee specified the Case A forecasts for the fairness analysis. The adviser selected transactions for comparison and expressed no view on the forecasts or their assumptions. Part of its fee depended on completion. The proxy identifies a division of judgement and an incentive. Whether a particular independence requirement is satisfied needs a separate assessment (§4.2).
+
+Specifying a common assumption makes conditional valuations easier to compare. If the board needs the assumption itself examined, commissioning another calculation on those terms leaves that question open. For an independent examination give the reviewer the necessary discretion and access (§4.3). Eligible directors may be able to examine the assumption themselves where permitted. A committee with independent access to the underlying records might uncover an omission the directors would miss. Compare the two routes under CGOV.5 §4.1. Reconsider the arrangement when the question, relationships or access change.
 
 ### CGOV.7:12 - Relations
 
@@ -1179,29 +1241,33 @@ Some controls are required by applicable rules. Others are design choices. Their
 
 ### CGOV.9:4 - Solution
 
+*What must go right? → How could it go wrong? → Who could still prevent or contain the loss? → Which signal would reach them in time? → Could one error defeat several checks? → How will we know the control worked and who can correct it?*
+
 Connect the objective, failure mechanism, control action and response. When establishing the control, put that action and response into operation in the corporation.
 
 #### CGOV.9:4.1 - Identify the objective and exposure
 
-State the objective in terms that let practitioners recognize success and failure. For example, pay the entitled counterparty once, report the corporation's commitments faithfully or prevent an unauthorized release.
+Recover the objective from what the company has undertaken, the work entrusted to management and what the governing body must oversee. State it in terms that let practitioners recognize success and failure. Who must receive what, which consequences must be prevented and by when? Include any commitment to report the result accurately (§5.1).
 
 Follow a representative operation through its participants, information, decisions and resulting change. Identify where an error, misuse, collusion or override could defeat the objective. Use existing knowledge and incidents where they answer the question. A complete risk inventory is unnecessary before correcting a known, consequential weakness.
 
-Retain the conditions that matter: transaction population, authority, technology, timing and the consequence of a failure. A control appropriate for a reversible small purchase may be inadequate for an irreversible large payment.
+**What could disappear from the board’s view?** Trace who can make an exception, who must account for it and who can decide whether the remaining exposure is acceptable. Could a manager authorize a departure and keep it out of the report by which the board monitors that power? Check how the board could learn of the departure even if the company suffered no loss (§§4.4, 5.3).
+
+Retain the conditions that govern the exposure, including which transactions are covered, who may act, the means used, the timing, the size of the loss and whether it can be reversed (§5.2).
 
 #### CGOV.9:4.2 - Choose a useful control and response
 
-For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. Cover the permitted timing of releases, detection and response delays.
+For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. For each permitted course, find when the responder could detect the problem, obtain authority and act. A permitted course in which no effective response could arrive in time defeats the guarantee. Where several courses remain indistinguishable, find a response that still works for all of them, or arrange earlier warning. If no such protection is available, restrict the exposed work where authorized and bring the remaining exposure to whoever can decide (§5.2).
 
 Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Before dropping discretionary controls, check the protection and information left after all proposed removals together.
 
-Where duties should be separated, check the actual access and influence. Two names on a chart do not provide separation if the same agent controls both approvals. Trace who can exercise each permission, including when a service submits an approval on behalf of a unit. When separation is impractical, identify an allowed alternative and the exposure it leaves. If an applicable rule requires separation, a cheaper alternative needs the appropriate authorized change before it can replace that requirement.
+Where duties should be separated, trace who can exercise or direct each permission, including through agents acting for someone else. Could a single participant still control the contributions that must be independent? When separation is impractical, identify a permitted alternative and the exposure it leaves. Obtain any required change of rule before replacing a mandatory safeguard.
 
 #### CGOV.9:4.3 - Establish the ability to perform it
 
 Fit the chosen control into the work that produces the exposure. Provide the needed authority, competent participants, access, time and supporting information. Recover dependencies on software configuration or outside providers where a failure there would disable the control.
 
-Use the method for the work that performs the control. ADM can establish entitlement, authorization and reconciliation for administrative provision; OPS.18 can manage an operating-quality or reliability problem. The corporate control question is whether those contributions address this objective together, under an accountable arrangement.
+Use the method for each contribution. For an administrative obligation, reconcile entitlement and authorization with [what the recipient actually received and what is still due](https://fpf.tools/ADM.10:4.4). Use OPS.18 for an operating-quality or reliability problem. Establish whether the contributions address this objective together, under an accountable arrangement.
 
 Make exception handling usable. A performer needs to know what can continue, what must be held and who may decide an unresolved case. A monitoring message without a capable recipient and response leaves the exposure untreated.
 
@@ -1212,6 +1278,12 @@ A design may be the first useful result when implementation has not been assigne
 Establish what warrants reliance in the intended circumstances. A walkthrough can reveal a missing step or access conflict. An observed action establishes performance on that occasion. Sustained effectiveness needs grounds covering continued use.
 
 Examine combinations as well as individual steps. Does the first operation give the next one usable information? Could one participant bypass both controls? Does the response arrive within the interval in which it can still help? Does the incentive arrangement encourage participants to hide the exception?
+
+**What could overturn the finding?** State what the recipient intends to rely on. Follow a possible failure forward from where it could first occur. Work back from each check to the events it covers, who selected them, who made or could alter the records and how corrections reached the checker. Compare what the responder would learn in time with and without the failure. A second reviewer can recalculate from the same entries and expose an arithmetic error while accepting the same wrong input. To look for an omitted event, start where it would leave a trace even if it never entered the list being checked.
+
+For each failure the control must detect, show how the check would reveal it to someone able to act in time. Two plausible findings may contradict each other when compared for the same event. Establish who can make that comparison, get a discrepancy heard and secure a response. Try failures that can occur together, including a change that can conceal its own trace. If all timely observations could be the same when different responses are required, obtain evidence outside that dependence, prevent the failure or withhold the commitment that depends on distinguishing the cases (§5.1).
+
+To test for missed warnings, select cases independently of the alerts. Look for occasions on which a response was due but none was reported. Follow the evidence through any challenge to the action taken and the resulting exposure. If you can only rehearse a failure, identify which links the exercise actually tested and which you still have to observe.
 
 Reuse adequate observations and current results. Select another test only when it can change the control or the conclusion about it and warrants its burden, or when the governing requirement calls for it. Preserve unresolved exposure instead of treating absent failures as proof that the arrangement is effective.
 
@@ -1227,17 +1299,33 @@ Return which controls are operating, the conditions under which they are relied 
 
 #### CGOV.9:5.1 - Two approvals that use one unverified instruction
 
-In a constructed payment operation, a clerk can change a supplier's bank details. A second employee approves the payment but checks only the invoice amount. Both rely on the same incoming message for the new account. The identified exposure is payment to an account that the supplier did not designate.
+In a constructed payment operation, a clerk can approve and enter a change to a supplier’s bank details. A second employee approves the payment but checks only the invoice amount. Both rely on the same incoming message for the new account. The identified exposure is payment to an account that the supplier did not designate. The wider objectives include paying the entitled supplier once, preventing an unauthorized release and reporting outstanding commitments correctly. The narrower question here is which control can catch a wrong destination (§4.1).
 
-Adding a third amount approval leaves that exposure. The selected control instead confirms a bank-detail change through a previously established supplier contact and separates that confirmation from release of the payment. The confirmer needs the established contact information and authority to hold the change; the releaser needs the confirmed result.
+First check whether one employee can issue both approvals. Separate approvals still leave the source of the new details in question. Recalculating the invoice from its lines could catch a wrong total. Even a correct total tells neither approver who designated the account. The team assigns confirmation of a bank-detail change to someone other than the releaser. The confirmer must use a previously established supplier contact. The confirmer needs the established contact information and authority to hold the change. The releaser needs the confirmed result.
 
-A walkthrough reveals that confirmation uses the new contact number entered from the same change request. The confirmer could therefore reach a destination supplied by the unverified instruction. The team restores use of the previously established supplier contact and protects its update route before relying on the control. After implementation, observations of confirmations can show whether the established contact is used.
+A walkthrough reveals that confirmation uses the new contact number entered from the same change request. The confirmer could therefore reach a destination supplied by the unverified instruction. The team restores use of the previously established supplier contact and protects its update route before relying on the control. After implementation, observations of confirmations can show whether the established contact is used. Trace the two paths again under §4.4. An error confined to the current message can now be challenged using evidence that did not come from it. Whether the supplier actually confirms the instruction in time still has to be established.
+
+Suppose the supplier names a different account. Each account number looks valid in isolation. The confirmer compares the designations for this payment, holds the change and alerts the releaser. Resolving the discrepancy requires establishing which instruction the supplier authorized. If instead the supplier cannot be reached by the deadline, keep the unconfirmed change on hold and alert the person responsible for timely payment.
+
+To check the control, start with actual payments as well as reported holds. Include payments that could have bypassed the change procedure. For each payment examined that went to a changed account, compare the account actually credited with what the supplier confirmed before release. Limit the finding to what the selection and the evidence support.
 
 #### CGOV.9:5.2 - Detection after the useful response window
 
 A small organization reviews payment discrepancies monthly. Its new service accepts payments on any working day, including immediately after that review. A payment becomes irreversible within hours, and the monthly review is the only current means of detecting a discrepancy. It can explain an earlier discrepancy. It cannot guarantee containment before every permitted payment becomes irreversible.
 
-Retain the review for the retrospective use. For early containment, compare when authorized payments may be released, when a discrepancy can be detected and when someone can stop it. A review tied to the release of every batch might suffice. Where permitted payments can escape that window, consider a pre-release control or a timely alert with an available responder. Report the exposure if no permitted arrangement provides the protection required.
+Retain the review for the retrospective use. For early containment, compare when authorized payments may be released, when a discrepancy can be detected and when someone can stop it. A review tied to the release of every batch might suffice. Where permitted payments can escape that window, consider a pre-release control or a timely alert with an available responder. Report the exposure if no permitted arrangement provides the protection required. A small reversible purchase might allow correction at the next monthly review. The present payment needs the earlier response in §4.2.
+
+#### CGOV.9:5.3 - The supplier was paid. Was the exception reported?
+
+Vary the rule in §5.1. A manager may release a payment instruction to a changed account without prior supplier confirmation only in an emergency. In this company the manager must report each such release to the board for the month in which the instruction was sent for execution.
+
+Suppose the manager sent an emergency instruction under this rule on 31 March. The bank credited the supplier’s new account on 2 April and the supplier confirmed receipt in full. The manager omitted the exception from the March report. The same March credits and report would be possible if the manager had never sent the instruction. Even if the bank had rejected it, the manager would still owe the board an account of that March release.
+
+**Could the board find all the exceptions?** Follow each way of releasing instructions. Where would a release leave evidence even if execution failed (§4.4)? Obtain records the manager cannot filter. Bank records can supply the list if they reliably identify every instruction released through every route and when it was sent. Could an instruction have left the company without reaching the bank? Check dispatch evidence where needed. One verified omission, such as the March release, disproves completeness. If all the exceptions found were reported but other releases could have escaped examination, limit the finding to those examined. The board still needs to establish whether it heard about every exception.
+
+Compare each instruction’s destination with the supplier’s previously established details. For a changed account, check whether the supplier confirmed it before release. If money moved, also check the account actually credited. For each release to a changed account without prior confirmation, examine the grounds for urgency and who authorized it. Match each exception to what reached the board by the reporting deadline.
+
+A permitted exception omitted from the monthly report calls for correction of the report. A reported payment outside the delegation calls for examination of the act itself. If a record is missing, establish what other evidence can settle the question before attributing a breach ([CGOV.13 §4.3](https://fpf.tools/CGOV.13:4.3)).
 
 ### CGOV.9:6 - Bias-Annotation
 
@@ -1245,7 +1333,7 @@ Visible paperwork can make a weak control look reliable. Recent absence of loss 
 
 ### CGOV.9:7 - Conformance Checklist
 
-Is the objective clear? Does the control address a specified failure mechanism? Can the assigned participants perform it and respond within the useful interval? Do the controls work together? Are design, implementation, observed operation and stronger effectiveness claims supported separately? Is the remaining burden justified?
+Is the objective clear? Does the control address a specified failure mechanism? Can the assigned participants perform it and respond within the useful interval? Do the controls work together? Can the same error escape every check? Who would learn of it if the expected alert never came? Are design, implementation, observed operation and stronger effectiveness claims supported separately? Is the remaining burden justified?
 
 ### CGOV.9:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1264,9 +1352,11 @@ A control is valuable through its effect in the work and its connection to a cor
 
 ### CGOV.9:11 - SoTA-Echoing
 
-[COSO's Internal Control—Integrated Framework, Executive Summary](https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf) distinguishes design, operation and interacting components, recognizes limits on assurance and allows elimination of ineffective controls.
+How much reliance can several checks support? [COSO’s Internal Control—Integrated Framework, Executive Summary, 2013, pp. 8–9](https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf) requires attention to how components function together and to limits such as override. A control catalogue helps locate intended safeguards. A walkthrough can expose a common dependence quickly. To judge operation, examine work that could have escaped every report. [PCAOB inspectors, April 2024, p. 5](https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/data-and-reports-spotlight.pdf#page=5) found insufficient testing of completeness in information used to select items for audit.
 
-This method concentrates those concerns on a selected exposure and its operating response. A policy catalogue can aid discovery, while a matter-specific walkthrough exposes how the chosen control is supposed to work. Changed operations, objectives, access or failure mechanisms reopen the affected control.
+[PCAOB AS 1105, .10–.10A and .29](https://pcaobus.org/oversight/standards/auditing-standards/details/as1105) distinguishes testing information from testing the controls over it and addresses conflicting evidence. For the corporate control in §4.4, use reliable existing controls where they cover the failure. Seek a separate source when required or when a material question remains open and the answer warrants the cost. The audit standard governs its own engagements. The response deadline and the authority to hold a payment come from the operation. Revisit the choice when the source, access, failure or time to respond changes.
+
+The [G20/OECD Principles, V.D.7–8](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) connect oversight of conflicts and controls with the integrity of reporting. Sections 4.1 and 5.3 apply that connection to a delegated power.
 
 ### CGOV.9:12 - Relations
 
@@ -1303,25 +1393,27 @@ An obligatory engagement and discretionary additional assurance have different g
 
 ### CGOV.10:4 - Solution
 
-Match the corporate use to the engagement and its actual conclusion.
+*What will we rely on, for which decision or duty? → What did the auditor examine? → Which work would fill any gap? → Can the provider reach us independently? → What does the conclusion warrant, and what would we still need to decide?*
 
 #### CGOV.10:4.1 - Define the subject, question and required conclusion
 
-Name the matter to be examined: a set of financial statements, a specified control over a period, a reported measure or another corporate claim. Recover the criteria against which it is assessed and the receiving decision or reporting obligation.
+What claim would the recipient put to use? Name the subject, period and any exceptions that would change the decision. Recover the criteria against which the provider must assess it, the conclusion sought and the decision or reporting obligation that needs it. Establish whether the corporation needs an act by a particular provider, evidence for a judgement, or both (§4.4).
 
 Distinguish what the current question needs. Financial-statement audit, internal audit, a limited assurance engagement and an advisory examination can have different subjects, procedures and conclusions. Select from the applicable professional and institutional basis rather than treating their labels as interchangeable levels of confidence.
+
+Does the board need an account of how management exercised a power, advice on improving a control or an independent conclusion about how the control operated ([CGOV.9 §5.3](https://fpf.tools/CGOV.9:5.3))? Ask management for the account it owes. If the board needs assurance independent of management, establish who can examine that account and report directly under an appropriate mandate. The auditor may challenge what management reports. Management remains answerable for its conduct.
 
 Recover any mandatory engagement, appointment, qualification, independence or reporting conditions. For discretionary work, identify the attainable contribution before commissioning it. The request “more assurance” is incomplete until the question it could answer is clear.
 
 #### CGOV.10:4.2 - Reuse or arrange the qualified contribution
 
-Read the existing result before ordering new work. Check its subject, criteria, period, conclusion and relevant limitations against the proposed use. A sufficient report can close this need even though other corporate questions remain unanswered.
+Read the existing result before ordering new work. Check its subject, criteria, period, conclusion and relevant limitations against the proposed use. Could the exception that concerns the board lie outside the work or be too small to affect the reported conclusion? A sufficient report can close this need even though other corporate questions remain unanswered.
 
 For needed new work, establish the appropriate provider, mandate, access, capability, time and receiving route. CGOV.3 and CGOV.5 help where appointment or committee arrangements need resolution; CGOV.7 helps arrange independence and participation for a conflicted matter.
 
-Examine threats arising from prior design, management responsibility, fees or other material relationships. Use the applicable safeguards. Organizational separation can support independence without eliminating the need for communication. A provider's title does not establish the conditions of this engagement.
+Examine threats arising from prior design, management responsibility, fees or other material relationships. Consider separately who controls the function’s mandate, access and reporting and who can exercise objective judgement on this work. Apply the relevant prohibitions and safeguards. If a required condition fails, seek a permissible change of assignment or provider. Until it is met, leave the dependent conclusion open. Organizational separation can support independence without eliminating the need for communication. A provider's title does not establish the conditions of this engagement.
 
-Make material limitations visible when accepting the engagement. If the requested period has not occurred, a design examination may be available while an operating-period conclusion is not. State the narrower question that can be answered.
+Make material limitations visible when accepting the engagement. When the question concerns actual operation, establish which period could have been observed and whether the arrangement was even in force then. If the period lies ahead, the provider may be able to examine the design now. What narrower question can be answered in time (§5.2)?
 
 #### CGOV.10:4.3 - Enable the engagement without taking over its conclusion
 
@@ -1329,15 +1421,17 @@ Provide the materials, responsible participants and access needed for the agreed
 
 Allow concerns and limitations to reach the appropriate governing recipient, including a route protected from the participants whose work is being examined. Obtain clarification where the report's question or basis is misunderstood. Do not pressure the provider to remove a material qualification merely to make the report easier to present.
 
-When several providers contribute, identify their different coverage and any justified reliance between them. Two reports using the same underlying inspection do not create two independent observations. Coordination can prevent duplicate work while preserving the responsibility for each conclusion.
+**What does each provider add?** Recover the scope, criteria and findings of the work each performed or relied on. Establish the grounds for relying on another provider’s work and who remains responsible for each conclusion. Trace the claims to the observations each provider made or reused. Count a shared observation once when assessing independent evidence. Another examination of it can still reveal a calculation error or an unsupported interpretation.
+
+For a material challenge, establish what could expose the error within each provider’s scope ([CGOV.9 §4.4](https://fpf.tools/CGOV.9:4.4)). Follow a correction or contradiction to every conclusion that relied on the disputed input. Find out which conclusions have other sufficient grounds and which require the provider to reconsider the work. Arrange any required correction and alert the affected recipients under the applicable disclosure rules. Where the grounds remain unresolved, limit reliance accordingly.
 
 #### CGOV.10:4.4 - Read what was concluded
 
-Recover the opinion’s subject, criteria, period and strength. Distinguish an adverse finding, a qualified conclusion, inability to conclude and a matter outside the engagement. When the board asks a different question, identify what the opinion contributes to it. If renewal requires issue of an opinion, a signature suffices where signing constitutes issue. If the condition requires receipt by a named participant by a given date, establish that receipt. A copy bearing a sufficient receipt record may establish both events. A judgement about a different activity requires a premise that connects the opinion to that activity.
+Recover the opinion’s subject, criteria, period and strength. Distinguish an adverse finding, a qualified conclusion, inability to conclude and a matter outside the engagement. When a decision depends on a required act, establish which event meets that condition, who had to perform or receive it and by when. If one record is offered for several required events, check what it establishes for each (§5.1).
 
 Carry assumptions and limitations into the board paper or other receiving communication. Settle a material ambiguity from the engagement terms, report or competent explanation where those grounds suffice. Seek the provider’s clarification or amended opinion when the question or an applicable duty calls for that provider’s own act. Carry any unresolved limit into the receiving decision. Neither a short summary nor a confidence label should enlarge the report's scope.
 
-For example, an opinion on statements for a completed year may support the stated reporting use. A later process change needs its own applicability question. The historical conclusion does not become false merely because it cannot answer that later question.
+**Can we rely on this conclusion for a different question?** Identify the facts and relationships on which the answer depended. State what must still hold or be established separately for the finding to support the new claim. Keeping the opinion and its grounds fixed, ask what could still differ about the new subject, process or period. If a difference could reverse the answer, identify the further evidence needed or narrow the use. Preserve the finding for its original scope. Reopen it too if the new evidence calls its original grounds into question (§§5.1–5.2).
 
 #### CGOV.10:4.5 - Use the result and choose the continuation
 
@@ -1353,17 +1447,21 @@ Preserve the provider's conclusion even when the corporation makes a different p
 
 A constructed corporation has an auditor's unmodified opinion on its annual financial statements under the specified reporting framework. The board is considering a new service investment. The proposal attaches the audit report and says the investment is assured.
 
-The report's subject is the historical financial statements. It can contribute relevant information about the stated financial position; it does not examine the service's forecast demand or decide the investment. The board retains that usable input and returns the forecast question to its responsible practice.
+The report's subject is the historical financial statements. It can contribute relevant information about the stated financial position. It does not examine the service's forecast demand or decide the investment. The board retains that usable input and returns the forecast question to its responsible practice. If the company changes the process next year, the opinion can still serve the original reporting use. Apply §4.4 to any proposed reliance on next year’s figures.
 
 The supplied case has no duty to obtain a second audit for this investment. If an adequate demand analysis already exists, use it. If it does not, select a feasible further inquiry or a narrower decision according to what the uncertainty changes.
+
+A separate renewal in the same corporation requires the auditor to have issued the opinion by Friday. If signing constitutes issue under the supplied terms, a verified signature dated Thursday can settle that condition. A requirement that the chair receive it by Friday calls for evidence of receipt. A signed copy with the chair’s verified acknowledgement of receipt on Friday can establish both. Two reports relying on that one acknowledgement still depend on the same observation (§4.3).
+
+Suppose instead that a clerk linked the chair’s acknowledgement of a draft to the final opinion. A second check of the date on the same entry will miss the error. Comparing the version the chair identified with the signed version reveals it. The signature can still establish issue. The corporation needs evidence of timely receipt of the final opinion if renewal depends on that event. The mistake alone leaves open whether the chair received it separately.
 
 #### CGOV.10:5.2 - Design reviewed, operation not yet observed
 
 A new payment control was designed last week. An independent reviewer examined its design against stated criteria and identified no design deficiency within that scope. The board asks whether the control operated effectively for the previous quarter.
 
-This control first came into existence last week, after the quarter ended. Its date answers the board’s literal question: this control could not have operated in that quarter. Whether the payments then had equivalent protection is a different inquiry. Trace the arrangement actually in force and the evidence of its operation if the board asks about that protection. Use the new review for the design it examined.
+This control first came into existence last week, after the quarter ended. Its date rules out operation in that quarter. Whether the payments then had equivalent protection is a different inquiry. Trace the arrangement actually in force and the evidence of its operation if the board asks about that protection. Use the new review for the design it examined.
 
-For future operation, the responsible participants must put the control into effect and generate whatever observations the selected assurance question requires. A fixed waiting period alone supplies no result. If the immediate decision concerns a bounded introduction under known conditions, evaluate that decision.
+For future operation, the responsible participants must put the control into effect and generate whatever observations the selected assurance question requires. If the reviewer observes only successful confirmations, ask how unconfirmed releases would have been found ([CGOV.9 §5.1](https://fpf.tools/CGOV.9:5.1)). Waiting another month need not reveal one. If the immediate decision concerns a bounded introduction under known conditions, evaluate that decision. Use §§4.2 and 4.4 to separate the support for introduction from what a later review could establish about use.
 
 ### CGOV.10:6 - Bias-Annotation
 
@@ -1371,7 +1469,7 @@ An impressive provider or favourable headline can discourage examination of scop
 
 ### CGOV.10:7 - Conformance Checklist
 
-Does the engagement answer the corporation's stated question? Are provider competence, independence and access adequate for it? Can the receiver recover the subject, criteria, period and limitations? Are supported conclusions distinguished from unexamined matters? Does any further inquiry have an attainable contribution or an applicable requirement?
+Does the engagement answer the corporation's stated question? Are provider competence, independence and access adequate for it? Can the receiver recover the subject, criteria, period and limitations? Are supported conclusions distinguished from unexamined matters? Would a correction to a shared input affect every finding? Does any further inquiry have an attainable contribution or an applicable requirement?
 
 ### CGOV.10:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1390,11 +1488,11 @@ The engagement, its professional conclusion and the corporate response are conne
 
 ### CGOV.10:11 - SoTA-Echoing
 
-Sections IV.C–D of the [G20/OECD Principles](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-7.html) distinguish the financial-statement audit opinion, management responsibility and auditor independence.
+Sections IV.C–D of the [G20/OECD Principles](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-7.html) distinguish the financial-statement audit opinion, management responsibility and the external auditor’s independence and accountability.
 
-The [IIA's Three Lines Model, 2026](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) develops coordination among management, specialist and internal-audit contributions while preserving independence. This method uses that differentiation to connect a scoped conclusion to its corporate recipient.
+When can the board use overlapping work? The [IIA’s Three Lines Model, 2026, pp. 3 and 15–16](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf#page=3) distinguishes management’s control responsibilities, specialist challenge and independent internal audit. It explains how coordination can reduce duplication. The IIA’s [Global Internal Audit Standards, 2.2, 7.1 and 9.5](https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf) distinguish individual objectivity from organizational independence. The chief audit executive must document the basis for reliance on other assurance providers and retains responsibility for internal audit’s conclusions.
 
-Advice, existing operational findings and independent assurance can make complementary contributions. Their use depends on the question and applicable requirements. Changes to engagement standards, provider relationships or the subject's conditions reopen the affected reliance.
+For the corporate recipient, §4.3 traces what each provider could have discovered. Reuse saves time where the examination covers the question. If a disputed event could escape both examinations, a separate observation of that event may be worth more than another interpretation of the record. Advice may help the board act on a finding. A required professional conclusion still calls for the specified engagement. Reconsider reliance when the standards, relationships, evidence or activity change.
 
 ### CGOV.10:12 - Relations
 
@@ -1439,7 +1537,7 @@ For an earlier decision, identify what the authorized holder actually did under 
 
 Use CGOV.3 when the power or its holder is unclear. Otherwise use the adequate existing answer. Establish the applicable procedure and cumulative conditions: for example, a board decision plus a class consent, rather than treating either as sufficient. A delegation may settle the route for a routine act.
 
-When a new decision is required and several procedures are permitted, compare their participation, information and agreement conditions before selecting one. For example, a written route may avoid convening a meeting but require unanimity; a meeting route may permit a majority but require notice and real participation. Choose a route that can meet this matter's conditions without unnecessary coordination.
+When several procedures are permitted, hold the matter and the time available fixed. For each procedure identify who can be reached, what they must learn from one another and whose agreement is needed. Allow time to answer an objection and put any resulting change to the required participants. A written procedure may save the work of convening a meeting but require every eligible director’s agreement. A meeting may permit a majority decision but require notice and actual participation. Choose a procedure that can meet the conditions (§5.3). Where several can, weigh what each lets the participants examine and resolve against the work and delay it entails.
 
 Identify how this procedure produces an effective decision. In one setting, votes at a meeting make the decision and minutes record it. In another, completion of a written resolution constitutes the decision.
 
@@ -1453,11 +1551,11 @@ Resolve a missing condition only as far as the act needs. Preparation may contin
 
 #### CGOV.11:4.3 - Deliberate on the actual choice
 
-Put the proposed act and its alternatives before the eligible participants. Let them question the material premises and explain disagreement. Distinguish uncertainty about the consequences from disagreement over acceptable consequences or corporate purpose.
+Put the proposed act and its alternatives before the eligible participants. Give them the material objections as well as the reasons for proceeding. Where interests diverge, ask how the terms serve the company and whether the decision makers can accept them consistently with [their duties](https://fpf.tools/CGOV.7:4.1). Ask which premise or term each objection challenges. Let participants examine the grounds, hear the answer and explain any remaining disagreement. Distinguish uncertainty about the consequences from disagreement over acceptable consequences or corporate purpose.
 
-Use adequate specialist work directly. Seek a further contribution when it answers a material unresolved question. Decision Design methods can help structure a difficult choice while the corporate participants retain their own judgement.
+Use adequate specialist work directly. For a gap in a required contribution, establish what can still go ahead. For an optional inquiry, apply §4.2. Decision Design methods can help structure a difficult choice while the corporate participants retain their own judgement.
 
-If the proposal changes during deliberation, check the changed scope against authority, notice, consent and information conditions. Approval of a lower amount, a trial or a different counterparty may be a different act from the one prepared. Reopen only the conditions the change affects.
+If the proposal changes during deliberation, check the changed scope against authority, notice, consent and information conditions. Approval of a lower amount, a trial or a different counterparty may be a different act from the one prepared. Carry forward the grounds that still hold. Even if the proposal stands, a change of interest may affect [who can take part](https://fpf.tools/CGOV.6:4.2). Recheck [the reviewer’s independence](https://fpf.tools/CGOV.7:4.2) and [what the opinion still supports](https://fpf.tools/CGOV.10:4.4) wherever their grounds have changed.
 
 #### CGOV.11:4.4 - Perform the permitted decision procedure
 
@@ -1471,7 +1569,9 @@ If a material procedural defect is discovered, identify the affected act and the
 
 Make the record the procedure requires or retain a suitable existing one. Preserve the decision, relevant participation, conditions, material reasons and dissent to the extent required for its use.
 
-Communicate the usable decision to those who must act on it. Identify who may sign or implement it where that remains a separate question, what must happen first and which change must return for reconsideration. Provide the follow-up conditions needed by CGOV.13.
+Communicate the usable decision to those who must act on it. Identify who may sign or implement it where that remains a separate question, what must happen first and which change must return for reconsideration.
+
+If an objection arrives after the decision, check what was known or required at the time and what can still be changed. Who can suspend implementation, address a defect or reconsider the decision? Establish which duties and permissions remain in force before continuing the affected work. Provide the follow-up conditions needed by CGOV.13.
 
 Distinguish what is now established: the decision made, its effective conditions, the record, communication and any later execution. Return the bounded unresolved question if one of these remains open.
 
@@ -1481,7 +1581,7 @@ Distinguish what is now established: the decision made, its effective conditions
 
 OrnaCo's supplied rules reserve purchases above 100 to its board. For this matter, one interested director is excluded; both other directors must participate and approve. Signing power does not by itself authorize a purchase. The two eligible directors have the notice and information required by the supplied rules.
 
-They consider a purchase of 120. The valuation depends on renewal of a customer contract. Both approve the purchase only if that renewal is obtained in writing before commitment, with a price ceiling of 120. Under the supplied meeting procedure, that vote makes the conditional decision. Renewal has not yet been obtained.
+They consider a purchase of 120. The valuation depends on renewal of a customer contract. One director asks whether the customer has committed. The sales manager can show only a forecast. Both approve the purchase only if that renewal is obtained in writing before commitment, with a price ceiling of 120. Under the supplied meeting procedure, that vote makes the conditional decision. Renewal has not yet been obtained.
 
 The draft minute says only “purchase approved”. Recovering the actual act exposes the missing condition. Correct the minute and the instruction to the authorized signatory to preserve renewal before commitment and the ceiling. Proceed only with preparation covered by existing authority. Commitment must wait. No new valuation is needed merely to restore the condition already used in deliberation.
 
@@ -1493,6 +1593,12 @@ Lena has effective authority to decide and sign ordinary purchases through 20 wi
 
 Lena compares the available offer as needed, decides and signs under the existing procedure, and makes the ordinary required purchase record. If the purchase becomes 24, its route must be reconsidered; the earlier limit cannot be replaced by a favourable business case.
 
+#### CGOV.11:5.3 - The same deadline under two procedures
+
+Suppose three directors are eligible to decide a proposal. Under the supplied rules, written approval requires all three. Two form a quorum at a meeting and a majority of votes cast carries the proposal. All have had the required notice and papers. One director is unavailable until after the deadline. The other two can meet in time and question the analyst together. Written approval cannot come in time. The meeting gives them a way to decide. Whether they will approve remains open.
+
+Now suppose all three can exchange views in writing, but no two can attend a meeting together before the deadline. If they can resolve their questions and agree to the same terms, they can approve in writing. If one proposes a change, check the new terms under §4.3 before relying on any earlier assent.
+
 ### CGOV.11:6 - Bias-Annotation
 
 Board meetings are conspicuous corporate occasions, but not every corporate act requires one. Written procedures, sole holders and delegated decisions have different conditions. The examples supply their own rules and do not establish those rules for another corporation.
@@ -1503,7 +1609,7 @@ A well-supported proposal can make procedural defects less noticeable. Conversel
 
 - For a new act, the proposed decision, holder, authority and applicable conditions are recoverable.
 - For a new decision, the participants and required consents are determined for this matter.
-- The participants in a new deliberation can use the material premises, alternatives and limits.
+- The participants in a new deliberation can use the material premises, alternatives and limits. They can consider material objections while they can still amend or reject the proposal.
 - For an existing decision, the evidence establishes the outcome and conditions of the act at the relevant date, or identifies what remains unresolved. For a new decision, the authorized procedure produces and preserves its outcome.
 - Where the assignment includes recording or communicating the outcome, the record or communication preserves the decision and distinguishes it from later execution.
 - An unresolved condition limits the dependent act without forcing unrelated preparation to stop.
@@ -1533,17 +1639,17 @@ The method connects these contributions through the act being attempted. It acco
 
 The practice question is how prepared judgement becomes an effective corporate decision without unnecessary coordination. The selected line joins informed judgement to the procedure that can produce the required act. The [G20/OECD Principles, board responsibilities](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) supply the informed-judgement and differentiated-duty contribution. They do not supply a particular company's decision rule.
 
-A meeting decision, a permitted written decision and an act under effective delegation are alternatives. The [UK private-company model articles, 5 and 7–16](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares) provide a bounded comparison: delegation has stated limits; collective procedures have eligibility, conflict, quorum, participation and record conditions; the unanimous route can use writing. The constructed cases here supply different rules.
+Under the [UK model articles for private companies limited by shares, arts. 5 and 7–16](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares), the unanimous route can use writing. The eligible directors must be numerous enough to have formed a quorum had a meeting been held (art. 8(4)). The articles also address delegated powers, communication, conflicts and records. The examples here supply their own rules.
 
-Compare permitted routes for the same corporate matter under the same initial circumstances. Establish who must be available, how participants may exchange information and what consent or quorum each route requires. Written consent can avoid a meeting yet require a holder unavailable before the deadline. A meeting may permit a decision by a quorum and provide time for deliberation. Use the least burdensome permitted route that can provide the judgement and participation the matter needs.
+For a routine act within an effective delegation, using that power can spare the board a new decision (§5.2). Where the board must act, compare who could complete each permitted procedure in time (§4.1). Written exchanges can preserve reasons at little scheduling cost. A meeting can make questions and revisions easier, or allow a quorum to act when unanimity is out of reach (§5.3).
 
-The method adapts these distinctions by comparing the permitted procedures for the same matter and carrying the decision's conditions into its record and communication. Reopen when authority, eligibility, required participation, information or the proposed act changes.
+Reopen the affected participation and advice when interests, authority, information or the proposal change (§§4.2–4.3). Follow the resulting conditions through the record to the person who can act (§4.5).
 
 ### CGOV.11:12 - Relations
 
 CGOV.1–CGOV.3 establish the matter and needed rights or authority. CGOV.6–CGOV.8 supply relevant conflict, participation and information contributions. CGOV.10 contributes the propositions its engagement supports.
 
-PSDA.14 supplies a recommendation with its limits. The authorized corporate participants may use that recommendation in their decision. A.2.8.PER distinguishes permission from exercise; B.1.5.EW and CGOV.16 help recover how constituent actions enact the decision work when that connection fails.
+PSDA.14 supplies a recommendation whose limits the decision makers must consider. For a portfolio proposal, recover [which alternatives remain open and which commitments were authorized](https://fpf.tools/STR.11:4.3). A.2.8.PER distinguishes permission from exercise; B.1.5.EW and CGOV.16 help recover how constituent actions enact the decision work when that connection fails.
 
 CGOV.12 preserves affected minority protections. CGOV.13 follows implementation and consequences; CGOV.14 addresses a change to the governance arrangements themselves.
 
@@ -1680,7 +1786,7 @@ The method keeps the substantive right and timely performance together. It also 
 
 The practice question is how a holder can obtain useful protection before the available choice or remedy is lost. The [G20/OECD Principles, shareholder rights and equitable treatment](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-5.html) compare preventive rights with redress after infringement and retain litigation and alternative adjudication as possible routes. They also address abuse of minority holders, enforcement cost and delay, and misuse of litigation. These comparative principles guide the questions; the applicable law and corporate instruments establish the available right and procedure.
 
-The selected line combines timely preservation of an available choice with comparison of attainable remedies. Seeking a later adjudicated remedy is an alternative, especially after an act or where voluntary correction cannot secure the right. For the same holder, remaining time and available legal assistance, a feasible correction or timely exercise can preserve a choice that preparation of a complete merits case would allow to expire. Its advantage is retained opportunity at lower immediate burden; its limit is that it may leave compensation or the underlying dispute unresolved. Conversely, an available urgent adjudicative response can be the useful preservation move when correspondence or negotiation cannot prevent the loss.
+The selected line combines timely preservation of an available choice with comparison of attainable remedies. Seeking a later adjudicated remedy is an alternative, especially after an act or where voluntary correction cannot secure the right. For the same holder, remaining time and available legal assistance, a feasible correction or timely exercise can preserve a choice that preparation of a complete merits case would allow to expire. Preserving that choice may itself require immediate payment or other work (§§4.2–3). It can leave compensation or the underlying dispute unresolved. Conversely, an available urgent adjudicative response can be the useful preservation move when correspondence or negotiation cannot prevent the loss.
 
 The method adapts the distinction between prevention and redress by comparing actions that preserve a choice in time with attainable remedies, and by separating exercise, remedy and completed transfer. Preserve an available protective move when waiting for a full dispute analysis would needlessly sacrifice it. Reopen when a right, deadline, available remedy, resource requirement or expected consequence changes.
 
@@ -1875,7 +1981,7 @@ Decision, effectivity and functioning can occur at different times. Some notices
 
 ### CGOV.14:4 - Solution
 
-Connect the desired practical change to its governing basis, the competent acts and how those responsible will use the changed arrangement.
+*What must participants be able to do differently? → What can they already change under today’s rules? → Whose acts will make a new arrangement effective, and when? → How will pending work continue? → What will participants need together? → Did the change solve the problem?*
 
 #### CGOV.14:4.1 - Identify the arrangement and the reason to change it
 
@@ -1883,7 +1989,7 @@ Describe the current difficulty and the desired difference in action. Specify th
 
 Locate the instrument or act that establishes it. Depending on the corporation, relevant sources can include law, articles, a shareholders' agreement, a board decision, a delegation or a committee charter. Determine how the applicable sources interact.
 
-Check whether the difficulty is already resolvable under the current arrangement. An access-setting failure or conflicting work allocation can need execution repair. For a proposed change in powers or protected conditions, identify the relations that would change.
+Can participants solve the problem by exercising existing powers with the right support? Consider how far a permitted change of access or scheduling would go under the present rule. Identify what would still require a change of powers, duties or protected conditions (§5.2).
 
 #### CGOV.14:4.2 - Recover the current route for changing it
 
@@ -1891,19 +1997,21 @@ Establish the participants and acts required by the present basis: proposal, dec
 
 Determine which conditions make the change effective and which duties arise after it becomes effective. Include any delayed start, transition condition, restricted amendment power or continuing contractual obligation that changes the route.
 
-The current amendment rules govern adoption. A proposed reduction in the required majority or removal of a consent right has no effect merely because it appears in the new text.
+Use the amendment rules in force at each required act. Work forward from those rules to the first event that changes them. A proposed amendment cannot by itself supply the authority to adopt it (§5.1).
 
 Use a sufficient current answer directly. Where a material rule is ambiguous or disputed, obtain the competent interpretation for that question and retain the resulting limits on action.
 
 #### CGOV.14:4.3 - Choose the response and make any transition workable
 
-Compare the live alternatives at the scope of the difficulty. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. Reuse OCE.14 when its comparison of organizational revisions supplies the needed analysis.
+Compare the live alternatives at the scope of the difficulty. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. If a binding condition excludes the current arrangement, keep it as the basis for comparison. Use [OCE.14 §4.4](https://fpf.tools/OCE.14:4.4) to compare complete alternatives.
 
-Retaining the arrangement or repairing its operation can resolve a difficulty. If asked to improve it, compare the benefit of changing it with the burden of transition and continued use. Continue below for a selected change.
+Weigh the expected improvement against the burden of transition and continued use. Keep the existing arrangement if it is permitted and sufficient for the commission. For a proposed change, test the transition before recommending it.
 
 For the selected change, explain the new powers or contributions, protected conditions, required means and affected pending matters. Determine how current delegations, unfinished decisions and relevant records will be treated. Preserve obligations whose discharge or alteration needs a separate act.
 
-Make the transition feasible: those who will perform the new contribution need to understand it, have the necessary capability and be able to obtain the information and services it requires. A legal power and the ability to exercise it are separate prerequisites. If the intended arrangement cannot yet operate, choose a permitted interim arrangement, delay the change where allowed, or limit its initial use. If several organs may independently call on the same adviser, determine whether their permitted calls can coincide and which require separate work. One joint opinion can serve several decisions when their rules allow it. Distinct hearings can require the adviser’s time separately.
+For each pending matter, follow the next required act through each timing of the change that could affect it, including a failure to obtain approval. Who can still receive an objection, obtain the evidence and respond? Check for a gap when the old assignment ends and for conflicting instructions if both continue. Establish how the successor will learn what has already been done, which findings can still be used and what must be repeated under the new conditions. Recheck time, access and independence for that work.
+
+Identify who must understand the new contribution, perform it and obtain its inputs. Establish both the power to act and the ability to exercise it. Which calls on the same people or services can coincide? What can be supplied once for several recipients, and which contributions must be separate ([CGOV.5 §4.3](https://fpf.tools/CGOV.5:4.3))? If the arrangement cannot yet operate, choose a permitted interim arrangement, delay the change where allowed or limit its initial use.
 
 #### CGOV.14:4.4 - Obtain the corporate acts and establish effectivity
 
@@ -1917,13 +2025,13 @@ If a condition remains unsatisfied, return the achieved result and the next need
 
 Provide the operative wording and its practical consequences to those who rely on it. Update the affected instructions, assignments, permissions, services and records. Explain how a pending matter should proceed and who answers a remaining authority question.
 
-Before use, check whether participants can exercise the required capabilities together on the terms promised. A representative trial may settle a remaining doubt. An authoritative record can establish that a corporate act took effect. Trace its constituent operations, such as casting and counting votes, when they are in question or the conclusion depends on them.
+Before use, check whether the participants can exercise the required capabilities together on the terms promised. A trial can settle whether a particular combination of requests was handled. To extend that conclusion, show why the conditions it tested cover the combinations relied on, including simultaneous calls on the same people and means ([CGOV.9 §4.4](https://fpf.tools/CGOV.9:4.4)). An authoritative record can establish that a corporate act took effect. Trace its constituent operations when they are in question or the conclusion depends on them ([CGOV.16 §4.3](https://fpf.tools/CGOV.16:4.3)).
 
-Correct an operating defect through the appropriate method. Do not treat an unchanged software limit as the law, or a changed software limit as a grant of authority.
+Compare what participants have the right to do with what the operating arrangements allow them to do. Trace each restriction or permission to its source, then correct the discrepancy under the relevant authority. Changing a service setting cannot supply a corporate act that the rule requires separately (§5.1).
 
 #### CGOV.14:4.6 - Follow the consequence that justified the change
 
-Use the relevant consequence and return condition to establish whether the arrangement solves the difficulty. An effective amendment proves a changed rule, not an improvement in corporate performance.
+Return to the difficulty in §4.1. Identify the expected difference in action and the evidence needed to attribute it to the change. To assess a change in oversight, compare similar matters before and after it, including any that should have reached the responsible body but did not. Could the people concerned now question the evidence, get an answer and act in time? What happened in the work the change displaced? Use [OCE.13 §4.4](https://fpf.tools/OCE.13:4.4) to examine other explanations, such as lighter demand or temporary help. Where the evidence establishes only that a rule took effect or that one case was handled, limit the conclusion accordingly.
 
 CGOV.13 supports the governing response to the observed result. Retain, repair or reconsider the arrangement as warranted; a later amendment again uses its then-current authority and protection conditions.
 
@@ -1933,19 +2041,21 @@ CGOV.13 supports the governing response to the observed result. Retain, repair o
 
 This constructed example uses the following rules. OrisCo has one hundred voting units. Its current amendment rule requires at least seventy-five favourable units and, for a delegation change, consent of at least two-thirds of a thirty-unit class. An adopted amendment takes effect on registration. The current executive commitment limit is fifty. The approved budget covers the proposed seventy-unit commitment; no other spending or consent condition is outstanding.
 
-A proposed amendment raises that limit to eighty and lowers the future amendment majority to sixty. Seventy units support it, including twenty of the protected class. The class condition is met, but the current seventy-five-unit condition is not. The proposed sixty-unit rule cannot authorize its own adoption. The executive limit remains fifty.
+A proposed amendment raises that limit to eighty and lowers the future amendment majority to sixty. Seventy units support it, including twenty of the protected class. The class condition is met, but the current seventy-five-unit condition is not. The proposed sixty-unit rule cannot authorize its own adoption. The executive limit remains fifty. The same issue would arise if this delegation amendment also sought to abolish the protected class’s consent. Under §4.2 apply the current conditions to that change too.
 
 A later properly performed decision receives eighty favourable units, including the same twenty class units. All other stipulated adoption conditions are met. The amendment is approved on Monday and registered on Friday. A commitment of seventy on Thursday remains outside the executive's delegation. It must wait or proceed under another applicable authority, if one exists.
 
-On Friday the amended delegation becomes effective. The purchasing service still rejects commitments above fifty. That is now an operating mismatch with the effective delegation. The authorized administrator changes the service permission under the normal access procedure. The executive then enters the seventy-unit commitment within the amended power and the unchanged budget conditions. Updating the service did not itself confer that power.
+On Friday the amended delegation becomes effective. The purchasing service still rejects commitments above fifty. That is now an operating mismatch with the effective delegation. The authorized administrator changes the service permission under the normal access procedure. The executive then enters the seventy-unit commitment within the amended power and the unchanged budget conditions. Updating the service did not itself confer that power. This time the missing contribution was an operating correction under §4.5. Before Friday that correction alone could have allowed an unauthorized commitment.
 
 #### CGOV.14:5.2 - A committee remit changes without amending the articles
 
 In another constructed case, the current rules let the board establish an advisory committee and amend its remit by board decision, effective immediately. The committee advises on financial reporting. The board wants it also to examine the design of specified nonfinancial controls. No shareholder consent or external filing is required by the supplied rules; appointment and final board decision powers remain unchanged.
 
-The board adopts the expanded remit through its required procedure and communicates the new wording. The amendment is effective. The committee's members lack the relevant control-design competence, so the board also arranges qualified specialist support under its existing powers.
+The board adopts the expanded remit through its required procedure and communicates the new wording. The amendment is effective. Are the same members eligible to examine the new controls? Return to [CGOV.7 §4.2](https://fpf.tools/CGOV.7:4.2) to check their independence on the new matter. Suppose they meet the independence requirement but lack the relevant control-design competence. The board also arranges qualified specialist support under its existing powers.
 
-Once support and information are available, the specialist assesses the control design. Under this advisory remit, the committee must consider that assessment and form the advice it gives the board. If its remit only required forwarding the specialist’s opinion, verified delivery could finish that narrower assignment. The board retains its decision power.
+Once support and information are available, the specialist assesses the control design. Under this advisory remit, the committee must consider that assessment and form the advice it gives the board. If its remit only required forwarding the specialist’s opinion, verified delivery could finish that narrower assignment. The board retains its decision power. If another organ can call for the same specialist, §4.3 sends us back to the promised terms. One joint opinion may answer both questions. A right to a separate confidential hearing can require a second appointment with the specialist. If both can insist on the same hour, obtain a second eligible specialist where substitution is allowed. Otherwise secure an effective change of terms or report which promises cannot be kept.
+
+Suppose the previous reviewer forwards a pending objection to the committee and closes the file as soon as the amendment takes effect. Under the transition terms the committee must advise on this case before the control goes into use. Check whether the committee received the supporting evidence and could still obtain a response before the control went into use. If essential evidence first became available to the committee after that date, it missed the chance to give informed advice in time. Recover any remaining opportunity to correct the control and check other cases that crossed the same date (§§4.3, 4.6).
 
 ### CGOV.14:6 - Bias-Annotation
 
@@ -1959,7 +2069,7 @@ A dominant participant can describe a rights-reducing change as an efficiency im
 - The present rules supply the amendment powers and cumulative conditions.
 - The proposed text is not used as authority for its own adoption.
 - Approval, effectivity and functioning are distinguished where they occur separately.
-- Continuing obligations and affected pending matters have usable treatment.
+- Continuing obligations and affected pending matters have usable treatment, including a way to resolve outstanding objections.
 - Where operating capability is required, the necessary people, information and services are available for the work the bodies are entitled to call for, including any separate contributions required together.
 - Any claimed improvement is supported by consequences beyond the amendment itself.
 
@@ -1987,11 +2097,11 @@ OCE.14 supplies the broader method for revising organizational relations from qu
 
 ### CGOV.14:11 - SoTA-Echoing
 
-The [G20/OECD Principles, chapter V](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) call for attention to whether governance remains appropriate as a company and its circumstances change. This pattern adopts that revisability and uses the applicable rules and instruments to establish who can amend the arrangement.
+The [G20/OECD Principles, V.D.3](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) call for attention to whether governance remains appropriate as a company and its circumstances change. This pattern adopts that revisability and uses the applicable rules and instruments to establish who can amend the arrangement.
 
-[Companies House guidance on constitution changes](https://www.gov.uk/make-changes-to-your-limited-company/constitution-and-articles-of-association) distinguishes adoption and the relevant document-submission duties. Its [event-driven filings guidance, section 6.1](https://www.gov.uk/government/publications/life-of-a-company-event-driven-filings/life-of-a-company-part-2-event-driven-filings#change-of-constitution) specifically makes registration a condition of an objects amendment's effect. Adopt the question about each act's role; do not generalize that condition to every instrument or jurisdiction.
+[Companies House guidance on constitution changes](https://www.gov.uk/make-changes-to-your-limited-company/constitution-and-articles-of-association) distinguishes adoption and the relevant document-submission duties. Its [event-driven filings guidance, section 6.1](https://www.gov.uk/government/publications/life-of-a-company-event-driven-filings/life-of-a-company-part-2-event-driven-filings#change-of-constitution) identifies registration of the form as a condition for a change of company objects to take effect. Section 4.2 asks which event has that role under the instruments at hand.
 
-OCE.14, Decide Whether and How to Revise the Organization from Qualified Results, compares revisions with authority, transition costs and unrealized work retained. Reuse that contribution when a substantive arrangement choice is needed. A known, permitted small amendment may require little comparison; a redistribution of protected powers can require substantially more. Neither effort alone establishes the change's legal effect or practical benefit.
+If the existing remit permits the work, restoring access can save amendment and transition costs. If a protected power must change, giving access first could enable an unauthorized act (§5.1). [OCE.14 §4.4](https://fpf.tools/OCE.14:4.4) helps compare the alternatives and the work displaced. Here §§4.3–4.6 also trace each pending act to its governing rule and to someone able to perform it. Reconsider the choice if the effective date moves or a duty goes unattended.
 
 ### CGOV.14:12 - Relations
 
@@ -2211,43 +2321,47 @@ Choose a correction that addresses the limiting condition. Changing governance i
 
 ### CGOV.16:4 - Solution
 
+*Which action is in question? → What larger act are we performing through it? → Which conditions govern it there? → What must the participants do or obtain together? → What changes if we vary the rule or lose one contribution? → Which correction would restore the work?*
+
 Use B.1.5.EW to recover the work connection in ordinary verbs, then apply the corporate conditions that make this occurrence count as the intended performance.
 
 #### CGOV.16:4.1 - Choose the action and the failed or proposed performance
 
-Name the action under examination and who performs or would perform it in the interval in question: qualifying a ballot, adding votes, explaining a valuation assumption, questioning a proposal or recording a conditional approval. Identify what useful result is sought and what currently prevents it.
+Name the action, its performer and the interval in question. Identify the corporate result sought and what currently prevents it. Does the governing procedure reserve any part of the action to a particular participant?
 
-Distinguish an observed occurrence from a proposal for future work. A proposed participation arrangement can be examined before the meeting, but its description does not establish that participants can already perform it.
+Distinguish an observed occurrence from a proposal. Establish what participants did from evidence of their work. For proposed work establish what would enable them to act together under its conditions.
 
-Use the difficulty to set the extent of inquiry. For a faulty vote result, trace how the eligible votes were selected, added and compared with the applicable threshold.
+Start where the difficulty could arise. Follow the choice of inputs, the operation performed on them and the rule for using its result. Which of these would have to change to restore the contribution (§5.1)?
 
 #### CGOV.16:4.2 - Recover the positive encompassing connection
 
 Ask which larger action is being performed through the chosen action now, how the action contributes to it and which conditions make that contribution usable.
 
-For a vote, adding eligible votes can perform part of determining the outcome under a decision rule; that determination can participate in the corporate act. For deliberation, explaining a condition can perform part of presenting a usable alternative; comparing the alternatives can perform part of the collective judgement. State these intervening connections rather than jumping from “calculation” to “good governance”.
+Find where a participant selected, applied or questioned a contribution under the terms of the larger act. Who could accept or revise it there? What did the participant do with it, what did they supply and how was it used? Repeat at the receiving action until the connection to the corporate act is clear. Preserve an intermediate step whenever changing it could alter how the same contribution counts (§§5.1–5.2).
 
 Follow another encompassing connection only when it changes this action, its learning or its use. One action may serve more than one whole. Preserve their different conditions and do not impose a fixed number of levels.
 
-Distinguish the same occurrence enacting several methods, an identifiable performed suboccurrence, and a separate enabling or prior contribution. Earlier appointment can establish a director's standing; obtaining that appointment is not thereby part of every later vote. A later successful project is a consequence, not automatically the work currently enacted by a ballot count.
+The same occurrence can enact several methods. Identify a distinct constituent action where its performance can be distinguished within the larger work. Show what part of the work it performed under the governing procedure. Separate earlier work that enabled the action, other work that supplied a result and later consequences. Being necessary or happening at the same time does not establish that an action is part of the work. An action can form part of a failed attempt. Establishing that the larger act succeeded needs evidence of its other conditions as well.
 
 #### CGOV.16:4.3 - Recover the constituent contributions and their availability
 
 Work downward from the selected action. What must the performer be able to do or obtain from another participant?
 
-In determining a vote, the needed contributions may include identifying the proposal, recognizing eligible participants, applying the voting weights and denominator, counting correctly and interpreting the result under the threshold. Establish where the relevant rules come from and where each rule enters the determination and who applies it. Arithmetic correctness cannot supply an omitted eligibility condition.
+For a determination governed by a rule, establish the applicable rule and who applies each part of it. Which facts and participants qualify? Which inputs should be combined, on what basis and by whom? For a vote, trace the exact proposal, eligibility, voting weights, denominator and threshold into the calculation. Check the selection, combination and interpretation separately (§5.1).
 
-In presenting an alternative, the needed contributions can include understanding the subject analysis, preserving a material assumption, explaining its consequence and answering a relevant challenge. A well-written report may supply an input while the ability to use it in deliberation remains missing.
+For a judgement based on someone else’s analysis, follow it from access through interpretation to its use. Which assumptions must a participant understand, whose challenge must be heard and who must answer it? What would show that they could do this while the choice was still open (§5.2)?
+
+**Who supplied the judgement?** Locate the moment when the participant could have taken a different view. What evidence, choice and help did they have then? Find out who first noticed a reason to object, who worked out its consequence and who put it to the decision makers. If the same record fits several accounts, retain what they establish in common. Look for evidence from before the answer was supplied if the distinction affects reliance on the participant (§5.3).
 
 Stop a branch at an understood operation or an available contribution sufficient for this use. If the operation is unknown, recover it or obtain an explanation. If it is understood but cannot be performed in the combination, practise under those encompassing conditions, obtain support or use another competent contributor. When assigning the work, preserve any participation the corporate procedure requires from its designated holder.
 
 #### CGOV.16:4.4 - Change one condition in each direction?
 
-The operative rule and the actual votes can settle a question about what happened at a meeting. When the question is how an encompassing condition affects a constituent action, hold the action fixed and change the condition. A threshold based on votes cast and one based on all eligible participants can require different denominators for the same ballot marks. A proposal changed during discussion can require renewed explanation or notice.
+For an account of what happened, use the operative rule and evidence of the actual work. To find what the larger act requires of a constituent, keep the proposed contribution fixed and vary the governing condition. Does the same contribution still qualify, and does it give the same result? Work back to the first input, operation or permission that would have to change (§5.1).
 
-Where the ability of a constituent to contribute is in doubt, trace the effect of that limitation on the encompassing act. An inability to hear the amendment can prevent participation under the applicable rule. Difficulty interpreting an assumption can prevent informed judgement although the report was accessible.
+In the other direction, hold the rule fixed. Vary what a participant can do or obtain. Follow the change through each intervening action. Is the contribution still possible? Can another permitted contribution serve the same use? Which decisions remain open (§5.2)?
 
-Follow both directions when the question depends on both. Use existing knowledge of the governing rule and the work for these comparisons. A new trial is useful when it can resolve the relevant uncertainty.
+When circumstances change during a review, repeat both comparisons where they matter. Has the subject, a member’s interest or the permitted use of a finding changed? Reconsider whose participation and which part of the earlier work still count ([CGOV.7 §4.2](https://fpf.tools/CGOV.7:4.2), [CGOV.10 §4.4](https://fpf.tools/CGOV.10:4.4)). Use the governing rule and the available evidence directly where they settle the question. Use a trial where it can distinguish explanations that call for different responses. Keep the required support in place. To test independent recognition, leave the participant the choice of what, if anything, to question.
 
 Distinguish failure to meet an achievable requirement from inability to meet it with the available means. If required participation cannot be achieved through the available channel, determine whether another permitted procedure or a different time is available. An unauthorized reduction of the requirement does not repair the performance.
 
@@ -2263,9 +2377,9 @@ Choose the continuation supported by the explanation:
 | The requested performance cannot be achieved with current means. | Obtain means, use a permitted alternative or return the demand to the participant authorized to change it. |
 | The description assigns a false constituent connection. | Correct the explanation instead of redesigning the company to match it. |
 
-Perform the ordinary authorized correction when it is available. If the correction changes the proposal, decision procedure or governing arrangement, use its applicable route. Use CGOV.11 when a corporate decision is required, and CGOV.14 when the governing arrangement must change through its applicable procedure. Use C.32.MWA.PP when alternative arrangements for performing and supporting the connected methods need comparison.
+For an explanation or comparison, report what would correct the failure and any duty still outstanding. Carry out the correction within your powers if the assignment or an applicable duty calls for it. If the correction changes the proposal, decision procedure or governing arrangement, use its applicable route. Use CGOV.11 when a corporate decision is required, and CGOV.14 when the governing arrangement must change through its applicable procedure. Use C.32.MWA.PP when alternative arrangements for performing and supporting the connected methods need comparison.
 
-Return the explanation, the correction made or selected and its remaining conditions. Recognizing a plausible connection does not establish that a corrected meeting, decision or learning programme has succeeded. Observe the affected performance to the extent its use requires.
+Return the explanation, any correction proposed, selected or made, and the conditions that remain to be met. Recognizing a plausible connection does not establish that a corrected meeting, decision or learning programme has succeeded. Observe the affected performance to the extent its use requires.
 
 ### CGOV.16:5 - Archetypal Grounding
 
@@ -2273,19 +2387,29 @@ Return the explanation, the correction made or selected and its remaining condit
 
 A constructed board has five members. For this matter, one is excluded. All four eligible members participate: two vote for, one against and one abstains. The supplied rule requires at least three eligible participants and a simple majority of votes cast, excluding abstentions; no casting vote applies.
 
-The count of marks is correct. To determine the decision, classify the four participants under the rule, establish quorum and use the three votes cast as the denominator. Two of three is a majority, so the proposal passes under the supplied conditions. The arithmetic is a constituent of rule-governed outcome determination, which participates in the corporate decision. Neither the five-name board list nor the four-person attendance figure alone supplies the vote denominator.
+By §§4.2–4.3 identify the resolution first. Each eligible director has one vote. The count of marks is correct. Classify the participants, apply the quorum rule and use the three votes cast as the denominator. Two of three is a majority, so the proposal passes. Counting the eligible votes performs part of determining the outcome, which contributes to making the corporate decision. Neither the five-name board list nor the four-person attendance figure alone supplies the denominator.
 
 Now change only the approval rule to more than half of all eligible participants. The same two favourable votes among four eligible participants no longer pass. The encompassing rule changes the input to the threshold comparison without changing the ballot marks.
 
-If the secretary uses the same denominator twice, trace which rule was applied, how the count reached the calculation and what the calculator did with it. Repair the interpretation, the input or its use accordingly. The corporate procedure still governs who determines the outcome.
+If the secretary uses the same denominator twice, trace which rule was applied, how the count reached the calculation and what the calculator did with it. Repair the interpretation, the input or its use accordingly. The corporate procedure still governs who determines the outcome. The prior appointments established the directors’ standing. The secretary used evidence of that standing in this determination. Obtaining the appointments was separate work, as would be carrying out the approved project later (§4.2).
 
 #### CGOV.16:5.2 - A participant can hear the original proposal but not the amendment
 
 The supplied procedure requires each participating director to be able to communicate information and opinions about the item. A remote director hears the opening presentation. The connection then fails while the proposal is materially amended.
 
-Being logged in no longer establishes the required participation. Recover the action: hearing and questioning the current proposal contributes to deliberation under the supplied rule. Restore communication and explain the amendment before counting that director as participating in its decision, or use another permitted procedure. Whether the remaining directors may decide depends on their own eligibility, quorum and information conditions.
+Being logged in no longer establishes the required participation. Recover the action: hearing and questioning the current proposal contributes to deliberation under the supplied rule. Restore communication and explain the amendment before counting that director as participating in its decision, or use another permitted procedure. Whether the remaining directors may decide depends on their own eligibility, quorum and information conditions. Ask whether the change also requires renewed notice. By §4.4 keep the procedure fixed while varying the director’s connection, then check whether the revised proposal still falls under that procedure.
 
 If the director hears the amendment but cannot interpret a material assumption, establish the consequence for this vote. The director may need an explanation, more time or an opportunity to abstain. Whether the director counts towards quorum depends on the participation rule. Being unable to explain the assumption alone establishes no automatic change in quorum.
+
+Suppose the director must present an alternative. Explaining a valuation assumption and answering a challenge about it are part of presenting that alternative here. Comparing the alternatives is part of the board’s deliberation. If the director can repeat the figures but cannot say what changes with the assumption, the report arrived but the explanation is still missing (§4.3). If approval follows, ask separately who recorded its conditions and whether that act helped constitute approval or reported it afterwards.
+
+#### CGOV.16:5.3 - The same objection reaches the board
+
+Vary the acquisition review in [CGOV.5 §5.1](https://fpf.tools/CGOV.5:5.1). Two committee members must form their own view of a funding request. They may consult specialists. Their report questions a three-month start because commissioning will take six months. The board asks for revised figures before deciding.
+
+What did the members do? Suppose the meeting record shows them comparing the estimates, questioning the specialists and explaining why the later date governs. Those actions form part of making the recommendation even if a specialist first flagged the conflict. Simply forwarding the specialist’s warning would have left their assigned judgement open. The board’s use of it in deliberation is a further question.
+
+Suppose the next assignment requires the members to spot such a conflict without a prompt. The final report leaves that ability open. If the papers left the discrepancy unmarked, a member’s question about the conflicting dates before anyone else drew attention to them could support that claim for that member on this occasion. Where that history is unavailable, a later exercise with unmarked papers, including a case with compatible assumptions, can test what they can do now. It cannot establish who raised the earlier objection.
 
 ### CGOV.16:6 - Bias-Annotation
 
@@ -2299,7 +2423,7 @@ The worked examples emphasize decisions because their participation and counting
 - Each traversed connection explains how the action participates in the whole.
 - Prior, enabling and later contributions remain distinct from constituent enactment.
 - The needed capabilities or obtainable contributions are recovered far enough for this use.
-- The grounds for the decision connect each material condition of the encompassing act to what participants can actually do. Where the question asks how a change propagates, its direction and reach can be explained.
+- The grounds for the decision connect each material condition of the encompassing act to what participants can actually do. Where judgement matters, identify the choice left to each participant. Where the question asks how a change propagates, its direction and reach can be explained.
 - The correction addresses the diagnosed difficulty and preserves applicable rights and authority.
 - The result states what is explained or corrected and what performance remains unestablished.
 
@@ -2310,7 +2434,7 @@ The worked examples emphasize decisions because their participation and counting
 | Treating the reporting structure as the composition of the work. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
 | A correct constituent is assumed to establish the whole. | Eligibility, interpretation or coordination conditions can still fail. | Carry the whole's conditions into the constituent operation. |
 | Training covers each operation only in isolation. | Coordination under actual conditions remains untested. | Practise or obtain the contribution within the needed combination. |
-| Every diagnosed failure triggers governance redesign. | A local execution or capability repair is displaced by a larger project. | Select the smallest supported correction that restores the required performance. |
+| Every diagnosed failure triggers governance redesign. | A local execution or capability repair is displaced by a larger project. | Identify what would restore the failed contribution. Check what that would allow, including who could deliberate on an amended proposal (§4.5). |
 
 ### CGOV.16:9 - Consequences
 
@@ -2326,9 +2450,11 @@ Corporate rights, participation rules and conditions for an institutional act to
 
 ### CGOV.16:11 - SoTA-Echoing
 
-The [UK private-company model articles](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares) make participation, quorum and conflict conditions distinguishable from counting. They provide a concrete institutional anchor; the examples use their own supplied rules.
+The [UK private-company model articles, arts. 8, 10, 11 and 14](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares) make participation, quorum and conflict conditions distinguishable from counting. The examples use their own supplied rules.
 
-The [IIA Three Lines statement](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) distinguishes interacting governance, management and assurance contributions. Use that account to locate responsibility. Establish separately how the methods fit together. The analysis of constituent and encompassing work draws on B.1.5.EW.
+The [IIA Three Lines statement](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) distinguishes interacting governance, management and assurance contributions. Use that account to locate responsibility. The [FRC guidance on board performance reviews, paragraphs 172 and 179–180](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/corporate-governance-code-guidance/) considers feedback, access to papers, individual discussions and observing meetings in the UK Code setting.
+
+What does the recipient need to establish? An authoritative decision record may settle what was decided. To locate a failure of judgement, §§4.2–4.4 use [B.1.5.EW §4.2](https://fpf.tools/B.1.5.EW:4.2) to follow the act that supplied a reason into its use. Seek additional evidence of participation where required or when it would change the remedy. Reconsider the explanation if the assigned discretion or the help available changes.
 
 ### CGOV.16:12 - Relations
 
@@ -2336,7 +2462,7 @@ B.1.5.EW supplies the general recovery method. B.5.RC helps reconstruct an unfam
 
 CGOV.1–CGOV.3 supply relevant matter, rights and authority conditions. CGOV.6–CGOV.12 describe the conflict, information, control, assurance, decision and protection work. Use the contribution needed for the matter.
 
-C.32.MWA.PP compares materially different arrangements for performing and supporting the connected methods when needed. Use CGOV.14 when a governing arrangement must change through its applicable procedure. A recurrent difficulty can inform human capability development through HCD or work on transmitting and sustaining the practice through CGOV.17.
+C.32.MWA.PP compares materially different arrangements for performing and supporting the connected methods when needed. Use CGOV.14 when a governing arrangement must change through its applicable procedure. For capability after a change of support, see [OCE.18 §4.5](https://fpf.tools/OCE.18:4.5). A recurrent difficulty can inform human capability development through HCD or work on transmitting and sustaining the practice through CGOV.17.
 
 ### CGOV.16:End
 
@@ -2415,6 +2541,8 @@ C.11.DUA governs additional inquiry. Include the effort of access, confidentiali
 
 For an undertaking to make support available, establish that participants can obtain capable help when needed. For a requested contribution to a particular matter, establish that the agreed analysis, answer or other work reached the recipient as promised. For an assignment to put the practice into use, trace its use in the receiving matter. Give participants the information and participation conditions needed for that work.
 
+As soon as a gap becomes apparent, identify the matters that depend on the missing contribution. Include matters already decided without it. Which contributions can we [secure together by their respective deadlines](https://fpf.tools/CGOV.5:4.3)? If information is missing, who could provide it by [another permitted means](https://fpf.tools/CGOV.8:4.3)? [Check what reached each recipient](https://fpf.tools/CGOV.8:4.4). Establish what remains due in each matter and what the governing rules require if a deadline has passed (§5.2).
+
 Observe the contribution relevant to the original difficulty. Can newcomers recover the assumption and use it in deliberation? Does an exception reach a participant able to respond? Does an eligible participant take part in the collective act? For a claim about the whole course of a matter, link the contributions to that matter. If an authenticated outcome already settles the commission, stop at that outcome.
 
 Distinguish performance with assistance from unaided performance when that difference matters. Assistance can remain part of the intended arrangement. A useful distributed practice does not require every participant to perform every specialist operation.
@@ -2475,10 +2603,10 @@ Continuity can protect valuable practice or exclusionary habits. Compare whose c
 | Failure in the situation | Repair |
 | --- | --- |
 | Training attendance is used as evidence that directors can use the method. | Examine the operation in the receiving work when that claim matters. |
-| A capability problem is assumed while the necessary information is inaccessible. | Restore the information contribution. |
+| A capability problem is assumed while the necessary information is inaccessible. | Check which matters are at risk, went unheard or were decided without that information. Who can provide timely access or supply the information another permitted way (§4.5)? |
 | A specialist's competent analysis is treated as the director's required judgement. | Preserve the supplied analysis and the director's separate participation. |
 | A code revision is reported as adoption across the profession. | Distinguish publication, distribution and the uses observed. |
-| Every continuity problem starts a whole-company culture programme. | Locate the missing contribution and make the smallest sufficient repair. |
+| Every continuity problem starts a whole-company culture programme. | Find where the practice broke down. Identify the matters already affected. Where you are responsible for restoring the practice, use a sufficient local remedy within your powers if one is available (§§4.3–5). |
 
 ### CGOV.17:9 - Consequences
 

@@ -41,7 +41,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 5 | [DTM.5 - Separate Selection Within and Among Collectives](#dtm5---separate-selection-within-and-among-collectives) | Stable | within-group gain; aggregate change; counted unit; differential continuation | DTM.1/.2; MMP.16 |
-| 6 | [DTM.6 - Model Competition and Facilitation between Variants](#dtm6---model-competition-and-facilitation-between-variants) | Stable | shared capacity; compatibility; facilitation; indirect release | DTM.1/.2; MMP.11/.16 |
+| 6 | [DTM.6 - Model Competition and Facilitation between Variants](#dtm6---model-competition-and-facilitation-between-variants) | Stable | shared capacity; compatibility; joint adoption and continued use after help ends (§4.3); facilitation; indirect release | DTM.1/.2; MMP.11/.16 |
 | 7 | [DTM.7 - Locate Diversion of a Shared Control or Cooperation Mechanism](#dtm7---locate-diversion-of-a-shared-control-or-cooperation-mechanism) | Stable | proxy versus result; access and support; unintentional diversion | DTM.1/.2; FPF C.30.LCA; MMP.16 |
 
 ## Part III — Protective action and its consequences
@@ -136,9 +136,9 @@ DTM.3/.6 connect partner composition to the gain from switching. With f the shar
 
 An available adapter costing 0.4 and reducing the conversion coefficient to 0.2 gives gain 0.94 at f=0.2. Its engineering method must establish the promised exchange and cost. A change in who bears conversion cost requires recomputing the consequences for both sides.
 
-If an admission check rejects the new format to preserve a required exchange result, DTM.8 locates its target. The comparison can now include retaining the restriction, providing the adapter or changing the receiving work. DTM.9 is needed if the checking response has consequential memory, cost or effects on other useful activity. It is not invoked merely because a restriction exists.
+If an admission check rejects the new format to preserve a required exchange result, [compare retaining the restriction, providing the adapter or changing the receiving work](https://fpf.tools/DTM.8:4.4). Which commitments would still have to be met? If the check changes what its users can learn about compatibility, [could they still justify revising it?](https://fpf.tools/DTM.9:4.5) Use DTM.9 when the response has consequential memory, costs or effects on other useful activity.
 
-Return the answer to the teams’ decision. If a team seeks a positive gain over the stated horizon and one fifth of its partners have switched, the unchanged format is preferable to conversion on the stated terms. A verified adapter can reverse the recommendation if it preserves the required exchanges at the stated cost and the team can use it. If the decision concerns several teams switching together, determine which partners and costs change for each team in that arrangement. For a commission confined to explaining the threshold, the conditional comparison already supplies the result. To report adoption, establish who actually changed their work.
+Return the answer to the teams’ decision. If a team seeks a positive gain over the stated horizon and one fifth of its partners have switched, the unchanged format is preferable to conversion on the stated terms. A verified adapter can reverse the recommendation if it preserves the required exchanges at the stated cost and the team can use it. What if no team gains by going first? For each team, which of its partners would have to change with it? [Find who could switch together](#dtm643---build-the-dependence-from-the-relation). Check what each could prepare before counting on the others. For a commission confined to explaining the threshold, the conditional comparison already supplies the result. To report adoption, establish who actually changed their work.
 
 ## DTM.Reference:4 - Which operations belong to the work being protected?
 
@@ -282,6 +282,8 @@ Recover whose result matters, for which work and over what horizon. A.6.P.RI hel
 Choose a feasible comparison: continuing the present arrangement, using an available alternative, or changing one contribution. For each materially affected participant, retain useful output, required expenditure, exposure to failure and capacity for later work where those differences change the choice. The relevant domain methods define and measure these quantities.
 
 A difference is meaningful only against that comparison. If a provider bears a conversion cost in one arrangement and the customer bears it in another, keep both allocations visible. Do not place the cost in an unnamed total and then attribute the resulting advantage to each participant.
+
+For a claim about use, start from the occasions on which the practice could make a difference. For a mean per occasion, divide the occasions into disjoint groups that together cover them all. Weight each group's mean by its share of the occasions (DTM.3 §4.4). A change in the mix can alter the result even when each group's mean stays fixed. Include occasions where a missing partner prevents use.
 
 When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. A new investigation is useful only if its result could improve the receiving decision enough to warrant its cost.
 
@@ -441,6 +443,8 @@ A brief account such as “the group saw the method but cannot run the required 
 Track those who have yet to adopt. If, in each of n periods, the conditional probability of first uptake in that whole remaining group is p, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. Independent contacts with the same probability suffice when all n are available. A rate among those who attend can miss absences and exits.
 
 When uptake needs reinforcement, use the relevant history: distinct supporting neighbours, repeated successful demonstrations, trust, resource availability or a shared commitment. Give repeated and independent sources the effects supported by the case. Repetition may cease to add information, and another contact can discourage uptake.
+
+For a threshold, group the possible histories by whether they reach it. Within each group add the probabilities of mutually exclusive histories, weighting each by the probability of uptake given that history to predict uptake. To predict only whether the threshold is reached, sum the probabilities of the qualifying histories alone. For a fixed number of independent yes-or-no opportunities with equal probability, all sequences with the same count have equal probability. Multiply the probability of one such sequence by the number of ways to place its successes.
 
 For an eligible recipient, the first-use hazard h gives probability approximately hΔt in a short interval Δt. At constant h with no other exit this gives 1−exp(−hΔt). A competing exit shortens the opportunity. With only uptake and one competing exit, constant hazards h and d per unit time and h+d positive, the probability of uptake by t is the probability of leaving eligibility times the share leaving through uptake, `(1−exp(−(h+d)t)) h/(h+d)`.
 
@@ -638,6 +642,8 @@ Choose among individual states, a few relevant classes, a distribution over stat
 
 Choose the population result from the question. For a mean event contribution q(x), average the contributions over the relevant events with their appropriate weights. A total requires their sum. For a practice that two groups must carry out together, establish whether their conditions hold together. Separate averages can describe the groups while leaving their ability to act together open. Weights come from the modeled events: an individual making many demonstrations can contribute more exposure than an individual making none. Population shares alone need not be the weights.
 
+Who counts as a partner? If each exchange can require conversion, group the exchanges by the partners involved and the formats each can use then. Weight by the work at stake. One frequent correspondent can account for most of it. If the team instead pays once to qualify a partner, count the qualifications. To estimate what a proposed change could enable, include the exchanges that could not take place under the old arrangement ([C.36 §4.2](https://fpf.tools/C.36:4.2)).
+
 To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Test that approximation, rather than choosing a fixed number of classes.
 
 Return to MMP.18 if shared quantities, units, conservation, state boundaries or incompatible assumptions prevent composition.
@@ -802,6 +808,12 @@ Find admissible stationary or recurring regimes and determine their relevant sta
 
 Where reinforcement or compatibility matters, examine finite initial amounts as well as rarity. A rare variant can decline while a sufficiently established variant persists. In that case, identify what separates the continuations and whether the proposed action can cross that boundary.
 
+Could the partners needed for that start actually switch? When a participant's gain depends on which partners switch, [compare individual and joint starts](#dtm643---build-the-dependence-from-the-relation) before using a proposed initial state. A feasible start can still lead to decline when temporary help ends. [Who could still gain by continuing together](#dtm643---build-the-dependence-from-the-relation)?
+
+**Which way will the practice move?** For a single share with a continuous net rate depending only on that share, take a closed bounded interval it cannot leave and assume unique solutions. Subtract the rate of losses from the rate of gains. A starting share at a zero of this net rate stays there. Mark every zero. Between zeros the sign cannot change, and a trajectory cannot pass through a stationary solution. Follow the sign from the starting share towards the next zero. A nonzero rate at a proposed limit would keep the share moving by an amount bounded away from zero per unit time nearby. Thus the limiting share is a zero. For temporary support start the calculation again at the share reached on withdrawal, using the law that then applies.
+
+With several amounts growing at rates `xᵢ gᵢ(x)`, a stationary candidate has each amount zero or its per-unit rate zero. Solve those conditions together. Reject inadmissible candidates. Test a feasible small return of each missing contribution as well as perturbations of those present. A strictly positive continuous per-unit rate at the candidate implies growth from a small reintroduction while the state stays nearby. A zero rate there leaves the response to a perturbation open.
+
 Use analytical reasoning, validated numerical calculation or a justified qualitative argument at the formality needed by the decision. A solver's last point alone is not evidence of an attracting regime; check the event law, feasible region and behavior under relevant nearby conditions.
 
 #### DTM.4:4.4 - Distinguish a temporary displacement from a changed law
@@ -951,29 +963,29 @@ The same arithmetic can also arise without selection. Reconstruction, unequal ex
 
 ### DTM.5:4 - Solution
 
-**Choose the unit of continuation, trace its sources, separate the changes, then investigate the mechanisms behind them.**
+*What continues? → What did each source contribute? → What changed in what it passed on? → Would the explanation survive another defensible allocation? → What can we usefully change?*
 
 #### DTM.5:4.1 - Decide what the next population counts
 
 Name the earlier population, the receiving population and the interval or transition connecting them. Specify the continuing unit: an executed method variant, a learner retaining it, a transmitted procedure instance, or a collective with an identified successor relation.
 
-A group can contribute many transmitted instances without producing a new group. Use the first kind of count for variant continuation and the second for collective reproduction. Survival, revenue or an externally assigned quality score does not automatically measure either.
+A group can supply many transmitted instances without producing a new group. Count instances for variant continuation and successor groups for collective reproduction. To infer one count from the other, establish the number of instances contributed through each successor, how joint contributions enter the count and which contributions travel outside that route (§5.3). Check what survival, revenue or an evaluation score actually measures before using it for either question.
 
 C.36 supplies the cultural relations; DTM.1 identifies the variant and affected work. Return to DTM.2 if the available record shows only copies of descriptions while the claim concerns continued execution.
 
 #### DTM.5:4.2 - Recover contribution weights and within-group change
 
-Establish the source relation at the detail the question requires. For a particular procedure, trace which groups supplied its content. For a change in a population mean, supported group counts and means, or bounds on them, can suffice even when individual continuations cannot be identified. Use the actual source relation, rather than assuming that every present member contributes equally.
+Establish the source relation at the detail the question requires. For a particular procedure, trace which groups supplied its content. For a change in a population mean, supported group counts and means, or bounds on them, can suffice even when individual continuations cannot be identified. Equal membership gives no grounds on its own for equal contribution.
 
-A resulting procedure may use the inspection method developed by one team and the scheduling rule developed by another. Trace what came from each team. If these are the only sources and the question asks which teams supplied material, naming both completes the answer. The one procedure enters each team's count of procedures it helped produce. To obtain the number of distinct procedures across the teams, account for the overlap.
+**How many sources and how many results?** Identify the sources of each distinct receiving unit. For a question about participation, count that unit once for every source that helped produce it. For the number of results, take the union. If only the separate counts survive, check which results might be shared. With free overlap among sets of distinct results, [count each result once](https://fpf.tools/C.44:4.6). The total ranges from the largest individual count to the sum, capped by the size of the population if known. For [two contributions in a known population](https://fpf.tools/C.36:4.2), what else can the totals tell you? Knowing who contributed can settle one question and leave the division of credit open (§5.5).
 
 For an additive decomposition of a total, account for every receiving unit once. Allocate a shared unit's weight according to a rule justified for that use. A convention can settle an accounting question. Actual inheritance or borrowing requires evidence of the source relation. Where shares remain unresolved, preserve the known sources and any justified bounds. Distinguish the part attributed to the identified groups, any external part and gaps in coverage.
 
-Keep differences due to reconstruction, recruitment and observation visible. For example, a transmitted procedure may omit a check during reconstruction even if no recipient deliberately selected the unchecked variant.
+Locate the first difference between what reached the recipient and what they reconstructed, retained and passed on. Could recruitment or observation alone change the recorded distribution? Follow the source through to the choice while alternatives were still available. A difference introduced during reconstruction needs no preference for the changed form (§5.2).
 
 #### DTM.5:4.3 - Decompose the aggregate change
 
-For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Weights π_g sum to one; the mean contribution w̄ is positive. The source-attributed contributions must cover that part without omission or double counting.
+For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Use groups with positive source weight. The weights π_g sum to one. For this calculation the mean contribution w̄ must be positive. The source-attributed contributions must cover that part without omission or double counting.
 
 For a group assigned zero continuation weight in this decomposition, the weighted transmitted mean and `Δz_g` for that group are undefined. Keep its initial weight and mean in `z_old` and the covariance, with `w_g = 0`. Sum transmitted means and changes only over groups with positive contribution. A known source may receive zero weight under an accounting convention. If the weight denotes an observed count, a missing record warrants zero only when the evidence establishes absence.
 
@@ -985,18 +997,24 @@ z_cov − z_old
   = Cov_π(w,z) / w̄ + Σ_{g: w_g > 0} π_g w_g Δz_g / w̄.
 ~~~
 
-In a shared continuation, reallocating credit between sources with different earlier means can change both terms while leaving the total fixed. Recalculate for the admissible allocations if that split matters. The first term expresses the effect of different contribution weights associated with the earlier property. The second expresses changes along those contributions. If those contributions cover the whole receiving population, z_new = z_cov.
+First keep the old group means and give each group its share of the contributions, `π_g w_g / w̄`. Subtracting the old mean gives the first term because the covariance is the weighted mean of the products minus the product of the weighted means. Then replace each contributing group’s earlier mean by its transmitted mean. This gives the second term. The intermediate mean enters once with each sign and cancels (§5.1). With complete coverage, `z_new = z_cov`.
 
-Otherwise let c be the covered fraction of the receiving population and z_ext the mean property in the rest, using the same counted unit and weighting convention. Include that contribution:
+**Could changing the division of credit reverse the first term?** Keep the receiving units, their weights and values fixed. Imagine assigning each unit its sources’ **earlier** means in the proportions credited to them. The weighted average of those assigned values is just the intermediate mean above. This lets us bound it before committing to one allocation (§5.5).
+
+If each unit’s credit can be allocated independently to any of its eligible sources, take the smallest eligible earlier mean for each unit and average with the receiving weights. Repeat with the largest. No split among those sources can give a value outside their range, and choosing the respective extremes attains both bounds. Subtract the old mean from each bound. For the second term subtract those first-term bounds from the observed change in the covered mean, reversing their order. The two terms must still add to that change. If both terms matter together, use the same allocation for both.
+
+If each allocation must respect minimum shares, first check that they fit within one unit of credit. Allocate them, then place the remaining weight at the appropriate extreme if permitted. If sources have common limits across units, find both extremes with those limits enforced jointly. A common sign over the entire range can settle the direction. If the possible values include both signs, find which assignment would change the answer and what could establish or exclude it. An allocation rule used for bookkeeping can settle the calculation while leaving the mechanism open.
+
+For partial coverage, let c be the covered fraction of the receiving population (0 < c < 1) and z_ext the mean property in the rest, using the same counted unit and weighting convention. Include the contribution from outside the coverage.
 
 ~~~text
 z_new = c z_cov + (1−c) z_ext
 z_new − z_old = c (z_cov − z_old) + (1−c)(z_ext − z_old).
 ~~~
 
-An unknown external composition remains unknown; it is not zero. For a binary variant share and known c, the possible new share lies between c z_cov and c z_cov + 1−c until the external composition is constrained. If the receiving population is nonempty and entirely external to the identified groups, its mean is the external mean. If there are no receiving units at all, the count of continuations is zero. A mean property among those continuations and a change to that mean are undefined. MMP and the relevant mathematical methods supply the calculation.
+An unknown external composition requires its own bounds. For a binary variant share and known c, the possible new share lies between c z_cov and c z_cov + 1−c until the external composition is constrained (§5.4). If the receiving population is nonempty and entirely external to the identified groups, its mean is the external mean. If there are no receiving units at all, the count of continuations is zero. A mean property among those continuations and a change to that mean are undefined. MMP and the relevant mathematical methods supply the calculation.
 
-This identity does not tell why w or Δz has the observed value. Call them between-source and within-contribution changes until the causal interpretation is established. If the units are collectives, redefine z and w for collective continuation; do not carry over a particle count while silently changing the claim.
+This identity does not tell why w or Δz has the observed value. Call them between-source and within-contribution changes until the causal interpretation is established. If the units are collectives, redefine z and w for collective continuation before using either term (§5.3).
 
 For a question needing no scalar aggregate, retain the corresponding source and change table. Do not invent a total score solely to use the formula.
 
@@ -1004,9 +1022,9 @@ For a question needing no scalar aggregate, retain the corresponding source and 
 
 For within-group selection, identify the process by which variants contribute differently under the group's conditions. For a between-group explanation, identify what group property changes survival, contribution, recruitment or successor formation.
 
-Consider an alternative that could reproduce the same decomposition: groups may encounter different audiences, receive unequal support, have different ages, or be observed with different completeness. Choose the distinguishing observation or comparison with MMP.16 and the applicable research method.
+Could a difference in access, support, age or observation completeness produce the same decomposition? Trace the occasions available to each group, how choices were made within them and what was actually observed. Check contact with the source separately from exposure to the material (§5.1 and [C.36 §4.2](https://fpf.tools/C.36:4.2)). Choose a distinguishing observation with MMP.16 and the applicable research method.
 
-The response to a change must follow the mechanism. If a group's larger contribution comes from privileged broadcast access, altering an internal learning method may leave that advantage unchanged. If the advantage comes from reliable results that others adopt, changing access alone can hide the relevant production difference.
+**Where could a change matter?** Hold the opportunities to contribute fixed and compare choices and results within them. Then keep those responses fixed where justified and change who gets the opportunity. Which change could account for the difference? When access itself changes responses, compare them under the new conditions. Before recommending an intervention, establish what could bring about the required change and which other contributions depend on the same support (§5.1).
 
 #### DTM.5:4.5 - Return the decomposition to the work question
 
@@ -1028,15 +1046,15 @@ The initial overall B share is 0.5. The receiving share is:
 (2 × 0.3 + 1 × 0.9) / 3 = 0.5.
 ~~~
 
-The contribution-weight change is −0.1; the within-contribution change is +0.1. They cancel. An unchanged aggregate would therefore conceal two material changes.
+Before allowing either share to change, reweight the earlier values to get `(2 × 0.2 + 0.8) / 3 = 0.4`. The contribution-weight change is −0.1 and the within-contribution change is +0.1. They cancel. An unchanged aggregate conceals both changes (§4.3).
 
 The weights count transmitted instances, not new organizations and not usefulness. The result does not establish why the low-B group supplied twice as much. Better results, broader access or a sampling difference are possible explanations requiring different follow-up.
 
-If the two groups instead supply equal counts, the new B share becomes 0.6. This changed condition shows which contribution the aggregate depended on.
+If the two groups instead supply equal counts at the same transmitted shares, the new B share becomes 0.6. Return to the original 2:1 contribution counts. Suppose the first group had twice as many invitations to demonstrate and the same uptake per invitation as the second. Changing the learning method could leave that difference in opportunity intact. With equal invitations and twice the uptake, look for what differed at the demonstrations and how recipients chose. Check what would still hold if the audiences changed (§4.4).
 
 #### DTM.5:5.2 - A copied method can change without being selected
 
-Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term.
+Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Did the learner ever see the choice between the two procedures (§4.2)?
 
 The next action is to study reconstruction with DTM.2 and the relevant learning or notation method. Calling the change selection would direct attention away from how the recipient obtained the new variant.
 
@@ -1044,13 +1062,21 @@ The next action is to study reconstruction with DTM.2 and the relevant learning 
 
 A project network may form successor teams with different arrangements. If the question is which arrangement becomes common among successor teams, count those teams and recover their formation relations. To find which procedure most workers later use, count workers using each procedure over the stated period. Frequent use by one worker can dominate a count of executions.
 
-Most workers could use one source team’s procedure in just a few large successor teams. Choose the unit for the question you want to answer.
+Most workers could use one source team’s procedure in just a few large successor teams. Suppose each worker belongs to one team and uses one procedure. Given the worker counts and procedure shares within each team, we can multiply each share by the size of that team and add to recover a count of users. Knowing only the number of teams that use the procedure leaves their sizes and the extent of use in each open (§4.1).
 
 #### DTM.5:5.4 - External arrival changes the receiving mean
 
 One procedure instance A continues from the identified source, with B-share z_old = z_cov = 0. One instance B arrives from outside that source set. The receiving population has two instances, so c=1/2 and z_ext=1. Its B-share is (1/2)×0 + (1/2)×1 = 1/2. A source-only calculation would return zero because it answers only for the covered part.
 
 If the external instance's variant is unknown, the whole-population B-share lies between 0 and 1/2. Additional source tracing is needed only if that uncertainty changes the receiving decision. Neither result attributes the external arrival to selection within the original source.
+
+#### DTM.5:5.5 - Two sources for one procedure
+
+A receiving team combines one group’s inspection method with another’s scheduling rule. Both groups supplied material. Each helped produce one procedure. Only one procedure enters the receiving count (§4.2).
+
+Suppose the question is whether procedures include a check. Earlier the groups had equal weights. None of the first group’s procedures included it and all of the second group’s did. The new procedure includes it. The share rises from one half to one. For this accounting exercise any split of the single procedure’s weight is allowed. Crediting a fraction `r` to the second group gives an intermediate mean of `r` (§4.3).
+
+The first term is `r − 1/2` and the second is `1 − r`. The first can be negative or positive. Their sum stays one half. Even knowing that both groups supplied material does not establish which group received most of the weight. If the record instead establishes that the check came with the scheduling rule, we can name the source of that feature without deciding how to divide credit for the procedure.
 
 ### DTM.5:6 - Bias-Annotation
 
@@ -1088,9 +1114,11 @@ Multilevel change is not simply the same selection calculation repeated at large
 
 ### DTM.5:11 - SoTA-Echoing
 
-[Bourrat, *Multilevel selection 1, multilevel selection 2, and the Price equation: a reappraisal* (2023)](https://doi.org/10.1007/s11229-023-04285-1) sharpens the distinction between contributions of particles from collectives and reproduction of collectives. This method adopts the unit distinction without resolving the paper's broader interpretation of multilevel selection.
+**What should we count?** We **adopt** the distinction in [Bourrat, *Multilevel selection 1, multilevel selection 2, and the Price equation*, §1](https://doi.org/10.1007/s11229-023-04285-1). Contribution through members and production of successor collectives can give different rankings. Bourrat examines how the accounts can be related under assumptions about composition. In §4.1 we require the actual relation before changing units (§5.3). A common ranking under one arrangement need not survive a change in group sizes.
 
-Compared with following only aggregate prevalence, the decomposition can reveal offsetting changes at modest additional calculation cost. Compared with treating every group association as causal selection, it requires the source and causal relation that would change intervention. Existing mathematical and research methods supply those tests; DTM retains the units and continuation question.
+**What if the source relation is shared?** [Borgstede, *A generalized Price equation for fuzzy set-mappings* (2025), Eq. 7 and applications](https://link.springer.com/article/10.1007/s12064-025-00438-7) allows graded membership and recurrence relations, including cultural transmission. We **adapt** the use of weighted links for a fixed, covered population. Weights need grounds. Counting each source’s involvement in full overcounts shared results. In §4.3 we ask what follows across possible allocations when no unique weights are supported (§5.5). Reopen the bounds when eligibility, coverage or limits across units change.
+
+**Why separate the changes?** Following aggregate prevalence alone can hide opposing contributions (§5.1). The decomposition needs source weights as well as outcomes. Neither term identifies a cause. Before changing access or instruction, examine which responses would persist under the proposed change (§4.4).
 
 ### DTM.5:12 - Relations
 
@@ -1133,7 +1161,7 @@ A useful model must show what one variant changes for the other. It must also di
 
 ### DTM.6:4 - Solution
 
-**Identify the affected result, recover the connecting relation, construct its effect and compare joint with independent action.**
+**Whose use of a method changes? → Through what common resource, response or dependence? → How does each variant change it? → What does that do to the others now and later? → What would we predict if they acted independently? → What observation could tell the accounts apart? → If we change the connecting relation, who could start or continue?**
 
 #### DTM.6:4.1 - Name the variants, result and comparison
 
@@ -1157,8 +1185,20 @@ The construction follows the intermediary:
 
 - **Shared limited capacity:** account for available capacity and the amount each variant occupies or consumes. Derive each variant's feasible execution or growth from what remains. A replacement assumption is needed if one unit displaces another.
 - **Shared response:** relate each variant to formation of the response, then relate that response to each variant's continuation. Unequal sensitivity matters. DTM.9 develops response dynamics, costs and memory.
-- **Compatibility:** relate partner composition and conversion arrangements to successful exchange, its cost and the consequences of adopting the variant. Existing incompatibility need not make exchange impossible.
+- **Compatibility:** for each participant, find which exchanges each method permits and what conversion would cost over the same period. Who bears that cost? Which partners would have to change for this participant to gain by switching? Use the [participant’s own exchanges](#dtm344---choose-an-aggregation-that-preserves-the-needed-effect) in this comparison.
 - **Prerequisite capability:** relate execution or transmission to the capability supplied by another practice. Separate acquiring the prerequisite from encountering a description of it.
+
+**Who could switch together?** Take the participants’ actual conditions for switching. Which partners could each participant count on? A conversion service might already cover an exchange. A promised switch could come too late. Check what each participant would gain relative to staying with the old method given the same choices by the others.
+
+Suppose each team in a finite group requires a positive gain. Additional adopters can only help, and teams that switch stay available throughout the period. If teams switching together can serve one another from the start and all other conditions are met, [compare the two ways to begin](https://fpf.tools/C.36.RP:4.6). For individual starts add those who can switch with the partners they already have. For a joint change start with everyone who could take part and remove those whose conditions fail even with all remaining partners. Repeat each calculation until the membership stops changing.
+
+**What would enable a first move?** Work back from the exchanges that would still need conversion. How many of them, or which costly ones, would have to change before the gain becomes positive? Try an adapter, new terms for bearing the cost or a commitment by a partner. Recalculate the gain to everyone affected.
+
+Check what each commitment can supply in time. Two teams could agree on a common format for their first exchange. A team needing instruction first might have to wait for a partner to qualify. In that case count only earlier partners as teachers when testing a joint start. After a group switches, [try the others again with the new teachers](https://fpf.tools/C.36.RP:4.6). Where new adopters can also impose costs, compare feasible combinations with those costs included. A participant who would lose in the full group might gain in a smaller one.
+
+**Who could keep going once the help ends?** At the next renewal compare continuing the practice with going back, given the same choices by the others. Ignore past outlays common to both choices. Include refunds and costs that would recur. Which partners could still commit for that period?
+
+Suppose only present users can take part. They can commit together and each finds that acceptable exactly when its own gain is positive. Additional partners can only help. Start with all present users and remove anyone who cannot gain even with everyone left. Repeat until the remaining users could agree to continue. Could we have removed a member of a workable agreement? The first such member would still have had every partner in that agreement and so would have passed the test. If the work needs someone we lost, [who else should have had help to start](https://fpf.tools/C.36.RP:4.6)? For a forecast, establish how participants actually decide and [what changes by the following period](#dtm444---distinguish-a-temporary-displacement-from-a-changed-law).
 
 MMP supplies the representation and admissible operations for the dependence. Do not infer any of these mechanisms from the word “competition.”
 
@@ -1206,6 +1246,18 @@ g(f) = 2 − 0.5 − 3(1−f).
 An independent estimate that omits partner conversion gives 2−0.5=1.5. The coupled estimate instead gives −0.9 at f=0.2 and 0.9 at f=0.8. At the lower share, ignoring compatibility therefore reverses the sign of the choice. Here other adopters facilitate adoption by reducing conversion work. No shared defensive response is needed.
 
 An available adapter costing 0.4 over the same horizon and reducing the conversion coefficient to 0.2 changes the gain to 2−0.5−0.4−0.2(1−f), or 0.94 at f=0.2. The participants, cost allocation and horizon are unchanged. If costs instead shift to old-method partners, both parties' consequences must be recomputed.
+
+**Could the teams start without the adapter?** Three teams each have five equally important partners. The other two teams are among the five. Of the three outside partners, one uses the new method and two will stay with the old. Each team requires a positive gain. All three are ready to switch. Each counts only partners already committed to using the new method over the comparison period. They may also make a binding agreement to switch together for that period.
+
+A team switching alone would lose 0.9. Even a pair would give each member only two partners out of five on the new method, a loss of 0.3. All three together give each member three out of five, a gain of 0.3. Thus all three could agree to switch, even though no team or pair meets its condition for going first. If they can commit only one at a time, how many need the adapter? Two. The first team can secure a gain of at least 0.94 with an adapter. The second can count on two partners using the new method. To secure a gain it too needs an adapter. The third can count on three and switch without one. This assumes each adapter serves one team at the stated cost and all three decisions can take effect in time.
+
+**Who needs the adapter if one team needs teaching first?** Call the teams A, B and C. Now C needs a demonstration from A **after A switches**. Allow time for it, keep the gains above and let teams ready at the same time make a joint commitment. The adapter stays with its user throughout. An adapter covers conversion only.
+
+With no adapter C cannot go in the first round. That leaves A and B, who would both lose. Give A the adapter. It can go first and teach C. Now B and C can count on A and each other, so both gain 0.3. One adapter suffices. Give it to B instead and C still needs a demonstration. A cannot count on C when deciding whether to go next. With two partners out of five, A would lose 0.3. Giving the adapter to C cannot supply the missing demonstration. The effect of the adapter depends on whose change makes the next one possible.
+
+**Can A and B continue?** After all three have switched, take another period of the same length. The adapter is gone. C must use the old method again. The outside partners stay as before. Keep the same benefit and conversion cost. A and B can agree to continue together. Either can go back at no cost. Neither has to pay the adoption cost again. If both continue, each has two partners in five using the new method and gains `2 − 3(1−2/5) = 0.2`. So both could continue.
+
+What if A has new staff and would have to spend 0.5 on training to continue? Even with B, A would lose 0.3. Without A, B has just one partner in five and would lose 0.4. Giving B alone an adapter on the earlier terms could keep B going. A would still lose even with B. If the only change we can make is to reduce A’s training cost, it must fall below 0.2 to keep both teams willing to continue.
 
 To test whether conversion work explains refusal, look for a change in that work with comparable partners, benefits, authority and opportunity. A calculated change in gain alone leaves the reason for refusal open. Adoption still requires opportunity, capability and authority; a positive gain is not a transmission event. DTM.2/.4 supply those further questions.
 
@@ -1347,6 +1399,8 @@ Only the first warrants the diversion account as stated. The others can still re
 
 Choose a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
 
+Define eligible occasions before the support or selection you are comparing can change inclusion. Follow them over comparable intervals, including those that never reach the report. If their outcomes are missing, could the possible results for them reverse the comparison? A difference among reported successes alone cannot answer that question.
+
 Observe the activity in conditions where the signal actually governs support, and check the work result independently. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
 
 The comparison must not assume the distinction it is meant to establish. If the only reason a method is labeled unreliable is that it is unfamiliar, filtering that label cannot validate the diagnosis.
@@ -1483,7 +1537,7 @@ Treating these as interchangeable produces false completion claims. A local impr
 
 ### DTM.8:4 - Solution
 
-**Identify the protected function, separate the intervention targets, follow their remaining effects and compare feasible combinations.**
+*Whose work must continue? → Where would we intervene? → What could still happen? → What else depends on the contribution we would remove? → How can we keep those commitments and find out when to reconsider?*
 
 #### DTM.8:4.1 - Restore the reference of protection
 
@@ -1512,25 +1566,29 @@ One action can affect several targets. Record those actual connections rather th
 
 For each feasible action, specify which relation in DTM.2/.3 or the subject model changes. Keep the comparison at the same recipient, horizon and relevant initial conditions.
 
-For reduced contact, retain what happens in already affected participants. For reduced established activity, retain earlier consequences and possible return. For reduced consequence, check whether the variant can still be transmitted. For restoration, compare rates of new impairment and recovery in like units. From the starting backlog derive what will remain at the date of use and which functions should then be available.
+For reduced contact, retain what happens in already affected participants. For reduced established activity, retain earlier consequences and possible return. For reduced consequence, check whether the variant can still be transmitted. For restoration, compare rates of new impairment and recovery in like units. From the starting backlog derive what will remain at the date of use and which functions should then be available (§5.2).
 
-When a numerical model is warranted, vary the corresponding parameters or operations rather than replacing every protective action with a common reduction factor. MMP supplies the model change and analysis. DTM.4 examines persistence or return; DTM.9 includes response formation and indirect effects.
+Carry the unfinished amount forward period by period. Add newly impaired work and subtract what was actually restored by the end of the period. Limit restoration to work already available for repair and the capacity remaining after other commitments. Subdivide the period if the order of arrivals and repairs matters. A small remainder can still prevent a required function if the unresolved work includes an indispensable part. For a maximum tolerable remainder at a deadline, subtract that maximum from the initial backlog plus new impairment up to the deadline. If the difference is positive, at least that much must be restored. Check when that work actually becomes available and whether the necessary parts can be restored in time. Check again at any earlier deadline.
+
+In a quantitative model, change the particular operation or relation the action affects. A common reduction factor can conceal the differences above (§5.1). MMP supplies the analysis. Use DTM.4 for persistence or return and DTM.9 when the protective response itself changes.
 
 #### DTM.8:4.4 - Which operations belong to the current job, and which results can it reuse?
 
 Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of the current job, what can be obtained from earlier work, and which other obligations call on the same performers or resources. Use C.32.MWA where several contributions must operate together.
 
-For example, “exclude an unreliable procedure” requires an available way to distinguish it under relevant conditions, authority to change admission, and an alternative means to continue needed work. A hypothetical perfect distinction is a model assumption, not an implemented capability.
+**Can we distinguish what we mean to exclude?** Find the last point at which the person responsible can recognise it and still act. What can they establish by then? Check the action on everything they still have to treat alike. Is there a way to protect the work throughout that group? If no common action suffices, seek an earlier observation, change what is admitted or find another way to carry out the work. Establish who may change admission and when that change takes effect (§5.3).
 
-Use the existing development and operational methods to obtain missing contributions. Restoring a capability can use a different tool, partner or division of work; C.36.RP helps avoid equating cultural recovery with a return to the old arrangement.
+**What will replace a lost contribution?** Work back from each remaining obligation to the latest time a replacement could take over. Can those who depend on it get access and use it by then? Check the transition itself and the resources needed to support the old and new arrangements together. Follow the records and permissions needed for later service, inquiry or [reconsideration](https://fpf.tools/DTM.9:4.5). Use the existing development and operational methods to obtain missing contributions. A different tool, partner or division of work may suffice (C.36.RP).
 
 #### DTM.8:4.5 - Compare combinations and the unchanged option
 
 Pass the distinct outcomes, costs, uncertainties and feasibility conditions to the existing portfolio and decision methods. Retain the unchanged option and a smaller bounded change.
 
-Check combinations for shared resource use and inconsistent assumptions. A result-checking operation can both stop faulty work and consume capacity needed for valid work. A repair activity can fail to catch up if new impairment continues faster than it restores function.
+Check combinations for shared resources and inconsistent assumptions. Which valid work must still go through while checking takes place? Find the capacity left for that work at each time it is needed. Compare the work that becomes newly impaired with what can be restored in the same interval (§§5.1–2).
 
-For example, an organizer must ensure that no valid booking can require the discontinued workshop to hold a session after a given date. Ending new invitations suffices if all existing bookings end by then and no outstanding invitation or other booking route permits a later session. An outstanding invitation that entitles its holder to a session after the cutoff defeats this guarantee, even if no one takes it up. If the invitation’s terms are unknown, establish whether they still confer that right. Establish which commitments and routes remain effective before deciding what else to change.
+To rule out a demand after a cutoff, follow outstanding obligations and each still effective right through its possible exercise and renewal. Can one permitted sequence create a later demand? Stopping new admissions settles the question only if all remaining routes also end in time.
+
+If a later demand remains possible, trace one sequence that creates it. Which steps could still be changed by agreement, by an authorised transfer or by timely fulfilment? Check whose acceptance each change requires. A transfer may preserve service while ending the original provider’s obligation. Establish separately whether the customer may still make the request. Repeat for other permitted sequences, keeping the same arrangements wherever the responsible participants cannot yet tell which sequence will occur. If every permissible arrangement leaves at least one conflicting sequence, revise the cutoff or the promise (§5.4).
 
 ### DTM.8:5 - Archetypal Grounding
 
@@ -1547,7 +1605,7 @@ The following actions address different targets:
 
 Combining the halving of established runs with review of every remaining result leaves 100 runs, 25 expected generated errors and 5 expected erroneous deliveries per week. This requires capacity to review all 100 results at the stated performance without displacing other needed work. If capacity permits only 50 uniformly selected reviews, expected detections are 50×0.25×0.8=10, leaving 15 erroneous deliveries rather than 5. Use OPS to resolve that capacity question.
 
-The error probability and review performance are assumptions for illustration, not empirical claims. If review changes future learning or recommendations, that additional feedback belongs in the model.
+To promise at most five erroneous deliveries **in expectation** from the hundred remaining runs, the review must prevent at least twenty expected errors. Each uniformly chosen review prevents `0.25 × 0.8 = 0.2` on average. We need all hundred reviews. Uniformly choosing fewer cannot meet the promise under these assumptions. This gives neither a bound on this week’s actual errors nor a reason to expect the same rates if review changes learning or recommendations (§§4.3–4.5).
 
 #### DTM.8:5.2 - The same unresolved stock can hide a different source
 
@@ -1555,15 +1613,23 @@ Let L be the expected number of unresolved erroneous results, e the expected arr
 
 At e=50 per week and r=1 per week, the stock is 50. Halving e or doubling r gives a stationary stock of 25, but through different actions. In the latter case 50 new erroneous results still arrive each week.
 
-The approximation assumes the resolution capacity supports a rate proportional to L. If a fixed-capacity correction team becomes saturated, that assumption fails; an OPS model is needed. The equal stationary stocks do not establish equal cost, delay, external consequence or further spread.
+The approximation assumes the resolution capacity supports a rate proportional to L. If a fixed-capacity correction team becomes saturated, an OPS model is needed. The equal stationary stocks do not establish equal cost, delay, external consequence or further spread.
+
+For a deadline, start instead with 30 unresolved results. Ten more arrive before Friday’s count. At that count at most five may remain unresolved. At least 35 corrections must be completed by then (§4.3). If the ten arrive after the last correction session, even 40 places in earlier sessions cannot meet the limit. Check whether any of the five that can remain would block the customer’s work.
 
 #### DTM.8:5.3 - Protecting exchange without rejecting a useful new method
 
-A group receives work represented in a new format. Restricting admission of incompatible records can preserve the current exchange function while also obstructing a useful method.
+A group receives work in a new format. Some submissions lose the units on conversion. A rule to exclude the unreliable procedure needs a usable distinction, authority to act and another way to continue required exchanges (§4.4). Suppose the format name alone is visible before acceptance and both procedures use that name. A ban covers both. Could an authorised reviewer obtain the conversion record in time and tell which procedure produced the submission? If either procedure can lose the units, test the correspondence with the original.
 
-Possible changes include a verified adapter, a more informative compatibility check or a bounded migration of the receiving work. Their subject engineering methods establish whether exchange succeeds. DTM.2/.6 examine how compatibility affects adoption; DTM.9 becomes relevant if the checking response itself changes useful participation.
+Compare a verified adapter, a more informative check and a change in the receiving work. Can the reviewer use the original and complete the check while the submission can still be corrected? The engineers must establish whether the exchange succeeds. DTM.2 and DTM.6 examine the effect on adoption. If the check itself changes participation or prevents the next assessment, return to [DTM.9 §5.4](https://fpf.tools/DTM.9:5.4).
 
 Calling the new format an infection would conceal the actual problem. Continuing the old arrangement, converting at the boundary and changing the arrangement are alternatives with different costs and consequences.
+
+#### DTM.8:5.4 - Can the workshop close on the promised date?
+
+An organiser must ensure that no valid booking can require the workshop to hold a session after June. Ending new invitations suffices if all existing bookings end by then and no outstanding invitation, renewal or other route permits a later session. An outstanding invitation entitling its holder to a July session defeats this guarantee even if nobody exercises it. If the terms are unknown, recover them before declaring the June closure assured (§4.5).
+
+Suppose that invitation is the only remaining route. A second workshop can offer a July session. Under the invitation the holder must agree to the replacement and release the first workshop. A refusal would leave the first workshop committed to provide the session. If the holder agrees and the second workshop undertakes the session in time, verify that the holder can use the booking with the replacement, including access to the required materials. The customer retains a July session while the first workshop can close. Who will still hold the booking and acceptance records if the customer later needs a correction (§4.4)?
 
 ### DTM.8:6 - Bias-Annotation
 
@@ -1600,11 +1666,13 @@ The location of an intervention determines which relations it can change. Keepin
 
 ### DTM.8:11 - SoTA-Echoing
 
-[Medzhitov, Schneider and Soares, *Disease Tolerance as a Defense Strategy* (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3564547/) are a historical source for distinguishing reduction of an agent's amount from reduction of its damaging consequences. This pattern adapts the causal distinction to named activities and functions; it does not equate disease tolerance with social tolerance.
+**Which consequence would change?** We **adapt** the distinction in [Medzhitov, Schneider and Soares (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3564547/) between reducing an amount and reducing the resulting damage. In §§4.2–4.3 compare the effect on the protected function at a given level of activity with the effect of reducing that activity. Counting the activity alone misses one route in §5.1. The distinction carries no biological explanation over to social practice.
 
-[Tang, Mou and Xu, *Defense strategies for plant health: Disease resistance and tolerance* (2025)](https://academic.oup.com/plcell/article/37/8/koaf186/8215596) also distinguish protective effects from damage caused by the response. That distinction informs the comparison of residual effects and response costs in :4.3–.5; the receiving practice must establish the effects of its actual actions.
+[Tang, Mou and Xu (2025)](https://academic.oup.com/plcell/article/37/8/koaf186/8215596) distinguish protection from damage caused by the response. We **adapt** that question by including displaced useful work in §§4.3–4.5. Reconsider a favourable comparison when other commitments draw on the same support.
 
-Compared with one generic suppression target, the four-target account can show why a locally successful action leaves spread or impaired function unresolved. Compared with a complete protection model, it can stop after the smallest relation sufficient to distinguish feasible choices. Existing subject methods establish intervention effects; existing decision methods compare their outcomes.
+**What must survive withdrawal?** We **adapt** the attention to dependent systems, continuity and necessary records in [NIST AI RMF Playbook, GOVERN 1.7](https://airc.nist.gov/airmf-resources/playbook/govern/). The guidance concerns retirement of AI systems. In §§4.4–4.5 we follow outstanding choices through their possible exercise. A list of present users can miss a right that nobody has exercised (§5.4). Check again when an agreement can be renewed or the replacement loses access.
+
+Comparing the four targets costs more than counting a single reduction. Stop once the supported differences suffice to choose among feasible actions. The receiving practice establishes actual effects, and decision methods compare their consequences.
 
 ### DTM.8:12 - Relations
 
@@ -1648,7 +1716,7 @@ An immediate decrease can therefore coexist with later release of another varian
 
 ### DTM.9:4 - Solution
 
-**Model how the response is generated and sustained, how it acts on each relevant activity, and how those effects return to the conditions that generate it.**
+*What prompts the response? → What does it change now? → Whose work can still continue? → What can those responsible learn afterwards? → How would they recognise the need to revise it in time?*
 
 #### DTM.9:4.1 - Identify the response and its information
 
@@ -1656,19 +1724,19 @@ Use DTM.8 to name the protected function and target. Recover what generates the 
 
 Specify the operation that follows and the means needed to perform it. C.30.LCA supplies the relevant control relations; the technical or organizational practice supplies the detection and action method.
 
-If recognition is uncertain, retain its consequential errors. An action that perfectly distinguishes useful and faulty variants is not available merely because the model assigns them different symbols.
+If recognition is uncertain, retain the consequential errors. Follow what the decision maker could tell under the rule then in force. A condition distinguished in the model may have been unobservable in time to act ([DTM.8 §4.4](https://fpf.tools/DTM.8:4.4)).
 
 #### DTM.9:4.2 - Choose the response state and time description
 
 Represent formation, decay, persistence and capacity limits at the resolution needed by the question. A response may depend on current activity, past experience or prediction. Use a state or history sufficient to represent that dependence.
 
-An algebraic rule a=F(x,u) can describe an entitlement that takes effect as soon as its conditions hold. Here x describes relevant activity and u the proposed change. If the same expression approximates how people actually respond, establish whether delay or earlier experience would change the answer. One possible model of a delayed adjustment is
+Distinguish when an obligation or permission takes effect from when its holder can or does act. If the present conditions alone determine the current response, write it as `a = F(x,u)` for relevant activity x and proposed change u. When earlier experience still affects the response, compare histories with the same present inputs. If the rate of adjustment is proportional to the difference from the currently indicated response, with constant time scale τ, the relation is
 
 ~~~text
 τa' = F(x,u) − a, with τ > 0.
 ~~~
 
-This illustrative first-order adjustment does not automatically represent learning, saturation or several kinds of memory. Introduce those relations only where supported. MMP.11/.18 govern the state choice and any reduction.
+At a fixed indicated response, a longer time scale gives a smaller initial adjustment for the same gap. If the gap is already zero the response stays there while the indication stays fixed. Check the proportionality and time scale before using this simplification. Learning, limited capacity or retained evidence can require a different model (§5.4). Use MMP.11 and MMP.18 to choose the state and test a reduction.
 
 Test the simplification against the decision. A stationary comparison can tolerate a reduction that would be unsuitable for startup, short disturbances or a deadline. Even a fast response can matter when a brief transient crosses an irreversible boundary.
 
@@ -1678,7 +1746,7 @@ For every variant that can change the conclusion, recover how the response chang
 
 Then follow indirect effects through the relations identified in DTM.6: released capacity, lost prerequisite capability, changed compatibility or a changed audience. Connect resulting participant states to transmission with DTM.3.
 
-Do not add a common resource or a biological mechanism merely to complete a familiar model. A compatibility restriction may operate through exchange opportunities alone; a checking process may instead share scarce staff time with the work it checks.
+Establish each link required by the explanation. Which exchanges become possible or cease? Which activities actually draw on the same means? A change in opportunities to exchange can matter even if the participants share no operating capacity. Check capacity separately when the work and its review draw on the same people (§5.4).
 
 #### DTM.9:4.4 - Account for response costs and restoration
 
@@ -1693,6 +1761,12 @@ For a response that must operate during the work, determine which contributions 
 Compare the unchanged arrangement with the feasible response changes. Use DTM.4 for persistence and return, and the appropriate mathematical and computational methods for the calculation.
 
 Where variants can change, examine a consequential alternative that differs in response sensitivity or continuation mechanism. Separate a possible variant from evidence that it will arise. DTM.2 supplies reconstruction or change; DTM.5/.6 explain differential continuation. Reuse the existing improvement and model-revision methods rather than adding an automatic escalation rule.
+
+**Could this restriction prevent its own revision?** Work back from the finding that would justify a change. Who could still obtain the evidence, report it and act on it under the proposed restriction? If it rules out the only trial that could give that evidence, compare a separate permitted trial or another source of evidence. Silence under the restriction can persist even after the original difficulty has disappeared.
+
+**Could the evidence arrive in time?** Begin with the rule for revising the decision. Recover the present assessment and work back to a sequence of admissible findings that could change it. Count only observations that the restriction still permits and that can reach the responsible person in time. For a finite sequence of review opportunities, start with the present assessment and apply every still possible update at the first opportunity. Carry each resulting assessment and its remaining permissions forward to the next. Include missed opportunities where allowed. Use the actual dependencies among findings, permissions and schedules. With all feasible extensions and only those extensions retained at each step, the resulting histories are exactly the possible ones. Merge histories only when they give the same options, information and consequences for the remaining decision.
+
+If no history can reach reconsideration by the deadline, new evidence through this route cannot change the decision in time. One favourable history gives a possibility. To promise a timely decision, seek one review procedure that works for every continuation it allows. Each reviewer must be able to follow it using only what they can tell by each decision. Distinguish the promise to review from a promise to lift the restriction. Where the rule itself changes whose results can be observed, compare the covered and excluded work before generalising from recorded outcomes (§5.4).
 
 Return the condition under which the response helps, its adverse effects, sensitivity to uncertain relations and the observation that would change the choice. “Protection works” is too broad when the result holds only for one variant or one recipient.
 
@@ -1758,9 +1832,11 @@ The response state must then distinguish current compatibility from retained evi
 
 For a small constructed case, let m be a retained warning score. The rule holds the format when m≥0.4, starts at m_0=0.8, and updates after an authorized exchange test by m_next=0.8m+0.2e, where e=1 for a failed test and 0 for a successful one. Four successful tests give scores 0.64, 0.512, 0.4096 and 0.32768. The rule therefore still holds the format after the first three tests and releases it after the fourth, although the latest observed outcome is the same throughout.
 
-A rule based only on the latest outcome would release it after the first success. Neither rule is justified by this arithmetic alone: the subject engineering method must establish which exchanges were tested and what evidence warrants admission. If the restriction also prevents every new test and the score has no other update, m remains 0.8 and the restriction sustains its own lack of new evidence.
+A rule based only on the latest outcome would release the format after the first success. Neither rule is justified by this arithmetic alone. Establish which exchanges were tested and what evidence warrants admission. If the restriction prevents every new test and the score has no other update, m remains 0.8 and the restriction sustains its own lack of new evidence (§4.5).
 
-The subject control and learning methods define how evidence is updated.
+Suppose three authorised test slots remain before the purchasing decision and no other update is possible. Starting from the same score, a success gives the lowest next score and the update increases with the previous score. Thus even the lowest reachable score after three tests is 0.4096. A fourth appointment with the reviewer could let the team cross the threshold if all four tests succeed. It must leave time to check the result and notify the buyer. Reserving it can displace other work. It cannot ensure approval. With only the original three slots, the buyer can already plan on the hold remaining.
+
+Suppose some teams now obtain approval. Their successful exchanges leave open what would have happened to excluded teams. Compare what each team needed to send and which conversions were tested. Before applying their results to the excluded teams, establish what makes these uses comparable or obtain separate permitted evidence. The subject control and learning methods determine how the evidence changes the next decision.
 
 ### DTM.9:6 - Bias-Annotation
 
@@ -1803,7 +1879,9 @@ A response belongs inside the model when it is produced by, and changes, the mod
 
 [Zilio et al. (2026)](https://doi.org/10.1016/j.tree.2025.12.002) reinforce the need to distinguish interaction routes across scales. A changed local interaction therefore needs a stated connection to transmission, rather than an assumed population benefit.
 
-Compared with a fixed suppression term, an endogenous response can reveal costs, differential sensitivity and memory. Compared with an unrestricted multi-process simulation, the method adds only relations that can change the receiving decision. MMP.18 supplies the reduction test, C.30.LCA the control distinctions and the subject practice the realizable response.
+**Can the restriction obscure its own effects?** We **adapt** [Lakkaraju et al., *The Selective Labels Problem* (2017), Fig. 1](https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf#page=4). Earlier decisions can determine which outcomes become observable. Their comparison of predictors has its own assumptions. In §4.5 we also ask whether the observations still allowed could change this decision in time (§5.4). Reopen that comparison when another source of evidence becomes available or the admission rule changes.
+
+A fixed response can suffice when variations in its cost, memory or dependence on the work cannot change the choice. Where they can, trace those specific dependencies. Test simplifications with MMP.18 and recover the control relations with C.30.LCA. The subject practice establishes which actions are feasible.
 
 ### DTM.9:12 - Relations
 

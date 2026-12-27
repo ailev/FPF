@@ -31,17 +31,17 @@ Use Financial Domain Modeling to establish whose financial position a model desc
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [FDM.1 - Recover the Financial Position Behind a Record](#fdm1---recover-the-financial-position-behind-a-record) | Stable | Right, duty and record; score; loan position | A.2.8 and A.2.8.PER; FDM.2 for a disputed party. |
-| 2 | [FDM.2 - Choose Party and Group Boundaries for Financial Modeling](#fdm2---choose-party-and-group-boundaries-for-financial-modeling) | Stable | Debtor; entity; fund; founder group; guarantee; usable cash | FDM.1 for positions; SIE.5–6 for identity and composition. |
-| 3 | [FDM.3 - Derive Events and Conditional Flows from Financial Contract Terms](#fdm3---derive-events-and-conditional-flows-from-financial-contract-terms) | Stable | Principal; accrued interest; payment allocation; calendar; guarantee trigger; conditional and actual flow | FDM.1–2 for terms and parties. Use FDM.4 to establish actual effects. |
-| 4 | [FDM.4 - Establish What a Financial Action Changed](#fdm4---establish-what-a-financial-action-changed) | Stable | Approval; instruction; posting; payment; effect; residual obligation | Relevant positions, parties and terms from FDM.1–3 or existing sources. Applicable institutional rules and evidence for the event in question. |
-| 5 | [FDM.5 - Trace a Financial Service to a Participant's Result](#fdm5---trace-a-financial-service-to-a-participants-result) | Stable | Score use; admission; financial benefit; service output | FDM.1–4 when financial meaning or effect is missing; relevant decision practice. |
+| 1 | [FDM.1 - Recover the Financial Position Behind a Record](#fdm1---recover-the-financial-position-behind-a-record) | Stable | Right, duty and record; score; loan position, assignment, collection authority | A.2.8 and A.2.8.PER; FDM.2 for a disputed party. |
+| 2 | [FDM.2 - Choose Party and Group Boundaries for Financial Modeling](#fdm2---choose-party-and-group-boundaries-for-financial-modeling) | Stable | Debtor; entity; fund; founder group; shared guarantee, consolidation, usable cash | FDM.1 for positions; SIE.5–6 for identity and composition. |
+| 3 | [FDM.3 - Derive Events and Conditional Flows from Financial Contract Terms](#fdm3---derive-events-and-conditional-flows-from-financial-contract-terms) | Stable | Principal; accrued interest; payment allocation; calendar; guarantee trigger; conditional and actual flow, rate reset, forecast | FDM.1–2 for terms and parties. Use FDM.4 to establish actual effects. |
+| 4 | [FDM.4 - Establish What a Financial Action Changed](#fdm4---establish-what-a-financial-action-changed) | Stable | Approval; instruction; posting; payment; effect; residual obligation, set-off, incomplete history | Relevant positions, parties and terms from FDM.1–3 or existing sources. Applicable institutional rules and evidence for the event in question. |
+| 5 | [FDM.5 - Trace a Financial Service to a Participant's Result](#fdm5---trace-a-financial-service-to-a-participants-result) | Stable | Score use; admission; financial benefit; service output, transfer cost | FDM.1–4 when financial meaning or effect is missing; relevant decision practice. |
 
 # Financial Domain Modeling Readme
 
 ## Practical entries
 
-Start with the question someone has to act on. When you are to construct the model, work from the actual request and its terms. Decide what you must establish, for whom and by when. Use an applicable model and develop what the request still leaves open. To practise selecting the distinctions yourself, set out a first account before seeing a worked choice. You can use an open question from your work or revisit an earlier account you constructed. If an existing position or bound settles the question, give the answer and its grounds. If the request also calls for a particular payment, calculation or document, identify that deliverable. Use the Table of Contents to go directly to the method you need. The cases below illustrate choices made for two particular requests.
+Start with the question someone has to act on. When you are to construct the model, work from the actual request and its terms. Decide what you must establish, for whom and by when. Work back from that result to the rights, events and resources it requires. Use an existing model where it fits. Check which conditions the available accounts establish. To practise selecting the distinctions yourself, set out a first account before seeing a worked choice. You can use an open question from your work or revisit an earlier account you constructed. If an existing position or bound settles the question, give the answer and its grounds. If the request also calls for a particular payment, calculation or document, identify that deliverable. Use the Table of Contents to go directly to the method you need. The cases below illustrate choices made for two particular requests.
 
 **FDM** is the reference code for this framework. FDM.3:4.2 identifies section 4.2 of pattern 3. An agent can explain a case or supply a model. When the choice of model belongs to you, use assistance for the work you delegate and justify the choices you make. In the two cases below the author supplies the question and much of the model. The examples stipulate their terms and facts. For an actual arrangement, use the applicable financial and institutional interpretation.
 
@@ -68,14 +68,14 @@ For unclear terms, use FDM.1 or FDM.3. For a disputed occurrence, use FDM.4. For
 - **Situation:** A group's cash balance is used to claim that one member can pay a debt.
 - Question: Can this entity meet its payment by the due date? If the recipient also needs to know which funds it can use, what gives this entity timely access to them?
 - First useful result or blocker: A finding on whether the entity can pay by the deadline, the usable sources or amount requested, or the unresolved condition that could change the answer.
-- **Start with:** FDM.2 for the party and payment boundary. Which event counts as payment? Work back from its deadline to when the payer needs the funds and authority to use them. A lower bound can suffice then. For support use FDM.1 for rights and obligations, FDM.3 for terms and timing, FDM.4 for actual effects. For a common facility consider what its holder will know when choosing the beneficiary.
-- Stop or return: Report whether the entity can pay if the available funds or a sufficient bound settle it. If the recipient needs the sources or the exact amount, give those with their basis or identify what remains unresolved. Revisit a conclusion about availability or support if a relevant term or event changes.
+- **Start with:** FDM.2 for the party and payment boundary. Which event counts as payment? Work back from its deadline to when the payer needs the funds and authority to use them. Can the payer choose a funded route with what it knows then (§4.4 of FDM.2)? For support use FDM.1 for rights and obligations, FDM.3 for terms and timing, FDM.4 for actual effects. For a common facility consider what its holder will know when choosing the beneficiary.
+- Stop or return: Report whether the entity can pay when that test settles it. A lower bound on funds can suffice for a route the payer can use. If the recipient needs the sources or the exact amount, give those with their basis or identify what remains unresolved. Revisit a conclusion about availability or support if a relevant term or event changes.
 
 X owes 100 on day 7. Transfers from X’s account settle immediately. After other receipts and obligations it has 20 available then. Y has 150. X and Y share a founder. Use [FDM.2](#fdm2---choose-party-and-group-boundaries-for-financial-modeling) to distinguish exposure to the founder group from X’s ability to pay. There is a gap of 80 in X’s named cash account. To judge whether X can pay, establish what other funds, if any, X can call on by day 7. If the 20 exhaust all usable funds by that date, X cannot make the full payment. Adding the two balances establishes no right or means for X to use Y’s cash.
 
 Suppose Y undertakes to transfer 80 to X before day 7. Use FDM.1 to establish the obligation and its parties and FDM.3 to derive the conditions and timing of the transfer. A guarantee payable to the creditor after X fails and a valid demand is made gives the creditor a conditional recovery route. Performance of that guarantee would pay the creditor. It would not give X cash to make the original day-7 payment. If the terms leave the timing of support open, report that limit.
 
-Use FDM.4 to examine the event that would make the funds usable. A support commitment, transfer permission or sent payment instruction can precede receipt. Suppose Y transfers 60 under its support obligation and X can use it before day 7, with nothing else in the cash account changed. The two named sources cover 80 of the 100 due. Whether X can cover the remaining 20 depends on the other funds it can use by the deadline. Y has performed 60 of its commitment of 80. Update X’s payment account with the confirmed receipt. If the deadline is still ahead, receiving the remaining 20 in time remains a conditional scenario until its outcome is established. Revise any conclusion inconsistent with the established events.
+Use FDM.4 to examine the event that would make the funds usable. A support commitment, transfer permission or sent payment instruction can precede receipt. Suppose Y transfers 60 under its support obligation and X can use it before day 7, with nothing else in the cash account changed. The two named sources cover 80 of the 100 due. Whether X can cover the remaining 20 depends on the other funds it can use by the deadline. Y has performed 60 of its commitment of 80. Update X’s payment account with the confirmed receipt. If the deadline is still ahead, receiving the remaining 20 in time remains a conditional scenario until its outcome is established. Revise any conclusion inconsistent with the established events. If the last 20 has left Y and X cannot use it until day 8, neither can use that 20 on day 7. X still needs another timely source.
 
 Return the eligibility of the sources, amount available or finding about capacity to pay that the recipient requested. If receipt remains unknown, give what the available bounds establish. When a financing or payment choice is needed, the responsible party can use that result to compare its options. For portfolio risk, common dependence on the founder may matter even when X cannot use Y’s funds. Keep the group exposure distinct from the cash available to X.
 
@@ -93,11 +93,11 @@ Consider a loan with an advance of 100 and a contractual payment of 105 on day 3
 
 ## FDM.Reference:2 - How the methods connect
 
-Use FDM.1 to recover the financial position described by a record and FDM.2 to establish the parties or grouping the question requires. Either result can suffice. A lender asking who owes an amount may already have all the information needed once the entity is identified.
+[Whose claim would this payment settle](https://fpf.tools/FDM.1:4.1)? The party collecting the money may be acting for the creditor. Use FDM.1 to recover the position behind the record. Under the applicable terms, who holds each part of the claim and to whom can the debtor pay it now? Those answers can change on different dates. Use FDM.2 to resolve the parties or grouping. Either result can suffice. If only the debtor’s identity is in doubt, resolving it may answer the question.
 
-With sufficient terms and party identities, use FDM.3 to derive what the contract requires when its conditions hold. Scenario assumptions can support conditional flows. Expected flows also require a basis for the expectations. For actual performance, use FDM.4 to establish an occurrence and its effect, such as a remaining obligation. An unresolved institutional condition can limit the finding.
+[What changed in the amount due](https://fpf.tools/FDM.3:4.5)? Use FDM.3 to derive what each party owes if the conditions in the terms are met. Use scenario assumptions for conditional flows and justify any weights for expected flows. A revised expectation can change a forecast while leaving the debt intact. A receipt can change the amount that earns interest even if the next payment date stays fixed. Use FDM.4 to establish which event took effect and [what remains outstanding](https://fpf.tools/FDM.4:4.4). A disputed condition can leave that answer open.
 
-When a flow must be derived, use FDM.1:4.2 to establish the operative terms and interpretations that matter. In FDM.3:4.2–4.3, connect each condition to its consequence, identify the relevant state and dates, then derive the amount and next state. The partial-payment and guarantee cases show how to adapt the construction. For a settled fixed payment, the two-row account in FDM.3:5.1 can suffice.
+When a flow must be derived, use FDM.1:4.2 to establish the operative terms and interpretations that matter. In FDM.3:4.2–4.3, connect each condition to its consequence, identify the relevant state and dates, then derive the amount and next state. When another claim depends on that state, follow the change into its terms. Stop when the remaining differences can no longer change the requested answer or its grounds. For a settled fixed payment, the two-row account in FDM.3:5.1 can suffice.
 
 Use FDM.5 to trace a service output through its use to a participant’s financial result. If the connection depends on the meaning of a position or the effect of an event, establish that contribution. In the other direction, a known financial change may raise a question about whom it served. Follow the connection needed for the task. When the answer depends on the path or timing of a transfer within a group, trace the debit, receipt and any funds still in transit far enough to establish the position at the relevant cutoff. Across a period that includes both postings, the fee may be the group’s only external cash cost. Which of these answers the question depends on whose funds are at issue and which alternative is being compared.
 
@@ -105,7 +105,9 @@ Interpreting a payment under a contract can be part of deriving the remaining ob
 
 ## FDM.Reference:3 - Connect models by the financial question
 
-Begin with the decision the financial model will support. Identify the party, position or instrument and the date that matter to that decision. Work out which financial situations are consistent with the available account and terms. If none is, resolve the incompatible premises or qualify the answer. Can two situations with the same account require different actions? If so, retain the distinguishing right, event or term, or obtain evidence for it. If the answer is the same throughout, use it even when the underlying histories differ.
+Begin with the decision the financial model will support. Identify the party, position or instrument and the date that matter. Work out which financial situations fit the available evidence and terms (FDM.4:4.3–4.4). If none does, resolve the conflict or leave the disputed conclusion open. Use an answer that holds throughout, even if the histories differ.
+
+For a payment instruction, test whether the payer can choose whom to pay, how much and by which means with the information and authority it will have by the instruction deadline. If no choice works across the cases the payer still cannot distinguish, identify the facts that would separate them. Can the payer learn enough in time, or must the parties change the payment arrangements? For a promise that leaves other parties free to choose, test whether the payer can honour all the calls they are entitled to make together (FDM.2:4.4).
 
 When two models must work together, choose the detail on each side for the same decision. Two installments due to the same creditor in the same month can be combined for a question about the total due in that month, once their amounts, currency and inclusion are established. Before promising to pay each installment on time, work back from timely settlement through the chosen payment route to the deadlines for funds and authorization. To establish timely performance, the total paid during the month can conceal a late first payment. Match the settlements and their effective times to the installments. A reliable statement that both were settled by their due times can answer directly. An explanation of how the payment service achieved that result also needs the actions that brought it about.
 
@@ -128,7 +130,7 @@ For this example, assume the advance of 100 has occurred and sufficient evidence
 
 If the requested statement depends on funding, payment or discharge, use the corresponding established event or effect. FDM.4 helps establish it when it is still in question. Keep the original contractual schedule alongside the observed performance when reporting or modeling risk needs both. The connection is adequate when it answers the receiving question or shows precisely which premise remains unresolved.
 
-[FIBO][FIBO] describes financial concepts and their relations. [ACTUS][ACTUS] supplies logic for deriving scheduled contractual events from terms. A model may need either or both. To implement a correspondence, inspect the definitions, terms, encoding and outputs on which it relies.
+[FIBO][FIBO] helps distinguish the parties and rights a field can denote. Use the agreement and evidence of its effect to decide which relation holds here. [ACTUS][ACTUS] supplies rules for deriving events and amounts from contractual terms. [FINOS CDM][CDM-EVENT] can express how an event changes a trade. Match each affected position to what becomes of it, including a split between holders or the end of a claim. Compare the scheduled event with what the parties did. Apply the operative terms to establish what changed. If the next amount differs, trace it back through the calculation to the balance used, the allocation of the previous receipt and the authority to receive it. Check the definitions and encodings on both sides before changing the calculation.
 
 ## FDM.Reference:4 - Parties, resources and several useful structures
 
@@ -140,7 +142,9 @@ Suppose X and Y have 100 between them in the same currency. Both balances are no
 
 A financial service can depend on several kinds of relation. An agreement can contain a guarantee clause. The creditor holds the right it grants, and the guarantor may perform by paying the creditor. The creditor may then spend the cash received on equipment. A service model can connect those actions, parties and positions without treating the creditor or the acquired equipment as parts of the agreement. To choose how far to follow each relation, change the use of the same payment: its receipt can answer a collection question, while a question about discharge also needs the application of the receipt under the terms.
 
-For a common funding facility, establish when the authorized allocator can identify the account to fund. A payment service may act under an existing mandate. If release requires a named officer’s approval, include the time needed to obtain it. A facility of 100 can meet a single request for 60 from either X or Y if the authorized allocator can learn the payee and direct the funds there in time. If funds must be reserved by account in advance and cannot move later, a guaranteed 60 at each possible account would require 120. If both may call simultaneously, one timely message still leaves the facility 20 short. A scenario forecast can use stated assumptions. For a service-probability target, identify the relevant population and probability of timely service, including both demand and the ability to respond. A supported lower bound can establish the target. Service in every allowed outcome meets any probability threshold up to one. [Dated funding](https://fpf.tools/FIN.2:4.4) · [Shared claims](https://fpf.tools/FIN.23:4.3)
+For a common funding facility, establish when the authorized allocator can identify the account to fund. A payment service may act under an existing mandate. If release requires a named officer’s approval, include the time needed to obtain it. A facility of 100 can meet a single request for 60 from either X or Y if the authorized allocator can learn the payee and direct the funds there in time. If funds must be reserved by account in advance and cannot move later, a guaranteed 60 at each possible account would require 120. If both may call simultaneously, one timely message still leaves the facility 20 short.
+
+A scenario forecast can use stated assumptions. To assess the probability of timely service, specify whose requests count. Allow for both demand and the ability to respond. Identify the cases in which one feasible plan ensures timely service. Their combined probability is a lower bound on success under that plan. If the bound meets the target, the plan qualifies. Covering every possible case gives a bound of one for that population. [Dated funding](https://fpf.tools/FIN.2:4.4) · [Shared claims](https://fpf.tools/FIN.23:4.3)
 
 ## FDM.Reference:5 - Practical gain, cost and evidence
 
@@ -156,11 +160,11 @@ The loan and group-funding cases connect a description to the financial relation
 
 Use [FPF A.2.8][DUTY] for duties, [FPF A.2.8.PER][PER] for permissions and [FPF A.2.9][ACT] for communicative work. Use ADM for the administrative question in the case. These distinctions matter when a financial term or record leaves the actual right, duty, permission or act unclear.
 
-A data dictionary may answer a question about a term. To derive behavior from terms, use an event model. To establish how a service output was used and what it contributed, examine its role in the work of the participant concerned. Combine these accounts where the question connects them. Reconsider an affected conclusion when terms, institutional conditions, observed behavior or intended use change its basis.
+A data dictionary may answer a question about a term. For a fixed obligation, a statement of the amount and due date may suffice. To derive how performance depends on choices or conditions, use an event model. To establish how a service output was used and what it contributed, examine its role in the work of the participant concerned. Combine these accounts where the question connects them. Reconsider an affected conclusion when terms, institutional conditions, observed behavior or intended use change its basis.
 
 ## FDM.Reference:7 - Using the connected account correctly
 
-Where two models join, check that they refer to compatible parties, positions, terms and times. Preserve the conditions for any projected event. For a claim about use or effect, examine whether the evidence supports that particular occurrence and consequence. Reuse adequate results while their conditions hold.
+Where two models join, check that they refer to compatible parties, positions, terms and times. Preserve the conditions for any projected event. For a claim about use or effect, examine whether the evidence supports that particular occurrence and consequence. After a correction, recalculate from the earliest affected position through each dependent claim. Reuse a result if the correction leaves its grounds intact.
 
 If an amount field is substituted for the amount due, recover the contractual meaning. If group cash is treated as available to one member, check that member’s access. If a service output is credited as a participant’s outcome, trace its actual use and contribution. Preserve unrelated conclusions that still have adequate grounds.
 
@@ -183,7 +187,7 @@ For source qualifications, citation and edition information, see the [Sources an
 
 Use this pattern when a balance, agreement, score or label leaves unclear whose financial position it concerns or which terms apply. Identify the party and the question the record is being used to answer.
 
-Establish the relevant right, obligation or other financial interest of the identified party under the conditions and at the time in question. Explain how the records and resources bear on that position.
+Establish the relevant right, obligation or other financial interest of the identified party under the conditions and at the time in question. Explain how the records and resources bear on that position. For a collection, check whose right the payment satisfies and whether the collector must pass the proceeds on.
 
 Use an adequate account directly. If only the report layout has changed and the position is still established, the existing interpretation can suffice.
 
@@ -205,9 +209,11 @@ A right to future payment can be established while the payment itself remains un
 
 ### FDM.1:4 - Solution
 
+*Whose position matters? → What gives the party this right or duty? → When does it take effect? → What does the record establish? → What could the party actually use when needed?*
+
 #### FDM.1:4.1 - State the financial question and relevant party
 
-Start from what the recipient must be able to say or do. Whose claim would a payment discharge, whose duty would remain, or who could draw on the money? Follow the operative relation to its holder and to any other party whose position the answer depends on. If the named account could belong to an agent acting for someone else, ask whether substituting that holder would change the financial conclusion. An established holder can be used directly. Clarify a choice of perspective only when it matters and the request leaves it open.
+Start from what the recipient must be able to say or do. Whose claim would a payment discharge, whose duty would remain, or who could draw on the money? Follow the operative relation to its holder and to any other party whose position the answer depends on. If the account holder might be an agent, ask what would change if it collected for someone else. Where that matters, identify the principal and check what the agent may receive or retain. An established holder can be used directly. Clarify a choice of perspective only when it matters and the request leaves it open.
 
 If the answer depends on a disputed identity or group boundary, use FDM.2 or [SIE.5][SIE]. A trading name, group identifier or database key can locate records. Check the entity it identifies before relying on it to resolve the dispute.
 
@@ -215,11 +221,15 @@ If the answer depends on a disputed identity or group boundary, use FDM.2 or [SI
 
 Use the terms and institutional basis applicable to this question. Establish what right, duty or interest exists, who holds it, against whom when relevant, and with what content, conditions and timing. If its existence is disputed, state what the available basis establishes.
 
-For a position governed by an agreement, identify the operative agreement for the parties and time in question. Include definitions, elections and amendments that affect the answer. Follow an incorporated reference when it contains a needed interest convention, guarantee notice procedure or other term. A proposal may carry the same commercial label as a concluded agreement. Check which document and status the claim relies on.
+For a position governed by an agreement, identify the operative agreement for the parties and time in question. Include definitions, elections and amendments that affect the answer. Follow references to any incorporated provision that supplies a needed condition, such as a notice procedure or an interest convention. Check the status of the document and the acts that put it into effect. A title common to several versions leaves their status open.
 
 For a provision requiring or permitting action, establish who must act or may choose, what the action or election is, which condition activates it, and when it applies. Read the relevant definitions and exceptions. Preserve the provision’s location when a later user must inspect the derived rule. A few operative sentences can suffice for a simple agreement.
 
-Where interpretation could change the result, identify the particular question. Does the weekend adjustment move the payment date alone or also the end of ordinary interest accrual for this installment? Apply an existing supported interpretation for the parties, date and use in question. If a new interpretation is needed, supply the operative text, parties, competing readings, date and intended use to a qualified interpreter, or interpret the provision within your own competence and authority. Use the supported result in the calculation. Where the reading remains open, retain the conditional results. Readings that give the same amount today can diverge at a later date.
+**Who acquired what?** Establish what each party held or owed immediately before the proposed change. A grant can create a new right. Read the grant, transfer or mandate to determine which performance it covers. Check the authority of the parties and the conditions for the change to take effect between them. For a partial transfer, divide the original claim into what passed and what remained. Reconcile the parts to the original amount, allowing for any change to the debt itself. For each part check what happens to accrued amounts, security, defences and any duties of the previous holder under the governing rules.
+
+Then take the debtor’s perspective. Establish whose receipt would discharge each part at the proposed time of payment. Check separately when any required consent, notice or proof took effect for this purpose. Authority to collect can change while the claim stays with its holder. A claim can pass while the debtor can still pay the former holder. Follow the proceeds into any duty to remit them. That duty can remain after the debtor has performed.
+
+Where interpretation could change the result, identify the particular question. Which events, amounts or dates would change under each reading? Follow the effects into the next calculation (§5). Apply an existing supported interpretation for the parties, date and use in question. If a new interpretation is needed, supply the operative text, parties, competing readings, date and intended use to a qualified interpreter, or interpret the provision within your own competence and authority. Use the supported result in the calculation. Where the reading remains open, retain the conditional results. Readings that give the same amount today can diverge at a later date.
 
 An enforceable term can create a conditional obligation before money moves. Identify that obligation separately from the amount advanced, current principal and payments already due. Use the established position with FDM.3 when a flow question follows.
 
@@ -229,11 +239,11 @@ Use [FPF A.2.8][DUTY] to establish whether a particular duty exists. Use [FPF A.
 
 #### FDM.1:4.3 - Relate descriptions and resources to the position
 
-Identify what each source describes, the time it concerns and any limitation affecting reliance. A contract description, a servicing record and a customer's statement can refer to the same loan while differing in date, purpose or evidential support.
+Identify what each source describes, the time it concerns and any limitation affecting reliance. Accounts of the same position can differ in date, purpose or evidential support. Check which difference could change the answer.
 
-When the question concerns resources, establish which of them the party can use at the required time. A borrower may still owe repayment after spending all the proceeds. A lender may have a right to payment even though the borrower cannot pay now. A displayed balance can be evidence when its account meaning, date and availability conditions support the claim.
+When the question concerns resources, establish what the party can use at the required time. Hold the claim fixed and vary what the party has received and can spend. Then hold those resources fixed and ask what the terms still require. If the answers can vary separately, establish each from its own grounds (§5). Before relying on a displayed balance, check what it measures, when and subject to which restrictions, including any obligation to account for someone else’s money.
 
-Describe a prospective position under its conditions. A score or offer can inform a decision. A valid agreement can create duties at formation before disbursement. To establish a particular position, use the conditions that actually apply to it.
+Describe a prospective position under the conditions that would bring it about. Separate the grounds for a decision from the evidence that someone made it and that it took effect.
 
 #### FDM.1:4.4 - Return what is warranted for this use
 
@@ -249,7 +259,15 @@ The lender has a score of 0.72 produced by a scoring method. To interpret it as 
 
 Suppose the signed arrangement also obliges the lender to advance funds once a specified condition is met. This is a separate pre-funding duty under the stipulated terms. It can matter before any disbursement. If formation or the term is disputed in an actual case, report what the uncertainty leaves open.
 
-Now suppose the advance of 100 has occurred and 105 is due on day 30. A payment of 60 is established. If all 60 applies to that obligation and no further interest or fees arise, 45 remains due. Use FDM.4 to establish that effect. The original contractual payment is still 105. Investigate a servicing record showing all 105 as unpaid when the discrepancy matters to the requested result.
+Now suppose the advance of 100 has occurred and 105 is due on day 30. A servicer collected 60. Did it have authority to receive that payment for the lender (§4.1)? Suppose the agreement and evidence establish that it did. If all 60 applies to that obligation and no further interest or fees arise, 45 remains due. Use FDM.4 to establish that effect. The original contractual payment is still 105. Investigate a servicing record showing all 105 as unpaid when the discrepancy matters to the requested result.
+
+The borrower may already have spent the proceeds. The lender can still have a claim for 45 even if the borrower has no cash to pay it (§4.3). An account in a servicing system and the borrower’s statement can refer to the same loan at different dates. Check the dates before concluding that they disagree.
+
+**Change the holder before payment (§4.2).** Start again with 105 due. Suppose the lender L assigns 60 of the claim to A. Under the rules of this example (§11), the assignment takes effect between them on agreement. L retains 45. The borrower still owes 105 in all. Until the borrower receives notice, paying L the full 105 discharges the debt. L must then pass 60 on to A. A can have a claim against L while still waiting for the cash.
+
+Now suppose the borrower receives effective notice from L before paying. A has given L no authority to collect. To discharge the debt the borrower must pay 60 to A and 45 to L. Paying all 105 to L would leave the 60 to A outstanding. Investigate recovery from L separately.
+
+**Which date moved (§4.2)?** In FDM.3 §5.2 a payment due on a Saturday moves to Monday. Does ordinary interest also run for the two extra days? The first agreement moves payment alone. A second reading changes the amount payable. Recover the calendar clause and the rule for accrual before using either answer.
 
 ### FDM.1:6 - Bias-Annotation
 
@@ -261,7 +279,7 @@ In §5 funding activates the repayment duty under the stipulated terms. For an o
 
 Check whether the proposed interpretation meets these criteria.
 
-1. The question and the scope of the party or parties whose position matters are clear. A claim identifying a particular holder is supported at that level.
+1. The account identifies whose position matters for the question. For a named holder, the evidence links that party to the particular right. If rights have changed hands, distinguish the claims retained and acquired from the authority to collect.
 2. The account gives adequate grounds for the position asserted, its absence or the limits of a finding, with the conditions and time on which that conclusion depends.
 3. Assertions and records about the position remain distinguishable from the position itself.
 4. Claims about available resources or expected future performance have the grounds they require in addition to the established position.
@@ -291,9 +309,11 @@ A dictionary can settle a shared term when that is the question. To establish a 
 
 To interpret a financial record, distinguish what an institution establishes from what the record asserts. Apply that distinction in §§4.2–4.3 by identifying the applicable relation and connecting the relevant descriptions and resources to it.
 
-Use FIBO to clarify a financial concept or relation obscured by a local label. Evidence that a particular party holds a right comes from its institutional basis. Recovering that basis can reveal a missing formation condition or date that renaming the field would leave open.
+Use FIBO to clarify a financial concept or relation obscured by a local label. In [Loans, Payment History and Servicer](https://raw.githubusercontent.com/edmcouncil/fibo/master/LOAN/LoansGeneral/Loans.rdf), a borrower may pay the lender or a servicer collecting for the lender. For §§4.1–4.2, establish who holds the claim and on what authority the payee can collect. The institutional basis can reveal a missing formation condition or date that renaming a field would leave open.
 
 FINOS CDM’s [Legal Agreements model][CDM-LEGAL] distinguishes agreement identification, elections, amendments and related agreements. These distinctions help locate terms hidden by a single agreement field. For their effect in the particular case, use a supported interpretation under §4.2.
+
+For the change of holder in §5, compare the [UNIDROIT Principles 2016][UPICC], Arts. 9.1.4, 9.1.7 and 9.1.10. Under those rules, the agreement can transfer part of a monetary claim before notice changes whom the debtor must pay. Arts. 9.1.12–15 address proof, defences, accompanying rights and what the transferor owes the new holder. This explains why changing one creditor field can lose a valid payment route. In practice establish the governing rules, including mandatory provisions and any exceptions, before applying that result.
 
 Revisit an interpretation when a change in terms, party identity or evidence could affect the account of the position. Distinguish a change in what is known from a change in the position itself.
 
@@ -316,7 +336,7 @@ Use A.2.8 for an individual duty, A.2.8.PER for permission and A.2.9 for communi
 
 Use this pattern when the boundary between companies, accounts, funds or groups could change the answer to a financial question. A founder’s portfolio and a reporting group can have different members. For a payment question, identify the party that must pay.
 
-Identify the parties and underlying positions relevant to the question. Establish the grouping criterion, aggregate or support relation the use requires.
+Identify the parties and underlying positions relevant to the question. Establish the grouping criterion, aggregate or support relation the use requires. If several claims share a limit, find what has already used it and who can draw on what remains.
 
 Use an adequate established boundary directly. A different display arrangement alone need not reopen an undisputed debtor or reporting subject.
 
@@ -340,6 +360,8 @@ A relation can establish a duty or power, or support an expectation of voluntary
 
 ### FDM.2:4 - Solution
 
+*Which parties belong together for this question? → What can each claim or use? → Which demands draw on the same support? → What does the total settle, and whose position could still differ?*
+
 #### FDM.2:4.1 - Start with the financial consequence being examined
 
 Start with the consequence the recipient needs: the exposure of a group, the position of any one member, or what several holders can do under the same arrangement. A total can describe the first and leave the other two open. Hold one member's position fixed and consider a change in the other members' rights or draws. Then hold the total fixed and vary who can use it by the required time. Follow a difference down to the accounts, claims or rules that explain it. Stop at the group when its established account already answers the question.
@@ -356,7 +378,7 @@ Different criteria can produce overlapping groups. Keep them connected when the 
 
 For a claim about support or resource availability, establish the relation that would justify it. A guarantee, committed facility, transfer permission, control relation and expected voluntary payment confer different rights or support different expectations.
 
-Establish the parties, content, limits, conditions and timing that matter. A guarantee can give the creditor a conditional claim payable after default. It can leave the debtor without cash for the original due date. A permission allows a transfer. A commitment creates an undertaking to transfer under its terms. An actual timely transfer needs evidence of performance. Control may coexist with restrictions on the use of funds.
+Identify the parties, what each can require, the conditions, timing and limits. Even where a parent controls a subsidiary, check restrictions on the use of the subsidiary’s funds. Distinguish the power to direct a transfer, permission to make it, a duty to provide support and evidence that the recipient can use it. Establish when each takes effect. A claim belonging to one participant may provide nothing to another when that other participant must act (§5.1).
 
 When a transfer is expected, state the reason for the expectation and its role in the scenario. A risk assessment can use that expectation. To include support in cash already available, establish that the debtor can use it by the relevant time.
 
@@ -364,17 +386,27 @@ When a transfer is expected, state the reason for the expectation and its role i
 
 Combine only amounts whose meaning, time, currency and inclusion rule are adequate for the receiving use. Preserve restrictions and conditional relations that can change the result.
 
-For example, a creditor asks whether two debts of 60 each are fully covered if both default and both demands qualify. The guarantees cover qualifying principal up to their stated limits. Each debt, considered alone, fits under a limit of 80. Do the contracts grant two independent limits or must both claims draw on one limit of 80 for the period? With one limit of 80 that cannot replenish between the two demands, at least 40 of the 120 lies outside that cover, even when the demands arrive on different days. Under two independent guarantees each covering its own debt up to 80, all 120 is within cover under those conditions. An answer about one named debt may also depend on priority, allocation or which demand has already consumed the available cover. To establish what the creditor has received, use evidence of payment. For the original question about full cover the terms and the joint limit suffice.
+**How far does shared cover reach?** For each demand establish the amount that qualifies after applying its own terms and limits. Check which events consume or restore the allowance, including payments under linked instruments. Use those events to calculate how much remains at the first demand. Group demands that can draw on the same remaining allowance before it is restored. For amounts in the same units, any excess of their sum over the allowance must go uncovered by it. If each unit of the allowance can serve any qualifying demand and this is the only remaining limit, the excess, or zero if there is none, is exact. Apply the allowance to the demands in turn until it or the demands run out. If separate allowances cover separate demands, test each on its own.
 
-For a reporting result, use the provisions governing consolidation, recognition, measurement or elimination, including material exceptions, or a responsible accountant’s supported treatment. If control determines a disputed boundary, establish the relevant ownership and decision rights. Apply an available qualified determination or seek one for the entity and period if the result requires it. Until then, identify which aggregate remains unresolved.
+When more than one source can cover a demand, seek an allocation that respects every applicable limit. Establish who can allocate the cover. Hold fixed the demands, dates and order that this party cannot choose. For a small finite set of choices and claims in discrete units, try each combination of amounts, dates and order that party can choose. At each step try every permitted split between eligible sources, including any uncovered part. Credit each unit of the debt once. Charge each payment against every limit it consumes, applying the priorities and any reinstatement before the next draw. Carry forward what each claimant can still demand. To find the least possible shortfall, compare what remains uncovered under all feasible allocations. If none is feasible, identify the conflicting requirements. To show that full cover is possible, stop as soon as a permitted allocation covers every demand in full. To promise it before the demands are known, test the earlier choices below.
+
+To answer for a particular claimant, determine what has priority and who can allocate the remainder (§5.1). To establish receipt, look for evidence of payment. An answer about the extent of cover can be complete before anyone uses it.
+
+For a reporting result, use the provisions governing consolidation, recognition, measurement or elimination, including material exceptions, or a responsible accountant’s supported treatment. If control determines a disputed boundary, establish the relevant ownership and decision rights. For example, under AASB 10 (§11), identify the activities that significantly affect returns. Whose rights confer the power to direct them now? If different investors can each direct different activities unilaterally, find which activities most affect returns and who directs them. Examine what that investor stands to gain or lose and how exercising that power could change its own returns. Check whose interests a decision maker represents. Protective rights alone or authority exercised solely as an agent do not establish control by their holder. Apply an available qualified determination or seek one for the entity and period if the result requires it. Until then, identify which aggregate remains unresolved.
 
 Use an established reporting boundary and treatment to identify included entities, align their accounting bases and make required adjustments. If amounts remain incompatible, explain why they have to stay separate. Use [MA.4][MA4] for account construction and reconciliation. A valuation, conversion or netting operation needs its own applicable rule.
 
 For a disputed treatment, identify the rule or judgement that determines the operation, the parties and period it covers, and conditions that could change it. Apply a sufficient existing treatment. Establish a missing jurisdiction or reporting basis from the available authority, or obtain a determination if one is still needed.
 
-**When must the funds be ready?** From the event that counts as payment, work back through settlement, the provider’s cutoff and any approval to the steps that require funds. Establish an authorized route and the debtor’s usable balance at each such step, including intervening receipts and obligations ([FIN.2][FIN2]). Count support under §4.3. For a risk question, retain shared exposures and dependencies relevant to the scenarios. A group’s exposure and a member’s payment capacity can differ.
+**When must the funds be ready?** From the event that counts as payment, work back through settlement, the provider’s cutoff and any approval to the steps that require funds. Establish an authorized route and the debtor’s usable balance at each such step, including intervening receipts and obligations ([FIN.2][FIN2]). Count support under §4.3. When money moves between members, deduct it from the sender’s usable funds when the sender loses access. Include it for the recipient when the recipient can use it. Account for the interval between those events, including any separate credit that bridges the gap (FDM.5:4.3). For a risk question, retain shared exposures and dependencies relevant to the scenarios. A group’s exposure and a member’s payment capacity can differ.
 
-Establish that the report and the applicable restrictions admit an allocation, then test the payment over the allocations they allow. If the total and the account limits conflict, identify the incompatible premises. A separately established limit on the debtor can still decide the payment on its own grounds. If every allocation leaves enough for the same authorized payment route, a lower bound can settle the funding question. If the route itself depends on the allocation, can the payer tell which to use before its cutoff? To show that the report leaves payment open, find two permitted allocations with the same report, one sufficient and one short, or show why both exist. For a shared line, include the draws that can consume the same capacity before it is restored, the authority to allocate it and the time at which the allocator learns which account needs funding. For a promise to serve any eligible payee, a reservation made before the payee is known must cover whoever can still request service. For a service target expressed as a probability, use its population and criterion. A sufficient lower bound on timely service can settle that question. To establish that a particular payment occurred use the effective settlement or other evidence for it.
+Establish that the report and the applicable restrictions admit an allocation, then test the payment over the allocations they allow. If the total and the account limits conflict, identify the incompatible premises. A separately established limit on the debtor can still decide the payment on its own grounds. If every allocation leaves enough for the same authorized payment route, a lower bound can settle the funding question. To show that the report leaves the sufficiency of funds open, find two permitted allocations with the same report, one sufficient and one short, or show why both exist.
+
+**Can the payer choose the route in time?** Suppose one binding instruction remains. For each allocation consistent with the evidence and terms, find the instructions that would complete the required payment on time, including any permitted split. Group allocations by everything the payer can tell apart at the time of choice. Keep only instructions that work throughout each group. Any instruction issued on that information must work for the entire group. Conversely, a common instruction for each group suffices if the payer can choose it then and the choices for different groups are independent. Even when every allocation has enough funds, a group may have no common instruction (§5.1). For earlier commitments, check that the same preparation supports the choices it must leave open ([Library.Reference §1.4.11](https://fpf.tools/Library.Reference:1.4.11)).
+
+For a shared line, include the draws that can consume the same capacity before it is restored, the authority to allocate it and the time at which the allocator learns which account needs funding. Find out who chooses. Reserving enough to serve whichever payee the payer selects can leave a shortfall when each payee is free to call. Test each proposed reservation against every combination and order of calls the terms leave open. At each later decision use the information available to that decision maker and carry forward all earlier commitments. A reservation for any one of several payees must still let the allocator reach whichever payee is selected in time. If that is impossible, seek earlier notice, authority to redirect funds or additional capacity. Check whether a proposed change would curtail an existing right. For several parties or successive decisions, [FIN.9 §4.3](https://fpf.tools/FIN.9:4.3) shows how to try their responses together.
+
+For a service target expressed as a probability, use its population and criterion. Count success under a plan the participants can carry out, including what they will know when choosing. A sufficient lower bound on timely service can settle that question. To establish that a particular payment occurred use the effective settlement or other evidence for it.
 
 #### FDM.2:4.5 - Return the boundary and its financial meaning
 
@@ -396,11 +428,19 @@ Suppose instead the guarantee can be called only after X fails to pay. Under tho
 
 If Y has no support commitment but the founder is expected to arrange a voluntary transfer, keep that event in the scenario that assumes it. For a portfolio-risk question, common dependence on that founder or on the same market can justify examining the members together even when no transfer is possible.
 
+**Does the guarantee cover both claims (§4.4)?** A creditor holds two debts of 60 each. Suppose both debtors default and both demands qualify in full. Each debt fits a limit of 80 in isolation. With one shared limit of 80 and no replenishment between demands, at least 40 of the 120 lies outside that cover, even on different demand dates. If the first demand takes 60, only 20 remains for the second. With two independent limits of 80, each dedicated to one debt, all 120 is covered. We can answer that question from the terms without claiming the creditor has been paid.
+
+Suppose instead that one allowance of 60 covers either debt and another 60 covers only the first. Both claims qualify and each must be allocated when called. The creditor can choose which allowance to draw on. Using the flexible allowance for the first debt leaves the second debt uncovered. Using the restricted allowance for the first leaves the full 60 for the second. Now suppose the first debt is called before the second and the agreement requires the creditor to exhaust the flexible allowance first. The same total of 120 leaves 60 uncovered.
+
+**Enough in total, but where?** Now X must send 100 and can use either of two accounts of its own. One contains 100 and the other zero. X must give just one instruction. Each authorized instruction must name one account and send the full amount from it. The payment settles in time if funded. With only a report of the total, X cannot guarantee the payment. Whichever account it names could be empty. A report identifying the funded account before the instruction is due suffices (§4.4). If X can instead instruct the bank to use whichever account holds the 100, that single permitted instruction works in both cases.
+
 #### FDM.2:5.2 - A reporting group and an internal amount
 
 Suppose the reporting practitioner has established the reporting basis and period and determined that P and S are consolidated for that report. Their aligned standalone accounts include P's receivable of 40 from S and S's corresponding payable of 40. The supplied consolidation treatment eliminates that internal pair in the group view.
 
 Keep P’s right to receive 40 and S’s obligation to pay 40 available for a question about S’s payment. Eliminating the internal amount from a consolidated report does not discharge S’s debt. If the reporting boundary is unresolved, use an existing determination or establish it from the applicable basis. Seek a qualified decision when one is required. A common founder alone does not establish the elimination.
+
+If P directs relevant activities only as an agent and has no power of its own over S, its instructions alone cannot justify consolidation under the test in §4.4. Return to the reporting boundary. This question about control leaves the 40 due under the agreement unchanged.
 
 
 ### FDM.2:6 - Bias-Annotation
@@ -417,7 +457,7 @@ Check the following for the stated use of the boundary.
 2. Group membership follows an identified criterion adequate for that question.
 3. Liability, control, support, permission and expected behavior remain distinct where their differences matter.
 4. An aggregate retains the necessary time, currency, restrictions and applicable composition rule.
-5. A claim of available funding has adequate support for timely usability, and unresolved premises remain visible.
+5. A claim of available funding has adequate support for timely usability, and unresolved premises remain visible. For a promise to fund others’ draws, one plan must serve every combination the terms allow.
 
 ### FDM.2:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -445,7 +485,9 @@ C.32.MWA explains how several useful structures can coexist. In a financial mode
 
 In §§4.1–4.4, select the boundary for the financial question, preserve the member positions and support conditions on which the requested conclusion depends. Identifying the debtor and any support relation can expose a shortfall hidden by the founder-group total. Extend the model when another material relation is needed.
 
-[AASB 10 §19 and B86–B88][AASB10] illustrate the reporting operation. Consolidated statements on that basis require consistent accounting policies and adjustments eliminating intragroup balances. Apply the provisions that govern the report once its boundary is established. A different reporting basis calls for its own treatment.
+Which positions use the same limit is itself a question about terms. In the [Sustainable Oils guaranty][GUARANTY] §2.7, the cap on aggregate liability is $15 million less amounts the guarantor has paid the borrower in respect of a specified note. A record confined to calls under the guaranty can therefore overstate the cap. Section 2.5 also provides for reinstatement if a payment must be returned. Apply those adjustments only where the terms provide for them (§4.4).
+
+[AASB 10 §§5–20 and B86–B88][AASB10] illustrate the reporting operation. A tally of shares can miss a contractual right to direct the relevant activities. For this control test, power, exposure or rights to variable returns, and the ability to affect those returns through that power must coincide in the investor (§4.4). Consolidated statements on that basis require consistent accounting policies and adjustments eliminating intragroup balances. Apply the provisions that govern the report once its boundary is established. A different reporting basis calls for its own treatment.
 
 In the X–Y example, common group membership and an obligation to provide support produce different financial conclusions. Revisit an affected conclusion when membership, support terms, restrictions, reporting basis or the receiving question changes.
 
@@ -468,7 +510,7 @@ Use SIE.5 for an unresolved identity and SIE.6 to compose claims. Use [FPF C.32.
 
 Use this pattern when an amount or due-date field leaves unclear what an instrument requires under its terms. A payment date, draw condition, prepayment or guarantee can change the flows that the parties must arrange.
 
-Establish the contractual events and flows relevant to the question. For a scenario, add the applicable assumptions. For a question about performance, relate the contractual or conditional account to evidence of what occurred.
+Establish the contractual events and flows relevant to the question. For a loan, check which part of each payment reduces principal and what will earn interest next. For a scenario, add the applicable assumptions. For a question about performance, relate the contractual or conditional account to evidence of what occurred.
 
 Use ordinary financial arithmetic with the operative agreement or a competent interpretation of it. For an unclear term, use FDM.1:4.2 to identify which rule, date or calculation is unresolved. Obtain a supported interpretation if the result needs it, or give the conditional outcomes the available terms allow.
 
@@ -494,9 +536,11 @@ Simplification is useful when it preserves the receiving answer. It becomes misl
 
 ### FDM.3:4 - Solution
 
+*Who owes what to whom? → Which event could change it? → What sets the dates and order? → Which amount changes hands and what remains? → Which choices or interpretations could still change the answer?*
+
 #### FDM.3:4.1 - Recover the arrangement and intended question
 
-Start from the use of the resulting flow. Work backwards from the payment, receipt or finding in question to the parties and operative provisions that could change it. A provision of a separate agreement may use the unpaid principal from this loan as its input. Use the version, dates and opening state that its rule needs. A later state certified on the required basis may supply the starting point. Use FDM.1 or FDM.2 for a missing position or boundary.
+Start from the use of the resulting flow. Work backwards from the payment, receipt or finding in question to the parties and operative provisions that could change it. If a provision takes another agreement’s result as an input, follow it to that agreement (§5.3). Use the version, dates and opening state that its rule needs. A later state certified on the required basis may supply the starting point. Use FDM.1 or FDM.2 for a missing position or boundary.
 
 Specify the requested result, such as the contractual schedule, an adverse funding scenario or the consequence of an option. To find the borrower’s next required payment, establish its obligation and the applicable event conditions. To find what it has already discharged, use evidence of performance. For its ability to pay, establish timely access to funds on a feasible payment route (FDM.2 §4.4). Reuse adequate terms and schedules under their stated assumptions.
 
@@ -504,47 +548,63 @@ Specify the requested result, such as the contractual schedule, an adverse fundi
 
 Use the operative terms and supported interpretations. FDM.1 can supply them when needed. For an event relevant to the question, identify the actor or payer, any recipient, the quantity and currency where applicable, and the relevant time.
 
-Read each material clause as a condition with a consequence. An installment can fall due on a date even though the obligation already exists. An election clause specifies an available action and the effect of a valid exercise. A floating-rate clause specifies the observation setting the rate and when it applies. An allocation clause determines how an actual or assumed receipt changes principal and interest.
+Read each material clause as a condition with a consequence. Distinguish the creation of an obligation from its due date. Identify choices, the conditions for valid exercise and the effects of exercise or inaction. For a variable amount, identify which observation sets it and when it applies. Recover how the terms allocate each receipt.
 
-Establish how to recognize the condition, calculate the consequence and carry the resulting state forward. If payments first satisfy accrued interest, calculate interest to the receipt’s effective boundary, allocate the receipt and carry the remaining principal into the next accrual interval. A field showing “payment = 1,000” leaves that allocation open.
+Establish how to recognize the condition, calculate the consequence and carry the resulting state forward. Which parts of that state can change separately even when the amount transferred is the same (§5.2)?
 
 ##### FDM.3:4.2.1 - Match or adapt an available model
 
-Assess a suitable available model against the operative rules. Check whether the candidate model represents the repayment rules and events in this agreement. When several model types could fit and their differences could affect this use, compare their behavior under the terms of the agreement. Principal payable only at maturity, fixed principal installments and equal total installments require different calculations. An optional prepayment is another distinct event. Use the actual terms to determine which the loan requires or permits.
+Assess an available model against the operative rules. Check what sets each payment, including which quantity stays fixed, which changes with the outstanding position and which events are optional. Where several models could fit, find an allowed event or sequence on which their results would differ in a way that matters. Use the agreement to decide between those results. A schedule for one course of action can leave the others untested.
 
-Check whether the model’s definitions and event rules express the required allocation, calendar and exercise conditions. Use a fit directly, extend a separable missing behavior when the rest remains valid, or report what the model cannot support. A software default can support a conditional scenario if stated. Use the agreement to establish its actual terms. [SIE.3][SIE] helps decide whether the model suffices and SIE.4 helps connect different representations.
+**What fixes the next instalment?** Read the repayment and interest clauses together. Suppose only principal and accrued interest are due. When all principal is repayable at maturity, carry the unpaid principal to that date, paying interest as specified. For fixed principal instalments, add the period’s payable interest to the principal instalment due. For equal total instalments with interest paid first, subtract the interest from the fixed total to find the scheduled principal reduction. If the total falls short of interest, use the provision for that shortfall. Check any final adjustment. With a fixed principal instalment a rate change can alter the total. With a fixed total it can alter the split. Apply the terms for any recalculation of the instalment.
 
-For an [ACTUS][ACTUS] implementation, inspect the selected contract type’s schedule, state initialization, payoff and transition rules, together with the dictionary and implementation edition. Supply the operative terms, supported starting state and any external inputs the model needs. Compare its events with the agreement-based derivation in this case. A successful sample run establishes what that sample executed. Applying the model to another contract needs a correspondence for that contract. For a family of contracts, identify the allowed starting states, terms and event combinations at the scope of the claimed result. For agreement on a full payment schedule, establish every required dated flow throughout the family. Relate the internal states to the extent needed for that argument. Establish their transitions as well when the receiving use requires them. For a payment decision, a preserved bound at the relevant date can determine the answer throughout even when exact amounts or intermediate states differ. The correspondence can follow from the event rules and their composition, a preserved relation sufficient for the receiving question, or a complete comparison over a finite family. One permitted mismatch refutes the proposed correspondence at the affected output.
+Derive an optional prepayment separately. What makes exercise effective? Follow the branch with no exercise as well as the branch with a valid election. Establish what the election commits the party to do, what requires a further receipt and whether the right remains available. Apply any change to later instalments or maturity under the provisions for that event.
+
+Check whether the model’s definitions and event rules express the required allocation, calendar and exercise conditions. After a partial payment, compare outstanding principal, unpaid interest and the next accrual when the balance alone can hide a different allocation (§5.2). Use a fit directly, extend a separable missing behavior when the rest remains valid, or report what the model cannot support. A software default can support a conditional scenario if stated. Use the agreement to establish its actual terms. [SIE.3][SIE] helps decide whether the model suffices and SIE.4 helps connect different representations.
+
+For an [ACTUS][ACTUS] implementation, inspect the selected contract type’s schedule, state initialization, payoff and transition rules, together with the dictionary and implementation edition. Supply the operative terms, supported starting state and any external inputs the model needs. Compare its events with the agreement-based derivation in this case. Reuse a calculation for another contract only to the extent the same reasoning covers its terms and state. A successful calculation on a loan with no prepayment can leave the allocation of an early receipt untested.
+
+For a family of contracts, identify the allowed starting states, terms and event combinations at the scope of the claimed result. For agreement on a full payment schedule, establish every required dated flow throughout the family. Relate the internal states to the extent needed for that argument. Establish their transitions as well when the receiving use requires them. For a payment decision, a preserved bound at the relevant date can determine the answer throughout even when exact amounts or intermediate states differ. The correspondence can follow from the event rules and their composition, a preserved relation sufficient for the receiving question, or a complete comparison over a finite family. One permitted mismatch refutes the proposed correspondence at the affected output.
+
+To check a correspondence by following events, first establish that the starting conditions can hold together. For every permitted starting position, identify the corresponding model state and verify the required results at that point. From any position and model state that match, consider every possible next event under the terms, including the expiry of an unexercised right. Can the model represent each event’s effects? Verify the required result at each relevant date. Show that the new position and model state still match on the same grounds. If the match holds initially and survives each step, it holds after any finite sequence. If the user is to rely on all the alternatives the model offers, check the converse too. Trace each offered alternative back to a permitted course under the agreement.
 
 ##### FDM.3:4.2.2 - Construct enough state and preserve the different dates
 
-Work back from the next calculation to identify the required state. Simple interest on unpaid principal needs that principal, the rate and the start of the interval still to accrue. Carry any accrued unpaid interest separately. An exercised option may change which events remain possible. Other instruments can require other state.
+Work back from the next calculation or choice. What must we retain about earlier events? Try two permitted histories that agree on the proposed opening state. If the same subsequent conditions could produce different required answers or change a choice we must preserve, recover what the state omitted. For simple interest on unpaid principal, retain the principal, rate and start of the interval still to accrue. Track unpaid interest separately until it is settled, capitalized or otherwise disposed of under the terms. Include outstanding rights of exercise as well as unpaid amounts when they affect the result.
 
-Initialize the state at the requested starting time from supported history or an adequate opening account. After a repayment, the original principal may give a wrong forecast. After a rate change, today’s rate may give a wrong amount for an earlier interval. Use the intervening event or an adequate opening value. If neither is available, identify the later quantities that remain conditional.
+Which distinctions must the model preserve for this use? For a single determinate answer, histories that give that answer may be grouped. To reproduce the full choice and its consequences from the state alone, keep histories together only if the permitted continuations and the requested effects under each continuation agree. Include who can choose and what each can observe in time for later choices. Two schedules may list the same alternatives although only one permits the holder to wait for a rate fixing before electing. When the conditions agree, any history in the group gives those same choices and effects. If they differ, one state alone cannot tell the user which apply. To find just one action, different options may remain if one works throughout the histories the user cannot distinguish ([FDM.2 §4.4](https://fpf.tools/FDM.2:4.4), [§5.1](https://fpf.tools/FDM.2:5.1)). To explain an actual payment decision, recover which facts and funds the holder could use at that time ([FDM.4 §4.4](https://fpf.tools/FDM.4:4.4), [§5.2](https://fpf.tools/FDM.4:5.2)).
+
+Initialize the state at the requested starting time from supported history or an adequate opening account. Follow intervening changes to their effective dates. Applying a later value to an earlier interval can alter the result (§5.2). If the history and the opening account together still fall short, identify the later quantities that remain conditional.
 
 Generate recurring dates from the specified anchor, interval and end condition. Preserve a short final period or end-of-month rule where the agreement requires it. Then determine which dates the business-day convention changes. The date used to calculate interest, the date on which payment is due and the date on which a transfer actually settles can differ. Notice and observation dates can add further relevant boundaries.
 
 When a rate or principal changes within an accrual interval, split it at the effective boundary and apply each value during its interval. If events coincide, use the order supported by the terms or a qualified interpretation. Calculate each event from the state its rule requires. A spreadsheet row order needs a financial basis before it can determine the result.
 
-If the order remains unknown, carry the permitted orders to the result in question. Two fixed credits in one currency, with no other balance effects, add the same amount in either order. Now start with 20, a credit of 50 and an instruction to pay a debt of 60. In this agreement a funded instruction executes at once, the creditor receives the full amount and that receipt settles the debt. An unfunded instruction is declined without retry. There are no other changes. Credit first leaves 10 and a completed payment. Instruction first leaves 70 and the payee still owed 60. The closing balance and discharge depend on the order. A question about a threshold met in both histories can already have an answer.
+**Does the order matter?** From the same starting state apply the events in each permitted order. At every step check whether the next action is still possible and what happens if it fails. Compare the requested effects and everything a later calculation or choice can use. Equal final balances may conceal a missed deadline. When the orders agree on all that matters, retain the common answer. Otherwise follow the remaining branches to the question at hand (§5.1).
 
 #### FDM.3:4.3 - Derive and inspect contractual behavior
 
 Work through the relevant events in their applicable order. Keep the operative terms, supplied input values and derived amounts distinguishable enough to inspect.
 
-For a simple-interest interval with constant principal **P** and annual rate **r**, the constructed case below uses **P × r × d / 365**, where **d** is its specified actual-day count. Other conventions require their own supplied calculation. Keep the rule that selects the dates beside the arithmetic.
+For simple interest on constant principal **P** at annual rate **r**, multiply **P × r** by the fraction of a year defined by the applicable convention. For actual/365 fixed, count the actual days **d** under the agreed endpoint rules. The interest for that interval is **P × r × d / 365** (§5.2). Calculate separately for each interval on which the inputs remain constant. Combine the amounts and apply rounding at the stages the terms require. Keep the rule that selects the dates beside the arithmetic.
 
-At an event, bring any required accrual to the applicable boundary. Determine the amount payable or noncash consequence, then apply the rule for the next state. For a receipt **C** allocated to interest first, compute payable interest **I**, apply the smaller of **C** and **I** to it and apply any permitted remainder to principal. If **C < I**, carry unpaid interest forward as the terms require. Use the arrangement’s rules for rounding, excess receipts and other allocations. Where capitalization is specified, add the eligible interest to principal without a cash payment.
+At an event, bring any required accrual to the applicable boundary. Determine the amount payable or noncash consequence, then apply the rule for the next state. When the terms apply a nonnegative receipt **C** first to nonnegative payable interest **I**, calculate **I** at the specified boundary, apply the smaller of **C** and **I** to it and reduce principal by the eligible remainder up to the outstanding principal. If **C < I**, account separately for the unpaid interest under the terms. Use the arrangement’s rules for rounding, excess receipts and other allocations. Where capitalization is specified, add the eligible interest to principal without a cash payment.
 
 At the due date, derive what is payable. A forecast may assume that the borrower pays it. To report an actual discharge, use FDM.4 with evidence of the event the terms recognize. Keep outstanding principal and interest until discharge or another effective change is established. A forecasting engine that clears its balance at scheduled maturity establishes only the state of that forecast.
 
-Give the user the basis for reconstructing the payments, dates and position. For a single fixed payment a dated position and the operative clause may suffice. For a fixed loan use a two-row account where it settles the question. For interacting events a table or executable model can expose the starting state, event rules and updates.
+**For a payment under a guarantee**, derive the guarantor’s obligation from its own terms. Work back from the covered loss or unpaid amount through the underlying position, any waiting period, demand requirements and exceptions. Establish which claims compete for remaining cover (FDM.2:4.4). Apply the actual receipt once under the rules for the original debt. Then determine whether a claim passes to the payer, a separate claim for reimbursement arises or the payer bears the cost. Check when the payer can seek recovery and what has priority (FDM.1:4.2).
+
+Give the user the basis for reconstructing the amounts, dates and remaining position. A dated position and the operative clause may suffice. For a fixed advance and repayment, two rows can give both parties’ flows (§5.1). For interacting events, show how each event changes the position carried into the next (§§5.2–3). A table or an executable calculation can make that sequence clear.
 
 A calculation can establish the amount due for one payment. For a family of contracts, show why the model gives the required answer throughout the permitted terms, starting states and event sequences. Derive the common transition rule or a sufficient bound. Otherwise cover the remaining alternatives if feasible and state the range established. Check the party, amount and starting state. Test both sides of a boundary where the answer can change.
 
 #### FDM.3:4.4 - Add scenarios and performance without replacing the contract
 
 For a scenario, state the assumptions that affect the result, such as market values, option exercise, default or recovery. Derive the conditional flows. A probability or expectation needs a basis appropriate to the claim, including explicitly supplied weights for a conditional calculation.
+
+For a forecast by a cutoff, derive the amount received in each outcome and, for a funding question, how much the recipient can use by then. Include late or absent payments. For finitely many mutually exclusive outcomes that cover the possibilities, calculate the expected amount by weighting the amount in each outcome by its probability and summing the products. For the chance of meeting a need, sum the probabilities of the outcomes in which the usable funds meet it. When the need or other funds also vary, test them together in each outcome (§4.5). A mean receipt can exceed the need even when some receipts fall short.
+
+To estimate probabilities from past performance, select comparable exposures using information available at the start of each forecast period. Follow them over the same horizon. For a complete group of equally weighted cases, the share reaching an outcome estimates its probability if the group represents the cases being forecast. Account for missing observations and changes in terms, payers or conditions. Check the estimates against frequencies in further comparable cases. If the basis supports scenarios alone, report the conditional amounts or bounds.
 
 Preserve contractual flows alongside scenarios or expectations when the receiving use needs those different amounts. Expected receipts combine possible outcomes under a model. Actual receipts require evidence of performance. Use FDM.4 to establish their effect on the remaining position.
 
@@ -554,11 +614,11 @@ For a financing choice, valuation or funding question, supply the qualified flow
 
 Return the contractual or conditional flows with the parties, timing rules and assumptions the question needs. An unknown future market value can leave a usable formula. Competing readings of a term may give different formulas or dates. If the permitted values differ, return any conclusion they already establish for the intended use. Give the range, branches or remaining uncertainty when the requested result depends on them.
 
-For a cash threshold, test it against the amounts due in every reading still supported. In §5.2, if the earlier receipt is established and the two stated interest end dates exhaust the uncertainty, the amounts due are 2,675.95 and 2,677.41. A provision of 2,678 is enough either way and 2,675 falls short either way. A provision of 2,676 leaves readiness dependent on the end date. If the receipt is also uncertain, bring its permitted outcomes into the calculation.
+**Can we settle a funding question without the exact amount?** Pair the usable funds with the amount required at the same step in each history still allowed. If funds cover the requirement throughout, that step is funded. If they fall short throughout, the shortage is established. Otherwise identify the difference that changes the answer (§5.2). A lower bound on available funds covering an upper bound on requirements suffices. If those bounds overlap, their adverse values may never coincide. Compare the difference within each history. Check the whole route and the information needed to choose it under FDM.2 §4.4.
 
-Distinguish an observation, exercise of an existing right, an amendment and correction of a record. A new market fixing gives an input to an existing rule. An effective amendment may change the rule. A late bank confirmation can establish a receipt that occurred earlier. Update the state, rule or evidence that actually changed.
+**Why did the amount change?** Apply a new rate fixing through the existing reset rule. For exercise of a right, apply the rule then in force. Check the holder, deadline and whether notice alone suffices or another act must follow. An effective amendment can change the rule itself. A late confirmation can establish earlier performance. For a correction, identify what the record misstated. Establish the relevant date in each case. If only the forecast changed, revise the scenario (§4.4). A change in expectations alone leaves the obligation and payments made untouched.
 
-For a valid prospective amendment, preserve established history and apply the revised rule from its effective boundary. Recompute dependent later events. If effectivity or treatment of prior accrual is unresolved, qualify the affected amount and obtain an interpretation when it is needed. Use [ADM.3 and ADM.10][ADM] for the temporal or performance question.
+For a valid prospective amendment, preserve established history and apply the revised rule from its effective boundary. Recompute dependent later events. If effectivity or treatment of prior accrual is unresolved, qualify the affected amount and obtain an interpretation when it is needed. Use [ADM.3 and ADM.10][ADM] for the temporal or performance question. For corrected information, reconstruct the position from the first affected event, including the consequences for linked instruments. Retain what the parties knew earlier when judging a choice they made then.
 
 Revisit the affected calculation when the relevant state, scenario premise or intended use changes. Use FDM.4 for the established effects needed to update actual state. Use FDM.5 for a question about how the model contributed to a service result. Preserve the basis of an opening value or changed rule when a later user needs it.
 
@@ -577,13 +637,17 @@ The signs follow each party’s viewpoint. The second row states what is due und
 
 Suppose a performance model assigns an 80% probability to receipt of 105 and a 20% probability to receipt of 60 on day 30. Its conditional expected receipt is **0.8 × 105 + 0.2 × 60 = 96**. The probabilities are stipulated. Interpreting an unexplained score as a probability would require a separate basis. The contractual amount is 105, and no discounting enters this calculation.
 
+Suppose the lender needs 90 immediately after the day-30 receipt and can use the full receipt then. It has no other funds or payments. Only the 105 outcome covers the need, so the chance of covering it is 80% under this model. In a revised forecast the probabilities are 60% and 40% respectively. The expected receipt falls to 87 and the chance of covering 90 to 60%. The lender still has a right to 105. No transaction was needed to revise the forecast. For assured funding across these two outcomes, the lender would still need access to another 30 in the low case.
+
 If the actual payment is 60, report that receipt separately. Under the example’s allocation rule, all 60 applies to the obligation. With no additional fees or interest, 45 remains due. The original contractual payment remains 105. Use FDM.4 to establish the actual effect.
+
+**Could the order change the answer (§4.2.2)?** Two fixed credits in one currency with no other effects add the same amount in either order. Now take an account holding 20, a credit of 50 and an instruction to pay a debt of 60. The bank executes a funded instruction immediately. The creditor receives the full amount and that receipt settles the debt. The bank declines an unfunded instruction without retry. With no other changes, credit first leaves 10 and a settled debt. Instruction first leaves 70 and the creditor still owed 60. Both orders leave at least 10. A question about that threshold has an answer even before we learn the order.
 
 Suppose an arrangement specifies support of 80 for X’s debt after a stated failure and valid demand. Identify the beneficiary and payment date from the provisions governing them. If the creditor receives the payment after default, it supplies no cash to X for the original day-7 payment. If the terms leave the recipient or timing open, report the resulting limit.
 
 #### FDM.3:5.2 - Constructing a partial payment and a shifted due date
 
-What must B arrange to pay on the next due date after lender L receives an early payment of 1,000? Both parties use USD. The example stipulates an effective agreement, identified parties and the following terms governing these events.
+What must B arrange to pay on the next due date after lender L receives an early payment of 1,000? Both parties use USD. The example stipulates an effective agreement, identified parties and the following terms governing these events. The model must distinguish principal repayable at maturity, fixed principal instalments and equal total instalments. Here the balance is due at maturity, with an option to pay early. The unallocated entry “payment = 1,000” would leave the next principal open (§4.2).
 
 | Supplied term | Modeling consequence to derive |
 | --- | --- |
@@ -608,11 +672,11 @@ The 1,000 receipt includes interest and principal. Fifteen days of interest on 3
 
 The amount due comprises the principal and interest being demanded. Adding it to those balances would count them twice. The transfer signs reverse for L. Use the terms to identify how the corresponding bank movements affected the obligation.
 
-The first interval accrues on the 3,650 then outstanding. The next accrues on 2,665. Payment moves to Monday while ordinary accrual stops on Saturday. Subtracting the full 1,000 from principal would omit the interest allocation. Applying 2,665 to the first interval would use a principal that arose later.
+Use 3,650 for the first interval. The balance of 2,665 arose only at the end of that interval. Payment moves to Monday but ordinary accrual stops on Saturday. **Would the same total after the early payment suffice (§4.2.1)?** Suppose we enter the entire 1,000 as a single principal prepayment under the historical ACTUS PAM rule (§11). With no other event that day, this leaves 2,650 principal and 15 interest. Both allocations leave 2,665 outstanding, yet the next 15 days earn 10.89 on 2,650 instead of 10.95 on 2,665. With 2,675.90 set aside we would expect to cover 2,675.89 but fall 0.05 short of the agreed 2,675.95. To model this agreement apply 15 to interest and only 985 to principal. Count one cash receipt.
 
-Suppose instead that ordinary interest runs to the adjusted payment date. Keep the established first receipt and its allocation. The later interval increases from 15 to 17 days. Its interest is about 12.41232877 and 2,677.41 falls due. B’s provision of 2,676 covers the original amount and falls short by 1.41 under the changed term. If the operative text leaves the end date open, report both conditional amounts and the unresolved interpretation.
+Suppose instead that ordinary interest runs to the adjusted payment date. Keep the established first receipt and its allocation. The later interval increases from 15 to 17 days. Its interest is about 12.41232877 and 2,677.41 falls due. B’s provision of 2,676 covers the original amount and falls short by 1.41 under the changed term. If the operative text leaves the end date open, report both conditional amounts and the unresolved interpretation. If the two dates exhaust the uncertainty and the early receipt is confirmed, 2,678 covers both 2,675.95 and 2,677.41. A provision of 2,675 falls short in both cases. Only the decision about 2,676 depends on the end date (§4.5).
 
-Return to the original terms, with ordinary accrual ending on 2 May. Now suppose the 17 April record establishes only a submitted instruction and its effect is unknown. Keep the confirmed advance. To determine actual principal, use qualified evidence of whether and when that attempt produced irrevocable credit, or seek the provider’s result if needed. Principal of 2,665 is conditional on credit on 17 April. If the attempt failed and no other receipt occurred, principal is 3,650. Ordinary interest through 2 May is 30.00 and 3,680.00 is due on 4 May. If credit changes principal before 2 May, split the interval of accrual there. A later receipt can reduce the debt without changing that ordinary interest. If its outcome remains unknown, return the affected possibilities.
+Return to the original terms, with ordinary accrual ending on 2 May. Now suppose the 17 April record establishes only a submitted instruction and its effect is unknown. Keep the confirmed advance. To determine actual principal, use qualified evidence of whether and when that attempt produced irrevocable credit, or seek the provider’s result if needed. Principal of 2,665 is conditional on credit on 17 April. If the attempt failed and no other receipt occurred, principal is 3,650. Ordinary interest through 2 May is 30.00 and 3,680.00 is due on 4 May. Even 2,678 would then fall short. If the accrual endpoint is also disputed, apply each supported date to each remaining payment history. If credit changes principal before the applicable endpoint, split the accrual interval at that credit. A receipt after the endpoint can reduce the debt without changing that ordinary interest. If its outcome remains unknown, return the affected possibilities.
 
 If the confirmed 1,000 instead belongs to a refundable collateral arrangement, use FDM.4 to establish its effect. The same transfer amount and date can create a collateral position and leave the loan principal unchanged. FDM.4:5.2 develops that distinction.
 
@@ -630,6 +694,8 @@ Take the confirmed 17 April repayment in §5.2. Suppose B makes no maturity paym
 
 The guarantee may protect L against part of a later loss or affect a separate offer of financing. For an actual guarantee payment, use FDM.4 to establish its effect on L’s claim and any claim G acquires against B. A payment of 2,000 to L can change the holder of a claim without reducing B’s total obligations by the same amount.
 
+Suppose L receives the 2,000 and under the applicable terms credits all of it against principal. L retains a principal claim of 665. Account for interest separately. If G acquires the paid portion of the claim, B owes 665 of principal to L and 2,000 to G. If instead that portion is extinguished and G has no recourse, B owes only 665 of principal. Both cases give L the same cash. Only the first leaves G with a claim against B, and its collection date still needs to be established.
+
 For L’s payment schedule, derive the trigger, qualifying action, beneficiary and due date together. Entering the guarantee limit as a loan payment omits the conditions that produce the event. If demand validity is unresolved, give the conditional event. Use a qualified determination of validity if the question needs a definite outcome. Other established loan amounts remain available.
 
 ### FDM.3:6 - Bias-Annotation
@@ -644,7 +710,7 @@ Check the following at the scope of the result requested. A conclusion that foll
 
 1. The relevant arrangements, parties and terms are identified, with an adequate starting state where the answer depends on it.
 2. Event conditions, amounts, currencies, timing and state updates follow the applicable terms or explicit assumptions.
-3. The representation retains the branches and ordering that can change the answer.
+3. The representation retains the branches and ordering that can change the answer. A claim for a whole family states which starting positions and continuations the reasoning covers.
 4. Contractual, scenario, expected and actual flows remain distinguishable.
 5. Missing terms and uncertain inputs are exposed where they affect the result.
 6. A valuation or decision claim uses the further method and evidence it requires.
@@ -671,11 +737,13 @@ Separating contractual behavior from performance keeps both interpretable. A sin
 
 ### FDM.3:11 - SoTA-Echoing
 
-ACTUS supplies event schedules, state initialization, payoff calculations and state transitions. Its [technical specification v1.1][ACTUS-SPEC] (2020) gives a historical example in the PAM prepayment rule, which brings accrual to the event before reducing principal. The [terms dictionary][ACTUS-TERMS] v1.4 (8 December 2023) distinguishes shifting a calculation date from shifting a payment date under the applicable business-day convention. These distinctions inform §§4.2–4.3. To use an ACTUS implementation for the loan above, check how its date and event rules map to that loan’s agreed treatment, including the maturity date.
+ACTUS supplies event schedules, state initialization, payoff calculations and state transitions. Its [technical specification v1.1][ACTUS-SPEC] (2020) gives a historical example in the PAM prepayment rule, which accrues interest up to the event and reduces principal by the amount supplied as PP. See §5.2 for the effect of treating an entire receipt as PP. The specification’s revision history names dictionary v1.2. In the later [terms dictionary][ACTUS-TERMS] v1.4 (8 December 2023), SCF shifts to the following business day before calculation and CSF calculates before shifting. These conventions give different accrual intervals in §5.2 if applied at maturity. To use an ACTUS implementation for the loan above, check how its date and event rules map to that loan’s agreed treatment, including the maturity date.
 
 The [ACTUS analytics account][ACTUS-ANALYTICS] relates contract inputs and external risk factors to analytical uses. Its [Quick Start][ACTUS-QUICKSTART] gives an implementation entry. A spreadsheet can suffice for an inspectable small calculation. Repeated or interacting events may justify an event engine and its mapping and maintenance costs. Use the selected edition’s specification and dictionary to map the operative terms and check the resulting behavior.
 
-FINOS CDM’s [Event Model, version 7.0.0][CDM-EVENT] describes trade state and changes. An amendment, an observed reset and a transfer have different effects. Use this distinction in §4.5 to separate rule changes, new inputs and evidence of performance. The state-and-event representation serves lifecycle integration. To derive contractual amounts, use the applicable payoff logic and establish the correspondence if both models are needed.
+In FINOS CDM’s [Event Model, version 7.0.0][CDM-EVENT], use the distinction between amended terms and a reset under existing terms for §4.5. A transfer may carry a status from instruction through settlement or rejection. The field is optional. Establish the effect on this obligation through FDM.4. To use a trade history in a calculation, match the trade and parties on each side of a change. One observed transfer can pay several components of a debt. Map it to the necessary calculations and state changes (§4.2.1) and reconcile their cash effects to that one transfer.
+
+For an alternative to §5.3, the [Sustainable Oils guaranty][GUARANTY] §2.1(a) provides for written demand and an exception in bankruptcy. Section 2.2 subordinates the guarantor’s specified rights of recovery while the stated conditions hold. Applying a single percentage to unpaid principal would miss both the route to payment and the restriction on subsequent recovery. Read these provisions with the cap and reinstatement rules in FDM.2:11.
 
 When assessing an ACTUS or CDM implementation, derive the events from the agreements it must represent. Compare its conventions and outputs with that derivation (§5 shows how to derive the events). Use [SIE.3 through SIE.4][SIE] for reuse and correspondence, and FDM.4 for actual effects. Revisit a mapping if changes in terms, state, event behavior or implementation edition affect its use.
 
@@ -696,9 +764,9 @@ Use SIE.3–6 to construct and connect models. Use [Management Accounting (MA.4)
 
 ### FDM.4:0 - Use this when
 
-Use this pattern when a financial action is reported as complete and you need to establish what, if anything, changed. Approval, sending an instruction, posting an entry and settlement can each support a different claim.
+Use this pattern when a financial action is reported as complete and you need to establish what, if anything, changed. Approval, sending an instruction, posting an entry and settlement can each support a different claim. Use it also when the balance is known but the way it arose could change the next decision.
 
-Establish the effect of the action or event on the relevant financial position. Give the supported change, the supported absence of that change or the particular effect still unresolved. Include the remaining position when the question needs it.
+Establish the effect of the action or event on the relevant financial position. Give the supported change, the supported absence of that change or the particular effect still unresolved. Include the remaining position when the question needs it. Where the evidence leaves several possibilities, establish what holds across them and which difference still matters.
 
 Use an established account of the effect when it supplies the evidence the present question needs.
 
@@ -722,11 +790,13 @@ Records can disagree about time, party, meaning or whether an action succeeded. 
 
 ### FDM.4:4 - Solution
 
+*What change are we being asked to confirm? → Which event would produce it and when? → What do the records establish? → What remains due, and what funds can each party use? → Which answer survives every account still possible?*
+
 #### FDM.4:4.1 - Name the claimed change and prior position
 
 Identify the claimed change, party, arrangement and relevant time. A current position can be established directly at the relevant time. To explain a change, establish its basis and the earlier position to the extent the explanation depends on it. To confirm one particular transaction or how it was carried out, establish the occurrence or actions the request identifies. Use FDM.1 for a missing position and FDM.2 for a party boundary that still matters.
 
-Distinguish a change in permission, duty, usable resources, recorded information or business outcome. A dispatch record can establish that a particular sender sent the message “approved” to a named recipient by noon. If the claim concerns a decision or financial effect, establish which decision the message evidences and the authority or effect that claim requires. An authenticated record of the board’s decision may settle whether approval was granted. If the operative rule or the question concerns a particular signer, establish that party’s contribution.
+What would count as a change in permission, duty, usable resources, recorded information or business outcome? For a communication, ask which facts about the sender, content, recipient and timing matter. What decision, if any, does the message attest to? What effect does the governing rule give the message or the decision? If the rule or the question concerns a particular actor, establish that actor’s part (§5.1).
 
 #### FDM.4:4.2 - Recover the rule that gives the event its effect
 
@@ -738,17 +808,25 @@ Use [FPF A.2.8][DUTY] for duties, [FPF A.2.8.PER][PER] for permissions and [FPF 
 
 Inspect the evidence relevant to that rule and effect. For a claim about a particular occurrence, match the evidence to the relevant parties, arrangement, amount and time. If the question concerns only the resulting position, use an adequate statement of that position or the effect common to all admissible histories under §4.4. Distinguish an instruction from its execution and a provider's local result from the recipient's result where those differences matter.
 
-Use the dates that matter to the question. The occurrence, effective date, posting and actual availability can differ. Evidence that the provider received an instruction can answer that question while leaving the recipient’s access to funds unresolved. A confirmation received later can establish that the position changed on an earlier day. To explain an action taken on that day, determine what its decision maker could know and what grounds they used then.
+Use the dates that matter to the question. The occurrence, effective date, posting and actual availability can differ. Check which stage the provider reported and whether the result can still change. A submission receipt can establish that the instruction reached the provider while leaving execution open. For a payment from the proceeds, establish when the recipient can use the money. A confirmation received later can establish that the position changed on an earlier day. To explain an action taken on that day, determine what its decision maker could know and what grounds they used then.
 
-For a payment run, recover what was commissioned. Acknowledgement of submission in the agreed form can finish an order to submit a batch. For a promise to settle each invoice, use the terms that determine what discharges it. A payment instruction in the payer's records and the matching credit in the recipient's records can describe stages of one transfer. Two references to an amount do not establish two settlements. Conversely, one transfer to an authorized collection agent can discharge two invoices if its amount, allocation and the agent’s receipt meet the terms of both. A reliable confirmation covering both named invoices, their amounts and discharge by the cutoff can answer the balance question directly. To explain how the payment run accomplished this, connect the relevant instructions and receipts to the rule for each discharge.
+**What did the service undertake to do?** Follow the work up to each event the undertaking requires. To count effects, match the records of different stages of the same action and apply the rule for each affected obligation. One action can fulfil several obligations and several records can attest to one fulfilment. An adequate confirmation of the result can settle a question about the balance. For an explanation of how the service produced it, recover the connecting actions as well (§5.1).
 
 If sources disagree, compare their subjects, dates and meanings. Investigate a remaining factual discrepancy when the requested conclusion needs it and the inquiry can resolve it at justifiable cost. Otherwise report the supported result and limit. Use a source for the claim it can establish.
 
-When relying on a missing entry, identify the routes to the effect in question and what each would have left in the examined records by the cutoff. Silence can settle the question when every route would have left a detectable entry. It can also settle an effect for which registration itself is indispensable, when that registration is established as absent. A bank’s instruction log may exclude an instruction there and still leave a waiver or set-off open. Other grounds can settle absence directly. If an agreement first takes effect on Monday and has no retroactive effect, it could give no discharge on the preceding Friday.
+When relying on a missing entry, identify every route to the effect in question and what it would have left in the records by the cutoff. If the effect would necessarily have left a detectable entry, its absence rules out that effect. Establish the scope and completeness of the search. When registration is required for the effect, establish whether registration itself took place. Its confirmed absence rules out the effect under that rule even if the parties completed every other step. Other grounds can rule out a route directly, including a date outside the period in which the relevant provision could have had effect (§5.1).
+
+**Which histories remain possible?** Start from a supported earlier position or the range it could occupy. Use the operative rules to work forward to the cutoff. At each point where the effect could differ, consider performance through each available channel, partial or failed performance and any other way the position could change. Include the possibility that nothing changed. Follow reversals and changes to linked claims. Carry unsettled instructions forward to the next decision.
+
+For each possibility ask what the sources would have recorded by the cutoff and what would have reached the participant by the time of the decision. Allow for the delays, omissions and corrections those sources permit. Match each report to the party, obligation and stage it can attest to. Test the matches together. If two reports could concern one payment or two, follow both readings as far as their consequences differ. Include acts in breach of the agreement. Apply the rule for their consequences. Discard an account when it contradicts established facts or attributes an effect the applicable rules exclude. Use [SIE.13 §4.2.1](https://fpf.tools/SIE.13:4.2.1) when selection or conversion changes what a participant can tell.
+
+Check that at least one whole history fits. To rely on a result drawn from it, look for a possible sequence the same reasoning leaves out. Establish the result there too or exhibit the difference. Justify coverage by the rules and the reach of the evidence. For a threshold, a bound on the result throughout a wider range can settle the question. To use only the endpoints of an input interval, show why no interior value gives a more adverse result. To show that the answer can differ, give two histories that fit the evidence and rules but yield different answers, or establish that both exist.
 
 #### FDM.4:4.4 - Derive the effect and remaining position
 
-Apply the rule to the established occurrence and identify any change and its effective time. For a partial payment, use the applicable allocation rule to calculate which amounts were discharged and what remains. Include other interest, fees or conditions only where the arrangement makes them relevant.
+Apply the rule to the established occurrence and identify any change and its effective time. For a partial payment, use the applicable allocation rule to calculate which amounts were discharged and what remains. Include other interest, fees or conditions only where the arrangement makes them relevant. The same cash movement can have different effects under different terms (§5.2).
+
+Follow the event into each affected party’s position and any agreement that depends on it. For a set-off, identify both obligations, establish what permits one to be applied against the other and what makes that application effective. Reduce each by the amount so discharged. For a payment, trace what became usable to the recipient and check which obligations remain on each side. Before relying on the money, allow for any amount that must go out again by the time it is needed.
 
 A forecast can clear its modeled balance at maturity. To establish actual discharge, use evidence of the receipt or other event recognized by the terms, or grounds that establish the same discharge under every remaining history. The evidence and terms must admit at least one history. If they conflict, resolve the conflict or qualify the calculation. FDM.3:5.2 shows how a confirmed receipt updates principal and interest.
 
@@ -756,7 +834,11 @@ Relate the calculation to its financial meaning. When the arithmetic is possible
 
 If evidence establishes that the recognized event did not occur, report that the claimed change did not arise through that event. A different waiver, payment or recognized act can still matter. If the route remains uncertain, return any position or bound common to the permitted histories. Identify the missing premise for a conclusion that still depends on the route.
 
-Suppose the opening debt was 105 and reliable evidence establishes that, by Friday, either a payment was received in settlement of 60 or an authorized set-off for 60 took effect. These are the only possibilities and there were no other changes. The debt is 45 either way. Whether money reached the creditor is still open. If the second possibility were a refundable deposit that did not discharge debt, the possible balances would be 45 and 105. At least 45 would still be outstanding. For an attainable minimum or maximum, justify the bound throughout and show that a permitted history reaches it. A tight bound need not be attained. For example, if all permissible rates are below 5% and some are arbitrarily close to 5%, 5% is their least upper bound even though no contract pays that rate. A threshold decision may need only a valid outer bound.
+**What if we know the balance but need to know about the money?** Group the histories still possible by what the recipient can establish in time. In each group compare the remaining duty and, separately, the funds the holder can actually use at the relevant time. If the duty is the same throughout but available funds differ, a more precise account of that duty alone cannot settle the cash amount. If the amount matters, seek evidence of what moved, who received it and when it became usable. For a payment decision, work out what the holder needs and can use in each history. Even if the cash amount is still unknown, a common payment instruction can settle the choice ([FDM.2 §4.4](https://fpf.tools/FDM.2:4.4), §5.2).
+
+If no single instruction works, ask which histories require incompatible choices. What could the holder learn in time to choose and carry out a suitable instruction? Try each possible reply, including no reply in time. Which instructions would work in every history still possible on that evidence? Compare the choices with those already available, allowing for the cost and delay of inquiry. Information cannot repair a shortfall that persists even with the history known. Seek funding or a change of terms for that case.
+
+To establish a lower bound on a remaining obligation, justify it for every permitted history. To call it the minimum, also give grounds that some permitted history attains it. To establish the greatest lower bound without attainment, show that permitted values come arbitrarily close to it from above. Reverse the inequalities for an upper bound. A threshold decision may already follow from an outer bound. At equality check whether the threshold allows equality and whether any permitted history reaches it (§5.2).
 
 Relate the records to the supported position. If an account must be corrected, use its responsible process and preserve the relevant history. For a comparison of participants’ accounts, use [ADM.4][ADM].
 
@@ -764,7 +846,9 @@ Relate the records to the supported position. If an account must be corrected, u
 
 Return the supported effect, time, remaining position and material limits the user needs. If a missing rule, occurrence or necessary account correction blocks further use, identify the question and who can resolve it when that is known. If different histories give the same answer to that user, return it and identify any distinct question about the event or the cash that remains open.
 
-FDM.3 uses the resulting state for later events. FDM.5 uses the effect when examining a participant's service result. A demonstrated financial change can be useful even when its longer-term benefit is not yet known.
+For the next calculation return the resulting state to [FDM.3 §4.2.2](https://fpf.tools/FDM.3:4.2.2). FDM.5 follows the change into the participant’s work. Its longer-term benefit can remain open even when the immediate effect is clear.
+
+**Before sending more money**, [check for unreported or pending credits](https://fpf.tools/ADM.10:4.4). Establish how much each possible combination of earlier transfers would discharge by the deadline and how much could still arrive later. Allow for allocations to fees, other debts or collateral. Suppose an exact amount is due, no excess is allowed and credits add without reversal. If one further payment can arrive in full by the deadline without affecting earlier transfers, use ADM.10 §4.4 to compare the amount needed in time with the most that can be sent without overpaying. If a new instruction can change the earlier outcome, derive the combined effects afresh under each proposed action. Use [FIN.15 §4.6](https://fpf.tools/FIN.15:4.6) to pursue a trace, amendment or another authorized remedy. Check its effect before relying on it.
 
 ### FDM.4:5 - Archetypal Grounding
 
@@ -776,15 +860,31 @@ A servicing report showing all 105 unpaid disagrees with the established positio
 
 Suppose the evidence instead shows only that the borrower sent an instruction for 60. That establishes submission. It leaves the payment event and reduction to 45 unresolved. If receipt is the only way the debt could have changed here, evidence of receipt or its absence can settle the residual. An adequate statement of the residual may already answer a balance inquiry while leaving the route open.
 
+Suppose exactly 105 must arrive by noon, with no excess even later. The earlier 60 could still arrive or fail. We can send one additional payment that will arrive by noon without affecting the first. If we send 45 and the first fails, 60 is missing. To cover that failure we must send at least 105, which would overpay if the first succeeds. Even learning that the first 60 will arrive after noon leaves no suitable addition. The parties would need to change what happens to the first payment or what counts as acceptable performance (§4.5).
+
 In a separate case, suppose the competent parties validly modify a lender’s conditional advance obligation before funding. The supplied terms give that modification its effect. Report the changed undertaking from the effective event even though no money has yet moved.
 
 The results depend on the stipulated formation, modification and payment-allocation terms. Use the terms governing the particular instrument to establish its effects.
+
+**What did the record establish (§§4.1–3)?** A dispatch record can show that a named sender sent “approved” to a specified recipient by noon. For a board decision, look for the authenticated decision. If a named officer also had to sign, check that signature separately. In a payment run, an acknowledgement of submission in the agreed form can establish that the sender fulfilled a promise to submit the batch. A promise to settle each invoice requires the effect specified for it. The payer’s instruction and the recipient’s credit can describe stages of one transfer. One receipt by an authorised collection agent can settle two invoices if the amount, allocation and terms of each allow it. For the balance alone a reliable confirmation identifying both invoices, amounts and timely discharge can suffice.
+
+Even a complete bank log ruling out an instruction there leaves open a waiver or set-off through other channels. A term first effective on Monday with no retroactive effect cannot supply a discharge the preceding Friday. Return to §4.3 to decide which possibilities remain.
 
 #### FDM.4:5.2 - Deriving the position through an interpreted calculation
 
 The borrower owes 105. On day 30 the lender’s bank account is credited with 60. What balance should the lender report on the loan that evening? Under the repayment terms in §5.1 the receipt reduces the debt to 45. Now keep the same receipt and change the agreement. The lender must hold the 60 as refundable collateral and may first apply it to the loan after day 35. At the close of day 30, the lender therefore reports 105 outstanding on the loan and 60 held as collateral. The cash receipt is the same in both accounts of what happened. Its effect on the obligation follows from the terms in force on that date.
 
 If the modeller can calculate but lacks the required interpretation, use an adequate existing interpretation or obtain one from a qualified source. Develop the modeller’s own interpretive capability if the work also requires that ability. With the terms established, use the existing evidence of receipt. If collateral can later be applied to the debt, establish the relevant event and its effect before updating the obligation.
+
+**A known discharge with an unknown receipt (§4.4).** Suppose the opening debt was 105. Reliable evidence establishes that by Friday either the creditor received 60 in part payment or a set-off for 60 took effect. The terms count both in full. These are the only possibilities and there were no other changes. The debt is 45 either way. Did cash reach the creditor? The balance cannot tell us. If the alternative to part payment were instead the refundable deposit above, the possible balances would be 45 and 105. At least 45 remains outstanding. Both endpoints are attainable under the revised assumptions.
+
+Return to the alternatives of payment and set-off. Suppose the creditor can use only one account. It holds 20 plus the 60 if received, all immediately available. The set-off neither releases nor consumes any of the 20. The next payment must come from this same account. Suppose the officer can issue one immediate instruction for the amount due, with no other charge or outflow. If 15 is due, the officer can pay either way. If 50 is due instead, only the cash receipt would leave enough. If the officer has only the updated debt balance of 45, obtain evidence of usable cash before relying on that payment. A state that suffices to report the debt can omit what this officer needs ([FDM.3 §4.2.2](https://fpf.tools/FDM.3:4.2.2)).
+
+**Now include the other obligation.** A owed B 105 and B owed A 60 in the same currency. Both obligations were due. Under the stipulated terms, either A paid B 60 or an effective notice set off 60 against each obligation. A still owes B 45. If A paid, B still owes A 60. If the obligations were set off, B owes A nothing.
+
+Suppose B started with 20 in the account and has no overdraft. Under a standing instruction B’s bank pays A whatever B still owes before B’s next bill falls due. Assume no further set-off, charges or other movements in that interval. On the payment branch B then has 20 + 60 − 60 = 20. After set-off B keeps 20. We can rule out payment of a bill of 50 from that account without finding out which history occurred. Move the bill ahead of the outgoing payment and let B use the entire balance then. Now B could have 80 or 20 at the time of the bill. With no new funds, spending 50 out of 80 would leave B short for the later payment to A.
+
+**Can we reach the bound?** Suppose all permissible rates are below 5% and some are arbitrarily close to 5%. Then 5% is the least upper bound and no contract pays that rate. A requirement to stay strictly below 5% is met. A requirement to offer the highest permissible rate cannot be met.
 
 ### FDM.4:6 - Bias-Annotation
 
@@ -798,7 +898,7 @@ Check these criteria for the particular effect claimed.
 
 1. The affected party, the requested occurrence, effect or residual position and its relevant time are clear. The account establishes the prior position where the conclusion needs it.
 2. The applicable rule and its action, authority or occurrence conditions are established where required.
-3. Evidence and operative terms support the reported position, the event claimed or an effect established across the admissible histories. An inference from a missing entry accounts for the recognized routes and cutoff.
+3. Evidence and operative terms support the reported position, the event claimed or an effect established across the admissible histories. An inference from a missing entry accounts for the recognized routes and cutoff. When the conclusion depends on comparing possibilities, at least one history fits the evidence and applicable rules.
 4. The derived effect and any residual obligation follow the applicable terms.
 5. Records, effective relations and resource availability remain distinct where their differences matter.
 6. The result distinguishes supported change, supported non-change and unresolved effect.
@@ -827,7 +927,9 @@ A transaction log is sufficient when it already supplies adequate evidence for a
 
 For an actual financial change, apply FPF’s distinctions among duties, permissions and communicative acts. Use ADM.3 and ADM.9–10 when the case turns on effectivity, usable provision or fulfillment. These distinctions help determine what a decision, message or record can establish.
 
-In §§4.2–4.4, use the rule and evidence to establish the requested occurrence or the financial effect. When alternative histories all produce the same residual, give that residual and preserve any uncertainty about the actual route. This distinguishes “60 instructed” from “60 paid” even when a local display says “complete.” Investigate further if a remaining premise matters to the requested finding or downstream use and the inquiry is worthwhile.
+Apply §§4.2–4.4 to the effect the user needs. Stripe distinguishes [funds available for payout from receipt at the bank](https://docs.stripe.com/payouts). Its [payout status](https://docs.stripe.com/api/payouts/object) can change from `paid` to `failed`. Use the provider’s actual rules and timing. When all remaining histories give the same balance, report it and preserve any uncertainty about the route. Investigate further if a remaining premise matters to the requested finding or downstream use and the inquiry is worthwhile.
+
+Under the [UNIDROIT Principles 2016][UPICC], Arts. 8.1 and 8.3–8.5, check eligibility for set-off, the notice and the obligations it covers. Where these rules apply, set-off takes effect at notice and discharges both obligations up to the smaller amount. An agreement providing for automatic netting can change the event to look for. In §5.2 a search confined to bank receipts could therefore miss a discharge.
 
 Actual local rules and event evidence govern an actual result. Reopen the account when either changes or when a later use requires a broader effect claim.
 
@@ -850,7 +952,7 @@ ADM.3, ADM.7–10 and the relevant financial practice supply effectivity, eviden
 
 Use this pattern when the contribution of a score, report, advice, interface or transaction service to a participant’s financial result needs explanation. Start with the participant and the result at issue. The question may concern a service already delivered or a proposed use.
 
-Identify the service output, the work in which it is or would be used and the financial effect or participant result being claimed. Give the basis for each part the question requires and any material uncertainty.
+Identify the service output, the work in which it is or would be used and the financial effect or participant result being claimed. Give the basis for each part the question requires and any material uncertainty. For a proposed improvement, identify what the participant could do instead and which condition the change would remove.
 
 Use an adequate existing account of the contribution directly. A routine service can be described from its established result.
 
@@ -874,15 +976,17 @@ A longer-term outcome may depend on conditions outside the service provider’s 
 
 ### FDM.5:4 - Solution
 
+*Whose result matters? → What reached them? → Who used it and for what? → What changed in the duty or the funds available in time? → What would the participant have obtained otherwise?*
+
 #### FDM.5:4.1 - Name the participant and intended result
 
 Start from what the recipient wants to do with the result and by when. For a proposal, identify whose action the proposed service must enable and which choices each participant retains or has delegated. For a past contribution, identify whose work or position is claimed to have changed. Several recipients can use the same output for different decisions. Establish what each was promised and whether their uses must work together, draw on the same funds or require separate performances. For an improvement claim, select the comparison for the participant and period in question.
 
-Where several participants matter, preserve their different objectives and consequences. The lender and borrower can seek different results. If a disputed objective or choice criterion affects the answer, use the governing financial or management basis or obtain a decision from its holder where needed. Report distinct supported views if the question asks for those. A difference in group cash on a comparable basis answers a question about that change over the specified period. To establish earlier liquidity or a minimum held by each participant, apply the corresponding dates and restrictions. Where one participant gains and another loses, a recommendation for both also depends on which trade-offs they accept or who may decide. A statement of the separate effects can complete a request for their distribution.
+Where several participants matter, preserve their different objectives and consequences. If a disputed objective or choice criterion affects the answer, use the governing financial or management basis or obtain a decision from its holder where needed. Report distinct supported views if the question asks for those. A difference in group cash on a comparable basis answers a question about that change over the specified period. To establish earlier liquidity or a minimum held by each participant, apply the corresponding dates and restrictions. Where one participant gains and another loses, a recommendation for both also depends on which trade-offs they accept or who may decide. A statement of the separate effects can complete a request for their distribution.
 
 #### FDM.5:4.2 - Locate the output and its actual receiver
 
-Identify the service output and its intended or actual use. Distinguish the scoring method, implemented calculator, calculation performed in the case and resulting score where the conclusion depends on the difference.
+Identify the service output and its intended or actual use. Distinguish the method, its implementation, the work done on this occasion and what it produced when the conclusion depends on the difference (§5).
 
 For a proposed service, trace how the receiver could act on the output and identify any authority, information and time the design assumes. A promise of timely use also needs grounds that those conditions can be secured. For a factual account, trace the delivery or use that the question asks about through records, observation or the receiver's account. If the service acts on its own output under a mandate, establish that action where claimed. A receipt can establish delivery. A claim of influence on a decision also needs grounds that the recipient used the output in making it.
 
@@ -892,17 +996,25 @@ A supplier asked to provide information can complete its assignment by deliverin
 
 Identify the decision or action the output supports and the financial position or resource that could change through its use. To explain a factual contribution, establish which part occurred. Use FDM.1–4 where a missing position, term or effect is material.
 
-For a proposed contribution, explain the mechanism and assumptions. For an actual contribution, establish the parts claimed, such as delivery, use or the resulting financial effect. A service already delivered can also have a prospective benefit whose conditions remain open. For a group result, determine which participants and positions the requested measure includes and how their contributions combine. An established consolidated figure can already answer for the group at its stated cutoff. If the effect of an internal transfer has to be constructed, link the entries for that transfer across the parties and reconcile the debit, receipt, fees, conversion and funds in transit as relevant at the chosen cutoff. For a holder's payment decision, establish that holder's timely usable cash. Suppose X owes Y 60. X sends 60 on Friday, an intermediary retains 2 and Y can use 58 on Monday. A question about a weekend position may turn on who controlled the funds then. For Y's Monday receipt, the confirmed amount can suffice. For the residual debt, establish which party bears the fee and how the terms treat partial payments. The full 60 can be settled if the creditor bears the fee. If the debtor bears it and the 58 received count towards the debt, 2 remain. Terms that accept only the full payment could instead treat the 58 as a refundable advance and leave the debt at 60.
+For a proposed contribution, explain the mechanism and assumptions. For an actual contribution, establish the parts claimed, such as delivery, use or the resulting financial effect. A service already delivered can also have a prospective benefit whose conditions remain open.
 
-Follow the connection as far as the participant’s question requires. Funding can make proceeds usable. The equipment bought with them may never arrive, or changed demand may defeat the hoped-for business return. Report the established funding contribution in its own scope and qualify any later outcome separately.
+For a group result, determine which participants and positions the requested measure includes and how their contributions combine. An established consolidated figure can already answer for the group at its stated cutoff. If the effect of an internal transfer has to be constructed, link the entries for that transfer across the parties and reconcile the debit, receipt, fees, conversion and funds in transit as relevant at the chosen cutoff. For a payment by any one party, establish [whether that party can direct enough funds in time](https://fpf.tools/FDM.2:4.4). A lower bound for a route it can use may suffice. Compare what left the payer, what reached the recipient and what the terms count towards the obligation. If these differ, establish which party bears the difference and whether partial performance has any effect (§5).
+
+Follow the connection as far as the participant’s question requires. Establish each further condition for the claimed business result. Report a supported funding contribution in its own scope when later outcomes remain open (§5).
 
 #### FDM.5:4.4 - Examine the contribution and its failure points
 
-For a claim about what the service improved, compare the relevant alternative. Would the same decision follow without this output? Did another source already provide the information? Identify funding, authority, timing, delivery or use conditions that could prevent the proposed gain.
+For a claim about improvement, reconstruct what the participant could have done instead with the information, authority and resources then available. Include declining or deferring a transaction where feasible. To estimate what would have happened, justify which alternative the participant would have used or how the choice varies. Would the same decision follow without this output? Did another source already provide the information? For a proposed gain, check that the output can reach the user in time and that the user will have the authority, information and funds needed to act on it.
 
-Examine the alternatives that affect the conclusion. To attribute an improved financial outcome to the service, use a suitable comparison and evidence of the causal connection, with uncertainty qualified to the claim. Accuracy of the output establishes a narrower result. Use the evaluation or inquiry method needed for a stronger claim.
+**Where could a change help?** Work back from the position the participant needs by the deadline. Find the decisions, terms and transfers required to reach it. Starting with the participant’s present means, locate the first condition that fails. If information arrives too late, test whether earlier delivery would change the decision. For a constraint that remains, examine what it would take to change the offer, obtain consent, make funds usable sooner or choose a different service. Check whether the parties can make that change. Follow the proposed arrangement forward again, including any new cost or obligation and any remaining reason it might fail.
 
-Now suppose X and Y belong to one group. Y receives the full 60 from X, and X pays an external fee of 2. X's cash falls by 62, Y's rises by 60, and the group's falls by 2. Now compare two services that both meet the same underlying obligation. If this route costs the group 2 and the other pays only a late fee of 9 to an outside party, with all other external flows equal, the first leaves 7 more cash. If the existing service already pays on time at the same cost, the new service adds no such cash saving. Evidence of receipt can settle an order to confirm delivery. It takes the comparison to attribute a financial advantage to the change. [Whose cash flow changes](https://fpf.tools/FIN.1:4.2)
+To attribute an improvement to the service, establish which difference changed the outcome. For a decision fixed by a rule, apply that rule to the same case with the service and with the available alternative. Check how the decision maker handles absent information. For an observed gain, check competing explanations. Did the provider change whom it admitted or the terms it offered at the same time? Include refusals and unsuccessful attempts when the claim covers them. Seek evidence that separates the explanations or limit the result to what they support in common. Use [RMP.2 §4.2](https://fpf.tools/RMP.2:4.2) to decide when the evidence suffices. Qualify remaining uncertainty.
+
+**What does the transfer cost?** Compare routes open to these parties for the same purpose and deadline. With a fixed budget, determine what the sender can transfer after paying any separate charges. If the currency changes, apply the offered rate to the amount actually converted. Apply any further deductions where they occur. Compare what each recipient can use in time. With a required net receipt, work back through the deductions and conversion to the total the sender must fund. If fees vary by amount, try each applicable band. Check that the proposed transfer falls in the band used and qualifies for the rate. Calculate the net receipt again from that transfer, including rounding. Compare the cost of the routes that meet the requirement.
+
+To separate the cost of conversion, compare what the same sum buys at the offered rate and at a justified reference rate for the same time and direction of exchange. Count that difference once. It is already reflected in the proceeds at the offered rate. Use the payment terms to find out how much debt the net receipt settles (§4.3).
+
+[Whose cash flow changes](https://fpf.tools/FIN.1:4.2)? For a group, hold membership, currency, period and the starting basis fixed. Sum the changes for all included parties. Equal amounts moving between members cancel when both are counted on the same basis. Reconcile any remainder before treating it as a loss to the group. Compare the group’s resulting cash under the service with what it would hold under the other arrangement. A member’s earlier shortage can matter even when the closing totals match (§5).
 
 Preserve a supported narrower result. A service can improve the information available for a decision even if the effect on the outcome is unmeasured. It can also supply usable funds while a later necessary condition remains outside the provider’s control. State which contribution is established and where the remaining question begins.
 
@@ -914,17 +1026,25 @@ Report the supported result. If a stronger conclusion still needs evidence or a 
 
 ### FDM.5:5 - Archetypal Grounding
 
-Suppose a scoring team gives a lender a score concerning a proposed borrower. The method gives the score’s meaning and validation conditions. The lender considers an advance of 100 under terms that would make 105 due on day 30.
+Suppose a scoring team gives a lender a score concerning a proposed borrower. The method gives the score’s meaning and validation conditions. To investigate an unexpected score, check which version the calculator implemented, which inputs it used on this application and what value reached the lender. The lender considers an advance of 100 under terms that would make 105 due on day 30.
 
 Suppose the lending rule produces the same decision and terms at the old and new scores. Better score accuracy leaves that route to the borrower’s financial outcome unchanged. A different benefit, such as a reduction in the effort required to obtain information, can be assessed by its own comparison.
 
+Suppose instead that the service tells the borrower about a fee before the offer expires. The borrower declines the loan and incurs no fee. That can be the intended decision. Did the service save the fee? Check whether the borrower would have accepted and incurred it without that information. If the borrower had already decided to decline, timely delivery is still established but the claimed saving lacks that basis. To judge the overall benefit of avoiding the fee, also consider the value of the financing the borrower gave up.
+
 Suppose an authorized decision maker uses the score and reaches a different decision under its applicable rule. Use FDM.4 to establish the effects of any decision, agreement formation or funding that actually occurs. Under the supplied terms, successful funding makes proceeds usable by the borrower and establishes the funded positions.
 
-The borrower wants to acquire equipment. Usable equipment delivered to the borrower can satisfy the next condition. If delivery fails, report that failure alongside the established financial effect of the loan. To establish a later return from the financed work, use business evidence of the result and the basis for attributing it.
+The borrower wants to acquire equipment. Usable equipment delivered to the borrower can satisfy the next condition. If delivery fails, report that failure alongside the established financial effect of the loan. Even after delivery, demand for the equipment’s output could fall. To establish a later return from the financed work, use business evidence of the result and the basis for attributing it.
 
 In FDM.3:5.2 a treasury model shows whether 2,676 covers the amount due under each accrual rule. The shortfall under extended accrual is 1.41. The finding is useful before any action is chosen. If treasury uses it to arrange payment, use FDM.4 to establish what the actual action changed. A claim of avoided loss also needs a comparison supporting that difference.
 
 For a client-admission service, follow the parts relevant to the claim. To establish information delivery, identify what reached the recipient. To report an access decision, determine whether the authorized arrangement granted or refused access. To establish provision, examine what service the client actually received. More admissions need not meet the client’s objective or the provider’s obligations. A justified refusal can be the appropriate result.
+
+**Where was the cash when it mattered (§4.3)?** X owes Y 60. X sends 60 on Friday, an intermediary retains 2 and Y can use 58 on Monday. To report the weekend position, find out who controlled the funds then. For Y’s Monday receipt the confirmed 58 can suffice. The terms might count payment in full with Y bearing the fee. If X bears it and only 58 counts, 2 remain. Terms accepting only full payment could treat the 58 as a refundable advance and leave the debt at 60. The transfer record alone leaves those positions open.
+
+If Y needs 60 net by Monday and the intermediary deducts a flat 2 from any transfer here, X must fund 62. With a budget of 60 at most 58 will reach Y. A route charging 1 and delivering 59 on Tuesday would improve the amount for that budget but miss the deadline.
+
+**Who gained from the service (§4.4)?** Now X and Y belong to one group. Y receives the full 60 from X and X pays 2 to an external provider. X’s cash falls by 62 and Y’s rises by 60. The group’s cash falls by 2. Compare another service under which X pays Y the same 60 but the group incurs a late fee of 9 and no other external charge. With all other external flows equal, the first leaves 7 more cash. Suppose Y would bear all 9 under the alternative. Y saves 9 and X spends 2 more. If both must agree, establish whether X accepts that cost or whether the parties can agree on compensation and pay it in time. If the existing service already pays on time at the same cost, the new one adds no such saving. Proof of delivery could settle a narrower assignment to confirm receipt.
 
 ### FDM.5:6 - Bias-Annotation
 
@@ -938,7 +1058,7 @@ Check the following for the service contribution claimed.
 2. The service output and receiving use have adequate meanings and boundaries.
 3. When a financial effect is claimed, the account connects it through the applicable decision, action and terms, with its actual or proposed status clear.
 4. Output quality, actual use, financial effect and later participant outcome retain their different evidence and uncertainty.
-5. Material alternatives and failure points have been examined where they can change the conclusion.
+5. Material alternatives and failure points have been examined where they can change the conclusion. A price comparison states what each party would pay and receive, when and on what terms.
 6. The result states the supported contribution and any specific next evidence or decision needed.
 
 ### FDM.5:8 - Common Anti-Patterns and How to Avoid Them
@@ -965,13 +1085,17 @@ A technical specification can answer an interface question once the required mea
 
 Trace the part of the service contribution at issue. Delivery of usable information can itself meet the request. For a claim about a decision or a further financial effect, establish the corresponding use and result. An authorized service can act on a score. A justified refusal can serve a participant better than admission, so a count of admissions alone cannot determine the benefit.
 
+The UK Financial Conduct Authority’s [review of price and value][FCA] asks how customers actually use the product and examines outcomes for groups charged different prices. Apply that comparison in §4.4 when a pooled result could hide a loss to some users. For an individual decision, trace the participant’s available alternative and terms. The regulatory assessment itself depends on the applicable regime.
+
 In §§4.1–4.4, identify what the service proposes to supply and under what conditions, or establish what the supplier delivered in the case examined. For a claim about later use or a financial consequence, trace the relevant steps. An accuracy report can miss that the decision maker never used a score. To attribute a benefit to its use, compare the applicable alternative. Consider a wider outcome study when a stronger finding or decision needs it and the attainable benefit justifies the work.
+
+The World Bank’s [Remittance Prices Worldwide methodology][RPW] compares transfer fees and exchange margins at specified amounts and measures speed by availability to the receiver. Use these distinctions to choose comparable offers (§4.4). The survey can omit charges or taxes at the receiving end. For a promise about a particular net receipt, check the applicable quote, deductions and availability conditions with the parties and providers.
 
 Use FDM.1–4, ADM and the relevant decision practice for the financial, administrative and choice questions that arise. Reconsider the affected contribution claim if its receiver, decision arrangement, terms or intended result changes.
 
 ### FDM.5:12 - Relations
 
-Use FDM.1–4 for missing financial positions, boundaries, contractual events or actual effects. Use [ADM.7 through ADM.10][ADM] when the claim depends on evidence, permission, usable provision or fulfillment.
+Use FDM.1–4 for missing financial positions, boundaries, contractual events or actual effects. Use [ADM.7 through ADM.10][ADM] when the claim depends on evidence, permission, usable provision or fulfillment. When the change calls for a corporate decision, [CGOV.3 §4.2](https://fpf.tools/CGOV.3:4.2) helps establish the scope of delegation, including any limits shared across decisions.
 
 SIE supplies the general model connection. The relevant financial, operating or management practice supplies decision criteria and comparisons. When service design or provider choice is the unresolved task, use the relevant service-design or provider-selection method.
 
@@ -990,14 +1114,18 @@ Copyright © Anatoly Levenchuk. The original framework text and worked examples 
 ## FDM.Sources:2 - Source locators
 
 
-- [FIBO, EDM Council][FIBO]: reusable financial concepts and their relations.
-- [ACTUS technical-specification entry][ACTUS], [v1.1 specification][ACTUS-SPEC] and [terms dictionary][ACTUS-TERMS]: schedules, state, calculations and event transitions, with the edition boundaries discussed in FDM.3:11.
-- [ACTUS analytics account][ACTUS-ANALYTICS] and [Quick Start][ACTUS-QUICKSTART]: the connection to analytical uses and an implementation entry.
-- FINOS CDM 7.0.0, [Event Model][CDM-EVENT] and [Legal Agreements model][CDM-LEGAL]: agreement content and lifecycle-state distinctions.
-- [AASB 10 §19 and B86–B88][AASB10]: a specific reporting basis for the policy-alignment and consolidation comparison in FDM.2:11.
-- FPF A.2.8, A.2.8.PER and A.2.9: actual duty, permission and communicative-work distinctions.
-- [Semantic Integration Engineering (SIE)][SIE], SIE.3–6: model construction, correspondence, identity and composition.
-- [Organization Administration (ADM)][ADM], ADM.2–4 and ADM.7–10: applied participant, effectivity, account, evidence, permission, provision and fulfillment questions.
+- [FIBO, EDM Council][FIBO] for reusable financial concepts and their relations.
+- [UNIDROIT Principles of International Commercial Contracts 2016][UPICC], Chapters 8 and 9, for the particular rules on set-off and assignment used in FDM.4 and FDM.1.
+- [ACTUS technical-specification entry][ACTUS], [v1.1 specification][ACTUS-SPEC] and [v1.4 terms dictionary][ACTUS-TERMS] for schedules, state, calculations and event transitions, with the edition boundaries discussed in FDM.3:11.
+- [ACTUS analytics account][ACTUS-ANALYTICS] and [Quick Start][ACTUS-QUICKSTART] for analytical uses and an implementation entry.
+- FINOS CDM 7.0.0, [Event Model][CDM-EVENT] and [Legal Agreements model][CDM-LEGAL] for agreement content and lifecycle-state distinctions.
+- [AASB 10 §§5–20 and B86–B88][AASB10] for the control test, policy alignment and consolidation in FDM.2:4.4 and FDM.2:11.
+- [Sustainable Oils guaranty, 22 September 2023][GUARANTY], §§2.1, 2.2, 2.5 and 2.7, for demand, recourse, reinstatement and the aggregate cap in one agreement.
+- FPF A.2.8, A.2.8.PER and A.2.9 for duties, permissions and communicative acts.
+- [Semantic Integration Engineering (SIE)][SIE], SIE.3–6 and SIE.13 §4.2.1, for model construction, correspondence, identity, composition and what a recipient can infer from partial records.
+- [Organization Administration (ADM)][ADM], ADM.2–4 and ADM.7–10, for the participants, effective dates, records and evidence needed to establish permission, provision or fulfillment.
+- UK Financial Conduct Authority, [Price and Value Outcome, Good and Poor Practice][FCA], §1, for use and outcomes across customer groups.
+- World Bank, [Remittance Prices Worldwide methodology][RPW], on transfer fees, exchange rate margins and speed of transfer.
 
 [SIE]: Engineering%20DPF%20Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md
 [MA4]: Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma4---reconcile-operating-reporting-and-cash-accounts
@@ -1009,6 +1137,7 @@ Copyright © Anatoly Levenchuk. The original framework text and worked examples 
 [ACT]: ../FPF-Spec.md#a29--uspeechact--communicative-work-and-its-intended-use
 [MWA]: ../FPF-Spec.md#c32mwa---synthesize-an-architecture-account-of-methods-and-their-use
 [FIBO]: https://spec.edmcouncil.org/fibo/index.html
+[UPICC]: https://www.unidroit.org/english/principles/contracts/principles2016/principles2016-e.pdf
 [ACTUS]: https://www.actusfrf.org/techspecs
 [ACTUS-SPEC]: https://raw.githubusercontent.com/actusfrf/actus-techspecs/master/actus-techspecs.tex
 [ACTUS-TERMS]: https://raw.githubusercontent.com/actusfrf/actus-dictionary/master/actus-dictionary-terms.json
@@ -1017,8 +1146,11 @@ Copyright © Anatoly Levenchuk. The original framework text and worked examples 
 [CDM-EVENT]: https://cdm.finos.org/docs/event-model/
 [CDM-LEGAL]: https://cdm.finos.org/docs/legal-agreements/
 [AASB10]: https://standards.aasb.gov.au/sites/default/files/2026-03/AASB10_07-15_ACOMPnov24_01-26.pdf
+[GUARANTY]: https://www.sec.gov/Archives/edgar/data/748790/000157587223001519/gceh047_ex10-3.htm
 [FIN2]: Management%20DPF%20Suite/CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin2---assess-liquidity-and-funding-needs-by-date
 [FIN10]: Management%20DPF%20Suite/CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin10---design-financing-instruments-and-terms
+[FCA]: https://www.fca.org.uk/publications/good-and-poor-practice/price-value-outcome-good-poor-practice-update
+[RPW]: https://remittanceprices.worldbank.org/methodology
 
 The [Architectural Reference](#financial-domain-modeling-principles-framework-architectural-reference) explains how to connect these sources when a financial question needs their different contributions.
 
