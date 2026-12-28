@@ -167,7 +167,7 @@ In a framework document, use the pattern ID to find the pattern and its sections
 | --- | --- |
 | `## SYSE.24 - Choose How the Project Will Obtain a Needed Engineering Result` | Start of pattern `SYSE.24` |
 | `### SYSE.24:4 - Solution` | Section of that pattern |
-| `#### SYSE.24:4.1 - Name one receiving result and one decision` | Subsection |
+| `#### SYSE.24:4.1 - Name the result needed in use and the question to answer` | Subsection |
 | `### SYSE.24:End` | End of the pattern |
 
 IDs also occur in contents tables and cross-references. Match a heading at the start of a line to locate the pattern itself. Line numbers help retrieve portions of a file; IDs locate a pattern after its line numbers change. A reference such as `SYSE.24:4.1` points to a subsection; read it through to the next heading of the same or a higher level.

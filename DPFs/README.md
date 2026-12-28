@@ -1,6 +1,6 @@
 # Domain Principle Frameworks
 
-**Find a field's methods for the result you need.** These 36 frameworks explain domain practice through connected patterns, with conditions, worked cases and source grounds. Use them for a current task or as contributions to continuing development.
+**Find a field's methods for the result you need.** These 38 frameworks explain domain practice through connected patterns, with conditions, worked cases and source grounds. Use them for a current task or as contributions to continuing development.
 
 Together with FPF Core, these domain frameworks can provide the repertoire for a **shared human–AI culture of thinking and acting**, oriented toward open-ended development. Each field contributes its own methods and standards of judgement. Participants select and connect them for their work, develop the capabilities they need, and return useful improvements to the shared repertoire. The [Library Architectural Reference](../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) explains this cultural use.
 
@@ -19,7 +19,7 @@ A Suite brings together constituent disciplines and explains how their knowledge
 
 | Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 101 | 3.624 |
+| [Engineering](Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 101 | 3.645 |
 | [Management](Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 206 | 6.625 |
 | [Foundational Thinking](Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.293 |
 | [Human Capability Engineering](Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 35 | 1.470 |
@@ -28,7 +28,7 @@ For a goal or OKR question, open [GOALS](Management%20DPF%20Suite/GOAL-CONSTRUCT
 
 ## Further domain frameworks
 
-These ten standalone frameworks have their own files here. A shared folder groups publications; a Suite connects the knowledge and practices of a composite discipline.
+These twelve standalone frameworks have their own files here. A shared folder groups publications; a Suite connects the knowledge and practices of a composite discipline.
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
@@ -40,6 +40,8 @@ These ten standalone frameworks have their own files here. A shared folder group
 | [Economic Reasoning and Coordination (ECO)](https://fpf.tools/ECO) · [Markdown](ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md) | Compare exchange, incentives and commitments. Establish whose resource use can change, which claims can be met together and when a unit saving changes total demand. | 11 | 0.211 |
 | [Financial Domain Modeling (FDM)](https://fpf.tools/FDM) · [Markdown](FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md) | Model financial positions, rights and obligations. Derive conditional contract flows, assess funds available by a due date, and establish what occurred or what incomplete records still determine. | 5 | 0.160 |
 | [Defense and Transmission Modeling (DTM)](https://fpf.tools/DTM) · [Markdown](DEFENSE-AND-TRANSMISSION-MODELING-DPF.md) | Explain how practices persist and spread, how they help or impair work, and how protective action changes those outcomes. | 9 | 0.189 |
+| [Confidentiality Design (CONF)](https://fpf.tools/CONF) · [Markdown](CONFIDENTIALITY-DESIGN-DPF.md) | Keep a fact from being inferred from the work itself while preserving the means to do and check it. Reconsider what can be protected when a participant leaves. | 2 | 0.023 |
+| [Health and Life Participation (HLP)](https://fpf.tools/HLP) · [Markdown](HEALTH-AND-LIFE-PARTICIPATION-DPF.md) | Preserve, restore or develop an ability to take part. Relate a change in activity or support to health, recovery and prevention, including outcomes lost to follow-up. | 3 | 0.036 |
 | [Embodied Rhythmics (RHY)](https://fpf.tools/RHY) · [Markdown](EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md) | Recognize, represent, alter and perform rhythmic relations. Relate the actions of one or several performers to each other and to any reference the passage requires. | 14 | 0.368 |
 | [Music and Dance Practice Engineering (MDPE)](https://fpf.tools/MDPE) · [Markdown](MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Create, configure, perform, learn and transmit music and dance practices, including changes in tools, environments and styles. | 28 | 1.183 |
 

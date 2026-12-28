@@ -1700,7 +1700,7 @@ Authorization, provider action and beneficiary effect are connected but distinct
 
 The working question is how administrative handling reaches the participant's usable condition, including recovery after ambiguous provider effects. The May and July laboratories supply the access and enabling-service failures. Include the participant's effort in obtaining the service when judging whether provision is usable.
 
-For a supported interaction, [SYSE.26][SYSE], §§4.1–4.5, gives the following operations: begin with the user's undertaking, distinguish progress from result and uncertainty, recover the same attempt before a consequential replay, and keep support connected to failed use. ADM adds the explicit institutional grant, promised condition and beneficiary correspondence.
+For a supported interaction, [SYSE.26][SYSE], §§4.1–4.5, gives the following operations: begin with the user's undertaking, distinguish progress from result and uncertainty, account for what the original attempt may already have done or could still do before a consequential replay, and keep support connected to failed use. ADM adds the explicit institutional grant, promised condition and beneficiary correspondence.
 
 One alternative is to rely on a provider completion response. It is sufficient when its actual semantics and evidence establish the promised effect; it is insufficient when it only acknowledges receipt of an instruction. In §§4.3–4.4, match the provider response to the effect it actually establishes for this promise.
 

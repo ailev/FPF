@@ -1,0 +1,321 @@
+# Health and Life Participation DPF
+
+**DocID:** `HLP` within **FPF Library**.
+
+A pattern language for sustaining health while people keep, recover or develop the ability to do what matters to them.
+
+- **Version:** 27 December 2026
+- **Edition:** 1
+- **Status:** Draft
+- **Publication:** [FPF Library — Health and Life Participation](https://github.com/ailev/FPF/blob/main/DPFs/HEALTH-AND-LIFE-PARTICIPATION-DPF.md)
+
+Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms.
+
+# Table of Contents
+
+- [Architectural Reference](https://fpf.tools/HLP.Reference)
+
+| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
+| --- | --- | --- | --- | --- |
+| 1 | [HLP.1 - Keep, Recover or Develop an Ability to Take Part](https://fpf.tools/HLP.1) | Draft | What do I want to keep doing, regain or learn? | The person’s aims, opportunities, health and available support. |
+| 2 | [HLP.2 - Develop Performance While Protecting the Next Attempt](https://fpf.tools/HLP.2) | Draft | Can I meet a new demand and be ready when it recurs? | The activity, its demands and recovery between attempts. See HLP.1 for wider participation. |
+| 3 | [HLP.3 - Choose Prevention That Preserves Participation](https://fpf.tools/HLP.3) | Draft | Could prevention itself limit participation? Whose outcomes are still unknown? | The people concerned, what can still change and what can be observed. See C.25 §19.3 for joint outcomes. |
+
+# Health and Life Participation DPF Readme
+
+**What should I be able to keep doing? What do I want to do for the first time?** Start from the next occasion. Find what the body, skill, other people and surroundings contribute. Change what makes the activity difficult. Look again at health, the opportunity to take part and the cost of being able to return.
+
+- [Keep, recover or develop an ability](https://fpf.tools/HLP.1:4). If the same activity now takes all day, find what has begun to take more effort and what it displaces.
+- [Develop performance](https://fpf.tools/HLP.2:4). If a first success is in hand, ask what can be learned without another exposure and what needs assessment before repeating it.
+- [Choose prevention](https://fpf.tools/HLP.3:4). If a shared hazard or an offer of early detection is at issue, trace the change through to those who never come back.
+
+This framework helps people, practitioners and those who shape living and working conditions decide what to protect and how to learn whether it lasts. It does not diagnose, prescribe or establish fitness for participation. Use qualified care and applicable safeguards when needed.
+
+# Health and Life Participation DPF Architectural Reference
+
+## HLP.Reference:1 - Health and the opportunity to take part
+
+Health can be an aim, a condition for doing something else or something to protect while developing an ability. A person can value relief without seeking a change of activity. They can seek a change of activity without seeking a change in themselves. Start with their purpose in either case. Keep outcomes distinct even if one change serves several purposes.
+
+Call the actual demand on an occasion the **exposure** of interest when asking about its consequences. Include intensity, duration, frequency and recovery as appropriate. **Participation** concerns involvement in a life situation. The opportunity to participate also matters when someone chooses not to use it. A **support** can change a demand, supply part of a performance or make recovery possible. Establish its availability next time. Ask what providing it does to the lives of those who help.
+
+## HLP.Reference:2 - Which condition can change?
+
+Start where the constraint arises. For health promotion, ask who could change the conditions and increase people's control over them. For behaviour, look for physical or psychological capability, opportunity and motivation before proposing instruction ([COM-B](https://pubmed.ncbi.nlm.nih.gov/21513547/)). In rehabilitation, compare the function regained with what becomes possible in the person's setting. In sports medicine ask about the response to a demand yet to be mastered. For prevention, find a harmful exposure or an opportunity to interrupt its consequences. For primary care, relate the immediate concern to other conditions, treatment burden, continuity and referral. Seek the relevant expertise without requiring every inquiry to start at a clinic.
+
+These meet at the next occasion. **What one measure makes possible changes what another must protect.** Determine how support changes activity and hence exposure. Use the new exposure to reconsider prevention and recovery. Find which observation would be lost if the support succeeded, failed or became burdensome. Arrange for that outcome to remain knowable where appropriate. If a shared feature recurs, compare changing the feature with adapting one person at a time. Return to those with the least access to find whether a common measure created a new constraint.
+
+## HLP.Reference:3 - A connected application
+
+A worker can resume an evening class because a lift replaces the stairs. She can now reach the class at a time when she previously could not. This gain does not establish that she can climb the stairs. She now travels twice a week rather than once. Check the return route after the building closes and how the later journey affects the following day. If the lift is shut down before class ends, moving the class or changing the operating hours might restore access for several learners. Learning to climb might serve the same aim if feasible and wanted. It need not be a condition of access. A follow-up at the old daytime class would miss everyone who successfully switched.
+
+## HLP.Reference:4 - What to revisit
+
+A new goal reopens [the comparison of means](https://fpf.tools/HLP.1:4.1). A new load reopens [preparation and recovery](https://fpf.tools/HLP.2:4.2). A changed service or a falling rate of complaints reopens [exposure and observation](https://fpf.tools/HLP.3:4.2). For a specific preventive or clinical choice seek current evidence for that population, alternatives, benefits and harms. The attached studies explain the distinctions; they cannot warrant an individual course of care.
+
+## HLP.Reference:End
+
+# Part I — Changing what is possible without losing the next opportunity
+
+## HLP.1 - Keep, Recover or Develop an Ability to Take Part
+
+**Type:** Method
+**Status:** Draft
+
+### HLP.1:1 - Problem frame
+
+**Use this when** something important is getting harder, may soon become impossible, or has never been within reach. Start with the life the person wants to lead. A change in the surroundings may achieve the purpose; ask whether a change in the person is also wanted.
+
+### HLP.1:2 - Problem
+
+The same performance can mean recovery, better support or an effort the person cannot repeat. Which change is needed and on what grounds would it count as a health benefit?
+
+### HLP.1:3 - Forces
+
+An aid may increase freedom while making some unaided performances harder to observe. A successful intervention can add care work that displaces the activity it was meant to protect. A normal clinical reading does not settle either question.
+
+### HLP.1:4 - Solution
+
+#### HLP.1:4.1 - Start with an occasion the person wants to have
+
+Ask what the person wants to be able to do, rather than how often they must do it. Find when, where, how often and with what assistance it must be possible, and what must still be possible afterwards. Include a choice to abstain. Ask what they would miss if the occasion went away. That can uncover a purpose achievable another way. Ask which properties of the experience, the body or the manner of doing it matter in their own right. Keep them when comparing alternatives. Seek the person's account in a form they can use. Establish the scope of any representation; distinguish the person's wishes from a helper's aims.
+
+Reconstruct the last relevant opportunities, including those declined, cut short or never offered. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
+
+#### HLP.1:4.2 - Find what makes the activity possible
+
+Walk through the activity from getting ready to recovering for the next occasion. At each difficulty ask what the activity demands of the body or mind, what the person knows how to do and what the surroundings and other people contribute. Compare the same task under different support and different tasks with the same support. Look for a change in how the activity is done, in effort, distress, recovery or dependence even when it still gets done. For things going well, ask what has been quietly taking up an increasing share of the effort.
+
+Use the contrasts to propose explanations. If support varies with need, success with more support by itself shows neither its effect nor what the person could do without it. Seek a safe informative comparison, a professional assessment or a record from before the change. Do not withdraw needed support to obtain a measurement. A person's choice, confidence, skill, access, discrimination and health can all affect participation. Do not infer one from another.
+
+#### HLP.1:4.3 - Construct alternatives and protect what each one uses
+
+If a person wants a new bodily property as an end in itself, specify how to recognise its appearance, persistence and, if wanted, renewal. They need not be failing at any task. For an activity, work backwards from the first demand the person may fail to meet. Could a different setting remove it? Could someone or something supply the missing contribution? Could the person learn a way around it or acquire the capacity itself? Trace each change forward: who must now do what, how much activity becomes possible, how does exposure change, and can the arrangement be used again? Combine changes if one makes the next attainable. Include retaining an effective aid. Identify who controls the setting and what would let them change it.
+
+For each alternative, ask separately:
+
+- What health change is sought, if any? Which bodily or mental function, symptom, risk, experience of wellbeing or further activity would distinguish it? What would have to be preserved during the change?
+- What would justify expecting that change here? Seek appropriate evidence for the person, condition, exposure and duration, including possible harms, contraindications, uncertainties and need for qualified assessment. For a newly acquired ability, what does the person now do differently, and what difference does that make to health compared with the relevant alternative? Learning to recognise a problem need not lead to relief if care is inaccessible. A change in performance or a favourable measurement can coexist with a health loss.
+- What care work does this create? Place it in the person's actual day, with recovery, other care and the work and health of helpers. Reconsider incompatible demands together with those affected. Ask who can take over, simplify or remove the demand rather than assuming non-adherence.
+
+If protection or clinical need requires timely action, follow the applicable route to care without waiting for this comparison. Distinguish the person's decision, the professional's judgement about what may responsibly be offered and any authority over a shared setting. Do not promise an intervention merely because the wish is intelligible.
+
+#### HLP.1:4.4 - Decide what should be possible next time
+
+Compare feasible arrangements on the outcomes the person values, health effects and burdens over the same horizon. Keep an option open where the deciding evidence is missing; name what can be used meanwhile. Identify what change in assistance, exposure, health or preference would reverse the choice. Agree how to discover it while an alternative remains. If success would itself end the contact through which you learn the result, arrange another acceptable way to find out before that contact ends, or limit the claim ([HLP.3 §4.2](https://fpf.tools/HLP.3:4.2)).
+
+### HLP.1:5 - Archetypal Grounding
+
+#### HLP.1:5.1 - A market trip
+
+A shopper still brings home groceries every Friday. At first she chose stalls herself. Now a neighbour shops while she rests. The deliveries preserve food supply. They leave her visits to friends at the market unrecovered. She wants to choose when to join them and to have energy for choir that evening.
+
+A seated meeting place halfway along the route could restore the visit, a ride could spare the walk and a different day might preserve both outings. Ask which days the friends meet and when the ride runs. A ride that stops before the return trip will not do on its own. A completed visit followed by a missed rehearsal calls for asking why she missed it. The visit alone establishes neither recovery of walking capacity nor harm. Investigate an unexplained change in health with the appropriate professional.
+
+#### HLP.1:5.2 - A request to grow fur
+
+In a thought experiment a person without complaints wants to grow ten centimetres of fur for the first time. If warmth is the whole aim, compare clothing. If the person wants a covering that grows back as part of their body, the coat does not meet that description. It can still serve a separate need for warmth. This is a request for development. Nothing in it establishes a health benefit, a feasible means or grounds to attempt it.
+
+### HLP.1:6 - Bias-Annotation
+
+An easier task can be a genuine gain. Do not make unaided performance the standard for someone who wants reliable access with assistance.
+
+### HLP.1:7 - Conformance Checklist
+
+Can the person recognise their purpose in the comparison? Which evidence distinguishes previous opportunity, present performance and repeatability? Who bears the extra work? Which health conclusions remain open?
+
+### HLP.1:8 - Common Anti-Patterns and How to Avoid Them
+
+**Error: treat a wish as a symptom.** Recover the desired change first. **Error: count attendance as capacity.** Find what the person, the setting and others supplied on that occasion.
+
+### HLP.1:9 - Consequences
+
+A change of environment can finish the work for one purpose and leave another unmet. Comparison may end with preserving support, seeking assessment, declining a proposal or revising a goal.
+
+### HLP.1:10 - Rationale
+
+To tell whether an arrangement can replace another, hold fixed what the person values and vary what supplies it. To tell whether a change belongs to the person, hold relevant demands and support comparable. These comparisons can favour different arrangements.
+
+### HLP.1:11 - SoTA-Echoing
+
+WHO's [ICF](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health) distinguishes performance in context from capacity. [Functional ability in healthy ageing](https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability) relates intrinsic capacity to the environment. [ICOPE, second edition](https://www.who.int/publications/i/item/9789240103726), develops assessment and personalised planning for older people. Do not extend its clinical pathways by analogy.
+
+[Ruger on health capability](https://pmc.ncbi.nlm.nih.gov/articles/PMC2791246/) brings agency into the account. [Shippee and colleagues](https://pubmed.ncbi.nlm.nih.gov/22910536/) explain how the workload of care and capacity to carry it interact. Here we follow the replacement of a contribution into the next valued activity. The development question in §5.2 adapts A. Levenchuk, *Person Engineering*, ch. 10, on repair and development.
+
+### HLP.1:12 - Relations
+
+[Preserving a function](https://fpf.tools/C.26.3:4) requires a choice of function. To change assistance use [C.46](https://fpf.tools/C.46:4); to develop performance while protecting health use [HLP.2](https://fpf.tools/HLP.2:4).
+
+### HLP.1:End
+
+## HLP.2 - Develop Performance While Protecting the Next Attempt
+
+**Type:** Method
+**Status:** Draft
+
+### HLP.2:1 - Problem frame
+
+**Use this when** a person wants to meet a new demand. Decide what to practise and what must be true before the demand recurs. Ask about recovery even when no session was missed.
+
+### HLP.2:2 - Problem
+
+How can a person acquire a new performance without sacrificing the ability to continue training or the rest of life?
+
+### HLP.2:3 - Forces
+
+The best attempt may be exceptional. Keeping a place may depend on concealing a difficulty. Changed technique can improve the score even as repeated efforts become less tolerable.
+
+### HLP.2:4 - Solution
+
+#### HLP.2:4.1 - Find the adaptation the next occasion requires
+
+Describe the performance the person wants to acquire, the conditions that make it difficult, how soon they want to repeat it and what they want to do in between. Compare occasions of similar demand and different technique, preparation or recovery. Which part remains difficult even when the person knows what to do? What can they sustain with a cue but cannot yet initiate, pace or stop for themselves? What is possible once but not again when needed?
+
+Use those differences to choose what to develop. A change of technique can reduce the demand. Practice can make a choice available under pressure. Physical adaptation may alter the response to the same demand. They can occur together. A professional may need to assess an unexpected response before any further attempt. The wish to perform sets neither safe exposure nor readiness.
+
+#### HLP.2:4.2 - Plan from two observations back to the attempt
+
+For the intended gain, specify what the person will recognise and do, with what continuing support, and where it must transfer. For health, ask what the attempt will expose the person to, which changes could arise during it or later and what would put further participation at risk. Include the rest of training, work, care and recovery. Distinguish the work prescribed, what the person actually did and their response. Greater output can accompany greater strain; unchanged output can conceal a change in the person.
+
+With appropriately qualified help, identify grounds for proceeding, independent reasons to interrupt or seek care, and who can act on each in time. Work back from when the next exposure can still change. If a consequential response may become apparent only later, an earlier decision needs protection for that uncertainty or must be deferred. Arrange how a participant can report difficulties even if they keep training, miss the next session or fear losing a place. Agree in advance what a coach or selector needs to learn and what stays confidential. Follow applicable safeguards immediately; this method sets no clinical thresholds.
+
+#### HLP.2:4.3 - Decide what to repeat and what to alter
+
+Compare performance under the relevant conditions with the earlier attempt. Compare health and the rest of the person's activities through the relevant recovery period. An improvement in one does not settle the other. If every attempt was prompted and there is no evidence of the earlier choice, independent judgement remains untested. Establish what the person recognised before the prompt. Preserve useful help and decide whether independent judgement is required. If so, arrange a safe opportunity to recognise the occasion before advice, allowing preparation under the intended support policy. If the physical attempt itself is in question, present the conditions for the choice without requiring the effort or revealing the answer. Vary when the choice becomes appropriate. Include situations the person cannot answer from memory and occasions when it is too soon to act. Never remove a protection needed for safety.
+
+When problems emerge despite good performance, establish what changed in exposure, support and the person's response. Reconsider the demands, setting, sequence and recovery with the responsible practitioners, including whether to pause. When the problem recurs across participants under a shared rule, examine that rule before treating everyone separately. Check what the change displaces and who can revise it. If both aims hold, test whether the result carries to the next intended conditions rather than automatically increasing the demand. A defensible decision can be to keep the present level.
+
+### HLP.2:5 - Archetypal Grounding
+
+A skater wants to complete a turn in two successive performances on different days. On day one the coach called the entry and the skater succeeded. On day two she attends but practises only the approach. The attendance record conceals a change in exposure. Was that the plan, a response to discomfort or the loss of a cue? Ask her privately and check the planned and completed programme. The turn is demonstrated once with help. Neither independent timing nor readiness for the second performance follows.
+
+If the second day was always reserved for approach work, no failed second turn has been observed. If she changed the session because of a health concern, arrange appropriate assessment even if the first turn earned full marks. If the only unresolved question is recognising the entry, ask her when to enter on comparable, unfamiliar clips without the coach's voice or the completed turn. Stop at different points so that she sometimes needs to wait. That can inform teaching without another physical attempt. It cannot establish tolerance of two performances.
+
+### HLP.2:6 - Bias-Annotation
+
+A coach can see reduced participation without being entitled to clinical details. Provide a way to seek care outside selection decisions.
+
+### HLP.2:7 - Conformance Checklist
+
+What change constitutes learning? What actual load preceded the reported response? What would make repetition inappropriate despite a better score? Who can still change the next exposure?
+
+### HLP.2:8 - Common Anti-Patterns and How to Avoid Them
+
+**Error: train to a readiness number.** Establish what it predicts for this person under comparable demands. **Error: infer health from uninterrupted attendance.** Ask about modified work, symptoms and function between sessions.
+
+### HLP.2:9 - Consequences
+
+A knowledge test can allow teaching to proceed while a decision about physical exposure is pending. A successful performance can justify changing the setting before another attempt.
+
+### HLP.2:10 - Rationale
+
+The attempt supplies practice, evidence and an exposure that can change the very capacity being tested. A substitute for one of these purposes need not serve the others.
+
+### HLP.2:11 - SoTA-Echoing
+
+[FIMS Statutes, art. 7](https://www.fims.org/about/statutes/) include normal responses to training. Its [Code of Ethics, §§4–5](https://fims.org/about/code-ethics/) places limits on participation decisions. [Clarsen and colleagues](https://bjsm.bmj.com/content/54/7/390) address problems missed by time-loss surveillance. [LOAD-R](https://doi.org/10.3390/jfmk11030245) proposes integrating load, response and subsequent decisions. It supplies no universal clearance threshold. Here a test of learning can be redesigned to avoid requiring the very exposure still under review.
+
+### HLP.2:12 - Relations
+
+[HCD.13](https://fpf.tools/HCD.13:4) tests dependence on support. [HLP.3](https://fpf.tools/HLP.3:4) follows participants lost to observation.
+
+### HLP.2:End
+
+## HLP.3 - Choose Prevention That Preserves Participation
+
+**Type:** Method
+**Status:** Draft
+
+### HLP.3:1 - Problem frame
+
+**Use this when** deciding whether to change living or working conditions, offer a preventive check or keep a service. Find where harm could still be prevented and how to tell whether people can still take part, including those no longer in touch.
+
+### HLP.3:2 - Problem
+
+Fewer recorded problems can reflect less harm, lost activity or lost observation. More recorded problems can result from better access. Which part of the arrangement should change?
+
+### HLP.3:3 - Forces
+
+An invitation reaches a different population from a clinic. Discovering a risk can itself bring costs and obligations. Following people can supply help, intrude on privacy or change who is willing to take part.
+
+### HLP.3:4 - Solution
+
+#### HLP.3:4.1 - Work back from harm that can still be prevented
+
+Who faces what exposure, by which route, and when could a change still help? Start before a complaint or a visit. Find the part of the setting that produces the demand or hazard and who controls it. Compare removing the source, changing how people encounter it, providing protection or assistance and supporting a change in practice. Consider who gains access, who takes on a new risk and who could choose another way. A shared cause can make redesign at the source more useful than repeated individual advice.
+
+At first contact, distinguish a current concern requiring appropriate care from a proposal to look for a condition in people without complaints. For a proposed check, work from each possible finding, including an uncertain or misleading one, through confirmation, an accessible offer, informed choice and follow-up to an outcome that matters. Who can interpret and act in time? What burden, false reassurance, unnecessary intervention or loss of opportunity might the process itself cause? Ask for evidence on the whole pathway for a comparable population, against the best available alternative including no new check. Earlier detection alone cannot supply it.
+
+If the relevant action is the same for all findings, consider making it available directly. Keep a separate reason to learn, a duty to check or a benefit to the person of knowing. If the intended action is inaccessible, address access before counting detection as protection. Follow the person across referrals: establish what they could actually obtain and who will notice an interrupted handover.
+
+#### HLP.3:4.2 - Keep the outcome observable when contact changes
+
+Begin with the people and activities the measure could affect, including people who would never seek the service. Specify when they enter the comparison and whose later experience is relevant. Follow the route by which a benefit or a difficulty would become known under each alternative. Which contact might success remove? Which contact might a burden make impossible? Which new participants might access bring in?
+
+Before the last contact that could disappear, seek an acceptable independent way to learn about later health and participation. Agree with the person what can be learned, by whom, when and with what right to decline. Check access and burden for the very groups likely to go missing. If contact itself supplies help, specify that help in the comparison. Preserve a route to needed care irrespective of participation in evaluation.
+
+Distinguish ending an intervention from losing observation. Decide whether the question concerns life after the offer, experience while taking it up, or what would have happened with continued support. Follow later outcomes after stopping for the first question when permitted. For the last, an observed outcome after stopping is not by itself the answer. Do not assume someone who left either recovered or failed.
+
+#### HLP.3:4.3 - Compare harm and opportunity together
+
+Compare over the same period in the intended population. Count adverse events per person-time and, where meaningful, per unit of exposure. For the same events and positive denominators, the first rate equals the second times exposure per person-time. A reduction can come entirely from lost activity. At zero exposure the observed rate per unit of exposure is undefined. What would happen on resuming the activity remains open. Ask whether fewer occasions reflect a free choice or a new barrier. Check severity and delayed effects separately. A change in who is exposed can change both rates without making an activity safer for any one person.
+
+Which conditions need to coincide? Distinguish the opportunity to participate from actual participation. Is it enough for the same person to meet both the participation and the health criterion over the period? Or must they go together on the same occasion? Two achievements at different times can meet the first aim and fail the second.
+
+Test what the separate counts already settle [on the unit that matters](https://fpf.tools/C.25:19.3). For two exact counts on the same people over the period, subtract both shortfalls from the population, stopping at zero. Even if nobody missed both criteria, at least that many met both. At most the smaller success count did. If the criteria must coincide on one occasion, the same calculation on occasions bounds qualifying occasions. To bound the number of people with a qualifying occasion, allow for several occasions belonging to one person. Without more information, a positive count could come from just one person or from as many people as there are occasions, up to the population size.
+
+With incomplete follow-up, start with known joint successes. For the upper limit add at most the unresolved cases that could still meet both criteria. With only separate totals on the same population, use confirmed successes on each criterion in the lower bound above. For the upper bound, allow every unknown to be favourable. A missing report establishes neither loss of opportunity nor harm.
+
+What do the bounds settle for each decision and each question about health and participation? A minimum is met if the lower bound reaches it and missed if the upper bound falls short. Otherwise, what could raise the lower bound to that minimum or bring the upper bound below it? Seek only the evidence still needed for a decision, a separate finding or a required check. Link observations only when necessary and permitted for that purpose. Respect each person's choice about further contact. If the answer remains open, limit the claim to what the bounds establish.
+
+#### HLP.3:4.4 - Return to the choice of protection
+
+Separate the observed change from the effect of the measure. Compare alternatives from before invitation or allocation. Account for differences in risk, uptake, activity, concurrent changes, recording and follow-up. Check what happens outside the group receiving help when a shared setting changes. Use an appropriate causal comparison or report what remains unresolved. Do not adjust away a change in activity when it is part of the effect in question.
+
+If harm fell because a valued activity disappeared, look for protection that retains access. If access grew and previously excluded people now report difficulties, compare outcomes for those originally eligible and investigate the new difficulties even when the programme appears beneficial overall. Keep effective protection while correcting an avoidable burden when feasible. Return findings to those able to change the source, care pathway or support. Offer a way to challenge the chosen outcome and reopen it when circumstances change.
+
+### HLP.3:5 - Archetypal Grounding
+
+#### HLP.3:5.1 - Before anyone asks for help
+
+A housing association is considering a voluntary mobility check. Residents report no injury but several have stopped using a steep entrance. Inspection already supports a change to the entrance. A check of each resident need not precede that work. An individual concern can still warrant an offer of care. Ask residents who use mobility aids to try the proposed access arrangement under appropriate safeguards. A detour may remove the slope and make the distance prohibitive. Check access from both ends of the route.
+
+Suppose recorded falls on the route fell from four in 400 trips to two in 200 over equal periods for the same residents. Recorded falls per trip have not fallen. Did residents freely choose a new route or lose access? Counts from the entrance cannot answer. Offer residents who stopped using it a permitted, voluntary way to comment. Declining the check does not imply consent to further contact. If the change had preserved 400 trips, two falls would be a lower observed rate, still not a causal conclusion.
+
+#### HLP.3:5.2 - After the last visit
+
+Ten people wanted to keep making their own trips. Eight report both the opportunity and the agreed health outcome. Two no longer attend and their later outcomes are unknown. The service could be unnecessary for one and too onerous for the other. If at least nine joint successes are required, one confirmed additional success settles that minimum. One confirmed failure alone does not. If seven suffice, missing reports cannot reverse that numerical decision. Neither threshold cancels a responsibility to follow up a particular concern or establishes benefit over no service.
+
+Now suppose instead that all ten reported. Nine had the opportunity and nine met the health criterion for the period. At least eight and at most nine met both. For a minimum of eight we need no personal link. For nine, it would suffice to establish whether the two shortfalls concerned the same person. Neither calculation shows who actually made a trip without difficulty on that trip.
+
+### HLP.3:6 - Bias-Annotation
+
+People who cannot use the invitation, the route or the reporting channel are especially easy to omit. A sponsor's preferred measure may reward keeping them out.
+
+### HLP.3:7 - Conformance Checklist
+
+Who was included before help? What else could change the finding? Who could act differently? Do the comparisons show changes in access, exposure and health for the intended people? What remains unknown?
+
+### HLP.3:8 - Common Anti-Patterns and How to Avoid Them
+
+**Error: measure survival from detection alone.** Look for a change in the course of harm. **Error: treat a missing report as a safe day.** Ask how a difficulty could have been reported under the changed arrangement.
+
+### HLP.3:9 - Consequences
+
+Some decisions can proceed without further disclosure. Others require a different means of follow-up or a change in what is offered.
+
+### HLP.3:10 - Rationale
+
+Protection changes both how people encounter a risk and how its consequences come to light. Following those two changes back to the setting separates lost participation from lost contact.
+
+### HLP.3:11 - SoTA-Echoing
+
+[WHO's Ottawa Charter](https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference) and the [NIOSH hierarchy](https://www.cdc.gov/niosh/twh/php/hierarchy/) direct attention to environments and control at source. [WHO on screening programmes](https://www.who.int/publications/i/item/9789289054782) covers benefits and harms of the pathway. [NCI on lead time](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean) explains apparent gains. [Cochrane on general health checks](https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality) does not settle a specific targeted offer.
+
+[Klenk et al.](https://pubmed.ncbi.nlm.nih.gov/26058056/) compared two denominators observationally. [Environmental fall prevention](https://www.cochrane.org/evidence/CD013258_reducing-fall-hazards-within-environment) shows why selection by prior risk matters in older populations. [PRISM](https://re-aim.org/learn/prism/) supplies reach and context. [ICH E9(R1), §A.3](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e9-r1-addendum-estimands-and-sensitivity-analysis-clinical-trials-guideline-statistical-principles-clinical-trials-step-5_en.pdf) distinguishes events affecting interpretation from missing data in trials. Here the proposed protection itself tells us where to arrange observation before contact is lost.
+
+### HLP.3:12 - Relations
+
+[C.11.DUA](https://fpf.tools/C.11.DUA:4) compares investigations. [C.25](https://fpf.tools/C.25:4.4) treats joint outcomes; [C.28.CM](https://fpf.tools/C.28.CM:4) tests causal explanations. Use [D.7](https://fpf.tools/D.7:4) for protection and challenge and [CONF.1](https://fpf.tools/CONF.1:4) for what reports would reveal.
+
+### HLP.3:End

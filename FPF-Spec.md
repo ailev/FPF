@@ -144,6 +144,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | A.2.7 | **SystemRoleKindRelationStructure - Relations among System-Role Kinds** | Stable | *Keywords:* relations among system-role kinds, `U.SubkindOf`, substitution, incompatibility, joint assignment requirement, selected structure. *Queries:* "Can I use one substitution to justify another?", "May an assignment to one system-role kind satisfy a condition written for another?", "Are these kinds incompatible or required together for this Work and interval?", "Is the narrowing a subkind relation or another direct relation?" | **Builds on:** A.2, C.3, C.3.1, A.2.1, A.22. **Coordinates with:** A.2.5, A.6.REL, E.10.ROLE. |
 | A.2.8 | **`U.Commitment` — Individual Duties to Act or Refrain** | Stable | *Keywords:* individual duty, actual bearer, obligation, recommendation-as-duty, prohibition, constitutive rule, instituting basis, validity interval. *Queries:* "Who still owes a response after a handover?", "Does this actual bearer have this duty now?", "Which rule and actual basis institute the individual commitment?", "Is this only generic policy content, permission, responsibility, or evidence?" | **Builds on:** A.2, C.3, A.2.9, A.6.RCD, A.7. **Coordinates with:** A.2.3, A.2.8.PER, F.6, A.6.B, A.6.C, A.10. |
 | A.2.8.PER | **Granted Permission, Exercise, and Non-Prohibition** | Stable | *Keywords:* weak non-prohibition finding, policy-valid strong grant, matching dated-work exercise, checked non-violation, permission or prohibition conflict, exact policy rule or decision result. *Queries:* "What would show that nobody used a grant?", "Is this a grant, weak finding, later exercise, checked non-violation, or conflict?", "When an instituting act or exercise is claimed, is its exact performer first recovered through A.13 and its Work independently admitted through A.15.1?", "If this permission use also consumes precise assignment-bound attribution, does F.6 use the same obtaining A.13 assignment without discovering the performer?", "What exact rule or authorized decision settles this conflict, if any?" | **Coordinates with:** A.2.8, A.2.9, A.13, F.6, A.6, A.6.B, A.6.C, A.15.1, A.15.5, A.10. Does not replace policy, system-role kind or assignment, capability, plan, gate, Work, evidence, or commitment patterns. |
+| A.2.8.RT | **Establish Who Can Require or Change What** | Draft | Who owes what to whom? Establish who can choose, demand assistance, act for someone else or change a right. Trace what survives delegation or withdrawal and what would make exercise possible. | **Builds on:** A.2.8, A.2.8.PER, A.2.9. **Coordinates with:** A.21.AU, D.7. |
 | A.2.9 | **`U.SpeechAct` — Communicative Work and Its Intended Use** | Stable | *Keywords:* named receiving use, response versus achievement, smallest repair or stop, independently admitted speech-act Work, A.13-qualified actual performer, enacted Method, time, containment, same obtaining assignment, separate later `performedUnderAssignment`, optional `SpeechActRecord`, utterance description, institutional target and effect, publication relation, evidence carrier. *Queries:* "Does a forwarded approval cover a replacement?", "Who should understand or do what with this communication, what evidence is enough, and what smallest repair or stop follows?", "Does A.15.1 admit the actual communicative Work without an F.6 premise?", "If precise assignment-bound attribution is current, does F.6 then use the same obtaining assignment?", "Which separate record, publication, commitment, grant, status, or evidence claim is current?" | **Refines:** A.2. **Builds on:** A.2.1, A.2.6, A.7, A.10, A.13, A.15.1, F.6. **Used by:** A.2.8, A.6.C. |
 | ***Cluster A.II - Transformation Engine*** | | | | |
 | A.3 | **Transformer Quartet: Distinguish Work, Performer, Method and Method Description** | Stable | Actor-side constitution for performed Work: one individual of `U.Work` is a world-side dated occurrence; A.13 establishes the performer and its assignment at the scale of the performance claim. A collective System can have performed the Work while the author of a particular contribution remains unknown. A.15.1 independently admits the Work and states `enactsMethod`. F.6 enters only when a receiving use also consumes precise assignment-bound attribution through the same obtaining A.13 assignment; it compares the already recovered performer with the assignment holder and does not discover the performer. Missing or failed F.6 attribution alone leaves independently grounded Work intact. `U.Method` is run-independent, and a `U.MethodDescription` edition enters only when a receiving use relies on it. A Work assertion or description is a separate `U.Episteme`; records and carriers are not Work. A.3.4 can identify natural, formal, joint, or non-separable change without inventing an actor or quartet. | **Builds on:** A.2.1, A.7, A.13, A.15.1, C.2.1, F.6. **Coordinates with:** A.4 only for a System design/operation comparison; A.3.1, A.3.2, A.3.4, A.10, A.12-A.15, B.1.4-B.1.6, F.9. |
@@ -173,6 +174,12 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | A.6.RSIG | **Recognition Signatures: Find the Defining Episteme for a Description** | Stable | description-recognition signature; encountered carrier vs defining `U.Episteme`; API/access description not promise; method applicability note; false neighboring description | `A.6`, `A.6.P`, `F.18`, `E.10` |
 | A.6.B | **Boundary Norm Square (Laws / Admissibility / Deontics / Work-Effects)** | Stable | *Keywords:* atomic L/A/D/E claims, laws, entry predicates, accountable norms and grants, actual exercise, evaluated findings, conflict claims, observable effects and evidence, direct obtaining conditions. *Queries:* "What exact claim does this boundary sentence make?", "Is authority-looking wording a norm or grant, a gate, actual exercise, evaluation, conflict, or source claim?", "What makes the claimed relation obtain, and what supports the claim?", "Does our summary change what counts as fulfilling the duty?" | **Builds on:** E.8, A.6.0, A.6.1, E.17, A.7, A.2.8, A.2.8.PER, A.2.9. **Coordinates with:** A.6, A.6.C, A.10, B.3. |
 | A.6.C | **Contract Unpacking for Boundaries** | Stable | *Keywords:* four-question contract lens, promise content, speech-act Work, description and publication, commitment or grant, gate, dated Work, separate result and evidence, atomic L/A/D/E rows, obtaining versus representation, MVPK no-new-semantics. *Queries:* "What was promised? What was said, published, or instituted? Which governance claim exists? What happened, what followed, and what supports reliance?", "Which object does each atomic claim concern, and which source governs that claim?", "Does a system act under an assignment, or is a document being mistaken for the actor or institutional fact?", "Could all the suppliers keep their promises and still leave us unable to decide?", "Given what one supplier promises, what must we ask of the other?" | **Builds on:** A.6, A.6.B, A.6.P, A.7, A.2.3, A.2.8, A.2.8.PER, A.2.9, A.15.1, A.10, E.17. **Coordinates with:** F.12, F.18. |
+| A.6.CO | **Design Cooperation Between Autonomous Agents** | Draft | Could everyone keep their promises and still get nowhere? Find what an agent could offer that another could and would use. Who can begin? Who can distinguish useful advice from a harmful switch? *Keywords:* Promise Theory, uptake, conditional cooperation, human–AI complementarity. | **Builds on:** A.2.3, A.6.C. **Coordinates with:** A.6.RO, C.11.DUA, C.32.MWA.PP, C.46. |
+| A.6.CO.NET | **Design an Offer Through a Group or Intermediary** | Draft | How can we get one service from a group without losing a choice or getting it twice? What could an intermediary offer, and which supplier could we replace? *Keywords:* delegation, proxy, aggregation, substitution, Promise Theory. | **Builds on:** A.6.CO, A.6.C. **Coordinates with:** B.1.2, C.32.LCA, C.32.MWA.PP. |
+| A.6.CO.AL | **Align What Participants Can Conclude About an Undertaking** | Draft | Who needs to know that something became due or was already done? Can the parties still act together if they draw different conclusions? *Keywords:* commitment alignment, notice, discharge, observability. | **Builds on:** A.6.CO, A.2.8. **Coordinates with:** A.6.RO, C.26.3.OR, C.32.LCA. |
+| A.6.CO.ST | **Coordinate Through the Work Itself** | Draft | Can the next contributor see what remains and still do it? What happens if several notice at once? *Keywords:* stigmergy, collective construction, traces, indirect coordination. | **Builds on:** A.6.CO, A.3.3.TR. **Coordinates with:** C.26.2, C.36.RP, C.45. |
+| A.6.CO.FIX | **Make Local Corrections Work Together** | Draft | Why do agents keep undoing one another’s repairs? Which local rules restore the shared result, and which opportunities can a recurring check keep missing? *Keywords:* convergence, idempotence, self-stabilisation, fairness, potential games. | **Builds on:** A.6.CO, A.3.3.TR. **Coordinates with:** C.31, C.39, C.43, CMP.14. |
+| A.6.CO.RE | **Decide What to Rely On and What to Check** | Draft | Does a record of success warrant dropping a check or releasing a reserve? Would that change the work? *Keywords:* trust, reputation, reciprocity, reliance, monitoring, Promise Theory. | **Builds on:** A.6.CO, A.10. **Coordinates with:** C.2.2, C.11.DUA, C.28.CM, ECO.5. |
 | A.6.RO | **Choose Which Reporting Options to Offer Together** | Draft | What can we let suppliers change independently and still decide in time? Which questions could we still answer if a report omitted its source or rule (§4.2)? Who must keep each difference visible (§4.3)? Could two reporting rules work separately but conflict if the recipient cannot tell which was used (§4.4)? Which choices could several suppliers keep (§4.5)? | A.4 for findings to preserve. A.6 §4.7.1 for a proposed replacement. A.6.C §4.3.1 for what the terms allow. C.32.LCA for decisions by several participants. |
 | A.6.REL | **Relation Obtaining and Individuation: Distinguish Occurrences When Needed** | Stable | Governs when a direct relation obtains, how to establish a minimum count, when a receiving use needs a particular occurrence identified, and how assertions, descriptions, designations, references, publication occurrences, and representations remain distinct from the world-side occurrence. *Queries:* "Do the reports establish enough distinct occurrences?", "Do I need to know which one?" | **Builds on:** direct relation patterns for participant meanings, obtaining predicates, and occurrence-identity rules. **Coordinates with:** A.6.0, A.6.5, C.2.1, E.24, E.24.UK, F.18, C.29. |
 | A.6.0 | **U.Signature - Reusable Law-Governed Declaration Episteme** | Stable | Identifies one reusable declaration episteme by its claim content, exact EntityOfConcern, and effective ReferenceScheme; governs vocabulary, laws, applicability, relation-facing RelationSignature use, and only the specialized typed declarations needed by receiving uses. *Query:* "Which earlier findings still settle a question under a revised rule?" | **Builds on:** A.7, C.2.1, C.3, A.2.6, A.6.5. **Coordinates with:** A.6.REL, A.6.1, A.3.1, A.15.1, C.29, E.24.UK, E.24.PUB. |
@@ -213,6 +220,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | A.11.OP | **Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory** | Stable | What would the work lose if the step were omitted? Check the decision, selected result, assurance or recovery that depends on it. Identify when earlier work suffices, when to insist on a fresh performance and who can adopt or change the rule. | **Companion to:** A.11. **Coordinates with:** C.11.DUA, C.11, C.42, E.11.PUA, E.11.PUR, C.19.2, E.13, E.23, and the Method, Work, reliance, assurance and authority patterns in Relations. |
 | A.12 | **Acting-Side Externalization and Reflexive Split: Identify Who Acts on What** | Stable | Identify the subject and the change at issue. For a claim about who caused it, identify the relevant acting participant and the grounds for that relation. Use A.12's precise account when their identities or a particular System, change, Work or evidence claim matters. Keep the changed subject's identity rule; recognize the same acting entity as a System only under A.1; apply the direct rule for each participation, assignment, A.3.4 transformation, Method, Work, evidence, crossing or parthood claim. For an internal-parts reading, use Reflexive Split only when two distinct entity parts have independently obtaining part relations to one containing holon; for a document case, choose carrier change, episteme edition, or relation-occurrence change before filling singular positions. *Queries:* "Which exact referent continues as the changed subject?", "Which exact entity occupies the acting side, and has A.1 recognized it as a system?", "Which participation, assignment, transformation, Work, evidence, crossing, or part relation independently obtains?" | **Builds on:** A.1, A.2.1, A.2.7, A.3.4. **Coordinates with:** A.1.1, A.2.6, A.6.RCD, A.7, A.10, A.14, C.13, A.15, A.15.1, F.6, C.2.1, E.17, E.24.PUB, and B.2.5. |
 | A.13 | **The Agential Role & Agency Spectrum** | Stable | *Keywords:* exact System, local agential system-role kind and criterion, classification, obtaining assignment, scope, working situation, window, evidence-backed core, conditional characteristic profile, autonomy grading. *Queries:* "Which local agential kind and criterion are relevant to this precise agency claim?", "Does that System satisfy the criterion and belong to the local agential kind while the assignment obtains for this scope, situation, and window?", "Does a Grade, autonomy, criterion-dependent characteristic, profile, or assurance use require the characteristic profile?" | **Builds on:** A.2, A.2.1, A.12. **Informs:** E.16. **Coordinates with:** A.15, A.15.1, F.6, A.17, A.18, A.19, C.16, and A.10. |
+| A.13.IP | **Infer an Agent’s Policy or Aim from Its Actions** | Draft | What else could the agent have done? Can I predict a response without knowing the aim? Which change of circumstances would separate explanations of the same past choices? *Keywords:* inverse planning, revealed preference, reward identification, inverse reinforcement learning, Promise Theory. | **Builds on:** A.13, C.16.IR. **Coordinates with:** C.28.CM, C.40, A.6.CO, A.6.CO.RE. |
 | A.14 | **Mereology: Components, Portions, Aspects & Phases** | Stable | *Keywords:* part, member, belongs to, component, constituent, portion, aspect, phase, ComponentOf, ConstituentOf, PortionOf, AspectOf, PhaseOf. *Queries:* "Does this entity belong to this subject-defined collection, or does member mean mathematical inclusion, classification, participation, or constructive parthood?", "Is this a component or constituent, a measured portion, a bearer-dependent structural aspect, or the same carrier during a proper phase?" | **Refines:** A.1. **Coordinates with:** C.3, A.6.5, C.13, C.16, E.17, C.29, C.27.TA. **Prerequisite for:** B.1.1. |
 | A.15 | **System-Role–Method–Work Alignment** | Stable | For a planned result, determine how its contributions will be coordinated. For an actual occurrence, establish the performer, Method, result or constituent performances that the receiving question asks about. *Keywords:* A.13 core, system-role kind, independent A.15.1 Work admission, separate later F.6 attribution, same obtaining assignment, Method, MethodDescription, WorkPlan, readiness, dated Work, `performedUnderAssignment`, result boundary, conditional agency profile. *Queries:* "Does this precise performer first have the A.13 core?", "Is the dated occurrence admitted before any F.6 check?", "Which System performed this Work under which same assignment and Method?", "Is this a plan, readiness claim, actual Work, or a separate result?" | **Builds on:** A.2, C.3, A.2.1, A.3, A.13, A.15.1, A.15.2, F.6. **Coordinates with:** A.2.5, A.2.7, E.10.ROLE, A.10, B.3. |
 | A.15.1 | **`U.Work`: Dated Performed Work Occurrence** | Stable | *Keywords:* independent `U.Work` admission, world-side dated occurrence, exact performance history, A.13-qualified actual performer `U.System`, enacted Method, temporal extent, containing System, F.6 only after admission for precise assignment-bound attribution, optional direct bindings and resource use, separate result or consequence, conditional agency profile. *Queries:* "What independently identifies and admits this Work?", "Which precise assignment attribution, if any, must F.6 test afterward through the same assignment?", "Which result, change, production, delivery, evidence, or acceptance claim needs its own direct pattern?" | **Builds on:** A.1, A.2.1, A.3.1, A.13, C.2.1. **Coordinates with:** F.6, A.6.1, A.3.4, A.15.PROD, B.1.4, B.1.6, A.10. |
@@ -249,6 +257,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | A.19.SelectorMechanism | **Selection Kernel** | Stable | *Keywords:* selection kernel, SelectorMechanism, selected candidate set, explicit criteria, finite basis of binary CPM applications, required comparison coverage, ComparisonResultSlot, SelectEligibility, pass/degrade/abstain. *Queries:* "How do I select a candidate set from already established comparisons?", "Who could still choose between tied methods?", "Which comparisons must be available for this selection?", "When may missing evidence permit a reduced set, and when must selection abstain?" | **Builds on:** A.6.0, A.6.1, A.19.CHR, A.19.CN, G.0, G.5, C.22. **Used by:** A.19.CHR, G.5, E.18. **Coordinates with:** A.19.USCM, A.19.ULSAM, A.19.CPM (comparison stage). |
 | A.20 | **Constraint Validity for Transformation Steps** | Stable | Tests one transformation, operation application, or A.6.4 bounded-use proposition against one applicable internal constraint for one case and window, returning an exact `ConstraintValidityResult`. Applicability, `notRun`, `satisfied`, `violated`, `unknown`, and `error` remain distinct; a gate, path, publication, refresh, assurance, or Work is a separate result. *Queries:* "Which constraint applies to this subject and case?", "What did the test return?", "Which later gate or assurance use may consume that result?". | **Builds on:** E.18 for placement, A.6.1 and E.20 for operation or mechanism content, A.6.4 for a retargeting-use proposition, and C.2.1 for result-episteme identity. **Coordinates with:** A.21, E.17, G.11, C.27, A.10, B.3, A.15, and F.9 only for a separately claimed semantic correspondence. |
 | A.21 | **Gate Decisions from Independent Check Results** | Stable | Applies one named gate profile rule to every required independently defined check result for one bounded action or transition. It preserves each source result, maps each under that rule, and lets the worst mapped value determine `abstain`, `pass`, `degrade`, or `block`; a gate decision is not readiness, a path, Work, or publication. *Queries:* "Which action is being decided?", "Which profile rule and required check results apply?", "How does each result map and what does the worst value require?". | **Builds on:** independently defined check results and the direct pattern that defines each check; A.20 supplies internal-constraint results. **Coordinates with:** E.18, A.15.5, A.10, B.3, A.2, C.3.2, A.2.1, F.6, A.2.6, F.9, F.17, E.17, G.6, G.11, and F.19. |
+| A.21.AU | **Put Authority Checks Where They Can Still Govern Action** | Draft | Will a change of authority reach the action in time? Compare shared and local checks, continuing use, revocation and legitimate exercise under load. | **Builds on:** A.21, A.2.8.RT. **Coordinates with:** C.32.LCA, OPS.11.2. |
 | A.22 | **Structure and Structural Views** | Stable | Guides a practitioner to derive the constituents and relations needed for a use, identify the non-agentive organization their obtaining relations and constraints constitute, or design a proposed organization for work still to come. Keeps that structure distinct from the selecting system or practitioner, descriptions, views, graphs, decisions, and mathematical representations. *Queries:* "Which organization is selected for this named use?", "Which exact constituents, obtaining relations, and applied constraints identify it?", "What remains outside the structure, and when must the use stop?" | **Builds on:** A.1, C.13, C.2.1, A.6.REL, A.6.0, A.6.5, A.3.1, A.6.1, A.15.1, A.6.P, A.7, A.6.3, A.14, C.16, C.29, E.10, E.17.0, E.24. **Coordinates with:** A.1.1, A.2.6, A.22.CGUS, C.30, C.30.ASV, E.18, E.18.NET, C.33, C.34, C.35. |
 | A.22.CGUS | **Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)** | Stable | Derive the alternatives relevant to the decision from their conditions and the current facts. Distinguish the status of a named continuation, the existence of a way forward and the full set of available continuations. Stop with that ordinary answer when it is enough. Formal CGUS qualification requires one A.22 structure with local loci and at least two potential continuations across allowed cases; each present-case result remains separate from structure identity, a displayed path and any Work or permission claim. *Queries:* "Which continuations are available now?", "What fact or rule blocks each alternative?", "When does this explanation need formal structure identity or replay?" | **Specializes:** A.22. **Coordinates with:** E.18.NET, E.18.3, E.18.1, E.23, C.32.P2S, E.11, F.17, C.33, C.35. |
 
@@ -9945,6 +9954,85 @@ Positive permission has different satisfaction and failure behavior from obligat
 
 ### A.2.8.PER:End
 
+## A.2.8.RT - Establish Who Can Require or Change What
+
+**Type:** Method
+**Status:** Draft
+
+### A.2.8.RT:1 - Problem frame
+
+**Use this when** someone invokes a right. Who can insist on which conduct, from whom? Who can change the answer? Try a refusal, then a purported change by someone acting for the holder.
+
+### A.2.8.RT:2 - Problem
+
+A participant can be free to act yet unable to demand assistance. Someone authorised to choose how a duty will be met may be unable to release the duty. How do we establish what remains open after a transfer or objection?
+
+### A.2.8.RT:3 - Forces
+
+The parties can change without the work changing. A notice may establish what was said but leave its effect open. Different sources can govern the same act.
+
+### A.2.8.RT:4 - Solution
+
+#### A.2.8.RT:4.1 - Ask what would count as a refusal
+
+Start with the conduct at issue, its object, the parties and the occasion. Who could say no to whom? Try each direction separately. Recover the applicable arrangement, its reach, the facts bringing it into force and any competing grounds. Include rights that apply without an individual grant. For each party ask:
+
+- If they refrain or act, **whose claim** could they fail to meet? For a claim held against another, name what the other owes this holder, including any condition, choice of means or duty to refrain. A beneficiary of good conduct need not be the person to whom it is owed.
+- If they choose to act, **whose demand to refrain** could they disregard as unfounded? A liberty relative to another in this respect means no duty to that other to refrain. It supplies no claim to their help. Check duties towards others and any requirement for positive authority separately.
+- By doing what could they **change** these positions, and whose position would change? Identify the power and the corresponding exposure to change. If a party is immune to this attempted change by this actor, the actor lacks that power over them. A duty not to exercise an effective power is different: check both the effect and the breach.
+
+Use the opposing party as a check. Can one have a duty to enable an act without power to authorise it? Can the holder insist on a decision but not on a favourable decision? Replace each broad right by just the incidents established. Missing evidence of power is not evidence of immunity.
+
+#### A.2.8.RT:4.2 - Reconstruct the change, then ask again
+
+For each appointment, consent, waiver, assignment, instruction, withdrawal or expiry that could change an answer, establish which rule gives it effect. Who holds the position, who acts, in whose name, and who must join? Distinguish carrying a message, choosing for another, exercising a right, passing it on and altering who holds it. Check whether a purported representative can appoint a substitute. A mandate can cover only one of these operations.
+
+Order the acts by when each takes effect under its own rule. Check necessary communication, receipt, concurrence and any continuing conditions. Reconstruct the parties' positions immediately before each change and apply only changes then available to those actors. For an uncertain order try each admissible one. Separate a result common to all orders from one requiring better evidence. Revisit the outcome if a competent decision later changes the effect of an earlier act.
+
+Trace each surviving claim to its current counterpart. A replacement performer might help discharge a duty without taking it over. Find what remains owed for earlier conduct and what can still be demanded for the future. After a breach, identify separately who can seek what remedy, before whom and by when. A right to complain need not carry a power to suspend the contested action.
+
+#### A.2.8.RT:4.3 - Return to what can be done
+
+Apply [A.2.8.PER](https://fpf.tools/A.2.8.PER:4.1) for the permission finding actually needed. Ask whether one course can meet the applicable terms together. Duties to different parties may compete for the same act or means. Find the overlap in scope or time, including a partial overlap. Keep what can be honoured outside the conflict. Apply established precedence or obtain a decision from someone competent to resolve the overlap. Where unresolved, identify what is justified on every remaining reading and preserve the chance to challenge or comply before it is lost.
+
+If the holder cannot act, work back from the last useful occasion. Is a duty of assistance unmet, a designation missing, proof unavailable to the deciding party or an effective means absent? Pursue the relevant claim, obtain the missing act, change [how authority is checked](https://fpf.tools/A.21.AU:4) or arrange the means. Do not infer a duty to supply those means merely from the liberty. Where the task was only to determine the positions, return that answer without exercising anyone's right.
+
+### A.2.8.RT:5 - Archetypal Grounding
+
+A rehearsal agreement gives a quartet the choice of room. The festival must supply the chosen room. The quartet has no duty to rehearse. It appoints its pianist under the agreement to choose the room. Only all four together can release the festival. The pianist chooses the small room and then says the quartet will do without. The appointment covers selection. The second statement does not release the festival. The quartet may forgo rehearsing while still entitled to have that room available.
+
+Now suppose the agreement empowers the pianist to release the room through a notice received by noon. A separate undertaking to consult the players first does not condition that power. A notice received at eleven without consultation can release the festival and breach the undertaking. If the agreement instead makes prior consultation a condition of that power, the same facts no longer establish release. For a disputed receipt time, preserve the room if that is still possible and authorised while resolving the dispute.
+
+### A.2.8.RT:6 - Bias-Annotation
+
+The rule maker's perspective can conceal a claim held by someone without a voice in the procedure. Seek their basis for objecting and a usable route to challenge.
+
+### A.2.8.RT:7 - Conformance Checklist
+
+Can each asserted claim be followed to a duty owed to that holder? What act could change it? Would an improper exercise be ineffective, a breach, both or neither? What could the holder actually obtain in time?
+
+### A.2.8.RT:8 - Common Anti-Patterns and How to Avoid Them
+
+**Error: assume representation transfers ownership.** Reconstruct the specific powers. **Error: conclude that a right lapsed because it became unusable.** Trace both the legal or institutional position and the obstruction.
+
+### A.2.8.RT:9 - Consequences
+
+Two identical actions can discharge different duties. A replacement may require a new designation even when nobody needs a new entitlement.
+
+### A.2.8.RT:10 - Rationale
+
+Testing a refusal exposes what is owed. Testing the attempted change exposes who controls the relation. Neither test alone distinguishes an unexercised right, an ineffective act and an effective wrong.
+
+### A.2.8.RT:11 - SoTA-Echoing
+
+[Wenar, *Rights*, §2.1](https://plato.stanford.edu/entries/rights/) explains Hohfeld's claims, privileges, powers and immunities and their correlatives. The analysis distinguishes positions; it does not select the governing law or settle a disputed rule. The reconstruction here follows those positions through dated acts and back to the practical means of exercise.
+
+### A.2.8.RT:12 - Relations
+
+[A.2.8](https://fpf.tools/A.2.8) treats commitments. Use [A.2.9 §4.4](https://fpf.tools/A.2.9:4.4) for communicative acts, [CGOV.3](https://fpf.tools/CGOV.3:4) for corporate powers and [ADM.8](https://fpf.tools/ADM.8:4) for administrative action. [D.7](https://fpf.tools/D.7:4) asks how to realise protection.
+
+### A.2.8.RT:End
+
 ## A.2.9 — `U.SpeechAct` — Communicative Work and Its Intended Use
 
 > **Status:** Stable
@@ -18133,6 +18221,670 @@ The following sources contribute distinct disciplines to boundary interpretation
   * **A.2.8.PER** for the permission-side direct objects; A.6 `A6-AW-*` and A.6.B classify each atomic claim without treating pattern selection as its quadrant.
 
 ### A.6.C:End
+
+## A.6.CO - Design Cooperation Between Autonomous Agents
+
+**Type:** Method
+**Status:** Draft
+
+### A.6.CO:1 - Problem frame
+
+**Use this when** each participant can choose how to contribute or how to use another's work. An offer goes unused, the work never starts, or everyone performs as agreed and the result still disappoints. Start at the first thing someone could do differently with the contribution. Work back to an offer that participant could actually use. Leave the choice where it can be made well, or change the way the participants work together.
+
+### A.6.CO:2 - Problem
+
+What could the agents accomplish together that is out of reach or harder separately? How can they count on one another while retaining the choices each needs? Providing an answer, using it and improving the outcome are three different achievements.
+
+### A.6.CO:3 - Forces
+
+The agent who knows when a contribution helps may lack the power to choose. One party can make a dependable offer which another has good reason to refuse. Better selection can remove the evidence from which the participants learned to select.
+
+### A.6.CO:4 - Solution
+
+**What could we do together?** Work back from the gain to the contributions it needs. For each, find what one agent would offer and what another would take up. Who could start? What can each still choose? Try to defeat the whole arrangement while allowing everyone to keep their word. Change the offer, the use of it or who chooses, then check what the change does to the grounds for cooperating.
+
+#### A.6.CO:4.1 - Find a contribution worth offering
+
+Start from the work someone wants to do, including occasions when nobody thought to ask for help. How would that agent proceed without this offer? Include the best available alternative. Where could another agent supply a missing means, open a new possibility, spare effort or avert a failure? What successful response or future ability might taking up the offer displace?
+
+Work back through the response. What would the recipient need to notice, understand, trust for this purpose and still be able to do? Which uncertainty could a provider resolve? Could it instead perform a part whose effect the recipient could check? Try changing the recipient's own means as well. Working independently may be the better choice.
+
+Following [Promise Theory](https://arxiv.org/pdf/0810.3294), ask what behaviour each agent makes known as its own. Identify the [system acting in the role](https://fpf.tools/A.13:4) and the choices it controls, including those it can exercise only after someone else has acted. A local policy can describe the behaviour we expect of equipment. Find what enacts it, who can change it and how the equipment actually responds. A description of behaviour supplies no evidence by itself of a deliberate statement, consent or duty.
+
+**What if nobody has said what to expect?** [Start from the choices actually open to the agent](https://fpf.tools/A.13.IP:4). Could the same conduct have followed from a different aim, a standing rule, an unseen restriction or somebody else's intervention? Ask where those accounts predict different responses to your proposal. What could you still do together without settling the motive?
+
+#### A.6.CO:4.2 - Establish both sides of the exchange
+
+For each direction, establish what the provider offers, to whom and on what conditions. Then find the recipient's own conditions for using this contribution **from this source**. Compare form, range, timing and the terms of refusal, correction and withdrawal. A request can invite provision without securing it. An offer can reach its addressee without being taken up. Who else could learn of it and change course? Establish separately what each participant communicates, what each relies on and what each does.
+
+A [promise of service](https://fpf.tools/A.2.3:4) describes what someone could receive. What [act](https://fpf.tools/A.2.9:4.4), if any, made it a [commitment](https://fpf.tools/A.2.8:4.2)? Check [who can decide or change the terms](https://fpf.tools/A.2.8.RT:4) and [whose authority will take effect](https://fpf.tools/A.21.AU:4). A party able to refuse can still owe a response. A party free to ask elsewhere may have no alternative source.
+
+**Whose choice is it?** Under the same circumstances, compare what the provider could supply with what the recipient could use. An overlap gives a candidate. If the provider can supply any permitted result, group results that the recipient cannot distinguish before acting. Is there a way to proceed that works for every result in each group? If a group has none, change the offer, add a means to distinguish the results or arrange a reliable alternative. If the recipient is entitled to choose, try every choice it was promised. Through the last step before that choice becomes known, can the agents work in a way that still allows them to honour every option? Restricting the provider to suitable results can help. Taking choices away from the recipient can break the agreement.
+
+**Which promises apply together?** Recover their occasions, duration and order of effect. Does a qualification narrow what is delivered, exclude some occasions or replace an earlier term? Establish who could give it precedence. Test the overlap of all terms that still apply. When they conflict, name the unachievable combination and what remains possible on either side of the conflict.
+
+##### A.6.CO:4.2.1 - Who can start?
+
+For each conditional offer, what releases it? Distinguish a result already available, evidence that another agent has undertaken to supply it, and the two agents' ability to begin by acting together. Find who can accept each as a reason to proceed. A party may agree to act on credit. That changes when it can start. It leaves the promised return to be obtained, and cannot supply a physical input that is still missing.
+
+List the ways to obtain each missing contribution. Keep the inputs needed together for one way, including the recipient's acceptance conditions. Start with what is available. If the list is finite, the stated inputs suffice for each step, results last and there are no competing demands, [follow the enabled steps](https://fpf.tools/C.40.JD:4.2) until nothing new becomes available. At a standstill, [find a group of missing contributions none of which can come first](https://fpf.tools/C.39.INV:4.5). What could enter from outside that group? Try a smaller first instalment, reuse, credit or a joint start. A joint start needs a way to coordinate the first moves without presuming either result. Try each proposed change through to completion, including repayment or repair.
+
+If acting consumes a resource, closes another choice or takes time that matters, follow [the possible courses](https://fpf.tools/A.6:4.7) instead. At each choice include outstanding promises, actions already started and evidence still to come. A feasible start may preclude completion. A feasible course can require choices no party has agreed to make. For a guarantee [try to defeat the result with the freedom that remains](https://fpf.tools/A.6.C:4.3.1).
+
+#### A.6.CO:4.3 - Find what each agent can tell
+
+Whose next action would be wrong if an offer had been received but not accepted, used but not fulfilled, or fulfilled but still thought outstanding? [Find which change the other party needs to learn of](https://fpf.tools/A.6.CO.AL:4). Work back from the last useful response. Communicate the missing change, make the effect directly observable or agree on an action that works either way. Include justified refusal and the possibility that a failure notice also fails to arrive.
+
+**Do we need a direct exchange?** An agent can [leave the work itself ready to guide the next contributor](https://fpf.tools/A.6.CO.ST:4). If a group or intermediary offers a result, [find who inside it can act on each request](https://fpf.tools/A.6.CO.NET:4). A group can collectively have enough information without any member knowing which action to take. Where others keep revising the result, [check which corrections can undo one another](https://fpf.tools/A.6.CO.FIX:4).
+
+For a shared pursuit, who can revise the aim or stop contributing? Arrange how participants will learn of success, abandonment or loss of feasibility. For cooperation without a shared aim, establish where actions need to be compatible. Either way, ask who could still use an earlier offer after a change and what would become of work already accepted.
+
+#### A.6.CO:4.4 - Decide where a distinction is worth making
+
+Compare the arrangements on the same intended occasions. Who judges success, by what evidence, and against which alternative? For a route requiring arrival, uptake and successful use, multiply the fraction arriving by the fraction taken up **among arrivals**, then by the fraction successful **among uses**. This counts successes through the route, not the gain over working alone. If no occasion reaches a stage, the proportion passing from that stage is undefined and no occasion completes this route. Count successes by other routes only once. Independent authority to choose does not make events statistically independent.
+
+If provision and readiness are defined on every occasion and only their exact totals are known, [bound their overlap](https://fpf.tools/C.25:19.3). If some offers never arrived and readiness on those occasions is unknown, checks among arrivals alone cannot determine overall readiness. For readiness before delivery, establish whether a later check can still tell. If only successes come to light, [recover the cases before selection](https://fpf.tools/A.6.CO.RE:4.1), including refusals. Could the remaining unknowns reverse the comparison?
+
+**Who can tell when to switch?** Suppose the recipient can keep its own answer or follow a supplied answer. On comparable occasions establish what each answer would achieve. Separate errors rescued by switching from successes lost by switching. Holding the answers and conditions fixed, the change in the number correct is rescues minus losses. For unequal stakes use the corresponding difference in value for each occasion. Include the cost of obtaining and checking the contribution even where it is rejected.
+
+Group occasions by what the agent choosing whether to switch can tell in time. Within each group add the gains from switching and subtract the losses and extra costs of switching. If both choices are admissible, choose to switch throughout a group with positive net gain and retain the original answer for negative gain. Both tie at zero on this measure. This maximises the total when group choices are independent, values additive, group totals known for the comparison and no other constraint applies. For future use justify the estimates, uncertainty and transfer. Respect individual protections before comparing totals.
+
+Apply [the value of learning before a choice](https://fpf.tools/C.11.DUA:4.2.3) within each group the chooser can already distinguish. With both choices available throughout and no other change, a new distinction strictly improves this choice before its own cost exactly when it splits at least one such group into subgroups with gains of opposite signs. Without the distinction we take either the entire sum or zero. With it we can keep the positive parts and leave the negative ones. Compare the difference with the cost of making the distinction on **all** relevant occasions. Before moving the choice, check whether the new chooser also has the distinctions on which the old choice depended. Try moving the choice to a provider who already sees it, sending a usable reason with the offer, or keeping the recipient's fallback. Recheck permission, credibility, disclosure and what silence would mean. These arrangements cease to be interchangeable if the recipient must retain the choice.
+
+#### A.6.CO:4.5 - Check what the arrangement changes
+
+Compare the feasible joint arrangement with the best attainable alternative without it. If only improvement over the present arrangement was required, report that narrower result. A high rate of agreement can coexist with no gain. Acceptance of good advice and rejection of bad advice matter on different occasions. Try the arrangement on new opportunities, including those on which no offer is made.
+
+The calculation above treats the two outcomes as available for comparison. Compare the initial answer recorded before advice, the advice and the final decision on the same occasion. A switch to a different advised answer establishes a change within this procedure. Agreement from the start cannot show a switch. The initial answer need not show what someone would do if preparing to work alone. Advice may change the questions asked, the outcome being judged, the availability of a later label or what either party learns. In that case compare whole arrangements from before their first effect, including preparation and later independent performance. If a check itself changes the result, use [C.28.CM](https://fpf.tools/C.28.CM:4) to establish the comparison or leave its effect open. For linked decisions with a common reserve, evaluate [joint rules](https://fpf.tools/C.26.3.OR:4), not separate group maxima.
+
+Return a change in provider, audience, selection or response to everyone whose conduct matters. Which earlier estimates still concern the same occasions and behaviour? [Reconsider reliance and checks](https://fpf.tools/A.6.CO.RE:4). Would the new arrangement still give each agent reason and means to play its part? If not, revisit the division of work, the terms or the aim itself. A favourable assessment by one observer is a reason to investigate transfer, not a transferable trust score.
+
+### A.6.CO:5 - Archetypal Grounding
+
+#### A.6.CO:5.1 - The better offer is not more advice
+
+A researcher and a classifier work through the same 100 items. Before seeing the machine's label the researcher marks 80 correctly. The classifier also gets 80 right. Both are right on 68. Switching on every item would rescue 12 initial errors and lose 12 correct answers. Both are wrong on eight. No actual uptake has yet been observed. The answers have an independently established reference. Either answer can be used. All items count equally.
+
+The classifier knows which of two acquisition methods produced each item. On the first method there are ten rescues and two losses. On the second there are two rescues and ten losses. Without a useful distinction, always switching ties never switching. Following the classifier just on the first method gives 88 correct. A flag costing the equivalent of five correct answers across the hundred would leave a net gain of three against the initial answers if those are the only extra costs.
+
+If the researcher must retain the choice, send usable evidence of the method in time. If selection may be delegated, the classifier could instead offer advice only on the first method. In this trial, a missing offer leads to keeping the initial answer. A lost offer would have the same visible effect as deliberate silence. Recalculate with actual delivery. If skipping an offer would also suppress independent review, check whether the reference answers would still be obtained.
+
+The gain is a comparison of rules on these items. Suppose the researcher already distinguishes two kinds of item in a later collection. On the first kind, the two methods yield gains of +10 and −4 from switching. On the second, the gains are −4 and +10. Each method favours switching overall. Yet switching throughout gives 12, whereas using the flag within each kind gives 20 before its cost. The classifier, if it knows only the method, cannot make those two choices. The decision has to depend on the combination. The chooser could also use a reliable signal of which combinations favour switching. Only when neither kind contains opposite signs does this distinction add nothing to the choice. If the researcher stops preparing an initial answer, the original comparison no longer applies.
+
+#### A.6.CO:5.2 - What did the relay acknowledge?
+
+A service sends a corrected estimate with a revision number. A relay acknowledges storage. A controller uses the first estimate received for a cycle and ignores later ones. All three local policies work as specified. If the correction is required before actuation, the relay's receipt cannot show that the controller used it. Work back from actuation. Can the controller await a final indication, use a valid alternative in its absence or revise before acting? If the final indication can arrive only afterwards, a promise to acknowledge faster at the relay solves none of these problems. Move finalisation earlier, change control or revise the undertaking. If later estimates apply only to the next cycle, retaining the first in this one may be correct.
+
+#### A.6.CO:5.3 - Two promises before the first run
+
+A workshop will make and deliver a new jig to a mill on receiving a qualified blank. The mill will cut the first qualified blank only when it has a suitable jig. Nobody has either. The workshop's assurance that the jig will come does not hold the workpiece. Try another source. A neighbouring shop can lend a jig for the first cut. The mill accepts it only with a certificate covering the proposed load. If the certificate is obtainable without a cut on this jig, the mill can supply the blank, the workshop can build the new jig and the mill can return the borrowed one. Check the loan period and the return as well as the first cut.
+
+If the mill already has suitable tooling and waits only for a firm order, it can choose to cut against the order. The workshop still owes whatever it undertook in exchange. If the parties need the blank for another job as well, allocating it to the first job can now defeat the second. Listing a blank as available to both would miss the conflict.
+
+### A.6.CO:6 - Bias-Annotation
+
+An agent may have no safe way to decline or obtain another source. Look for costs shifted to those affected by a joint decision, including people absent from the exchange. An automated response policy does not imply a human intention.
+
+### A.6.CO:7 - Conformance Checklist
+
+What could each party achieve without the other? Which offer matches which use? What can start and what remains due? Can the agents keep their promises yet defeat the purpose? Who can distinguish the cases requiring different responses? Which outcomes disappear from observation after the change?
+
+### A.6.CO:8 - Common Anti-Patterns and How to Avoid Them
+
+**Error: equate acceptance with success.** Inspect the displaced alternative. **Error: multiply marginal rates without grounds for independence.** Establish the relevant conditional rate. **Error: count the best answer in hindsight.** Require a rule executable with information available before the choice.
+
+### A.6.CO:9 - Consequences
+
+The useful change may be a first contribution on different terms, selective provision or uptake, a shared signal, revision of a fallback or no exchange. A previously reliable source may need reassessment even after an improvement in its selection policy.
+
+### A.6.CO:10 - Rationale
+
+A provider can constrain its own behaviour without fixing another's response. Working back from use tells us which differences the offer must preserve. Working forward from the participants' actual choices tells us which of the desired arrangements they can bring about. A choice with large gains on paper can be unavailable and a perfectly matched exchange can be worthless.
+
+### A.6.CO:11 - SoTA-Echoing
+
+[Bergstra and Burgess](https://arxiv.org/abs/0810.3294) distinguish the promise, its audience and the question of obligation. Burgess's [*Cooperation in Human and Machine Agents*, §§II–III](https://arxiv.org/html/2604.10505v1) puts uptake at the downstream agent. We use that constraint without allocating liability from it. [*Quantitative Promise Theory*, §§II-D, III-A and III-I](https://arxiv.org/html/2606.08552v1) distinguishes local assessment and matched provision and acceptance. The conditional product in (28) applies to successive stages on the same cases. The sentence between (29) and (30) conflates disjointness with independence. Two disjoint events of positive probability cannot be independent on that same population.
+
+[Burgess on voluntary cooperation, requirement 3](https://opendl.ifip-tc6.org/db/conf/dsom/dsom2005/Burgess05.pdf#page=8) asks for a corresponding undertaking to accept a prerequisite. In [Bartoletti et al., §2](https://arxiv.org/pdf/1302.6330#page=2) some actions on credit can be justified by later events. This alternative to waiting requires an actual means of beginning and a way to settle what remains due.
+
+[Cohen and Levesque](https://www.sri.com/publication/teamwork/) ask what a joint pursuit requires. [King et al., Tosca](https://arxiv.org/abs/1708.03209) derive information exchanges for compatible inferences about commitments. [Johnson et al., Coactive Design](https://research.tudelft.nl/en/publications/coactive-design-designing-support-for-interdependence-in-joint-ac/) use observability, predictability and directability in joint work. Agreement about commitments and effective control leave open the value of relying on a contribution. When a central decision is both authorised and informed, it may save work. With independent choice on either side, use §§4.2–4.4 to find who can offer a difference the other can actually use. Repeated checking can improve that choice while making cooperation more costly.
+
+[Schemmer et al.](https://arxiv.org/abs/2302.02187) distinguish appropriate reliance on advice and on oneself. [Bansal et al.](https://aiweb.cs.washington.edu/ai/pubs/bansal-chi21.pdf) show why increased acceptance need not discriminate correct advice. [Vaccaro et al.](https://pubmed.ncbi.nlm.nih.gov/39468277/) compare combinations with independent performance. [Mozannar and Sontag, proposition 2](https://proceedings.mlr.press/v119/mozannar20b/mozannar20b.pdf#page=4), derive a deferral rule from conditional correctness. Here we ask which agent can obtain and use such a distinction, at what cost and with what effect on future evidence.
+
+### A.6.CO:12 - Relations
+
+Use [A.2.3](https://fpf.tools/A.2.3:4) for the content offered, [A.6.RO](https://fpf.tools/A.6.RO:4) for reporting choices, [C.11.DUA](https://fpf.tools/C.11.DUA:4) for whether to seek advice, [C.32.MWA.PP](https://fpf.tools/C.32.MWA.PP:4) for work architecture, [C.32.MWA.TR](https://fpf.tools/C.32.MWA.TR:4) for transfer and [C.46](https://fpf.tools/C.46:4) for what help makes possible.
+
+### A.6.CO:End
+
+## A.6.CO.NET - Design an Offer Through a Group or Intermediary
+
+**Type:** Method
+**Status:** Draft
+
+### A.6.CO.NET:1 - Problem frame
+
+**Use this when** you need to obtain or offer a result through a group or an intermediary. Start with a choice the recipient needs or a contribution that could become a new service. Follow a possible request to everyone who could act on it, then follow their work back to the recipient.
+
+### A.6.CO.NET:2 - Problem
+
+What could we provide together, even with the same participants? How can the recipient get one service, retain a choice of provider or count on a replacement while work is in progress? A list of members’ capabilities answers none of these questions.
+
+### A.6.CO.NET:3 - Forces
+
+Hiding internal assignments can make replacement easier while preventing a recipient from choosing a qualified provider. Reaching more members can improve the chance of a response but can let several act on the same request.
+
+### A.6.CO.NET:4 - Solution
+
+**Who takes the request, who acts, whose work will count?** Trace each possible route in both directions. Find who can start it, who can keep it from running twice and what can still reach the recipient if the assignment changes. Compare the promises the group can support with those already made. If a promise is unsupported, who will restore the means or seek a change of terms?
+
+#### A.6.CO.NET:4.1 - Recover the offer from both sides
+
+Start outside. What does the recipient need to be able to request, choose, check, refuse, change or cancel? Would it suffice that somebody deliver, or does the identity of the provider matter? Who stands behind the result if the performer changes? Distinguish the party that can [undertake something for the group](https://fpf.tools/A.2.8.RT:4.2) from the party able to assign the work.
+
+Start inside as well. For each contribution, who offers it directly to outsiders? Who supplies it only to another member? Try replacing the group by a directory of all the offers already made to this recipient. What could the recipient obtain directly from them? What would the group still have to do to select, combine or stand behind the contributions? Which result depends on that joint work? Which internal commitments, limits on sharing or incompatible uses prevent a service from being offered outside? To discover a new offer, follow a member's output to someone who can turn it into a result an outsider could use. Check what each would have to [offer and accept](https://fpf.tools/A.6.CO:4.2).
+
+**Where is the choice lost?** Compare what the recipient could select by approaching particular members with what it can select through the group. Can it reach the member, obtain an undertaking and recognise the reply? Conversely, what can the group guarantee by choosing a member after learning something the recipient cannot know in advance?
+
+#### A.6.CO.NET:4.2 - Build a way to reach the service
+
+Find the earliest choice that depends on knowing who is available, acceptable and willing. Where can that knowledge be obtained in time?
+
+* If the requester can choose, supply a way to find and address a suitable member. What keeps that information good until the member can act? If conditions can change, secure the contribution or arrange what to do on refusal.
+* If someone else can choose, have that intermediary accept the request, obtain the member's acceptance and follow the result to the end. Is the intermediary promising a result, a choice of supplier, a faithful transfer or only an attempt? Follow the reply and any correction separately. The party able to forward a request may have no means to get a reply back.
+* If members can recognise the work locally, let the request reach several of them or let them [find it in the work](https://fpf.tools/A.6.CO.ST:4). Which members might start without knowing another has already acted?
+
+Combine these arrangements if needed. At each transfer establish who can start [without waiting for the result they must help produce](https://fpf.tools/A.6.CO:4.2.1). What does each acknowledgement establish? Where one party translates the order, can the next [act correctly on every meaning still possible](https://fpf.tools/F.9:4.2)? Test what the final recipient will accept from the actual performer and what it will accept only under the name or assurance of another party.
+
+#### A.6.CO.NET:4.3 - One effect, one performer or a choice?
+
+What could happen on one request, allowing for refusals, delays and old copies? Start with the cases the sender cannot distinguish before sending. For each case find all the members who would receive and act on an invitation in time. Separately include those who might still act too late. Check repeated invitations and people reached along two routes.
+
+**Can the sender invite a fixed set?** Suppose each invitation arrives in time. In each case identify the members who would act once if invited. Nobody else acts and the list of invitees does not change these responses. Include the possibility of no willing member if that is allowed. To secure at least one action, choose a permitted list meeting every possible set of willing members. To secure exactly one, each intersection must contain exactly one member. This works because the intersection is exactly who will act.
+
+For exactly one in a finite group, start with the case having the fewest willing members. If none is willing, no list works. Otherwise try inviting one of them. Wherever that fills the only place, exclude the others in that case. Continue with the cases still uncovered, going back on a contradiction. After covering the last case, can we complete the list to a permitted one without adding any action? If not, try the next alternative. This is the [same count as for a correction needed once](https://fpf.tools/C.39:4.3.4.12).
+
+If later responses are possible, a deadline matters or invitations influence one another, check the actual sequence of responses to each proposed list. If no fixed list suffices, let an informed party choose, obtain [the missing distinction](https://fpf.tools/C.32.LCA:4.4), or let members claim the work through a common decision before acting. Can a member act on an old claim after a new assignment? A single final result may suffice even where several participants try. Then establish how the recipient can [recognise repeats of this very request](https://fpf.tools/SYSE.26:4.3) and apply the effect only once for as long as copies can still arrive. A single recorded result cannot establish that only one participant acted.
+
+**How much must a dispatcher tell us?** Keep the assumptions about responses to a fixed list. Suppose the requester learns only the dispatcher's timely, reliable message before sending one batch. Agree on one list per possible message. [Cover the dispatcher’s observations](https://fpf.tools/A.6.RO:4.6): for each observation there must be a list that calls exactly one willing member in every case still possible. With one list no new information need pass.
+
+If exactly two members would act if invited, [design lists that separate pairs](https://fpf.tools/C.39.RO:4.6). Each member has a row, each list a column. Mark members to invite with 1 and the others with 0. The dispatcher must be able to name a column where the two willing members’ rows differ. If several pairs still look alike to the dispatcher, the same column must work for them all.
+
+When the dispatcher knows the pair and every pair among n members is possible, ⌈log₂ n⌉ distinct messages suffice and are necessary with unrestricted lists. With one name allowed per list the minimum is n−1. To let the requester [choose either member by name](https://fpf.tools/C.32.LCA:4.4), identify the pair: n(n−1)/2 different messages. These are numbers of alternatives, not bits per message.
+
+#### A.6.CO.NET:4.4 - What can the group promise?
+
+For each request the recipient can actually make, collect what could result under this arrangement. Include no response, wrong source and duplicate effects where possible. Keep work still in progress when it could affect the next request. Exclude impossible combinations by checking what participants would do on the **same** course. A shared means can rule out simultaneous successes. The same failure can disable several apparently separate alternatives.
+
+Use [the recipient's choice among requests](https://fpf.tools/B.1.2:4.3). For a guaranteed outcome, find one request with at least one possible course and no course that defeats the result. To leave a specified selection to the recipient, do this separately for every selection it has the right to make. Anything settled before the recipient chooses must support the full selection still open at that point. If it has to choose before it learns which members are available, the chosen request has to work across all those possibilities. Reopen the design at the first point where only an insider could still make the required distinction.
+
+When several requests may arrive together, [test assignments together](https://fpf.tools/C.32.MWA.PP:4.7.1). Which contributions are exclusive and which can be used several times? What can the intermediary itself accept and deliver under the same conditions? To remove a single point of failure, follow each alternative from the first indication of trouble to an accepted result. What [losses would defeat them all](https://fpf.tools/C.32.MWA.TR:4.4)? Change a shared dependency, leave time to switch or provide the needed capability elsewhere.
+
+#### A.6.CO.NET:4.5 - What if we replace a member?
+
+Try the replacement through every connection the other members need. Ask each affected recipient which offer it uses and which unused option it retains. Can it still choose, verify and obtain the same result? Try the reverse substitution too before claiming interchangeability. A change of internal assignment can leave the result intact while invalidating an assurance about who produced it.
+
+Protect the transition as well. Find what the departing member alone can recognise, complete, withdraw or correct. Follow [old requests through the mixed arrangements](https://fpf.tools/C.31.IA:4.1). Can the newcomer rely on the old acceptance or does someone have to agree again? Who remains responsible for earlier work? If the first member sends a result after the second has taken over, establish who can still act on it and what they can recognise about the work already done. Recover an unfinished case [without the former member](https://fpf.tools/C.32.MWA.TR:4.5). If no arrangement works, consider an overlap, completion by the former member, a narrower future offer or new terms. Before others build on a feature unique to the replacement, check which [later changes that would rule out](https://fpf.tools/C.32.MWA.RL:4.2).
+
+### A.6.CO.NET:5 - Archetypal Grounding
+
+#### A.6.CO.NET:5.1 - One visit or a choice of repairer
+
+A repair cooperative has three workshops A, B and C. Exactly two are on call. A workshop on call sends a technician on receiving a direct order. An off-duty workshop does nothing. The pair stays on call until every order has arrived. Delivery and visits are reliable. A visit is needed. The customer knows only the rota rule and can send one batch of orders.
+
+Ordering from any two secures a visit, but sometimes two technicians will leave. If only one may leave, mark each workshop ordered with 1, the others with 0. For the three possible pairs we need a+b = a+c = b+c = 1. Adding would make twice the number of orders equal three. No fixed batch works.
+
+A dispatcher knows the pair and can send one reliable message before the customer orders. Two possible messages suffice for one visit: recommend A whenever on call and B otherwise. One constant answer would leave the failed fixed choice. To choose freely the customer needs three possible answers, one per pair. This assumes no other information reaches the customer. Letting the dispatcher place the order directly would solve the first problem and remove the second choice.
+
+With a fourth workshop D and still any two on call, agree on the lists AB and AC. The dispatcher names one containing just one workshop on call. D need never be invited for the promise of one visit. Restrict the message to naming a single workshop to call and three names are needed. To identify the pair now takes six possible answers.
+
+#### A.6.CO.NET:5.2 - A new laboratory can make the same measurement
+
+A cooperative supplies a reading which the recipient accepts only with the signature of a laboratory it has approved. The replacement can measure to the same accuracy and use the same messages. Changing the address alone leaves the reading unusable. Can the recipient approve the new laboratory before the first measurement? For a sample already consumed, find who can still attest to the original measurement. Approval for new work alone does not settle that question.
+
+### A.6.CO.NET:6 - Bias-Annotation
+
+A representative may know the preferred providers but not who was turned away. Check the actual routes available to less frequent participants, including those who cannot contact members directly. An outside promise of the group does not show that a particular member consented to an assignment.
+
+### A.6.CO.NET:7 - Conformance Checklist
+
+Which choice does the recipient retain? Who can make each internal choice before it matters? Could too many participants act? What happens to an earlier request at replacement?
+
+### A.6.CO.NET:8 - Common Anti-Patterns and How to Avoid Them
+
+**Mistake: count providers as independent backups.** Find what could disable them together. **Mistake: test only a new request.** Try to complete or withdraw one already accepted. **Mistake: count one receipt as one performance.** Follow the act that must occur only once.
+
+### A.6.CO.NET:9 - Consequences
+
+The group may offer less than its catalogue suggests. It may also offer more than any member by leaving an assignment open until it knows who can act. That flexibility can cost the recipient a choice it needs.
+
+### A.6.CO.NET:10 - Rationale
+
+The external offer depends on both the paths through the group and who can select among them. Changing only the way a request reaches the group can alter what the recipient is able to secure.
+
+### A.6.CO.NET:11 - SoTA-Echoing
+
+[Burgess on scaling, definitions 25–32](https://arxiv.org/pdf/1505.01716#page=27) combines member promises and retains a way to find the contributors. [Cooperation in Human and Machine Agents, §VI.C](https://arxiv.org/html/2604.10505v1) distinguishes promises to a recipient from those involving a proxy. For a catalogue it may suffice to collect the offers. For actual selection, follow the request through to uptake. A directory lets the recipient choose but can go stale. Dispatch based on current availability may need less disclosure while taking the choice away.
+
+[Bergstra and Burgess, §13.2.3](https://markburgess.org/BookOfPromises.pdf#page=159) ask what the whole can offer beyond its members’ existing promises to the same recipient. [Definitions 77–78](https://markburgess.org/BookOfPromises.pdf#page=213) distinguish retaining connections from replacing a component for a particular recipient. Apply that comparison to the promises in use, then test choices still owed and the mixed period. [B.1.2 §4.3](https://fpf.tools/B.1.2:4.3) supplies the comparison once the possible results of each request are known.
+
+[C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6) applies the result of Harary, Hsu and Miller to choices that must separate pairs. Before using it for invitation lists, check that each member would respond as if invited alone, whatever the rest of the list. Shared load can invalidate the calculation.
+
+### A.6.CO.NET:12 - Relations
+
+Use [A.6.CO](https://fpf.tools/A.6.CO:4) to reconsider the cooperation itself, [A.6.CO.AL](https://fpf.tools/A.6.CO.AL:4) for changes that need to reach others and [A.6.CO.RE](https://fpf.tools/A.6.CO.RE:4) for evidence about a particular supplier.
+
+### A.6.CO.NET:End
+
+## A.6.CO.AL - Align What Participants Can Conclude About an Undertaking
+
+**Type:** Method
+**Status:** Draft
+
+### A.6.CO.AL:1 - Problem frame
+
+**Use this when** an event can change what participants owe or can rely on, even if none of them has noticed. Who needs grounds for which conclusion or action, and by when?
+
+### A.6.CO.AL:2 - Problem
+
+What needs to be observable or communicated for people and machines working from different records to honour an undertaking? The terms can stay unchanged while events change what each party can expect.
+
+### A.6.CO.AL:3 - Forces
+
+Some conclusions need to travel in one direction only. A party may have to act before it can settle what happened. A report may reveal more than the recipient may learn, arrive too late or itself bring about a change of terms.
+
+### A.6.CO.AL:4 - Solution
+
+**What changed, for whom and on what grounds?** Start from a decision or claim that would no longer be justified. Find the event that changes it, the participants who could tell and the ones who need to know. If the work can safely continue without a common conclusion, check whether anyone is still owed an answer.
+
+#### A.6.CO.AL:4.1 - Which conclusion has to reach whom?
+
+Recover [who owes what to whom, if anything](https://fpf.tools/A.6.C:4.1). Identify the same undertaking in each participant's work. How is it made? What makes performance due? What fulfils it, makes it lapse or establishes a breach? Check amendments, disputed events and what remains due afterwards. Separate the time of an event from the time someone learns of it. A report may merely provide evidence, or receipt itself may be a condition.
+
+First ask what the event itself would require if nobody noticed it. Include every action or finding due even then. Can the responsible party proceed without knowing, or must someone arrange to detect the event?
+
+Then take in turn the position of each participant able to establish the change. Include those who learn of it later. Who else could still act on the old understanding? What could that person or system do, and whose justified expectation could it defeat? From the consequence obtain the **direction** in which grounds are needed.
+
+* To make sure a party knows what can be demanded of it, start with the grounds on which the other can establish the undertaking, the arrival of a condition making performance due or a breach. Can the party responsible for performance establish that too?
+* To prevent a demand for performance already given or no longer owed, start at the other end. If the performer can establish fulfilment, or expiry without the condition occurring, can the party entitled to performance do so too?
+
+For other terms repeat the reasoning. A change can end one duty and start another. An independent witness may be the right source. If each needs independent confirmation, satisfying just one direction will not do.
+
+**What if the agents are pursuing an aim together?** Find what each undertook to keep doing until the others can change course. Who could recognise success, impossibility or loss of purpose first? Which other member would still invest effort, give up an alternative or expose someone to harm? Arrange for each such member to be able to stop, reassign work or reconsider the aim. A member may be responsible for getting the news through after its own work ends. Establish when it can count on the others having learnt enough to take over.
+
+#### A.6.CO.AL:4.2 - What is missing from the local account?
+
+Take each needed conclusion or action back to the last occasion when it would help. Include any earlier occasion on which notice or an answer is due. For that participant list the facts then available. Can it identify the parties, the version of the terms, the particular request and the order and time of the events? Try a repeated request, a late notice of an earlier change and no notice.
+
+[Group the possible courses](https://fpf.tools/A.6.RO:4.2) that the participant could not tell apart. If no course fits, revisit the records and the terms.
+
+* For an exact conclusion, look for two courses requiring different answers. If there are none in a nonempty group, can the participant obtain the common answer in time? Where the other party must be able to establish a finding whenever the first can, start with each case where the first has grounds. Does the finding hold throughout the group that still looks the same to the other? Can that party derive it?
+* For an action, keep the alternatives that work **throughout the group**. Every pair could permit a common choice without one choice being available throughout. If a common action remains, it can solve the immediate problem without settling the past. Keep any duty to investigate, explain or give notice.
+* When several agents will act independently, test [what their local choices produce together](https://fpf.tools/C.32.LCA:4.4). An informed outsider able to select a good combination does not give them that capability.
+
+#### A.6.CO.AL:4.3 - Construct the exchange
+
+Work back from a group still needing different responses. Find the earliest observable differences on which the responses could depend. Who has those observations independently of knowing the answer? Could the recipient inspect the effect directly? Could another party supply a finding, an attestation or just a timely warning? Trace the grounds for each proposed report back to its source. Avoid requiring the conclusion from the very party waiting for the report.
+
+Choose [what the sources need to convey together](https://fpf.tools/A.6.RO:4.3). Agree on what lets the recipient match the information to this undertaking rather than a similar one. Check authority, credibility and [what else the exchange would disclose](https://fpf.tools/CONF.1:4). Include the work of obtaining, sending, recognising and correcting the report. For each possible course, can the needed grounds reach the decision in time? Combine a late event with an early deadline only if they can occur together. Allow for uncertain clocks, late corrections and lost messages. [What can silence exclude](https://fpf.tools/C.26.3.OR:4.6)? If evidence cannot arrive in time, preserve the choice earlier, change how the event can be observed or seek different terms.
+
+Run the test again with the new exchange. Include courses opened by the act of communicating, failing to communicate or relying on an acknowledgement. Does that acknowledgement establish receipt, a decision or its effect? If the work depends on a reply, establish what the sender can still do without one. A possible later agreement does not establish timely agreement in every course.
+
+#### A.6.CO.AL:4.4 - Is an extra message worth sending?
+
+First establish whether silence is permitted. For optional messages compare the actions the recipients could take with and without each message. If it would prevent a loss L whenever a mismatch arose, the mismatch has probability p and the message has no other effect, the expected saving is pL. Send when that exceeds the full cost in the same units, if expected value governs the choice. If losses differ, the message may fail, or the recipient might rely on it to their detriment, compare the change in loss on each course. Count the burden on the recipients too. A requirement to notify, protect or demonstrate performance still applies.
+
+A change in the event, the means of proof or who can act calls for a return to §4.1. If the event is unchanged but a source is no longer available, return to §4.2 with the observations that remain.
+
+### A.6.CO.AL:5 - Archetypal Grounding
+
+#### A.6.CO.AL:5.1 - The buyer has a receipt. Should the seller ship?
+
+A seller has to ship after a deposit with a named intermediary and not before. The buyer has a receipt for the deposit. The seller sees only instructions to pay. The same instruction could have been followed by a refusal. Find what the intermediary records when it actually receives the deposit. Can it confirm the deposit and order number to the seller before dispatch closes? Now change one term: shipment requires the seller's account to be credited. Even perfect forwarding of the earlier receipt leaves two possibilities. Seek evidence of credit or preserve the option to ship later by agreement.
+
+Under the original terms, acceptance at an authorised warehouse completes delivery. The seller gets proof but the buyer does not. Now it is the buyer who needs grounds to close the order. If both can consult a timely signed entry, neither needs to forward a copy to the other. That would not by itself discharge a separate promise to send notice.
+
+#### A.6.CO.AL:5.2 - Can the second crew go home?
+
+Two crews have agreed to search for a missing instrument and make sure both can stop once the instrument has been found. One crew has it. The other can no longer hear the search channel. The first crew can stop searching but still has to get word to the second. A relay can take the news to it. Acknowledging receipt at the relay alone would not establish that the second crew could stand down.
+
+Now suppose each crew must search only while the instrument is missing, may stop on reliable news of the find and owes no notice. If sending the news is permitted, compare the benefit with the cost. Suppose notification would save ten minutes of unnecessary work one time in four and costs a minute of the same work each time. It saves two and a half minutes on average before costs. If the second crew is already notified independently on every occasion, the extra call saves nothing.
+
+### A.6.CO.AL:6 - Bias-Annotation
+
+The party with the best records may have the greatest power to withhold them. Include grounds a less visible participant could offer and a way to dispute a false inference without disclosing unrelated affairs.
+
+### A.6.CO.AL:7 - Conformance Checklist
+
+Who can establish the change? Who else needs which conclusion? Which courses still look the same to them? Can they act in time? Which duties remain even if the next action is clear?
+
+### A.6.CO.AL:8 - Common Anti-Patterns and How to Avoid Them
+
+**Mistake: synchronise every record.** Establish which differences could defeat an action or a required conclusion. **Mistake: treat despatch of a report as knowledge.** Try a late, unmatched or misunderstood delivery.
+
+### A.6.CO.AL:9 - Consequences
+
+Some changes require fresh evidence from a third party. Others need no extra messages. Authorising a common safe response can buy time to establish the facts but cannot settle a disputed history.
+
+### A.6.CO.AL:10 - Rationale
+
+An event can strengthen one party's claim or remove another's reason to act. Working from the claim locates the missing conclusion. Looking for courses the intended recipient cannot yet distinguish identifies what new evidence could supply it.
+
+### A.6.CO.AL:11 - SoTA-Echoing
+
+[King, Günay, Chopra and Singh, Tosca, definition 10 and theorem 2](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/IJCAI-17-Tosca.pdf#page=8) require the debtor to be able to infer creation, activation and violation when the creditor can, and the converse for discharge and expiry. We use that test for those expectations. The theorem gives a possible aligned continuation under its communication and timing assumptions. For a guarantee before a choice, check every permitted continuation up to that choice.
+
+[Cohen and Levesque on teamwork](https://www.sri.com/publication/teamwork/) and [Tambe on informing teammates, §5, figure 7](https://arxiv.org/pdf/cs/9709101#page=20) bring in a shared aim and the cost of communicating. Apply the expected loss comparison to optional communication. A duty to get the news through can remain even where the sender would gain nothing. Common visibility may cost less work than repeated notices but give away information unrelated to the decision.
+
+### A.6.CO.AL:12 - Relations
+
+[A.6.CO](https://fpf.tools/A.6.CO:4.3) starts with the cooperation. [A.2.8.RT](https://fpf.tools/A.2.8.RT:4.2) reconstructs who can change the parties' positions. [A.6.RO](https://fpf.tools/A.6.RO:4) takes up the choice of reports once their purpose is known. [C.27.RTA](https://fpf.tools/C.27.RTA:4.4.1) tests when the report would still help.
+
+### A.6.CO.AL:End
+
+## A.6.CO.ST - Coordinate Through the Work Itself
+
+**Type:** Method
+**Status:** Draft
+
+### A.6.CO.ST:1 - Problem frame
+
+Contributors can work on the same object without meeting or even knowing who will come next. What one changes can make another contribution possible and draw attention to it. This way of coordinating is called *stigmergy*.
+
+### A.6.CO.ST:2 - Problem
+
+How can you arrange the work so that the next contributor can discover what is worth doing and still do it? When do you need a separate exchange?
+
+### A.6.CO.ST:3 - Forces
+
+A conspicuous change can attract more responses than the work can absorb. A change that makes one operation easy can remove the only way to finish another. The condition that attracts attention can persist after the need has gone, or disappear while the need remains.
+
+### A.6.CO.ST:4 - Solution
+
+Start with a contribution you want someone else to be able to make. Work back to what must be left **possible** and what must be left **recognisable**. Then follow the responses forward, including those already on their way when the work changes again.
+
+#### A.6.CO.ST:4.1 - Leave a way to finish
+
+From each acceptable completion work back one operation. What would the contributor need to reach, examine, alter and leave usable? Include getting clear afterwards. Find different ways to obtain those conditions. Repeat for the operations needed to get there. For knowledge work, include the grounds from which someone else could reconstruct or challenge a conclusion.
+
+Try each proposed change to the unfinished work. Which later operations does it enable? Which does it foreclose? For every result the change can have, find a continuation to an acceptable completion. If someone retains a choice, keep a way to honour **each option** they may still select. Can the earlier work proceed without knowing that choice? If an operation would destroy the last means of finishing another, do the dependent work first, leave access, or make completion possible from the other side. Check the new order for the same loss.
+
+For a finite job built by adding one required contribution at a time, start with the acceptable finished states. Include in the state which choices are still open and which have been made. At the point of a reserved choice require a continuation for every option; before it, keep only preparations that preserve this whole choice. At each lower count, retain a state if some permitted addition has **all** its possible results among the retained states one count higher. Keep the additions that pass. If the next contributor remains free to choose among several additions, every choice left open must pass. This gives a way through when the state is known and those moves can be made. Rejection means there is no sure way to finish under those conditions even with full knowledge.
+
+#### A.6.CO.ST:4.2 - Let the work tell the next contributor enough
+
+Who will encounter the changed work, where and while which actions are still possible? Follow an ordinary approach to the work. A condition visible only after deciding to act may verify the decision but cannot prompt it. If no one will come across the work in time, arrange a visit or a call.
+
+Start with what the contributor can already tell. Include other situations that could look the same, even if the last contribution failed, was undone or came from a different source. Which responses from §4.1 still work **throughout** that set? A cue can suffice for inspection even when it cannot justify changing anything. If no common response serves, find out what the responses require differently. Expose that difference in the work, [leave a sign](https://fpf.tools/C.45:4.4), arrange a further observation, or ask someone who can tell. Check what makes the sign appear, persist and disappear, and who can change it independently of the work.
+
+Now try to finish using only the resulting local rules. A move may have looked safe because a later contributor was assumed to know more than they can see. Choose responses together for situations the same contributor cannot distinguish. Follow all the consequences from the allowed starts. If a later choice fails, try another common response, including at earlier choices that made the difficulty possible. Respect [what each contributor can remember and use](https://fpf.tools/A.6.RO:4.2).
+
+#### A.6.CO.ST:4.3 - What if several respond, or nobody finishes?
+
+Let several contributors notice the same opportunity before anyone acts. Try the possible orders and overlaps. Can their contributions stand together? Does acting twice still give an acceptable result? If not, divide the work differently or [make checking and taking the remaining opportunity indivisible](https://fpf.tools/A.3.3.TR:4.1). Clearing a mark cannot recall a response already under way. Check what can still take effect, including after someone else takes over.
+
+Interrupt the work just after someone takes it. How could another contributor now find the unfinished part and resume it without undoing what matters? A claim that hides unfinished work needs a way to lapse or be released, with protection against late action by its former holder.
+
+For the finite job each addition reduces the number still required. To conclude that it finishes, establish also that in every unfinished situation a further allowed addition will actually occur. Account for who visits, what they can do and what may keep them waiting. For work that can be undone, [test the repeated corrections together](https://fpf.tools/A.6.CO.FIX:4). For continuing work ask instead which opportunity must keep recurring, and what restores it.
+
+#### A.6.CO.ST:4.4 - Determine what made the difference
+
+To improve coordination, distinguish making the next act possible from making it more likely to be noticed. Where feasible, change what can be noticed while keeping the act available, then change access while retaining the cue. Compare encounters, attempts and completions, including unattended work. If the two cannot be varied separately, test feasible combinations. [Establish what was actually used](https://fpf.tools/C.26.2:4.3.1) before attributing a response to the trace.
+
+### A.6.CO.ST:5 - Archetypal Grounding
+
+#### A.6.CO.ST:5.1 - Closing the last opening
+
+A fitter can attach either of two covers. A retaining pin can be inserted through either opening, but not through a cover. The assembled unit must have the pin and both covers. A unit with both covers and no pin cannot be finished by adding parts. One cover can go on before the pin. To finish by addition alone, fit the second cover only after the pin.
+
+Suppose each fitter sees an open hole and can feel whether the pin is in place, but cannot see the opposite cover. With no pin felt, fitting a cover might close the last opening. A simple local rule is to insert the pin first. To allow early fitting on either side, expose whether the opposite opening remains free. Even then, two fitters looking from opposite sides could each act on a correct observation and close both. Reserve one opening for insertion or arrange that only one can be closed before insertion. Check that inserting the pin itself is safe with several fitters.
+
+#### A.6.CO.ST:5.2 - A correction that leaves the dispute hidden
+
+An editor flags a conflict between two figures. A second editor corrects one and removes the flag. The two now agree, but the removed note was the only way to find the sources. A third editor can no longer determine whether the two figures referred to the same year. Keep the sources attached to the claims. Let a discrepancy prompt inspection and retire the flag once the periods and figures have been checked. A pending edit based on the older text still needs comparison with the current claims.
+
+### A.6.CO.ST:6 - Bias-Annotation
+
+Work that nobody takes up can disappear from a record of contributions. Look for the unfinished work itself, including work no one has marked.
+
+### A.6.CO.ST:7 - Conformance Checklist
+
+* Can a contributor find and carry out the next operation from what will actually remain?
+* Can the local choices still finish the work together, including after delay, overlap or abandonment?
+* What makes a further contribution happen while it is needed?
+
+### A.6.CO.ST:8 - Common Anti-Patterns and How to Avoid Them
+
+**Mistake: assume the last change is a request.** Find what still needs doing. An unintentional trace may help, and a deliberate invitation may be obsolete.
+
+**Mistake: give everyone a view of the work and assume everyone knows.** Establish who will encounter the change and who must [learn what happened](https://fpf.tools/A.6.CO.AL:4).
+
+### A.6.CO.ST:9 - Consequences
+
+The work can guide contributors who never meet. Keeping a way to resume can constrain the order of changes or require preserving more than the finished result.
+
+### A.6.CO.ST:10 - Rationale
+
+The same change alters both what others can do and what they can discover. Working backwards establishes what must survive. Working forwards with local observations reveals which of those continuations people or machines can actually bring about.
+
+### A.6.CO.ST:11 - SoTA-Echoing
+
+[Heylighen on stigmergy](https://www.sciencedirect.com/science/article/pii/S1389041715000327) and [Burgess on exterior memory, §VI.A](https://arxiv.org/html/2604.10505v1) explain coordination through the environment. A trace need not carry a commitment by its maker. In [TERMES, pp. 756–757](https://ssr.princeton.edu/sites/g/files/toruqf2946/files/documents/science2014-termes.pdf#page=3), Werfel, Petersen and Nagpal derive constraints on local construction from the shape to be built and the robots’ movements. The backwards test in §4.1 applies to the stated class of jobs, not just to their construction rules.
+
+[Zheng, Mai, Yan and Nickerson](https://www.jmis-web.org/articles/1636) distinguish collective modification and excitation in Wikipedia. Their observations link clustering of contributions to participation and quality. Testing an intervention on access or visibility requires further grounds (§4.4).
+
+### A.6.CO.ST:12 - Relations
+
+[Design cooperation](https://fpf.tools/A.6.CO:4) when you can also change what contributors offer and accept. [Keep a shared way of working available](https://fpf.tools/C.36.RP:4.6.1) when participants change.
+
+### A.6.CO.ST:End
+
+## A.6.CO.FIX - Make Local Corrections Work Together
+
+**Type:** Method
+**Status:** Draft
+
+### A.6.CO.FIX:1 - Problem frame
+
+Different agents keep restoring conditions on which others depend. Each may be able to finish its own correction in one go. You need to know what will happen when all keep doing so.
+
+### A.6.CO.FIX:2 - Problem
+
+Which local rules will bring the shared result into use and keep it there? If the rules interfere, what has to change?
+
+### A.6.CO.FIX:3 - Forces
+
+A later correction can recreate an earlier fault. Everybody can take turns and still miss the moment at which their intervention would help. Everyone may stop correcting while the result remains unusable.
+
+### A.6.CO.FIX:4 - Solution
+
+Find out **what each agent would set right** and what would prompt it to act. Would a result that satisfied them all be usable? Try the repairs on one another’s results. Where a reason to intervene returns, follow the whole sequence. Which intervention must actually take effect, and while which conditions still hold?
+
+#### A.6.CO.FIX:4.1 - What would count as recovery?
+
+From the use of the shared result, establish which conditions must hold together, what must never be interrupted and what may wait. Must the agents reach a usable condition once, stay within a usable range, stop making changes or agree on a particular outcome? Check each requested property. Stable service can require continuing changes.
+
+For each agent find what it examines, when it reads it, what would satisfy it, and what it can actually change. Get the effect from the procedure, permissions and observed work. A rule may merely report a deviation. Include any effect on service during a change. Keep pending changes and the readings that prompted them whenever they affect what can happen next. Include any new disturbance that must be tolerated during recovery. State when you may assume the disturbance has ceased.
+
+If all local conditions have to hold together, try to meet them together with the conditions of use. Where they conflict, isolate the incompatible contributions. Change the local targets, separate what each may alter or renegotiate the result. Merely changing turn order cannot make incompatible conditions hold together.
+
+#### A.6.CO.FIX:4.2 - Which correction can undo which?
+
+Start wherever an agent can change something another uses, including the sign by which the other recognises success. Apply the first change. What will the next agent now see and do? Can a decision taken before the change still take effect? Compare the opposite order and any actual overlap. If reading and writing can be separated, [treat them as separate steps](https://fpf.tools/A.3.3.TR:4.1). Follow the changes until the agents can stop, the promised recovery occurs or an earlier situation recurs. Look also for an unusable result nobody will correct.
+
+Two shortcuts can justify a design. Use the one for which you can establish the premises.
+
+* **Repetition and order.** On a range the actions cannot leave, let each act determine the next state from the current one. Check over that range that doing each twice gives the same state as doing it once, and that exchanging any two consecutive acts leaves their joint result unchanged. With finitely many such rules and no other changes, once every rule has run, none can change the result. Move a new application next to its earlier occurrence and drop the repetition. The same argument gives the same result for all covering orders **from the same start**. Check that result against the use and check intermediate effects separately.
+* **Progress even when order matters.** In a finite range, try to rank situations so every permitted change moves strictly forward. To find such a ranking, repeatedly remove the situations with no remaining incoming change, putting each batch before the next. If any remain, following predecessors among them must repeat a situation. There is a cycle of changes. If none remain, the ordering bounds the number of changes. Check what can happen without a change and where the work can come to rest. When agents choose what improves their own position, use the improvements they can actually make. A move chosen from an old reading may no longer improve anything.
+
+These are sufficient arguments under their conditions. Failure to exchange two acts need not prevent recovery. Even a cycle need not be sustainable under the actual rules for taking turns.
+
+#### A.6.CO.FIX:4.3 - Can the corrections keep missing their opportunity?
+
+Start with the [possible changes and stops](https://fpf.tools/C.31:4.1.1) from §4.2. A sequence that restores the result tells you what to arrange. To rely on autonomous restoration, ask **which failures to restore are still permitted**. A constraint on turn order counts only if it is secured. A limit on waiting needs its own grounds.
+
+For this test take a finite set of states and rules. Include enough of the past in each state to determine all possible next steps. Suppose every rule can be called at any time, even when it does nothing. Each call makes one step. Every rule must be called infinitely often on an endless run and there are no other restrictions on order. Include all outcomes of the calls and keep the rule name on every step. Assume every infinite path of such steps that meets the call rule is possible. A separate assurance that failures stop after some finite but unknown number of calls would change this assumption.
+
+1. From the allowed starts follow all paths until they reach the required condition. Keep the states reached **without** meeting it and the steps between them. Exclude any permitted final stop there before claiming recovery.
+2. Group these states by mutual reachability along the retained steps. In any one such group, can you find a step staying inside for **each** rule? Count a call that leaves the state unchanged.
+3. If so, take one such step for each rule and connect them within the group into a round trip. Repeating it gives every rule a turn and never restores the result. Conversely, an endless failure eventually visits only states it visits infinitely often. They can reach one another, and each rule takes a step among them. Thus finding no such group rules out endless failure on these terms.
+
+If instead only continuously enabled rules must eventually run, look for a group containing a cycle. For each rule require either an internal step or a state in the group where the rule is disabled **in the original work**. Having only steps out to success is not being disabled. Connect the steps and visits, including the cycle, as before. Repeated disablement excuses an omitted rule under this weaker condition. This test does not apply if even a fleeting but recurring opportunity must be taken.
+
+#### A.6.CO.FIX:4.4 - Change the interaction that sustained the failure
+
+Use the failed run. Where does a repair create another fault, or where is a useful opportunity lost? Try keeping one agent from overwriting the other’s contribution, requiring a current reading before acting, or letting the necessary repair finish before another can remove its occasion. Establish who can recognise that occasion and secure that order. If no one can, change the information, combine the changes or redesign the contributions.
+
+Recheck the new stops and returns, including work already in progress at the switch. To stay within a range, check every permitted next step from each reachable state in it. To agree on an outcome, compare the possible outcomes on the distinctions that matter to the recipient. To promise a time, include delays between calls as well as the [duration of the changes](https://fpf.tools/C.39:4.3.4.17).
+
+### A.6.CO.FIX:5 - Archetypal Grounding
+
+#### A.6.CO.FIX:5.1 - Three correctors that all get a turn
+
+One service restores a work item from a holding area to an active queue. A second returns an unreviewed item to holding. A reviewer can clear the item only while it is active. Each operation, repeated immediately, makes no further change. Clearance ends the work. Nothing else moves the item.
+
+From holding, run the first, the second, then the reviewer. The item is back in holding and the reviewer finds nothing. All three can keep taking turns. In §4.3 the two locations form one group. The reviewer’s call in holding supplies the third internal step. Requiring equally many calls solves nothing.
+
+If the agents may change the return rule, require review to finish in the active queue before a return. The agent that can return the item needs evidence of clearance or must be prevented from acting early. If a previous return is already in flight, first ensure it cannot reverse clearance. With those conditions and recurring calls, review now succeeds. A particular review time still needs a bound on waiting.
+
+#### A.6.CO.FIX:5.2 - Choosing which copy to use
+
+Two editions each carry one of two dates. Each editor copies the date from the other edition on seeing a difference. With fresh reads and one editor at a time, either first act brings agreement, but which date wins depends on who goes first. If both read before either writes, they can swap dates and repeat. If only agreement matters, making each comparison and change indivisible can suffice. If the date must be the one in the signed decision, first establish it from that decision and restore it wherever it differs.
+
+### A.6.CO.FIX:6 - Bias-Annotation
+
+An observation taken only after an agent finishes may miss a failure during the repair. Count service interruptions and unsuccessful attempts even if the final condition is right.
+
+### A.6.CO.FIX:7 - Conformance Checklist
+
+* What can trigger each intervention and what can it change, including after a delay?
+* What excludes unwanted stops and indefinitely repeated failures under the actual terms of participation?
+* Does the resulting behaviour meet the promised use during and after recovery?
+
+### A.6.CO.FIX:8 - Common Anti-Patterns and How to Avoid Them
+
+**Mistake: test each repair twice and accept the combination.** Try the repairs between one another’s readings and changes.
+
+**Mistake: rely on a turn to ensure an opportunity.** Find out whether the reason to intervene will still be there when that turn comes.
+
+### A.6.CO.FIX:9 - Consequences
+
+Independent corrections can remain independent where their interactions permit it. Giving one repair priority may require new observations, authority or time from another participant.
+
+### A.6.CO.FIX:10 - Rationale
+
+A remedy can be its own stopping condition and someone else’s reason to start again. The order in which agents act matters through what they can still observe and change. Checking the permitted returns shows which order or change of responsibility the agents actually need.
+
+### A.6.CO.FIX:11 - SoTA-Echoing
+
+[Burgess, §VI.H, (60)–(61)](https://arxiv.org/html/2604.10505v1) treats restoration to a desired state. His [Theorems 2 and 4](https://markburgess.org/papers/immune.pdf#page=10) distinguish failure of composition and convergence of self-ordering operations. [Couch and Sun, pp. 3–7](https://www.cs.tufts.edu/~couch/publications/dsom-03.pdf#page=3) study the algebra of repair actions. The proof by exchanging acts in §4.2 gives a sufficient condition for a single round. Determine what the policy actually does: [CFEngine’s action policy](https://docs.cfengine.com/docs/lts/reference/promise-types/) can call for a warning alone.
+
+[Monderer and Shapley, Lemmas 2.3 and 2.5](https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf#page=5) connect termination of every path of strict unilateral improvement in a finite game to a generalised ordinal potential. [Apt and Simon](https://arxiv.org/pdf/1206.0130) examine games with *some* such path to equilibrium from each start. The distinction matters when agents choose for themselves. [Dijkstra’s self-stabilisation](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html) allows continuing work in legitimate states. Section 4.3 derives the test for the stated turn rules, which need not be those of these systems.
+
+### A.6.CO.FIX:12 - Relations
+
+Use [A.6.CO](https://fpf.tools/A.6.CO:4) to change what agents undertake and [CMP.14](https://fpf.tools/CMP.14:4.5) for the interaction of concurrent computations. For control when disturbance continues, [connect observation, choice and action](https://fpf.tools/C.43:4).
+
+### A.6.CO.FIX:End
+
+## A.6.CO.RE - Decide What to Rely On and What to Check
+
+**Type:** Method
+**Status:** Draft
+
+### A.6.CO.RE:1 - Problem frame
+
+An agent has a record of keeping a promise. You could count on that agent, inspect the contribution, keep a substitute ready or arrange the work differently. The record came from work done under the old arrangements. If no undertaking is known, [find what the conduct alone supports](https://fpf.tools/A.13.IP:4) before judging performance against a promise.
+
+### A.6.CO.RE:2 - Problem
+
+Which reliance is warranted for the next use? What would you lose by dispensing with a check, even when the last checks changed no decision?
+
+### A.6.CO.RE:3 - Forces
+
+Success can conceal a failing contribution if someone else made good the loss. Highly regarded sources can all be passing on the same report. A check can affect what it measures.
+
+### A.6.CO.RE:4 - Solution
+
+Start where you would act differently if the contribution failed. What must this agent supply, on which occasions, for whose use? What could still be done if it failed, by whom and until when? Work back to the evidence for this particular reliance. Then take away the proposed check or substitute in the account of how the work succeeds. What else changes?
+
+#### A.6.CO.RE:4.1 - What did the record establish?
+
+Recover the occasions **before** selection by the provider, recipient or observer. Use the conditions of the undertaking to decide which count. For each, connect the offer, provision, uptake, other help, result and record that belong together. Follow each occasion through its own period for performance, allowing for results still to come. Who would notice a failure? Could they classify and report it? Would the record survive that very failure? [What does the reading establish](https://fpf.tools/SYSE.36:4.2)? [Where could the observation itself be lost](https://fpf.tools/SYSE.36:4.3)?
+
+Separate three judgements. Did the operation succeed? Did the agent do what it undertook? Was the observer in a position to tell? Success with a substitute may settle the first and even the second if substitution was allowed. It need not show that the operation could succeed without help. Distinguish an absent record from a known failure and from an occasion on which nothing was due. For a fixed total of eligible occasions, count known successes, then add every unresolved occasion for an upper limit. [Use any further joint constraints](https://fpf.tools/SYSE.36:4.6) before asking for more evidence.
+
+Follow each recommendation back to the original observations. Can you rely on the observer to judge **this kind of performance**, on the intermediary to relay that judgement, and on the provider to perform? Test these separately. Repeated reports of one event give no additional trials of the provider. [Check for common sources of error](https://fpf.tools/RMP.7:4.4).
+
+A ranking can help decide whom to examine first. It can omit the very scale needed to dispense with a substitute. Suppose each agent receives the sum of others’ ratings of it, weighted by their own standing, with the standings normalised to sum to one. Halve every rating. The weighted sums halve too, so normalising can leave every standing unchanged. Go back to the performance and its conditions for a judgement of sufficiency.
+
+#### A.6.CO.RE:4.2 - What carries over to the next use?
+
+Compare the old and proposed work where the agent chooses, acts and receives help. What differences can change performance, or change whether it will be recognised? Compare like occasions for each relevant difference. Where only observation changed, can you judge the same work by both procedures? Where selection, preparation or help changed, [go back before the first effect](https://fpf.tools/C.46:4.2). Merely deleting the occasions on which help was given can discard precisely the work at risk.
+
+If only the mix changes, divide the new occasions into disjoint kinds covering them all. For each kind multiply its share **among the new occasions** by the chance of success on that kind. Add the products: each product counts that kind’s successes as a share of the whole. If the new mix comes from selecting cases in an earlier population, the chance of selection **within** a kind is not that kind’s share among those selected. Multiply each original share by the chance of selection within that kind. Divide each product by their sum to get the new shares. If the sum is zero, there is no selected population to assess. Check for selection on success even within a kind. Transfer a rate only where the conditions supporting it hold. If you have limits, weight the lower and upper limits separately. Leave an unsupported chance between zero and one. Shared constraints can narrow the resulting range.
+
+If outcomes matter differently, compare consequences within each kind before combining. Can you tell the kind and choose provision in time? If so, compare that policy with selecting one provider for the whole mix. [Charge for obtaining and using the distinction](https://fpf.tools/A.6.CO:4.4).
+
+#### A.6.CO.RE:4.3 - Would changing the check change performance?
+
+Ask what saving, opportunity or other consequence an agent could obtain by changing its behaviour. Follow the difference forward. Who would notice, report, believe and respond? What would the acting agent then gain or lose, relative to performing? Is there a reason for each of the others to play their part? Repeat with the proposed arrangement, including what the agent would learn about it before deciding. To examine the [effect of checking](https://fpf.tools/C.28.CM:4.3), distinguish not being checked on one occasion from knowing in advance that no checks will be made.
+
+For a single later benefit of value b lost only if another encounter occurs and a response then takes effect, let w be the chance of that encounter and q the chance of an effective response **given** that encounter. If the chance of meeting stays the same and performance secures the benefit at that encounter, the expected loss from withholding is wqb. For an agent comparing expected payoffs, this one difference outweighs a saving c when wqb > c. Where reputation affects other partners, they may respond without another encounter with the original partner. [Compare actual continuations](https://fpf.tools/ECO.5:4.2), allowing for overlap. Do not multiply the chances of alternative routes as if both were necessary.
+
+#### A.6.CO.RE:4.4 - Decide how far to rely
+
+Keep any required check and reject arrangements that leave no permitted response to a failure the work must withstand. [Work back from that response](https://fpf.tools/C.26.3.OR:4.2) to what must become known in time. For discretionary checks compare the alternatives with and without the check, including its influence on conduct, recovery, evidence needed later and other work it displaces.
+
+**How often?** Suppose failures persist until detected, their timing is independent of a regular inspection schedule with uniform phase, and the next inspection always detects them. At frequency f the mean delay is half the interval, 1/(2f). At a constant failure rate r, cost k per inspection and loss c per undetected failure per unit time, with additive losses, the variable cost per unit time is kf + rc/(2f). For positive quantities the two terms have constant product, so the sum is least when they are equal: f = √(rc/(2k)). If recovery must finish within D of failure and needs a further time a after detection, the **longest** wait must fit D − a. With a < D require f ≥ 1/(D − a); take the larger frequency if free to choose it, otherwise compare admissible schedules. If checking changes r or a check may miss the failure, derive the delay and losses again.
+
+Where estimates remain open, compare the alternatives on the **same** possible circumstances. Can the unknown reverse the choice or put an obligation at risk? If so, seek [an observation that could settle that difference](https://fpf.tools/C.11.DUA:4.2.3), keep a fallback or limit the reliance. Reconsider when the work offered, accepted or observed changes.
+
+### A.6.CO.RE:5 - Archetypal Grounding
+
+#### A.6.CO.RE:5.1 - A switch without a decline in performance
+
+A provider succeeds with probabilities 1 and ½ on two kinds of work. An alternative succeeds with probability ¾ on either. All other consequences are equal. At a mix of four of the first kind to one of the second, the first provider gives 0.9 overall. At one to four it gives 0.6. With one choice for the new mix take the alternative. If the kind is known before assignment at no extra cost, use the first provider for the first kind and the alternative for the second. This gives 0.8 on the new mix.
+
+#### A.6.CO.RE:5.2 - A reserve that never seems necessary
+
+All 100 deliveries arrived on time. In 80 cases the courier’s own delivery is confirmed. A dispatcher could have sent a replacement on any of the other 20. The service met the arrival target. The courier could have made 80 to 100 timely deliveries. If the underlying question is whether to eliminate the dispatcher, establish also who arranged the routes for the 80 and what the courier knew about the protection. Knowing who drove the last leg cannot settle either question.
+
+### A.6.CO.RE:6 - Bias-Annotation
+
+Records kept to settle complaints may omit both successes and failures for which nobody could complain. A provider may also have been selected for unusually hard work. Return to the eligible occasions before comparing.
+
+### A.6.CO.RE:7 - Conformance Checklist
+
+* Whose performance, under what provision and help, did each observer assess?
+* What changes in the work and in the agents’ reasons to act if the proposed reliance replaces the old arrangement?
+* Can the remaining protection detect and remedy the relevant failures in time?
+
+### A.6.CO.RE:8 - Common Anti-Patterns and How to Avoid Them
+
+**Mistake: count endorsements as performances.** Trace their evidence. Distinct opinions can concern the same event.
+
+**Mistake: withdraw every check that never changed acceptance.** Establish whether the prospect of checking changed the work.
+
+### A.6.CO.RE:9 - Consequences
+
+You can change the mix of providers, the evidence to collect or the protection to retain without assigning anyone a single general level of trust.
+
+### A.6.CO.RE:10 - Rationale
+
+Reliance is a choice about future work. It can change both the behaviour on which the choice rested and which outcomes it will be possible to observe afterwards.
+
+### A.6.CO.RE:11 - SoTA-Echoing
+
+[Bergstra and Burgess, §§6–8 and Definition 7](https://arxiv.org/pdf/0912.4637#page=12) distinguish local trust in performance of a promise from reputation derived from others’ judgements. [Burgess, *Quantitative Promise Theory*, §§II–III](https://arxiv.org/html/2606.08552v1) makes assessment a local act. In §III.G, [PDF (51)](https://arxiv.org/pdf/2606.08552#page=14), HTML (53), marginalising over classes c within b requires their shares P(c | b), not the printed P(b | c). Section 4.2 derives the weights by counting within the population of interest.
+
+[Nowak, Fig. 3 and Table 1](https://people.bu.edu/msoren/Nowak.pdf#page=3), distinguishes direct and indirect reciprocity. A future encounter and a reputation reaching other partners can support different responses. Section 4.3 considers the distinct case in which a later encounter and an effective response are *both* needed. [Burgess on monitoring, §V.B (29)–(34)](https://arxiv.org/html/2604.10505v1) balances effort and value under a quadratic assumption. The optimum in §4.4 follows instead from an explicit cost of delayed discovery.
+
+### A.6.CO.RE:12 - Relations
+
+[A.6.CO](https://fpf.tools/A.6.CO:4) connects provision to use. [A.6.CO.AL](https://fpf.tools/A.6.CO.AL:4) designs the exchanges that let the relevant parties judge what has happened. [C.2.2](https://fpf.tools/C.2.2:4.3) examines dependence among sources of evidence.
+
+### A.6.CO.RE:End
 
 ## A.6.RO - Choose Which Reporting Options to Offer Together
 
@@ -32289,6 +33041,117 @@ The five characteristics are FPF engineering choices. A domain profile develops 
 
 ### A.13:End
 
+## A.13.IP - Infer an Agent’s Policy or Aim from Its Actions
+
+**Type:** Method
+**Status:** Draft
+
+### A.13.IP:1 - Problem frame
+
+You have seen an agent act. It may never have said what it was trying to do. You need to anticipate a response to changed circumstances, explain a past choice or decide what to offer.
+
+### A.13.IP:2 - Problem
+
+What can you infer about how the agent chooses or what it pursues? How could you distinguish explanations that predict the same conduct so far?
+
+### A.13.IP:3 - Forces
+
+Several aims can favour the same move. An option you can see may never have been open to the agent. The same aim can lead to opposite choices once the agent knows something new. A question about intentions can itself change what happens next.
+
+### A.13.IP:4 - Solution
+
+**What else could the agent have done?** Recover the choices from the agent’s position. Find different ways the observed action could have made sense, including ways that require no pursuit of the apparent aim. Change what those accounts depend on and work forward to the responses. Stop at the distinction your question actually needs.
+
+#### A.13.IP:4.1 - Whose choice was visible?
+
+Choose the occasion before the action became inevitable. [Who could change the course of events](https://fpf.tools/A.13:4.1)? Separate the agent’s proposal, another party’s selection, execution, the result and what you learnt about it. Follow the result back through possible substitutions. If the agent had no choice at that step, look earlier or elsewhere for the decision. You may still have learnt a constraint.
+
+Recover what the agent could do, what it could tell then, what it considered and what consequences it could anticipate. Include continuing as before, asking, waiting and declining where possible. For a group, find the local choices and how they combined. Compare agents acting on different information before assuming the group pursued one aim. Distinguish what an agent was allowed to do from what it could actually do.
+
+#### A.13.IP:4.2 - Construct rival accounts
+
+Ask what the chosen course could have secured or prevented that a live alternative could not. Include later opportunities that would have disappeared. Use the differences to propose aims. Then try to explain the same choice without each proposed aim. Could a different end favour it? Could a familiar procedure, a binding constraint, a mistaken expectation, an unnoticed alternative or another agent’s intervention produce it? Look also for occasions on which the action was possible but absent. [Recover the actual contenders](https://fpf.tools/C.40:4.8.4) rather than assigning a preference over everything on offer.
+
+For each account predict forward from the information and means available at the time. An agent following a routine may pursue no further aim. A **policy** here is a rule for responding to what the agent can distinguish, possibly using memory or choosing with stated probabilities. Would the proposed policy generate the observed sequence? If you propose an aim, show how pursuing it would lead to this policy. [What outcomes does the agent expect and which does it prefer](https://fpf.tools/C.43:4.7)? How does it compare immediate and later effects? What evidence supports its planning ability, effort and willingness to bear a cost?
+
+Keep the same rule across the occasions on which you claim it held. If it could change, find what could have prompted that change and compare with a fixed rule responding to changed conditions. Where different paths to the record remain possible, [carry them through the comparison](https://fpf.tools/C.16.IR:4.2). If no account fits, reconsider the alternatives, the record and the assumed way of choosing. Do not select a motive by default.
+
+#### A.13.IP:4.3 - How much does a choice reveal?
+
+**If the agent takes a best option.** For each observed choice compare its anticipated consequences with those of each rival actually considered. What relative importance of the consequences would make the chosen course at least as good? Keep only comparisons supported by the same account of what the agent believed. Where several choices would tie, apply any known way of breaking ties.
+
+For a common weighted sum of comparable scores, subtract each rival’s scores from the chosen scores. Weight the differences and require the sum to be nonnegative. Use the same weights in all those inequalities, with the restrictions warranted for that agent. Solve them together. With uncertain consideration sets, repeat for each jointly possible history and keep each fit with the history that permits it. A set of weights remains possible if it fits at least one history. With one strict order and no numerical scores, [test the ranking directly](https://fpf.tools/C.40:4.8.4).
+
+**If actions have probabilities.** For each account find how likely it makes the observed record, including any selection. For a finite set of paths, add the joint probabilities of each path and the record. Multiply the probability of each step by that of the next given what came before. For continuous observations use ranges or comparable densities. To [update relative support](https://fpf.tools/MMP.13:4), multiply each prior weight by its likelihood and divide by the sum of the products if finite and positive. Justify the initial weights and the model of observation. If two accounts give identical probabilities for all records the arrangement can produce, those observations cannot change their relative support. For an evolving hidden condition, [predict the next state before updating on the next reading](https://fpf.tools/A.3.3.PI:4.4) under the appropriate order of action and observation.
+
+**If an action buys a later opportunity.** How much of the attraction lies in the immediate reward and how much in the situation the action brings about? Even a complete rule for choosing can leave that split open. Suppose the agent maximises the expected discounted sum of bounded rewards. Keep the same feasible policies, expectations about transitions and rule for breaking ties. Check that the agent can still make exactly the same distinctions before each choice. A reward observed along the way can itself reveal which action to take.
+
+Let the discount factor be γ, between zero and one inclusive. Assign each situation s a bounded value h(s). On each move from s to t add h(s) − γh(t) to the immediate reward. In the discounted sum the intermediate terms cancel. After n steps the change is h(start) − γⁿh(end). Over an infinite future with γ < 1, the last term tends to zero. Then the same amount is added to every course from a common start. The best choices cannot tell these rewards apart. On a finite horizon, check whether the discounted final adjustment is the same across courses or compensate for it in the terminal value. Equal expected adjustments across policies suffice for comparison in expectation.
+
+#### A.13.IP:4.4 - Find the next informative occasion
+
+Where would the proposed explanations first favour different actions? Try changing the available alternative, what the agent can learn, the cost of acting or what can be obtained later. To distinguish what matters now from what matters later, look for a change in the later opportunity at the same immediate terms. Establish which other conditions, including the rule for valuing outcomes, could really stay fixed. Compute the possible responses again. If the same reassignment in §4.3 still works across all the proposed settings, optimal choices alone will not distinguish those rewards. Check what a change of reward would reveal both to the agent before the next move and to the observer interpreting the record. Will the difference survive substitution, selection and reporting? If [asking or intervening](https://fpf.tools/C.28.CM:4.6.2) could change the policy, separate what you can learn about the old one from what you can now make possible.
+
+When two accounts still allow a common response, observing it may leave both open. Work out which observations would exclude one, which would merely change their relative support and [which comparison is worth making](https://fpf.tools/C.11.DUA:4.2.3).
+
+#### A.13.IP:4.5 - How far can you go without knowing the aim?
+
+Put each remaining account in the proposed circumstances, not just the old ones. Include different responses where the agent could choose either way. A prediction is settled within the supported possibilities if at least one fits and all imply it. A common forecast need not identify the policy elsewhere, still less an intention. If the accounts predict different responses, can you [act on terms that work with any of them](https://fpf.tools/A.6.CO:4.2)? Otherwise seek a discriminating observation, arrange a fallback or ask the agent for an undertaking.
+
+If the aim itself matters, report which alternatives remain and what evidence would distinguish them. Repeated conduct is no declaration of intent. Establish [any commitment or duty](https://fpf.tools/A.2.8:4.2) on its own grounds. An answer obtained now can create a new undertaking without establishing the earlier motive.
+
+### A.13.IP:5 - Archetypal Grounding
+
+#### A.13.IP:5.1 - Why did the transporter take the detour?
+
+A transporter always takes the longer route. It avoids a rough stretch and ends near the charging point for the next run. The apparent preference for a smooth ride might also reflect the next assignment. Was the short route open to this vehicle? Did the planner know? A closure reported only to the planner could explain the entire record.
+
+Suppose both routes were known to be open. Under either proposed rule the detour is still predicted for the same next run. To separate the rules, look for a run on which charging afterwards is unnecessary and the same load still benefits from a smooth ride. The charging rule alone now favours the shorter route if travel costs matter. The other rule still favours the detour if avoiding rough travel is worth that cost. A dispatch override could make the recorded routes identical again. Examine the planner’s proposal before the override. None of these observations establishes a promise to protect a load.
+
+#### A.13.IP:5.2 - What does a choice of editions reveal?
+
+An editor values one additional verified source at an unknown number w of minutes of extra work. Suppose these are the only differences that matter and the editor minimises total time less w times the number of verified sources. The editor chose an edition with one extra source at two extra minutes, then used the quicker edition when the extra source would have cost five minutes. Suppose both alternatives were considered each time. Allowing ties, 2 ≤ w ≤ 5. In a new choice with the same valuation and both options considered, an extra source costing one minute will be taken. At three minutes either choice is possible.
+
+Now learn that the five-minute option was neither shown nor otherwise considered. The upper bound disappears. The one-minute prediction stands, but at six minutes either edition could now be chosen. Look for a comparison in which both editions really did compete under that same valuation. Choosing the quicker one when the extra source costs five minutes would rule out paying six. Taking the extra source at seven would imply taking it at six. A choice at six itself could be a tie.
+
+### A.13.IP:6 - Bias-Annotation
+
+A successful prediction can come from a mistaken account of what the agent knew. Look for a change in opportunity, not just more instances of the same response.
+
+### A.13.IP:7 - Conformance Checklist
+
+* Which alternatives and consequences were available to the agent at the decision?
+* What other rules, constraints or aims could generate the record, including how it was selected?
+* What can still be predicted, and which difference would call for another observation or arrangement?
+
+### A.13.IP:8 - Common Anti-Patterns and How to Avoid Them
+
+**Mistake: infer an aim from the achieved result.** Recover the choice, the anticipated effects and any intervention between choice and result.
+
+**Mistake: explain every departure by a change of mind.** First test the same policy on what the agent could then see and do.
+
+### A.13.IP:9 - Consequences
+
+You may be able to make a useful offer without knowing what motivates the recipient. An explanation that fits previous work can fail when an option appears for the first time.
+
+### A.13.IP:10 - Rationale
+
+Planning takes possible ends and available means to actions. Working backwards can give several combinations of ends and means. Their agreement about one action does not require agreement about the next.
+
+### A.13.IP:11 - SoTA-Echoing
+
+[Burgess, *Quantitative Promise Theory*, §§I and III.M–O](https://arxiv.org/html/2606.08552v1) asks what one can infer in the absence of a declared promise. We use the question without treating a fitted pattern of behaviour as evidence of a declaration. [Baker, Saxe and Tenenbaum, Fig. 1b and (1)](https://web.mit.edu/9.s915/www/classes/cognition2009.pdf#page=5) work back from actions to possible goals under probabilistic planning in a given environment. If the agent’s understanding of that environment is uncertain, it too needs grounds.
+
+[Jabbari et al., known constraints](https://proceedings.neurips.cc/paper/2016/file/ca8155f4d27f205953f9d3d7974bdd70-Paper.pdf#page=8), use inequalities from optimal choices to constrain a linear objective. Section 4.3 needs the comparisons, not their assumptions for bounding prediction mistakes. [Ng, Harada and Russell, Theorem 1](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/NgHaradaRussell-shaping-ICML1999.pdf) give the potential transformation used here with the sign of the potential reversed. [Xi-Ren Cao and Xianping Guo](https://doi.org/10.1109/TAC.2007.894520) show how observed rewards can inform choices when the agent cannot see the whole situation. Hence the check on information in §4.3.
+
+[Cao, Cohen and Szpruch, Theorems 1–2](https://arxiv.org/pdf/2106.03498#page=6) show how even a full policy can leave rewards undetermined and under what conditions two settings identify a common reward up to a constant in an entropy-regularised model. [Skalse and Abate](https://arxiv.org/abs/2411.15951) examine what survives an incorrect account of how rewards affect behaviour. A good fit alone does not justify that account.
+
+### A.13.IP:12 - Relations
+
+[C.28.CM](https://fpf.tools/C.28.CM:4.3) helps build alternative explanations. [MMP.16](https://fpf.tools/MMP.16:4) designs observations to distinguish models. [A.6.CO.RE](https://fpf.tools/A.6.CO.RE:4) asks how much to rely on another contribution, allowing for the effect of that reliance.
+
+### A.13.IP:End
+
 ## A.14 - Mereology: Components, Portions, Aspects & Phases
 > **Type:** Kernel mereology and part-whole relation discipline pattern
 > **Status:** Stable
@@ -44561,6 +45424,89 @@ The join lattice defines the aggregate for the complete effective check set. A p
 - `F.19` keeps the ordinary decision path visible before algebra, publication, and assurance extensions.
 
 ### A.21:End
+
+## A.21.AU - Put Authority Checks Where They Can Still Govern Action
+
+**Type:** Method
+**Status:** Draft
+
+### A.21.AU:1 - Problem frame
+
+**Use this when** deciding where to check authority, how long a finding can be relied on and what must happen if the basis changes. Start from the first act a change could affect.
+
+### A.21.AU:2 - Problem
+
+A current decision can arrive too late. A timely copy may no longer justify acting. How can the arrangement allow the exercise that is due and prevent the one that is excluded?
+
+### A.21.AU:3 - Forces
+
+The deciding party may lack local facts. Local performers may not see a withdrawal or another exercise. Requiring fresh clearance for every step may make a right unusable.
+
+### A.21.AU:4 - Solution
+
+#### A.21.AU:4.1 - Locate the last effective check
+
+Identify who would do what, for whom, on which object and under which rule. Establish [who can confer, limit or withdraw authority](https://fpf.tools/A.2.8.RT:4). If checking conditions cannot settle an exercise of discretion, obtain the required decision from its holder. Separate permission to decide, to check, to disclose the answer and to act.
+
+What has to be true at request, decision, start, each further use and completion? Include the effect of a change on work already authorised. Find the last point at which the responsible participant can still prevent, alter or safely interrupt the governed action. Work backwards through communication and execution to when the answer must be usable. For a continuing condition, repeat this for the first use a change could affect. If no response after learning of a change can arrive in time, alter how authority takes effect where empowered, protect the transition in advance or restrict the action.
+
+#### A.21.AU:4.2 - Construct the evidence available at that point
+
+For each decision maker, try two permitted histories requiring different conduct. Which fact, decision or order of events separates them? Which source can establish it? Can the participant learn it in time within the permitted disclosure? Try sending a narrower decision instead of the underlying facts. Include the action, parties, object version, conditions and period necessary to apply it without enlarging its scope.
+
+If the two histories still look alike, ask whether one permitted course meets all duties in both. Include waiting only if waiting itself is allowed and leaves enough time. Check all histories still indistinguishable together. If none share a course, provide an earlier distinction, move the decision or change the arrangement. A local copy of an old answer cannot resolve this. Where several parties choose, try their local rules together under [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4). One party may have to select the first alternative to cover a case it cannot distinguish while another must select the second. Check that the choices agree wherever agreement is required.
+
+#### A.21.AU:4.3 - Compare where to decide and how to keep the result usable
+
+- A common assessor can use the current facts. How many checks can proceed together? Can the answer become stale before effect? If necessary, make the decision and the governed transition one indivisible operation under the applicable rule.
+- A local assessor can act sooner. What evidence excludes an unseen change already in force? Establish an effective guarantee for the period of reliance, a way to determine current status with the required ordering, or limits on local action until confirmation. An expiry time alone does not exclude earlier revocation.
+- A shared assessment can establish a common premise. For each use, find which terms or events remain local. Reuse [one assessment](https://fpf.tools/OPS.11.2:4) only where its scope, validity and the rule permit it. If one exercise consumes an allowance, coordinate consumption or allocate distinct allowances before independent use.
+
+Test a withdrawal between assessment and effect, a delayed grant, loss of communication and the return of an old decision after a replacement. For each, establish what becomes effective first, which decisions can still be acted on and what must now be stopped, completed or remedied. A change that takes effect immediately cannot be enforced by occasional updates alone if an affected action could intervene.
+
+#### A.21.AU:4.4 - Check timely exercise as well as restraint
+
+Count arrivals needing distinct assessments, including retries, renewals and changes. Compare bursts with service times, concurrent capacity, the cost of coordinating assessors and the time left for delivery and action ([OPS.8](https://fpf.tools/OPS.8:4)). Try a legitimate urgent exercise behind other work. One policy can be evaluated by many assessors; many terminals may all wait for one decision maker. Check who can act if a decision is missing or contested.
+
+Supply the specific finding, scope and unresolved conditions to [A.21 §4.4](https://fpf.tools/A.21:4.4) where a gate applies. Check the actual action separately. If protected exercise cannot be made available in time, take that limit back to whoever can change the undertaking, the delegation, its proof or the means of exercise.
+
+### A.21.AU:5 - Archetypal Grounding
+
+Four theatres must each learn whether they may start a reading. All four requests arrive together. Each distinct decision takes two minutes. Delivery takes another minute, leaves assessors free and can proceed simultaneously for all four. Each answer must arrive within five minutes. One assessor, working serially, can deliver two answers by then. Two independent assessors with the same authority and full evidence can deliver all four at minutes three and five. One list of rules is compatible with either arrangement.
+
+If the same licence determination covers all four and the rules allow it, one assessment followed by simultaneous delivery may suffice. Now suppose the licence allows one reading in total. Every theatre can learn in time that the licence is valid and still be unable to start on that basis. Reserve the exercise for a specified theatre under a valid allocation, or have one decision settle which request consumes it. Check any obligation to the other theatres again.
+
+Return to the licence covering all four readings. Suppose withdrawal bars new starts but preserves readings already begun. A withdrawal after the common answer and before one start matters for that theatre. The others need evidence of when they began. If withdrawal also ends ongoing use, there must instead be a timely means to end it under the rule.
+
+### A.21.AU:6 - Bias-Annotation
+
+Fast decisions for frequent users can conceal the inability of an occasional holder to exercise or challenge a right. Include them in the timing test.
+
+### A.21.AU:7 - Conformance Checklist
+
+Which change can still reach which action? Who can establish its order relative to that action? What happens to the last legitimate request in a burst, to a second exercise and to work in progress?
+
+### A.21.AU:8 - Common Anti-Patterns and How to Avoid Them
+
+**Error: scale the copies.** Check which decisions can be taken independently. **Error: treat a gate result as a grant.** Establish the separate authority and any conditions still to be met.
+
+### A.21.AU:9 - Consequences
+
+Moving the decision can reduce disclosure or delay. It may require a different undertaking or a protected period of reliance, neither of which the checker can invent.
+
+### A.21.AU:10 - Rationale
+
+A timely rule must be executable with the evidence available while the decision can still govern the action. Histories requiring incompatible responses expose the missing evidence or control. Shared allowances also constrain combinations of locally permitted actions.
+
+### A.21.AU:11 - SoTA-Echoing
+
+[NIST SP 800-162](https://csrc.nist.gov/pubs/sp/800/162/upd2/final) concerns evaluation using attributes. [Park and Sandhu's UCON model](https://profsandhu.com/cs5323_s17/UCON-2004.pdf) addresses continuing decisions and changing attributes. [Pang et al., Zanzibar](https://www.usenix.org/conference/atc19/presentation/pang), relate the order of authorisation decisions to changes in permissions and content. The practical comparison here includes the last time a holder could exercise the right. The distributed implementation is evidence for one design, not a universal requirement.
+
+### A.21.AU:12 - Relations
+
+Use [A.2.8.PER](https://fpf.tools/A.2.8.PER:4) to distinguish grant and exercise, [A.21 §4.5](https://fpf.tools/A.21:4.5) for gate decisions and [CONF.1](https://fpf.tools/CONF.1:4) when the evidence itself reveals something protected.
+
+### A.21.AU:End
 
 ## A.22 - Structure and Structural Views
 

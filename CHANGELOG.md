@@ -2,6 +2,40 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 28 December 2026 — What can people do together, and what must each still be able to decide?
+
+The [27 December edition](https://github.com/ailev/FPF/tree/b3afa1ddf451abe2dcc66e17bc6af88a787ced43) helped readers check what each practice contributed to joint work. This edition follows the consequences for participants when the work itself changes their opportunities, what others can learn about them or which promises they can keep.
+
+### Keep doing what matters
+
+Someone can complete a demanding activity by giving up everything else that day. Alongside the earlier work on learning and somatic change, [Health and Life Participation](DPFs/HEALTH-AND-LIFE-PARTICIPATION-DPF.md) starts with what the person wants to keep doing, regain or learn. Compare changes to the task, support, exposure and recovery, including development in the absence of illness. Check what else the person can still do.
+
+A successful intervention can remove the occasion on which you would have observed the outcome. [HLP.3](https://fpf.tools/HLP.3) shows how to bound what happened among everyone concerned. The bounds can settle one decision while a second question remains open. Check what evidence you may obtain and what contact people have agreed to.
+
+### Protect what the work reveals
+
+The earlier accounts of permission and access help with deciding who may see a record. [Confidentiality Design](DPFs/CONFIDENTIALITY-DESIGN-DPF.md) also asks what a refusal, a change of route or the choice of helper tells each observer when combined with what they already knew. Try changing how the work is done while preserving its purpose. Recheck what former participants can still infer or do after a handover or an exit, even when nobody takes over.
+
+Use [A.2.8.RT](https://fpf.tools/A.2.8.RT) to distinguish who may act, who can require action and who has the power to change those relations. [A.21.AU](https://fpf.tools/A.21.AU) shows where to check authority when a permission can change between the request and its effect. Test whether a permitted action can still happen in time as well as whether an excluded one can be stopped.
+
+### Decide which promises to build on
+
+The Library already distinguished offering a contribution from using it. The new [cooperation methods](https://fpf.tools/A.6.CO) develop the implications of Promise Theory for choices participants retain. Advice may correct some mistakes and displace good decisions. Find out who could tell these cases apart before choosing. Compare what each possible distinction would be worth.
+
+* [Design a group offer or an intermediary](https://fpf.tools/A.6.CO.NET) that preserves the recipient’s promised choices. [Compare what the parties can establish](https://fpf.tools/A.6.CO.AL) when each sees different events. Even matching accounts can miss the same event.
+* [Coordinate through the work itself](https://fpf.tools/A.6.CO.ST) when a change can both enable the next step and draw attention to it. [Check interacting corrections](https://fpf.tools/A.6.CO.FIX) for a possible endless cycle even when every individual repair succeeds.
+* [Decide how much to rely on a provider](https://fpf.tools/A.6.CO.RE) when help from a substitute can hide failures. If all you have is observed behaviour, [A.13.IP](https://fpf.tools/A.13.IP) separates predicting the next action from identifying the agent’s aim.
+
+### Revisit an engineering service that already works
+
+The [Systems Engineering book](DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) already connected an offer with the engineering work needed to deliver it. Six revised methods make it easier to see which conclusions still hold after a change.
+
+* From a working delivery, [develop the offer and provider arrangement](https://fpf.tools/SYSE.8) and [decide how to obtain the engineering contribution](https://fpf.tools/SYSE.24). One feasible arrangement can answer a feasibility question. Compare alternatives when a choice is due. Carry out the chosen work when commissioned and authorised.
+* After successful trials, [identify what the platform contributes across tasks](https://fpf.tools/SYSE.12) and [check which configurations a correction covers](https://fpf.tools/SYSE.13). Revisit the evidence when a component or service changes.
+* [Test what the practitioner can still choose and accomplish](https://fpf.tools/SYSE.25). [Check support across the promised uses](https://fpf.tools/SYSE.26), including cases the provider cannot distinguish in time. Recognising an unsupported case can trigger recovery. It cannot supply missing equipment.
+
+[ADM.9](https://fpf.tools/ADM.9) now makes the link to [SYSE.26](https://fpf.tools/SYSE.26:4.3) more precise. If a reply goes missing, account for effects that have happened or might still occur before repeating the request. Protection against a second effect can leave the outcome of the first attempt unknown. Check permission to repeat and any duty to establish that outcome separately.
+
 ## 27 December 2026 — What can we do with the results of several practices?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/891e266e252832781c8ffc078cddff0eb0a77958) already helped readers combine results and test proposed solutions. The new [Library Reference](FPF-LIBRARY-REFERENCE.md) also starts from questions that cross fields. Look for what two practices need to distinguish, what each lets you do and what one practitioner needs from the other. A shared word can conceal a different operation. A single procedure can serve both practices only under the conditions that make it work for each.
