@@ -13,7 +13,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 # Table of Contents
 
-- [Architectural Reference](https://fpf.tools/CONF.Reference)
+- [Architectural Reference](https://fpf.tools/CONF/confidentiality-design-dpf-architectural-reference)
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |

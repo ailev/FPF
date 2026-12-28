@@ -2,6 +2,10 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 28 December 2026 — Open both Architectural References from the contents
+
+The contents of [Confidentiality Design](DPFs/CONFIDENTIALITY-DESIGN-DPF.md) and [Health and Life Participation](DPFs/HEALTH-AND-LIFE-PARTICIPATION-DPF.md) now open their full Architectural References on fpf.tools. In the [earlier edition](https://github.com/ailev/FPF/tree/01c1182fa9b52783640fa15300270bad8d2897c0) both links led to missing pages. The methods and their status are unchanged.
+
 ## 28 December 2026 — What can people do together, and what must each still be able to decide?
 
 The [27 December edition](https://github.com/ailev/FPF/tree/b3afa1ddf451abe2dcc66e17bc6af88a787ced43) helped readers check what each practice contributed to joint work. This edition follows the consequences for participants when the work itself changes their opportunities, what others can learn about them or which promises they can keep.

@@ -13,7 +13,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 # Table of Contents
 
-- [Architectural Reference](https://fpf.tools/HLP.Reference)
+- [Architectural Reference](https://fpf.tools/HLP/health-and-life-participation-dpf-architectural-reference)
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
