@@ -109,7 +109,7 @@ Work-related personal aims and mixed human–AI work are included. Clinical trea
 
 First, recover the governing decisions, the needs of those who use the result and the choices your mandate leaves open. To propose an aim, follow the recipient's next action to the condition it needs. Consider a change, preservation of an adequate condition, an inquiry into an unknown or acquisition of a capability according to what would help that action. GOALS.1 explains how to choose its scope and who may settle or change it. A hypothesis about the means remains revisable even when the purpose is stable.
 
-Second, construct evidence of achievement in GOALS.2. Asking how a result would be recognized often changes the proposed goal. “Resolve the refund problem” becomes an identified population of customers receiving their due refunds, together with the agreed treatment of genuine exceptions and continuing care of unfinished cases. An information page can help that work without being its completion criterion. A new observation is needed only if present evidence cannot support the decision it serves.
+Second, construct evidence of achievement in GOALS.2. Asking how a result would be recognized often changes the proposed goal. “Resolve the refund problem” becomes an identified population of customers receiving their due refunds, together with the agreed treatment of genuine exceptions and continuing care of unfinished cases. An information page can help that work without being its completion criterion. Meet any requirement for a new observation. Otherwise use existing evidence when it suffices for the finding or decision.
 
 Third, determine reliance and make the demands fit together. An ambition guides a worthwhile search beyond the current expectation. A forecast describes what is expected under stated conditions. The effective terms of a commitment establish what another participant may rely on. GOALS.3 compares new proposals with continuing service, existing duties and the available windows for shared work. A gap in provision changes the forecast and may require recovery or an authorized change. Apply the existing terms to what is already due.
 
@@ -153,7 +153,7 @@ Use the full methods below when the work raises their questions. Their results c
 | --- | --- | --- |
 | A useful operating aim and comparison | [OPS.21](<OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md>) develops the operating result, indicator, ambition and use. An adequate operating account can enter GOALS.3 or GOALS.4 directly. | Changed recipient, population, comparison or use of the aim. |
 | Current service, commitments, capacity, data and assessment | OPS.10, OPS.13, OPS.15, OPS.19 and OPS.22 in the same publication provide qualified capacity, effective commitments, decision-bearing observations, reconciled work and interpretation of performance. | A changed demand, promise, observation basis or resource that the goal relies on. |
-| Direction, inquiry and strategic signals | [STR](<STRATEGY-PRINCIPLES-FRAMEWORK.md>), especially STR.7 and STR.12, supplies a strategic choice, warranted inquiry or qualified signal. GOALS keeps that meaning in the selected aims and revisions. | A changed strategic premise or an inquiry no longer able to affect the decision. |
+| Direction, inquiry and strategic signals | [STR](<STRATEGY-PRINCIPLES-FRAMEWORK.md>), especially STR.7 and STR.12, supplies a strategic choice, an assessment of a proposed strategic trial or a qualified signal. GOALS keeps that meaning in the selected aims and revisions. | A changed strategic premise or a change in what the inquiry could establish for the claim or decision. |
 | Usable help and joint agreement | [LDR.1 and LDR.2](<LEADERSHIP-PRINCIPLES-FRAMEWORK.md>) supply the needed assistance and an agreement on a complete proposal. | Missing participation, contribution, authority or support. |
 | Personnel evidence and terms | [HRM.1–3](<HUMAN-RESOURCE-MANAGEMENT-PRINCIPLES-FRAMEWORK.md>) supply coherent work/people arrangements, assessment and remuneration/progression decisions. GOALS.8 gives them appropriate goal evidence. | Changed role, permitted data use, tools, attribution or reward rule. |
 | How a proposed incentive might change the work | [ECO.5 §4.2](https://fpf.tools/ECO.5:4.2) helps compare the terms of acting or declining. [MA.9 §§4.2–4.3](https://fpf.tools/MA.9:4.2) traces how using an account can affect a decision. Use these in GOALS.10 to distinguish what could be chosen from what the incentive actually changed. | Rebuild the comparison if offers, costs or what the chooser can see change. Revisit a claim about the response when its evidence or a rival explanation changes. |
@@ -290,7 +290,7 @@ Giving the performer room to choose can make a promise feasible. A recipient may
 
 #### GOALS.12:4.1 - Start with the reliance the work must support
 
-What will you do differently if you get the result, get only part of it or have to wait? When someone else will use it, ask them. What condition must hold for that use and when? Include what must stay as it is, for whom and for how long. If participants give different answers, find the action on which the difference matters. Use [GOALS.1 §4.2](https://fpf.tools/GOALS.1:4.2) to settle which claim each person is making.
+What will you do differently if you get the result, get only part of it or have to wait? When someone else will use it, ask them. What condition must hold for that use and when? Include what must stay as it is, for whom and for how long. If participants give different answers, find where the difference matters to the result, its grounds or the action. Use [GOALS.1 §4.2](https://fpf.tools/GOALS.1:4.2) to settle which claim each person is making.
 
 A forecast gives a reason to expect an outcome. A commitment can give someone grounds to build their own work around it. A shortfall against an ambition can justify trying something different even while the forecast holds and the obligations are being met. Take the commitments in force, including those outside the improvement effort, into the choice of means. For an inquiry, specify the question that a well-founded finding would help to settle. The answer may still be uncertain after competent work. Who needs the investigation, who needs a definite answer, and what could each do if the answer remained open?
 
@@ -445,16 +445,16 @@ Ask what would satisfy each participant and what they will do on the strength of
 | Ambition | A worthwhile outcome beyond or different from the present expectation. | Expose the gap and search for a feasible way, provision or narrower inquiry. |
 | Forecast | What is expected under stated present assumptions. | Keep the basis and uncertainty available; update them when evidence changes. |
 | Commitment | What another participant may rely on under an effective agreement or obligation. | For an existing duty, identify the operative terms and the event or decision that made them apply. Before making a new promise, establish the authority and provision it needs. |
-| Inquiry goal | The answer or discriminating knowledge needed for a decision. | Specify a question, adequate method and useful possible conclusions. |
+| Inquiry goal | The answer or distinction the recipient needs, including an explanation or grounds for a decision. | Specify a question, adequate method and useful possible conclusions. |
 | Learning goal | What the intended performer should become able to do in later work. | Identify the performance, allowed support and evidence; obtain the learning arrangement. |
 
-**Would a sound answer from someone else suffice?** For an inquiry, ask what the recipient could decide on a positive or negative finding. An adequate inquiry can leave the answer open. Would [a well-founded account of that uncertainty (GOALS.2 §4.4)](https://fpf.tools/GOALS.2:4.4) meet the agreed terms? If the intended performer must also learn to do the work, identify what they must be able to do later with the help they will have. Use [HCD.1 §4.1](https://fpf.tools/HCD.1:4.1) for human capability. Which undertakings cover the investigation or practice itself? Which extend to a discovery, mastery or delivery of the improvement? [See what a completed inquiry can leave open (§5)](#goals15---archetypal-grounding).
+**Would a sound answer from someone else suffice?** For an inquiry, ask what a positive or negative finding would establish and what the recipient could decide on that basis. An adequate inquiry can leave the answer open. Would [a well-founded account of that uncertainty (GOALS.2 §4.4)](https://fpf.tools/GOALS.2:4.4) meet the agreed terms? If the intended performer must also learn to do the work, identify what they must be able to do later with the help they will have. Use [HCD.1 §4.1](https://fpf.tools/HCD.1:4.1) for human capability. Which undertakings cover the investigation or practice itself? Which extend to a discovery, mastery or delivery of the improvement? [See what a completed inquiry can leave open (§5)](#goals15---archetypal-grounding).
 
 Compare the forecast with what is wanted and what is owed, on the same terms. A gap against the ambition gives a reason to seek a better way. For a threatened commitment, act under its terms, including any notice due. Continue to account for what is owed until a change takes effect. For a proposed commitment, secure the missing provision or change the offer before inviting reliance. Use [OPS.13 §4](https://fpf.tools/OPS.13:4) for the operating commitment and [OPS.21 §4](https://fpf.tools/OPS.21:4) for the target.
 
 #### GOALS.1:4.3 - Connect the goal to a possible next action
 
-Reason backward from the desired condition to the contribution needed next, and forward from available means to what they can produce. If a suitable method, capable provider and needed conditions are available, use them. If the way is missing, construct or obtain it through the subject practice and C.39. If better evidence could change what to do next, [compare an inquiry with acting on what you know, taking a reversible step or waiting (STR.7 §4.2)](https://fpf.tools/STR.7:4.2).
+Reason backward from the desired condition to the contribution needed next, and forward from available means to what they can produce. If a suitable method, capable provider and needed conditions are available, use them. If the way is missing, construct or obtain it through the subject practice and C.39. If further evidence could improve the conclusion or what to do next, compare an optional inquiry with using what you know, taking a reversible step or waiting. For a strategic trial, see [STR.7 §4.2](https://fpf.tools/STR.7:4.2).
 
 The immediate result may be a task, a request for a missing contribution, a bounded inquiry, a learning opportunity or a decision to keep an adequate condition under observation. A goal can be meaningful before a complete plan is known. Keep the next reliance proportionate to what is available: preserve a worthwhile aspiration while withholding the unsupported delivery promise.
 
@@ -483,7 +483,7 @@ The account favors explicit professional purposes that can be discussed with aff
 ### GOALS.1:7 - Conformance Checklist
 
 - Can the recipient and desired or maintained condition be identified?
-- Are the meanings of ambition, forecast, commitment, inquiry and learning clear where they change action?
+- Are the meanings of ambition, forecast, commitment, inquiry and learning clear where they affect the finding, its grounds or the action?
 - For a proposed aim, do its scope, horizon and grounds support the recipient's decision? Where action has also been entrusted, can it proceed under its actual conditions or has the missing contribution been identified?
 - Who may establish or change the purpose and the reliance on it? Which decisions leave a necessary contribution in someone else’s hands?
 
@@ -503,11 +503,11 @@ The method starts with result and reliance. It draws on general control and exis
 
 ### GOALS.1:11 - SoTA-Echoing
 
-In *Measure What Matters*, chapter 12 and Resource 1, Doerr distinguishes the response to an aspirational OKR from the response to a commitment. Use that distinction when it settles the question. The level of stretch depends on what is worth trying with the means available. A standard percentage cannot settle what others may rely on. In [“What Is a Learning OKR?”](https://www.whatmatters.com/faqs/learning-okr), Head and Panchadsaram describe an OKR for finding answers through inquiry. In §4.2 a learning goal concerns what the performer will become able to do. Use STR.7 for deciding whether to investigate, HCD.1 for what a person must learn to do and OPS.21 for an operating aim. Return to §4.2 if people rely on more than one of those results or disagree about which is due.
+In *Measure What Matters*, chapter 12 and Resource 1, Doerr distinguishes the response to an aspirational OKR from the response to a commitment. Use that distinction when it settles the question. The level of stretch depends on what is worth trying with the means available. A standard percentage cannot settle what others may rely on. In [“What Is a Learning OKR?”](https://www.whatmatters.com/faqs/learning-okr), Head and Panchadsaram describe an OKR for finding answers through inquiry. In §4.2 a learning goal concerns what the performer will become able to do. Use STR.7 to decide whether a proposed strategic trial is worthwhile. Use HCD.1 for what a person will need to do and OPS.21 for an operating aim. Before setting a learning target, compare that demand with what the person can already do under the intended conditions. Return to §4.2 if people rely on more than one of those results or disagree about which is due.
 
 ### GOALS.1:12 - Relations
 
-GOALS.2 receives the interpreted goal and constructs its achievement basis. GOALS.3 receives the stated reliance and resource needs. GOALS.4 revisits the interpretation when its grounds change. OPS.21 remains the full supplier for an ordinary operating aim; STR.7 supplies warranted inquiry and HCD supplies the human development construction.
+GOALS.2 receives the interpreted goal and constructs its achievement basis. GOALS.3 receives the stated reliance and resource needs. GOALS.4 revisits the interpretation when its grounds change. Use OPS.21 for an ordinary operating aim, STR.7 to assess a proposed strategic experiment and shape it if worthwhile, and HCD to design human development.
 
 ### GOALS.1:End
 
@@ -544,7 +544,7 @@ For each way of succeeding that the test must recognize, where could someone tel
 
 Could the same observations accompany both a success and a failure? If so, no rule using those observations alone can always tell which occurred. Work back from the difference in what the recipient could do or in what was owed. Where could you still observe the difference? A single admissible counterexample can expose a gap; to justify the test, explain what its evidence establishes across the cases it must cover ([OPS.21 §4.2](https://fpf.tools/OPS.21:4.2)).
 
-Use qualified existing data when it is adequate. If the missing distinction can change a decision, obtain the smallest suitable observation, subject judgement or inquiry. A new collection regime also requires usable access, effort and permitted use. Changing visibility, ranking or personnel use can change incentives and participation; examine those consequences when the proposed arrangement introduces them.
+Obtain any evidence required on specified terms. Use qualified existing data where sufficient. If a missing distinction matters to the finding or decision, seek the least burdensome adequate observation, subject judgement or inquiry. A new collection regime also requires usable access, effort and permitted use. Changing visibility, ranking or personnel use can change incentives and participation; examine those consequences when the proposed arrangement introduces them.
 
 For a numerical criterion, define what is counted or measured, in what units and over what period. For a proportion, define the eligible cases, count them once in the denominator and count those that qualify in the numerator. With no eligible cases, the proportion is undefined. A qualitative criterion needs an inspectable result and competent grounds for judgement. Where decisive evidence remains unavailable, state what is established and what remains open.
 
@@ -673,11 +673,11 @@ Combine demands at the times the means must be available. Include preparation, c
 
 Compare continuing as planned with changes in scope, sequence, method, provider, support or commitment. What does each preserve or displace, and who bears any shift in burden or risk? For known demands, one workable schedule can establish feasibility for those demands. Fit the contributions to their windows with the necessary permissions, dependencies and capacity in place. Check who can make the first move.
 
-**What if someone can choose later?** Establish which combinations the parties can still choose, when each decision is due and what each participant can know by then. What must they prepare or reserve before they learn the choice? Find [one way to allocate the work (OPS.13 §4.4)](https://fpf.tools/OPS.13:4.4) that honors every permitted combination. When a participant has to act, the same move must work across all situations that participant cannot yet tell apart. Separate schedules can demand incompatible early moves ([§5](#goals35---archetypal-grounding)). If so, try securing information earlier, changing the provision or negotiating different rights of choice.
+**What if someone can choose later?** Establish which combinations the parties can still choose, when each decision is due and what each participant can know by then. What must they prepare or reserve before they learn the choice? For a guarantee, find [one way to allocate the work (OPS.13 §4.4)](https://fpf.tools/OPS.13:4.4) that honors every permitted combination. For a promised proportion or probability, test the proposed allocation against that condition and any individual guarantees ([OPS.13 §4.3](https://fpf.tools/OPS.13:4.3)). When a participant has to act, use the same rule wherever that participant has the same information. Check whether it meets the promise. Separate schedules can demand incompatible early moves ([§5](#goals35---archetypal-grounding)). If so, try securing information earlier, changing the provision or negotiating different rights of choice.
 
 Keep binding conditions in force and compare the remaining options on what matters to those entitled to decide. Use a weighted score only where the trade-offs and evidence justify it.
 
-Choose a set whose demands fit; a fixed number of goals cannot tell you how much to start. Include the effort agreed for an aspiration even where its outcome is uncertain. What will become of the work you set aside? Identify when to reconsider it and what it costs to keep the option open. If a short inquiry could change the priority, compare its attainable benefit and full cost through C.11.DUA. Use an adequate present answer when further inquiry would not change the choice.
+Choose a set whose demands fit; a fixed number of goals cannot tell you how much to start. Include the effort agreed for an aspiration even where its outcome is uncertain. What will become of the work you set aside? Identify when to reconsider it and what it costs to keep the option open. Carry out required checks. If an optional inquiry could change the priority or the grounds needed for it, compare its attainable benefit and full cost through C.11.DUA. Stop when the available evidence establishes the priority and its required grounds.
 
 #### GOALS.3:4.4 - Obtain the agreement that makes work possible
 
@@ -711,7 +711,7 @@ The comparison can favor visible billable work over maintenance, care, recovery 
 
 - Does the comparison include current commitments and service that can change the choice?
 - Do the dependencies identify the contributions and conditions the proposed work requires? For a claim about past execution, what establishes the contributions actually made?
-- For the agreed requests, can the participants start and fit the necessary uses, observations and reservations into the time available? For a promise covering later choices, who can allocate the work using the information available then, and does their arrangement meet every combination covered by that promise?
+- For the agreed requests, can the participants start and fit the necessary uses, observations and reservations into the time available? For a promise covering later choices, who can allocate the work using the information available then, and does their arrangement meet the terms of the promise, including every guaranteed combination?
 - For advice, are the feasibility and remaining decisions clear? For an effective undertaking, do the operative terms and actual decisions supply the required authority and reliance?
 - Are displaced, deferred and unresolved contributions still intelligible to their recipients?
 
@@ -725,7 +725,7 @@ The comparison can favor visible billable work over maintenance, care, recovery 
 
 ### GOALS.3:9 - Consequences
 
-The chosen goals can direct work together, and participants can see what has been declined or left conditional. Negotiation may reduce the visible ambition or uncover a new way to obtain it. Maintaining an accurate shared account has a cost; retain only dependencies that can change reliance or action.
+The chosen goals can direct work together, and participants can see what has been declined or left conditional. Negotiation may reduce the visible ambition or uncover a new way to obtain it. Maintaining an accurate shared account has a cost; retain the dependencies needed for action, reliance or an account you owe.
 
 ### GOALS.3:10 - Architectural Rationale
 
@@ -918,13 +918,13 @@ Use CFR—conversations, feedback and recognition—to make help, learning and c
 
 #### GOALS.5:4.6 - Close the period and decide what follows
 
-At the useful end or review horizon, interpret the results under the agreed criteria. Keep the mode, starting conditions, changes, assistance and remaining work visible. A numerical score may summarize a defined comparison. Use written interpretation when the score hides an important condition; do not average away a required failure. Self-assessment can recover context and explanations, while the claim still needs its evidence.
+At the useful end or review horizon, interpret the results under the agreed criteria. Keep the mode, starting conditions, changes, assistance and remaining work visible. A numerical score may summarize a defined comparison. Use written interpretation when the score hides an important condition; check any mandatory condition that the average could conceal. Self-assessment can recover context and explanations, while the claim still needs its evidence.
 
 State what the group achieved on the agreed basis. If the commission also asks what someone learned, how to continue or whether to make a personnel decision, establish each conclusion on its own grounds. A worthwhile unresolved goal can continue under a sufficient existing arrangement. Agree a change when the terms or the evidence call for it. Retire an obsolete goal or choose a new direction where warranted. A low score alone does not authorize carryover. Notify affected recipients when a goal or commitment ends.
 
 Examine the practice itself. What recurring result did the participants need, and what shows whether they obtained it? If they meant to improve an existing arrangement, what changed in the difficulty that led to the redesign? Account for data production, preparation, participants’ time and support, including earlier reports or meetings that actually ceased. Use GOALS.9 when capability or organizational conditions need repair. A complete replacement is justified only when the alternative preserves the functions still needed.
 
-Recognition identifies where goal display has separated from joint action. Assurance requires the actual definitions, provider agreements, evidence and decisions behind the claimed results, with stronger inquiry only for stronger effect or reliability claims.
+Recognition identifies where goal display has separated from joint action. Assurance requires the actual definitions, provider agreements, evidence and decisions behind the claimed results, with further inquiry as required by the claim or the terms of the assessment.
 
 ### GOALS.5:5 - Archetypal Grounding
 
@@ -1493,7 +1493,7 @@ Which choices in this conflict belong to the customer, the performer and the per
 
 Compare repairs on the same obligations and available means. Rebuild the alternatives, what each can deliver and what can be selected, including the cost of distinguishing them. Who will provide the new information or take over the displaced work? Keep the existing acceptance test where it still answers its question. Recheck it if selection can now change who gets counted or how the evidence is produced. Return the warranted use, conditions and remaining limits to whoever can decide. For implementation, secure the necessary decisions and provision and follow the change into use.
 
-**What actually changed?** Recover what was offered, what the chooser knew, what was chosen and who got the result. Ask what could otherwise explain the change, including a different mix of work or access to help ([MA.9 §4.3](https://fpf.tools/MA.9:4.3), [OPS.22 §4.3](https://fpf.tools/OPS.22:4.3)). To credit the assessment with a change, establish how its use made the difference against a supported alternative. Rescoring completed work cannot recover what an earlier rule kept out ([E.23 §4.1a](https://fpf.tools/E.23:4.1a)). Seek the missing evidence when it can change the decision. Otherwise keep the conclusion conditional.
+**What actually changed?** Recover what was offered, what the chooser knew, what was chosen and who got the result. Ask what could otherwise explain the change, including a different mix of work or access to help ([MA.9 §4.3](https://fpf.tools/MA.9:4.3), [OPS.22 §4.3](https://fpf.tools/OPS.22:4.3)). To credit the assessment with a change, establish how its use made the difference against a supported alternative. Rescoring completed work cannot recover what an earlier rule kept out ([E.23 §4.1a](https://fpf.tools/E.23:4.1a)). Obtain the evidence required for the inquiry. Weigh any further search against what it could add to the explanation or decision. Keep the conclusion conditional where the evidence leaves alternatives open.
 
 ### GOALS.10:5 - Archetypal Grounding
 

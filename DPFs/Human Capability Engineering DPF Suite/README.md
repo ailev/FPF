@@ -21,7 +21,7 @@ Framework and method links open readable text on fpf.tools or Markdown sources i
 | How can I teach someone to use a general idea in their own project? | [Show how the idea directs a question in the language of the work (HCD.6.1:4.2.1)](https://fpf.tools/HCD.6.1:4.2.1). To assess their own choice, [distinguish what they selected from what a cue supplied (HCD.12:4.3)](https://fpf.tools/HCD.12:4.3). |
 | The explanation is ready. What should learners try before they hear it? | [Choose what they could attempt or compare and how to use it in the explanation (HCD.6.2)](https://fpf.tools/HCD.6.2:4). |
 | How do explanation, varied experience and participation combine in learning? | [Connected learning cases (HCD.Application:10)](https://fpf.tools/HCD.Application:10), covering language, partnered movement, a clerk's work and an engineering team. |
-| Why does a familiar movement fail when bodily experience and voluntary regulation do not connect to the action? | [Model the bodily contribution to a movement (SOM.1)](https://fpf.tools/SOM.1). Suitable technique and physical conditions remain necessary. |
+| Why does a familiar movement fail? What can the performer feel and change, and what happens when they try? | [Model the bodily contribution to a movement (SOM.1)](https://fpf.tools/SOM.1). Suitable technique and physical conditions remain necessary. |
 
 Choose an entry by the work it will let you do. For example, a performance can settle whether to accept today’s result. To assign a person the next job, identify the actions they must take with the support they will have. To design practice, identify the action learners must perform, the choices entrusted to them and the conditions the work requires. A task with a fixed partner can be practised as given. If later work includes a change of partner or setting, establish what the learner must be able to adjust. When the result depends on several contributions, trace [how the participants’ actions work together (HCE.Reference:3)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference3---how-do-the-contributions-meet-in-a-whole-action).
 
@@ -33,8 +33,8 @@ For teaching, [check who has the expertise to choose tasks, recognise performanc
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.383 |
-| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.087 |
+| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.389 |
+| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.088 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
 

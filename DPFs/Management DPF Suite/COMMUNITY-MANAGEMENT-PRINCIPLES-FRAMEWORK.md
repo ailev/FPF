@@ -143,7 +143,7 @@ Work back from the receiver’s decision to who must contribute what. A person c
 
 [CB.6](#cb6---recognise-a-contribution-and-choose-a-meaningful-response) connects recognition to the contribution and the person's circumstances. [CB.7](#cb7---prepare-and-sustain-distributed-organising) obtains capable, supported organising work, including temporary participant groups where shared attention is needed, and an absence arrangement where continuity matters. [CB.8](#cb8---make-participation-rules-usable-and-resolve-incidents) makes expectations usable and carries incidents through judgement, response and correction. These methods address different problems: praise does not pay a promised fee, a role title does not prepare an organiser, and a welcoming tone does not settle a contested incident.
 
-[CB.9](#cb9---provide-for-community-work-and-agree-its-terms) connects a promise to qualified time, access, funds and agreed terms. [CB.10](#cb10---understand-the-value-of-participation-and-cultural-work) examines particular uses and outcomes, including burdens, failures and unrealised potential, and returns a useful change. [CB.11](#cb11---continue-change-transfer-or-end-a-community-arrangement) uses those results to compare continuation, reduction, transfer, separation, pause and ending. Establish which rights, work and outstanding obligations pass under the agreed terms, when each passes and what remains with the former organiser. The work performed after the transfer has its own evidence.
+[CB.9](#cb9---provide-for-community-work-and-agree-its-terms) connects a promise to qualified time, access, funds and agreed terms. [CB.10](#cb10---understand-the-value-of-participation-and-cultural-work) examines particular uses and outcomes, including burdens, failures and unrealised potential, and returns the findings to those who need them. [CB.11](#cb11---continue-change-transfer-or-end-a-community-arrangement) uses those results to compare continuation, reduction, transfer, separation, pause and ending. Establish which rights, work and outstanding obligations pass under the agreed terms, when each passes and what remains with the former organiser. The work performed after the transfer has its own evidence.
 
 [CB.12](#cb12---support-a-useful-repeated-action-of-participation) supports a wanted repeated action through a fitting occasion, feasible action and useful return. [CB.13](#cb13---establish-a-workable-mandate-for-shared-decisions) establishes a mandate where common decisions need one. A one-time exchange can be sufficient. Independent users can carry a practice without making a shared decision.
 
@@ -225,7 +225,7 @@ Start with what the participants need to do. The table points to methods for obt
 | A person needs to acquire a practice or receive useful learning support | [HCD.5](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd5---select-human-capability-development-methods) and [HCD.6](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd6---design-representative-practice-tasks) guide selection of a learning method and design of practice with feedback. [HCD.7](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd7---arrange-providers-access-tools-and-ai-support-for-human-capability-development) and [HCD.8](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd8---obtain-or-build-missing-human-capability-development-support-with-bounded-recursion) help obtain providers, access and missing learning support. [HCD.2](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd2---compose-and-compare-human-capability-development-programmes-for-later-work) compares programmes for a particular person. Use SYSE when the service itself still needs to be designed or provided. |
 | A guide or slidement is required | If obtaining a suitable publication is the order, an existing edition may fulfil it. For a commission to produce one under Learning Product LPF, its authors need access to that separate Russian-language local framework and to the production practice the order requires. If the means of production are entrusted to the authors, they can choose another adequate method. Establish delivery to the commissioning editor, distribution to readers or use by them when the order calls for that result. |
 | A practice is known but poorly expressed, or a new method claim must be developed | [Core Method-development patterns (FPF.Reference:16.7)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference167---develop-and-use-methods-with-distinct-claims-and-results) supply recovery, description, development, trial, adaptation and maintenance. [RMP.1 (RMP.1:4)](https://github.com/ailev/FPF/blob/main/DPFs/RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp14---solution) distinguishes sufficient existing knowledge from a research need. CB.14 organises the practitioners' contribution and its use. |
-| A community promise exceeds capable time, access or funding | [OPS.5 (OPS.5:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops54---solution) supplies capacity reasoning; OPS.14 handles timing of an actual payment commitment; [MA.1](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma1---build-the-resource-consumption-and-cost-model) and [MA.2](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma2---explain-the-cost-and-use-of-capacity) guide the choice of cost object and construction of its cost account from the relevant records. Use CB.9 to establish which contributions are available and on what terms. If support falls short, establish what can still be provided and which changes the terms allow. Use CB.9:4.6 to settle an outstanding obligation. |
+| A community promise exceeds capable time, access or funding | Establish the available capacity with [OPS.10](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops10---qualify-operating-capacity-under-variability) if needed. Apply these limits to a proposed admission with [OPS.5 (OPS.5:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops54---solution). For an existing commitment at risk, use [OPS.7](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops7---manage-aging-urgency-and-service-commitments). OPS.14 handles timing of an actual payment commitment; [MA.1](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma1---build-the-resource-consumption-and-cost-model) and [MA.2](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma2---explain-the-cost-and-use-of-capacity) guide the choice of cost object and construction of its cost account from the relevant records. Use CB.9 to establish which contributions are available and on what terms. If support falls short, establish what can still be provided and which changes the terms allow. Use CB.9:4.6 to settle an outstanding obligation. |
 | A scarce shared resource requires use and upkeep rules, or a rule must change | [ECO.7](https://github.com/ailev/FPF/blob/main/DPFs/ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco7---coordinate-use-and-renewal-of-a-shared-resource) and [ECO.9](https://github.com/ailev/FPF/blob/main/DPFs/ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco9---decide-whether-and-how-to-change-economic-rules-through-their-working-practices) provide methods for arranging shared use and changing resource rules. CB.8 and CB.13 connect them to participation, mandate and correction where those are needed. |
 | A result is used as a causal explanation | [FPF C.28](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---causaluse-cal-causal-use-questions-identification-and-realizability) distinguishes the causal-use question and necessary support; RMP supplies a fitting inquiry when required. CB.10's account of particular value does not replace that work. |
 | A complete service, tool or provider arrangement is missing | [Systems Engineering (SYSE)](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) provides methods for defining the whole system and choosing how to obtain it. CB.1 and CB.9 can identify and arrange the community contribution within that larger provision. |
@@ -348,7 +348,7 @@ For a proposed **change to a shared practice**, ask what each participant could 
 
 1. Make the useful activity and participation demand understandable to potential learners. Show a relevant use and the available means of learning it.
 2. Establish that the domain method and its correctness criteria are available. If experts cannot supply a usable method, return that question to Method Engineering, and to Research Method Practice when unresolved evidence requires inquiry.
-3. Use HCD.5 to select learning activities for the relevant starting conditions and HCD.6 to construct representative practice and changed-condition attempts. Obtain missing material, help or access through HCD.7 and HCD.8; a teaching publication can use Learning Product LPF.
+3. Use HCD.5 to select learning activities for the relevant starting conditions and HCD.6 to construct representative practice and changed-condition attempts. Obtain missing material, help or access through HCD.7 and HCD.8. For a teaching publication, the Learning Product Development LPF offers further methods where available ([PSDA.Sources §4.1](../DECISION-DESIGN-PRINCIPLES-FRAMEWORK.md#psdasources41---learning-product-source-access)).
 4. Observe what people can do with the support they will have later. When selection matters, leave the occasion or the method for them to choose. Identify who made the choice, including any contribution from a tool. Keep course participation, performance with extra help and independent performance under the agreed conditions distinct.
 5. Arrange how revised instructions, questions or observed failures can reach the people concerned. They may receive these from a provider without joining a discussion group.
 
@@ -485,7 +485,7 @@ This is the mutual-participation branch of Community Management. It begins with 
 
 **First useful result:** the agreed introduction, answer or joint activity, with any limitation that matters to its use. When the participants want to continue, establish what the occasion required and what must be available for the next one.
 
-**Ordinary non-use.** When people can obtain the needed result independently from a resource or learning provision, use that route. When a timely accountable answer is required, obtain the appropriate service. Use CB.1 if the proposed mutual activity has no credible benefit or cannot obtain its essential contribution.
+**Ordinary non-use.** Use a resource or independent learning when it meets the need more directly, taking the participants’ effort into account. When a timely accountable answer is required, obtain the appropriate service. Use CB.1 if the proposed mutual activity has no credible benefit or cannot obtain its essential contribution.
 
 ### CB.2:2 - Problem
 
@@ -553,7 +553,7 @@ At the start, restate the purpose, result and limits. Use the question the recip
 
 Use prompting to repair a specific obstacle. Invite a qualified person to address an unanswered question, ask a contributor to explain the observation behind a conclusion, or help the recipient distinguish two incompatible suggestions. Give enough time for a response and make declining permissible. Repeated unsolicited reminders are not a substitute for an agreed contribution.
 
-When accounts differ, first ask whether they change the commissioned action or its required grounds. Can the recipient justify the same step under all the explanations still possible? Both advisers might rely on the same mistaken premise. If they lead to different choices, identify the condition or evidence that changes the answer. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
+When accounts differ, first ask whether the difference matters to the requested finding, action or grounds. Can the recipient justify the same step under all the explanations still possible? Both advisers might rely on the same mistaken premise. If they lead to different choices, identify the condition or evidence that changes the answer. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
 
 Protect the distinction between interaction and professional action. A repairer receiving advice still needs to judge its applicability and satisfy the conditions governing the actual repair. An author owns changes to a draft. A neighbourhood volunteer can propose an action without acquiring authority over other residents.
 
@@ -585,10 +585,10 @@ Do not use group size as the sole continuation test. A small group can deliver t
 
 | What the exchange establishes | Next useful move |
 | --- | --- |
-| Useful result, acceptable burden, and willing continuation | Keep the working arrangement and change only a demonstrated obstacle. |
+| Useful result, acceptable burden, and willing continuation | You can keep the arrangement. If considering a change, compare its benefits with what it would cost the participants (§4.6). |
 | A relevant question, but no willing capable contributor | Revise the request or terms, obtain another supplier, or return the offer to CB.1. |
 | A helpful discussion, but no evidence of application yet | Preserve the useful discussion result and the unanswered application question. |
-| Conflicting advice with no available deciding basis | Give the recipient a step justified across the remaining possibilities if one exists. If a required choice depends on the difference, return the open question to a qualified contributor. |
+| Conflicting advice with no available deciding basis | If a step is justified across the remaining possibilities, give it to the recipient with the grounds they need. If a required finding, choice or justification still depends on the difference, take that question to a qualified contributor. |
 | Results depend on organising work that exceeds available support | Obtain provision, agree a feasible division of work or use the terms of the exchange to settle what participants are still owed. |
 | A resource or individual service would answer the recurring need more directly | Use that route and retain only the mutual activity that still adds value. |
 
@@ -734,11 +734,11 @@ Establish what the participant wants to do and what conditions affect it. Offer 
 
 #### CB.3:4.1 - Recover where entry becomes difficult
 
-Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they could understand, and where the attempt stopped. Walk through the relevant path with their permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only the parts that can change this participation.
+Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they could understand, and where the attempt stopped. Walk through the relevant path with their permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only what could affect participation or help establish what you need to know about the attempt.
 
 Compare the person's account with the arrangement they actually encounter. A link can work for the organiser and fail for an outside participant. A newcomer can understand the instructions yet expect that a basic question will be mocked. A returning member can have a valid account but no longer have the time required by an old responsibility.
 
-Keep action-changing distinctions visible. Formal membership may permit access to a space; it does not establish that the person identifies with the group, feels welcome, is recognised by others or has performed the expected work. Find which of these is the live question before changing an entry condition. Often the useful correction is concrete: provide readable material, explain what question is welcome, obtain a response or clarify permission.
+Keep distinctions that matter to the action or to the finding you owe. Formal membership may permit access to a space; it does not establish that the person identifies with the group, [feels welcome](https://fpf.tools/CB.3:4.4), is recognised by others or has performed the expected work. Find which of these is the live question before changing an entry condition. Often the useful correction is concrete: provide readable material, explain what question is welcome, obtain a response or clarify permission.
 
 Use OCE.10 when an actual work episode needs comparison of rival explanations—for example, lack of access, unavailable time, uncertain role expectations or a punishing response to questions. Its inquiry and qualified return can prevent the organiser from treating a design defect as an individual attitude.
 
@@ -778,7 +778,7 @@ Sometimes the obstacle is the person's interpretation of an ordinary transition 
 
 Use such accounts only when the available opportunities support them. If participants ridicule mistakes, correct that practice and its consequences. If no one answers newcomers, obtain the missing response.
 
-Check both the usefulness of the help and its experienced terms. A completed introduction may have felt coercive or consumed more effort than the person could afford. Silence can also mean that quiet use is sufficient. Ask where the answer can change the next action, and respect a decision not to participate further.
+Check both the usefulness of the help and its experienced terms. A completed introduction may have felt coercive or consumed more effort than the person could afford. Silence can also mean that quiet use is sufficient. Ask when the answer matters to that judgement or to the next action, and respect a decision not to participate further.
 
 #### CB.3:4.5 - Prepare changes of participation and return
 
@@ -873,7 +873,7 @@ The practical comparison is between a generic induction or escalating participat
 | Spinks, The Business of Belonging (2021), physical PDF 102–118 | Proportion the invitation, make small entries intelligible, support quiet use, and prepare each change of responsibility. | The commitment curve is a heuristic. Increased activity and leadership are optional choices; artificial difficulty is not a reason to restrict useful access. |
 | Self-determination theory; Slemp, Lee & Mossman (2021) | Provide meaningful choices and reasons, attainable action with useful feedback, and an available interpersonal response. | The workplace intervention review supports bounded design proposals; it does not establish their causal effect in every voluntary community. Observe the recipient's experience and the real work conditions. |
 | Walton et al. (2023) | Truthful accounts of ordinary transition difficulties can support a newcomer's interpretation before visible contribution. | The studied student transition and actual opportunities constrain the inference. Use the adapted move only with real help and opportunity; it cannot correct actual rejection by reinterpretation alone. |
-| OCE.10 and OCE.6 | Distinguish action-changing explanations; obtain the specific enabling relation where an organisational responsibility is current. | A community invitation supplies neither an employer's allocation nor a permission held by another owner. |
+| OCE.10 and OCE.6 | Distinguish explanations that change the finding or response. Obtain the specific enabling relation where an organisational responsibility is current. | A community invitation supplies neither an employer's allocation nor a permission held by another owner. |
 
 The accepted cost is deliberate inquiry and support in place of cheap uniform induction. Reconsider the entry when the offered help is unavailable, people experience pressure or exclusion, conditions change, or a simpler route supplies the same wanted result.
 
@@ -906,7 +906,7 @@ The subject is the arrangement of an interaction: its participants, purpose, mat
 
 The organiser needs a credible purpose and relevant contributions, such as CB.1 and CB.2 supply, and an account of participants' access and preparation. CB.3 helps establish entry conditions. The activity's domain supplies the content and criteria for professional conclusions.
 
-**Ordinary non-use.** Keep an existing interaction that supplies its result at acceptable burden. Use a resource or individual service when it can answer the receiving need without mutual activity. A missing professional method, authority or permission requires its direct supplier; choosing a more engaging meeting does not obtain it.
+**Ordinary non-use.** You can keep an interaction that delivers the result at acceptable cost to the participants. If a resource or individual service could meet the need, compare the effort and what participants would lose by working separately (CB.1). A missing professional method, authority or permission requires its direct supplier; choosing a more engaging meeting does not obtain it.
 
 ### CB.4:2 - Problem
 
@@ -1144,7 +1144,7 @@ How can an organiser connect the need, suitable voluntary or agreed work, its re
 
 ### CB.5:4 - Solution
 
-Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient or make it available as promised. Where the exchange calls for a response, return the recipient’s decision and grounds, or explain what is still open. Use the applicable professional judgement and authority.
+Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient or make it available as promised. Give contributors any assessment, decision or reasons they were promised. Make clear what remains open. Use the applicable professional judgement and authority.
 
 
 
@@ -1194,7 +1194,7 @@ When a contribution spans institutions, make sure the needed contributions and p
 
 Choose a construction that fits the question, available experience and time. The following adaptations from the Communities of Practice Guidebook retain different results.
 
-**Case clinic: obtain a reasoned continuation.** Ask the case owner for a real challenge, a focused question and just enough permitted context. Begin with clarification; let contributors ask about conditions before offering solutions. Then draw out relevant experiences and compare proposed actions with the case. Keep observations, experience-based suggestions and qualified technical conclusions distinguishable. The owner explains what they will take away, what they will not use and what remains undecided. Arrange a later response when actual use can be observed.
+**Case clinic: obtain a reasoned continuation.** Ask the case owner for a real challenge, a focused question and just enough permitted context. Begin with clarification; let contributors ask about conditions before offering solutions. Then draw out relevant experiences and compare proposed actions with the case. Keep observations, experience-based suggestions and qualified technical conclusions distinguishable. The owner explains what they will take away, what they will not use and what remains undecided. If a later report is due, agree when and how the owner will report what they tried, what it enabled or what prevented a trial. The owner can also offer feedback to help refine the advice.
 
 For a complex case, the work may require substantial clarification and more time than a short round permits. Divide the question or obtain separate preparation when needed. With a large group, CB.4 can provide a speaking circle or smaller groups with a return. A facilitator protects the question and turn-taking; domain contributors supply technical judgement. If advice conflicts, recover the differing conditions or the missing evidence rather than choosing the most popular answer.
 
@@ -1306,9 +1306,9 @@ A plausible match is enough to begin a bounded invitation. Reliance on correctne
 | Ask for “engagement” or “content” without a receiving use | Name the question, recipient and usable result. |
 | Treat every volunteer as available production capacity | Agree the bounded work and obtain missing resources or another provider. |
 | A popular answer becomes the accepted technical result | Inspect its basis and applicability through the domain criteria. |
-| A short design clinic is presented as a completed decision | Establish what the clinic added, if anything, and obtain the remaining comparison or acceptance. |
+| A short design clinic is presented as a completed decision | Correct the claim. State what the clinic added, if anything. Obtain any comparison or acceptance still due and give contributors any reply they were promised. |
 | A guest delivers a standard lecture unrelated to participants' questions | Prepare the guest around the receiving problem and connect interaction to later use. |
-| Suggestions disappear into a receiving team's inbox | Establish inspection and a reasoned response before soliciting more work. |
+| Suggestions disappear into a receiving team's inbox | Before inviting more suggestions, arrange for someone to assess them and tell contributors what reply, if any, to expect and how to obtain it. |
 | A one-case answer becomes a timeless general instruction | Preserve its conditions and obtain a maintained, qualified reusable explanation. |
 
 ### CB.5:9 - Consequences
@@ -1952,7 +1952,7 @@ Where return after a justified restriction is offered, agree the next expected c
 
 Keep a proportionate account sufficient to explain consequential decisions, support review and recognise recurrence. Use the normal permitted record and its access and retention conditions. An informal clarification may need no separate incident file; a consequential restriction needs a recoverable basis.
 
-Inspect whether the response restored the wanted participation or displaced its burden. Ask which obstacles could also make the problem less visible. Seek the affected participants’ accounts through a route they can still use (§§5.2, 5.5).
+Inspect whether the response restored the wanted participation or displaced its burden. Ask which obstacles could also make the problem less visible. If people stopped reporting problems, restoring the channel can help while the cause remains open. If the cause matters to the response or to an explanation you owe, [check which obstacles in the organisation could account for the change](https://fpf.tools/OCE.10:4.2). Seek any missing accounts you need from affected participants through a route they can still use (§§5.2, 5.5).
 
 When cases reveal an unclear rule, incompatible decisions or missing support, repair that condition through its owner. Compare similar relevant cases while preserving their consequential differences. Prepare moderators on the revised expectation and confirm that participants can discover and use it.
 
@@ -2294,11 +2294,11 @@ The method combines a community contribution with effective provision and revisa
 
 Use this pattern when you need to decide whether a cultural or community arrangement is useful, what to change, or what support to continue, and visible activity does not answer that question. Meetings may be well attended while the intended help remains absent. A quiet reader may use a guide successfully without posting. An employer may ask what changed in practice after staff spent time together.
 
-The subject is the value and burden of the arrangement for its participants, contributors, independent users and supporters. The move is to recover particular experiences and uses, connect them with relevant observations, and obtain an account that informs a practical decision. This includes cultural work whose carriers do not communicate with one another.
+The subject is the value and burden of the arrangement for its participants, contributors, independent users and supporters. The move is to recover particular experiences and uses, connect them with relevant observations, and establish what the evidence supports and how it bears on any decision at hand. This includes cultural work whose carriers do not communicate with one another.
 
-The first useful result states what those affected received or did, what changed, which contribution the evidence supports, any material uncertainty and which condition to keep or change. A useful conversation or sense of welcome can be a result in its own right. A promise of improved work also needs evidence from that work.
+The first useful result states what those affected received or did, what changed, which contribution the evidence supports, and any material uncertainty. When a recommendation is needed, explain what the evidence supports keeping or changing. A useful conversation or sense of welcome can be a result in its own right. A promise of improved work also needs evidence from that work.
 
-The intended user can use accounts from those affected and obtain or commission the observations needed for the decision. The pattern develops practical inquiry and feedback. A causal estimate, specialist capability judgement or formal method trial requires the corresponding method and evidence.
+The intended user can use accounts from those affected and obtain or commission the observations needed for the inquiry. The pattern develops practical inquiry and feedback. A causal estimate, specialist capability judgement or formal method trial requires the corresponding method and evidence.
 
 **Ordinary non-use.** When the result is already established at the needed scope and the only difficulty is allocating the agreed support, use CB.9. A routine attendance count needed to book a suitable room can remain a routine count. Return here when its interpretation or the activity's usefulness is in question.
 
@@ -2323,21 +2323,21 @@ How can an organiser investigate the contribution and its limits well enough to 
 
 ### CB.10:4 - Solution
 
-Begin with the decision and what could settle it. A record or bound can answer a question about coverage. To find out what someone experienced or did with a contribution, investigate the relevant occasion. If later use matters to the decision, trace what the recipient did with the contribution as far as the evidence allows. Compare the account with observations that could support, limit or contradict it, and state what the missing cases leave unknown. Deliver the supported result to those entitled to receive it and give contributors the return agreed with them. If the commission concerns the effect of a later change, establish what followed and what the observations can support.
+Begin with the question and any decision the account must inform. A record or bound can answer a question about coverage. To find out what someone experienced or did with a contribution, investigate the relevant occasion. If later use matters to the finding or decision, trace what the recipient did with the contribution as far as the evidence allows. Compare the account with observations that could support, limit or contradict it, and state what the missing cases leave unknown. Deliver the supported result to those entitled to receive it and give contributors the return agreed with them. If the commission concerns the effect of a later change, establish what followed and what the observations can support.
 
 
 
 #### CB.10:4.1 - Name whose decision and whose value matter
 
-Recover the question with whoever will use the result. Continuing a monthly exchange, correcting an invitation, funding a guide and claiming reduced service cost require different evidence. Name the period and the change being considered, including leaving an adequate arrangement alone.
+Recover the question with whoever will use the result. Continuing a monthly exchange, correcting an invitation, funding a guide and claiming reduced service cost require different evidence. Name the period. Where a change is under consideration, include the option of leaving an adequate arrangement alone.
 
 Establish whose benefit or burden the question concerns. An agreed service criterion and a complete register may settle how many members received a timely answer. Seek participants’ own accounts when their experience, judgement or preferences matter and the evidence leaves them open. Keep differences visible. A participant may value a dependable answer, an organiser a manageable workload, and a sponsor a competent workforce. A gain for one party can coexist with a loss for another.
 
-Distinguish the claims before selecting observations. Useful questions can concern experience and inclusion, relationships, access to a resource, ability to perform a practice, actual use, results in that use, or the provision and governance of the arrangement. Choose the question that matters to the receiving decision.
+Distinguish the claims before selecting observations. Useful questions can concern experience and inclusion, relationships, access to a resource, ability to perform a practice, actual use, results in that use, or the provision and governance of the arrangement. Identify the question the recipient needs answered.
 
 For a cultural result, use the distinctions in CB.1 and [FPF C.36](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36---cultural-evolution-and-cultural-evolution-engineering): those who carry a practice, their opportunities to enact it and the continuation of the practice are related but different subjects. A registration or download count alone does not establish a carrier’s capability or later use.
 
-Choose further inquiry only when an attainable answer could improve the decision enough to justify the burden of obtaining and using it. An account of the last failed entry may suffice to repair a confusing invitation. For a programme-wide decision, identify whose results count, what a recorded occurrence means and how cases entered the record. One complete register or a sufficient bound can settle a threshold. A claim about each participant’s own experience needs grounds covering the people in question. State the scope before a vivid case becomes a statement about everyone.
+Use sufficient existing evidence where permitted. Make any required observations and, before evidence is lost, preserve what you need and may retain. Choose additional inquiry when an attainable answer could improve the finding or decision enough to justify the burden of obtaining and using it. An account of the last failed entry may suffice to repair a confusing invitation. For a programme-wide decision, identify whose results count, what a recorded occurrence means and how cases entered the record. One complete register or a sufficient bound can settle a threshold. A claim about each participant’s own experience needs grounds covering the people in question. State the scope before a vivid case becomes a statement about everyone.
 
 #### CB.10:4.2 - Choose observations and people who can answer
 
@@ -2349,7 +2349,7 @@ When personal accounts could resolve the question, use activity patterns to find
 
 Provide an appropriate way to answer. People may need a private conversation, an accessible format or someone other than their organiser to receive criticism. Explain how the account will be used, obtain permission for attributed reuse and retain only detail needed for the inquiry. A refusal or missing response remains missing evidence.
 
-Keep collection proportionate. Use the evidence already sufficient for the decision. Collect more where the plausible alternatives still differ in a consequential respect. If the question needs specialist sampling or causal identification, obtain that contribution instead of treating more informal interviews as an equivalent.
+Keep collection proportionate. For optional collection, compare what the remaining differences could change with the cost of finding out (§4.1). If the question needs specialist sampling or causal identification, obtain that contribution instead of treating more informal interviews as an equivalent.
 
 #### CB.10:4.3 - Recover the path from experience to use
 
@@ -2364,7 +2364,7 @@ For social learning, the Guidebook's four basic value cycles help ask different 
 | Applied use | How did you use it? Did it change or confirm a decision? | An account of adoption or adaptation, including failed use. |
 | Realised difference | What changed in the receiving situation, and what was that worth to those affected? | A reported or observed result and burden, qualified by the other evidence. |
 
-Follow each consequential connection. If someone says the meeting improved a repair, ask which contribution they used and how it changed the action. If they received an idea but have not had an occasion to use it, keep that as potential value. Agree a later return only when it can answer the decision.
+Follow each consequential connection. If someone says the meeting helped with a repair, ask which contribution they used, under what conditions, and what it changed or confirmed. If they received an idea but have not had an occasion to use it, keep that as potential value. Arrange any later report due. For optional follow-up, consider what the answer could add to the finding or decision (§4.1).
 
 Recover the conditions that enabled or altered the path. The Guidebook distinguishes enabling value, such as obtaining time and support for practice, from strategic value, such as a conversation that connects the community's contribution with a stakeholder's decision. Understanding a relevant external development can provide orienting value. Transformative value concerns a change in participants' identity or the systems and culture around their practice, such as an adopted change to an organisation's rules. Follow these additional contributions when they help explain the use or its limits.
 
@@ -2392,13 +2392,13 @@ Recover the causal question: the effect of an intervention, an explanation of an
 
 Consider competing explanations that matter here. New participants, seasonal demand, another service, changed incentives or easier cases can alter the interpretation. Compare the conditions that could change the present explanation.
 
-Keep the population claim within the evidence. A useful case can justify trying a repair without establishing how often the problem occurs. Several positive cases selected by an enthusiastic host still leave unsuccessful and nonresponding people outside the conclusion. Name a missing observation only when it affects reliance or the next decision.
+Keep the population claim within the evidence. A useful case can justify trying a repair without establishing how often the problem occurs. Several positive cases selected by an enthusiastic host still leave unsuccessful and nonresponding people outside the conclusion. Report missing observations when required or when they affect the finding, reliance on it or the next decision.
 
 Include burdens and distribution in the judgement. More answers can coexist with exhausted experts; a helpful resource can be inaccessible to newcomers. MA can supply a missing cost account, and HCD can supply a needed judgement about human capability. Do not collapse these unlike consequences into an overall “community health” number unless a warranted decision rule actually requires and supports that aggregation.
 
 #### CB.10:4.6 - Change the condition that the inquiry exposes
 
-Turn the account into a proposed action with a responsible receiver. A person who cannot find the first task may need a clearer entry through CB.3. A useful discussion that never reaches its intended work may need a recipient or application opportunity through CB.5. Missing time or access returns to CB.9; an inadequate practice returns to CB.14 or the practice that supplies the method.
+When a proposal is needed, identify a change the account supports and who could act on it. A person who cannot find the first task may need a clearer entry through CB.3. A useful discussion that never reaches its intended work may need a recipient or application opportunity through CB.5. Missing time or access returns to CB.9; an inadequate practice returns to CB.14 or the practice that supplies the method.
 
 Compare a change with a credible alternative, including retaining the current arrangement. Ask what useful result should appear, what burden it adds and what would make the change unsuitable. Return a recommendation with its grounds when that is the order. Before committing to implementation, establish the necessary permissions, people and resources.
 
@@ -2408,11 +2408,11 @@ If the inquiry exposes a different purpose, return to CB.1 with the affected par
 
 #### CB.10:4.7 - Return the result and keep the learning loop useful
 
-Deliver the commissioned finding to its recipients. Where participants supplied accounts, return what was agreed with them, using information they are entitled to receive. Explain the supported benefit or failure, the limit on the conclusion and the decision the result supports. Use the detail needed by each receiver while preserving consequential uncertainty and permission for reuse.
+Deliver the commissioned finding to its recipients. Where participants supplied accounts, return what was agreed with them, using information they are entitled to receive. Explain the supported benefit or failure, the limit on the conclusion and any decision the result supports. If the finding is to inform a decision, get it to whoever can decide in time for them to consider it and act. Use the detail needed by each receiver while preserving consequential uncertainty and permission for reuse.
 
 Let participants use the account to improve their own practice. A failed application can become a correction to shared guidance; a successful adaptation can become a candidate for another context. CB.14 and Core's Method-development family qualify any wider method claim. A sponsor's summary can draw on that same grounded account without replacing it with an unsupported impact total.
 
-Choose a next observation only when the question remains live. Follow an unfinished story when application becomes possible, or check the result of the chosen repair. Stop or simplify collection when it no longer affects decisions or learning. Preserve meaningful longitudinal comparisons when they are still used.
+Make any required observation and arrange any return still due. When useful, follow an unfinished story once application becomes possible, or check the result of the chosen repair. Stop or simplify optional collection once it no longer serves the inquiry, decision or learning. Preserve meaningful longitudinal comparisons when they are still used.
 
 ### CB.10:5 - Archetypal Grounding
 
@@ -2456,14 +2456,14 @@ Positive stories are easier to elicit when the collector controls access, fundin
 
 ### CB.10:7 - Conformance Checklist
 
-For the intended decision, check that:
+For the intended use, check that:
 
-- The receiving decision, the period, the claimed value and those who may benefit or bear the burden are clear.
+- The question, any decision it informs, the period, the claimed value and those who may benefit or bear the burden are clear.
 - Observations have meanings and populations suitable for that claim.
-- The available accounts, observations or records establish the connections that matter for the receiver’s decision, at the extent claimed.
+- The available accounts, observations or records establish the connections that matter for the recipient’s question or decision, at the extent claimed.
 - Useful contrary observations, burdens and unsuccessful uses are included where they can change the judgement.
 - Reports, observed occurrences, contribution explanations and causal claims retain their different evidence requirements.
-- A recommendation reaches the intended decision maker. When the change is to be tried or introduced, its permissions, people and resources are available.
+- Any commissioned recommendation reaches its recipient with its grounds. If it is to inform a decision, the decision maker can use it in time. When the change is to be tried or introduced, its permissions, people and resources are available.
 - The recipient obtains the commissioned finding. Where people contributed accounts, give them the agreed return. Further collection has a reason.
 
 A coherent local account can support a bounded improvement. A broader claim needs evidence with the corresponding reach.
@@ -2477,8 +2477,8 @@ A coherent local account can support a bounded improvement. A broader claim need
 | Call an available guide an acquired capability | Obtain the relevant capability or use evidence, or retain the weaker access claim. |
 | Attribute an outcome because the person belongs to the community | Recover the contribution and use a causal method when the causal difference is the question. |
 | Explain a trend after the population or definition changed | Compare like observations or retain the change as a limit. |
-| Make every participant file a complete value story after every event | Collect what can change the live decision and use voluntary, proportionate returns. |
-| Measure indefinitely without changing anything | Make the receiving decision, revise the inquiry or stop collection that no longer helps. |
+| Make every participant file a complete value story after every event | Meet observation requirements and use voluntary, proportionate accounts for the finding or decision (§4.1). |
+| Measure indefinitely without changing anything | If a choice is due, decide within your authority or take the finding to whoever can decide. Revise the inquiry or end unnecessary collection (§4.7). |
 
 ### CB.10:9 - Consequences
 
@@ -2599,7 +2599,7 @@ Separate a promising alternative from a provided one. A person interested in tak
 
 [ECO.9 (ECO.9:4)](https://github.com/ailev/FPF/blob/main/DPFs/ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco94---solution) develops a change to economic rules through the practices people can actually perform, including entry, exit, transition burdens and wider dependencies. Use it when those rules are the obstacle. [OCE.14 (OCE.14:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce144---solution) supplies a needed organisational revision.
 
-When the effect is uncertain and reversal is practical, try a bounded continuation before committing the whole arrangement. Name the result and burden that will inform the decision, who can stop the trial and what remains available if it fails. A trial must fit the remaining support period.
+Carry out any required trial on the agreed terms. If reversal is practical, consider a bounded trial before a wider commitment. What could it establish in time, and would that justify its cost? If you proceed, plan the trial with the people affected. Name the result and burden that will inform the decision, who can stop the trial and what remains available if it fails. A trial must fit the remaining support period.
 
 #### CB.11:4.4 - Obtain the decision and prepare its practical consequences
 
@@ -2619,7 +2619,7 @@ Provide the chosen receiver with the contributions their work requires. This can
 
 For a transfer that takes effect on an agreed act, establish that act and its scope. When the order includes a demonstration of capability or continuing service, follow the receiver’s work under the new conditions. An organiser may run a meeting and respond to an access problem. An independent user may find the guide, apply the instruction and obtain a needed correction.
 
-Check what the attempt establishes. If a permission is missing, obtain an access decision. If the receiver cannot interpret the method, provide the explanation or learning they need. If the method is defective, develop it through Core's Method-development family or the domain practice. After a repair, try the affected use again. Keep other usable contributions available.
+Check what the attempt establishes. If a permission is missing, obtain an access decision. If the receiver cannot interpret the method, provide the explanation or learning they need. If the method is defective, develop it through Core's Method-development family or the domain practice. After a repair, check the affected use. Repeat the attempt when required or when it can resolve a remaining question worth the effort. Keep other usable contributions available.
 
 For a platform move, obtain the applicable export, hosting and access conditions, and inspect what the agreement requires at handover. If it requires a functioning service for users, test the functions they need. A transfer of custody can take effect on confirmed delivery under the agreed terms, before the first external request. Navigation, links, search, contribution permissions and private material can behave differently. The practical test concerns the functions people rely on, not just the number of files copied.
 
@@ -2710,7 +2710,7 @@ A first use can establish a particular performance. For a transfer of responsibi
 | --- | --- |
 | Keep the founder's preferred format because it once worked | Recover current uses and compare feasible arrangements with affected people. |
 | Claim that relationships will survive loss of the platform | Obtain willing contact and activity arrangements and observe their use. |
-| Name a successor without providing time, access or capability | Establish what the successor needs at the agreed transfer. Try the work when a demonstration is due or an unresolved capability matters to the decision. |
+| Name a successor without providing time, access or capability | Establish what the successor needs at the agreed transfer. Give any required demonstration. If capability is uncertain, consider what a trial could establish (§4.3). |
 | Copy every discussion and contact into a new space | Recover permitted uses and transfer only what the receiving arrangement may use. |
 | Treat separation as failure while keeping an unresolved common resource | Allow different purposes and provide terms for the dependency that remains shared. |
 | Preserve every old document as current guidance | Retain useful explanations with their conditions and distinguish an archive from maintained support. |
@@ -2861,7 +2861,7 @@ An organiser may also recognise a contribution through CB.6. Keep that response 
 
 Choose an observation opportunity from when the relevant occasion arises and the decision being made. A daily task can produce several observations soon. An uncommon fault may take longer. Do not manufacture irrelevant activity to fill an observation calendar.
 
-Retain only information needed to decide what to change. Ask whether the relevant occasion occurred, whether the person noticed and acted, what support was present, whether the intended result was obtained, and what burden the episode imposed. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
+Within the agreed permissions, retain only what the decision, the inquiry or an existing commitment requires. Ask whether the relevant occasion occurred, whether the person noticed and acted, what support was present, whether the intended result was obtained, and what burden the episode imposed. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
 
 Compare the episodes with the expected connection. If the person notices the occasion but cannot finish, repair completion conditions. If they complete the action but receive no useful result, repair the contribution or reconsider the action. If they do not notice an otherwise feasible occasion, change the cue or agreed support. If the person no longer wants the result, reconsider the arrangement with them.
 
@@ -2947,7 +2947,7 @@ A useful repeated-action arrangement establishes:
 - real opportunities for that action;
 - the conditions on which the selected support depends and any unresolved explanation that could change the person’s choice;
 - feasible conditions, wanted support and a useful fallback;
-- observations that can change the arrangement without equating frequency with habit;
+- observations that help explain what happens or guide the choice of support, without equating frequency with habit;
 - an understandable way to retain, revise, reduce or stop the support and any affected commitment.
 
 A feasible first episode is enough to try the arrangement. A claim about automaticity, durable capability, causal benefit or continued performance under different support requires evidence suited to that claim.
@@ -3017,7 +3017,7 @@ The governed object is the arrangement that makes specified shared decisions pos
 
 Start with a concrete decision the participants need to make. Identify whose contributions or rights it could change.
 
-**Ordinary non-use:** independent carriers of a practice can continue using it without a common governing body. A single activity owner may already have adequate authority and consultation arrangements. Keep that basis; use this pattern only for the missing or contested shared decision arrangement. A legally constituted body or regulated decision requires its applicable institutional and professional basis.
+**Ordinary non-use:** independent carriers of a practice can continue using it without a common governing body. A single activity owner may already have adequate authority and consultation arrangements. Keep that basis. To check the current mandate, use §4.2. Design another arrangement only where the existing one falls short. A legally constituted body or regulated decision requires its applicable institutional and professional basis.
 
 ### CB.13:2 - Problem
 
@@ -3141,7 +3141,7 @@ Review the arrangement when the activity, affected parties, resource conditions 
 
 At expiry, obtain renewal, replace the holder, reduce the subject or end the mandate through the applicable arrangement. Settle pending decisions and continuing commitments. Explain which ordinary work can continue under its own conditions and which must wait for a new mandate.
 
-Close with an effective arrangement usable for its declared subjects, or with the specific missing authority question returned to those who can resolve it. Evidence from its later use can justify keeping or revising it; adoption alone establishes no general claim about community trust or effectiveness.
+For an inquiry or design, return the warranted finding or proposal. For implementation, establish an effective arrangement for the declared subjects or return the specific authority or provision still missing to those who can supply it. Evidence from its later use can justify keeping or revising it; adoption alone establishes no general claim about community trust or effectiveness.
 
 ### CB.13:5 - Archetypal Grounding
 
@@ -3363,7 +3363,7 @@ Select the undertaking from the wanted result, available time and skills, and th
 | Participants can explain a sufficiently known way, but its usable account is missing. | Jointly develop an explanation, with an author or editor where helpful. | An instruction another intended user can follow, with conditions and remaining gaps. |
 | Different approaches may help under different conditions. | Compare the cases and organise a bounded exchange or trial. | A qualified difference, supported choice or precise next question. |
 | The contribution needs more sustained effort than ordinary participation can supply. | Establish a time-bounded practice-development project. | A usable product, evidence, limits and any maintenance or adoption work still needed. |
-| The proposed explanation requires a new knowledge result. | Obtain the bounded RMP contribution. | An answer or retained uncertainty that changes the method decision. |
+| The proposed explanation requires a new knowledge result. | Obtain the bounded RMP contribution. | An answer or a precise limit on what the repertoire can claim or recommend. |
 
 Writing can be shared, or one person can prepare drafts from practitioners' accounts. Choose from the available time and skills. A commissioned writer can make progress while practitioners retain responsibility for checking whether the account describes their work and answers their question.
 
@@ -3379,7 +3379,7 @@ Bring the cases, sources and disagreements to those doing the method work. Prese
 
 For a guide, work through the intended user's action: what makes the situation recognisable, what input is needed, what the user does with it, what result they inspect and when they continue or stop. A.3.2.DE supplies that construction and a trial of the description. Invite practitioners to identify a missing operation or a place where the author has relied on private knowledge.
 
-For each disagreement find which claim it changes. If different answers call for different actions, ask what observation could distinguish them and who could obtain it in time. A step that works across the remaining possibilities can settle the immediate question.
+For each disagreement find which claim it changes. If the answers would change the finding, the action or its justification, ask what observation could distinguish them and who could obtain it in time. A step that works across the remaining possibilities can settle the immediate question.
 
 Can people use the method under the stated conditions? Do they agree about why it works? A useful result may leave its explanation open. Obtain a missing condition, retain separate variants, narrow the claim or request the relevant investigation. A majority preference cannot resolve an empirical uncertainty. Where an objection concerns a missing permission, for instance, ask whether to obtain it or to develop a way that can work without it.
 
@@ -3393,7 +3393,7 @@ If the proposed improvement requires a change outside practitioners' control, st
 
 Choose a first use that can answer a live question about the contribution. It may test whether a reader can recover the instruction, whether the approach fits the case, or whether its benefit justifies the burden. These are different questions; one successful reading does not answer all three.
 
-Use A.3.1.WT to arrange and observe actual trials when method evidence is needed. Select relevant conditions and, where it can change the decision, a contrasting situation that could defeat the claim. Obtain capable participants, permitted material, necessary support and the applicable stop before relying on the trial.
+Use A.3.1.WT to arrange and observe actual trials when method evidence is needed. Include required comparisons. Select relevant conditions and a contrasting situation that could defeat the claim where this matters to the finding or decision. Obtain capable participants, permitted material, necessary support and the applicable stop before relying on the trial.
 
 **What could the trial still tell you under the agreed protections?** Which detail distinguishes the cases and which part may each participant see or pass on? A local practitioner may be able to make the comparison and return a permitted result. Check that the recipient can still tell which action to take and that the person judging the trial can examine its basis. If a restriction rules out the only evidence for changing it, seek an authorised alternative through CB.8 §4.4 or the owner of the restriction. Keep any remaining uncertainty with the advice.
 
@@ -3409,17 +3409,17 @@ Ask the intended recipients to judge the result against their question. What can
 
 **Where the groups’ work overlaps**, what choice does each method address? When do their recommendations differ? What does each way preserve? From existing experience or a permitted trial, establish how each approach would fare under the other’s conditions. Which choices did the circumstances require and where would both work? Could a step from one method fill a gap or save work in the other? Before combining the methods, check what that step needs, when it can be done and what it changes later. Retain separate variants where the choice depends on local conditions. A newcomer who tries to follow incompatible instructions together may discard two useful methods. To [teach the choice](https://fpf.tools/Library.Reference:9.3.2.2), show where each way applies, the grounds for using it, what would defeat it and how to try it. Then let the newcomer choose in a fresh case. Can they explain a different choice where one is possible?
 
-**When should the groups see each other’s work?** Compare working together from the start with keeping part of the search separate. A single qualified method may suffice. A quick exchange can also save both groups from pursuing a dead end. What approach might one group drop on seeing the other’s first success? Which later choice could that approach improve? Would the next user still have the means to try it? Keep a separate attempt where its prospective value warrants the work and delay, including the cost of exchange. Establish who will pursue each approach, with what means and for how long. What could the groups achieve only by exchanging their findings later?
+**When should the groups see each other’s work?** Compare working together from the start with keeping part of the search separate. A single qualified method may suffice. A quick exchange can also save both groups from pursuing a dead end. What approach might one group drop on seeing the other’s first success? Which later choice could that approach improve? Would the next user still have the means to try it? Protect any required independent attempts. Keep an additional attempt separate when its prospective value warrants the work and delay, including the cost of exchange. Establish who will pursue each approach, with what means and for how long. What could the groups achieve only by exchanging their findings later?
 
 Decide what each group needs to finish before seeing a proposed solution. They may be able to agree the question and conditions of use straight away. Check what each can already see through shared tools or advisers. If the question itself is theirs to discover, even naming the comparison can give it away. Keep access to necessary help. Arrange the exchange once the contributions worth keeping separate are ready and while the recipients can still act on them (§5.6).
 
 Work back from each decision the exchange must influence. For one common exchange, find the latest start that leaves time to deliver, check and use the findings for **all** these decisions. With independent resources and fixed durations, subtract the whole time required on each route from its deadline. Take the earliest of those limits. A later start misses at least one decision. Starting at that limit works if all required findings and all the means to use them are available in time, the routes can run together and completion at the deadline counts.
 
-**What if the checks compete for one person?** Suppose one exchange takes time `e` and releases all checks together. Check `i` takes `pᵢ` on that person. For each recipient, subtract the time they need to revise and use the result from their deadline. If revision must wait for several checks, each of them must finish by that time. Take a finite list of checks. Assume fixed times, continuous availability, any order, one check at a time and separate capacity for the follow-up work. Use the earliest such limit for check `i` across all the recipients who need it. Call that due time `dᵢ`.
+**What if the checks compete for one person?** Suppose one exchange takes time `e` and releases all checks together. Check `i` takes `pᵢ` on that person. For each recipient, subtract the time they need to revise and use the result from their deadline. If revision must wait for several checks, each of them must finish by that time. Take a finite list of checks. Assume fixed times, continuous availability, any order, one check at a time, separate capacity for the follow-up work and deadlines that allow completion at the stated time. Use the earliest such limit for check `i` across all the recipients who need it. Call that due time `dᵢ`.
 
 Put the checks in order of increasing due time, allowing ties. By `dᵢ` the person must have had time for every check in the first `i` places. Starting the exchange by `dᵢ − e − (p₁ + … + pᵢ)` for every `i` is therefore necessary. It also suffices. Start at the earliest of those limits and do the checks in that order without gaps. Each finishes by its due time (§5.6).
 
-Compare the earliest time when all required findings can be shared with the latest feasible start. If the two limits coincide, there is no room for delay. If the findings come too late, could an earlier partial exchange leave the independent choices open? Check the time and permissions for each exchange and any repeated work. Otherwise change the provision, scope or decisions still open to revision.
+Compare the earliest time when all required findings can be shared with the upper limit on the start time. When the limits coincide, the exchange can fit only at that time, with no room for delay. Check whether the endpoints are allowed. For a strict deadline, carry the strict inequality back to the start. With one reviewer, order checks with strict deadlines before others due at the same time. When the earliest due time for a shared check comes from several recipients, use the strict condition if any of them requires it. An excluded boundary leaves no feasible start at equality. If the findings come too late, could an earlier partial exchange leave the independent choices open? Check the time and permissions for each exchange and any repeated work. Otherwise change the provision, scope or decisions still open to revision.
 
 **If a check needs a separate input, does the exchange itself need it?** Place each wait before the first operation that needs that input. For a separately staffed check, start at the later of the draft’s completion and the input’s arrival, provided the reviewer is free. With further dependencies, find a feasible schedule for the whole undertaking. Where timing or results remain uncertain, decide what to do on the evidence that will be available, including what remains possible without an expected contribution.
 
@@ -3877,7 +3877,7 @@ Provide enough of the proposal and its consequences for people to respond. Ask f
 
 Separate agreement, disagreement and absence of a response. Silence leaves that person’s own position open. A collective decision can nevertheless bind its constituency if its effective rule and procedures give the decision that force. A well-attended discussion supplies useful positions, but its participants do not automatically represent every practitioner in the field.
 
-Investigate differences that could change the request. Some may concern the same aim under different conditions; others involve competing priorities or a cost one group is asked to bear. Preserve the consequential difference in the proposal or in a clearly attributed dissent.
+Investigate differences that could change the request, its grounds or whose views it can represent. Some may concern the same aim under different conditions; others involve competing priorities or a cost one group is asked to bear. Preserve the consequential difference in the proposal or in a clearly attributed dissent.
 
 Agree what may be quoted, summarised or disclosed. A confidential case can inform the question without being identifiable in the public position. Obtain permitted evidence sufficient for the claim, or narrow it to what the participants can support.
 
@@ -3907,7 +3907,7 @@ When a collective mandate cannot be obtained within the decision window, find ou
 
 #### CB.16:4.5 - Engage the recipient and handle a changed proposal
 
-Confirm that the recipient can receive the contribution in time and through a usable route. Present the request with its practical reason, represented constituency and mandate. Provide the evidence needed for the decision at a level the recipient can inspect.
+Check the route and deadline for submission. To influence a choice, allow the recipient time to consider the contribution and act on it. Present the request with its practical reason, represented constituency and mandate. Provide the evidence needed for the decision at a level the recipient can inspect.
 
 Identify the authorized route for submission and the person or body empowered to decide. Receipt at the proper office can complete the representative’s order to file, while a substantive response is pending. If the rule gives an unanswered filing an effect at a deadline, apply its conditions. If no timely route remains, return the limitation to the participants.
 

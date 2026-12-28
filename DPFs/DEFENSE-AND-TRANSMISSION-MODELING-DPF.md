@@ -49,7 +49,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 8 | [DTM.8 - Compare Protective Actions against Continuing or Spreading Activity by Target and Remaining Effects](#dtm8---compare-protective-actions-against-continuing-or-spreading-activity-by-target-and-remaining-effects) | Stable | contact; established activity; consequence; restoration; feasible protection | DTM.1–3; FPF C.32.MWA |
-| 9 | [DTM.9 - Model Damage and Feedback from Protective Responses to Continuing or Spreading Activity](#dtm9---model-damage-and-feedback-from-protective-responses-to-continuing-or-spreading-activity) | Stable | costly response; memory; differential sensitivity; protection backfires | DTM.3/.4/.6/.8; MMP.18; FPF C.30.LCA |
+| 9 | [DTM.9 - Model Damage and Feedback from Protective Responses to Continuing or Spreading Activity](#dtm9---model-damage-and-feedback-from-protective-responses-to-continuing-or-spreading-activity) | Stable | costly response; memory; differential sensitivity; protection backfires | DTM.3/.4/.6/.8; MMP.9 for reduction, MMP.18 for coupling; FPF C.30.LCA |
 
 # Defense and Transmission Modeling DPF Readme
 
@@ -161,7 +161,7 @@ The reference of protection remains explicit throughout: who is protected from w
 
 ## DTM.Reference:5 - What counts as a useful result
 
-A first result can be a bounded relation with a discriminating next observation. More detailed modeling is useful when it changes a feasible choice.
+A first result can be a bounded relation with a discriminating next observation. More detailed modeling can help when it changes the explanation, prediction or choice.
 
 For a connected use, ask:
 
@@ -209,7 +209,7 @@ These contributions remain external to DTM. The links return to the supplying pu
 | --- | --- | --- |
 | [FPF Core](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) — A.6.P.RI, C.36, C.36.RP, D.3/D.4 | Reference restoration, cultural continuation and recovery, ethical claims about affected parties and responses to conflicts between those claims | Establish the participant, consequence and cultural relation before characterizing harm or recovery. |
 | FPF Core — C.30.LCA, C.32.MWA, B.1.5.EW | Layered control and simultaneous Method participation | Needed when the explanation or action depends on those relations; a contact network alone does not establish them. |
-| [Mathematical Modeling (MMP)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md) — MMP.7/.11/.16/.18/.19 | Observation model, state and law construction, distinguishing explanations, coupling and reduction, counterfactual comparison | Supplies the modeling operations. A subject-supported mechanism and the conditions of causal comparison must still be available. |
+| [Mathematical Modeling (MMP)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md) — MMP.7/.9/.11/.16/.18/.19 | Observation model, state and law construction, distinguishing explanations, coupling, reduction, counterfactual comparison | Supplies the modeling operations. A subject-supported mechanism and the conditions of causal comparison must still be available. |
 | [Mathematical Thinking (MATH)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-PRACTICE-DPF.md) and [Computational Thinking (CMP)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/COMPUTATIONAL-THINKING-DPF.md) | Construction, analysis and computational execution of the chosen model | Use the methods needed by the actual representation; a qualitative first result need not require a simulation. |
 | [Economic Reasoning and Coordination (ECO)](https://github.com/ailev/FPF/blob/main/DPFs/ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md) — ECO.8 | Coordination, authority and cost-bearing distinctions | Relevant to the compatibility and institutional cases; utility comparison does not establish permission to change an arrangement. |
 | [Operations Management (OPS)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) — OPS.10/.19 | Usable capacity under the required service conditions; reconciliation with other operating work | Use these results in DTM.8 when limited resources change the protective effect or displace other commitments. |
@@ -285,7 +285,7 @@ A difference is meaningful only against that comparison. If a provider bears a c
 
 For a claim about use, start from the occasions on which the practice could make a difference. For a mean per occasion, divide the occasions into disjoint groups that together cover them all. Weight each group's mean by its share of the occasions (DTM.3 §4.4). A change in the mix can alter the result even when each group's mean stays fixed. Include occasions where a missing partner prevents use.
 
-When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. A new investigation is useful only if its result could improve the receiving decision enough to warrant its cost.
+When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. Complete any required check. For optional investigation, weigh what it could add to the finding or decision against its cost.
 
 #### DTM.1:4.4 - Relate continuation to consequences
 
@@ -486,9 +486,9 @@ Stop when the law supports the intended comparison. Return to the event path if 
 
 #### DTM.2:5.1 - Transmission can reconstruct the practice
 
-Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Count one source per first use. Among these first uses, 60% carry A and 40% carry B. The expected flows are 18 and 12.
+Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Count one source per first use. Given uptake, suppose the source uses A with probability 0.6 and B with probability 0.4. We expect 30 first uses in all, 18 from A sources and 12 from B sources.
 
-Assume the recipient retains A after an A encounter with probability 0.9, while a B encounter yields A with probability 0.2. The other outcomes yield B. The receiving flows are:
+Among first uses from A, suppose the recipient retains A with probability 0.9. Among first uses from B, the probability of producing A is 0.2. The other outcomes yield B. The receiving flows are:
 
 ~~~text
 A: 0.9 × 18 + 0.2 × 12 = 18.6
@@ -624,7 +624,7 @@ Aggregate first-uptake probabilities over distinct eligible recipients, not enco
 
 Use DTM.2's conditional factors and resulting-variant rule where needed. Give the readiness scale on which a response law holds. Recoding readiness can change the shape of that law. Do not multiply a capability score by a contact count without explaining how that score changes the selected event probability or rate.
 
-Then name the observation that could establish or challenge the proposed state-to-event relation. If two mechanisms predict different outcomes for the same state, retain both until the receiving decision warrants discrimination by MMP.16.
+Then name the observation that could establish or challenge the proposed state-to-event relation. If two mechanisms still fit but predict different outcomes for the same state, keep both in view. Use MMP.16 if distinguishing them matters to the requested explanation, prediction or decision. Complete required checks. Weigh the gain from any optional test against its full cost.
 
 #### DTM.3:4.3 - Recover the feedback from wider spread
 
@@ -738,7 +738,7 @@ Connect change within a participant to spread among participants when a change i
 
 The historical [Katz–Shapiro model of compatibility and network effects (1985)](https://idv.sinica.edu.tw/kongpin/teaching/io/KatzShapiro1.pdf) supplies a contrasting mechanism in which others' adoption changes a user's outcome. Its equilibrium approach does not by itself provide the adoption or learning dynamics used here.
 
-MMP.18 provides general coupling and reduction methods. C.32.MWA preserves distinctions between structures. DTM adds the construction connecting participant state, transmission contribution and conditions changed by spread.
+MMP.18 connects the models. MMP.9 tests what a simpler description of their evolution would retain. C.32.MWA preserves distinctions between structures. DTM adds the construction connecting participant state, transmission contribution and conditions changed by spread.
 
 ### DTM.3:12 - Relations
 
@@ -1020,7 +1020,7 @@ For a question needing no scalar aggregate, retain the corresponding source and 
 
 #### DTM.5:4.4 - Test the proposed selection mechanisms
 
-For within-group selection, identify the process by which variants contribute differently under the group's conditions. For a between-group explanation, identify what group property changes survival, contribution, recruitment or successor formation.
+Did any units arrive from outside the groups? Account for their contribution to the mean separately ([§4.3](#dtm543---decompose-the-aggregate-change), [worked example in §5.4](#dtm554---external-arrival-changes-the-receiving-mean)). For within-group selection, identify the process by which variants contribute differently under the group's conditions. For a between-group explanation, identify what group property changes survival, contribution, recruitment or successor formation.
 
 Could a difference in access, support, age or observation completeness produce the same decomposition? Trace the occasions available to each group, how choices were made within them and what was actually observed. Check contact with the source separately from exposure to the material (§5.1 and [C.36 §4.2](https://fpf.tools/C.36:4.2)). Choose a distinguishing observation with MMP.16 and the applicable research method.
 
@@ -1068,7 +1068,7 @@ Most workers could use one source team’s procedure in just a few large success
 
 One procedure instance A continues from the identified source, with B-share z_old = z_cov = 0. One instance B arrives from outside that source set. The receiving population has two instances, so c=1/2 and z_ext=1. Its B-share is (1/2)×0 + (1/2)×1 = 1/2. A source-only calculation would return zero because it answers only for the covered part.
 
-If the external instance's variant is unknown, the whole-population B-share lies between 0 and 1/2. Additional source tracing is needed only if that uncertainty changes the receiving decision. Neither result attributes the external arrival to selection within the original source.
+If the external instance's variant is unknown, the whole-population B-share lies between 0 and 1/2. Additional source tracing is needed if the requested explanation or decision depends on this uncertainty and no other evidence resolves it. If the external arrival cannot be traced, state what remains open. Neither result attributes the external arrival to selection within the original source.
 
 #### DTM.5:5.5 - Two sources for one procedure
 
@@ -1136,7 +1136,7 @@ Multilevel change is not simply the same selection calculation repeated at large
 
 ### DTM.6:1 - Problem frame
 
-**Use this when** a method spreads, persists or works differently in the presence of another variant, and treating the two independently would change the decision.
+**Use this when** a method spreads, persists or works differently in the presence of another variant, and treating the two independently could change the explanation, prediction or decision.
 
 Two procedures may draw on the same limited capacity. One practice may teach a notation needed by another. A shared response to both may restrict them unequally. These are different mechanisms; identifying the connection comes before choosing an equation.
 
@@ -1512,7 +1512,7 @@ Use an established subject fault-analysis or control method when it already reso
 
 ### DTM.8:1 - Problem frame
 
-**Use this when** several proposed protective actions promise a similar improvement but act on different parts of a continuing or spreading practice.
+**Use this when** you need to know what a protective action changed, could change or might leave unresolved in a continuing or spreading practice. Several proposals may promise a similar improvement but act on different parts of the practice.
 
 Reducing exposure does not necessarily stop an already established activity. Reducing its consequences does not necessarily stop its further transmission. Restoring a useful function does not necessarily restore the old arrangement. These differences determine what the action can accomplish and what must accompany it.
 
@@ -1672,7 +1672,7 @@ The location of an intervention determines which relations it can change. Keepin
 
 **What must survive withdrawal?** We **adapt** the attention to dependent systems, continuity and necessary records in [NIST AI RMF Playbook, GOVERN 1.7](https://airc.nist.gov/airmf-resources/playbook/govern/). The guidance concerns retirement of AI systems. In §§4.4–4.5 we follow outstanding choices through their possible exercise. A list of present users can miss a right that nobody has exercised (§5.4). Check again when an agreement can be renewed or the replacement loses access.
 
-Comparing the four targets costs more than counting a single reduction. Stop once the supported differences suffice to choose among feasible actions. The receiving practice establishes actual effects, and decision methods compare their consequences.
+Comparing the four targets costs more than counting a single reduction. Stop once the supported differences answer the question and any required checks are complete. For a choice, establish how the differences bear on the feasible actions. The receiving practice establishes actual effects, and decision methods compare their consequences.
 
 ### DTM.8:12 - Relations
 
@@ -1697,7 +1697,7 @@ A checking process may consume the capacity it protects. A rule triggered by vis
 
 Start by making the response itself part of the causal account. The first result is a conditional model of its formation, persistence, costs and differentiated effects, sufficient to compare the proposed change with a plausible alternative.
 
-If a fixed external constraint has adequate subject evidence and its response dynamics do not matter to the receiving decision, retain that simpler model.
+If a fixed external constraint has adequate subject evidence and its response dynamics cannot change the required explanation, prediction, comparison or decision, retain that simpler model.
 
 ### DTM.9:2 - Problem
 
@@ -1736,9 +1736,9 @@ Distinguish when an obligation or permission takes effect from when its holder c
 τa' = F(x,u) − a, with τ > 0.
 ~~~
 
-At a fixed indicated response, a longer time scale gives a smaller initial adjustment for the same gap. If the gap is already zero the response stays there while the indication stays fixed. Check the proportionality and time scale before using this simplification. Learning, limited capacity or retained evidence can require a different model (§5.4). Use MMP.11 and MMP.18 to choose the state and test a reduction.
+At a fixed indicated response, a longer time scale gives a smaller initial adjustment for the same gap. If the gap is already zero the response stays there while the indication stays fixed. Check the proportionality and time scale before using this simplification. Learning, limited capacity or retained evidence can require a different model (§5.4). Use MMP.11 to construct a missing response law, MMP.9 to test what a simpler state or update would preserve and MMP.18 to connect the response to another model.
 
-Test the simplification against the decision. A stationary comparison can tolerate a reduction that would be unsuitable for startup, short disturbances or a deadline. Even a fast response can matter when a brief transient crosses an irreversible boundary.
+Test the simplification against the question at hand. A stationary comparison can tolerate a reduction that would be unsuitable for startup, short disturbances or a deadline. Even a fast response can matter when a brief transient crosses an irreversible boundary.
 
 #### DTM.9:4.3 - Follow effects on useful work, unwanted activity and transmission
 
@@ -1867,7 +1867,7 @@ The opposite bias treats any costly response as unjustified. A response may rema
 
 ### DTM.9:9 - Consequences
 
-The model can expose protective actions that worsen the stated outcome and identify when a narrower or differently timed response could help. It also makes uncertainty costly in a visible way: lacking a reliable distinction may rule out the apparently best action. Added dynamics are worthwhile only when they change a consequential comparison.
+The model can expose protective actions that worsen the stated outcome and identify when a narrower or differently timed response could help. It also makes uncertainty costly in a visible way: lacking a reliable distinction may rule out the apparently best action. Retain response dynamics where the explanation, prediction, comparison or decision depends on them.
 
 ### DTM.9:10 - Rationale
 
@@ -1881,14 +1881,14 @@ A response belongs inside the model when it is produced by, and changes, the mod
 
 **Can the restriction obscure its own effects?** We **adapt** [Lakkaraju et al., *The Selective Labels Problem* (2017), Fig. 1](https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf#page=4). Earlier decisions can determine which outcomes become observable. Their comparison of predictors has its own assumptions. In §4.5 we also ask whether the observations still allowed could change this decision in time (§5.4). Reopen that comparison when another source of evidence becomes available or the admission rule changes.
 
-A fixed response can suffice when variations in its cost, memory or dependence on the work cannot change the choice. Where they can, trace those specific dependencies. Test simplifications with MMP.18 and recover the control relations with C.30.LCA. The subject practice establishes which actions are feasible.
+A fixed response can suffice when variations in its cost, memory or dependence on the work cannot change the required explanation, prediction, comparison or choice. Otherwise trace those dependencies. Test the reduction with MMP.9, check exchanges between models with MMP.18 and recover the control relations with C.30.LCA. The subject practice establishes which actions are feasible.
 
 ### DTM.9:12 - Relations
 
 - **DTM.6** supplies the interaction relation; **DTM.7** supplies a possible diversion point.
 - **DTM.8** distinguishes action targets before their response dynamics are compared.
 - **DTM.2/.3/.4** connect change, spread and persistence; **DTM.5** distinguishes changes within groups, differences in their contributions and the formation of successor groups.
-- **MMP.11/.16/.18** provide state construction, discriminating evidence and justified coupling or reduction.
+- **MMP.11** helps construct the response law, **MMP.16** designs distinguishing observations, **MMP.18** connects the models and **MMP.9** checks what a reduced model can predict.
 - **C.30.LCA**, **C.32.MWA** and **A.6.P.RI** retain control, simultaneous method support and reference distinctions.
 
 ### DTM.9:End

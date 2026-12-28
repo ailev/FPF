@@ -55,7 +55,7 @@ This framework has its own publication in the [FPF Library DPF catalogue](https:
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [ECO.7 - Coordinate Use and Renewal of a Shared Resource](#eco7---coordinate-use-and-renewal-of-a-shared-resource) | Stable | shared resource; renewal; access; collective rules. Can separate uses and contributions preserve the resource? | Physical and operating resource account; ECO.8 or ECO.9 when wider coordination or a change of rule is needed. |
 | 2 | [ECO.8 - Join Direct Cooperation with a Wider Economic Order](#eco8---join-direct-cooperation-with-a-wider-economic-order) | Stable | direct cooperation; extended order; contribution to the whole. Which coordination mechanism fits each relation? What can each party still rely on (§4.2)? | The actual cooperation and exchange relations; ECO.7 for a shared constraint. |
-| 3 | [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](#eco9---decide-whether-and-how-to-change-economic-rules-through-their-working-practices) | Stable | institutional change; cultural evolution; capability. Should this rule be retained or changed, and what working contribution is needed? | Current practice and a question about retaining or changing it; C.36 cultural continuation; HCD/MDPE capability. |
+| 3 | [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](#eco9---decide-whether-and-how-to-change-economic-rules-through-their-working-practices) | Stable | institutional change; cultural evolution; capability. Should this rule be retained or changed, and what working contribution is needed? | Current practice and a question about retaining or changing it; C.36 cultural continuation; IS.2 for barriers to use, HCD.3 for a possible capability gap. |
 
 ## Part IV - Efficiency and demand
 
@@ -101,7 +101,7 @@ Now suppose a reusable interface and another qualified supplier become available
 
 For an allocation, start with the use or condition to be protected, where it matters and by when. Trace who can affect it. Determine which actions can be exercised together and what their combination permits at the point of use. For example, for water deliveries to several groups, separate the amount available over the whole period from what can reach the protected user in time. Compare the withdrawals that the rights holders can make in the same resource account, including successive draws from the same stock. A reservation for one group can limit what the others may take. A meter or balance may establish delivery. For actual use, also account for storage, losses and onward transfers. To design a new rule, find a decision within someone's authority that would protect the required use, then check what choices the rule still leaves to others.
 
-In the water example, suppose the supply recovers but some users cannot operate the new digital access procedure. The water calculation still answers its physical question. Investigate the access problem and, if asked to restore access, assess assistance, a different procedure or the capability the users need. HCD and MDPE can help develop the relevant capability or practice. Publishing the digital rule establishes neither access nor ability to use it.
+The calculation can show that the water supply has recovered. Can each household now obtain water through the new digital procedure? Find where the attempt stopped. If a required access code never arrived, that failure tells us nothing about the user’s ability to enter it. Check the conditions of use ([IS.2 §4.2](IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md#is242---distinguish-explanations-that-matter-to-the-finding-or-response)). To assess ability, check what people can do with the required access and usual help ([HCD.3 §4.2](Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd342---compare-decision-changing-rivals)). To restore access, compare changes to the procedure, assistance and training. Publishing the rule proves neither access nor ability.
 
 - **Stop or return:** Give the supported answer about the allocation or rule. If it remains limited by physical supply, access or capability, identify the missing contribution and obtain it when the task requires it and it is available.
 
@@ -254,7 +254,7 @@ Reconsider a Method when new evidence changes its explanation, a relevant instit
 
 ## ECO.Reference:9 - External contributions and entry
 
-Use [FPF B.1](../FPF-Spec.md#b1---holon-aggregation-and-part-whole-construction) when an economic conclusion about a whole depends on how results for its parts combine. B.1.5 explains the relation between constituent and encompassing methods. For a financial comparison where the parties' holdings or the boundary of a group matter, [FDM.2](FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md#fdm2---choose-party-and-group-boundaries-for-financial-modeling) helps construct the account. Use FDM.3 for a disputed contractual event or conditional flow. C.11 supports proportionate inquiry and C.36 explains the continuation of practices.
+Use [FPF B.1](../FPF-Spec.md#b1---holon-aggregation-and-part-whole-construction) when an economic conclusion about a whole depends on how results for its parts combine. B.1.5 explains the relation between constituent and encompassing methods. For a financial comparison where the parties' holdings or the boundary of a group matter, [FDM.2](FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md#fdm2---choose-party-and-group-boundaries-for-financial-modeling) helps construct the account. Use FDM.3 for the events and flows the contract provides for. To establish what happened and how it changed a position, use [FDM.4](FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md#fdm4---establish-what-a-financial-action-changed). C.11.DUA supports proportionate inquiry and C.36 explains the continuation of practices.
 
 Use the Management Suite for the cited financial, accounting, operating, asset, organizational or corporate work. Explanation Design (EXD) addresses explanation. Human Capability Development (HCD), in the Human Capability Engineering Suite, addresses human learning. Use existing qualified contributions directly. Obtain or develop a missing result when the economic question depends on it.
 
@@ -431,6 +431,8 @@ Suppose two packaging inserts meet the same performance requirements and differ 
 A matching offer raises the first material to €4 per unit. The current insert now costs €8. The substitute saves €1.50 per package before the €150 changeover. For a confirmed order of 200 packages that gives €300 gross and €150 net saving. Under these terms a practitioner with the necessary authority can select the substitute while the market cause remains open.
 
 If 50 packages remain before a contracted cheaper delivery, the €75 gross saving would leave the substitute €75 more expensive after changeover. At 100 packages the €150 gross saving covers the €150 changeover exactly. Under the stated assumptions the monetary costs then tie, so another consequence can matter. If functional qualification is missing, include its cost, timing and outcome in the comparison. For an offer restricted to certain order sizes, use only those sizes in the comparison.
+
+Now change just the tariff. Suppose that from 200 packages the current material costs €3.50 per unit for the entire order. At 150 packages switching saves €75 after changeover. At 200 the current insert costs €7 per package, so switching would save only €100 before changeover and cost €50 more overall.
 
 #### ECO.2:5.2 - A price has a different scope
 
@@ -1363,7 +1365,7 @@ Use these questions with FPF’s account of cultural variation, transmission, se
 
 ### ECO.9:12 - Relations
 
-Use ECO.7 and ECO.8 when shared resources or the connection between orders motivates a rule question. Use C.36 for cultural continuation, HCD or MDPE for the relevant capability or practice, and OCE for a selected organizational change. Use C.11.DUA to assess the value and cost of further inquiry. Use OPS.13 to compare workload with provision when continuing obligations are promised in a trial or changed service.
+Use ECO.7 and ECO.8 when shared resources or the connection between orders motivates a rule question. Use C.36 for cultural continuation. Trace a difficulty in using the rule with IS.2. If support is needed, design it with the recipients (IS.3). Use HCD.3 to find out whether the work calls for developing a capability. Use OCE for a selected organizational change. Use C.11.DUA to assess the value and cost of further inquiry. Use OPS.13 to compare workload with provision when continuing obligations are promised in a trial or changed service.
 
 ### ECO.9:End
 

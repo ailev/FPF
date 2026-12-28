@@ -823,7 +823,7 @@ Correct a source record only through the source's appropriate authority and proc
 
 If the correspondence and supplied facts answer the receiving question, return the conclusion for that use. Where action follows, use the correspondence under the applicable instruction. Keep the correspondence available for work that depends on it.
 
-If an amount, time or effect remains unknown, state the exact missing fact and establish it from available evidence or seek it from a source or checker able to supply it. For a disputed institutional condition, apply a governing rule or existing decision that settles it. Return any remaining decision to its competent holder. A technical retry is appropriate only after the state and applicable recovery rule are adequate; a missing settlement confirmation is not a reason to issue a potentially duplicate payment.
+When several readings remain possible, check what follows under all of them. If the task still requires an unknown amount, time or effect, state the exact missing fact and establish it from available evidence or seek it from a source or checker able to supply it. For a disputed institutional condition, apply a governing rule or existing decision that settles it. Return any remaining decision to its competent holder. A technical retry is appropriate only after the state and applicable recovery rule are adequate; a missing settlement confirmation is not a reason to issue a potentially duplicate payment.
 
 The reconciliation can finish with a correspondence plus one bounded unresolved claim.
 
@@ -1168,7 +1168,7 @@ Independent work can continue when its own permissions and prerequisites hold. A
 
 On return, check that the answer concerns this subject, action, scope and time. Apply a settled condition under the service instruction. Check that a new authorization is effective for the proposed use. If the service owes provision, the provider must perform it under those terms.
 
-For a refusal, explain the reason the applicable rule gives and the correction, alternative or challenge route that the applicable arrangement actually provides. A competent refusal may be the correct case disposition while the requested condition remains unprovided. Do not report the beneficiary's service as supplied merely because the administrative inquiry ended.
+For a refusal, give the reasons due to this recipient within the applicable disclosure rules. Explain any available correction, alternative or challenge. Where reasons must be withheld, let the recipient identify the reply for any review and keep its grounds accessible in time to the authorized reviewer (§1). A competent refusal may be the correct case disposition while the requested condition remains unprovided. Do not report the beneficiary's service as supplied merely because the administrative inquiry ended.
 
 If the answer or effect is still unavailable, preserve the specific uncertainty, the responsible next action and any applicable time or stop condition. The useful completed result may be an actionable resolution request, with the dependent provision still unfinished.
 
@@ -1286,11 +1286,11 @@ Specify what needs to be true, for whom or what, under which relevant rule and t
 
 Consider the consequences of a mistaken positive or negative answer for this use. That consequence helps identify the applicable evidence requirement and any needed specialist contribution; it does not authorize the handler to invent a numerical confidence threshold.
 
-For example, proving that a claimant has an effective assignment does not prove that a particular expense falls under it. Checking the expense's category does not establish that it has not already been reimbursed. Select only the claims actually required for the receiving action.
+For example, proving that a claimant has an effective assignment does not prove that a particular expense falls under it. Checking the expense's category does not establish that it has not already been reimbursed. Select the claims needed for the requested finding, action or prescribed check.
 
 #### ADM.7:4.2 - Match available evidence to the claim
 
-Use an applicable existing result when it suffices. Before commissioning another check, establish what evidence is missing. Identify the actual subject, source, criterion, relevant time and stated limitations. Establish enough correspondence to know that the result concerns this person, expense, grant or provider attempt.
+Use an applicable existing result when it suffices. Carry out any prescribed check. Before commissioning an additional one, establish what evidence is missing. Identify the actual subject, source, criterion, relevant time and stated limitations. Establish enough correspondence to know that the result concerns this person, expense, grant or provider attempt.
 
 Distinguish the source's identity from the truth of its content. A signed record can support an origin claim while leaving scope, effective date or substantive correctness disputed. [FPF A.10][A10] supplies source recovery and bounded reliance when that account needs to remain inspectable; it does not perform the domain check.
 
@@ -1314,7 +1314,7 @@ Return the substantive result in ordinary language and retain distinctions the r
 | Evidence supports the negative condition | Apply the service rule's response to that established negative result. |
 | The evidence is insufficient or conflicting | Report what remains uncertain. Use any directly obtainable evidence or seek the specific competent contribution that would resolve it. |
 | The chosen check is inapplicable | Choose the check that actually answers the claim, or return the missing method; an irrelevant test supplies no positive or negative answer. |
-| The check cannot currently be performed | Use an adequate existing result or separately permitted alternative if available; otherwise report the unavailable check and dependent action. |
+| The check cannot currently be performed | Use an adequate existing result or alternative if the governing procedure allows it; otherwise report the unavailable check and dependent action. |
 
 An unavailable mechanism is a fact about checking, not a negative answer about the claimant. A policy may prescribe refusal or deferral when evidence is missing, but that disposition still differs from proof that the claim is false.
 
@@ -1366,7 +1366,7 @@ The pattern assumes access to applicable criteria and qualified sources. It cann
 
 **Unknown means false** turns unavailable evidence into an accusation or an incorrect case account. Preserve uncertainty while applying the policy's actual response to missing evidence.
 
-**Check everything again** ignores adequate existing results. Recheck only a claim whose receiving use or relevant condition has changed.
+**Check everything again** ignores adequate existing results. Perform any required repeat. Otherwise reuse an adequate result while its grounds still hold for this use.
 
 ### ADM.7:9 - Consequences
 
@@ -1766,7 +1766,7 @@ If the fulfillment rule is unavailable or disputed, use a sufficient existing de
 
 #### ADM.10:4.2 - Align the claims before comparing them
 
-Recover what each record asserts and what evidence supports actual performance. Establish event identity and participant correspondence through ADM.4 when needed. Use [SIE.4 through SIE.6][SIE] for an unresolved source-meaning or identity question.
+Recover what each record asserts and what evidence supports actual performance. Establish event identity and participant correspondence through ADM.4 when needed. Use [SIE.2](../Engineering%20DPF%20Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sie2---recover-and-qualify-source-semantics-and-authority) for an unresolved meaning within a source and [SIE.4](../Engineering%20DPF%20Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sie4---judge-cross-source-correspondences-and-their-permitted-uses) through [SIE.6](../Engineering%20DPF%20Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sie6---fuse-source-qualified-claims-without-erasing-conflict) for correspondence, identity or the conclusion the records support together.
 
 Match quantities, units, direction, gross or net basis, allocation, observation time and coverage where those distinctions can change the conclusion. Could several entries describe one act, or identical entries describe separate acts? Use the evidence that links the entries to those acts. For each matching consistent with the evidence, count each effect once under §4.3. If no matching fits, resolve the conflict before relying on the records. Otherwise which totals or bounds hold across them all (§5.2)?
 
@@ -1807,7 +1807,7 @@ Check that the amount is permitted and deliverable. Reserve it against concurren
 
 If each history permits one exact addition, who must fix the amount? Use what that party can learn by the time it must choose. Include the possibility of no reply. Histories still possible together must require the same amount. Otherwise one decision would have to supply two amounts. Agreement suffices if the party can choose and deliver that amount in time. If the issuer can authorize a provider to decide, check the mandate on what the issuer knows and the amount on what the provider will know. Check earlier reservations, instructions and approvals together across the outcomes they must serve. See [C.43 §4.2](https://fpf.tools/C.43:4.2) when the obligation allows a range.
 
-For an unknown earlier effect, use applicable evidence about the same attempt or seek it through the provider when that result is missing. Reconcile any effect already obtained. Hold only the action that could duplicate a pending or uncertain effect. Establish how to resolve that uncertainty. Once an earlier instruction can no longer take effect, use the authorized continuation for its unfulfilled part.
+If the task requires establishing an unknown earlier effect, use applicable evidence about the same attempt or seek it through the provider. Reconcile any effect already established. Hold only the action that could duplicate a pending or uncertain effect. Establish how to resolve any uncertainty that still matters. Once an earlier instruction can no longer take effect, use the authorized continuation for its unfulfilled part.
 
 Resolve a dispute about the obligation or its interpretation from an applicable rule or existing authorized decision when that settles it. Use ADM.6 for the question still requiring a competent decision. The reconciliation cannot settle that dispute by choosing one participant's preferred record.
 
@@ -1977,9 +1977,9 @@ Identify the failure that can defeat the combined result: a missing specialist a
 
 Keep completed contributions available within the conditions they still meet. Independent work can proceed under its own permission, as when a price inquiry is ready while booking authority is pending.
 
-For a proposed service, establish the combinations recipients may request and who controls each timely response. For a promise to complete each eligible request, find one preparation that works until the provider can tell which response is due. Follow each distinction to a timely response, satisfying all requirements that apply together. For a period-level proportion or accepted risk, assess the timely responses against that criterion and retain any individual obligations that also apply. For overlapping cases, account for resource windows, priorities, repeated work and existing commitments. OPS.8 supplies operational joins and protection; OPS.12–OPS.13 supply material burden and promise questions. A shared specialist already committed elsewhere is not additional simultaneous capacity.
+For a proposed service, establish the combinations recipients may request and who controls each timely response. At each choice, find one permitted step across cases still indistinguishable to whoever must commit the work (ADM.5 §4.6). Check what the providers can still do as they learn more. If each eligible request is guaranteed, show how to meet all the requirements that apply together in time. For a period-level proportion or accepted risk, assess the timely responses against that criterion and retain any individual obligations that also apply. For overlapping cases, account for resource windows, priorities, repeated work and existing commitments. OPS.8 supplies operational joins and protection; OPS.12–OPS.13 supply material burden and promise questions. A shared specialist already committed elsewhere is not additional simultaneous capacity.
 
-If the effect of an earlier attempt is unknown, use ADM.9–ADM.10 to look for evidence of the effect. If it remains unknown and another action could duplicate it, hold that action and report the unresolved condition, even if individual providers have closed their tasks.
+If an earlier effect is uncertain, use ADM.9–ADM.10 to identify what the available evidence settles. Seek evidence for any effects you still need to verify. If another action could duplicate an unresolved effect, hold that action and report the unresolved condition, even if individual providers have closed their tasks.
 
 #### ADM.11:4.5 - Establish what the connection supports
 
@@ -2290,11 +2290,11 @@ Keep test qualification, implementation and authority distinct. A software provi
 
 #### ADM.14:4.4 - Provide an intelligible response for each consequential outcome
 
-Specify what the handler or mechanism returns when the condition is satisfied, contradicted, unsupported, inapplicable or currently uncheckable. Preserve the distinctions that affect the finding or response in the interface that returns the result.
+Specify what the handler or mechanism returns when the condition is satisfied, contradicted, unsupported, inapplicable or currently uncheckable. Check which distinctions each recipient needs and may see. If several cases require one reply, can the recipient act on it while an authorized reviewer can still tell the cases apart?
 
 For each failure or uncertainty, name the permitted correction, competent review, existing alternative or reasoned refusal. If the applicable rule blocks an action, limit the block to that action. An unrelated permitted inquiry or evidence-recovery request can proceed.
 
-Connect the returned reason to the source and condition the participant can act on. “Rejected by validation” is insufficient when the participant needs to correct a specific mismatch or challenge the relevant rule. ADM.6–ADM.8 supply the case-level resolution, check and permission uses.
+Give each participant the explanation they need and may receive. Connect it to any condition they can correct. If they may challenge a reply without learning its source, make sure an authorized reviewer can recover the grounds in time from a reference to the reply (ADM.6 §4.5). “Rejected by validation” is insufficient when the participant needs to correct a specific mismatch or challenge the relevant rule. ADM.6–ADM.8 supply the case-level resolution, check and permission uses.
 
 #### ADM.14:4.5 - Compare retaining or changing the control
 
@@ -2422,7 +2422,7 @@ Financial and time claims can drift too. Freed staff minutes are reported as cas
 
 ### ADM.15:4 - Solution
 
-*Who needs to decide what? → Whose attempts could the records miss? → What did each participant receive or have to do? → Which events start and end the wait? → What would change the comparison? → What can we conclude or remedy now?*
+*Who needs to establish or decide what? → Whose attempts could the records miss? → What did each participant receive or have to do? → Which events start and end the wait? → What would change the comparison? → What can we conclude or remedy now?*
 
 #### ADM.15:4.1 - Identify the question, service result and affected population
 
@@ -2467,7 +2467,7 @@ Align definitions and conditions before comparing arrangements or periods. Prese
 
 Begin with existing case records, provider effects, qualified checks and participant observations. Match their scope and time to the current question. A recent report can contain old data; two records can repeat the same omission.
 
-Obtain a missing observation only when its attainable answer can change the choice or improve the grounds for a required finding enough to warrant collection and participant burden. Use permitted sources and avoid exposing identities unnecessarily.
+Make any required observation. Seek an additional one only when its attainable answer can change the choice or improve the grounds for a required finding enough to warrant collection and participant burden. Use permitted sources and avoid exposing identities unnecessarily.
 
 Keep a walkthrough estimate, observed count, participant report, forecast and causal explanation distinct. [OCE.13][OCE] supplies the corresponding consequence comparison. To attribute a change to the service arrangement, use a comparison or investigation capable of distinguishing that effect from other explanations.
 
@@ -2479,7 +2479,7 @@ For a financial choice, use [OPS.14][OPS] with the alternatives and horizon of t
 
 Return the finding or comparison, its scope and remaining uncertainty to its intended recipient. For a requested decision, identify the supported choice or proposal and its required authority, or state which missing evidence or decision prevents a choice. An established defect may warrant a bounded repair while a broader effect remains uncertain. Use ADM.14 for a control, ADM.11 for a provider connection or ADM.16 for a transition when that work is needed.
 
-Stop collection when unresolved detail cannot change this use and no other identified decision, assurance or recovery use requires it. Reopen only the affected claim when the population, rule, promise, evidence or arrangement changes.
+Stop optional collection when further detail would not improve the answer or its grounds for this or another identified use. Reopen only the affected claim when the population, rule, promise, evidence or arrangement changes.
 
 ### ADM.15:5 - Archetypal Grounding
 
@@ -2672,9 +2672,9 @@ Return the result for the task. For an assessment, give the consequences or cond
 
 A service owner proposes replacing receipt-by-receipt handling with a travel allowance. The authorized expense-policy owner, using the needed qualified inputs, adopts the following transition for this constructed case:
 
-- Journeys authorized before 1 November retain the earlier receipt-based terms.
+- Journeys authorized before 1 November retain the earlier receipt-based terms unless the traveller makes a valid election under the rule below.
 - Journeys authorized from 1 November use the specified allowance.
-- For a journey authorized before 1 November, the allowance requires a recorded election before disbursement and the confirmation specified by the transition rule.
+- For a journey authorized before 1 November, the allowance applies if and only if both conditions are met before disbursement. The traveller’s election must be recorded and the required confirmation obtained.
 - Existing unresolved payment effects and disputed claims retain their applicable recovery and record conditions.
 
 The expense-policy owner’s decision establishes the applicable terms. The service owner now arranges how providers will handle the cases under them.
@@ -2683,7 +2683,7 @@ The expense-policy owner’s decision establishes the applicable terms. The serv
 | --- | --- |
 | Journey authorized on 28 October, performed on 3 November, claim submitted on 6 November | Use the earlier terms when there was no effective election. Apply the allowance for a valid election. If the election records are unavailable, keep the regimes still possible for this case. The submission date does not select the new regime. |
 | Journey authorized on 2 November | Use the allowance instruction with its applicable eligibility and payment conditions. |
-| Journey authorized before 1 November with a valid recorded election and required confirmation before disbursement | Apply the allowance. When reviewing the handling, distinguish this permitted exception from an error in applying the receipt rule. |
+| Journey authorized before 1 November, with both the election recorded and the required confirmation obtained before disbursement | Apply the allowance. When reviewing the handling, distinguish this permitted exception from an error in applying the receipt rule. |
 | Authorization date or election basis cannot be established | Check the authorized action, amount, timing and required records under the regimes still possible. If all support the same payment and the terms permit proceeding, provide it. Seek further evidence when the disposition differs or when identifying the governing regime is itself due. |
 | Payment instruction already issued, effect unknown | Recover evidence of that attempt’s effect. Hold a further payment or conversion that could duplicate it while the effect remains unknown. |
 

@@ -1352,7 +1352,7 @@ The word “bound” can also conceal a direction error. A convenient relaxed ca
 
 ### CMP.5:7 - Conformance Checklist
 
-- The original feasible candidates, objective and useful next decision are stated.
+- The original feasible set, objective and question to be answered are clear.
 - Every original candidate has the required representation in the relaxed problem, with the inequality in the needed direction.
 - The relaxed solver's returned candidate, optimum, bound or estimate is used at its actual strength.
 - Recovery is effective and its feasibility is established under the original conditions when an original candidate is promised.
@@ -1368,7 +1368,7 @@ The word “bound” can also conceal a direction error. A convenient relaxed ca
 | Return the relaxed point as the original answer | Fractions or forbidden transitions can make it unusable. Construct and check recovery under the original conditions. |
 | Round without examining the constraint | Coverage or capacity can fail. Derive the rounding direction and repair from the constraint. |
 | Reuse the old relaxation after adding allowed operations | A former lower bound can become an overestimate, as with diagonal moves. Rebuild the problem comparison. |
-| Tighten a bound after the decision is settled | Additional optimization consumes resources without changing the next action. Stop or redirect effort according to the receiving use. |
+| Tighten a bound after it has answered the only question at issue | What would further work establish for the required finding, its justification or a decision? Complete any required checks. Refine further only if the gain warrants the cost. |
 
 ### CMP.5:9 - Consequences
 
@@ -1410,7 +1410,7 @@ For :4.2–4.5, compare relaxation and recovery with a direct algorithm, a cheap
 
 ### CMP.6:1 - Problem frame
 
-**Use this when** a desired result is hard to construct directly, but the current candidate reveals a computable improvement: a beneficial local replacement, a derivative, a violated condition or feedback about a proposed change. You need to turn that information into an update rule and determine what repeated updates can establish.
+**Use this when** a desired result is hard to construct directly, but local information suggests a change you can compute. It might come from a possible replacement, a derivative, a violated condition or feedback about a proposed change. You need to turn that information into an update rule and determine what repeated updates can establish.
 
 This is an algorithmic design problem. It occurs in discrete local search, iterative equation solving, optimization and learning procedures. The input need not be numerical: swapping two choices or changing one symbol can be the available operation. The difficulty is connecting an accessible local signal to a useful change of the whole candidate.
 
@@ -1491,7 +1491,7 @@ Choose a useful decrease threshold tau >= 0 before inspecting the comparison. Ac
 
 Repeated adaptation needs error control across comparisons as well as within each comparison. Number proposed comparisons j=1,2,..., assign failure budgets `delta_j=delta/(j*(j+1))`, and let CMP.9 construct a simultaneous interval using delta_j for each. Choose that comparison's candidates from the earlier history, then collect fresh observations satisfying its stated law conditional on that history. The conditional failure bound is at most delta_j; summing these bounds gives probability at least `1-delta` that all comparisons used in the adaptive sequence are covered. Reusing observations to select the proposal and then treating them as fresh comparison evidence needs a different valid argument.
 
-On this joint event, every accepted move decreases the same J. A finite candidate set cannot revisit a candidate through such moves. This does not guarantee that each noisy comparison resolves in finite time, especially at equality. A tau-local conclusion additionally needs every neighbor's comparison to rule out a decrease greater than tau at the returned candidate, or a bound covering the remaining neighbors. Without that coverage, return an improved candidate and the unresolved alternatives. A changed objective, admissible set or feedback law reopens the affected comparisons.
+On this joint event, every accepted move decreases the same J. A finite candidate set cannot revisit a candidate through such moves. This does not guarantee that each noisy comparison resolves in finite time, especially at equality. A tau-local conclusion additionally needs every neighbor's comparison to rule out a decrease greater than tau at the returned candidate, or a bound covering the remaining neighbors. Without that coverage, return the current candidate, any improvement you established and the alternatives still open. A changed objective, admissible set or feedback law reopens the affected comparisons.
 
 ##### CMP.6:4.3.2 - Construct progress from a noisy direction
 
@@ -1541,7 +1541,7 @@ For a constrained optimum, the full gradient need not vanish. Use the absence of
 
 For noisy comparisons, distinguish a resolved interval test from an exhausted sampling budget. For stochastic directions, the fixed budget in :4.3.2 supports its expected result for the selected output, not an observed certificate for a particular last iterate. If a separate assessment is required, perform it under the specified conditions. Otherwise weigh its possible contribution against its cost. Distinguish the evidence for the assessment from the samples used to choose the update.
 
-When time runs out, return the best admissible candidate or current approximation together with any supported bound. A tolerance or resource limit belongs to the use that needs the result.
+When time runs out, return the best admissible candidate you can identify so far or your current approximation. Give any supported bound and the limits of the comparison. A tolerance or resource limit belongs to the use that needs the result.
 
 #### CMP.6:4.6 - Revisit the source of a failed improvement
 
@@ -1699,7 +1699,7 @@ State whether the recipient needs one rule, a set of alternatives, an uncertaint
 
 Identify the supplied inputs, labels, rewards, demonstrations or other observations and how they were obtained. For missing labels, delayed feedback, selection effects or dependence between examples, state what the learning procedure can observe. Distinguish information available when the prediction is due from feedback for later predictions. If a probability model of the records is needed, use one that fits their actual selection and recording, or use MMP.7 to build it.
 
-Choose the feedback regime before deriving the update. In supervised learning, the supplied target response can evaluate a candidate prediction directly. In bandit feedback, only the consequence of a chosen action is observed; an update requiring all unchosen consequences is unavailable. A self-produced label remains the output of another rule and can propagate its errors.
+Choose the feedback regime before deriving the update. In supervised learning, the supplied target response can evaluate a candidate prediction directly. In bandit feedback, only the consequence of a chosen action is observed; an update requiring all unchosen consequences is unavailable. A self-produced label remains the output of another rule and can propagate its errors. When another model tries to reconstruct internal responses, which input and component does each position refer to after a change of order? Keep missing observations distinct from measured zeros (§4.9).
 
 State which conditions are fixed during the learning claim. Independent examples from one distribution, an arbitrary sequence generated by one stable target rule, and a changing target support different arguments. Data rows alone do not supply any of these assumptions.
 
@@ -1775,7 +1775,7 @@ The experiments used model judgements of proposals. A feasibility judgement can 
 
 Use this when current predictions fit but later changes or generalization matter, and the learner's internal computation can be examined and changed. Define the next task and any earlier responses that must survive. Compare ordinary training and an adequate familiar regularizer under stated budgets. Decide whether you need generalization to new inputs, adaptation within the present family, retention through an update or learning a new family. These require different observations.
 
-A Unified Factored Organizer (UFO) is a low-capacity nonlinear autoencoder used during training. Choose the primary network's internal quantities, such as node activations or attention weights, and normalize them across the training batch by component. Specify the treatment of zero variation, for instance centring a constant component at zero without division. For intracomponent regularization, each vector records one component's responses at fixed input positions. Preserve those positions across batches. In the reported finite-domain experiment, absent inputs occupy zero-filled positions and contribute no reconstruction loss. Reordering a minibatch must preserve which input each position denotes. An intercomponent vector records one input's responses across a layer's fixed components. For attention, identify heads and query/key positions consistently. The reported fixed-length sequences preserve these roles; variable lengths require a further construction. Choose coordinates and storage that are feasible for the domain. Train the primary network on task loss plus a weighted reconstruction loss. Hold the organizer's parameters fixed in that update while passing the gradient through it. In a separate update, keep the primary network fixed. Within each intracomponent vector, select the lowest-error entries among present inputs. For intercomponent regularization, select the lowest-error complete vectors within each layer. The organizer receives the complete vectors; selection determines which reconstruction errors contribute to its update. Specify the selection rule and how the reconstruction weight increases from its initial value. The primary network can then perform the task without running the organizer.
+A Unified Factored Organizer (UFO) is a low-capacity nonlinear autoencoder used during training. Choose the primary network's internal quantities, such as node activations or attention weights, and normalize them across the training batch by component. Specify the treatment of zero variation, for instance centring a constant component at zero without division. For intracomponent regularization, each vector records one component's responses at fixed input positions. Preserve those positions across batches. In the reported finite-domain experiment, absent inputs occupy zero-filled positions and contribute no reconstruction loss. Reordering a minibatch must preserve which input each position denotes. An intercomponent vector records one input's responses across a layer's fixed components. For attention, identify heads and query/key positions consistently. The reported fixed-length sequences preserve these roles; variable lengths require a further construction. Choose coordinates and storage that are feasible for the domain. Train the primary network on task loss plus a weighted reconstruction loss. Hold the organizer's parameters fixed in that update while passing the gradient through it. In a separate update, keep the primary network fixed. For the squared-error rule (C.40 §4.7), keep at least one input in each selection. Within each intracomponent vector, select the present inputs with the smallest squared errors. For intercomponent regularization, select complete vectors within each layer by the smallest sums of squared errors. The organizer receives the complete vectors; selection determines which reconstruction errors contribute to its update. Specify the selection rule and how the reconstruction weight increases from its initial value. The primary network can then perform the task without running the organizer.
 
 Compare the ability to solve the declared next task, retention of protected responses, successful runs and total training cost, including the organizer, its activations and both updates. A reduction in steps to a threshold can still be costly per step. Reconstruction loss alone cannot establish the ability to learn a different family. [Sheppard et al.](https://arxiv.org/html/2611.11862v1) give the training construction and its experimental conditions. [Lehman and Stanley](https://arxiv.org/html/2611.11020v1) separately compare how compatible and incompatible changes and the size of an update affect retention. Use a change whose required effect you can identify to decide whether the next intervention belongs in the representation, the update or the new training task.
 
@@ -1939,7 +1939,7 @@ Use a cheap bound when it establishes the required accuracy or settles the reque
 
 #### CMP.8:4.5 - Derive refinement and stopping from the receiving requirement
 
-Choose a stage from an a priori bound or use an observable enclosure with a justification that refinement reduces it. Include the work and storage needed to reach that stage. A bound polynomial in a numeric magnitude can still be exponential in that magnitude's encoded length.
+Choose a stage from an a priori bound or monitor an enclosure. To promise a finite answer, show how to recognise a sufficient stage and why refinement will reach it (MATH.21 §4.5). Include the work and storage needed to reach that stage. A bound polynomial in a numeric magnitude can still be exponential in that magnitude's encoded length.
 
 Identify what currently limits the answer: approximation loss, arithmetic, insufficiently known input, or an unresolved subject assumption. Refine the responsible part. Comparing two resolutions can reveal failure or help estimate a rate, but their agreement alone is not a bound on the unresolved remainder.
 
@@ -2084,7 +2084,7 @@ State whether the result is a random object, a subset, an expectation, an event 
 
 Describe access: an indexed collection, a one-pass stream, evaluable weights, a generative operation, or neighbors of a current state. An evaluable probability density does not necessarily provide a cheap sampler. An unnormalized density does not supply its normalization constant.
 
-For observations, choose the sampling unit from the intended use and show that the procedure gives it the promised probability. If each recorded event is to be equally likely, a uniform draw of rows works when every event has the same positive number of rows and the selected row identifies the event to return. With unequal multiplicities, a uniform row gives an event with three rows three times the probability of an event with one row. Grouping by a reliable event identity and drawing uniformly from the groups is one repair. All events in a period form a different population if some can leave no record. MMP.7 supplies the recording and inclusion law when that connection matters. For several draws, construct their joint law too. Sending both recipients the outcome of the same uniform draw gives each a uniform result. With more than one possible outcome, it does not give them independent draws.
+For observations, choose the sampling unit from the intended use and show that the procedure gives it the promised probability. If each recorded event is to be equally likely, a uniform draw of rows works when every event has the same positive number of rows and the selected row identifies the event to return. With unequal multiplicities, a uniform row gives an event with three rows three times the probability of an event with one row. Grouping by a reliable event identity and drawing uniformly from the groups is one repair. If you must draw from the original rows, [divide each event’s probability among its rows](MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp1043---derive-structural-conditions-and-translate-requirements) (MMP.10 §4.3). All events in a period form a different population if some can leave no record. MMP.7 supplies the recording and inclusion law when that connection matters. For several draws, construct their joint law too. Sending both recipients the outcome of the same uniform draw gives each a uniform result. With more than one possible outcome, it does not give them independent draws.
 
 #### CMP.9:4.2 - Construct the random operation and its output law
 
@@ -2592,13 +2592,13 @@ Suppose instead that the initial report already tells you which pair contains th
 
 ### CMP.11:8 - Common Anti-Patterns and How to Avoid Them
 
-| Tempting move | Failure | Useful repair |
+| Question | Risk | Useful repair |
 | --- | --- | --- |
-| Generalize from a slow implementation | Another algorithm may avoid its work. | For a worst-case lower bound, find a costly input for each admitted procedure. |
-| Count distinct inputs or check only pairs with a common choice | Several inputs may share an output, and different pairs may rely on different outputs. | Test whether the whole group can accept one answer. Use counting when the required outputs really are distinct. |
-| Supply an inconsistent adversary | No admitted input could produce its replies. | Retain a nonempty compatible input family. |
-| Fix randomness, then choose a different hard input for each seed | This can miss a successful randomized algorithm. | Use one prior input distribution or a valid coupled argument. |
-| Ignore input-dependent preprocessing or stronger access | The algorithm already acquired the supposedly missing information. | Charge or expose that resource and restate the model. |
+| Does one slow implementation establish a lower bound for all algorithms? | Another algorithm may avoid its work. | For a worst-case lower bound, find a costly input for each admitted procedure. |
+| Can we just count inputs or check that each pair has an answer in common? | Several inputs may share an output, and different pairs may rely on different outputs. | Test whether the whole group can accept one answer. Use counting when the required outputs really are distinct. |
+| Can an adversary give replies that rule out every admissible input? | That would leave no actual problem instance to support the argument. | Retain a nonempty compatible input family. |
+| Can we fix the random choices and then pick a different hard input for each seed? | This can miss a successful randomized algorithm. | Use one prior input distribution or a valid coupled argument. |
+| Can we ignore input-dependent preprocessing or stronger access? | The algorithm may already have access to the supposedly missing information. | Charge or expose that resource and restate the model. |
 
 ### CMP.11:9 - Consequences
 

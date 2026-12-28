@@ -822,7 +822,7 @@ For a twice differentiable motion, differentiate a continuing smooth position co
 
 An equation count can expose an omitted relation, but equal counts do not establish a consistent or uniquely determined problem. Examine the dependence of the relations and the existence conditions needed for the intended result. C.29.2 supplies the subsequent computational formulation; a solver diagnostic can help locate a problem without deciding whether the physical preparation should change.
 
-If the preparation is incompatible, identify the conflict and its physical alternatives. Correct a mistaken initial value, relax an unjustified ideal constraint, or describe the interaction that establishes the new state. Choose the alternative that fits the physical preparation.
+If the preparation is incompatible, identify the conflict and its physical alternatives. Correct a mistaken initial value, relax an unjustified ideal constraint, or describe the interaction that establishes the new state. Choose the alternative that fits the physical preparation. If a constraint changes during the motion or transfer, use MMP.20 to derive a missing restart from the preceding state and the physical transition law.
 
 #### PHY.6:4.6 - Derive the consequence and return through the implicated premise
 
@@ -1088,7 +1088,7 @@ When an interaction changes, revise its action term or force contribution. When 
 
 Equivalent expressions can describe the same motion. In the ordinary fixed-endpoint principle, adding `dF(q,t)/dt` changes the action only by endpoint values, so it preserves the interior equations. A use with different endpoint freedoms must also carry the changed boundary term. Distinguish this redescription from introducing another physical interaction.
 
-If a computed consequence fails, locate whether the fault is the physical principle, admissible comparison, mathematical derivation or obtaining procedure. B.5.MPC.R provides the combined return. Seek additional physical evidence only where its possible result could alter the decision or action; a useful conditional derivation can be used within its stated limits.
+If a computed consequence fails, locate whether the fault is the physical principle, admissible comparison, mathematical derivation or obtaining procedure. B.5.MPC.R provides the combined return. Use a conditional derivation within its limits. Obtain any required evidence. Seek more if what it could establish about the explanation or choice justifies the effort.
 
 ### PHY.7:5 - Archetypal Grounding
 
@@ -1349,7 +1349,7 @@ Use a finite enumeration, analytical calculation or numerical sampler appropriat
 
 A Monte Carlo sampler can deliberately use artificial transitions to obtain a distribution. Interpret its steps as physical time only when a separate physical transition law and time calibration justify that use. Convergence of a numerical estimate, statistical concentration of the physical observable and adequacy of the microscopic account are different questions.
 
-Make the comparison that can change the work decision. A small case can reveal a lost correlation. An available observation can distinguish two preparations. A changed observation interval can expose an invalid equilibrium approximation. Retain a sufficient conditional answer when further evidence would not justify its cost; C.11.DUA governs that choice.
+Make the comparison needed for the finding or decision, including any comparison the assignment requires. A small case can reveal a lost correlation. An available observation can distinguish two preparations. A changed observation interval can expose an invalid equilibrium approximation. Retain a sufficient conditional answer when further evidence would not justify its cost; C.11.DUA governs that choice.
 
 Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. The next question may concern controlling fluctuations, constructing a different preparation or choosing a more informative observable.
 
@@ -1698,7 +1698,7 @@ The worked comparisons need the physical laws and the algebra that relates the t
 | Match one familiar number while another relevant effect changes. | Recover the physical terms behind the requested output and solve their conditions together. |
 | Treat all mathematically adjustable properties as independent apparatus settings. | Use the properties of an available material or arrangement, including changes induced by the same control. |
 | Transfer an entire field from a comparison designed for one total. | Retain the output-specific result and reconstruct the comparison for the newly requested field or location. |
-| Drop a small term without following its effect to the output. | Examine the relevant limit, interval and sensitivity; keep a bound or a more detailed account where that term changes the decision. |
+| Drop a small term without following its effect to the output. | Examine the relevant limit, interval and sensitivity; keep a bound or a more detailed account where that term could affect the required result or its use. |
 
 ### PHY.1:9 - Consequences
 
@@ -1820,7 +1820,7 @@ Trace the obtained consequence back through its physical and mathematical premis
 
 If the target mechanism remains proposed, use the result as a consequence of that hypothesis. Ask what change would make competing mechanisms disagree. This can reveal a useful intervention, a different observation interval or a parameter relation to examine. MMP.7 helps when the proposed distinction must be expressed through recorded data; C.11.DUA determines whether obtaining that distinction is worth the effort.
 
-Different sources can contribute complementary results. One may expose an invariant or a bound, another the effect of noise or a difficult regime. Compare them for the usefulness, range and cost of the required contribution. G.5 distinguishes alternatives retained for later choice, non-dominated candidates and a set whose members contribute together. E.23 supports repeated improvement when a stated evaluation can judge the changed source.
+Different sources can contribute complementary results. One may expose an invariant or a bound, another the effect of noise or a difficult regime. Compare them for the usefulness, range and cost of the required contribution. C.18 §4.4 checks which candidates are non-dominated under the declared comparison. Use G.5 to state whether the retained members are alternatives for later choice or all included for a named use. E.23 supports repeated improvement when a stated evaluation can judge the changed source.
 
 #### PHY.2:4.6 - Return to the target and change the useful part
 
@@ -1880,7 +1880,7 @@ The motion supplies a useful qualitative consequence. Starting at x=0, a shuttle
 
 Release all the shuttles at the origin on an unbounded line, equally likely to start in either direction. The mean position stays zero. Let X be a shuttle’s position, S its direction (+1 or −1), and M(t) its mean squared displacement. Between reversals the shuttle moves at `dX/dt=u*S`. Thus `M′=2*u*E[X*S]`: spreading depends on how far the shuttles have gone and which way they now travel.
 
-Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the density and current from the same motion.
+Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the evolution equations for the density and current from the same motion.
 
 ~~~text
 M''(t) + 2*lambda*M'(t) = 2*u^2
@@ -1974,7 +1974,7 @@ C.16.MR constructs the relation between a sought property and an indication. Thi
 
 You need to interpret the relevant physical theory and the conditions under which its effect occurs. For a measurement design, establish which physical distinction matters and what observation could reveal it under attainable conditions. Determine who can choose the distinction, design the interaction or make the observation when that contribution is entrusted or the feasibility of the design depends on its provider. A laboratory may be entrusted to decide which temperature matters for a reading and how the sensor response can establish it. If the commission calls for the learner’s own choice of the quantity, leave that choice to the learner with the agreed help. The examples supply their additional mechanical, fluid and quantum premises.
 
-Use an existing arrangement and calibration when they resolve the question. If the physical arrangement is suitable and only inference from its records remains, use C.16.IR or MMP.7.
+Use an existing arrangement and calibration when they resolve the question. If the physical arrangement is suitable, use C.16.IR to establish what the records distinguish. For statistical inference use MMP.13, with MMP.7 if the law of the records still needs constructing.
 
 ### PHY.9:2 - Problem
 
@@ -2015,7 +2015,7 @@ For a proposed arrangement, ask what differs in the complete predicted record, i
 
 Identify what supplies a reference. A known imposed quantity, a second preparation or a stable response can make the comparison interpretable. State the physical relation that allows the reference to be transported into this measurement. Numerical labels on two devices do not establish that relation.
 
-If the coupling is unknown, keep the proposed response conditional. An available bound or calibration may settle the question. Select new characterization only when it can change the intended use.
+If the coupling is unknown, keep the proposed response conditional. An available bound or calibration may settle the question. Carry out any characterization required. Weigh further work against what it could establish about the coupling or the grounds for using the result.
 
 #### PHY.9:4.3 - Construct the preparation and comparison
 
@@ -2477,7 +2477,7 @@ Explain why every process or device covered by the conclusion admits the chosen 
 
 An enlargement of the allowed class can make exclusion easier: if even a class with additional resources cannot realize the requested transformation, its contained class cannot do so. Show that containment. An approximation chosen because it is easy to calculate need not give such an enlargement; it can remove a coupling or noise source that changes what is possible. When only an approximate account is justified, propagate a suitable error allowance or retain a conditional result at that model's stated scope.
 
-Use B.5.TU to recover the physical theory's premise and its consequence for the case. State the applicable restriction and why it covers the processes or devices to which the conclusion applies. Further measurement is useful only if its possible result changes that premise or the next choice; C.11.DUA helps resolve a consequential uncertainty about that effort.
+Use B.5.TU to recover the physical theory's premise and its consequence for the case. State the applicable restriction and why it covers the processes or devices to which the conclusion applies. Make any required measurements. For an optional measurement, weigh what it could establish about the premise, result or next choice against its cost (C.11.DUA §4.2).
 
 #### PHY.3:4.3 - Construct a comparison that exposes the restriction
 
@@ -2507,7 +2507,7 @@ Return the physical consequence in the terms of the working question. For a prop
 
 When the obstruction disappears, the next question may require a mechanism, an approximation or another limiting principle. PHY.2 can help construct a physical analogue for that inquiry; PHY.1 supplies physical similarity if transferring between regimes is the next difficulty. If the new question concerns an unfamiliar mathematical construction, obtain that contribution from Mathematical Thinking. B.5.MPC helps divide and reconnect those contributions among the contributors.
 
-Stop the present derivation when its result is sufficient for the next decision. Further information or a physical trial is a separate action whose value depends on what remains unresolved. A concise explanation of the compared transformation and controlling premise is enough when it allows the intended user to continue.
+Stop the derivation when it supplies what the task requires. A bound may settle whether to reject a proposal. If a tighter limit is also required, derive it or identify what is missing. Judge an optional inquiry or trial by what remains unresolved. Meet any separate commitment to take a measurement or run a trial, even if the answer is already known (§4.2). A concise explanation of the compared transformation and controlling premise is enough when it allows the intended user to continue.
 
 ### PHY.3:5 - Archetypal Grounding
 
@@ -2632,6 +2632,6 @@ The two comparisons use the restrictions supplied by their respective physical t
 - **A.3.3.TR** supplies a sufficient state description and representation of interacting changes. **C.29.BB** supplies boundary accounting and cancellation for additive quantities.
 - **MMP.8 and MMP.10** supply information-conditioned choice, constraint formulation and the coverage requirement for a class-wide conclusion. **MATH.11** supplies mathematical invariant construction and use.
 - **PHY.1** supplies physical similarity when the comparison must cross regimes; **PHY.2** constructs a physical analogue for the continuing mechanism question.
-- **C.29.1-C.29.3** govern mathematical correspondence, computational formulation and realization where those are unresolved. **B.1.5.CM** develops a proposed composition of the work method using the physical result; **A.3.1.CC** checks the claims in that account and its description. **C.11.DUA** helps decide whether an additional inquiry can change the useful next action.
+- **C.29.1-C.29.3** govern mathematical correspondence, computational formulation and realization where those are unresolved. **B.1.5.CM** develops a proposed composition of the work method using the physical result; **A.3.1.CC** checks the claims in that account and its description. **C.11.DUA** helps decide whether what a further inquiry could add to the finding or choice is worth the cost.
 
 ### PHY.3:End

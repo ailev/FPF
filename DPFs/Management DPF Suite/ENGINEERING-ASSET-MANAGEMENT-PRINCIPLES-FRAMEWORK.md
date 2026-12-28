@@ -120,11 +120,11 @@ A changed limit returns to the affected choice. If the funding board raises capi
 
 - **Situation:** Observed service, condition or expenditure differs from a relied-on plan premise.
 - **Question:** Does the difference change the plan, its explanation or the next decision?
-- **First useful result or blocker:** A retained or revised plan, or the applicable observation needed to decide.
+- **First useful result or blocker:** A finding about the difference, a retained or revised plan, or the observation needed to answer the question.
 - **Start with:** [EAM.13](#eam13---track-realized-outcomes-and-reconsider-asset-plans) for the outcome comparison; use [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis) first if asset or configuration correspondence is unsettled.
-- **Stop or return:** Retain a sufficient plan; reopen the choice changed by the observation. Further inquiry needs an attainable answer worth its burden.
+- **Stop or return:** Report what the observations establish. If a decision is due, retain an adequate plan or reopen the affected choice. Make any required checks. Weigh what further optional inquiry could establish against its cost.
 
-Suppose annual expenditure for the selected CityWater policy is €1.95 million against €1.85 million planned. [EAM.13](#eam13---track-realized-outcomes-and-reconsider-asset-plans) compares the same scope and interval. Applicable bills explain a €0.12 million tariff effect and a €0.02 million reduction elsewhere: 1.85 + 0.12 − 0.02 = 1.95.
+Suppose annual expenditure for the selected CityWater policy is €1.95 million against €1.85 million planned. [EAM.13](#eam13---track-realized-outcomes-and-reconsider-asset-plans) compares the same scope and interval. Applicable bills establish a €0.12 million tariff effect and show spending elsewhere €0.02 million below plan: 1.85 + 0.12 − 0.02 = 1.95.
 
 If the tariff also applies to future bills, use it to update the price premise for [EAM.9](#eam9---compare-asset-alternatives-and-reconcile-decisions-when-they-conflict) or [EAM.10](#eam10---compare-engineered-asset-portfolio-combinations) where it can change the next choice. It does not establish an equipment defect. If the comparison instead joins different units or configurations, [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis) first resolves that mismatch. If C's work is complete but usable service falls below the wet-season requirement, return the service deficiency to [EAM.5](#eam5---assess-asset-condition-and-performance) and [EAM.6](#eam6---assess-asset-capacity-resilience-and-interdependence) and the applicable operating or engineering response. The cause can remain under investigation while a supported response is taken.
 
@@ -138,7 +138,7 @@ If the tariff also applies to future bills, use it to update the price premise f
 
 In [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system)'s appraisal office, mismatched station identifiers cause six hours of rework a week. A maintained correspondence and responsibility for returning mismatches would take twelve hours to establish and half an hour a week to maintain. Over ten comparable weeks, that is seventeen hours against sixty hours of continued rework, if the repair removes the mismatch. The comparison supports proposing the bounded repair; examine later appraisals to see whether it helps. Use [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis) to establish the applicable unit correspondence. If assigned work exceeds available time under adequate existing responsibilities, [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system) uses OPS to compare operating adjustments. If organizational responsibilities or decision rights must change, or agreed responsibilities must become workable, it uses [OCE.9](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) to exercise an appraisal from request to usable result and an unmatched-unit return.
 
-If the information is adequate but the selection rule fails, [EAM.15](#eam15---decide-whether-and-how-to-change-engineering-asset-management-methods) addresses the method instead. Funding D, C and A in condition-priority order exhausts CityWater's capital before B, whereas combination comparison supplies the required programme. This admissible failure also defeats a promise that condition priority always finds a feasible programme when one exists. For the explicitly finite choices, comparing every eligible combination under the common criterion yields a best value. To conclude that planners can use the method with their actual information and time, examine evidence of their work.
+If the information is adequate but the selection rule fails, [EAM.15](#eam15---decide-whether-and-how-to-change-engineering-asset-management-methods) addresses the method instead. Funding D, C and A in condition-priority order exhausts CityWater's capital before B, whereas combination comparison supplies the required programme. This admissible failure also defeats a promise that funding each individually preferred option in condition-priority order without revisiting it always finds a feasible programme when one exists. For the explicitly finite choices, comparing every eligible combination under the common criterion yields a best value. To conclude that planners can use the method with their actual information and time, examine evidence of their work.
 
 [EAM.16](#eam16---deliberately-continue-and-change-engineering-asset-management-culture) helps practitioners examine how the proposed instruction is passed on and whether others use or retain it. Distribution and teaching establish different facts from later appraisals using the method. Its existing branch example retains programme comparison for central planners with shared constraints and single-asset comparison for depot cases whose independence is established. For a depot decision, establish whether another permitted use of the shared resource could change the answer. A qualified bound may settle that locally. Where competing choices can change the decision, compare the relevant combinations.
 
@@ -292,9 +292,9 @@ Identify the engineered asset, interacting asset System or portfolio. State the 
 
 Recover the required outcomes and their sources. A water-delivery commitment, desired reduction in energy use and available capital are different conditions. Name who can change each consequential commitment or allocation. Do not treat a proposed improvement as an existing obligation.
 
-Choose the horizon and perspective of comparison. State whose costs, service, risk and continuing burden matter. Include an outside dependency when changing it could alter eligibility or preference: power supply, a shared standby unit, access, disposal or a receiving service can matter even outside ownership.
+Choose the horizon and perspective of comparison. State whose costs, service, risk and continuing burden matter. Include an outside dependency when changing it could alter eligibility, preference or the grounds the recipient needs: power supply, a shared standby unit, access, disposal or a receiving service can matter even outside ownership.
 
-Write a short framing that identifies the assets, use, desired result, horizon and material constraints. It can be ordinary prose. Keep unresolved facts only when they change the next question. Use [EAM.2](#eam2---relate-assets-to-strategy-services-and-required-capability) for an unclear service contribution and [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis) for an unclear information basis.
+Write a short framing that identifies the assets, use, desired result, horizon and material constraints. It can be ordinary prose. Keep uncertainties that matter to the question, its answer or the grounds the recipient must give. Use [EAM.2](#eam2---relate-assets-to-strategy-services-and-required-capability) for an unclear service contribution and [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis) for an unclear information basis.
 
 Stop when the framing allows the recipient to ask or answer the intended asset question. Reopen when the service, asset boundary, horizon or actual decision scope changes.
 
@@ -371,7 +371,7 @@ Compare the needed capability with an applicable account of the present arrangem
 
 If the choice of means is open, test whether the proposed asset is needed. A different provider, a shared service, an operating change or a permitted change in demand may supply the contribution. If the commission asks whether a specified arrangement can work, evaluate it on its own terms. A decision to change those terms belongs to the party with that authority.
 
-Return the supported relations and the next asset question. Stop when they are sufficient to generate or compare options. Reopen when the service, outcome priority or a relied-on capability changes.
+Give the supported answer about the required contribution. For a specified arrangement, this can settle whether it will serve. When alternatives are needed, identify what matters to generating or comparing them. Reopen when the service, outcome priority or a relied-on capability changes.
 
 ### EAM.2:5 - Archetypal Grounding
 
@@ -665,7 +665,7 @@ Relate condition and performance to the proposed options. Identify what contribu
 
 Reconcile apparent disagreements before drawing a stronger conclusion. A change in sensor, load or reporting population can explain a discontinuity. When no adequate correspondence exists, retain separate accounts and state the claim they cannot jointly support.
 
-Return the supported interpretation and its implication for [EAM.6](#eam6---assess-asset-capacity-resilience-and-interdependence) or EAM.8. Ask for more evidence only when its attainable result could change the option, response or justified claim enough to warrant the full burden. If the existing condition assessment answers the recipient's question, provide it and finish the inquiry. Estimate remaining life only when that further answer is needed.
+Return the supported interpretation and its implication for [EAM.6](#eam6---assess-asset-capacity-resilience-and-interdependence) or EAM.8. Obtain any evidence the order or procedure requires. Seek further evidence when its attainable result could change the option, response or justified claim enough to warrant the full burden. If the existing condition assessment answers the recipient's question, provide it and finish the inquiry. Estimate remaining life only when that further answer is needed.
 
 ### EAM.5:5 - Archetypal Grounding
 
@@ -673,7 +673,7 @@ In the constructed D case, the supplied maintenance account identifies abnormal 
 
 Suppose the operating record also shows delivery meeting the service requirement during the observed month. The practitioner can report both maintained service during that month and abnormal condition needing the supported response.
 
-If later inspection finds a different structural defect outside the policy's qualification, the EAM practitioner removes D continuation from the eligible alternatives. The portfolio changes to FFLR under the common application's unchanged limits. A continued green service dashboard does not restore the invalid engineering support.
+If later inspection finds a different structural defect outside the policy's qualification, the EAM practitioner removes D continuation from the eligible alternatives. Under the unchanged limits, FFLR is the only remaining combination that fits (EAM.Application §2). It includes refurbishment of A and B, leased service for C and replacement of D. A continued green service dashboard does not restore the invalid engineering support.
 
 ### EAM.5:6 - Bias-Annotation
 
@@ -847,7 +847,7 @@ A supported simple bound is enough for the failed-duration question; dependency 
 
 Use this pattern when a needed service contribution has become a proposal to acquire or modify an asset. A team has a preferred machine, supplier or design, but materially different ways of obtaining the contribution could change cost, risk or feasibility.
 
-Distinguish the required service contribution from the asset or provider first proposed to supply it. Return technically meaningful alternatives and the conditions needed to realize each one.
+Distinguish the required service contribution from the asset or provider first proposed to supply it. Show how the proposed arrangement or alternatives could supply that contribution and what each would require.
 
 ### EAM.7:2 - Problem
 
@@ -869,7 +869,7 @@ State the realization conditions and consequences for the same required service.
 
 Compare the set with the incumbent or a no-build response. Explain why withdrawal, demand change or another contribution is included or excluded in this case. If an option requires amending a service commitment, identify the separate decision on the amendment and whether the competent authority has made it.
 
-Return enough materially different alternatives to support comparison under [EAM.9](#eam9---compare-asset-alternatives-and-reconcile-decisions-when-they-conflict). Stop adding options when further generation is unlikely to improve the requested answer at a worthwhile burden. For a promising option that cannot yet be used, identify the dependency that still lacks support.
+If asked for one workable way to supply the service, a qualified option can suffice. For a comparison, return enough materially different alternatives to apply [EAM.9](#eam9---compare-asset-alternatives-and-reconcile-decisions-when-they-conflict). Stop adding options when further generation is unlikely to improve the requested answer at a worthwhile burden. For a promising option that cannot yet be used, identify the dependency that still lacks support.
 
 ### EAM.7:5 - Archetypal Grounding
 
@@ -965,7 +965,7 @@ A recurring service price may already include maintenance, response or replaceme
 #### EAM.8:4.3 - Reconcile horizon and ending
 
 
-Place the alternatives on a common service and analysis horizon. If their technical lives differ, describe the further work needed to cover that horizon or obtain an applicable value of remaining service. A repeating replacement chain needs supported availability, duty and cost assumptions; extending an annuity factor cannot supply them.
+Place the alternatives on a common service and analysis horizon. Where a technical life falls short, establish how service can continue to the required horizon. Where useful life remains, account for it on the applicable ending premise. A repeating replacement chain needs supported availability, duty and cost assumptions; extending an annuity factor cannot supply them.
 
 Distinguish the end of the study from the end of use. If the asset continues beyond the explicit account, account for the remaining value and support on the basis of that continued use. Equal remaining amounts may cancel in a comparison. If their possible difference is too small to alter the choice, a justified bound can settle it. Estimating the remaining value itself requires grounds for the amount requested. [FIN.7](CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin7---value-assets-and-the-corporation) develops valuation under a stated continued-use or disposal premise. If the asset will be withdrawn, use realizable proceeds and the dated cost of disconnection, disposal, closure or replacement service as applicable. Book value alone supplies neither answer. Do not add liquidation proceeds for resources whose continuing use is already included in the terminal value.
 
@@ -978,7 +978,7 @@ Use constant prices with a real discount rate, or a consistent current-price bas
 #### EAM.8:4.4 - Return comparable choices and their conditions
 
 
-Compare eligible policies using the applicable criterion in EAM.9. Return their service and configuration, dated work and consequences, ending premise, technical support and material conditions. [EAM.10](#eam10---compare-engineered-asset-portfolio-combinations) can then combine them without losing a later funding need or counting shared work twice.
+When a comparison is due, compare eligible policies using the applicable criterion in EAM.9. Return their service and configuration, dated work and consequences, ending premise, technical support and material conditions. [EAM.10](#eam10---compare-engineered-asset-portfolio-combinations) can then combine them without losing a later funding need or counting shared work twice.
 
 Return the alternatives needed for the requested decision. Showing one feasible way requires grounds for that policy. Recommending a best policy requires a comparison or other grounds covering the permitted choices. Obtain more diagnosis or costing when its attainable answer can change eligibility, preference or another part of the commission enough to justify its burden. If EAM.13 reports a change in duty, price or support, revise the affected policies and inform those who use them.
 
@@ -1226,7 +1226,7 @@ For a request to find a workable programme, give one and show how its commitment
 
 If several limits can move, keep the requirements of each programme together. For independent allowances that can only increase, find each excess over the current limits, using zero for a limit already met. Covering all those excesses admits that programme if it meets every other condition. Conversely, every newly admitted programme needs its own excesses covered. Taking the smallest increase for each resource across different programmes may admit none. If raising an allowance changes the work, its cost or its financing, compare the resulting plans afresh.
 
-Return the requested finding or recommendation, the service and resource consequences it depends on and any uncertainty that can change its use to [EAM.11](#eam11---time-asset-interventions-and-manage-dependencies) and EAM.12. [EAM.13](#eam13---track-realized-outcomes-and-reconsider-asset-plans) later returns observations to the premise they affect. Investigate an uncertainty about shared work when what you can learn in time could change the choice enough to justify the full cost of finding out. If deferring a locally useful project improves the programme, explain how. Keep the technical assessment unless its grounds have changed.
+Return the requested finding or recommendation, the service and resource consequences it depends on and any uncertainty that can change its use to [EAM.11](#eam11---time-asset-interventions-and-manage-dependencies) and EAM.12. [EAM.13](#eam13---track-realized-outcomes-and-reconsider-asset-plans) later returns observations to the premise they affect. Establish the facts required about shared work or report what remains unknown. For further inquiry, weigh what you could learn in time for the finding or choice against the full cost of finding out. If deferring a locally useful project improves the programme, explain how. Keep the technical assessment unless its grounds have changed.
 
 ### EAM.10:5 - Archetypal Grounding
 
@@ -1348,7 +1348,7 @@ For a small set, try the permitted orders. Place each job after its prerequisite
 
 A failed schedule rules out that placement. To exclude the programme, find a limit that rules out every permitted schedule or establish why each fails. When asked to find another arrangement, compare another window, qualified provider, supported option, service-preserving fallback or justified deferral. Include burdens moved to other work.
 
-**Will we know which way to proceed?** If conditions can change, establish when the planner will know. Until then choose a common course of work that leaves time for completion or for the response the commitment requires in each eventuality. Before committing, work through the later choices on what the planner will know then. Use [MNT.15](../Engineering%20DPF%20Suite/MAINTENANCE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#mnt15---reconcile-simultaneous-maintenance-operation-and-support-work) when the same crew or support must be available to several parties. Identify the time, personnel, access or fallback needed to return this asset to a supported operating state, and keep those resources available. Use the applicable deadline and decision arrangement for a supported hold or return. If either needs to be set or changed, obtain that decision from the authorized holders. Obtain the required allocation or operating decision before relying on reassigned resources, an extended window or changed service.
+**Will we know which way to proceed?** If conditions can change, identify who has to make each decision. Check their authority and when they can tell the cases apart. Until then choose a common course of work that leaves time for the required response in each case. Before committing, work through the later choices. Can each decision maker act on what they will know then and get the instruction to whoever must carry it out in time? Use [MNT.15](../Engineering%20DPF%20Suite/MAINTENANCE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#mnt15---reconcile-simultaneous-maintenance-operation-and-support-work) when the same crew or support must be available to several parties. Identify the time, personnel, access or fallback needed to return this asset to a supported operating state, and keep those resources available. Use the applicable deadline and decision arrangement for a supported hold or return. If either needs to be set or changed, obtain that decision from the authorized holders. Obtain the required allocation or operating decision before relying on reassigned resources, an extended window or changed service.
 
 Return the timing arrangement to those responsible for controlling the work and operation. Stop when the requested planning question is answered. Actual protected work and resumption require their own applicable permissions and evidence.
 
@@ -1366,7 +1366,7 @@ Optimistic duration estimates can favor a preferred option. Treat estimate uncer
 
 ### EAM.11:7 - Conformance Checklist
 
-Does the schedule include the outage through return to usable service? Can the whole schedule meet the prerequisites and exclusive claims on resources? Apply the service condition to each entitled recipient over the period the undertaking covers, including accumulated interruptions where relevant. Can the planner choose a supported response in time, including for an overrun covered by the commitment? Does the stated limit rule out one placement or the whole programme?
+Does the schedule include the outage through return to usable service? Can the whole schedule meet the prerequisites and exclusive claims on resources? Apply the service condition to each entitled recipient over the period the undertaking covers, including accumulated interruptions where relevant. Can those responsible choose and carry out a supported response in time, including for an overrun covered by the commitment? Does the stated limit rule out one placement or the whole programme?
 
 ### EAM.11:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1419,17 +1419,17 @@ Integration must preserve specialist limits while giving the decision maker a us
 
 Name the decision and recipient. Establish whether the practitioner is asked to recommend an option, select it within delegated scope or authorize a specified action. Recover the actual basis and limits of the relevant authority when the requested conclusion relies on it.
 
-For each specialist result used, match the asset, configuration, receiving service, horizon and proposed intervention. Extract the part that changes this decision: a condition account, qualified capacity, intervention scope, cost estimate, funding allocation or outage arrangement. Use the specialist’s result for this case when applying the framework guidance.
+For each specialist result used, match the asset, configuration, receiving service, horizon and proposed intervention. Use the part the decision or its justification needs: a condition account, qualified capacity, intervention scope, cost estimate, funding allocation or outage arrangement. Use the specialist’s result for this case when applying the framework guidance.
 
 Resolve conflicting assumptions before combining conclusions. If engineering supports one duty and the operating proposal requires another, obtain an applicable result or keep that option conditional. If two estimates include the same expense, count it once. Preserve material uncertainty and missing results in the recommendation.
 
 Distinguish advice from the conditions it uses. A finance practitioner can estimate cost and assess affordability against a funding allocation; the allocation sets the spending limit. A service mandate states the required delivery; engineering evidence supports what an arrangement can deliver. Identify who has the authority to change the allocation or mandate. A revised allocation or mandate alone does not establish that the proposed arrangement can deliver the service under the conditions of use.
 
-Give the commissioned recipient the supported option, reasons, conditions and displaced alternatives. Submit them to the decision holder when submission is part of the assignment or required by an applicable duty. A concise recommendation can be sufficient. When uncertainty can change the decision, identify the missing result and the inquiry worth undertaking to obtain it.
+Give the commissioned recipient the supported option, reasons, conditions and displaced alternatives. Submit them to the decision holder when submission is part of the assignment or required by an applicable duty. A concise recommendation can be sufficient. When uncertainty affects the decision or its grounds, identify the missing result and what, if anything, warrants further inquiry.
 
-The authorized decision maker selects an asset option within the actual spending, service and other applicable conditions. State what was selected and the conditions of its use. Maintenance and operating authorities separately settle the permissions for protected work and resumption when that work is to occur.
+The authorized decision maker selects an asset option within the actual spending, service and other applicable conditions. State what was selected and the conditions of its use. If asked whether a specified action is authorized, check which rule or decision applies, to whom and on what terms. If entrusted with granting or withholding permission, apply those terms within your authority and make the decision known as required. Maintenance and operating authorities separately settle the permissions for protected work and resumption when that work is to occur.
 
-State whether you are giving advice, reporting an authorized choice or identifying a decision still to be made. Reopen the affected choice when a relied-on result, authority, configuration, duty or condition changes.
+State whether you are giving advice, making or reporting a choice or permission decision, or identifying a decision still to be made. Reopen the affected choice when a relied-on result, authority, configuration, duty or condition changes.
 
 ### EAM.12:5 - Archetypal Grounding
 
@@ -1508,7 +1508,7 @@ Report what the observations establish. If a decision about the plan is due, exp
 
 In a constructed later observation, annual expenditure for the selected policy is €1.95 million against the planned €1.85 million. Applicable bills show a €0.12 million tariff effect, while the remaining expenditure is €0.02 million below the comparison basis: 1.85 + 0.12 − 0.02 = 1.95.
 
-These records explain the €0.10 million variance for that period. To use the tariff in a future comparison, establish that it will apply to the relevant work and dates. To judge service, use observations of what reached the specified recipients under the applicable conditions. A bill can supply those observations when it records the service as well as its price. The monetary variance alone leaves equipment performance open.
+These figures reconcile the €0.10 million variance for that period. The reason for the other €0.02 million reduction remains open. To use the tariff in a future comparison, establish that it will apply to the relevant work and dates. To judge service, use observations of what reached the specified recipients under the applicable conditions. A bill can supply those observations when it records the service as well as its price. The monetary variance alone leaves equipment performance open.
 
 If C's installation is complete but measured usable North capability is below the required wet-season delivery, the practitioner reports the shortfall to those responsible for the operating and engineering decisions. Expenditure within budget does not settle it. The continuing supported options and response conditions remain explicit while the cause is examined.
 
@@ -1518,7 +1518,7 @@ Reports can favor easily counted expenditure and completed jobs over difficult s
 
 ### EAM.13:7 - Conformance Checklist
 
-Are work completion, resulting configuration and realized outcomes distinct? Does the comparison preserve the links between recipients, service and periods on which this requirement depends? Does the proposed action follow from the observed difference, and is any stronger causal claim supported? Is further inquiry worth its attainable contribution?
+Are work completion, resulting configuration and realized outcomes distinct? Does the comparison preserve the links between recipients, service and periods on which this requirement depends? Does the proposed action follow from the observed difference, and is any stronger causal claim supported? Have you made the required checks? Would further optional inquiry justify its cost?
 
 ### EAM.13:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1595,7 +1595,7 @@ If the remaining error risk is acceptable, the time comparison favours the bound
 
 In a larger constructed variant, a new arrangement changes the roles' ongoing responsibilities: the cost analyst is to request a joint appraisal, the condition engineer is to resolve the unit correspondence with the source, and the committee secretary is to return an incomplete contribution to the responsible participant. All three use the maintained unit correspondence when preparing and receiving the appraisal. These contribution and return responsibilities must become workable. Once the authorized arrangement or trial decision is supplied, [OCE.9](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) can exercise an appraisal from its request through comparison to a usable committee packet, including an unknown-unit case. If the condition engineer lacks effective access, the useful first result is that missing access and the responsible provider's required action. After it is supplied, representative later appraisals can establish what the new arrangement actually supports. The result states the observed conditions and remaining limits; purchasing the shared tool does not establish that capability.
 
-A different office may already have adequate responsibilities but have twelve assigned half-hour condition checks competing for four available engineer-hours. The four-hour total can support at most eight checks. Suppose one qualified engineer can use those four hours in time, the material is ready and eight checks fit the available windows. The practitioner uses [OPS.11](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops11---coordinate-interacting-operating-structures) to compare which checks to release now and when to do the four still to be done, carrying the effects on the asset decisions. OPS.11.1 relates the checking step to the analyst's and secretary's work before anyone promises completed appraisals. When these choices lie within existing responsibilities and authority, this is operating coordination; a changed allocation does not itself require redesigning the contribution relationships.
+A different office may already have adequate responsibilities but have four engineer-hours available for twelve assigned condition checks, each requiring a separate half-hour of the engineer’s time. The four-hour total can support at most eight checks. Suppose one qualified engineer can use those four hours in time, the material is ready and eight checks fit the available windows. The practitioner uses [OPS.11](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops11---coordinate-interacting-operating-structures) to compare which checks to release now and when to do the four still to be done, carrying the effects on the asset decisions. OPS.11.1 relates the checking step to the analyst's and secretary's work before anyone promises completed appraisals. When these choices lie within existing responsibilities and authority, this is operating coordination; a changed allocation does not itself require redesigning the contribution relationships.
 
 ### EAM.14:6 - Bias-Annotation
 
@@ -1670,7 +1670,7 @@ Keep the applicable repertoire and its reconsideration conditions discoverable t
 
 ### EAM.15:5 - Archetypal Grounding
 
-For CityWater, consider the candidate rule “fund the highest-condition-priority asset first, using its individually preferred option.” A priority order D, C, A, B would allocate 3 to D replacement, 3 to C modification and 2 to A refurbishment, exhausting the capital before B's required option. The rule fails to supply the needed four-station programme under the declared conditions.
+For CityWater, consider the candidate rule “take the assets in condition-priority order and fund each individually preferred option without revisiting earlier allocations.” A priority order D, C, A, B would allocate 3 to D replacement, 3 to C modification and 2 to A refurbishment, exhausting the capital before B's required option. The rule fails to supply the needed four-station programme under the declared conditions.
 
 Combination comparison instead finds FFMK within capital and service constraints. This fixes the programme answer for the stated choices. The same result is a counterexample to a claim that the priority rule will always find a feasible programme over any class that includes this case.
 
@@ -1753,7 +1753,7 @@ Suppose two later appraisal records are then available. One uses the stated hori
 
 Before recommending a change, compare later appraisals with what the committee actually used. If planners miss a coupling, the practice leader can propose teaching them to test whether another intervention changes which options fit. If the appraisal already shows the dependence, check whether the committee received and considered it. Even if the committee selects FFMK, the choice of future appraisal rules remains with whoever can change them.
 
-At another utility, appraisal records show central planners comparing programmes that share funding and outage windows. Depot planners sometimes appraise one asset in isolation. When can they omit the programme table? For a budget of ten units, suppose all other permitted work together uses at most four and either local option costs at most three. Funding cannot rule out either option. Check the other dependencies too. If other work cannot change the choice or its grounds, the depot can compare eligible options directly on the same service horizon and whole-life basis. If eligibility depends on other choices still open, return to EAM.10.
+At another utility, appraisal records show central planners comparing programmes that share funding and outage windows. Depot planners sometimes appraise one asset in isolation. When can they omit the programme table? For a budget of ten units, suppose all other permitted work together uses at most four and either local option costs at most three. Funding cannot rule out either option. Check the other dependencies too. If other work cannot change the choice or its grounds, the depot can compare eligible options directly on the same service horizon and whole-life basis. If other choices still open could affect eligibility, preference or the grounds for either, return to EAM.10.
 
 Suppose the authorized practice owner finds that avoiding these redundant tables warrants maintaining and explaining both forms at the assessed risk of misclassification. The owner retains the central programme comparison and permits the depot shortcut for independent choices. Both retain the service requirements and decision rights. A missed shared constraint reopens both the rule and the appraisal. Later use and retention still need evidence.
 

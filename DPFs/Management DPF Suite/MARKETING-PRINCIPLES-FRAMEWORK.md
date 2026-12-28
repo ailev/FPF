@@ -65,7 +65,7 @@ Bring your working question. If none of these examples fits, search the Table of
 - **Question:** What do customers’ attempts reveal, which alternatives are worth comparing, and what answer could change our choice or what we can tell customers about the result?
 - **First useful result or blocker:** An observed or reported difficulty and alternatives worth comparing, a focused inquiry into a decision or claim, or an existing answer that settles the question.
 - **Start with:** [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision). Use MKT.1 when relevant customer differences remain unclear. To learn what the offer suggests, [ask customers what they expect and what they would compare it with](https://fpf.tools/MKT.2:4.5) before naming a rival or explaining a feature. If the inquiry might change what people do, [choose what to observe first](https://fpf.tools/MKT.12:4.5).
-- **Stop or return:** Stop when the available answer suffices for the decision or claim. Return a missing permission, unavailable service or disputed objective to its owner.
+- **Stop or return:** Stop optional collection when the answer suffices for the decision or claim. Complete any agreed check or report what prevents it. Return a missing permission, unavailable service or disputed objective to its owner.
 
 ### MKT-ENTRY-CHOICE - Make one customer's next choice workable
 
@@ -121,11 +121,11 @@ Marketing examines and changes the relations through which customers discover, c
 
 This language develops that account through customer and market inquiry, offers and positioning, communication and advertising arrangements, acquisition, experience, relationships, commercial distribution and repeatable customer work. A founder, service team, learning provider or business-to-business programme owner can enter with one bounded problem. The reader can investigate the domain, work with customers and obtain engineering, operating or economic contributions when needed. The language does not supply every specialised method of brand strategy, price research, media buying, logistics or public policy. It explains how their required contributions enter the customer work and when a result must return to its responsible practice.
 
-Use the language when misunderstanding a customer's work, overextending evidence, disconnecting a promise from provision or confusing one kind of result with another could change the next decision. A known suitable offer with a workable ordinary purchase may need only its existing operating method. A personal learning problem, a community mandate, an engineering design or a liquidity decision keeps its own professional owner even when commercial work depends on it.
+Use the language when misunderstanding a customer's work, overextending evidence, disconnecting a promise from provision or confusing one kind of result with another could affect an answer you owe or a decision. A known suitable offer with a workable ordinary purchase may need only its existing operating method. A personal learning problem, a community mandate, an engineering design or a liquidity decision keeps its own professional owner even when commercial work depends on it.
 
 ### MKT.Reference:1.1 - Form the objects from the work
 
-Begin with the result the recipient wants to obtain or judge. An episode of actual use can reveal what matters to one customer. A question about an offer available to a whole class may instead start from the terms of provision and the situations those terms cover. Recover what the activity involves, what makes the result useful, what currently happens, what alternatives are available and which conditions matter. A requested product feature is one possible means. A difficulty completing that work can survive its delivery. MKT.12 investigates the consequential question; MKT.1 constructs the customer problem and the differences between situations that would change a decision. When a customer speaks for an organisation, follow the use that matters to this decision. The purchasing unit may choose an offer, operators may use it in several departments, and the departments may need a result they can obtain only together. Identify who must do which work. Expand the account to their joint activity if keeping each department’s reported result fixed can still change the usefulness of the whole. For a decision about a single authorised purchase, the applicable terms can already suffice.
+Begin with the result the recipient wants to obtain or judge. An episode of actual use can reveal what matters to one customer. A question about an offer available to a whole class may instead start from the terms of provision and the situations those terms cover. Recover what the activity involves, what makes the result useful, what currently happens, what alternatives are available and which conditions matter. A requested product feature is one possible means. A difficulty completing that work can survive its delivery. MKT.12 investigates the consequential question; MKT.1 identifies the customer problem and the differences between situations that matter to the finding or decision. When a customer speaks for an organisation, follow the use that matters to the question. The purchasing unit may choose an offer, operators may use it in several departments, and the departments may need a result they can obtain only together. Identify who must do which work. Expand the account to their joint activity if keeping each department’s reported result fixed can still change the usefulness of the whole. For a decision about a single authorised purchase, the applicable terms can already suffice.
 
 Those who use an offering, choose it, pay for it, permit a purchase or access, maintain it or bear its consequences can be different participants. Their roles depend on the activity. A team member can use a service while an employer pays. A retailer can buy goods upstream and sell them downstream. When “the customer” could mean more than one participant, identify who holds the relevant role here and what authority, capability or time their work requires.
 
@@ -187,7 +187,7 @@ Start by naming the decision and what its recipient needs to act or to support a
 | --- | --- | --- |
 | A qualified customer or market answer | MKT.12 helps select evidence for the decision or claim and [check what asking could change](https://fpf.tools/MKT.12:4.5). MKT.1 distinguishes the problem, roles and circumstances. | The recipient can use the answer within its scope, for example in MKT.2, MKT.4 or MKT.14. Uncertainty about a different population remains open. |
 | An offer worth choosing | MKT.6 helps shape the useful result. MKT.2 constructs and tests an offer and its positioning against the customer’s alternatives at the time of choice. | MKT.3 can invite a meaningful response and MKT.4 can support choice. If supply falls short, use [MKT.9](https://fpf.tools/MKT.9:4.3) to find a fitting variant and [MKT.11](https://fpf.tools/MKT.11:4.2) to establish who can provide it and when. Ask for engineering work when the design must change ([MKT.2 §10](https://fpf.tools/MKT.2:10)). |
-| A connection between intended experience and actual activity | MKT.5 develops an experience concept; MKT.8 constructs a map for a specific decision. | MKT.11 establishes who can provide the change in real work. MKT.12 helps investigate the explanation of an observed connection when it matters to what the recipient can do or conclude. |
+| A connection between intended experience and actual activity | Use MKT.5 to develop an experience concept or assess an encounter. MKT.8 constructs a map for a specific decision. | MKT.11 establishes who can provide the change in real work. MKT.12 helps investigate the explanation of an observed connection when it matters to what the recipient can do or conclude. |
 | A fitting variant and supported continuation | [MKT.9](https://fpf.tools/MKT.9:4.3) compares suitable options by what the customer would have to do and what they would gain. Check which choices can stay open. MKT.11 aligns promises and contributions. | Use MKT.4 to agree on workable terms and arrange the transition. MKT.6 helps the customer obtain the result. MKT.7 covers continuation, recovery and ending, including [what to do about a complaint](https://fpf.tools/MKT.7:4.3). |
 | Design or operate a route through an intermediary | MKT.11 constructs the commercial connections with SYSE.8 and ECO.3/5: distinct exchanges, available provision, selling authority, support and consequential information. | A design identifies the applicable terms and remaining arrangements. MKT.2/3/4 use the conditions actually in force for a customer-facing promise, encounter and acquisition route. MKT.13 distinguishes intermediary orders, final acquisition and use when judging repetition. |
 | An answer about an intervention, continuation or expansion | For a dated payment, a record covering the period and parties may suffice. MKT.10 assesses an attributed effect or additional cost against a specified alternative. To decide whom to invite, [devise rules the team can use](https://fpf.tools/MKT.10:4.1) and compare [their effects](https://fpf.tools/MKT.10:4.3) and [costs](https://fpf.tools/MKT.10:4.5). [MKT.13 §4.5](https://fpf.tools/MKT.13:4.5) tests where the next orders will come from even at the same volume. | A recipient can report the supported conclusion about a completed campaign. To continue or expand, compare the orders in prospect with what the team can supply and pay for when due. |
@@ -315,7 +315,7 @@ The named FPF bodies and linked DPF publications below supply the guidance used 
 | [Customization and Productization Management](https://fpf.tools/CUST.1:4.6) | CUST.1 relates demand to the terms offered in MKT.1. CUST.4 and CUST.7 establish which choices the customer can retain and what reserving them requires in MKT.2. MKT.9 uses CUST.4 to compare what can stay available and CUST.9 to check whether the customer can make the adjustment. |
 | [Leadership](https://fpf.tools/LDR.5:4.4) and [Human Resource Management](https://fpf.tools/HRM.1:4.4) | MKT.6 uses LDR.5 to explore a joint purpose and voluntary participation, and HRM.1 to check the obligations and choices of those providing help. |
 | [Strategy (STR)](STRATEGY-PRINCIPLES-FRAMEWORK.md), working edition, 24 October 2026; [Management Accounting (MA)](MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md), MA 1.0 | Sustained contribution and economic alternatives with dated demands, resources and payments. |
-| [Research Method Practice (RMP)](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md), 24 October 2026 | RMP.1 supplies question qualification for MKT.12. RMP.10:0–4.3 supplies a larger reconstruction programme for APP-MKT-LEARNING only when decision-changing uncertainty still requires that larger inquiry: decision-relevant evidence, scoped candidate accounts, retained variants and limits. |
+| [Research Method Practice (RMP)](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md), 24 October 2026 | RMP.1 supplies question qualification for MKT.12. RMP.10:0–4.3 supplies a larger reconstruction programme for APP-MKT-LEARNING when a question about the practice warrants that inquiry. It returns the evidence, candidate accounts, variants and limits relevant to the question. |
 | [Economic Reasoning and Coordination (ECO)](../ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md), 24 October 2026 | ECO.3/5 supply exchange between different plans and the comparison of terms; ECO.8 supports the relationship-continuation question. Each receiving Marketing use preserves the economic result's scope and evidence. |
 
 MKT.10 also uses MMP.15 from [Mathematical Modeling (MMP)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md), 24 October 2026, for identification of an intervention effect. The model, identification, estimation and economic-use questions retain their distinct conditions.
@@ -342,11 +342,11 @@ For source qualifications, citation and edition information, see the [Sources an
 
 ### MKT.1:1 - Problem frame
 
-Use this pattern when a team must decide whose difficulty to address, which customers can reasonably receive the same offer, or whether an apparent market opportunity warrants further work. Start with a concrete activity and the participants whose circumstances can change the offer. A list of organisations or a demographic description is useful only insofar as it helps locate those conditions.
+Use this pattern to establish who faces a difficulty and under what conditions, or to decide whose difficulty to address, which customers can reasonably receive the same offer, or whether an apparent market opportunity warrants further work. Start with a concrete activity and the participants whose circumstances affect the difficulty or the offer. A list of organisations or a demographic description is useful only insofar as it helps locate those conditions.
 
-The first useful result is a bounded market hypothesis: a worthwhile customer difficulty, the relevant roles and circumstances, consequential differences between cases, and a justified next commercial move or inquiry. It can support a small offer test without claiming the size or permanence of a market.
+A supported account of which customers face which difficulty can answer the question. To develop a market hypothesis, explain why that difficulty is worth addressing, which roles and circumstances matter, how the cases differ and what would justify the next commercial move or inquiry. This can support a small offer test without claiming the size or permanence of a market.
 
-The intended reader knows the subject service or product and can obtain qualified accounts of customer work and feasible supply. If the difficulty is already understood for a known customer and a suitable offer exists, proceed directly to adapting the offer or arranging acquisition.
+The intended reader knows the subject service or product and can obtain qualified accounts of customer work and feasible supply. For a known customer whose difficulty is already understood, you can proceed directly to adapting a suitable offer or arranging acquisition when that is the task.
 
 ### MKT.1:2 - Problem
 
@@ -370,7 +370,7 @@ Qualify the difficulty and group cases only around differences that change a use
 
 Name the activity, the inadequate or unavailable result, the circumstances in which it matters and what presently happens instead. Use an actual account or an explicitly proposed case. “Need our platform” is a proposed answer. “A reporting operator must re-enter the same permitted data before the deadline” is a difficulty whose remedy remains open.
 
-Ask what would make addressing it worthwhile and for whom. Consider the result, transition effort, continuing burden and effects on users and other affected parties outside the purchasing decision. Use [FPF C.40.PC](../../FPF-Spec.md#c40pc---construct-a-worthwhile-problem-and-proposed-contribution) when the worthwhile problem or proposed contribution remains unresolved. It can return a supported problem, an attributed value claim, a hypothesis or rejection. Marketing must preserve that strength instead of treating every lead as established demand.
+If the question is who faces the difficulty, establish that from the work and the roles involved (§4.2). To assess an opportunity, ask what would make addressing it worthwhile and for whom. Consider the result, transition effort, continuing burden and effects on users and other affected parties outside the purchasing decision. Use [FPF C.40.PC](../../FPF-Spec.md#c40pc---construct-a-worthwhile-problem-and-proposed-contribution) when the worthwhile problem or proposed contribution remains unresolved. It can return a supported problem, an attributed value claim, a hypothesis or rejection. Marketing must preserve that strength instead of treating every lead as established demand.
 
 The scope must be large enough to retain the result and small enough to investigate. Separate performing the underlying work from finding and acquiring a means to perform it. A purchasing obstacle can coexist with a well-served operational activity; an urgent operational need can coexist with no attainable purchase.
 
@@ -396,7 +396,7 @@ What could defeat the proposed grouping? Try a credible exception unless the evi
 
 Keep the observed cases, the hypothesis about a wider group and the estimate of its extent separate. A handful of cases can justify the next limited test while leaving the latter two uncertain. Larger population, pricing or investment decisions may require a different inquiry. A statistical cluster also needs an interpretable difference that a real offer or action can address.
 
-**Would we still be serving the same people?** If you are filling known orders, check those orders. If you are changing the offer, start [before the change could first affect what anyone does](https://fpf.tools/C.46:4.2). For each version, who could recognise a need, find the offer, choose it and use it? Who would do so? If you need information to decide who qualifies, what could they disclose? A different name, fee or promise of help can change any of those answers. Where that could change the decision, seek evidence about people who never applied as well as those who did. If accepting the terms is a condition for replying, [find another way to reach the people left out](https://fpf.tools/MKT.3:4.2). Where do those people already seek help? [Check why potential customers did not apply](https://fpf.tools/MKT.12:4.6) before attributing their absence to the terms.
+**Would we still be serving the same people?** If you are filling known orders, check those orders. If you are changing the offer, start [before the change could first affect what anyone does](https://fpf.tools/C.46:4.2). For each version, who could recognise a need, find the offer, choose it and use it? Who would do so? If you need information to decide who qualifies, what could they disclose? A different name, fee or promise of help can change any of those answers. Where that could change the answer or decision, seek evidence about people who never applied as well as those who did. If accepting the terms is a condition for replying, [find another way to reach the people left out](https://fpf.tools/MKT.3:4.2). Where do those people already seek help? [Check why potential customers did not apply](https://fpf.tools/MKT.12:4.6) before attributing their absence to the terms.
 
 #### MKT.1:4.4 - Select a target and a bounded next move
 
@@ -453,11 +453,11 @@ Descriptive categories can become stereotypes when inferred characteristics stan
 ### MKT.1:7 - Conformance Checklist
 
 - The difficulty and desired result are distinct from the proposed product or technology.
-- Action-changing roles, available alternatives and authority conditions remain separate.
+- The account distinguishes the roles, alternatives and authority conditions that affect the finding or action.
 - The basis for membership preserves the distinctions the offer requires. Any claimed exception or claim of suitability throughout the group has grounds at that reach.
 - Observed cases, a wider group hypothesis and a population estimate retain different evidence strength. When the offer changes who can respond, the comparison includes those who could be lost or gained.
 - Target choice includes reachability, supply and full relevant burden under a declared horizon.
-- The result gives a practical basis for the next offer, inquiry, supplier request, deferral or decision to stop.
+- When a commercial choice is due, the result gives a practical basis for the next offer, inquiry, supplier request, deferral or decision to stop.
 
 ### MKT.1:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -716,11 +716,11 @@ Construct the connection from the recipient's situation through the message and 
 
 *Whose response would let us do what next? Where can we reach them in time? What could they take us to be offering in each version they might see? Can they respond on those terms, and can we act on the response? What did we learn, and which connection should we repair?*
 
-#### MKT.3:4.1 - Choose whose response could change the next action
+#### MKT.3:4.1 - “Choose whose response could change the next action”?
 
-Start with the activity, difficulty and conditions that make the contribution useful. Identify who encounters the difficulty, who can authorise the next step and who can introduce you to either. Establish each person's need and authority separately. They may need different invitations.
+Someone’s answer can also settle a question while the action stays the same. Start with the activity, difficulty and conditions that make the contribution useful. Identify who encounters the difficulty, who can authorise the next step and who can introduce you to either. Establish each person's need and authority separately. They may need different invitations.
 
-Work back from the next decision to the response that could change it. If it depends on a condition only a recipient can settle, ask for their answer while the proposal can still change. When the condition is settled, invite the next attainable action (§5.1). If the useful result is still contested, use MKT.6 before making a definite promise.
+Work back from the question to be answered or the next decision. Whose response could settle the question or change the decision? If it depends on a condition only a recipient can settle, ask for their answer while the proposal can still change. When the answer settles the question, report it. If a further invitation is needed and welcome, offer an attainable next step (§§4.4, 5.1). If the useful result is still contested, use MKT.6 before making a definite promise.
 
 Define the boundary of the attempt: which recipients, situation, period and volume can be served, what preparation is available, and what would warrant continuing or stopping. Base the boundary on the consequential uncertainty and capacity, not a standard number of messages. An existing answer can justify direct execution without a new probe.
 
@@ -813,13 +813,13 @@ Teams can overvalue the channel they know, treat every reply as interest, or att
 
 ### MKT.3:8 - Common Anti-Patterns and How to Avoid Them
 
-| Misuse | Repair |
+| Question | What to check or do |
 | --- | --- |
-| Select a popular platform before identifying a receiving situation. | Compare where the intended recipients can encounter and use this invitation. |
-| Hide a material qualification behind an attractive main claim. | Repair the inferred promise where the expectation is formed. |
-| Count any click as demand or meaningful understanding. | Obtain the observation needed for the actual decision. |
-| Increase distribution while replies remain unanswered. | Restore the receiving work or reduce the invitation to available capacity. |
-| Treat nonresponse as an informed refusal or permission to keep contacting. | Preserve the unknown and the applicable conditions of further contact. |
+| Should we choose a popular platform before we know who could use the invitation and when? | Compare where the intended recipients can encounter and use this invitation. |
+| Can we hide an important qualification behind an attractive main claim? | Repair the inferred promise where the expectation is formed. |
+| Does any click prove demand or understanding? | Check what the person selected. Opening the invitation alone establishes neither demand nor understanding (§4.5). Obtain any further evidence the claim or decision needs. |
+| Should we reach more people if we cannot answer earlier replies in time? | Restore the receiving work or reduce the invitation to available capacity. |
+| Does silence mean an informed refusal or permission to keep contacting someone? | Preserve the unknown and the applicable conditions of further contact. |
 
 ### MKT.3:9 - Consequences
 
@@ -975,7 +975,7 @@ Use the supplying practices the trial needs: engineering for a changed technical
 
 #### MKT.4:4.5 - Complete the selected action and pass on what was agreed
 
-When a suitable option is understood and its necessary conditions hold, make the selected action possible through the ordinary acquisition route. Supply the correct quotation, authorisation contact, payment or scheduling step and confirmation of the actual result. Remove a duplicate request when the needed fact is already available and usable.
+When a suitable option is understood and its necessary conditions hold, make the selected action possible through the ordinary acquisition route. Supply the correct quotation, authorisation contact, payment or scheduling step and confirmation of the actual result. You can spare the customer a duplicate request when the fact is available and usable and no fresh response is required.
 
 Who will make the next decision? Work back to the evidence, terms and authority each person must have then. If the intermediary withdraws, can the recipient recover those grounds and re-enter the comparison in time? Identify the earliest point at which access, a choice or a remedy could be lost. Allow time to obtain and use what is missing. Arrange another route before a handover that would remove the only one (§5.1, [MKT.Application §4.2](https://fpf.tools/MKT.Application:4.2)).
 
@@ -1087,9 +1087,9 @@ MKT.6 addresses help in obtaining the useful result after or alongside acquisiti
 
 ### MKT.5:1 - Problem frame
 
-Use this pattern when the way customers encounter a product or service is inconsistent with the intended relationship or promise, or when several contributors need a shared concept for a new experience. Examples include an offer of independent use that requires repeated staff intervention, a reassuring message followed by an unexplained wait, or a useful service made exhausting by its arrangements.
+Use this pattern when the way customers encounter a product or service is inconsistent with the intended relationship or promise, when several contributors need a shared concept for a new experience, or when you need to establish how customers experienced an encounter. Examples include an offer of independent use that requires repeated staff intervention, a reassuring message followed by an unexplained wait, or a useful service made exhausting by its arrangements.
 
-The result is an explicit experience concept connected to feasible conditions of use, communication, environment, interfaces and people's work, together with a way to discover whether the intended response occurs. An experience concept describes the character of the experience sought in the customer's situation, such as calm independent completion with attainable help. The provider can arrange contributing conditions; the customer's felt response remains a separate result to investigate.
+For an assessment, report what the evidence establishes about the customer’s experience on that occasion (§§4.1, 4.5). For design, the result is an explicit experience concept connected to feasible conditions of use, communication, environment, interfaces and people's work, together with a way to discover whether the intended response occurs. An experience concept describes the character of the experience sought in the customer's situation, such as calm independent completion with attainable help. The provider can arrange contributing conditions; the customer's felt response remains a separate result to investigate.
 
 The intended reader can describe the customer's activity and obtain design and operating contributions. When a known defect has a local remedy and the connected arrangements still work, that remedy can suffice. For example, correct a wrong opening time. Specialist design remains with the responsible practice.
 
@@ -1125,11 +1125,11 @@ Choose the reach needed for this decision. Include the other people, providers a
 
 Describe the intended character of the encounter in ordinary terms. Why would it help with the customer's activity? If the description leaves every design decision open, ask what the customer should be able to do differently. Include whether the encounter warrants their attention at all (§§5.1–5.2).
 
-Start with an expectation or doubt that could change the customer's next action. What would resolve it, who could arrange that event and when must the customer notice it? Generate alternatives by changing which choice the customer makes, when the evidence arrives and when help becomes available. Predict separately what the customer might do, how the encounter might feel and whether the work would succeed.
+Start with an expectation or doubt that could affect how the customer experiences the encounter or what they do next. What would resolve it, who could arrange that event and when must the customer notice it? Generate alternatives by changing which choice the customer makes, when the evidence arrives and when help becomes available. Predict separately what the customer might do, how the encounter might feel and whether the work would succeed.
 
 For an unresolved choice, develop any materially different options needed for comparison. For each, describe a plausible encounter from the customer's position: what they would notice, understand, do, wait for, rely on and encounter if something went wrong. This short account exposes the conditions the concept requires. It also distinguishes a desired experience from a list of brand attributes or a provider's internal process.
 
-Compare the alternatives against the customer's expectations, useful result, effort and tolerable uncertainty, together with the provider's ability and constraints. Can one arrangement serve several situations? Look for a choice or a form of help needed in one that would defeat another if imposed on everyone. Could the customer decide whether to use it? If someone else has to choose the arrangement, what can they learn before the difference matters? Separate the arrangements when they require incompatible conditions. Use §4.5 where the answer could change the decision (§5.1).
+Compare the alternatives against the customer's expectations, useful result, effort and tolerable uncertainty, together with the provider's ability and constraints. Can one arrangement serve several situations? Look for a choice or a form of help needed in one that would defeat another if imposed on everyone. Could the customer decide whether to use it? If someone else has to choose the arrangement, what can they learn before the difference matters? Separate the arrangements when they require incompatible conditions. Use §4.5 to assess the encounter or settle an uncertainty that matters to the choice (§5.1).
 
 #### MKT.5:4.3 - Connect the concept to conditions throughout the encounter
 
@@ -1162,13 +1162,13 @@ Select a proportionate use of the arrangement that can expose its live uncertain
 
 When assessing an experience, establish which conditions actually held, which actions the customer could take, what they did and how they experienced the relevant moments. Use evidence appropriate to each question. Could the same work have gone equally well while the person felt differently? Could another person report the same feeling with a different outcome? Find out which claim is still open before choosing a further observation (§5.1).
 
-Compare the person's effort, experience, later evaluation and the usefulness of the result separately (§5.2). If the decision turns on which contribution caused a change, make the comparison in MKT.10. To extend the finding beyond the people and conditions observed, establish where the relevant conditions recur.
+Compare the person's effort, experience, later evaluation and the usefulness of the result separately (§5.2). If you need to establish which contribution caused a change, make the comparison in MKT.10. To extend the finding beyond the people and conditions observed, establish where the relevant conditions recur.
 
 #### MKT.5:4.6 - Revise the concept or its conditions from the result
 
-Compare the intended encounter with the observed arrangement and response. If the conditions were not supplied, obtain or revise them before blaming the concept. If the arrangement worked but the intended response did not occur, investigate the context or assumption linking the conditions to that response. If the desired response occurred but the useful result failed, establish which condition failed and what the provider had promised. Correct the contribution when changing it can address that failure. Retain a contribution that still serves the customer where a later condition outside it defeated the intended use (§5.1).
+Compare the intended encounter with the observed arrangement and response. If customer and supplier agree that the work succeeded, [check what each relied on](https://fpf.tools/MKT.6:4.5) before treating that agreement as evidence of the result. If the conditions were not supplied, obtain or revise them before blaming the concept. If the arrangement worked but the intended response did not occur, investigate the context or assumption linking the conditions to that response. If the desired response occurred but the useful result failed, establish which condition failed and what the provider had promised. Correct the contribution when changing it can address that failure. Retain a contribution that still serves the customer where a later condition outside it defeated the intended use (§5.1).
 
-For a commission to design the experience, return the concept, the provider’s feasible arrangements and a way to investigate the intended experience. For an assessment of an encounter that took place, return the observations and their bearing on that concept. Preserve the interval the customer is being asked about. A response during one contact may be compatible with very different experiences of the visit as a whole. Reopen the affected construction when the audience, channel, access or provision changes. MKT.8 can help locate that connection.
+For a commission to design the experience, return the concept, the provider’s feasible arrangements and a way to investigate the intended experience. For an assessment of an encounter that took place, give the observations, what they establish about the customer’s experience and, where relevant, how it compares with the concept. Preserve the interval the customer is being asked about. A response during one contact may be compatible with very different experiences of the visit as a whole. Reopen the affected construction when the audience, channel, access or provision changes. MKT.8 can help locate that connection.
 
 ### MKT.5:5 - Archetypal Grounding
 
@@ -1194,12 +1194,12 @@ Providers readily notice the contacts they own and the survey answers they can c
 
 ### MKT.5:7 - Conformance Checklist
 
-- The concept names an intelligible kind of experience for a concrete situation and practical purpose.
+- For design, the concept names an intelligible kind of experience for a concrete situation and practical purpose.
 - Its conditions connect the relevant product, environment, messages, interfaces, people and organisation.
-- Existing capabilities, proposed changes and conditions outside the provider's influence are distinguished.
-- The touchpoints make compatible promises over the stated range. Where a conflict is claimed, the account identifies an allowed situation in which the promised action fails.
-- Responsible contributors can supply the selected changes, or the remaining limits are explicit.
-- The evidence for each claim covers the conditions, occasion and use it describes. Evidence about a felt response or personal evaluation concerns the person whose experience is claimed.
+- The design distinguishes existing capabilities, proposed changes and conditions outside the provider's influence.
+- The planned touchpoints make compatible promises over the stated range. Where a conflict is claimed, the account identifies an allowed situation in which the promised action fails.
+- Responsible contributors can supply the proposed changes, or the remaining limits are explicit.
+- For both assessment and design, the evidence for each claim covers the conditions, occasion and use it describes. Evidence about a felt response or personal evaluation concerns the person whose experience is claimed.
 
 ### MKT.5:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1245,7 +1245,7 @@ SYSE supplies linked use, system and provider concepts. Operations addresses per
 
 ### MKT.6:1 - Problem frame
 
-Use this pattern when the useful result of a proposed contribution is unclear or contested, or when an acquired product or service is not yet producing that result. The work can begin before an offer is made: the participants may need to establish what is worth pursuing and what each can contribute. It also applies when changed circumstances make a previously agreed result unsuitable.
+Use this pattern when the useful result of a proposed contribution is unclear or contested, or when an acquired product or service is not yet producing that result. The work can begin before an offer is made: the participants may need to establish what is worth pursuing and what each can contribute. It also applies when changed circumstances make a previously agreed result unsuitable. If the goal is settled and you only need to [assess progress](https://fpf.tools/MKT.6:4.5), report what the evidence supports, even when the parties agree.
 
 The result is an agreed, bounded useful outcome or a clearly limited contribution, connected to feasible customer and provider work, help and a way to reconsider the arrangement. A product supplied, an account activated, attendance completed and a useful result achieved are different events. This method connects them where a supported connection exists.
 
@@ -1295,7 +1295,7 @@ Ask which contributions the customer could actually obtain separately. Could the
 
 State the receiving result so that the participants can recognize its achievement or a meaningful shortfall. Specify the subject, circumstances and useful difference; choose an observation appropriate to that difference. Recover a relevant starting condition when comparison with the present matters. The result may require a qualitative judgement, a direct work result or several observations rather than a single number.
 
-Ask what could still be wrong even if you observed that result. What could look successful while leaving it out of reach? Choose evidence that distinguishes success from those appearances. For a claim about what the customer can do independently, establish which choices and actions remained theirs after any assistance. If the helper made a decision the customer must make next time, examine comparable work. With the necessary information available, could the customer recognize the occasion and decide without that cue? If the goal is performance with support, include the help they can count on. Check any further benefit separately (§5.1).
+Ask what could still be wrong even if you observed that result. What could look successful while leaving it out of reach? Choose evidence that distinguishes success from those appearances. When both parties report success, [check whether they relied on the same observation](https://fpf.tools/MKT.6:4.5). For a claim about what the customer can do independently, establish which choices and actions remained theirs after any assistance. If the helper made a decision the customer must make next time, examine comparable work. With the necessary information available, could the customer recognize the occasion and decide without that cue? If the goal is performance with support, include the help they can count on. Check any further benefit separately (§5.1).
 
 Agree the provider contribution, customer and partner work, necessary access and support, timing, costs or consideration, and what happens when a required condition is absent. Establish which terms already bind the parties. For a new commitment use a decision or action that binds the party within its authority. Obtain a particular person’s participation when the agreement calls for it. Where use depends on a particular person understanding or choosing an action, find out what that person understands or can do. One representative’s assent may bind the organization without establishing each operator’s understanding. Resolve incompatible interpretations before making the promise. [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) can then express the supported offer, and [MKT.4](#mkt4---make-choice-and-acquisition-meaningful-and-feasible) can arrange its feasible acquisition.
 
@@ -1328,7 +1328,7 @@ Which tasks have stopped and which have changed hands? Who now prepares the inpu
 
 Choose observation and contact points where a result could inform the next action or establish what progress the parties can report: first meaningful use, a known difficult step, a relevant work cycle or a reported exception. The timing follows the activity rather than a universal schedule of compulsory meetings. Observe whether the agreed contributions occurred, what changed in the receiving activity and how the participants now judge its usefulness.
 
-Where disagreement could change the next decision, compare the participants’ accounts. Include differences within either organisation when several people are involved. How far does each participant think the customer has progressed towards the goal? How much of that progress do they attribute to working with the supplier, and on what evidence? How confident are they? If they use different standards, revisit the goal and what would count as success. If only one party can see the result, find out what evidence the others need and may inspect. Even unanimous confidence can rest on the same mistaken observation (§4.3).
+Compare the participants’ accounts where disagreement could change the finding, its grounds or the next decision. Include differences within either organisation when several people are involved. How far does each participant think the customer has progressed towards the goal? How much of that progress do they attribute to working with the supplier, and on what evidence? How confident are they? If they use different standards, revisit the goal and what would count as success. If only one party can see the result, find out what evidence the others need and may inspect. Even unanimous confidence can rest on the same mistaken observation. Before relying on agreement, trace each account back to its source. Could the same evidence arise if the customer fell short (§4.3)? If so, look for evidence that distinguishes the two outcomes or report what remains open.
 
 Distinguish failure to supply a condition from inability to perform, a mistaken contribution and a changed goal. If access was never obtained, more reminders to use the product are unlikely to help. If access and competent use occurred but the result is unsuitable, reopen the contribution or goal. If the result is useful but maintaining it requires unsupported work, change the arrangement before scaling it.
 
@@ -1461,7 +1461,7 @@ Establish what useful result the customer still seeks, whether the contribution 
 
 For a complaint, reconstruct what happened before and after the customer sought help. What did the offer lead them to expect, what did the parties agree to and what could the customer actually use? Where do the accounts differ? Check the disputed point against what each could see at the time. A mistaken expectation can reveal a misleading [offer](https://fpf.tools/MKT.2:4.5). Even where delivery met the terms, the response to the complaint may give the customer good reason to leave.
 
-Select the needed depth. An explicit request to end an optional service can settle that decision without a compulsory interview. A serious ambiguous service failure may need competent investigation before a remedy is promised. A known scheduling gap can need only a later agreed contact. Ask for information when an attainable answer could justify its cost by changing a legitimate next action or strengthening the grounds for it.
+Select the needed depth. An explicit request to end an optional service can settle that decision without a compulsory interview. A serious ambiguous service failure may need competent investigation before a remedy is promised. A known scheduling gap can need only a later agreed contact. Carry out the checks you owe, using information already supplied where permitted. For further inquiry, weigh what an attainable answer could add to the finding, its grounds or a legitimate next action against the cost of obtaining it.
 
 Separate the following working situations, allowing more than one where the evidence supports them:
 
@@ -1599,7 +1599,7 @@ MA.8 supplies the temporal economic account; ECO.8 preserves different forms of 
 
 ### MKT.8:1 - Problem frame
 
-Use this pattern when understanding an activity across several contacts, participants or periods could change a marketing decision. A customer may understand an offer but fail to obtain access, encounter conflicting promises from two providers, or return to an earlier question after beginning use. The map helps locate the connection that matters and choose an attainable change or a precise inquiry.
+Use this pattern when understanding an activity across several contacts, participants or periods could change a marketing decision or the grounds you must give for it. A customer may understand an offer but fail to obtain access, encounter conflicting promises from two providers, or return to an earlier question after beginning use. The map helps locate the connection that matters and choose an attainable change or a precise inquiry.
 
 A journey map is a selective representation of the relevant activity and encounters, including their order, conditions and possible continuations. Its result is useful when someone can act on the represented difference. It can describe an observed history, compare possible future experiences or support a proposed intervention; keep these uses distinguishable.
 
@@ -1609,13 +1609,13 @@ The intended reader knows the activity and can obtain evidence about the relevan
 
 A familiar stage diagram can hide the very difference that matters: the purchaser is not the user, contacts occur outside the provider's channels, several conditions coexist, or the customer returns and changes direction. A map can also mix what happened with what the team hopes will happen. An arrow then appears to explain a transition whose enabling work is absent.
 
-Build the representation from a decision and qualified accounts of the relevant activity. Keep actors, observations, interpretations and proposed work recoverable. Use the map to decide whether to keep or change the arrangement, or to identify an unresolved question that matters to that decision.
+Build the representation from a decision and qualified accounts of the relevant activity. Keep actors, observations, interpretations and proposed work recoverable. Use the map to decide whether to keep or change the arrangement, explain the decision or identify what remains open.
 
 ### MKT.8:3 - Forces
 
 | Tension | What the map must retain |
 | --- | --- |
-| A concise view is easier to use; omitted work can determine the result. | The connections that can change the decision and the consequential unknowns. |
+| A concise view is easier to use; omitted work can determine the result. | Connections and unknowns that could change the decision or its grounds. |
 | A shared account helps coordination; people's histories differ. | Differences that defeat a common intervention. |
 | Sequence is visible; causation and feasible transition need more. | The conditions and actual work connecting events. |
 | Providers can improve some conditions and only observe others. | Control, negotiated influence and conditions outside their reach. |
@@ -1623,13 +1623,13 @@ Build the representation from a decision and qualified accounts of the relevant 
 
 ### MKT.8:4 - Solution
 
-*Which decision could change? → What was the customer trying to do? → What could they do before and after each encounter, including without us? → How do we know? → Which connection should we change, investigate or leave alone? → What happened next?*
+*What could change about the decision or its grounds? → What was the customer trying to do? → What could they do before and after each encounter, including without us? → How do we know? → Which connection should we change, investigate or leave alone? → What happened next?*
 
-#### MKT.8:4.1 - Begin with the decision the map should change
+#### MKT.8:4.1 - “Begin with the decision the map should change”?
 
-Name the result at issue, whose activity it serves and which decision can change that activity. Who will use the answer? Which actions could that person take? Identify what the evidence could change about an action or the grounds for taking it (§5.1).
+A map can help explain a decision even if it stands. Name the result at issue, whose activity it serves and which decision can change that activity. Who will use the answer? Which actions could that person take? Identify what the evidence could change about an action or the grounds for taking it (§5.1).
 
-Choose a sufficient reach in time and participants. Start far enough before the apparent problem to include its prerequisites, and continue far enough afterward to see the receiving use. Include a third-party approval, a customer's preparation or a later support need when it can change the decision. Stop expanding when another contact would add nothing material to the choice or its grounds.
+Choose a sufficient reach in time and participants. Start far enough before the apparent problem to include its prerequisites, and continue far enough afterward to see the receiving use. Include a third-party approval, a customer's preparation or a later support need when it can change the decision or its grounds. Stop expanding when another contact would add nothing material to the choice or its grounds.
 
 Select the intended use of the representation. A history asks what occurred. A possible route asks what could occur under stated conditions. A plan asks which actions someone will undertake. These accounts can be compared, but do not let the proposed route fill gaps in the historical evidence.
 
@@ -1665,7 +1665,7 @@ Read the representation from the receiving activity, not only along the provider
 
 Challenge the connection that would justify the intended intervention. Establish what else could account for the sequence. Temporal proximity can direct an inquiry without identifying a causal effect. For a handover, recover what is transferred, who receives it, what they need and what happens if they cannot act.
 
-**What can we infer when the record ends?** Ask whether the activity in question would necessarily have left a trace available to us by now. Only then can the absence of that trace rule it out. Keep the recorded encounters fixed and vary what the customer could have done outside them. Would we choose the same response? If the answer changes, identify the difference worth checking, obtain evidence where appropriate or qualify the decision (§5.1).
+**What can we infer when the record ends?** Ask whether the activity in question would necessarily have left a trace available to us by now. Only then can the absence of that trace rule it out. Keep the recorded encounters fixed and vary what the customer could have done outside them. Would we choose the same response on the same grounds? If the response or its justification could change, identify the difference worth checking, obtain evidence where appropriate or qualify the decision (§5.1).
 
 For a map of possible futures, preserve the variations that could change the intervention. Trace what each continuation requires. Test the proposed action against all the histories still possible when the provider must choose. When later evidence can change the response, check which actions remain open until it arrives. A rule covering the permitted variations can establish the answer directly. Retain a feasible current arrangement among the alternatives. A route that needs a new service returns a construction question to MKT.9 and its engineering suppliers.
 
@@ -1715,13 +1715,13 @@ Under §4.2 distinguish wanting to buy, being able to reach the instruction and 
 
 ### MKT.8:6 - Bias-Annotation
 
-Provider records favour visible contacts and successful completions. A customer portrayed from several accounts can appear unusually cooperative. Seek the action-changing work outside those records and preserve refusals, returns and unresolved conditions. Use a different history to challenge a claimed common route where that difference could alter the intervention.
+Provider records favour visible contacts and successful completions. A customer portrayed from several accounts can appear unusually cooperative. Look outside those records for work that could affect the action or its justification and preserve refusals, returns and unresolved conditions. Use a different history to challenge a claimed common route where that difference could alter the intervention.
 
 ### MKT.8:7 - Conformance Checklist
 
 - A named decision determines which participants, period and detail the map covers.
 - Observed history, interpretation, possible continuation and planned work remain distinguishable.
-- Different actors, customer work, relevant external encounters and unknowns are represented where they affect the decision.
+- Different actors, customer work, relevant external encounters and unknowns are represented where they affect the decision or its grounds.
 - Arrows and grouping have explicit meanings that do not silently assert cause or control.
 - A selected change has a responsible contributor and an attainable receiving result, or the missing question is returned.
 - Later observations revise the applicable account without rewriting earlier events.
@@ -1732,7 +1732,7 @@ Provider records favour visible contacts and successful completions. A customer 
 | --- | --- |
 | Fill a standard funnel before finding the problem. | Start from the decision and retain the activity that could change it. |
 | Treat several people's accounts as one observed customer. | Identify whose account supports each step. Check that the conditions can hold together and preserve differences that would change the decision. |
-| Turn a missing record into proof that nothing happened. | Would this action necessarily have left a trace available by now (§4.4)? If so, its absence rules out that action. Otherwise keep the alternatives open and seek an outside account if it could change the decision. |
+| Turn a missing record into proof that nothing happened. | Would this action necessarily have left a trace available by now (§4.4)? If so, its absence rules out that action. Otherwise keep the alternatives open and seek an outside account if it could change the decision or its grounds. |
 | Infer a cause from the order of boxes. | Establish the needed causal basis through MKT.10 or return a narrower explanation. |
 | Announce an improved journey after redrawing its map. | Obtain the actual changes and evidence of their receiving use. |
 
@@ -1796,15 +1796,15 @@ Identify the immediate decision, the useful result, its recipient and the work i
 
 Ask what difference would change the suitable action or the explanation the customer needs. Start with the required use, available time, access, necessary ability, support, material constraints and preferences that affect the result. For each attribute, identify the decision or ground that depends on it. Two customers may qualify for the same service through different permissions. If the order calls for explaining who authorized access or when it must be renewed, retain that difference. A broad market group can provide a useful starting hypothesis through [MKT.1](#mkt1---qualify-a-market-problem-and-differences-between-customers); it does not settle this customer’s conditions.
 
-When the required result is unclear, use [MKT.6](#mkt6---jointly-shape-a-useful-result-and-help-achieve-it) to obtain an agreed contribution before choosing its variant. When sufficient conditions are already known, proceed without asking the customer to repeat them.
+When the required result is unclear, use [MKT.6](#mkt6---jointly-shape-a-useful-result-and-help-achieve-it) to obtain an agreed contribution before choosing its variant. Reuse sufficient information where permitted. Ask again if a fresh response is required (§4.2).
 
 #### MKT.9:4.2 - Qualify the information used for this choice
 
-Recover the source, subject and currentness of the information. Distinguish something the customer stated from an inferred preference, a recorded action or an assumption supplied by a model. Confirm an action-changing condition when the present decision cannot safely rely on its existing basis. A person's earlier attendance does not establish current availability; a click does not establish that they can perform the required work.
+Recover the source, subject and currentness of the information. Distinguish something the customer stated from an inferred preference, a recorded action or an assumption supplied by a model. Confirm a condition when the selection or its required explanation needs stronger grounds. A person's earlier attendance does not establish current availability; a click does not establish that they can perform the required work.
 
-Use information under its applicable access and use conditions. Provide a way for the customer or the responsible source to correct information that affects the choice. An organisation's purchaser, user and access authority can supply different answers; do not merge their preferences or permissions into one profile.
+Use information under its applicable access and use conditions. Provide a way for the customer or the responsible source to correct information that affects the choice or the reasons given for it. An organisation's purchaser, user and access authority can supply different answers; do not merge their preferences or permissions into one profile.
 
-If a needed condition is unknown, choose the least elaborate adequate continuation: ask a focused question, offer a clearly conditional option, use an available suitable default, or stop the dependent selection. A default is suitable only when its consequences remain acceptable under the unresolved difference. More data collection is warranted when its answer can change the proposal enough to justify the burden.
+If a needed condition is unknown, choose the least elaborate adequate continuation: ask a focused question, offer a clearly conditional option, use an available suitable default, or stop the dependent selection. A default is suitable only when its consequences remain acceptable under the unresolved difference. Carry out any required checks. For optional collection, weigh what the answer could add to the proposal or its grounds against the burden of obtaining it.
 
 #### MKT.9:4.3 - Compare the actually available variants
 
@@ -2238,7 +2238,7 @@ Before a dependent customer action begins, confirm the necessary contributions f
 
 Make the failure and available response identifiable to the customer or contributor who encounters it. Identify what the customer can do, who receives an unresolved case, what temporary alternative is available and what cannot honestly be promised. A customer should not have to discover which of two providers owns an internal disagreement before obtaining the agreed response.
 
-Observe performance where a difference changes action. A provider's delayed input, a lost permission or an exhausted support interval can invalidate a dependent continuation. Pause or revise that branch; restore its required conditions or return the supply limit to those responsible for the promise. Preserve independent useful work where its conditions remain valid. MKT.7 handles restoration or ending when the relationship decision is affected.
+Observe performance where a difference could affect what you must do, establish or explain. Carry out any required checks. A provider's delayed input, a lost permission or an exhausted support interval can invalidate a dependent continuation. Pause or revise that branch. Restore its required conditions or return the supply limit to those responsible for the promise. Preserve independent useful work where its conditions remain valid. Use MKT.7 for restoration, a complaint or an ending, even when the decision about future service is settled.
 
 #### MKT.11:4.6 - Return the supported promise and maintain its dependencies
 
@@ -2430,9 +2430,9 @@ An investigation of a purchase may reveal that the customer was trying to accomp
 
 Identify who performs the activity and describe it independently of a preferred product. Follow a concrete attempt through its trigger, intended result, actions, difficulties and outcome. Where a practitioner can describe the attempt, ask them to walk through it. Observe the work or inspect its permitted traces to establish what occurred and check the account. Separate a requested feature from the result it is meant to improve.
 
-Use the attempt to sketch what must be accomplished for the activity to succeed. Start with its central work, then recover the preparation and completion it depends on. Ask what each part achieves and whether it is merely a feature of the present solution. "Open spreadsheet A" may serve "establish which source values are valid"; another way of performing the activity can obtain that result. A small map or list helps retain these relations. Keep the boundary tied to the decision instead of expanding into the performer’s other activities.
+Use the attempt to sketch what must be accomplished for the activity to succeed. Start with its central work, then recover the preparation and completion it depends on. Ask what each part achieves and whether it is merely a feature of the present solution. "Open spreadsheet A" may serve "establish which source values are valid"; another way of performing the activity can obtain that result. A small map or list helps retain these relations. Keep the boundary tied to what the recipient needs to decide or establish.
 
-Challenge the account where a material difference could change the answer. An interrupted attempt, a rule governing handover or an obligation absent from the first episode may expose an omitted part of the work. Establish what was omitted, repeated or repaired and why it matters to the outcome. If a proposed addition belongs to another activity, show its connection to the original decision or agree to change the inquiry.
+Challenge the account where a material difference could change the answer. An interrupted attempt, a rule governing handover or an obligation absent from the first episode may expose an omitted part of the work. Establish what was omitted, repeated or repaired and why it matters to the outcome. If a proposed addition belongs to another activity, show its connection to the original question or agree to change the inquiry.
 
 Turn a vague desire into a result that can be interpreted consistently. “Make reporting easy” might conceal time spent locating missing entries, risk of sending an incomplete report, or effort correcting discrepancies. State the direction of improvement, the thing affected and the relevant circumstances. Ask participants to explain the wording in their own situation; split an item when people are rating different things. A product-independent statement helps compare solutions, but it may still omit an important concern.
 
@@ -2549,7 +2549,7 @@ The team can obtain a useful answer without automatically commissioning a study.
 
 Start with what the recipient may decide or claim. Even a well-conducted survey can answer a different question. A customer’s difficulty in doing the work may suggest an improvement. To explain a purchase, establish which alternatives the customer could obtain and why they chose among them. Either inquiry can help you frame the other. Calling both questions a search for the customer’s ‘job’ still leaves you to choose the evidence each requires.
 
-A full research method, specialist measurement or causal design remains with its supplier. The local contribution is selecting and interpreting those results for a marketing decision, including the sufficient-answer stop and the return to a changed offer or service.
+A full research method, specialist measurement or causal design remains with its supplier. The local contribution is selecting and interpreting those results for a marketing decision or claim, including the sufficient-answer stop and the return to a changed offer or service.
 
 ### MKT.12:11 - SoTA-Echoing
 
@@ -2579,7 +2579,7 @@ RMP.1 qualifies whether a non-routine research question remains. MKT.10 owns the
 
 Use this pattern when deciding which part of a commercial way of working can be repeated or expanded, and which part still needs discovery, repair or a bounded trial. Typical situations include a successful founder-led sale, a pilot dependent on unusual help, a new channel with uncertain purchasing behaviour, or a proposed expansion whose receipts arrive after the next acquisition payments.
 
-Decide what to offer, to whom, through which means and at what volume. Distinguish how much work customers are likely to order from how much the team can deliver and finance. If a significant premise remains unresolved, identify what could settle it and whether to investigate, change the model or stop.
+Establish what the team could offer, to whom, through which means and at what volume. Distinguish how much work customers are likely to order from how much the team can deliver and finance. If a significant premise remains unresolved, identify what could settle it and whether to investigate, change the model or stop.
 
 The intended reader can describe the customer contribution and coordinate customer inquiry, delivery and economic analysis. An established arrangement continuing within unchanged supported limits need not repeat discovery. A small viable business need not seek rapid growth; repeatability is useful whenever recurring promises depend on ordinary provision, including deliberately limited volume.
 
@@ -2607,17 +2607,17 @@ Explain the proposed customer contribution, alternatives available to the custom
 
 What would you repeat or change? You might continue the present service next month, employ another team, enter another segment, use a new channel or increase volume. Define the proposed period and service conditions. Without these, a model can be called repeatable while every repetition changes the essential offer or consumes exceptional help.
 
-Distinguish the claims and their present support. A working artifact may support technical feasibility; a customer conversation may clarify a problem; an actual choice may support willingness to obtain a specified contribution on particular terms. None alone establishes the full combination of acquisition, delivery, benefit and sustained economics. For each uncertainty, ask what finding could change the decision.
+Distinguish the claims and their present support. A working artifact may support technical feasibility; a customer conversation may clarify a problem; an actual choice may support willingness to obtain a specified contribution on particular terms. None alone establishes the full combination of acquisition, delivery, benefit and sustained economics. Which uncertainty could change the finding, its grounds or the decision?
 
 Use [Relate Capabilities, Dependencies, Business Models and Initiatives (STR.8)](STRATEGY-PRINCIPLES-FRAMEWORK.md#str8---relate-capabilities-dependencies-business-models-and-initiatives) to explain how the contribution would be obtained and sustained. Find whose participation, method, capability, access or funding is missing. That can change which part of the proposition you revise.
 
 For a distribution arrangement, recover the exchanges and observations separately. A merchant's order can support an upstream purchasing claim while leaving downstream acquisition and use unknown. Include stock or reserved capacity, replenishment, returns, partner support and their cash timing where they determine repetition. Use the distribution arrangement established through MKT.11 to explain these dependencies. A growing upstream count can coexist with unsold stock or unresolved access, so choose the evidence needed for this deployment instead of treating all channel activity as final demand.
 
-#### MKT.13:4.2 - Select the uncertainty that can change the next commitment
+#### MKT.13:4.2 - “Select the uncertainty that can change the next commitment”?
 
-Ask which unsupported claim could defeat the proposed deployment and what alternative explanation fits the evidence. Customers may like the demonstration but lack a usable purchase route. The channel may reach interested users but no payer. A price may cover visible execution while omitting preparation and support. A pilot may work only because the founder silently completes customers' work.
+Consider the grounds for repeatability even if the commitment is settled. Ask which unsupported claim puts repetition or the proposed deployment in doubt and what alternative explanation fits the evidence. Customers may like the demonstration but lack a usable purchase route. The channel may reach interested users but no payer. A price may cover visible execution while omitting preparation and support. A pilot may work only because the founder silently completes customers' work.
 
-Choose the next inquiry or trial by its ability to distinguish the consequential possibilities at reasonable cost. State what would make the proposed commitment acceptable, smaller, different or unavailable. A fixed number of interviews, a minimum conversion percentage or a prototype milestone is useful only when justified for this decision.
+Use sufficient existing evidence. Carry out required checks or report what prevents them. Which further inquiry or trial could distinguish the possibilities? Choose an optional one only if what it could add to the finding, decision or their grounds warrants the full cost. If a commitment is at issue, state what would make it acceptable, smaller, different or unavailable. Use a fixed number of interviews, a minimum conversion percentage or a prototype milestone only when justified for that question.
 
 If the issue is the meaning of the customer's situation, use [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision). If it is a concrete choice and transition, use MKT.4 with real conditions. If a decision or claim needs an estimate of an intervention’s effect, use [MKT.10](#mkt10---evaluate-the-contribution-and-cost-of-a-marketing-intervention). If the service is missing, use MKT.9 and MKT.11 to find out what it would take to supply it. Involve the engineers where the service needs a new design. One trial can inform several of these decisions.
 
@@ -2663,7 +2663,7 @@ Separate an economically attractive model from a currently feasible commitment. 
 
 #### MKT.13:4.6 - Decide what to deploy and what to learn next
 
-Return one coherent decision: continue the bounded arrangement, expand a supported part, revise a consequential claim, perform another discriminating attempt, pause the dependent commitment or stop. Identify the customer and offer scope, channel, volume, support, economic conditions and receiving team that qualify the decision.
+Report what can be repeated, under which conditions and what remains open. If a choice is due, recommend a course to the responsible party or decide within your authority. You can continue the bounded arrangement, expand a supported part, revise a consequential claim, perform another discriminating attempt, pause the dependent commitment or stop. Identify the customer and offer scope, channel, volume, support, economic conditions and receiving team on which the answer depends.
 
 Keep any unresolved part separate from the supported offer. A file-based supported trial can be offered while continuous integration remains an engineering question, provided the offer makes the difference clear. A new segment reopens the affected assumptions; it does not erase evidence about the old one.
 
@@ -2717,11 +2717,11 @@ Founder reputation, selective pilot recruitment and hidden exceptional effort fa
 
 - The proposed repetition names the customer contribution, audience, acquisition means, provision, period and volume.
 - Which orders are already secured? What supports the forecast of further orders in time, including those needed to maintain volume?
-- Any further inquiry is worth its cost for the commitment or the grounds on which it depends.
+- Any required trial has been performed or the unmet requirement reported. The gain from further optional inquiry justifies its cost for the finding, the proposed commitment or the grounds for either.
 - Search has adequate support and preserves continuing work and existing promises.
 - Observed attempts retain material assistance, refusals, exceptions and the scope of the conclusions they support.
 - The sustaining account includes complete burden, shared capacity, dated flows and remaining obligations.
-- The decision states what may proceed, any material question still open and which change requires reconsideration.
+- The finding, recommendation or decision makes clear what can proceed under which conditions, any material question still open and which change requires reconsideration.
 
 ### MKT.13:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -2820,7 +2820,7 @@ For each proposed group, identify a result of preparation that every member can 
 
 #### MKT.14:4.3 - Construct the reusable contribution and its permitted adaptations
 
-Recover what can be prepared once: a supported explanation, demonstration, method of diagnosing fit, a reusable service contribution, or preparation of the participating teams. Specify the result, conditions and audience that make it transferable. Remove identifying customer information unless its use is permitted and appropriate for the receiving purpose.
+Recover what can be prepared once: a supported explanation, demonstration, method of diagnosing fit, a reusable service contribution, or preparation of the participating teams. Specify the result, conditions and audience that make it transferable. Check that you may prepare and use the material for these recipients and this purpose. Omit identifying details unless their use is permitted and appropriate. The material itself may remain restricted without them.
 
 Name what remains local. Establish which customer work, inputs, permitted uses, benefits, prices, times, responsibilities and stopping conditions require adaptation. Where a result must be produced and accepted jointly, identify the operations and decision rights that join it. Sharing preparation for independent deliveries leaves each delivery decision open (§5.1).
 
@@ -2830,7 +2830,7 @@ Establish who will apply the shared contribution. Use or obtain the means to rec
 
 #### MKT.14:4.4 - Join each opportunity to its next meaningful action
 
-For every live opportunity, identify the next useful result and who can act on it. If the same signal could call for different actions, find out which is needed. A common first step is justified if it preserves a suitable continuation under each remaining possibility. Otherwise obtain the missing distinction before acting. Keep simultaneous demands visible across the organisation (§5.2).
+For every live opportunity, identify the next useful result and who can act on it. If the same signal could call for different actions, can one first step serve them all? Check that the people involved can choose and carry out a suitable continuation on what each will know in time (MKT.11 §4.3). Where the next action depends on a distinction, obtain it in time or pause that action. Keep simultaneous demands visible across the organisation (§5.2).
 
 Use MKT.3 for a suitable contact and meaningful response, MKT.4 for choice and acquisition, MKT.6 for obtaining the useful result, and MKT.7 for continuation, restoration or ending. The programme relates these contributions across opportunities; it does not replace them with a count of meetings.
 
@@ -2854,7 +2854,7 @@ Use existing commitments within their scope and obtain any further resource or c
 
 Keep enough current information to act: the opportunity, supported useful result, present conditions, performed work, response, next action and its recipient. Preserve the reason for a stop or delay. Do not translate silence into refusal or a first purchase into achieved benefit without the relevant observation.
 
-For each participant, ask which decision the information must support and what could change that decision. Compare the distinguishing facts with what the proposed report and the participant's other information would establish in time. Keep a common report where it serves them all. Supply the missing distinctions to those who need them (§5.2).
+For each participant, ask which decision or explanation the information must support and what could change it or its grounds. Compare the distinguishing facts with what the proposed report and the participant's other information would establish in time. Keep a common report where it serves them all. Supply the missing distinctions to those who need them (§5.2).
 
 Compare the observed result and whole burden with the proposed programme. Use [MKT.10](#mkt10---evaluate-the-contribution-and-cost-of-a-marketing-intervention) when a decision or a claim about the programme depends on its causal contribution; descriptive progress is sufficient for some operational adjustments. Use [MKT.13](#mkt13---test-commercial-model-repeatability-and-deployment-limits) before expanding a model whose ordinary repeatability or sustaining conditions remain uncertain.
 
@@ -2898,7 +2898,7 @@ A wider programme maintains reliable information about named organisations and p
 
 #### MKT.14:5.3 - An educational community and an employer are different participants
 
-A member of a voluntary evening study group asks for a worked example of reviewing a drawing. Her employer is also considering a paid trial for its design team. The organizer can send her the agreed example in response to her request. Would her request also book the employer's trial? The employer has placed no order and has given purchasing authority to its programme director. The director can consider a proposal for the design team. The organizer and the employer can book the trial once they agree on its work, resources and terms. The learner can use the example at her next group meeting whichever option the director chooses.
+A member of a voluntary evening study group asks for a worked example of reviewing a drawing. Her employer is also considering a paid trial for its design team. The organizer can send her the agreed example in response to her request. Would her request also book the employer's trial? The employer has placed no order and has given purchasing authority to its programme director. The director can consider a proposal for the design team. The organizer and the employer can book the trial once they agree on its work, resources and terms. The learner can use the example at her next group meeting whichever option the director chooses. Suppose another customer allowed the group to use a drawing with all names removed. Before reusing it in the employer’s trial, [check whether the permission covers that audience and purpose](https://fpf.tools/MKT.14:4.3).
 
 ### MKT.14:6 - Bias-Annotation
 
@@ -2942,7 +2942,7 @@ STR.8, MA.8 and OCE.11 contribute the conditions for sustaining the programme, i
 
 MKT.1/12 supply qualified customer differences and inquiry; MKT.2/6 supply the useful contribution and offer; MKT.3/9 supply suitable contact and help; MKT.11 supplies effective contributors. MKT.4/6/7 preserve acquisition, use, continuation and ending as different results. MKT.10/13 qualify effect and deployment where those questions govern the programme.
 
-Strategy and management accounting supply the wider sustaining and economic decisions. Service and method engineering construct missing provision; organisation and operations obtain and perform it. HCD and Community Management retain learning and voluntary cooperation when the same people also participate in a commercial programme.
+Strategy and management accounting help those responsible decide whether and how to sustain the programme. Service and method engineering construct missing provision; organisation and operations obtain and perform it. HCD and Community Management retain learning and voluntary cooperation when the same people also participate in a commercial programme.
 
 ### MKT.14:End
 
@@ -2980,7 +2980,7 @@ Use HCD for a missing human capability or a changed learning arrangement, OCE fo
 
 ### MKT.Application:1.3 - Turn the returned arrangement into a truthful choice
 
-Assume the later move is supplied, while immediate continuation remains unavailable. MKT.11 reconciles the changed service with existing commitments and names who will inform participants and perform the move. MKT.2 revises the relevant offer conditions. MKT.4 lets the customer compare the supported later move with an agreed deferral or cancellation. Offer an adjustment in the original room only if its learning conditions have also been established. The choice includes the changed time, assistance and venue access conditions.
+Assume the provider can arrange a later move if the customer agrees to the revised schedule. Immediate continuation remains unavailable. MKT.11 reconciles the changed service with existing commitments and names who will inform participants and perform the move. MKT.2 revises the relevant offer conditions. MKT.4 lets the customer compare the supported later move with an agreed deferral or cancellation. Offer an adjustment in the original room only if its learning conditions have also been established. The choice includes the changed time, assistance and venue access conditions.
 
 MKT.8 is useful only if the schedule change has unclear consequences across participant activities. Its map can expose, for example, a learner's fixed departure and the point at which feedback would arrive. That result may require another HCD arrangement. When the local choice and its consequences are already understood, omit the map.
 
@@ -3116,7 +3116,7 @@ This application connects qualification, offer, execution and revision around MK
 
 ## MKT.Application:4 - APP-MKT-ACCOUNT - Carry a customer's changing question from first contact into useful work
 
-Use this application when work with one organisation spans several people, meetings and decisions, and a locally successful conversation leaves the next contribution unclear. The result sought is a supported customer choice and useful receiving work, including a justified refusal or ending. Use MKT.4 directly for a settled ordinary purchase; a single adequate contact needs no account programme.
+Use this application when work with one organisation spans several people, meetings and decisions, and a locally successful conversation leaves the next contribution unclear. The result sought is a supported customer choice and useful receiving work, including a justified refusal or ending. Use the ordinary purchase route when the terms are understood and accepted and the purchase can proceed. For a single choice or acquisition that still needs help, use MKT.4 directly.
 
 The [Reference explanation of understanding, agreement and ensuing work (Engineering.Reference:21)](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference21---they-understand-or-agree-why-does-the-needed-work-still-not-follow) develops the shared distinction between explanation, judgement, contribution and performance. This application adds how to prepare and revise the commercial work across encounters, carry its case through other people, and connect criterion work and negotiation to implementation. Constituent methods remain independently usable.
 
@@ -3220,7 +3220,7 @@ An analyst encounters a discussion of modelling practice in an independent profe
 
 MKT.12 investigates the provider’s decision: which difficulty can a proposed programme help this audience address, and under what conditions? MKT.1 distinguishes the payer, learner, intended user of later work and holder of study time. MKT.6 helps formulate a useful result without turning the employer's chosen sales or productivity measure into the learner's personal goal. For this case, the proposed human contribution is to choose and justify an appropriate model on a later task under stated available help.
 
-An early explanation can meet her need without a purchase. A pause may also reflect lack of time or further search. Can she now tell which course lets her practise choosing a model? Use MKT.8 only when tracing the connections changes a decision. Include her own work and outside discussion even if the provider recorded neither.
+An early explanation can meet her need without a purchase. A pause may also reflect lack of time or further search. Can she now tell which course lets her practise choosing a model? Use MKT.8 when tracing the connections could change a decision or its grounds. Include her own work and outside discussion even if the provider recorded neither.
 
 
 
@@ -3230,7 +3230,7 @@ The provider can use HCD.28 or commission a learning designer to use it. Supply 
 
 Choose the next contribution from what is missing. Use [FPF A.3.1.DR:4](../../FPF-Spec.md#a31dr4---solution) when a proposed way in documentary guidance needs its source meaning or status recovered. When observations or evidence about performances leave a reusable operation or criterion unclear, [FPF A.3.1.MR:4](../../FPF-Spec.md#a31mr4---solution) recovers provisional source-traceable candidate accounts or returns the limits of what the material supports. Apply [FPF A.3.1:4](../../FPF-Spec.md#a314---solution) directly when a candidate way is ready for the Method identity test. If no available way supplies the required contribution, obtain the missing construction from the relevant subject practice or Method Engineering.
 
-Use [RMP.10:4](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp104---solution) only when decision-changing uncertainty still needs a larger reconstruction programme; retain the returned accounts, variants, evidence limits and provisional status. If the required subject contribution is unavailable, narrow or defer that part of the learning promise while the gap remains.
+Use [RMP.10:4](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp104---solution) only when a material question about the practice remains and answering it warrants a larger reconstruction programme. Keep the returned accounts, variants, evidence limits and provisional status. If the required subject contribution is unavailable, narrow or defer that part of the learning promise while the gap remains.
 
 Assume the subject basis is available. The product offers a supported individual route and a route containing selected shared episodes. HCD.2 compares those variants for this analyst using her actual preparation, later work, available time and protected contributions. A population description does not determine that personal choice. HCD.20 compares individual and group arrangements; HCD.21 establishes compatible participants only if interaction is useful. HCD.22 supplies a shared task whose individual contributions matter.
 

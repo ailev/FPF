@@ -2,6 +2,28 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 28 December 2026 — Find the step that settles your question
+
+A repair may restore a line and erase the only reading that could explain its failure. If you have ten minutes before the restart, [which observations will you lose](https://fpf.tools/C.16.RM:4.3)? Ask which different starting conditions would leave the same traces afterwards. Check what you can recover elsewhere. That can tell you what to save now and what can wait.
+
+The [preceding edition](https://github.com/ailev/FPF/tree/8bea5345b95a1425cca62c1c5eac96d3f2f6ec65) already offered ways to answer many of these questions. This revision brings the conditions for using them into the contents, opening questions and links between books. Some short instructions now let you finish with a finding even when nobody has to choose a new action.
+
+### Start from the work
+
+If the right words keep leading to a different job, [describe what someone was trying to do and where they got stuck](USING-FPF.md#choose-what-to-read). On fpf.tools you can also try `~` and a space before your question. Look at the suggested steps. A familiar example can be useful in its own right. To carry its reasoning into another job, check which facts made the conclusion follow. The order of results can change, and the first passage may answer only part of your question.
+
+* **Teaching a procedure.** Your logs show that an inspector changed the order of checks. [Recover what the inspector could still choose](https://fpf.tools/A.3.1.MR:4.2). The screen might already have put the next item first. A single telling performance can distinguish two accounts. A year of identical entries may establish only the sequence. The opening of [A.3.1.MR](https://fpf.tools/A.3.1.MR:1) now gives the possible findings together and tells you when to stop.
+* **Assessing a learner.** Find out who selected the cases, who saw a connection and who applied one that had already been explained. [The comparison exercise](https://fpf.tools/C.39.SMS:4.6.1) separates those contributions. When [testing teaching material](https://fpf.tools/HCD.19:5.2), you can now go straight to [what you can assess before the trial](https://fpf.tools/HCD.18:4.3) and [what evidence the judgement needs](https://fpf.tools/HCD.18:4.4).
+* **Diagnosing a failed service.** Compare [the help actually available](https://fpf.tools/IS.2:4.2) with [what the person could do under those conditions](https://fpf.tools/HCD.3:4.2). Someone who could complete the task may have had no opportunity to act. The explanation can matter even if you have already restored the service.
+
+### Check the promise and the count
+
+* A receipt may establish when a notice appeared. [What happened before it appeared](https://fpf.tools/C.27.RTA:4.3)? Compare [the established performance with each condition of the undertaking](https://fpf.tools/ADM.10:4.3). For a board reviewing a shortfall, [who owes an account and who can require a response](https://fpf.tools/CGOV.13:4.1)? A correction already in progress can still leave an explanation due.
+* [Six checks in a day](https://fpf.tools/OPS.13:5.4) limit new acceptances when each result needs its own check that day. Eligible work accepted earlier can change what you can deliver. On [a different day](https://fpf.tools/OPS.14:5.4), payments fall from 300 to 280 while acceptances fall from four to two. Dividing that day’s payments by the number of outputs accepted that day gives 75 and 140 respectively. The cost of finishing the remaining work is still open. The two examples keep their own assumptions so you can use either calculation separately.
+* [How many distinct events can the records establish](https://fpf.tools/A.6.REL:4.2.1)? You may be able to rule out two even when the evidence leaves open whether anything happened. If several records encode the same possibility, [check how grouping them affects the count](https://fpf.tools/MMP.10:5.2). A grouping that preserves existence can still change the relative weight of the alternatives.
+
+If you keep local copies, refresh the [complete set of books and references](Readme.md) together. The published pattern identifiers are unchanged. Several links, including links in earlier entries below, now specify the book as well as the section to avoid ambiguous short addresses.
+
 ## 28 December 2026 — Open both Architectural References from the contents
 
 The contents of [Confidentiality Design](DPFs/CONFIDENTIALITY-DESIGN-DPF.md) and [Health and Life Participation](DPFs/HEALTH-AND-LIFE-PARTICIPATION-DPF.md) now open their full Architectural References on fpf.tools. In the [earlier edition](https://github.com/ailev/FPF/tree/01c1182fa9b52783640fa15300270bad8d2897c0) both links led to missing pages. The methods and their status are unchanged.
@@ -76,7 +98,7 @@ A result can depend on something outside the whole. [Find out what belongs to it
 
 [The previous edition](https://github.com/ailev/FPF/tree/091fe472a0e908563c3c19ded5e4bf4e4fb1e1a3) explained how studies can challenge one another. When the records fit together in several ways, [find out what each participant needs before acting](https://fpf.tools/SIE.13:4.2.1). You may be able to explain the answer without settling every match. A duty to produce a particular record or to identify who owes a reply can call for [a more specific search](https://fpf.tools/KCAE.COMPOSE:4.2).
 
-After a correction, [trace the shared premise](https://fpf.tools/Engineering.Reference:24.11) and [recover the grounds that matter for each use](https://fpf.tools/SIE.13:4.7).
+After a correction, [trace the shared premise](https://fpf.tools/library/DPFs/Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE/Engineering.Reference:24.11) and [recover the grounds that matter for each use](https://fpf.tools/SIE.13:4.7).
 
 ## 24 December 2026 — Could all the studies agree for the wrong reason?
 
@@ -362,7 +384,7 @@ A [worked application](https://fpf.tools/E.7:4.1) can carry the argument. In a [
 [What if I devise the experiment myself?](https://github.com/ailev/FPF/blob/983e9b2ad2313607c9f04240f22bdf1957821dcc/CHANGELOG.md#L5-L11) The earlier account followed who supplied a decisive comparison. To devise one yourself, find what the explanations predict differently. [Change what you take as given](https://fpf.tools/C.39:4.3.4). Derive a requirement, make the changes work together or take an operation you already have and [find a question it lets you ask](https://fpf.tools/Library.Reference:9.1.1.1).
 
 * [Interpret, evaluate, infer, rewrite or execute](https://fpf.tools/Library.Reference:7.3.3). Which choices does a new expression leave to its user? What can a learnt skill or a physical interaction provide? [Try varying the operation and its grounds separately](https://fpf.tools/C.39:5.5).
-* [What if a choice at one place forces choices elsewhere?](https://fpf.tools/MATH.9:4.4) Follow the consequences and test what can hold together. This lets us [devise local rules for joint action](https://fpf.tools/C.32.LCA:4.4) and [tell when agreement in distribution is insufficient](https://fpf.tools/Foundational.Reference:3.5).
+* [What if a choice at one place forces choices elsewhere?](https://fpf.tools/MATH.9:4.4) Follow the consequences and test what can hold together. This lets us [devise local rules for joint action](https://fpf.tools/C.32.LCA:4.4) and [tell when agreement in distribution is insufficient](https://fpf.tools/library/DPFs/Foundational%20Thinking%20DPF%20Suite/FOUNDATIONAL-THINKING-DPF-SUITE-REFERENCE/Foundational.Reference:3.5).
 * [Which explanations can one argument replace?](https://fpf.tools/C.39.SMS:4.4) Start with [what the practice already lets you do](https://fpf.tools/E.11:4.5.1). Follow a question about [Boyd’s OODA](https://fpf.tools/Library.Reference:6.5.3.3) back to control or a [loss of fitness gains](https://fpf.tools/C.40:4.2.5) back to development and inheritance.
 * [Where else must that response work?](https://fpf.tools/Library.Reference:1.1.2) Follow the question into four practices. Derive which [losses together](https://fpf.tools/Library.Reference:1.1.7) defeat an ability, how much [independent variation](https://fpf.tools/Library.Reference:1.1.8) the parts can tolerate, [what a total conceals](https://fpf.tools/Library.Reference:1.1.9) and [which decisions better scores can force](https://fpf.tools/Library.Reference:1.1.10).
 
@@ -398,7 +420,7 @@ If you used the earlier examples, revisit the conclusion you took from them. The
 * [Examine what an expert preserved when revising a proposal](https://fpf.tools/CMP.7:4.8). If an architecture changed during training, check whether the rules for changing it also evolved.
 * [Decide what can be discarded](https://fpf.tools/A.15.9:4.3). Can a surviving trial [rule out several hypotheses at once](https://fpf.tools/A.16:5.2)? For fixed scores, groups and usable variants, C.40 now derives how few to keep to reveal a contrast after any additions. Inventing the next trial takes more. [Choose what to share early and which lines to keep independent](https://fpf.tools/C.40:4.12).
 * [Change related quantities together](https://fpf.tools/C.37.MM:4.4). What lets a musician recover an interval can also [link the offsets of two gauges](https://fpf.tools/Library.Reference:1.2). [A new performance](https://fpf.tools/C.40.OD:4.9) can reveal what the singer follows while leaving the original pitches unknown.
-* [Make a relation easier to read](https://fpf.tools/C.2.8:4.6). Where does changing the representation help without adding facts? When does [a learner’s challenge to the criterion](https://fpf.tools/MKT.Application:5.5) [change what others will be taught](https://fpf.tools/Engineering.Reference:21.8)?
+* [Make a relation easier to read](https://fpf.tools/C.2.8:4.6). Where does changing the representation help without adding facts? When does [a learner’s challenge to the criterion](https://fpf.tools/MKT.Application:5.5) [change what others will be taught](https://fpf.tools/library/DPFs/Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE/Engineering.Reference:21.8)?
 
 ## 21 December 2026 — What has to stay the same?
 

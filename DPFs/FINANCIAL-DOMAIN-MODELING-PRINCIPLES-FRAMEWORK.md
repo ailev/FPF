@@ -457,7 +457,7 @@ Check the following for the stated use of the boundary.
 2. Group membership follows an identified criterion adequate for that question.
 3. Liability, control, support, permission and expected behavior remain distinct where their differences matter.
 4. An aggregate retains the necessary time, currency, restrictions and applicable composition rule.
-5. A claim of available funding has adequate support for timely usability, and unresolved premises remain visible. For a promise to fund others’ draws, one plan must serve every combination the terms allow.
+5. A claim of available funding has adequate support for timely usability, and unresolved premises remain visible. For a guarantee covering all permitted draws, one plan must serve every combination the terms allow. For a probability target, test that target under one feasible plan (§4.4). Check any individual guarantees as well.
 
 ### FDM.2:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -764,7 +764,7 @@ Use SIE.3–6 to construct and connect models. Use [Management Accounting (MA.4)
 
 ### FDM.4:0 - Use this when
 
-Use this pattern when a financial action is reported as complete and you need to establish what, if anything, changed. Approval, sending an instruction, posting an entry and settlement can each support a different claim. Use it also when the balance is known but the way it arose could change the next decision.
+Use this pattern when a financial action is reported as complete and you need to establish what, if anything, changed. Approval, sending an instruction, posting an entry and settlement can each support a different claim. Use it also when the balance is known but the way it arose needs explaining or could change the next decision.
 
 Establish the effect of the action or event on the relevant financial position. Give the supported change, the supported absence of that change or the particular effect still unresolved. Include the remaining position when the question needs it. Where the evidence leaves several possibilities, establish what holds across them and which difference still matters.
 
@@ -812,7 +812,7 @@ Use the dates that matter to the question. The occurrence, effective date, posti
 
 **What did the service undertake to do?** Follow the work up to each event the undertaking requires. To count effects, match the records of different stages of the same action and apply the rule for each affected obligation. One action can fulfil several obligations and several records can attest to one fulfilment. An adequate confirmation of the result can settle a question about the balance. For an explanation of how the service produced it, recover the connecting actions as well (§5.1).
 
-If sources disagree, compare their subjects, dates and meanings. Investigate a remaining factual discrepancy when the requested conclusion needs it and the inquiry can resolve it at justifiable cost. Otherwise report the supported result and limit. Use a source for the claim it can establish.
+If sources disagree, compare their subjects, dates and meanings. Carry out any required check or explain what prevents it. For an optional inquiry, weigh what it could establish about a remaining discrepancy against the cost and delay. Report the supported result and its limits. Use a source for the claim it can establish.
 
 When relying on a missing entry, identify every route to the effect in question and what it would have left in the records by the cutoff. If the effect would necessarily have left a detectable entry, its absence rules out that effect. Establish the scope and completeness of the search. When registration is required for the effect, establish whether registration itself took place. Its confirmed absence rules out the effect under that rule even if the parties completed every other step. Other grounds can rule out a route directly, including a date outside the period in which the relevant provision could have had effect (§5.1).
 
@@ -927,7 +927,7 @@ A transaction log is sufficient when it already supplies adequate evidence for a
 
 For an actual financial change, apply FPF’s distinctions among duties, permissions and communicative acts. Use ADM.3 and ADM.9–10 when the case turns on effectivity, usable provision or fulfillment. These distinctions help determine what a decision, message or record can establish.
 
-Apply §§4.2–4.4 to the effect the user needs. Stripe distinguishes [funds available for payout from receipt at the bank](https://docs.stripe.com/payouts). Its [payout status](https://docs.stripe.com/api/payouts/object) can change from `paid` to `failed`. Use the provider’s actual rules and timing. When all remaining histories give the same balance, report it and preserve any uncertainty about the route. Investigate further if a remaining premise matters to the requested finding or downstream use and the inquiry is worthwhile.
+Apply §§4.2–4.4 to the effect the user needs. Stripe distinguishes [funds available for payout from receipt at the bank](https://docs.stripe.com/payouts). Its [payout status](https://docs.stripe.com/api/payouts/object) can change from `paid` to `failed`. Use the provider’s actual rules and timing. When all remaining histories give the same balance, report it and preserve any uncertainty about the route. Complete any required investigation. For further work at your discretion, weigh what it could add to the finding or its use against its cost.
 
 Under the [UNIDROIT Principles 2016][UPICC], Arts. 8.1 and 8.3–8.5, check eligibility for set-off, the notice and the obligations it covers. Where these rules apply, set-off takes effect at notice and discharges both obligations up to the smaller amount. An agreement providing for automatic netting can change the event to look for. In §5.2 a search confined to bank receipts could therefore miss a discharge.
 

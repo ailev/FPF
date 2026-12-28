@@ -329,7 +329,7 @@ Start from the rules and qualified interpretations available for this corporatio
 
 Locate the provisions that address the question in the applicable law, constitution and relevant agreements or delegations. Determine how those provisions interact. A shareholders' agreement can create a contractual obligation between its parties without itself changing an organ's legal power. A recommended governance code can guide a choice without imposing the same obligation as law. Where the distinction is decisive and unresolved, obtain a bounded interpretation of that interaction.
 
-Ask, for example, “Does this provision reserve this guarantee for a board decision?” Seek additional material only when it could change the proposed action or the grounds for relying on the answer. A disputed interpretation with serious consequences may justify a specialist opinion.
+Ask, for example, “Does this provision reserve this guarantee for a board decision?” Obtain what the applicable rules or the assignment require. Beyond that, look for material that could change the answer, its grounds or the proposed action. A disputed interpretation with serious consequences may justify a specialist opinion.
 
 #### CGOV.1:4.3 - Identify the affected rights and the receiving decision
 
@@ -337,7 +337,7 @@ Name the participants whose rights or duties the act engages and why. An economi
 
 Specify what the receiving practitioner needs next. For example, a finance team may need to know which corporation can commit to a guarantee and whose decision is necessary. That differs from estimating whether the guarantee is financially attractive or preparing the organ's actual decision.
 
-Return the bounded matter, the applicable basis and any unresolved condition that changes the next action. This can be a short answer in the existing working material. Record or retain sources to the extent needed to use, challenge or refresh that answer.
+Return the bounded matter, the applicable basis and any unresolved condition that affects the answer, its grounds or the next action. This can be a short answer in the existing working material. Record or retain sources to the extent needed to use, challenge or refresh that answer.
 
 ### CGOV.1:5 - Archetypal Grounding
 
@@ -366,7 +366,7 @@ Can the recipient identify the act, corporation and time in question and use the
 - **“The group approved it.”** Recover the corporation and the act attributed to it; use the relevant decision or delegation.
 - **One legal regime silently governs every question.** Identify the additional regime only for the issue it controls, and resolve a material interaction.
 - **A code recommendation is treated as law.** Determine whether it is guidance, an adopted commitment, a listing condition or a legal duty for this case.
-- **A complete document pack becomes the goal.** Stop gathering when the next corporate question has sufficient grounds.
+- **A complete document pack becomes the goal.** Stop gathering when you have the grounds the question needs and have met any specific collection requirements.
 
 ### CGOV.1:9 - Consequences
 
@@ -433,7 +433,7 @@ For the chosen matter, apply its voting or allocation rule to eligible rights. U
 
 Follow indirect relations one link at a time. Identify what each link transmits. Proportional economic participation, voting instruction, nomination and a veto are not interchangeable operations. When a coalition matters, distinguish an enforceable or otherwise established agreement from an assumed willingness to cooperate.
 
-Distinguish what holders can do alone or together. To show that a holder can block an otherwise attainable act, establish a route with their support and rule out every permitted route without it. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
+Distinguish what holders can do alone or together. Is the proposed outcome attainable? If so, is a holder’s support necessary? Identify the act that would count as support. Could any permitted route succeed without that act? To show that the holder can block an otherwise attainable outcome, find one course of action open to them that prevents it whatever the others may permissibly do. Each choice must be possible in time on the information then available. Under a majority of votes cast, voting against can stop a motion that would pass if the holder abstained. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
 
 #### CGOV.2:4.4 - Return the decision-relevant account
 
@@ -582,7 +582,7 @@ Can the recipient tell what authority the named participant has for the corporat
 - **An investor's nominee is counted as appointed.** Apply the appointment rule and its effective conditions.
 - **A director's office gives them all board powers.** Recover the collective decision rule and any individual delegation.
 - **Signature authority substitutes for approval.** Identify the decision basis that the signer is permitted to implement.
-- **Every uncertainty causes escalation.** Use a sufficient existing answer; obtain a further interpretation only for a condition that can change the act.
+- **Every uncertainty causes escalation.** Use a sufficient existing answer; seek further interpretation where the answer or its grounds depend on it.
 - **A future or revoked power is treated as present.** Apply its effectivity conditions at the proposed time.
 
 ### CGOV.3:9 - Consequences
@@ -998,7 +998,7 @@ Recover the matter, the decision maker's powers and the conflict conditions. Und
 
 Start with a reason for taking the proposed action. Which difference in fact, assumption or available alternative could defeat that reason? Who could know it, including someone whose interests differ from the proposer’s? Ask how they could bring it to the attention of an eligible participant while the choice is open. Set the question for the reviewer accordingly. State what they must assess independently, what they may take as given and which decision the corporation reserves (§5.1).
 
-Reuse an existing result when its qualifications meet the need and the applicable rules allow it. For optional additional review, compare its attainable effect on the decision with its full burden, including access, interpretation, delay and displaced work. Further inquiry can be declined without treating an unresolved material condition as satisfied.
+Reuse an existing result when its qualifications meet the need and the applicable rules allow it. For optional additional review, compare what it could add to the finding, the decision or the grounds for either with its full burden, including access, interpretation, delay and displaced work. Further inquiry can be declined without treating an unresolved material condition as satisfied.
 
 #### CGOV.7:4.2 - Choose reviewers and eligible decision participants
 
@@ -1397,7 +1397,7 @@ An obligatory engagement and discretionary additional assurance have different g
 
 #### CGOV.10:4.1 - Define the subject, question and required conclusion
 
-What claim would the recipient put to use? Name the subject, period and any exceptions that would change the decision. Recover the criteria against which the provider must assess it, the conclusion sought and the decision or reporting obligation that needs it. Establish whether the corporation needs an act by a particular provider, evidence for a judgement, or both (§4.4).
+What claim would the recipient put to use? Name the subject, period and any exceptions that matter to the claim or the decision. Recover the criteria against which the provider must assess it, the conclusion sought and the decision or reporting obligation that needs it. Establish whether the corporation needs an act by a particular provider, evidence for a judgement, or both (§4.4).
 
 Distinguish what the current question needs. Financial-statement audit, internal audit, a limited assurance engagement and an advisory examination can have different subjects, procedures and conclusions. Select from the applicable professional and institutional basis rather than treating their labels as interchangeable levels of confidence.
 
@@ -1435,7 +1435,7 @@ Carry assumptions and limitations into the board paper or other receiving commun
 
 #### CGOV.10:4.5 - Use the result and choose the continuation
 
-Give the conclusion and its action-changing limits to the participants responsible for the corporate response. They can use supported information, require a control correction, narrow the proposed act, defer a dependent decision or seek a further contribution.
+Give the conclusion and any limits on its use to the participants responsible for the corporate response. They can use supported information, require a control correction, narrow the proposed act, defer a dependent decision or seek a further contribution.
 
 Distinguish a decision already required by an established finding from an unresolved inquiry. A further engagement is useful when its achievable answer can change the response and warrants the full burden, or when the applicable rule requires it.
 
@@ -1547,7 +1547,7 @@ Recover the participants entitled or required to receive notice, the information
 
 Give participants the proposal, material alternatives, reasons, uncertainties and conditions in a form they can use. Preserve the limits of a specialist recommendation or assurance conclusion. CGOV.8 supplies the needed information-provision work; CGOV.10 helps interpret a scoped assurance result when one is relevant.
 
-Resolve a missing condition only as far as the act needs. Preparation may continue while a required consent is pending. Where further analysis is discretionary, ask which available decision it could change and whether that gain warrants its burden.
+Resolve a missing condition only as far as the act needs. Preparation may continue while a required consent is pending. Where further analysis is discretionary, ask what it could add to the decision or its justification and whether that gain warrants its burden.
 
 #### CGOV.11:4.3 - Deliberate on the actual choice
 
@@ -1616,12 +1616,12 @@ A well-supported proposal can make procedural defects less noticeable. Conversel
 
 ### CGOV.11:8 - Common Anti-Patterns and How to Avoid Them
 
-| Anti-pattern | What fails | Useful correction |
+| Question | What can go wrong | Useful correction |
 | --- | --- | --- |
-| The recommendation is announced as approval. | The authorized holder has not performed the corporate act. | Use the recommendation in the applicable decision procedure. |
-| Everyone present is counted for every matter. | Conflict or participation conditions alter eligibility and quorum. | Establish the eligible participants for this act. |
-| The minute drops the condition. | Implementation follows an unconditional instruction the decision did not give. | Restore the condition the decision imposed and correct affected communication. |
-| A new meeting repeats sufficient delegation. | The delay supplies no missing authority or judgement. | Use the effective delegated route within its limits. |
+| Can we announce the recommendation as approval? | Check whether the authorized holder has performed the corporate act. | Use the recommendation in the applicable decision procedure. |
+| Does everyone present count for every matter? | Conflict or participation conditions can alter eligibility and quorum. | Establish the eligible participants for this act. |
+| Can the minutes omit a condition on the decision? | An implementer could miss the condition and treat the decision as unconditional. | Restore the condition the decision imposed and correct affected communication. |
+| Do we need another meeting if the existing delegation already suffices for this act? | Repeating the delegation adds no authority. | Use the effective delegated route within its limits. |
 
 ### CGOV.11:9 - Consequences
 
@@ -1692,7 +1692,7 @@ Name the corporation, transaction or governance change, affected holder or class
 
 Distinguish the holder's economic concern from the right that may address it. An information right, pre-emption right, class consent, voting right, contractual sale right and remedy for abuse can have different holders, triggers and procedures. Identify the applicable source and the participant who owes the corresponding performance.
 
-Where the basis is uncertain, state the bounded question that changes the next action. Obtain qualified corporate-law help when that interpretation is necessary; do not treat a general governance principle as an enforceable remedy.
+Where the basis is uncertain, state which question about the right or its exercise remains open. Obtain qualified corporate-law help when that interpretation is necessary; do not treat a general governance principle as an enforceable remedy.
 
 #### CGOV.12:4.2 - Preserve the choice before it expires
 
@@ -1948,7 +1948,7 @@ A corporate decision made using CGOV.11 supplies the undertaking and follow-up c
 
 Use OCE.13 for consequences of an organization change. Operating-management methods supply allocation and correction within existing arrangements. Use CGOV.14 when a finding warrants a change to governing instruments or arrangements. CGOV.16 helps when constituent actions fail to enact the required account or governing response.
 
-C.11.DUA guides discretionary inquiry by the difference its result can make to action. It does not remove an applicable duty to obtain or provide information.
+C.11.DUA guides discretionary inquiry by what it can add to the finding, its grounds or the action. It does not remove an applicable duty to obtain or provide information.
 
 ### CGOV.13:End
 
@@ -2005,7 +2005,7 @@ Use a sufficient current answer directly. Where a material rule is ambiguous or 
 
 Compare the live alternatives at the scope of the difficulty. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. If a binding condition excludes the current arrangement, keep it as the basis for comparison. Use [OCE.14 §4.4](https://fpf.tools/OCE.14:4.4) to compare complete alternatives.
 
-Weigh the expected improvement against the burden of transition and continued use. Keep the existing arrangement if it is permitted and sufficient for the commission. For a proposed change, test the transition before recommending it.
+Weigh the expected improvement against the burden of transition and continued use. A permitted existing arrangement may already meet the need. If a comparison is due, include what participants could gain or give up by changing it. For a proposed change, test the transition before recommending it.
 
 For the selected change, explain the new powers or contributions, protected conditions, required means and affected pending matters. Determine how current delegations, unfinished decisions and relevant records will be treated. Preserve obligations whose discharge or alteration needs a separate act.
 
@@ -2535,7 +2535,7 @@ Use the relevant capability-development or explanation method when acquisition i
 
 When the method itself must change, CGOV.15 helps compare and maintain the alternatives. When the governing arrangement must change, use CGOV.14. A known repair within existing powers can proceed without another corporate act. If an act is required, use its applicable procedure.
 
-C.11.DUA governs additional inquiry. Include the effort of access, confidentiality arrangements, performance, interpretation and displaced corporate work when deciding whether a proposed study is worth doing. Preserve applicable duties while limiting optional inquiry to the decision it can change.
+C.11.DUA governs additional inquiry. Include the effort of access, confidentiality arrangements, performance, interpretation and displaced corporate work when deciding whether a proposed study is worth doing. Meet applicable duties. For optional inquiry, ask what the answer could change in the account of the practice, the decision or the grounds for either.
 
 #### CGOV.17:4.5 - Carry the contribution into receiving work
 

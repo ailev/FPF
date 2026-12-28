@@ -91,7 +91,7 @@ Build the account available to each observer from what they can already know and
 
 For a finite comparison, start with possible histories consistent with prior knowledge and the actual rules of the arrangement. Keep the histories that could give that observer the whole account so far. At each new observation extend each surviving history through possible intervening events and remove incompatible continuations. Retain the link to earlier facts even if their current values have changed. If none survives, revisit the evidence and assumptions. Do not join fragments from incompatible histories to invent an alternative explanation.
 
-For each reachable account at each protected time, inspect the protected answers still possible. If a forbidden conclusion follows, find the first observation that eliminates its last alternative. Trace that observation back to the decision that made it necessary. If specific cases must look alike, compare those cases directly, even if some third explanation survives. For simultaneous and successive decisions, [D.7 §§4.3–5](https://fpf.tools/D.7:4.5) tests one workable set of choices for all participants.
+For each reachable account at each protected time, inspect the protected answers still possible. If a forbidden conclusion follows, find the first observation that eliminates its last alternative. Trace that observation back to the decision that made it necessary. If specific cases must look alike, compare those cases directly, even if some third explanation survives. Check [what the first request reveals](https://fpf.tools/D.7:4.3). For simultaneous and successive decisions, [D.7 §4.5](https://fpf.tools/D.7:4.5) tests one workable set of choices for all participants.
 
 #### CONF.1:4.4 - Change what the work reveals
 
@@ -210,7 +210,7 @@ An authorised custodian can preserve a route to challenge without transferring t
 
 ### CONF.2:10 - Rationale
 
-The history of knowledge follows observers. Authority follows the governing relationship. Continuing work depends on what the successor can establish. These three can change at different times.
+The history of knowledge follows observers. Authority follows the governing relationship. Continuing work depends on what those still responsible can establish and do, even when there is no successor. These three can change at different times.
 
 ### CONF.2:11 - SoTA-Echoing
 

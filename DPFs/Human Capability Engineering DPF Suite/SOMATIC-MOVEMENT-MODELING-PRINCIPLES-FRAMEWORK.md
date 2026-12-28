@@ -30,8 +30,8 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
 | 1 | [SOM.1 - Model the Bodily Contribution to a Movement](#som1---model-the-bodily-contribution-to-a-movement) | Stable | bodily correction; sensation and action; failed movement; external conditions; can I keep the change when the cue stops? | FPF A.6.P.RI, B.5.EA, B.1.5.EW; SOM.2–SOM.5 when their contribution is needed |
-| 2 | [SOM.2 - Make a Bodily Change Distinguishable](#som2---make-a-bodily-change-distinguishable) | Stable | cannot feel the difference; direction; support; contrast | SOM.1; HCD.6.1 |
-| 3 | [SOM.3 - Regulate Bodily Effort in Discernible Steps](#som3---regulate-bodily-effort-in-discernible-steps) | Stable | effort increment; release; control; feedback | SOM.1, SOM.2; HCD.9 |
+| 2 | [SOM.2 - Make a Bodily Change Distinguishable](#som2---make-a-bodily-change-distinguishable) | Stable | Which contrast could help me feel the difference? Did I notice the change of direction or did the cue tell me? | SOM.1; HCD.6.1 |
+| 3 | [SOM.3 - Regulate Bodily Effort in Discernible Steps](#som3---regulate-bodily-effort-in-discernible-steps) | Stable | Can I adjust or release effort in small steps as I move? Does my control change without feedback? | SOM.1, SOM.2; HCD.9 |
 | 4 | [SOM.4 - Build and Recall a Coordinated Bodily Change](#som4---build-and-recall-a-coordinated-bodily-change) | Stable | serial control interrupts movement; combined action; recall; attention | SOM.1–SOM.3 as needed; HCD.6, HCD.10 |
 | 5 | [SOM.5 - Adapt Bodily Coordination to Changing Support and Load](#som5---adapt-bodily-coordination-to-changing-support-and-load) | Stable | transition fails; changing support; load; transfer | SOM.1–SOM.4 as needed; HCD.6, HCD.9, HCD.10 |
 
@@ -49,7 +49,7 @@ An agent can help interpret a description, compare observations or formulate a q
 - **Question:** What comparison would let you notice the required bodily difference?
 - **First useful result or blocker:** A comparison ready to try when its design is commissioned. For a question about performance, a difference you can notice again under stated conditions, or a finding about what prevents a supported conclusion.
 - **Start with:** [SOM.2](#som2---make-a-bodily-change-distinguishable), using the working question from SOM.1.
-- **Stop or return:** Noticing the difference and controlling it are separate results. Return to the task if noticing it answers the question or the distinction has no further use there. Work on regulation when the movement requires control the performer still lacks.
+- **Stop or return:** Noticing the difference and controlling it are separate results. Return to the task if noticing it answers the question or the distinction has no further use there. If deliberate control is needed, check what the performer can regulate (SOM.3). If the change works on its own, can they use it during the action (SOM.4)?
 
 The following entries combine several patterns. Use the contributions you need and retain skills already available for the movement.
 
@@ -58,7 +58,7 @@ The following entries combine several patterns. Use the contributions you need a
 - **Situation:** A correction works in preparation, but applying it interrupts the movement or another required action.
 - **Question:** What supports or interrupts the correction during the whole movement? Which change, if any, does the task require?
 - **First useful result or blocker:** An account of the difficulty in the movement. For an order to propose a correction, give a suitable change or identify what is still needed to choose one. For a claim that the correction worked, use evidence of the result under the required conditions.
-- **Start with:** [SOM.1](#som1---model-the-bodily-contribution-to-a-movement) to locate the failed interval and connect experience, attempted change and result. Can you make the correction in time for your next step or your partner’s response? Use SOM.2 for a missing distinction, SOM.3 for unavailable regulation, or [SOM.4](#som4---build-and-recall-a-coordinated-bodily-change) when available contributions interrupt one another. Preserve what must continue, then return to the whole action.
+- **Start with:** [SOM.1](#som1---model-the-bodily-contribution-to-a-movement) to locate the failed interval and connect experience, attempted change and result. Can you make the correction in time for your next step or your partner’s response? Use SOM.2 for a missing distinction, SOM.3 for unavailable regulation, or [SOM.4](#som4---build-and-recall-a-coordinated-bodily-change) when available contributions interrupt one another. If changing support or load affects the correction, use SOM.5. Preserve what must continue, then return to the whole action.
 - **Stop or return:** Retain a simpler effective task cue. Reopen the model when a bodily improvement fails to produce the required action.
 
 ### TRANSITION — Keep coordination through changing support
@@ -89,7 +89,7 @@ Use SOM.2 to develop a contrast when the performer cannot distinguish a needed b
 
 An experienced performer whose difficulty occurs during a transition can enter at SOM.5. A result may instead identify a different tool, an observation or domain instruction that supplies the needed contribution. Use each Method where its contribution is missing.
 
-The methods also involve different uses of attention. A detailed observation can be distributed across repeated attempts when doing it inside one movement disrupts the action. After learning a bodily difference, test whether attending to it still helps during performance. Keep a suitable cue about the action's effect when that cue gives the needed coordination more simply.
+The methods also involve different uses of attention. When observing everything interrupts the movement, spread the observations over comparable attempts. To establish that two actions occurred together in a particular attempt, connect the evidence to that attempt (SOM.5 §4.1). After learning a bodily difference, test whether attending to it still helps during performance. Keep a suitable cue about the action's effect when that cue gives the needed coordination more simply.
 
 ## SOM.Reference:3 - A connected worked use
 
@@ -227,7 +227,7 @@ Include an involuntary response if it affects the movement. Establish separately
 
 #### SOM.1:4.3 - Propose a change and a test
 
-**What can the performer change soon enough to matter?** Work back from the first result that would have to differ. Which part of the action could the performer still influence then? Use their account and the technique of the practice to find a change they can recognise and try. If the adjustment would already be too late, look earlier for a preparation they could vary. What could they feel, hear or see in time to guide that choice?
+**What can the performer change soon enough to matter?** Work back from the first result that would have to differ. Which part of the action could the performer still influence then? Use their account and the technique of the practice to find a change they can recognise and try. If the adjustment would already be too late, look earlier for a preparation they could vary. What could they feel, hear or see in time to guide that choice? If different movements are possible, when can the performer first tell which is needed? Could a common preparation leave all of them possible until then, or could the signal come earlier? For a rhythmic cue see RHY.9 §4.3.
 
 For a proposed correction, state the bodily change the performer could try, its expected effect in the movement and what must continue. How can the performer tell whether they made the change in time? Which observation could count against its expected effect? If the result matters to a partner, include what the partner must be able to do next (§5).
 
@@ -259,7 +259,7 @@ During a short series of pen strokes a writer can distinguish a lighter hold, ye
 | --- | --- |
 | What was tried, and under what conditions? | A familiar short stroke with the forearm supported, using the same pen and paper. The aim was a continuous mark. |
 | What could the writer distinguish? | “The squeeze around the pen feels lighter.” |
-| What could the writer regulate? | “I can produce and release that change while moving the pen.” |
+| What did the writer say they could regulate? | “I can produce and release that change while moving the pen.” |
 | What could be reproduced, with what help? | After one demonstration, the writer repeated the short stroke without another cue and again reported the lighter hold. Later recall and other strokes have not been tried. |
 | What happened in the writing? | The line still sometimes broke. |
 
@@ -318,7 +318,7 @@ Use SOM.2–SOM.5 for the missing bodily learning or coordination. Use FPF A.6.P
 
 ### SOM.2:1 - Problem frame
 
-Use this Method when a bodily instruction is hard to act on because the performer cannot distinguish the location, direction or developing change it names. If the assignment is to design the comparison, explain why the proposed variants could reveal the required distinction. If the assignment concerns what the performer can actually distinguish, report the observed result under its conditions. Identify what prevented recognition when the evidence supports that explanation. Assess control from evidence of regulation.
+Use this Method to find out whether the performer can distinguish a change in the movement, or to help them notice where it occurs, in which direction and how it develops. If the assignment is to design the comparison, explain why the proposed variants could reveal the required distinction. If the assignment concerns what the performer can actually distinguish, report the observed result under its conditions. Identify what prevented recognition when the evidence supports that explanation. Assess control from evidence of regulation.
 
 Start with the distinction the movement requires. Use SOM.1 if its relevance is uncertain. If the performer already distinguishes the change, use that finding and address any regulation or combination the movement still needs. For practice, choose familiar comfortable conditions or obtain suitable instruction from a teacher before using unfamiliar loading.
 
@@ -336,7 +336,7 @@ Choose a contrast large enough for the performer to notice and suitable for the 
 
 For a new comparison, choose comfortable conditions that give the performer an opportunity to experience the relevant difference. The performer can make a familiar change themselves, or suitable support or an instructor can supply a change that the performer is being asked to recognize. Vary the support, intended direction or amount as needed to make that contrast accessible. Keep other conditions alike where possible and note any differences that could also explain the observation.
 
-A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order and ask before naming the change. When the performer initiates it, could they answer from intention alone? Seek evidence of the movement actually made. Keep any support that belongs in the task.
+A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order and ask before naming the change. When the performer initiates it, could they answer from intention alone? Check what the performer actually did. If intention and action always agree, a correct answer alone may still reflect the intention. What could distinguish the two explanations? Keep any support that belongs in the task.
 
 If the teaching task is to choose a useful comparison, give the performer the movement question and the familiar options available within the practice. Let them decide which conditions to compare and what difference they could notice. If the teacher chooses the contrast, the performer can still learn to distinguish or describe it. Look for evidence of the particular contribution the assignment leaves to them.
 
@@ -356,7 +356,7 @@ To establish whether the difference is available in the receiving movement, use 
 
 If the lighter hold leaves the pen insecure, restore a secure hold. This limits use of that variant. What change in effort, if any, did the writer notice during the stroke?
 
-Use SOM.3 if the performer recognizes a needed change but cannot yet regulate it. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
+Use SOM.3 to check or develop control of a change the performer can distinguish. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
 
 ### SOM.2:5 - Archetypal Grounding
 
@@ -469,11 +469,11 @@ Identify the distinguishable change, suitable conditions and increments relevant
 
 **The increment becomes too small to distinguish.** Return to a contrast the performer can recognize. Use an observable change and its effect to assess control.
 
-**A constant-effort report certifies constant output.** Compare the report with the task's external result. When feedback is removed, observe the resulting performance rather than carrying over the supported conclusion.
+**Did the output stay constant when the effort felt constant?** Compare the report with the task's external result. When feedback is removed, observe the resulting performance rather than carrying over the supported conclusion.
 
 ### SOM.3:9 - Consequences
 
-Incremental practice can produce a usable change or identify its present limit. A contrast can also expose a mistaken model. The resulting range applies under the observed conditions. Choose training duration or progression from the task and the performer’s response. Seeking finer resolution after the criterion is met can consume attention without improving the movement.
+Incremental practice can produce a usable change or identify its present limit. A contrast can also expose a mistaken model. Report what worked under the observed conditions. What supports extending the finding to untried steps (§4.2)? Choose training duration or progression from the task and the performer’s response. Seeking finer resolution after the criterion is met can consume attention without improving the movement.
 
 ### SOM.3:10 - Architectural Rationale
 
@@ -500,7 +500,7 @@ Use SOM.2 for a missing distinction, SOM.1 for the proposed relation to the task
 
 ### SOM.4:1 - Problem frame
 
-Use this Method when the performer can make the necessary bodily changes separately but checking them one by one disrupts an action that requires them together. The aim is a coordination the performer can recall as it unfolds.
+Use this Method to combine bodily changes the performer can make separately or to recall the combination in motion. Checking each part in turn may interrupt the action. The aim is a coordination the performer can recall as it unfolds.
 
 An ensemble is the combination of bodily changes the task requires. Its contributing regions may be separate, including regions that are not anatomically adjacent. Judge the combined change by its result in the receiving movement under the conditions examined.
 
@@ -530,7 +530,7 @@ If the whole combination is already available, practise recalling it in the requ
 
 If checking every part during one movement interrupts it, distribute observations over comparable attempts. Attend to a bodily relation in one attempt and observe a concurrent contribution or movement result in another. Retain differences between attempts and identify any help received from an observer.
 
-Use these accounts to guide preparation. To accept a combined action in one attempt, an unbroken trace of the whole effect may suffice. To establish that a particular felt adjustment occurred during that same effect, also connect the performer's report to that attempt. Two otherwise comparable attempts could each contain only one of the required actions.
+Use these accounts to guide preparation. An unbroken trace of the effect can establish the combination in one attempt if it shows that the required actions occurred together. Could the same trace have been produced with one of them missing? To establish that a particular felt adjustment occurred during that same effect, also connect the performer's report to that attempt. Two otherwise comparable attempts could each contain only one of the required actions.
 
 When an added change disrupts the combination, locate the failure before adding another. Prepare the missing relation, adjust support within the practice’s limits or obtain a demonstration that makes the change available to investigate. Recall practice starts once the performer can produce a workable combination.
 
@@ -639,11 +639,11 @@ When a join has to remain continuous, rehearse overlapping portions if useful an
 
 #### SOM.5:4.4 - Connect adjustment and cue
 
-For an adjustment that needs a cue, work back from the action still available to the performer. To prevent a loss, allow time to recognize the cue and act before the loss. To recover afterwards, a later cue can suffice if the performer can still make the required return. It might be a shift in support or an external relation in the task. Connect the cue with a response the performer can use in time. It may already be available throughout the movement or may first become available during a shorter portion.
+For an adjustment that needs a cue, work back from the action still available to the performer. To prevent a loss, allow time to recognize the cue and act before the loss. To recover afterwards, a later cue can suffice if the performer can still make the required return. A shift in support or an external change can serve as a cue. If two cues look alike until preparation must begin, can one preparation serve both responses? For a rhythmic cue see RHY.9 §4.3. Connect the cue with a response the performer can use in time. It may already be available throughout the movement or may first become available during a shorter portion.
 
 Use a suitable observation of the adjustment with its cue, or try them together when a new attempt is needed. Identify a teacher’s prompt or temporary marker as part of the support. To claim performance without it, use observations under that condition. If the cue or response is missing, identify which contribution the task still needs.
 
-A partner's changing cue can belong to the task. Keep it available when assessing the performer's ability to respond to it. For an observed performance, establish whether the performer used the cue. A reliable record of its use can settle that question even when memory would have suggested the same action. For a test of one-way response, a timely unfamiliar cue may suffice. For mutual adjustment, preserve both directions of influence. If the commission only calls for completing that sequence together, evidence of its completion can settle the decision.
+A partner's changing cue can belong to the task. Keep it available when assessing the performer's ability to respond to it. For an observed performance, establish whether the performer used the cue. A reliable record of its use can settle that question even when memory would have suggested the same action. To test one-way response, try varying a cue the performer can interpret in time. Check whether the response follows the variation when memory alone would give a different result. For mutual adjustment, preserve both directions of influence. If the commission only calls for completing that sequence together, evidence of its completion can settle the decision.
 
 #### SOM.5:4.5 - Return to the required action
 

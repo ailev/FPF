@@ -1168,7 +1168,7 @@ MA.1–MA.4 supply resource and account construction. MA.6 separates forecast, t
 
 ### MA.6:0 - Use this when
 
-Use this pattern when one number is expected to predict demand, express ambition and secure resources at the same time. Negotiation can then make the expected outlook hard to see.
+Use this pattern when you need to distinguish what people expect, what they aim for, what they request or what they may commit. One number may be doing several of these jobs. Negotiation can then make the expected outlook hard to see.
 
 The pattern governs the connected meanings and uses of forecasts, targets and requested or authorized resources. It returns distinguishable accounts and the gap or decision they expose.
 
@@ -1543,7 +1543,7 @@ The three-month service total is **2,440**, leaving **440 after acquisition spen
 
 Before month 2, the original acquisition payment is already spent. Count the original 2,000 once in the cumulative account. Compare continuation with stopping using the future flows that change and the applicable obligations.
 
-Suppose a proposed new cohort costs 35 per customer to acquire, contributes only 6 per active customer per month and has a supplied 60% monthly renewal scenario. Its corresponding three-month service flow is **600 + 360 + 216 = 1,176** against **3,500** acquisition, leaving **−2,324** on the same limited basis. Copying the earlier cohort's ratio would conceal the changed expansion conditions.
+Suppose a proposed new cohort of 100 subscribers costs 35 per customer to acquire, contributes only 6 per active customer per month and has a supplied 60% monthly renewal scenario. Its corresponding three-month service flow is **600 + 360 + 216 = 1,176** against **3,500** acquisition, leaving **−2,324** on the same limited basis. Copying the earlier cohort's ratio would conceal the changed expansion conditions.
 
 #### MA.8:5.2 - Carry a product through sales and later obligations
 
@@ -1863,7 +1863,7 @@ If a plan fits in hours but exceeds the allowance, find the next reduction in wo
 
 **When can we rely on the change?** Locate the first commitment or start that would close off a needed alternative. At that point keep a feasible response to every outcome still possible, including the full workload if it could still be required. Time saved after a deadline cannot be spent before it. But a shorter task later can leave room to move other work there and free time earlier. Try the permitted rearrangements, respecting each task’s prerequisites, deadlines and any need for uninterrupted time. Recalculate the shortages and payments for the whole plan ([§5.3](https://fpf.tools/MA.10:5.3)).
 
-Before removing several operations, identify what each supplied, including evidence needed later or a decision made possible in time. Trace every use that must survive. Try one way of meeting **all** of them with the work left, including any substitute. Two operations can each be dispensable while at least one must remain. Trace the event that calls for the work. Can a changed specification, error check or agreement prevent the event? An earlier check can add work to every unit and save rework on only some. If each prevented failure avoids the same positive cost, divide the total extra cost of checking by that saving and round up. Can the check prevent at least that many failures, the number needed to break even? If rework requires buying a whole shift, find how much must disappear before the shift can be cancelled.
+Before removing several operations, identify what each supplied, including evidence needed later or a decision made possible in time. Trace every use that must survive. Try one way of meeting **all** of them with the work left, including any substitute. Two operations can each be dispensable while at least one must remain. Trace the event that calls for the work. Can a changed specification, error check or agreement prevent the event? An earlier check can add work to every unit and save rework on only some. If each prevented failure avoids the same positive cost, divide the extra cost of checking by that saving. To break even in a particular run, round up to a whole number of failures. To break even on average, use the expected extra cost and compare the unrounded quotient with the expected number of failures prevented. If rework requires buying a whole shift, find how much must disappear before the shift can be cancelled.
 
 [C.42](https://fpf.tools/C.42:4.5) follows the work that remains. For a transfer, [C.32.MWA.PP](https://fpf.tools/C.32.MWA.PP:4.7) works back to the saving needed after briefing and checking. Rebuild the loads on both sides, including transition, correction and support. A saving helps only the plans in which it is available. A change of method, timing or rights can admit entirely different plans. If it affects what anyone can learn, decide or request, rebuild the alternatives. Find the shortfalls afresh.
 

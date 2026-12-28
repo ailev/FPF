@@ -911,11 +911,11 @@ The associativity argument allows regrouping a longer list. It does not authoriz
 
 #### MATH.1:5.4 - Keep the intermediate states of interacting updates
 
-Two updates to a counter each read its current value, retain that reading and later write the reading plus one. From zero, finishing one update before the other gives two. If both read zero before either writes, the final value is one.
+Two updates to a counter each read its current value, retain that reading and later write the reading plus one. Treat each read and each write as a single step. From zero, if one update writes before the other reads, the final value is two. If both read zero before either writes, the final value is one.
 
 To represent the difference, a state retains the counter, each update's saved reading and whether its read and write have occurred. A read copies the counter into that update's saved value; its later write replaces the counter by that saved value plus one. Form paths in which each read precedes its own write. The paths read-A, write-A, read-B, write-B and read-A, read-B, write-A, write-B return two and one respectively.
 
-Treating each update as one indivisible arrow would lose the second path. If the work can require one complete update to finish before the other, the restricted paths preserve both increments. FPF C.29 establishes how these transitions describe the implemented work; Method Engineering B.1.5.CM helps change its composition. Choosing an implementation also depends on how it handles waiting, interruption and failure.
+Treating each update as one indivisible arrow would lose the second path. Requiring one update to finish before the other starts preserves both increments in every completed run. FPF C.29 establishes how these transitions describe the implemented work; Method Engineering B.1.5.CM helps change its composition. Choosing an implementation also depends on how it handles waiting, interruption and failure.
 
 ### MATH.1:6 - Bias-Annotation
 
@@ -1334,7 +1334,7 @@ A failed equation gives a concrete choice: change the generator assignment, chan
 
 Evaluate the needed expression or pass the reusable map to its consumer. The preservation argument permits calculation by parts and supports substitution of an equivalent source expression.
 
-For any preimage, a representative of the fibre suffices. To identify the actual input, show that only one admissible input maps to that target or retain what distinguishes it from the others. A homomorphism alone need not identify it.
+To find a preimage of a target value y, look for an admissible source t with `E(t)=y`. For a finite list with decidable matches, evaluate the candidates until one matches or you exhaust the list. Some target values may have no preimage. To identify the actual input, show that only one admissible input maps to that target or retain what distinguishes it from the others. A homomorphism alone need not identify it.
 
 After a changed generator value, reuse the recursive definition and preservation proof for freely formed expressions. Recheck any imposed equation whose evaluated sides can change. After a changed target operation, revisit the clauses and laws that used it.
 
@@ -1427,7 +1427,7 @@ If the question is whether an assignment extends to a map, one required equation
 
 **Check one instance of a general equation.** Recover its substitution range. Establish the law there or return a failing instance.
 
-**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. A representative gives one possible source. Recovering the original requires uniqueness or further information.
+**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. To verify a possible source, check that it is admissible and maps to the given value (§4.5). Recovering the original requires uniqueness or further information.
 
 **Drop a composition precondition.** An unavailable word is not repaired by assigning it a numerical image. Use a source that represents permitted joins.
 
@@ -1774,7 +1774,7 @@ Carry the intended calculation, construction or argument into the receiving acco
 
 A changed primitive, quantifier range or allowed-map class can change the comparison. Revisit the affected construction and its argument. Keep conclusions whose ingredients and conditions are unchanged.
 
-For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For a computational or working-method application, C.29 and C.29.2 supply the further correspondence and execution questions. Mathematical agreement can then inform the application through those explicit connections.
+For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For an application, use C.29 to relate the mathematics to the subject, C.29.2 to develop a missing computation and C.29.3 to check its execution and interpret the result. Mathematical agreement can then inform the application through those explicit connections.
 
 ### MATH.18:5 - Archetypal Grounding
 
@@ -2287,7 +2287,7 @@ Simple recursion can also look like a recommended implementation. The division c
 
 **Fill an uncovered case with an arbitrary value.** A total expression can still violate the specification. Check the value under the case's premises or expose the failed condition, as with division by zero.
 
-**Reuse smaller solutions without checking the new edges.** Check the new edges. Invert subtree colours or construct the subtrees with the required root colour.
+**Reuse smaller solutions without checking the new edges.** Where a child has the same colour as the new root, invert all colours in that child’s subtree or construct it with the opposite root colour.
 
 **Recurse on an unchanged input.** The finite-constituent argument no longer establishes termination. Change the recursive calls or obtain a different well-founded argument.
 
@@ -2784,7 +2784,7 @@ Use this pattern when obtaining a mathematical value or object is difficult, but
 
 Examples include bounding a best attainable value by a feasible construction and an inequality, enclosing a set between simpler sets, or converting an equation residual into a bound on solution error. The common method is to build and justify the comparison, then determine what it permits next.
 
-**First useful move:** name the unknown and one comparison that would change the next action. A single feasible construction can settle an existence question or one side of an optimum bound. A proved enclosure can exclude a region. Construct only the bound the current question needs.
+**First useful move:** name the unknown and one comparison that could settle the question or guide the next action. A single feasible construction can settle an existence question or one side of an optimum bound. A proved enclosure can exclude a region. Construct only the bound the current question needs.
 
 The reader needs elementary inequalities, sets and functions. The examples introduce their graph and set constructions; the residual example also uses linear equations and an inverse map. More specialized bounds require the properties of the mathematical objects involved.
 
@@ -2960,7 +2960,7 @@ For the comparison being used:
 - Propagation uses a justified order comparison or a bound on the entire image.
 - Shared variables and dependencies are retained when their loss matters.
 - The bound on a value is distinguished from an object attaining it.
-- The remaining gap identifies either sufficient precision or a useful refinement.
+- The comparison settles the question, points to a useful refinement or shows what the available information leaves open.
 - A changed premise reopens the comparison it invalidates, while unaffected results remain available.
 
 ### MATH.20:8 - Common Anti-Patterns and How to Avoid Them
@@ -3349,13 +3349,13 @@ When the comparison in :4.2 fails, identify what changed: an allowed candidate, 
 
 An approximate symmetry can still help, but the allowed discrepancy must be related to the requested result. Establish the bound needed by that use. Small-looking changes are insufficient when they reverse a selection or destroy uniqueness.
 
-After obtaining the consequence, continue with the reduced calculation, transferred solution or revised requirement. Stop when it answers the current question. Add observations or input distinctions only when they can resolve the remaining choice; C.11.DUA supplies the cost-sensitive decision about further work.
+After obtaining the consequence, continue with the reduced calculation, transferred solution or revised requirement. Stop when you have answered the current question and completed any required checks. Before seeking more observations or changing the input, ask what this could add to the conclusion, its grounds or the choice, and at what cost (C.11.DUA §4.2).
 
 ### MATH.13:5 - Archetypal Grounding
 
 #### MATH.13:5.1 - A symmetric allocation and an asymmetric optimum
 
-Let `x1,x2>=0`, `x1+x2=10`, and minimize `J=x1^2+x2^2`. Swapping x1 and x2 preserves both the feasible set and J.
+Let x1 and x2 be nonnegative real numbers with `x1+x2=10`. Minimize `J=x1^2+x2^2`. Swapping x1 and x2 preserves both the feasible set and J.
 
 The cost is strictly convex on this feasible segment, and a minimizer exists because the segment is compact and the cost is continuous. Hence the minimizer is unique. The symmetry condition requires `(x1,x2)=(x2,x1)`, so the only possible optimum is `(5,5)`. The direct calculation `J(5+h,5-h)=50+2*h^2` confirms it for every feasible h.
 
@@ -3527,7 +3527,7 @@ For a chosen group H acting on the same fixed problem, define the orbit:
 
 `H*x={h*x | h in H}`.
 
-All its members solve that problem by :4.2. Compare the resulting objects using the problem's equality; distinct transformation expressions can give equal answers.
+All its members solve that problem by :4.2. Compare the resulting objects using the problem's equality; distinct transformation expressions can give equal answers. Two different objects can also give the same report. To enumerate distinct reports, you can process one object per report if every generator and its inverse take objects with equal reports to objects with equal reports (MATH.2 §4.3). Otherwise keep the objects distinct during generation. Even when this shortcut works, counting reports can undercount the objects. To list every object, keep them distinct or show how to recover all the members of this orbit from the reports.
 
 With a finite list of generating transformations, computable actions and inverses, a finite orbit and decidable equality, generate the orbit by closure. Start with x. Apply each generating transformation and its inverse to every newly found member, adding only previously absent results. Once every stored member has been processed and no new one appears, the set is closed under the generators and inverses. Every finite word in them stays in that set, so it is the whole generated orbit.
 
@@ -3541,7 +3541,7 @@ The transformations fixing x form its stabilizer `H_x={h in H | h*x=x}`. Two tra
 
 Choose one transformation h0 in H. All transformations returning the answer `h0*x` have the form `h0*k` with k in H_x: composing with k leaves x unchanged, and any h giving that answer satisfies `h0^-1*h` in H_x. These sets of transformations are called the left cosets of the stabilizer. They partition H, and each contains as many transformations as H_x, since multiplication by h0 is reversible. Therefore, for finite H, the number of distinct answers is `|H|/|H_x|`. Use this count when it helps construct or check the requested family; explicit comparison can be simpler for a small example.
 
-To obtain the orbit of a solution x under the stabilizer of d when the full G-orbit of `(d,x)` is finite, you can also generate that full orbit by the procedure above and retain the pairs with first entry d. Discarding a generator as soon as it changes d may lose compositions that return to d. One orbit contains exactly the answers reachable from its starting member under H. To claim all solutions, establish that every solution belongs to a represented orbit. This can use a complete finite classification, a mathematical reduction, or an argument that H acts transitively on the solution set, meaning that every solution is reachable from the starting solution. Finding no new member in the current orbit proves its closure, not that another orbit is absent.
+To obtain the orbit of a solution x under the stabilizer of d when the full G-orbit of `(d,x)` is finite, you can also generate that full orbit by the procedure above and retain the pairs with first entry d. If you use reports, check that you can recover exactly the solutions paired with d, even when a report also covers other data. Discarding a generator as soon as it changes d may lose compositions that return to d. One orbit contains exactly the answers reachable from its starting member under H. To claim all solutions, establish that every solution belongs to a represented orbit. This can use a complete finite classification, a mathematical reduction, or an argument that H acts transitively on the solution set, meaning that every solution is reachable from the starting solution. Finding no new member in the current orbit proves its closure, not that another orbit is absent.
 
 When another solution lies outside the family, use it as the starting member of another orbit. A property unchanged by every transformation can show that two candidates cannot belong to the same orbit. Such a property can also suggest what a wider transformation group would need to change.
 
@@ -3591,7 +3591,7 @@ Instead put identical marks at positions 0 and 2, with neither mark distinguishe
 
 #### MATH.8:5.3 - Permuting coefficients changes which equation was solved
 
-Let the data be coefficients `a=(2,1)` and right-hand side 5. The equation is `2*x1+x2=5`, with known solution `x=(1,3)`.
+For real variables x1 and x2, let the data be coefficients `a=(2,1)` and right-hand side 5. The equation is `2*x1+x2=5`, with known solution `x=(1,3)`.
 
 The swap sends `a` to `(1,2)` and x to `(3,1)`. Their scalar product remains 5 because both positions are exchanged. Thus the transformed solution satisfies `x1+2*x2=5`.
 
@@ -3812,7 +3812,7 @@ Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, kee
 
 #### MATH.9:5.2 - Restrict a unique optimum by exchange symmetry
 
-For `x1,x2 ≥ 0` with `x1+x2=10`, exchanging the two allocations preserves `J=x1²+x2²`. The exchange must fix a unique optimum. MATH.13 §5.1 establishes uniqueness for the minimum, giving `(5,5)`, and derives the two maxima that the exchange interchanges. The fixed point alone cannot tell you which problem you solved.
+For nonnegative real allocations x1 and x2 with `x1+x2=10`, exchanging the two allocations preserves `J=x1²+x2²`. If the optimum is unique, the exchange must fix it. MATH.13 §5.1 establishes uniqueness for the minimum, giving `(5,5)`, and derives the two maxima that the exchange interchanges. The fixed point alone cannot tell you which problem you solved.
 
 Change the cost to `x1²+2x2²`. Exchange no longer preserves it. Substitute `x2=10−x1` to obtain `3*(x1−20/3)²+200/3`. The unique minimum moves to `(20/3,10/3)`. For a more general way to vary the allocation within the constraints see MATH.10.
 
@@ -3959,7 +3959,7 @@ These errors share a missing connection between what can vary, what the variatio
 
 State the candidate, the conditions to retain, the scalar quantity and the conclusion sought. Write the candidate as `x` and the quantity as `J(x)` when that notation helps. For minimization, smaller values of J are preferred; for maximization, reverse the comparisons below.
 
-Keep the meaning of J visible. It might be a supplied allocation cost, an approximation error or a physical action functional, which assigns a number to a history. A physical principle can require stationarity of an action without selecting its minimum. Recover that principle and its conditions before using the variational calculation to describe physical behavior.
+Keep the meaning of J visible. It might be a supplied allocation cost, an approximation error or a physical action functional, which assigns a number to a history. A physical principle can require stationarity of an action without selecting its minimum. Recover that principle and its conditions before using the variational calculation to describe physical behavior (PHY.7 §§4.1–4.3).
 
 Distinguish a search for one improving change from a claim of local or global optimality. Local optimality concerns a specified neighborhood of the candidate; global optimality concerns all candidates admitted by the problem.
 
@@ -4069,7 +4069,7 @@ Now include a restoring potential. In dimensionless variables, use the harmonic-
 
 Changing an endpoint condition also requires rebuilding the allowed histories before reusing the free-particle argument. Its vanishing cross term depended on both endpoint values.
 
-This example uses a supplied classical model. Constructing an appropriate action for an unfamiliar physical system is a further physical and mathematical modeling task.
+This example uses a supplied classical model. For an unfamiliar physical system, use PHY.7 §§4.1–4.3 to check whether such a principle applies, construct the action and establish which variations it allows.
 
 ### MATH.10:6 - Bias-Annotation
 
@@ -4658,7 +4658,7 @@ If a proposal is due, specify a first attempt that the available contributors ca
 
 Return what the mathematical inquiry asked for. A conjecture under development needs its basis and a worthwhile next operation. A verified counterexample can finish a request to decide whether a stated claim holds. An attainable new conjecture about a restricted class can then be worth proposing in its own right. If a characterization is due, identify the implication the counterexample settles and the part still to be established.
 
-Use B.5.QD and C.40.CD when several questions and ways must develop together. E.10.INT helps distinguish the interest of further possible work from surprise, fame or a search score. C.36.RP supplies retention of the reconstructible method when continuing capability is at stake. Obtain further observations or checking only when their possible outcomes can change the next move enough to justify the effort.
+Use B.5.QD and C.40.CD when several questions and ways must develop together. E.10.INT helps distinguish the interest of further possible work from surprise, fame or a search score. C.36.RP supplies retention of the reconstructible method when continuing capability is at stake. Perform any checks the task requires. For optional observations or checks, weigh what they could establish for the claim or the next step against their cost (C.11.DUA §4.2).
 
 ### MATH.23:5 - Archetypal Grounding
 
@@ -4755,7 +4755,7 @@ For the conjecture being developed:
 
 A result becomes material for developing another mathematical problem. A failure can yield a condition, a construction or a new object of study. A success can reveal a family of operations and a way to transfer the result.
 
-The method can stop with a well-formed conjecture and first attempt. Completing its proof, obtaining a computational procedure, learning the method and applying it to a physical subject have their own requirements.
+A proposal can stop at a well-formed conjecture, its grounds and a plan for a feasible first attempt. If asked to start the inquiry, report what the first attempt yielded. Completing its proof, obtaining a computational procedure, learning the method and applying it to a physical subject have their own requirements.
 
 ### MATH.23:10 - Architectural Rationale
 

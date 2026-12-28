@@ -1594,7 +1594,7 @@ Consider the following questions where the viewpoint could change the reader's u
 | What becomes visible? | Which events or relations does the viewpoint show or allow a reader to infer from specified starting knowledge? | Add the needed fact, a way to recover it or another viewpoint. |
 | What attribution follows? | Does prominence in the account imply an unsupported action, capability or responsibility? | Retain the narrative function and establish or correct the separate attribution. |
 | Would a literal reading mislead here? | Is there a plausible reading that changes reliance or action? | Clarify that relation or participant. Keep an unambiguous metaphor. |
-| Whose consequence is missing? | Can a reader tell whose experience the source supports, whom else the action may affect and who can speak or decide for the group? | Attribute the account to its speaker. Explain a supported effect on others and keep their own views open where evidence is missing. Use `D.1`–`D.5` when a value conflict changes the decision. |
+| Whose consequence is missing? | Can a reader tell whose experience the source supports, whom else the action may affect and who can speak or decide for the group? | Attribute the account to its speaker. Explain a supported effect on others and keep their own views open where evidence is missing. Use `D.1` to clarify the value at stake, `D.2` to trace effects and `D.3` to explain any conflict that matters to the account or decision. |
 
 One account can suffice for a story about its speaker. To report a decision by the organization, find the act that settled it and the matters it covered. To say how often the experience recurred, use records that cover the population and period claimed. These sources can support different sentences in the same narrative.
 
@@ -1816,7 +1816,7 @@ A memorable habit can be overgeneralized into an author's whole voice; a fluent 
 | --- | --- | --- |
 | Protagonist as responsible agent | Narrative centrality is used to attribute moral or operational responsibility. | Identify the protagonist’s function in the telling. Use `A.13`, `A.2.1` and the relevant ethics guidance when the corresponding real agency, assignment or responsibility is at issue. |
 | Hidden participant | “The specification decided” obscures who made a consequential decision. | Identify who chose and the applicable authority. Keep ordinary metonymy when the choice and its holder are already clear. |
-| Viewpoint hides an affected party | The account treats one participant’s experience as the group’s judgement or omits a consequence for another participant. | Retain the sourced individual account. Establish the group’s decision if the narrative attributes one, and explain a possible effect on others with its grounds. Use `D.1`–`D.5` when the value conflict needs resolution. |
+| Viewpoint hides an affected party | The account treats one participant’s experience as the group’s judgement or omits a consequence for another participant. | Retain the sourced individual account. Establish the group’s decision if the narrative attributes one, and explain a possible effect on others with its grounds. For a conflict between claims, describe the tension with `D.3`. Use `D.4` to compare responses and `D.5` for a separate fairness audit. |
 | Voice by label | “Warm,” “expert” or a person's name leaves the actual manner undefined. | Use relevant expression or a selected trial to show how the speaker develops a thought with this reader. |
 | Mannerism as preservation | A joke or catchphrase survives while the difficult idea or speaking relationship disappears. | Restore the needed thought and choose the expression for its contribution here. |
 | Invented personal authority | First person turns a constructed scene or editorial inference into apparent experience. | Recover the actual basis or state the construction; preserve legitimate first-person expression. |
@@ -2226,7 +2226,7 @@ Identify the object before assigning a value.
 
 | Object-kind case | Handling |
 | --- | --- |
-| Narrative account, whether candidate or accepted | Evaluate every characteristic whose failure would defeat the intended use. |
+| Narrative account, whether candidate or accepted | To support reliance on the account, evaluate every characteristic whose failure would defeat the intended use. One decisive failure can justify withholding reliance (step 4 below). |
 | Narrative rendering below a required floor | Report the supported value and what the reader loses. Choose a repair that reaches the work entrusted to the editor. A local correction can restore one passage. For a recurring failure, inspect the source, authoring direction or review criterion that could keep producing it. |
 | The question concerns another object | Evaluate that object under its own criteria, such as reliability across a generator’s operating range or authenticity of a source archive. |
 | The object proves to be another kind after the evaluation has begun | State the mismatch and stop assigning values to this object under the narrative criteria. |
@@ -2321,7 +2321,7 @@ Carry out the parts of the evaluation that answer the question.
 1. Identify the version and the particular account in its text, slides or other expression. Follow the narrative across as many lessons or documents as its intended use requires. Evaluate the course, source collection or generator in its own right when the question concerns such matters as learning, provenance or the reliability of subsequent outputs.
 2. Select evidence for the claim. Inspect the subject and rendering for present quality, compare the named source and result for promised fidelity, or establish the claimed work from evidence of its performance. A single admissible route can show that an outcome is possible. One admissible route that misses a deadline refutes a claim that every admissible route meets it. A reader who must choose a route as conditions change needs the rule for that choice and a way to recognize when it applies. Assess that content even when the illustrated route is correct.
 3. Identify the work this reader or listener needs the account for and the conditions under which the judgement holds. State limits that affect reliance on the result.
-4. Evaluate every characteristic whose failure would defeat the declared use or make it unsafe. Check whether the required results hold together for this reader at the points of use. Select additional characteristics only when their result matters to the question.
+4. To support reliance, evaluate every characteristic whose failure would defeat the declared use or make it unsafe. Check whether this reader can use the required results together at the points of use. A failed requirement can settle a decision to withhold reliance. To refute a promise of one workable route, rule out every permitted alternative under the promised conditions. Complete any other assessments required. Select additional characteristics only when their result matters to the question.
 5. When a quality falls below its floor, identify the loss for the intended reader. For a repair of this account, change the passage or underlying source that prevents the reader from completing the intended work. If the commission concerns recurring failure across accounts, establish what in their production or acceptance permits it. Check what an author following the proposed change would produce. Use the affected passages to judge that change and state what further evidence a claim about its frequency would require.
 6. Before claiming an improvement, re-evaluate the affected characteristics if the version or selected source basis changes.
 
@@ -3091,7 +3091,7 @@ LearningNarrativeRoute@NarrativeMethodsForEngineering:
     - recall the object of concern, needed source and appropriate method at increasing delays
     - repair an earlier inadequate result after new material intervenes
   limitOfPractice: a topic-labelled exercise supplies the method name. Independent selection needs a task that leaves it open.
-  evaluationRouteRef: `NSTD.6` rows for transfer, source return, and learner reconstruction
+  evaluationRouteRef: `NSTD.6` for source return and the opportunity to select and apply a method in the new case. In `HCD.12`, use §§4.1–4.3 to establish the earlier performance and examine the new attempt, then §4.4 to decide what transferred and under what conditions.
 ```
 
 The NSTD topic map remains available for lookup. Returning to the methods under different cues lets an engineer practise distinguishing source, order and viewpoint problems. To teach engineering design itself, use the relevant engineering operations and a task that calls for them.
@@ -3572,7 +3572,7 @@ Planning from a goal suits stories whose important changes can be expressed as a
 
 | Anti-pattern | Repair |
 | --- | --- |
-| A necessary resource appears at the moment of need. | Construct its availability, change the action or revise the premise. |
+| An action depends on a resource whose availability the story leaves unexplained when it matters. | Check what the reader can infer. Establish a compatible way to obtain it in time, change the action or revise a premise the brief leaves open. |
 | Every character serves the desired ending. | Recover their perspectives and develop compatible or conflicting actions. |
 | A reveal repairs an impossible event. | Repair the event's world conditions before choosing when to reveal them. |
 | A causal chain is treated as sufficient artistic quality. | Examine the experience and meaning the chosen use requires. |
