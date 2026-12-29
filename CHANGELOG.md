@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 29 December 2026 — Starting from a report, a new capability or a promise
+
+The [preceding release](https://github.com/ailev/FPF/tree/7b0e481c4aa1462e7cf4da185334e6b87bb2a3fa) gave readers ways to make a first proposal in the patterns. The Library and Suite references and the opening guides in individual books now show how to begin more of that work directly.
+
+**A report says the delivery failed.** [Trace the work and the report separately](https://fpf.tools/Library.Reference:1.4.5). What did the recipient need, and by when? What does the evidence show they received? If the report gives a count, which deliveries could it have missed? If something the recipient needed was missing, who was meant to supply it? The arrangement may have left that work to another party or made no provision for it. One remedy might still secure timely delivery under every explanation left open. If you also owe an explanation, preserve the evidence it needs before making the change.
+
+**You have an invention and no customer in mind.** [Start with what it acts on](https://fpf.tools/FPF.Reference:16.5.1). What could it change, reveal or prevent? Follow an operation in the design or compare what happens with and without it in a permitted trial. Look for work where someone needs that effect, checks for it or copes with its absence. Check whether the conditions for the effect hold there and what the evidence warrants.
+
+**Can you commit before people reply?** [Group the cases you cannot yet tell apart](https://fpf.tools/Library.Reference:1.1.2). For each group, consider a [booking](https://fpf.tools/FPF.Reference:16.1) you could make in all its cases. At the next decision, regroup all the cases by what the person acting will know by then. Include late or missing replies where possible. In each group, can that person make one choice that meets the promise throughout the group or leaves a way to meet it after every possible outcome? Repeat the check for later decisions. A different schedule for each eventual reply can leave you without a booking you can make today.
+
 ## 29 December 2026 — How to begin when the instruction assumes you already know the answer
 
 In the [28 December edition](https://github.com/ailev/FPF/tree/e63a5140c4c2a88a604bbf739677adb742bd0ecc), some instructions started with the choice the reader was still trying to make. Others pointed to a test that required a proposal. You can still use those tests directly when you have a proposal. This edition adds ways to make a first proposal and to recognise what you need before making it.

@@ -129,7 +129,7 @@ Participation must fit different circumstances. Newcomers may need a small expla
 
 Common work creates decisions about access, upkeep, rules and representation. Ownership of the room, the ability to teach a practice and authority to speak for participants can belong to different parties. Obtain permission from its holder, qualified help from a capable practitioner, and a mandate from those entitled to grant it. Keep an existing decision arrangement when it meets the shared need and provides appropriate consultation.
 
-Evidence also has a cost. A returned account of one application may reveal a repair worth making. It does not estimate the prevalence of the problem or establish a general causal effect. Wider causal, learning or professional claims need the evidence appropriate to those claims. Choose that additional work when the decision depends on it.
+Evidence also has a cost. A returned account of one application may reveal a repair worth making. It does not estimate the prevalence of the problem or establish a general causal effect. Wider causal, learning or professional claims need the evidence appropriate to those claims. Obtain the evidence the claim or commission requires. For [additional inquiry](https://fpf.tools/CB.10:4.1), weigh what it could settle against the effort involved.
 
 ## CB.Reference:3 - Connect the methods through the contribution needed next
 
@@ -240,7 +240,7 @@ A new or unknown professional method, a complete service and a commercial strate
 
 Begin with the changed fact and the use it can defeat. A failed invitation may concern access or wording; repeated inability to obtain qualified help may defeat the offer itself. A disputed incident may require correction of one response, a changed rule or a renewed mandate. New evidence about a professional method can invalidate a repertoire entry while leaving the social connection useful.
 
-Return to the affected sources, methods or arrangements and reconsider any connections the change puts in question. Check the proposed change through the receiving work and a consequential contrasting condition. Reuse unchanged contributions whose conditions still hold. Obtain the additional evidence required for any stronger causal, professional or population claim. Changes to representation, common commitments or the right to use resources need the relevant people's decisions as well as a revised description.
+Return to the affected sources, methods or arrangements and reconsider any connections the change puts in question. Follow the proposed change into the work that uses it. Vary a condition the proposal relies on, such as access to help. Can the participant still obtain the promised result? Reuse unchanged contributions whose conditions still hold. Obtain the additional evidence required for any stronger causal, professional or population claim. Changes to representation, common commitments or the right to use resources need the relevant people's decisions as well as a revised description.
 
 For a reader relying on this pattern language, repeated failure to obtain its promised contribution puts the affected explanation, example or practical entry in question. A change in the promised field or useful pattern division changes the framework's organization. A changed source or external method first affects its particular adopted contribution and dependent CB uses. A broken link prevents the source return; a repaired link establishes access to text, not the text's adequacy.
 

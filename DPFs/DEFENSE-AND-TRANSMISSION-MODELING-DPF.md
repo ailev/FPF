@@ -161,7 +161,7 @@ The reference of protection remains explicit throughout: who is protected from w
 
 ## DTM.Reference:5 - What counts as a useful result
 
-A first result can be a bounded relation with a discriminating next observation. More detailed modeling can help when it changes the explanation, prediction or choice.
+A first result can be a bounded relation with a discriminating next observation. To choose the observation, trace what the proposed relation would change in the work or its continuation. Would you be able to observe a difference from what another account allows? For an interaction, try modelling the same work without the proposed link (DTM.6 §§4.4–5). More detailed modeling can help when it changes the explanation, prediction or choice.
 
 For a connected use, ask:
 

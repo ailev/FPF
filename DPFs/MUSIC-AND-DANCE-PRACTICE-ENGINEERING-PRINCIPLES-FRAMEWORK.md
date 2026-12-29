@@ -236,11 +236,11 @@ practice. A musician may control an effector, produce an attack or sustained ton
 with an ensemble, enact a musical style, perform for a receiving situation, and contribute to a practice at the
 same time.
 
-Start with the action someone needs to take. A bandleader might have to arrange an entrance that leaves the singer’s last word audible and brings the band in together. Ask what could make the leader choose a different arrangement. Follow each possibility out to the people who must hear or act together and in to the sound, gesture or decision that could change their result. A person in the audience can hear the word clearly while a player on stage misses the cue. A clean recording of the band’s entrance can settle a question about its timing while leaving open what the players followed.
+Start with what someone needs to do or establish about the performance. A bandleader might have to arrange an entrance that leaves the singer’s last word audible and brings the band in together. Ask what could make the leader choose a different arrangement. Follow each possibility out to the people who must hear or act together and in to the sound, gesture or decision that could change their result. A person in the audience can hear the word clearly while a player on stage misses the cue. A clean recording of the band’s entrance can settle a question about its timing while leaving open what the players followed.
 
 Hold one player’s action fixed and vary how the other players receive the cue. Could the entrance fail although that player enters in time? Then the way the cues reach the group belongs in the arrangement. Now hold the recorded entrance fixed. If following the bandleader and following a private count give the same timing, the recording can settle a timing question. To explain who followed whom, keep the cue source and the players’ responses distinguishable. Use the views below to decide how far to follow each connection. If the task is to design a way to cue the band, trace who may choose the cue, who can receive it, and when each player must prepare. If it is to explain yesterday’s entrance, trace the actions that actually made up that entrance and what the available records preserve about them. A school may have taught the cue, a genre may favour it, and the venue may supply a monitor. These relations alone establish neither membership in the band nor inclusion in its cueing method. A way of obtaining a cue can be part of the method even when the venue supplies the device that carries it. To devise an entrance, the bandleader can work back from when each player must commit and choose a cue they can all use in time. To teach another bandleader to devise it, give them the entrance to arrange and leave them the choice of cue and the grounds for it. A score that fixes the cue can already serve an ensemble commissioned to play it.
 
-The following views distinguish relations that can affect the decision.
+The following views distinguish relations that can affect the finding or choice.
 
 - **Method composition.** Which operations must the larger method’s performers carry out, which smaller methods do they use within it, and which results can they obtain from someone else?
 - **Method unfolding.** Which result or condition enables a later move?
@@ -270,7 +270,7 @@ Use `MDPE.12` to determine what the observations support and `MDPE.23` to assess
 and the source’s contribution. `MDPE.18` helps establish what can be recovered from memory or lineage evidence.
 `MDPE.19` assesses continuation and helps choose a further test or change when needed and worthwhile.
 
-**What kept the practice going?** Pick a feature that would let you recognise the practice. If teaching is thought to have carried it forward, what did a new performer take from the lesson and use in performance? Who could learn it there in turn? If use grew, could a change in who met whom account for the increase? Trace access to practice with MDPE.22 and [compare the explanations](#mdpe1933---establish-what-the-evidence-shows-about-reproduction). To ask what might happen next under each explanation, use MDPE.20.
+**What kept the practice going?** Pick a feature that would let you recognise the practice. To find one, trace a performance or its description. Try varying how one action leads to the next. Which changes would still count as the same practice? Check your proposed distinction against the methods or accounts of those who practise it and what the records or performances can show (MDPE.19 §§3.1–3). If teaching is thought to have carried it forward, what did a new performer take from the lesson and use in performance? Who could learn it there in turn? If use grew, could a change in who met whom account for the increase? Trace access to practice with MDPE.22 and [compare the explanations](#mdpe1933---establish-what-the-evidence-shows-about-reproduction). To ask what might happen next under each explanation, use MDPE.20.
 
 The method [MDPE.25 - Renew a Shared Music or Dance Practice](#mdpe25---renew-a-shared-music-or-dance-practice) shows how these contributions can be constructed together. In its worked case, the organizers preserve time for social participation, a valued challenge and recognition while changing the timetable, teaching and selection rule. Use MDPE.14 to assess the conflict or choose a response. The people carrying out a selected change can use MDPE.15. MDPE.25 connects those contributions to the local arrangement, including learning, provision and any revision of the criterion. Use [Recover the subject](#mdpeapplication52---recover-the-subject-of-a-music-or-movement-claim) when a familiar label hides the changing object, and [Connect style, Method structure and acquisition](#mdpeapplication53---connect-style-method-structure-and-acquisition) when a recoverable description, stylistic distinction and learned performance are being confused.
 
@@ -301,7 +301,7 @@ For the bandleader’s entrance in §2, consider a short ending and one the sing
 
 What if the band must enter at a fixed time? Work back through the longest preparations the players need. Can they [prepare for the same entry](#mdpe326---establish-coordination-and-examine-an-unresolved-relation) whichever ending the singer chooses? The held word may still be sounding on that beat. An earlier cue can give the players time while the attack still covers the word.
 
-Reconsider the orchestration or dynamics if they can protect the word as well as the entry. Changing the agreed time needs agreement or a decision from whoever has that authority under the arrangement. Stop when the remaining differences leave the required action or finding, its grounds and any required musical result intact. An applicable rehearsal record or justified bounds on the timings can settle an arrangement within the conditions they cover. To say which cue the band used last night, use evidence from that performance that distinguishes following the leader from following a count.
+If the attack could mask the word, use a recording or sound check to locate the interference as heard from the audience. Where the score permits, try changing which parts sound at the entry or how strongly they play. Check the word and the ensemble entrance together for each permitted ending. Changing the agreed time needs agreement or a decision from whoever has that authority under the arrangement. Stop when the remaining differences leave the required action or finding, its grounds and any required musical result intact. An applicable rehearsal record or justified bounds on the timings can settle an arrangement within the conditions they cover. To say which cue the band used last night, use evidence from that performance that distinguishes following the leader from following a count.
 
 Check the shared resources over the period that matters. Account for preparation, coordination,
 performer effort, trials and observation where needed, and the support a later occurrence
@@ -312,7 +312,7 @@ the relevant operations method if queues, recurring load or cash flow affects th
 Suppose the group has 120 minutes for a shared rehearsal. Setup and warm-up require 30 minutes, each candidate
 trial 20, one transfer trial with an unfamiliar partner for the selected version 20 and review of observations 20. Running three candidates
 needs `30 + 3 × 20 + 20 + 20 = 130` minutes, assuming these activities use the shared interval in sequence.
-Individual activities and pairs of them fit. Testing the two candidates whose comparison matters takes 110
+Individual activities and pairs of them fit. If the task and available evidence leave only two candidates to test (MDPE.9 §2.3), testing those two takes 110
 minutes and retains the required transfer observation. These are estimates for this rehearsal. An additional
 ten minutes would use all the remaining time. If setup variability, fatigue or another constraint makes
 the plan infeasible or the observation inadequate, revise the plan or narrow the result promised.
@@ -393,7 +393,7 @@ Where should the accent go if the pulse must continue? When the place is open, [
 
 [MDPE.26](#mdpe26---construct-and-change-a-partnered-movement-organization) addresses how a pair organizes its movement for the wanted quality, frees attention for partners and music, and connects a transition’s exit and entry for both participants. Its connection and fusion cases show how a difficulty in the joint action can identify a useful practice task.
 
-[MDPE.27](#mdpe27---end-voluntary-partnered-performance) connects a voluntary decision to finish with the stopping movement, release of contact and exit. [MDPE.28](#mdpe28---receive-a-declined-invitation-and-find-an-available-next-action) addresses a declined invitation and how the person can obtain a wanted next action or identify unavailable help. Distinguish being able to take an action with support from feeling less disappointed. When a participant needs practice, derive it from the interaction or continuation that is difficult.
+[MDPE.27](#mdpe27---end-voluntary-partnered-performance) connects a voluntary decision to finish with the stopping movement, release of contact and exit. [MDPE.28](#mdpe28---receive-a-declined-invitation-and-find-an-available-next-action) addresses a declined invitation and how the person can obtain a wanted next action or identify unavailable help. Distinguish being able to take an action with support from feeling less disappointed. When a participant needs practice, follow the interaction to the first difficult response or next action. If they want to rehearse, let them choose how to respond and when to stop (MDPE.27 §4.2, MDPE.28 §4.4).
 
 Use the staged-production branch to coordinate dancers, costumes, props, light, sound, venue
 and presentation for a commission. The NDT case below traces a specialist choice back to the
@@ -413,7 +413,7 @@ recognition. Evidence can establish an existing capability or show a need for de
 
 Suppose a learner succeeds with the teacher’s cue and fails when it disappears. That observation establishes
 what happened under the two conditions. If an explanation or a teaching decision requires more, compare the
-return of the familiar cue with a change in task difficulty or partner conditions. Distinguish cue-dependent
+attempt without the cue with one in which the familiar cue returns, keeping the task and partner conditions comparable. Then consider varying the task or partner separately (MDPE.23 §2.5). Distinguish cue-dependent
 expression, missing skill, fatigue and a changed interaction by evidence appropriate to each. Use an adequate
 earlier comparison or select a further one whose attainable contribution warrants its cost. The contextual-inference
 sources below motivate the probe. Choosing a schedule for these dancers requires evidence of its suitability. For an exercise and feedback, a lesson method such as TOCA may be
@@ -426,7 +426,7 @@ Connect relevant performance and teaching results with recognition, selection, t
 support. Development can build capability and the means of reproduction. The practice environment
 shapes what participants encounter and select. Over time, variants can be transmitted,
 recombined, retained or lost. These processes can coincide in one event and differ over longer
-periods. If a change is commissioned, identify which relations the project can influence.
+periods. If a change is commissioned, trace how a performer obtains or develops the variant and where others encounter and select it. Who controls those occasions? Check which conditions the project can change (MDPE.21 §§2.3–4).
 
 In `MDPE.21:4.1`, a Zouk project compares a choreography-and-showcase arrangement with one that supports
 recurring partner work. The intended use is social dancing. The team selects a trial with rotating
@@ -574,7 +574,7 @@ this distinction when selecting a cue or transfer probe. A return to a previousl
 distinguish difficulty retrieving a response from lack of capability. Judge its applicability to a musical,
 dance, broader memory or non-human case from the relevant evidence. The
 [Music focus-of-attention review](https://doi.org/10.3389/fpsyg.2024.1290596) informs the choice of attentional cues for the performer and task. When
-the cause remains open, ask which observations could distinguish the plausible explanations for the particular performer.
+the cause remains open, ask what each explanation predicts for the performer if you vary a relevant condition, such as access to a familiar cue (MDPE.23 §2.5). Look for observations that could distinguish the predictions.
 
 **Human, machine and combined contributions.** The [Shimon project](https://gtcmt.gatech.edu/shimon),
 its [robotic-gesture study](https://doi.org/10.3389/frobt.2024.1461615), the
@@ -607,7 +607,7 @@ constructive decision. An improved local performance establishes a different res
 
 ## MDPE.Reference:11 - Practical judgement, bias, and what changes next
 
-Begin with the contribution that answers the music or dance question.
+Begin with what someone wants to hear, see, feel, perform or establish. Work back to the actions, evidence and support this would require (§§1–2).
 Where several results must work together, account for the effort of
 obtaining relevant observations, reconciling the findings and supporting
 alternatives that must remain reproducible. A settled performance can answer
@@ -645,7 +645,7 @@ design. A local investment method, costs, capacity and community recognition eac
 need their own grounds if the question depends on them. Use adequate existing
 results and identify the particular claim limited by any missing contribution.
 
-Identify what a change affects. A new instrument or model may require an assessment of configuration or
+Look for performances and judgements that used the changed contribution or relied on the former conditions. Could the performers still do the work? Which judgements would still hold, and on what grounds? If selection changes, take a condition that changed. Vary a feature the performers control and compare what the two rules would admit or reward (MDPE.13 §3.3). What might they now offer that the earlier rule discouraged them from preparing? A new instrument or model may require an assessment of configuration or
 performance. A changed teaching method may require transfer evidence, and a different selection rule
 may affect which variants or capabilities receive support. A changed population or capacity can reopen
 a combination while its individual methods remain usable elsewhere. Reconsider the framework boundary
@@ -671,7 +671,7 @@ and dependencies from the work being done and the conditions that the methods de
 
 ## MDPE.Reference:14 - Source reliance and conditions for reconsideration
 
-Use each pattern’s sources for the operation and conditions that they support. A citation count can establish attention, a professional endorsement its stated position, a standard its requirements, and an available artifact what its contents preserve. Current practice, effectiveness, prevalence, transmission and retention each need evidence for the corresponding claim. With sparse direct evidence, an expert estimate can support a bounded conclusion if its grounds, uncertainty and conditions for revision fit the use. Otherwise state the uncertainty. For a decision that still needs an answer, consider a narrower supported response, a worthwhile attainable inquiry or a justified stop.
+Use each pattern’s sources for the operation and conditions that they support. A citation count can establish attention, a professional endorsement its stated position, a standard its requirements, and an available artifact what its contents preserve. Current practice, effectiveness, prevalence, transmission and retention each need evidence for the corresponding claim. With sparse direct evidence, an expert estimate can support a bounded conclusion if its grounds, uncertainty and conditions for revision fit the use. Otherwise state the uncertainty. For an open inquiry or choice, consider a narrower supported response, a worthwhile attainable inquiry or a justified stop.
 
 Reconsider the pattern, practical entry or source use affected by a changed
 source, a new specialist method, a change to a relied-on FPF contribution

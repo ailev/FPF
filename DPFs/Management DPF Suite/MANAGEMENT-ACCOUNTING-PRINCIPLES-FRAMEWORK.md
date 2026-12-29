@@ -165,7 +165,7 @@ A controller may need to explain why profit rose while cash fell. A product team
 
 ### MA.Reference:1.1 - Form the economic object from the activity and the question
 
-Start from the decision the account will serve. Identify the result under consideration and whose activity, resources and obligations could change with it. When a particular output is due, establish what counts as completing or accepting it. A sale, an accepted delivery and a payment can be different events. An hour of qualified capacity, an occupied hour and an hour charged to a customer can be different quantities. Trace the connections that bear on this question.
+Start with what the account must explain or help someone decide. For a discrepancy, [trace the amounts being compared to the work or transactions they represent](https://fpf.tools/MA.7:4.3). Identify the result under consideration and whose activity, resources and obligations could change with it. When a particular output is due, establish what counts as completing or accepting it. A sale, an accepted delivery and a payment can be different events. An hour of qualified capacity, an occupied hour and an hour charged to a customer can be different quantities. Trace the connections that bear on this question.
 
 The economic object is selected through the unresolved relationship. A customer account groups acquisition, service, receipts and surviving obligations when these are needed to understand that relationship. A product account can include development, production, maintenance and withdrawal. A decision about one additional order can use a much smaller object while retaining the common resources and other work it could displace. The chart of accounts supplies useful observations and reporting classifications; it does not determine every object that a decision needs.
 
@@ -241,7 +241,7 @@ The result of a part can revise the encompassing proposal. Unavailable maintenan
 
 When a report suggests declining an order, recover the work and payments that taking it would change. In [MA.1 §5.1](#ma151---a-test-order-below-reported-average-cost) that changes a reported loss into a prospective gain before financing.
 
-In MA.2 §5, doing the same job faster raises the reported cost per hour worked. To judge the method, keep the price of an hour fixed and compare the hours used. To judge the bill, find who can change the supply order. To judge a price offer for the time released, find the next best use open to the organization. If none of the terms, receipts or opportunities changes, a smaller use of capacity can still be worth knowing for the next contract.
+In MA.2 §5, doing the same job faster raises the reported cost per hour worked. To judge the method, keep the price of an hour fixed and compare the hours used. To judge the bill, find who can change the supply order. To judge a price offer for the time released, check which other jobs could use those hours with the skills and timings available. [Compare the best attainable outcomes for the organization with and without accepting the offer](https://fpf.tools/MA.2:4.3), including any purchase it could avoid. If none of the terms, receipts or opportunities changes, a smaller use of capacity can still be worth knowing for the next contract.
 
 Can we fund it? Follow the balance through the payment dates. An obligation common to both choices cancels in the comparison and can still prevent payment.
 

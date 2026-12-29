@@ -225,7 +225,7 @@ Use evidence appropriate to the claim that matters and any professional guidance
 
 Corporate language can privilege commercial return, executive authority and measurable effects. A personal or public-service use may have different purposes and decision holders. Preserve those differences instead of copying SensorCo's criterion.
 
-Available evidence and visible participants can hide an affected group, tacit work or unpriced burden. Look for evidence of affected interests, hidden work and burdens that could matter to the answer. Take a relevant objection to its source when its grounds are unclear.
+Available evidence and visible participants can hide an affected group, tacit work or unpriced burden. [Follow the work or proposal](https://fpf.tools/STR.10:4.2) through delivery, possible failure, recovery or withdrawal. Who would have to take on work or lose something they rely on? Check whose interests and efforts the records cover. Seek missing evidence from the people affected where they can supply it. If the grounds for a relevant objection are unclear, go back to its source.
 
 ## STR.Reference:8 - Conformance Checklist - Correct use of the connected language
 
@@ -248,7 +248,7 @@ These questions connect the pattern-specific answers. Reuse a qualified local re
 
 **Strategy as a forecast deck.** A single expected future replaces comparison. Use discriminating futures only where they change a choice, its grounds or the protection it needs.
 
-**Experiment by default.** More activity is treated as learning. Compare the attainable answer, whole burden and a sufficient decision on current evidence.
+**Experiment by default.** More activity is treated as learning. What can we already establish or decide? Before adding a trial, [ask what each possible outcome would tell us](https://fpf.tools/STR.7:4.1). What could we still do by the time we find out? Would what we could learn or do differently justify the full burden and delay? Keep any checks that are due.
 
 **Direction as permission.** A fitting initiative borrows authority from an adopted slogan or filter. Establish the commitment and required conditions before relying on the initiative as authorized.
 
@@ -318,7 +318,7 @@ The synthesis keeps five connected questions distinct: retaining and selecting u
 
 Independent purposes need not imply independent choices. STR.16 §4.4.1 takes a change one branch values and asks what others must be able to do if it occurs. An earlier booking, a timely message or moving a decision to the party that can act may preserve the opportunity. The resulting arrangement can change which purposes are worth pursuing together.
 
-A change in technology can also give us a reason to reconsider the purposes themselves. [What became possible, and for whom](https://fpf.tools/STR.17:4.5)? What could we now investigate, provide or learn to do without the present supplier? [Compare the new direction with continuing the old one](https://fpf.tools/STR.18:4.1). A lack of support can force a change of commitment while the direction remains worthwhile.
+A change in technology can also give us a reason to reconsider the purposes themselves. If no use is in sight, [start from what the technology can do](https://fpf.tools/STR.17:4.2). Who had to wait, pay for a substitute or give up for lack of that operation? [What became possible, and for whom](https://fpf.tools/STR.17:4.5)? What could we now investigate, provide or learn to do without the present supplier? [Compare the new direction with continuing the old one](https://fpf.tools/STR.18:4.1). A lack of support can force a change of commitment while the direction remains worthwhile.
 
 What if a change puts a promise at risk? If a branch declines its part, which obligation will survive? A recipient may still need the promised result. [Work back from that promise](https://fpf.tools/STR.16:4.4.1) to the means of covering a refusal. If the missing contribution was a way to make the *next* change, today’s service can continue while a direction for next year has to be reconsidered.
 

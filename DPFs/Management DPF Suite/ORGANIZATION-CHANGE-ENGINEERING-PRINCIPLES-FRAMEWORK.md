@@ -224,7 +224,7 @@ An organization concept describes possible relations; choosing it does not estab
 
 ## OCE.Reference:3 - Several structures and several views can coexist
 
-Select the structure and direct relation needed to answer the question. Relevant structures include contributions, Work, assignments, authority, resource access, information use, material transfer, service provision, coordination, capability, providers and culture. They can organize the same work differently. When a mathematical graph is useful, identify its nodes, edges, relation meanings and intended use.
+For a named relation, check what it connects and on what terms. To choose a structure, ask who needs what from whom. In current work, [trace what each participant supplies and uses](https://fpf.tools/OCE.2:4.1). For a new service, [derive the contributions from the intended effect](https://fpf.tools/OCE.3:4.1.1). In a proposed arrangement, [work back from what the recipient must be able to do](https://fpf.tools/OCE.4:4.0). Which direct relations would change the finding or the work? Which must hold together? Relevant structures include contributions, Work, assignments, authority, resource access, information use, material transfer, service provision, coordination, capability, providers and culture. They can organize the same work differently. When a mathematical graph is useful, identify its nodes, edges, relation meanings and intended use.
 
 Project, process, and case views can expose different claims about the same Work. A project viewpoint foregrounds commitments, allocations, and decision slots; a process viewpoint recurring contributions and controls; a case viewpoint changing evidence, exceptions, and next decisions.
 
