@@ -924,12 +924,12 @@ The failure propagates. Queue, constraint, capacity, quality, service, finance, 
 
 ### OPS.1:4 - Solution
 
-Start with the result that must continue. Identify the operating System, relevant commitments, subjects and units at the boundary the current decision needs.
+Start with the result that must continue. If all you have is a queue, a board or a proposed change, take one item or planned action. Look in the request or handover for what that work supplies and who uses it. If you cannot tell, ask the requester or the performer what would be lost if the work stopped and who would notice. Check that account against the request, commitments or actual use. Keep competing answers open where the evidence allows them. Identify the operating System, relevant commitments, subjects and units at the boundary the current decision needs.
 
 #### OPS.1:4.1 - Pattern-Use Unfolding
 
 1. **Name the first user and decision.** State who needs the focus, what decision it enables, the relevant horizon, and the first useful result or the condition that prevents it.
-2. **Resolve the operating-System boundary.** Use the already supported referent when it fits the question. Where the boundary is unsettled, compare materially different plausible candidates: for example, the whole organization, a service operation, production cell, development operation, hospital function, supply relation, personal operation, product or asset, or coordination software. Use `A.1.SCR` when identifying the System matters to the answer or its grounds. Otherwise name the actual subject and use the corresponding pattern.
+2. **Resolve the operating-System boundary.** Use the already supported referent when it fits the question. If you need a first candidate, trace an actual or proposed delivery back from the receiver (step 3) to the people or systems that supply it. Could their work continue while delivery failed? At each handover, compare what reaches the next participant with what they need. For a missing contribution, try including its provider or checking the terms of outside supply. Where the boundary is unsettled, compare materially different plausible candidates: for example, the whole organization, a service operation, production cell, development operation, hospital function, supply relation, personal operation, product or asset, or coordination software. Use `A.1.SCR` when identifying the System matters to the answer or its grounds. Otherwise name the actual subject and use the corresponding pattern.
 3. **State the continuing result or service.** Name its receiver, conditions, horizon, and the observation that would show interruption or degradation. Keep value, quality, acceptance, fulfilment, safety, and causal effect as separate claims.
 4. **Recover demand and commitments.** Distinguish requests and candidate Work from admitted Work. For each decision-bearing commitment, name parties, promised result or service, conditions, horizon, authority, current status and any gap in the evidence.
 5. **Name operating subjects.** Identify the customers, cases, physical items, release candidates, incidents, transactions, materials, services, accounts, or other subjects whose state or relation changes action.
@@ -989,7 +989,7 @@ Suppose `ProviderChange-P8` becomes a separately authorized provider-transition 
 
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
-| process-name bias | “The release process” becomes the operating System. | Start from the continuing result. Use a supported System boundary, or compare plausible candidates when their differences matter to this decision. |
+| process-name bias | “The release process” becomes the operating System. | Follow one item of work to its next use (§4). What result must continue, and for whom? Use a supported System boundary, or compare plausible candidates when their differences matter to this decision. |
 | organization-boundary bias | A department or company name fixes the operation. | Recover the Work and relations that make the bounded operation relevant. |
 | ticket-as-subject bias | The record becomes the customer, product, incident, or commitment. | Name the represented subject and the record relation separately. |
 | commitment-by-date bias | A due date or service target is treated as an obtaining promise or authority. | Recover parties, content, conditions, horizon, status, and authority. |
@@ -1701,7 +1701,7 @@ Some conditions are mandatory, some admit qualified comparison, and some require
 
 #### OPS.5:4.4 - Choose only where a real choice exists
 
-When a direct domain rule, mandatory condition, or recognition branch gives the answer, apply it and record the basis. When several live admissible alternatives genuinely require comparison, form a stable current OptionSet and comparison basis and use `C.11`. If the options or comparison facts are insufficient, choose a bounded inquiry when its attainable result could improve the decision or the grounds for relying on it enough to warrant the work. Otherwise state the missing condition and its consequence.
+When a direct domain rule, mandatory condition, or recognition branch gives the answer, apply it and record the basis. When several live admissible alternatives genuinely require comparison, form a stable current OptionSet and comparison basis and use `C.11`. If no option works, which condition of admission or start fails (§4.3)? If the comparison is still open, try each start against the work already promised. Which result or deadline could it put at risk? What would settle that doubt? Find who can meet the condition or establish the fact. Can the answer reach the decision maker while the start is still possible? Compare what they could do or justify now and after each possible reply, including no reply. Make or request any required check. Pursue an optional inquiry only if its likely contribution warrants the effort, delay and displaced work (`C.11.DUA` §4.2). State what remains missing and which work it limits.
 
 #### OPS.5:4.5 - Give every item a usable disposition
 
@@ -2095,7 +2095,7 @@ Start with the work whose timing matters. For an existing commitment, establish 
 
 #### OPS.7:4.3 - Relate time to the decision-bearing consequences
 
-Identify what bears on this decision or its grounds. Consider the promised service, dependencies, risk, consequences of delay, reversibility, recovery work, affected parties, evidence limits and the basis of comparison. If a proposed inquiry could improve the answer in time to matter, compare that benefit with its cost. Use qualified clinical, safety, legal, security, financial or other specialist results where needed.
+Which consequences bear on the decision or its grounds? To find what delay could change, trace the result to its next use. Compare what the recipient could still accomplish on a later delivery, with any available substitute, against what they could do with timely delivery. If this is unclear, ask how they would manage without the result until then. Consider the promised service, dependencies, risk, consequences of delay, reversibility, recovery work, affected parties, evidence limits and the basis of comparison. If a proposed inquiry could improve the answer in time to matter, compare that benefit with its cost. Use qualified clinical, safety, legal, security, financial or other specialist results where needed.
 
 Relate the remaining useful interval to the whole response: detecting the change, reaching a decision, obtaining any required agreement, and performing or communicating the remedy. Use the supported response account in `OPS.13:4.4`–`OPS.13:4.5`. An alert may arrive after the change was detected. Allow for that delay and the work still needed to respond.
 
@@ -2147,7 +2147,7 @@ The qualified clinical service uses its clinical evidence and authority to deter
 
 #### OPS.7:5.3 - AI-assisted software issue and service promise
 
-One user issue has an exact age and state, user and service consequence, dependency on tool or model access, current trace and test evidence, integration load, recovery burden, bounded concurrency, and a promised horizon. Assess what further delay would change for the user or service, using the evidence behind any severity score.
+One user issue has an exact age and state, user and service consequence, dependency on tool or model access, current trace and test evidence, integration load, recovery burden, bounded concurrency, and a promised horizon. If the fix misses the next integration, which task, if any, would have to wait? Could the user still complete it another way? Check the consequences for the user and the service against the evidence behind any severity score.
 
 The authorized System may revise the issue's coordination priority or trigger an authorized commitment renegotiation, with an immediate check, integration action, fallback, or stop and next review. Use the evidence and authority for any dependent technical, release or fulfilment claim.
 
@@ -6224,7 +6224,7 @@ Available telemetry also favors measurable activity over accepted service. Inspe
 | Misuse | Working repair |
 | --- | --- |
 | Choose a school from a general maturity score. | Compare its actual moves against the current service problem at comparable adoption effort. |
-| Protect the apparently busiest resource. | Establish which mechanism limits the named accepted result and horizon before choosing the protection. |
+| Protect the apparently busiest resource. | Compare when work is ready with when each resource can serve it (§4.1). Establish what limits the accepted result in that period, or show that the proposed protection works across the remaining possibilities. |
 | Add an expedite lane while claiming an unchanged WIP policy. | State the exception authority, displaced work and recovery, and requalify the combined policy. |
 | Keep evidence attached to a method name after its conditions change. | Reassess the affected applicability or effect claim and retain unaffected evidence. |
 | Call a promising combination proven because its components are familiar. | Examine the available interaction evidence and keep the unproved claim as a gap in the current candidate account. Obtain further evidence when required or when its attainable contribution is worth the whole burden for the receiving decision. |

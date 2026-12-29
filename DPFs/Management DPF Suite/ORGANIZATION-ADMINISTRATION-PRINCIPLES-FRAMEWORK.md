@@ -2278,7 +2278,7 @@ Translate the requirement into the question in the case, for example whether thi
 
 Distinguish the factual result from the decision made with it. An unavailable identity check is not proof of ineligibility. An authorized exception can permit a bounded action while the failed or absent factual result remains as it was.
 
-Identify who will use the result and which finding or action it must support. If the existing test measures a different property, state the missing connection to the required claim.
+Identify who will use the result and which finding or action it must support. If the test measures a different property, what connects it to the required claim? If that link is uncertain, compare the rule with what the test checks. Does the rule use a condition the test ignores or combines differently? Try varying it within the cases the service covers. Could the test give the same result when the rule calls for a different answer? Establish what makes the result sufficient for this use or state what remains unverified.
 
 #### ADM.14:4.3 - Obtain the needed qualified method and placement
 

@@ -778,7 +778,7 @@ For a question about an avoidable payment, does its amount or a sufficient bound
 
 ### MA.3:8 - Common Anti-Patterns and How to Avoid Them
 
-**Saving an allocated share by deleting its recipient.** Inspect which payments and opportunities disappear.
+**Saving an allocated share by deleting its recipient.** Compare payments with and without the activity over the same period. For a closure decision, include receipts and opportunities gained or lost (§4.4).
 
 **Calling a convenient driver causal.** Establish the consumption relationship or label the warranted convention.
 
@@ -818,7 +818,7 @@ MA.1–MA.2 supply consumption and capacity meanings. MA.4 reconciles different 
 
 ### MA.4:0 - Use this when
 
-Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Begin with the difference that changes a decision or interpretation.
+Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Start with the figures that seem to disagree and what each is meant to tell you. If you already know which difference matters to a decision or interpretation, start there.
 
 The pattern governs an explanation connecting the relevant accounts while retaining each account's purpose and rules. Its result is a reconciled difference, or a located discrepancy requiring correction or specialist interpretation.
 
@@ -1350,7 +1350,7 @@ Recalculate paid blocks, reserves and commitments at each step. A change of mix 
 
 Ask what changed each consequential component. Compare operating evidence, terms and relevant conditions. Higher material use per accepted unit might follow a harder product mix, failed attempts, a measurement change or a process defect.
 
-Distinguish association and assigned arithmetic effect from a supported causal explanation. Test plausible alternatives that could change the explanation you owe, the response or its justification. What would distinguish them in the operating records? If evidence could disappear before the inquiry, find out what you are allowed and required to keep. Secure the evidence you need within those limits. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
+Distinguish association and assigned arithmetic effect from a supported causal explanation. If you still need an explanation to test, trace the figures back to the transactions or work they represent. Compare the steps or terms behind the two figures. Where they differ, try explaining how that difference could affect the amount. Could recording the same events differently produce it too? For each plausible explanation that matters to the finding, the response or its justification, work out what you would expect to see. Look for a point where those expectations differ and check it against operating records or observations. If evidence could disappear before the inquiry, find out what you are allowed and required to keep. Secure the evidence you need within those limits. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
 
 #### MA.7:4.4 - Return the explanation and appropriate response question
 
@@ -1481,7 +1481,7 @@ A detailed lifetime model can look more authoritative than a modest period accou
 
 #### MA.8:4.1 - Define the unit, population, observation date and any decision date
 
-State whether the account concerns a customer, subscription, household, product, cohort or another justified unit. Define membership, the observation date and the horizon. Preserve differences in acquisition channel, tenure or use when they can change the answer.
+State whether the account concerns a customer, subscription, household, product, cohort or another justified unit. Define membership, the observation date and the horizon. Check what triggers each receipt, payment or call on a shared resource. Would different mixes of acquisition channels, customer tenures or levels of use give the same total count but different amounts or work due on a given date? Keep the distinctions needed for the answer (§§4.2–4.5).
 
 Distinguish a prospective new customer from an existing one. Recover historical acquisition spending when explaining lifetime returns or a remaining obligation. For a continuation choice, identify the future receipts, payments or opportunities that choice can still change.
 
@@ -1499,7 +1499,7 @@ State whether a reported margin includes allocated costs, resource consumption v
 
 #### MA.8:4.3 - Put cohort activity on calendar time
 
-For an observable subscription renewal, count the customers eligible for that renewal and those who renew. For the final observed rate, establish the eligible population and its outcomes over the agreed window. For a threshold, a bound may suffice before the final rate is known. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. If every combination of the remaining renewals is possible, the final rate could be any whole percentage from 80% to 100%. Preserve age, channel or other group distinctions where pooling would change the result.
+When renewals are observable, use the unit in the question. For a subscription renewal rate, count eligible subscriptions and those renewed. For a customer renewal rate, establish which customers qualify and what counts as renewal for each, especially when one customer holds several subscriptions. Count eligible customers and those who meet that condition. For the final observed rate, establish the eligible population and its outcomes over the agreed window. For a threshold, a bound may suffice before the final rate is known. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. If every combination of the remaining renewals is possible, the final rate could be any whole percentage from 80% to 100%. Preserve age, channel or other group distinctions where pooling would change the result.
 
 To project a cohort under supplied or supported successive renewal rates, multiply each period's remaining population by the rate for its next renewal. For example, a 100-customer cohort at 80% and then 70% gives 80 and then 56 under the stated rates. When the rates are estimated renewal probabilities for the corresponding survivors, these are expected counts. When they specify realized fractions in one scenario, the resulting counts hold in that scenario. An existing cohort begins with its current active population and tenure. Applying a new-customer lifetime formula to it would repeat time that has already passed.
 
@@ -1699,7 +1699,7 @@ Retain uncertainty about cause. If the causal claim or contemplated change requi
 
 #### MA.9:4.4 - Change the account or its use where warranted
 
-For an inquiry into the consequences of a measure, return the supported explanation to its recipient. When repair is commissioned, establish who may select it and who may put it into use. Match the repair to the cause. Clarify a denominator, separate meanings, change the performance interpretation or supply a missing consequence. Preserve information still needed for legitimate reporting and decisions.
+For an inquiry into the consequences of a measure, return the supported explanation to its recipient. When repair is commissioned, establish who may select it and who may put it into use. If the cause is established, address it. Otherwise ask how each proposed repair would affect the participant’s choice under each explanation still possible. If the case for a repair depends on which explanation holds, seek evidence that distinguishes them or try another repair. To devise a repair, start with the choice the account should inform (§4.1). What does the participant need to know then? What could the account omit or reveal too late? Compare the actions it favours with their effects on the work (§4.2). Could the same or a better reported result hide a loss? Clarify a denominator, separate meanings, change the performance interpretation or supply a missing consequence. Preserve information still needed for legitimate reporting and decisions.
 
 When performance interpretation is the missing contribution, [OPS.22](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops22---interpret-operating-performance-and-decide-the-response) develops the judgement from the aim, result, changed conditions, participants' actions and joint consequences. If the aim or comparison itself is unsound, [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) reconstructs it. Use an adequate existing interpretation directly.
 

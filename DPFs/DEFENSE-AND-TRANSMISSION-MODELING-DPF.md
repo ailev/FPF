@@ -542,7 +542,7 @@ Do not treat every reconstruction as decay. Compare what the new variant enables
 
 **Uptake means copying.** Add the resulting-variant rule after uptake; do not hide it inside a contact count.
 
-**A fitted rate explains the mechanism.** Retain rival mechanisms when they imply different effects of the proposed change.
+**A fitted rate explains the mechanism.** Trace the events behind the rate. Could different chances of reaching each step give the same total (§4.2)? Keep accounts that predict different effects of the proposed change.
 
 ### DTM.2:9 - Consequences
 
@@ -1100,7 +1100,7 @@ The phrase “higher-level success” also invites a value judgement. Name what 
 
 **A profitable team has higher reproductive success.** Establish the continuation unit and contribution relation; profit may explain one, but does not define it.
 
-**A covariance proves group selection.** Investigate the mechanism and a consequential competing explanation.
+**A covariance proves group selection.** For a causal claim, ask how group properties affect contributions. Test a rival explanation. Could unequal access alone produce the association (§4.4)? Stop at the decomposition if it answers the question.
 
 **Every inherited change is selection.** Keep reconstruction and transformation distinct from differential continuation.
 
@@ -1287,7 +1287,7 @@ A second bias is to treat observed dominance as intrinsic superiority. A variant
 
 **Co-occurrence proves facilitation.** Check shared exposure and other common causes.
 
-**Everything competes for one resource.** Identify what is actually limiting and how use changes availability.
+**Everything competes for one resource.** What does one variant change that the other needs (§4.2)? Before inferring competition, check whether use by one limits what remains available to the other.
 
 **Restricting both must reduce both.** Follow indirect effects through the intermediary and later state.
 
@@ -1760,7 +1760,7 @@ For a response that must operate during the work, determine which contributions 
 
 Compare the unchanged arrangement with the feasible response changes. Use DTM.4 for persistence and return, and the appropriate mathematical and computational methods for the calculation.
 
-Where variants can change, examine a consequential alternative that differs in response sensitivity or continuation mechanism. Separate a possible variant from evidence that it will arise. DTM.2 supplies reconstruction or change; DTM.5/.6 explain differential continuation. Reuse the existing improvement and model-revision methods rather than adding an automatic escalation rule.
+Where variants can change, trace a step that the response disrupts or leaves untouched. How else could participants perform or pass on that part of the work with the means still available? Check whether the change alters how the variant responds or continues. Separate a possible variant from evidence that it will arise. DTM.2 supplies reconstruction or change; DTM.5/.6 explain differential continuation. Reuse the existing improvement and model-revision methods rather than adding an automatic escalation rule.
 
 **Could this restriction prevent its own revision?** Work back from the finding that would justify a change. Who could still obtain the evidence, report it and act on it under the proposed restriction? If it rules out the only trial that could give that evidence, compare a separate permitted trial or another source of evidence. Silence under the restriction can persist even after the original difficulty has disappeared.
 

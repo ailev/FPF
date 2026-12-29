@@ -1032,7 +1032,7 @@ For each selected capability claim, record:
 | trade-off and conflict | What time, workload, autonomy, support, evidence burden, or other claim could be harmed by prioritizing this one. |
 | next change point | Where the claim may need reconsideration, the next observation, result, decision or changed condition that could affect it or its grounds. |
 
-Use an aggregate only when it preserves every distinction the receiving question needs, including any critical error, support dependence, uncertainty or difference between contributions. Recover the individual records when a remaining distinction or a promised profile requires them. A verified total of zero nonnegative critical errors across all included attempts establishes that each was free of those errors. A positive total can settle a group threshold while leaving attribution open.
+Use an aggregate only when it preserves every distinction the receiving question needs, including any critical error, support dependence, uncertainty or difference between contributions. Try varying the individual contributions and support within the limits of the scoring rule and the available evidence while keeping the summary fixed. Would the same finding or choice still be justified throughout? Recover the individual records when a remaining distinction or a promised profile requires them. A verified total of zero nonnegative critical errors across all included attempts establishes that each was free of those errors. A positive total can settle a group threshold while leaving attribution open.
 
 ##### HCD.4:4.2.1 - Construct Distinguishable Ways of Acting
 
@@ -1851,7 +1851,7 @@ In music and dance, distinguish learning a convention, switching when the partne
 
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
-| technique allegiance | One school or branded intervention becomes the default. | Compare proposed mechanisms and any serious alternatives against the exact target and starting attempt. |
+| technique allegiance | One school or branded intervention becomes the default. | Compare the proposed mechanisms and serious alternatives against the target and the person’s starting attempt. For future learners, say which response to the entry task or other evidence would favour each alternative (§4.2). |
 | activity bias | Attendance, repetition, coaching time, or content exposure substitutes for change in the target. | Name the observation of target change and distinguish it from an intervention-effect claim. |
 | deficit bias | A tool, access, authority, workload, provider, or specialist failure becomes a human limitation. | Issue a non-training return while preserving any separately supported target. |
 | score bias | A scalar selects an intervention without the underlying action or error. | Recover the task, work product, help, error pattern, and inference limit. |
@@ -2284,7 +2284,7 @@ This section addresses task design for a named person or a future audience under
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
 | surface-realism bias | A workplace story or visual detail is treated as representation. | Preserve the relations and conditions that elicit and discriminate the target action. |
-| difficulty bias | More complexity is assumed to create more learning. | Remove irrelevant burden and vary only what changes the Method, action, or interpretation. |
+| difficulty bias | More complexity is assumed to create more learning. | Remove irrelevant burden. When you need a variation, change only what affects the method, the action or what the learner’s response can show. Changing a cue while keeping the right action the same can reveal how the learner chose it (§4.4). |
 | cue blindness | Method names, intermediate prompts, or AI output supply the answer being tested. | State the permitted help. Remove the answer-bearing cue when the attempt must elicit that contribution independently. |
 | tool-removal bias | All references and tools are removed in the name of independence. | Retain legitimate later-Work supports and isolate only the human contribution the current task targets. |
 | caution bias | Refusal is accepted in every uncertain case. | Include sufficient-evidence cases that require bounded action as well as genuine missing-evidence stops. |

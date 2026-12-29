@@ -537,7 +537,7 @@ Frame the requested strategic question at the smallest scope that retains the co
 
 Ask what has become difficult, newly possible or no longer credible. Connect the concern to a result for its beneficiary, such as continuing reliable inspection, entering a new customer relationship, sustaining access to a public service or protecting a person's livelihood while developing a new practice.
 
-Separate the observation from its interpretation. “Our inspection price has fallen” can be a supplied fact. “Therefore we should sell an integrated service” is already a proposed response. Preserve the fact while keeping more than one response available.
+Separate the observation from its interpretation. “Our inspection price has fallen” can be a supplied fact. “Therefore we should sell an integrated service” is already a proposed response. Keep the observation. If the direction is still open, what would recipients gain or lose if we continued as we are? Could different support for the present work restore what they need (§4.2)?
 
 Identify the kind of concern. An actual loss of the ability to serve a customer differs from a forecast of that loss or an opportunity to serve a different customer. Where the choice is unresolved, establish whether the difficulty is present or prospective. This distinction determines whether the next answer should address an existing difficulty, a possible future or a newly available contribution.
 
@@ -632,7 +632,7 @@ A completed frame identifies any comparison still needed.
 
 ### STR.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**The preferred initiative becomes the problem statement.** A team is asked how to launch a service before anyone has compared that direction. Recover the contribution sought and retain a serious alternative. If the direction has already been selected on a sufficient basis, state that basis and work on the remaining commitment question.
+**The preferred initiative becomes the problem statement.** A team is asked how to launch a service before anyone has compared that direction. If the direction is open, ask what users need to be able to do. Could different support for current work enable that? Keep serious alternatives open and use STR.5 if you need to develop one. If the direction has already been selected on a sufficient basis, state that basis and work on the remaining commitment question.
 
 **The document becomes the strategic subject.** Reorganizing a strategy deck can improve communication while leaving the organizational choice unresolved. Name what will change for the organization or its beneficiaries.
 
@@ -1361,7 +1361,7 @@ Growth and novelty are not universal strategic purposes. A professional may pref
 
 **A technology as strategy.** “Use AI” supplies no receiving contribution. Explain whose result improves, how it is obtained and what sustaining it demands.
 
-**Projects mistaken for directions.** Training, a platform and a customer visit are counted as three strategies. Recover the contribution they jointly support, then compare a materially different account.
+**Projects mistaken for directions.** Training, a platform and a customer visit are counted as three strategies. Ask who could use the result of each project and what they could then do. Which projects support the same contribution? If another direction is needed, try varying the recipient or the way the work could continue within the agreed constraints. Compare any alternatives by the contributions they could sustain (§§4.1–4.2).
 
 **A filter that admits everything.** Every attractive proposal qualifies as innovation. Test whether the rule distinguishes proposals whose eligibility differs or remains unresolved. Refine it where that distinction matters to the intended choice.
 
@@ -1623,7 +1623,7 @@ Generation can also overfit to the current comparison characteristics. Include a
 
 **A result label mistaken for a Method.** “Diagnose the error” or “AI will explain it” hides how the result would be obtained. Examine how a relevant Method works. Use a target case where needed to identify a missing connecting action or premise.
 
-**A tool priced against a service.** One estimate excludes checking and recovery. Complete each way against the same receiving result before comparing.
+**A tool priced against a service.** One estimate excludes checking and recovery. Work back from what the recipient must get. Where does each offer stop? Try moving the handover to cover any missing work (§4.2). Compare on the same terms and say what any remaining gap prevents you from concluding.
 
 **Archive membership as current merit.** An old possibility survives because it once taught the team something. State its present retention reason; remove a current-choice claim that has no support.
 
@@ -1837,7 +1837,7 @@ A low sponsor cost can conceal unpaid participant labour or exposure. Ask who be
 
 ### STR.7:8 - Common Anti-Patterns and How to Avoid Them
 
-**The pilot that cannot fail.** Every observation leads to expansion or another pilot. Name the result that rejects or narrows the proposal before proceeding.
+**The pilot that cannot fail.** Every observation leads to expansion or another pilot. Before proceeding, ask what the team would have to deliver or pay for if it expanded. Suppose it fell short. What could the pilot show in time to rule out or limit expansion? If nothing, ask what else the pilot could establish and whether that warrants the work (§4.1).
 
 **Preparation presented as commitment.** Four days of costing become approval for service delivery. Preserve the separate decision and conditions for execution.
 
@@ -2109,7 +2109,7 @@ The strategic return can therefore be an explained internal or provider way, a p
 
 A training provider may see every difficulty as a learning need; a technology provider may see a platform gap. Diagnose from the required contribution and the evidence about its limiting condition.
 
-Enterprise examples can also make formal reorganization seem inevitable. Compare ordinary continuation and a small complete improvement. Personal development retains the person's purposes and choice; a corporate capacity calculation does not supply a personal assessment.
+Enterprise examples can also make formal reorganization seem inevitable. Follow today’s work to the recipient. Check what each step supplies, what the next one needs and where several steps draw on the same resources. If the work falls short, try changing a step or how the steps fit together. Compare the proposal with continuing as we are. Could each arrangement deliver the whole result and meet existing commitments (§4.4)? Personal development retains the person's purposes and choice; a corporate capacity calculation does not supply a personal assessment.
 
 ### STR.8:7 - Conformance Checklist
 
@@ -2364,7 +2364,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 
 **The average winner.** Good mean performance hides failure of a required condition. Separate eligibility from the comparison among eligible options.
 
-**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. Test the materially different mechanism that could reverse the choice.
+**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. What did all three assume about demand, supply or when you would learn of a change? Try changing one shared assumption on its own where that is possible. Also test combinations the conditions allow. If one change requires another, carry both through the comparison. Where would the option fail or another become preferable (§§4.4–4.5)?
 
 **Free option value.** The fallback requires maintained interfaces and scarce support that the plan omits. Include them or state the option's expiry.
 
@@ -4044,7 +4044,7 @@ These questions can establish the intelligibility and conditional coherence of t
 | Everything common goes into an office | A unit name substitutes for available contributions and authority. | Specify what is supplied, to whom, and under which conditions. Compare a dedicated office and distributed provision if that choice bears on the result. |
 | One person, three available role budgets | The plan manufactures capacity by relabelling its bearer. | Reconcile all assignments against that person's actual windows and protected commitments. |
 | A shared source eliminates adaptation | Subject models, practice, access and receiving acceptance remain unpaid work. | Trace the common result through each application and include its missing operations. |
-| Unknown long-run effect blocks any proposal | The inquiry demand costs more than it can change in the current choice. | Use current grounds for a bounded expert construction; obtain additional evidence only where its attainable answer matters. |
+| Unknown long-run effect blocks any proposal | A proposal waits for evidence needed only for a later claim. | Ask what the team could supply on the evidence available now. Honour any commitment to investigate. Before adding an optional study, take a condition the proposal relies on. Could the study show whether it holds? Would that improve the proposal or its grounds enough to justify the cost and delay (§4.5)? |
 | Arithmetic supplies authority | Hours fit, but performers, clients or access owners have not agreed. | Identify the required commitment, permission or evidence. Proceed with the dependent work when its conditions and authority are established. |
 | A successful cohort ends development | The provider can repeat one service but cannot address the next worthwhile class of problem. | Separate repetition, efficiency, expanded capability and development of the way development is done. |
 | The teaching case becomes the method boundary | One provider's nesting or resource split becomes a universal design. | Preserve the result/dependency/support construction and vary branches, authorities and means with their actual grounds. |

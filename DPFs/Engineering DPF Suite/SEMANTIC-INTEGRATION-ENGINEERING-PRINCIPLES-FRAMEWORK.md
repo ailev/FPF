@@ -421,9 +421,9 @@ The semantic contract states what counts as a usable answer, including any permi
 
 #### SIE.1:4.1 - Pattern-Use Unfolding
 
-1. **Name the receiver and receiving Work.** Identify the System or role that will use the result, the query, decision, operation, or workflow, the horizon, and the answer due and any separately useful intermediate result. For separate receiving decisions, establish what each recipient may see and accept by its deadline. For one joint result, identify whose contributions count under which rule and whether participants must exchange them or agree. One result can serve both uses if it meets both sets of conditions and the conditions on joint delivery.
+1. **Name the receiver and receiving Work.** If all you have is a request to combine sources, ask the requester to walk you through a recent or intended use. Where would someone need an answer drawn from those sources? What would they have to establish or do with it? Identify the System or role that will use the result, the query, decision, operation, or workflow, the horizon, and the answer due and any separately useful intermediate result. For separate receiving decisions, establish what each recipient may see and accept by its deadline. For one joint result, identify whose contributions count under which rule and whether participants must exchange them or agree. One result can serve both uses if it meets both sets of conditions and the conditions on joint delivery.
 2. **Express the answer as a test of use.** Given the situation and query, what must the recipient be able to establish or do by when? Specify the acceptable replies through the claims they must support, including scope, grain, effective interval and any evidence or form owed. Keep the value, its provenance, the authority for it and the receiver’s decision distinct. For behaviour under design this is [the acceptance test](https://fpf.tools/SYSE.2:4.0). Check with the receiver whether it describes the use.
-3. **Select the source cut.** Name only the governed contexts and candidate source assets that can affect that result. Mark sources whose inclusion is uncertain rather than adding them silently.
+3. **Select the source cut.** If a source is missing, trace the claim to the event, rule or measurement that could establish it. Ask who records or defines it and where. Name the governed contexts and candidate sources required by the contract or able to affect the result or its grounds. Mark sources whose inclusion is uncertain rather than adding them silently.
 4. **Choose which distinctions to preserve.** Hold the local value fixed and vary the object or work in which it occurs. Then hold the whole result fixed and vary its parts, timing or allocation. Which change would alter the requested finding, a recipient's permitted action or the grounds needed for either? Use those differences to select the entity kinds, part relations, model constraints and source claims needed at each scale. Accept a coarsening under the agreed criterion when the required conclusion or choice is still warranted throughout its scope.
 5. **State currentness, latency, availability, and quality conditions.** Specify thresholds or unresolved returns where they change use. Distinguish a deadline for one query, a bound for every admitted request and a percentile over a specified workload. For a target fraction of successes, define the population before any choice of which requests to serve. What counts as a success? How do refusals, retries and missing observations affect the count? Which conditions still apply to each request?
 6. **Recover authority, permission, and protection boundaries.** Name who defines source meanings, who may grant access, who decides identities or authoritative values, who accepts semantic loss, and who owns the receiving action. Where the terms restrict inference, whose observations count together, what must remain open to them and for how long? Identify any missing authority or permission that blocks the use.
@@ -486,7 +486,7 @@ Return to the target of nineteen. If East lacks permission to receive one query,
 | Governance | The integration team silently accepts loss or acts as source/value authority. | Name each decision subject and the direct authority relation; make absence a blocker. |
 | Architecture | Platform boundaries define the semantic use. | Begin from the receiving result and keep realization alternatives open. |
 | Ontology/Epistemology | A shared label or data field is treated as a shared meaning or true claim. | State answer claims, source contexts, preserved distinctions, and uncertainty separately. |
-| Pragmatics | The contract becomes a complete requirements catalogue rather than a decision tool. | Keep only conditions that can change the required result, its use or a stop. |
+| Pragmatics | The contract becomes a complete requirements catalogue rather than a decision tool. | Consider a possible reply to the receiver’s question (§4.1). Could the same reply cover different recipients, times or assignments? Check the combinations the work permits. Keep required conditions and those that can affect the result, its grounds, permitted use or when work must stop. |
 | Didactics | Readers infer that SIE.1 must precede every other pattern. | Enter directly elsewhere when an equivalent current contract exists; verify compatibility instead of repeating it. |
 
 ### SIE.1:7 - Conformance Checklist
@@ -797,9 +797,9 @@ The domain participants confirm those distinctions and identify any unresolved s
 | --- | --- | --- |
 | Governance | One participant's preferred vocabulary silently becomes the shared meaning. | Obtain the meanings needed by the receiving use and preserve unresolved authority or source disagreement. |
 | Architecture | A platform choice determines the model's concepts. | State the questions and distinctions before selecting formalization or realization. |
-| Ontology/Epistemology | Requirement, plan, observation, and result collapse because they share a label. | Use a counterexample that changes the receiving answer. |
+| Ontology/Epistemology | Requirement, plan, observation, and result collapse because they share a label. | Keep the label and value fixed. Vary what the source could have recorded under its rules. Which readings would change the answer or the grounds the recipient can give (§4.1)? |
 | Pragmatics | A new ontology is built despite adequate reusable content. | Try the existing model and finish when the use is supported. |
-| Didactics | A formal diagram appears sufficient without a working example. | Show how the model answers the question and excludes its counterexample. |
+| Didactics | A formal diagram appears sufficient without a working example. | Show how the model answers the question. If two cases need different answers or grounds, show how the recipient can tell them apart. |
 
 ### SIE.3:7 - Conformance Checklist
 
@@ -1336,7 +1336,7 @@ The interface can return two qualified provider rows, explicit non-comparability
 | Governance | A source priority table silently decides truth or business action. | Name the authority and claim scope for every selection or supersession rule. |
 | Architecture | The target schema requires one value and erases alternatives. | Change the output shape or expose conflict/non-comparability as first-class branches. |
 | Ontology/Epistemology | Data values, claims, facts, and decisions collapse. | Record propositions, scope, uncertainty, derivation, and receiver decision separately. |
-| Pragmatics | Every disagreement becomes an elaborate dispute. | Classify only relations that can change the receiving answer; retain independent claims without forced comparison. |
+| Pragmatics | Every disagreement becomes an elaborate dispute. | Check the subjects and periods. What could the recipient conclude from each claim and from the claims together (§4.1)? Classify only relations that can affect the answer, its required grounds or the use of the claims. Retain independent claims without forced comparison. |
 | Didactics | “Fusion” is read as merge or averaging. | Show examples where the correct fusion is a qualified set, conflict, or non-comparability. |
 
 ### SIE.6:7 - Conformance Checklist
@@ -1661,7 +1661,7 @@ For the hybrid, obtain credential handling, concurrent calls, timeout behaviour,
 | Governance | Materialization silently transfers custody, authority, or permission. | Record source rights, retention, correction, and use authority for every copied state. |
 | Architecture | The incumbent platform determines the answer, or every conceivable alternative requires full design. | Use a decisive exclusion when it settles the question. For a feasible design, qualify its complete arrangement. For a preference, also compare the serious alternatives on the receiving basis. |
 | Ontology/Epistemology | A graph or warehouse is treated as the semantic arrangement itself. | Keep mapping premises, claims, provenance, and validation independent of carrier. |
-| Pragmatics | Every unresolved comparison commissions a probe. | Compare obtainable decision benefit with the probe's full burden and displaced work. |
+| Pragmatics | Every unresolved comparison commissions a probe. | Keep required checks. For an optional probe, vary a condition of use, such as concurrent demand or source availability (§4.1, steps 6–8). What could you observe in time that would affect the choice or its grounds? Weigh that gain against the full burden, including displaced work. |
 | Didactics | “Virtual is fresh; materialized is fast” becomes a universal rule. | Show source latency, snapshot reproducibility, invalidation, and failure conditions that reverse the slogan. |
 
 ### SIE.8:7 - Conformance Checklist
@@ -2076,7 +2076,7 @@ Apply the checks to the conclusion claimed. For a positive result, cover each lo
 | --- | --- |
 | Valid schema, therefore valid integration | Test meanings, relations, identity, composition, mappings, provenance, quality, and receiving Work separately. |
 | One quality/confidence score | Record layer-specific evidence and categorical dispositions; preserve hard stops. |
-| Happy-path demonstration | Identify the permitted condition that might defeat the claim. Obtain the distinguishing evidence or a sufficient argument that already covers it. |
+| Happy-path demonstration | Could the same reply hide a different source, edition or time of correction? Check what the recipient could justify in each permitted case. Look for combinations of conditions that could defeat the promised service (§4.1). Obtain the distinguishing evidence or a sufficient argument that already covers it. |
 | Provenance completeness means truth | Test the source claim and receiving adequacy; provenance only makes derivation inspectable. |
 | High alignment benchmark score | Validate local endpoint relations and use loss against representative cases. |
 | All-or-nothing readiness | A known defect can finish a bounded failure. A positive subset result requires the contract's permission and all premises on which that subset relies. |

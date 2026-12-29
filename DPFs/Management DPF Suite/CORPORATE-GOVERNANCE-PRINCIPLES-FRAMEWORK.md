@@ -1159,7 +1159,7 @@ Return what was supplied, the material limits and any remaining gap through the 
 
 If a consequential fact changes before the receiving act, determine whether the answer needs correction or supplementation. Follow the applicable deadline for the change. If a material change starts a fresh notice period, move the vote when needed. When a timely supplement suffices, the scheduled vote can go ahead if the remaining conditions are met. A later correction cannot change what earlier recipients knew at the time.
 
-A missing financial assumption may limit a forecast while the ownership information remains usable. Identify that reach. Obtain further analysis when it can change the decision and warrants its burden, while fulfilling duties that already apply.
+A missing financial assumption may limit a forecast while the ownership information remains usable. Identify that reach. Meet any existing duty to obtain or supply the information. For optional analysis, ask how resolving the uncertainty could change what the recipient can conclude, justify or do by the relevant deadline. Seek the analysis when that gain warrants its full cost, delay, risks and any work it would displace.
 
 ### CGOV.8:5 - Archetypal Grounding
 
@@ -1437,7 +1437,7 @@ Carry assumptions and limitations into the board paper or other receiving commun
 
 Give the conclusion and any limits on its use to the participants responsible for the corporate response. They can use supported information, require a control correction, narrow the proposed act, defer a dependent decision or seek a further contribution.
 
-Distinguish a decision already required by an established finding from an unresolved inquiry. A further engagement is useful when its achievable answer can change the response and warrants the full burden, or when the applicable rule requires it.
+Distinguish a decision already required by an established finding from an unresolved inquiry. Arrange any further engagement the applicable rules require. For discretionary work, compare the gap in the existing report with what a qualified provider can still establish in time. Would the result change what the recipient can conclude, rely on or do? Commission the work when that gain warrants the full burden of the engagement.
 
 Preserve the provider's conclusion even when the corporation makes a different permissible business choice. A corporate decision does not retrospectively change the audit result. Return the resulting action through CGOV.11 or the existing authorized procedure; use CGOV.13 for the follow-up that matters.
 
@@ -2185,7 +2185,7 @@ Use existing cases, observations and source explanations that bear on the propos
 
 An assumption missing from the papers may have reached directors another way. Check what they knew before the vote. A rehearsal can show how a revised preparation step brings the assumption into discussion. Improved investment returns would require separate evidence.
 
-Obtain another inquiry or trial when its attainable answer can change the choice enough to justify the whole burden, or when an applicable duty requires it. C.11.DUA governs that decision. A method can be selected with acknowledged uncertainty; mandatory rights, participation or approval conditions still have to be satisfied for the acts performed.
+Arrange any inquiry or trial the applicable rules require. For optional work, identify what remains uncertain about the proposed operation. Could a timely result change the choice of method, its justification or what the evidence shows about how participants used it? Proceed when that gain warrants the whole burden. C.11.DUA governs that decision. A method can be selected with acknowledged uncertainty; mandatory rights, participation or approval conditions still have to be satisfied for the acts performed.
 
 Return a practical disposition: retain the existing method, use an available alternative, introduce a bounded change, or obtain the contribution that is missing. State a stop or reconsideration condition where it changes use.
 

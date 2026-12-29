@@ -1063,7 +1063,7 @@ Check the following for the service contribution claimed.
 
 ### FDM.5:8 - Common Anti-Patterns and How to Avoid Them
 
-**Calling score accuracy a financial return.** Establish the receiving use, relevant comparison and financial consequence.
+**Calling score accuracy a financial return.** Follow the score to whoever could act on it in time (§4.2). Whose financial position or access to funds could that action change? Compare the effect with what the parties could achieve without the score on the terms available then. To attribute an actual gain, establish how the score was used, what would otherwise have happened and what changed (§§4.3–4.4).
 
 **Requiring the tool supplier to be the final decision maker.** Locate the actual receiver and the supplier's contribution to that receiver's work.
 

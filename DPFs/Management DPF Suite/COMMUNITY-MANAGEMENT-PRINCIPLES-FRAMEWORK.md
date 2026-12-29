@@ -521,7 +521,7 @@ If the original request needs a missing domain method, unavailable data or a dec
 
 #### CB.2:4.2 - Find the contributions needed on each side
 
-Start from the result and work backward to the participants, material and conditions that could produce it. For a help request, this normally means a recipient with a question and a contributor with relevant competence, experience or access. For a joint activity, identify the different contributions that make it worthwhile.
+Start from the result and work backward to the participants, material and conditions that could produce it. For a help request, match the question to someone with the relevant competence, experience or access. If the recipient has an account but no question yet, first agree who will frame it. Start with what they wanted to do or understand. Follow their account to a step they could not take or a conclusion they could not justify. What could someone familiar with that step show or clarify? When the recipient is learning to frame the question, let them locate the difficulty and propose what to ask before offering your version. For a joint activity, identify the different contributions that make it worthwhile.
 
 Approach potential participants with a specific reason their contribution could matter. Explain the purpose, requested preparation, likely effort, available support and limits. Ask whether they want to participate under those conditions.
 
@@ -533,7 +533,7 @@ Keep the exchange voluntary in its actual terms. A person may ask without yet be
 
 #### CB.2:4.3 - Prepare the request, material and participation conditions
 
-For a joint activity, agree what participants will do together and what each needs to prepare. When a participant seeks help, help them formulate a request a suitable contributor can act on. For a case discussion, include the situation, what has already been tried, the uncertainty or choice, the permitted material and the requested kind of response. Distinguish an observation from its interpretation. Remove detail that burdens the exchange without changing the question, while preserving conditions that change the answer.
+For a joint activity, agree what participants will do together and what each needs to prepare. When a participant seeks help, help them formulate a request a suitable contributor can act on. For a case discussion, include the situation, what has already been tried, the uncertainty or choice, the permitted material and the requested kind of response. Distinguish an observation from its interpretation. When you shorten the account, read what remains before sending it. Could it fit cases that need different advice, findings or grounds (§4.4)? Keep enough permitted detail to distinguish them. If that is impossible, ask for a conditional answer or limit the request. Omit details the contributor can spare.
 
 Confirm that the contributors have the necessary material and understand the requested result. If they need preparation, include it in their time commitment. Offer a smaller or different contribution when the whole request is too demanding. An explicit refusal or unavailable contribution is useful information about the arrangement.
 
@@ -549,7 +549,7 @@ Agree how people ask for clarification, decline a question, signal uncertainty a
 
 #### CB.2:4.4 - Facilitate the exchange where support is actually needed
 
-At the start, restate the purpose, result and limits. Use the question the recipient already brings. They may ask a colleague to develop a diagnostic question from their account, or they may be learning to frame it themselves. In the latter case give them the opportunity and support to make that choice. For a shared activity, confirm what the participants have come to do and give them the opportunity to do it. Make the relevant material available to everyone whose contribution needs it.
+At the start, restate the purpose, result and limits. Use the recipient’s question if they have one. Otherwise start from their account (§4.2). They may ask a colleague to develop a diagnostic question from their account, or they may be learning to frame it themselves. In the latter case give them the opportunity and support to make that choice. For a shared activity, confirm what the participants have come to do and give them the opportunity to do it. Make the relevant material available to everyone whose contribution needs it.
 
 Use prompting to repair a specific obstacle. Invite a qualified person to address an unanswered question, ask a contributor to explain the observation behind a conclusion, or help the recipient distinguish two incompatible suggestions. Give enough time for a response and make declining permissible. Repeated unsolicited reminders are not a substitute for an agreed contribution.
 
@@ -2823,7 +2823,7 @@ Keep four questions distinct:
 
 Ask for the participant's account rather than inferring a motive from silence. A person who reads an applicable answer without posting may have completed the wanted action. A daily visitor may be unable to obtain help.
 
-If the same support is useful under the remaining explanations, the person can select it now. When the cause matters, look for a change that separates the explanations. A link at case closure can both remind participants to report and save a search. To examine the search, wait until participants have decided to report before offering a link in one condition. Compare finding the discussion with and without that aid. Keep the other relevant conditions comparable. If nobody can answer, sending more reminders would leave that difficulty intact.
+If the same support is useful under the remaining explanations, the person can select it now. When the cause matters, trace each explanation to a step where you would expect different observations. If the same aid could affect two successive steps, consider an agreed comparison at the second step. Wait until the first is complete before offering the aid, and compare with otherwise similar occasions without it where that is acceptable. A link at case closure can both remind participants to report and save a search. To examine the search, wait until participants have decided to report before offering a link in one condition. Compare finding the discussion with and without that aid. Keep the other relevant conditions comparable. If nobody can answer, sending more reminders would leave that difficulty intact.
 
 If the expected benefit is unclear, ask what the person hoped the episode would settle and what remained afterwards. Compare plausible results rather than selecting a reward in advance. A maintained explanation may settle one question; another needs a peer to inspect unfamiliar conditions; a desired social encounter can have a different useful result. Agree a small trial of the relevant alternative using the applicable guidance in CB.1 and CB.5, then use the person's account and the receiving result to decide whether the original action is still worth repeating.
 

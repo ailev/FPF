@@ -1094,7 +1094,7 @@ The resulting groups preserve that row's answer and availability after every con
 
 **What survives a change?** With unchanged instructions, try the new goal on the retained columns. Do the recorded states still determine success for every input? Are the distinctions dropped when merging columns still irrelevant? Rebuild any lost alternatives the new goal needs. Even if the old mergers remain valid, a stop at the first success may have left columns unexplored.
 
-**For a revised task**, recover any new fact that can affect the answer before reusing an earlier exclusion. If you grouped programs by tests on a sample, a new input can separate old groups. Retain enough to recover candidates or regenerate them before ruling out a solution on the enlarged domain. Compare the cost of keeping alternatives with the cost and feasibility of rebuilding them ([CMP.10:4.3](https://fpf.tools/CMP.10:4.3)).
+**For a revised task**, check which premises an earlier exclusion used. Reuse it where those premises still hold. If you grouped programs by tests on a sample, a new input can separate members of an old group. Before ruling out a solution on the enlarged domain, recover or regenerate any candidates whose exclusion you can no longer justify. Compare the cost of keeping alternatives with the cost and feasibility of rebuilding them ([CMP.10:4.3](https://fpf.tools/CMP.10:4.3)).
 
 #### CMP.4:4.4 - Choose the exploration order for the next useful result
 
@@ -1304,7 +1304,7 @@ Check the computational bound direction when rounding, stopping tolerances or in
 
 Give an effective recovery operation when a candidate is needed. Rounding, selecting a subset, scheduling fractional allocations, repairing violated conditions or searching near the relaxed answer can serve this role. Test the original conditions after recovery and explain why the operation preserves or restores them.
 
-Rounding upward can violate a capacity limit, while rounding downward can leave coverage incomplete. Derive the direction and any subsequent repair from the constraints.
+Rounding upward can violate a capacity limit, while rounding downward can leave coverage incomplete. For a fractional choice, try its neighbouring allowed values. Recalculate the margins in the affected constraints. Where a constraint fails, substitute the trial value and see which changes in the other variables could cover the shortfall or relieve the excess. Test the changes together against all the original constraints. Failure of these repairs leaves other candidates open.
 
 For a covering problem, suppose each requirement lists at most `k` eligible items and requires at least one. In the relaxation the fractions on that list sum to at least one. Select each item with fraction at least `1/k`. Every list contains such an item, since otherwise the sum would be below one. For nonnegative additive costs, each selected item costs at most `k` times its fractional cost. Summing once per item gives the same factor for the total. This secures coverage. Check any further restrictions on the joint selection separately.
 
@@ -1366,7 +1366,7 @@ The word “bound” can also conceal a direction error. A convenient relaxed ca
 | --- | --- |
 | Use a feasible relaxed objective as a minimizing lower bound | It can exceed the original optimum. Obtain an optimum, a dual lower bound or another justified bound. |
 | Return the relaxed point as the original answer | Fractions or forbidden transitions can make it unusable. Construct and check recovery under the original conditions. |
-| Round without examining the constraint | Coverage or capacity can fail. Derive the rounding direction and repair from the constraint. |
+| Round without examining the constraint | Coverage or capacity can fail. Try each rounding direction. Where would it leave a shortfall or exceed a limit? Look for a compensating change and check the combination (§4.4). |
 | Reuse the old relaxation after adding allowed operations | A former lower bound can become an overestimate, as with diagonal moves. Rebuild the problem comparison. |
 | Tighten a bound after it has answered the only question at issue | What would further work establish for the required finding, its justification or a decision? Complete any required checks. Refine further only if the gain warrants the cost. |
 
@@ -1741,9 +1741,11 @@ When available examples leave candidates disagreeing at a consequential input, r
 
 #### CMP.7:4.6 - Apply the result and revise the part that fails
 
-For a commission to make a decision on a further case, interpret the learned output in that case. A commission to design a learning procedure or establish a generalization guarantee can be answered before the future use, given sufficient grounds for its assumptions. A discrepancy can come from the rule family, data law, target definition, optimization, representation or application. Follow the dependency that failed rather than reflexively requesting more training examples or more optimization steps.
+For a decision on a new case, use a suitable existing output or, when a new prediction is needed, apply the learned rule to the specified inputs available by the prediction cutoff (§4.2). What does the output say about the target? Apply any governing rule for acting on it. To devise a response, follow the work to where the predicted condition could affect the recipient’s goal (§4.1). Check the operating instructions or ask the performer which inputs, resources or steps the recipient can still choose or change in time. Use what is known about the operation or evidence from comparable interventions to assess the consequences of each option. Compare them with one another and with the goal. Include continuing as planned when feasible. If feedback comes later, which actions meet the requirement on the information available now (MMP.8 §§4.1–4.4)? Leave unsupported effects open.
 
-If the target changes over time, choose a forgetting, reweighting, windowing or adaptation procedure together with the relation to the new target. C.11.DUA helps decide whether a discrepancy warrants more examples or a changed procedure; the common portfolio methods can retain several useful rules. This pattern constructs the learning operation used in that arrangement.
+A commission to design a learning procedure or establish a generalization guarantee can be answered before the future use, given sufficient grounds for its assumptions. A discrepancy can come from the rule family, data law, target definition, optimization, representation or application. Trace a disputed case from the input through the fitted rule to its use and any available feedback (MMP.14 §4). At which step would changing the data, target or operation account for the discrepancy? Check what more examples or further optimization could remedy before requesting either. Test the proposed repair against the required result.
+
+If the target changes over time, which earlier observations still bear on it? Where possible, assess the same cases against the earlier and current targets. Try retaining comparable observations, limiting the time window or changing the weights. Justify what the retained data and any adaptation support for the new use (§4.5). C.11.DUA helps decide whether a discrepancy warrants more examples or a changed procedure; the common portfolio methods can retain several useful rules. This pattern constructs the learning operation used in that arrangement.
 
 Return the learning procedure and its assumptions when the receiver will use it to fit a rule. If a trained rule was commissioned, deliver that rule with its application method, the conditions material to its use and the reason to revisit it.
 
@@ -1941,7 +1943,7 @@ Use a cheap bound when it establishes the required accuracy or settles the reque
 
 Choose a stage from an a priori bound or monitor an enclosure. To promise a finite answer, show how to recognise a sufficient stage and why refinement will reach it (MATH.21 §4.5). Include the work and storage needed to reach that stage. A bound polynomial in a numeric magnitude can still be exponential in that magnitude's encoded length.
 
-Identify what currently limits the answer: approximation loss, arithmetic, insufficiently known input, or an unresolved subject assumption. Refine the responsible part. Comparing two resolutions can reveal failure or help estimate a rate, but their agreement alone is not a bound on the unresolved remainder.
+Identify what currently limits the answer: approximation loss, arithmetic, insufficiently known input, or an unresolved subject assumption. Try tightening one input or error bound and trace the change through to the requested result. Check combinations where several contributions matter. Could one answer meet the requirement in every case consistent with the data? To rule this out, exhibit cases that admit no common answer. A loose bound alone may call for a better estimate of the error. Refine where the tighter information would help. Comparing two resolutions can reveal failure or help estimate a rate, but their agreement alone is not a bound on the unresolved remainder.
 
 Stop when the result and its justification meet the request and the required checks are complete. If uncertainty remains, use C.11.DUA §4.2 to compare the benefit of optional refinement with its cost. Can the recipient act on the present evidence? If you cannot meet the requirement, return what the calculation supports and identify the remaining gap.
 
@@ -2007,7 +2009,7 @@ Numerical language can conceal discrete approximation. The subset construction k
 | --- | --- | --- |
 | Treat a good objective value as an admissible answer | Rounded constraints can admit an invalid object. | Preserve constraints or construct and justify recovery. |
 | Stop because adjacent refinements agree | Both can omit the same contribution. | Bound the unresolved tail or use a justified enclosure. |
-| Increase precision for every failure | Input uncertainty or subject-model error can dominate. | Identify the limiting contribution first. |
+| Increase precision for every failure | Input uncertainty or subject-model error can dominate. | Suppose the arithmetic were exact. Would one answer meet the requirement in every case consistent with the data (§4.5)? |
 | Use a relative error at a zero target | The ratio is undefined or unstable. | Select an absolute or otherwise meaningful comparison. |
 | Transfer an approximation guarantee to a changed output | Near-optimal value need not identify all optima or preserve derivatives. | Reconstruct the comparison for the new requested result. |
 
@@ -2594,7 +2596,7 @@ Suppose instead that the initial report already tells you which pair contains th
 
 | Question | Risk | Useful repair |
 | --- | --- | --- |
-| Does one slow implementation establish a lower bound for all algorithms? | Another algorithm may avoid its work. | For a worst-case lower bound, find a costly input for each admitted procedure. |
+| Does one slow implementation establish a lower bound for all algorithms? | Another algorithm may avoid its work. | Fix the cost measure and proposed worst-case bound. For each admitted correct procedure, show that some input requires at least that cost. For a deterministic guarantee, try varying unseen inputs while keeping a possible history of observations fixed. Can you rule out a common answer until the bound is reached (§§4.1–4.3)? |
 | Can we just count inputs or check that each pair has an answer in common? | Several inputs may share an output, and different pairs may rely on different outputs. | Test whether the whole group can accept one answer. Use counting when the required outputs really are distinct. |
 | Can an adversary give replies that rule out every admissible input? | That would leave no actual problem instance to support the argument. | Retain a nonempty compatible input family. |
 | Can we fix the random choices and then pick a different hard input for each seed? | This can miss a successful randomized algorithm. | Use one prior input distribution or a valid coupled argument. |
@@ -3267,7 +3269,7 @@ Sequential intuition can hide an interleaving between a read and its use. An ato
 | --- | --- | --- |
 | Compose isolated correctness results | Another component invalidates a locally established fact. | Test the permitted interference against that fact. |
 | Treat a read-modify-write statement as indivisible | Interleaving can lose an update. | Construct or justify the required atomic operation. |
-| Infer failure of the effect from a missing reply | The effect may have happened before the reply was lost. | Identify the logical request and recover its result. |
+| Infer failure of the effect from a missing reply | The effect may have happened before the reply was lost. | Use the request ID or other evidence linking the operation to this request. Return any established result and say what is still pending or unknown (§4.5). Retry only if the required effect and reply are preserved even if the earlier attempt completes (§4.4). |
 | Infer eventual response from absence of a bad state | All participants may keep waiting. | Establish an enabled progression and its fairness conditions. |
 | Assume each component progresses because the other does | The circular assumptions may admit no first move. | Derive progress from initial enabling and justified dependencies. |
 | Hide a changed memory or crash model in an implementation detail | The former permitted executions no longer cover the implementation. | Reconstruct the affected interaction and preservation argument. |

@@ -548,7 +548,7 @@ When interpreting a response, identify which choices the author supplied and whi
 | Failure | Repair |
 | --- | --- |
 | Using only equal-sized groups to teach why counts matter | Give the argument relating counts to weights. If the learner also needs to see the answers diverge, partition the population into two nonempty groups with unequal counts and unequal means (§5). |
-| Treating one correct number as evidence of the correct relation | Look for the mapping in the answer or its working. If the available work leaves the rule uncertain, report that limit. Use a changed case when the distinction matters and a further comparison can supply it. |
+| Treating one correct number as evidence of the correct relation | Look for the mapping in the answer or its working. If the available work leaves the rule uncertain, report that limit. If the distinction matters, try a familiar shortcut on the same inputs. When it fits, look for a permitted change that makes the two rules disagree (§4.1). Use it if a further comparison can help. |
 | Asking for an independent explanation when the task omits a required input | Identify the missing input and what the existing answer can establish. For a task that requires the missing component, supply it or a worked correspondence when feasible. If the recipient then uses it, interpret the response with that help. |
 | Extending an analogy through surface resemblance | State the supported relation and the consequential non-correspondence. |
 
@@ -980,7 +980,7 @@ These criteria support conclusions about the exchange. Retention, transfer and a
 | Failure visible in the exchange | Repair |
 | --- | --- |
 | Repeating the original derivation after the recipient changes the statistic | Use the new weighting rule if it is clear, or clarify it where needed. Can you give both averages, just one or neither? Check permission for this request. What could the recipient infer from your whole reply, including both figures if sent together, and other information available to them (EXD.1 §4.4, CONF.1 §4.3)? Supply the new result within those limits. Keep any earlier answer still due. |
-| Treating “yes” as proof of an inference the reply does not show | Use an existing response that shows the inference, or ask a focused question when its answer can change the conclusion. |
+| Treating “yes” as proof of an inference the reply does not show | Use an existing response that shows the inference, or, if a further answer could change the conclusion, invite the recipient to show the step they took or what follows from it. Choose a question that lets them reveal where the readings differ (§§4.2–4.3). |
 | Correcting a recipient who understands the account but rejects its policy | Recover the decision or preference disagreement and return it to the appropriate work. |
 | Making an unsupported AI explanation more fluent | Check the facts or mechanism against a qualified source. Give the supported account and identify any unresolved premise. |
 | Continuing until the recipient agrees | Close the supported explanatory result and distinguish agreement from that result. |
@@ -1168,7 +1168,7 @@ The [instructional profile](#exdprofiles1---instructional-explanation) connects 
 
 Use this pattern to assess what an explanation could make recoverable under specified conditions, establish what a recipient recovered in an episode, or compare a proposed improvement with an available explanation. Identify the question the assessment should answer. A missing relation, costly reconstruction or unsuitable help can justify a repair.
 
-Identify the inference or action needed, the conditions of use and the explanation available. For a comparison, select the smallest difference that could affect the result. The answer may be a qualified assessment, an observed finding, a justified repair, a provisional choice or the specific subject contribution still missing.
+Identify the inference or action needed, the conditions of use and the explanation available. For a comparison, try the task with what each explanation makes available. Where could the recipient’s next step, its grounds or the effort it takes differ? If possible, vary just the feature or help that could account for that difference (§§4.1–4.2). The answer may be a qualified assessment, an observed finding, a justified repair, a provisional choice or the specific subject contribution still missing.
 
 Keep an explanation that suffices for the intended use unless an alternative offers a worthwhile contribution.
 

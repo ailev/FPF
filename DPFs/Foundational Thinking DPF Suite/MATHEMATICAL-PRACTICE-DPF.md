@@ -661,7 +661,7 @@ An interchange of steps is another claim. Establish `g∘f=f∘g` when a propose
 
 #### MATH.17:4.4 - Construct an operation on operations and its law
 
-Give the higher-order operation its own input and output types. For a transformation sending a function f to a new function T(f), start with an arbitrary input x of the desired new function. Express its required output using f and the available operations. That expression defines T(f)(x). Then establish that the constructed function belongs to the promised output collection.
+Give the higher-order operation its own input and output types. For a transformation sending a function f to a new function T(f), start with an arbitrary input x of the desired new function. What does the specification require of T(f)(x)? Express it directly in terms of f and the available operations when you can. If a condition links several output values, check which combinations of inputs it covers. Where permitted, try equating inputs or substituting an input with a known output. Solve for T(f)(x) if possible. Check the proposed expression against the original conditions on their full domains. Then establish that the constructed function belongs to the promised output collection.
 
 Choose the law from the needed use. If T is meant to translate a sequence stage by stage, test:
 
@@ -1726,7 +1726,7 @@ Decide the strength of the needed conclusion. Transferring one equation, constru
 
 Specify the source objects' target counterparts and the operations or relations that interpret each required primitive. Give a construction rather than a matching name. If an operation is to be recovered through a defining condition, establish that a result exists and is determined to the degree required by the source.
 
-To find an interpretation, leave the images of the primitives open. Translate the defining laws into conditions on those images in the target. Use the target’s operations to solve them together. If several assignments satisfy the laws, ask which further requirements distinguish them. One assignment can witness existence. A conclusion meant to survive an unspecified choice must follow for every admitted assignment.
+To find an interpretation, leave the images of the primitives open. Translate the defining laws into conditions on those images in the target. Use the target’s operations to solve the conditions together. To recover a relation from an operation, suppose the relation holds between arbitrary inputs. What condition on the output follows from the laws? Try that condition as a definition and check all the required laws throughout the domain. If several assignments satisfy the laws, ask which further requirements distinguish them. One assignment can witness existence. A conclusion meant to survive an unspecified choice must follow for every admitted assignment.
 
 Respect the domains and arities. A binary operation needs two admitted inputs; a relation needs the participants on which it is asserted. When the source uses equivalence classes, establish that different representatives give equivalent interpreted results. MATH.2 supplies the detailed quotient test.
 
@@ -2145,7 +2145,7 @@ The sources provide construction methods and inspectable formal mechanisms. Reop
 
 Use this pattern when an input is given as a finite construction from smaller inputs, and you need a way to produce an object with a required property for every such input. You may know the desired equation or have an existence argument, while the operation that obtains an answer remains missing.
 
-A witness is the object that satisfies the requirement: a quotient and remainder, for example, or a coloring with a stated property. Construct a witness for each base case, then construct one for a larger input from the witnesses for its immediate constituents. The same case structure gives a reason why the result has the required property.
+A witness is the object that satisfies the requirement: a quotient and remainder, for example, or a coloring with a stated property. Construct a witness for each base case, then construct one for a larger input from the witnesses for its immediate constituents (§§4.2–4.3). The same case structure gives a reason why the result has the required property.
 
 Start with the smallest input and one step that builds the next input. Return a base witness and a usable step, or identify what the step still cannot construct. You need functions, elementary logical conditions and the input's formation rules. The number example also uses integer arithmetic; the tree example explains its own constructors.
 
@@ -2155,7 +2155,7 @@ This method starts with freely formed constructor expressions: each input suppli
 
 An assertion that a suitable object exists can leave the receiver unable to obtain it. A recursive formula can leave a different gap: it may call itself without reaching an answer, omit a case, or return objects that fail the required property.
 
-The mathematical task is to build the operation and its justification together. The case for a larger input must use only what the smaller-input results provide. Sometimes this reveals that the proposed result was too weak: the step needs an extra parameter or an auxiliary value.
+The mathematical task is to build the operation and its justification together. In the larger case, use only the supplied data and what the smaller cases have established. Sometimes this reveals that the proposed result was too weak: the step needs an extra parameter or an auxiliary value.
 
 ### MATH.4:3 - Forces
 
@@ -2180,15 +2180,15 @@ Use the input's formation rules to choose the cases. A proof about trees cannot 
 
 #### MATH.4:4.2 - Construct the base witnesses
 
-For each constructor with no smaller inputs, give an output and show that it satisfies the required property. This supplies the point at which recursive evaluation can return a value.
+For each constructor with no smaller inputs, substitute it into the required property and simplify the conditions on the output. Substitute any values they force into the remaining conditions. If you can list the remaining possibilities and test them in finite time, try them in turn. Give an output and show that it satisfies the whole requirement. This supplies the point at which recursive evaluation can return a value.
 
 If the base fails, inspect the specification or its parameter conditions. Do not invent a default output that fails the requirement merely to complete the cases.
 
 #### MATH.4:4.3 - Construct the step and strengthen what it needs
 
-Take one constructor with smaller inputs. Assume that each smaller input already has an output satisfying the stated property. Give an operation that uses those outputs to build the required output for the whole input.
+Take one constructor with smaller inputs. Assume that each smaller input already has an output satisfying the stated property. Substitute the new constructor into the required property. Which parts do the smaller outputs already satisfy? For what remains, try extending or combining those outputs at the places the constructor changes or joins. If different cases need different changes, find what in the input or the smaller outputs tells them apart. Use those tests and changes to give a rule for the whole input.
 
-Show why the construction preserves the property. Check each branch that changes the returned object. If an output does not fit, try transforming it while preserving the property. If the step still lacks information, strengthen the result or generalize a fixed parameter, then revisit the base cases and affected steps.
+Show why the construction preserves the property. Check each branch that changes the returned object. If a smaller output does not fit, try transforming it while preserving its property. If a recursive call needs a different value for something held fixed, pass the required value as a parameter. If the step needs more information, strengthen what the recursive calls return. To find what is missing, try inputs that give the same smaller result. What must the step still distinguish? Revisit the base cases and affected steps after changing the inputs or results.
 
 For tree colouring, inverting both colours throughout a subtree changes its root colour and preserves every edge contrast. A root colour parameter can save this extra traversal.
 
@@ -2864,7 +2864,7 @@ A bound computed with approximate arithmetic must preserve the claimed direction
 
 Inspect where the proof introduces slack. It may enlarge the feasible set, forget a dependency, replace a quantity by a worst-case value, or use one norm for effects that could be bounded separately.
 
-Improve the part that can change the receiving result. Construct a better feasible candidate, strengthen the inequality, partition the domain, retain a lost relation, or add an available premise. A bound on a requested component can be enough when a bound on the whole object is costly or impossible.
+Improve the part that can change the receiving result. For an optimum, try solving the equality conditions of a bound together with the original constraints. To improve a feasible candidate, vary a quantity in the objective and work out which changes to other quantities would keep the candidate feasible (MATH.10 §§4.2–4.3). To strengthen a bound, try sharpening the inequality, splitting the domain, restoring a lost relation or adding a justified premise. A bound on a requested component can be enough when a bound on the whole object is costly or impossible.
 
 Check attainability and equality conditions. When a feasible value meets a proved bound in the opposite direction, the optimum is established. When equality conditions conflict, the current bound can remain valid while failing to identify an attainable result. A sequence approaching a bound can establish an infimum or supremum without an attaining object.
 
@@ -3760,9 +3760,9 @@ If a normalization procedure instead supplies h with `h*d=d0`, return `h^-1*y0`.
 
 If a direct formula works, check membership in A(d) and equivariance. For a finite input set closed under the action, try constructing the rule **from a finite set of group generators**. Link each input d to its image under each generator g. Choosing y at d forces `g*y` at the other end. With a bijection, use its inverse to go back. Connected components are orbits. The links give the entire law since respecting each generator and its inverse gives the law for every product.
 
-**How much has to agree?** In each component start anywhere. Try one permitted answer there. Follow a spanning tree, carrying that answer to each input. Check permission at every input and agreement on every link, including loops and other ways to reach the same input. A failure excludes this starting answer since every step was forced. A pass gives the rule throughout the component. With no survivor, that component alone defeats the rule. Try the other starting answers before concluding that none works. The survivors are exactly T(d0) in :4.3. In :5.4 two routes disagree on how to name two positions but agree on the one we need.
+**How much has to agree?** In each component start anywhere. Try one permitted answer there. Use a spanning tree to carry that answer to each input. If you need to build the tree, follow the links from each newly reached input, starting with the chosen one. Keep the first link by which you reach each new input. Check permission at every input and agreement on every link, including loops and other ways to reach the same input. A failure excludes this starting answer since every step was forced. A pass gives the rule throughout the component. If no starting answer survives, that component alone defeats the rule. To establish this, check a complete finite list or give an argument covering every permitted starting answer. The survivors are exactly T(d0) in :4.3. In :5.4 two routes disagree on how to name two positions but agree on the one we need.
 
-This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, find a root from which all sites in the component are reachable in the given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
+This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, start at a site from which all sites in the component are reachable in the given directions. If you need to find such a root, try each site in turn, following links only in their given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
 
 For V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time with the trees given and constant time per candidate, map application, equality and membership test. Count building that graph separately. An input orbit can itself be enormous.
 
@@ -3965,7 +3965,7 @@ Distinguish a search for one improving change from a claim of local or global op
 
 #### MATH.10:4.2 - Construct changes that remain admissible
 
-Choose a change relevant to the comparison you want to make and ask which other parts must move with it for the result to remain admissible. Write their constraints after the change. Solve them for the dependent parts, use a transformation known to preserve the constraints, or construct a set of jointly allowed moves. This produces a family `x(h)` with `x(0)=x`. In a discrete problem h might select an exchange of two assignments. Substitute the family back into the original conditions to find its allowed parameters.
+To find a change to try, trace the quantity being compared back to a value or assignment supplied by the candidate. Vary that value or assignment. Which other parts must move with it for the result to remain admissible? Write their constraints after the change. Solve them for the dependent parts, use a transformation known to preserve the constraints, or construct a set of jointly allowed moves. This produces a family `x(h)` with `x(0)=x`. In a discrete problem h might select an exchange of two assignments. Substitute the family back into the original conditions to find its allowed parameters.
 
 For a fixed total `x1+x2=b`, choose `x1+h` as the freely changed component. The total then determines the other one as `b-(x1+h)=x2-h`. Nonnegativity gives `-x1 <= h <= x2`. A further capacity limit can shorten that range.
 
@@ -4190,7 +4190,7 @@ These are different constructions of the convergence requirement. Use their defi
 
 Give the approximating rule and establish the relations needed for the requested conclusion. When building an infinite word by extending compatible prefixes, show that later prefixes retain earlier entries and that lengths grow without bound. A bounded nondecreasing real sequence has a limit by completeness. Its first N equal terms may still precede a jump, however late N is chosen. For a numerical approximation with a promised error, bound the unresolved remainder or enclose the limit within the required width. For a procedure that must stop, also show how it can recognize that accuracy in the available information.
 
-For a continuous strictly increasing function on a closed interval, suppose its endpoint values bracket the target. Compare the midpoint value with the target. Stop at equality or keep the half that still brackets the target. The nested closed intervals shrink to one point by completeness. Continuity gives the target value there and strict increase gives uniqueness. Each halving halves the width, so the required input accuracy gives a stopping rule. To execute it, supply a reliable comparison or an enclosure that can settle the receiving question even if the sign remains unknown.
+For a continuous strictly increasing function on a closed interval, suppose its endpoint values bracket the target. Compare the midpoint value with the target. Stop at equality or keep the half that still brackets the target. The nested closed intervals shrink to one point by completeness. Continuity gives the target value there and strict increase gives uniqueness. Each halving halves the width, so the required input accuracy gives a stopping rule. Use reliable comparisons or stop when the enclosure already answers the question (§4.5). If equality might remain undecidable but arbitrarily tight enclosures of the target and function values are available, try the two trisection points instead. Narrow all three enclosures until one function value is separated from the target. Strict increase makes the values distinct, so at least one comparison will resolve. Discard the portion it excludes. Each repetition retains at most two thirds of the width.
 
 When the candidate limit is not yet available, a Cauchy condition can express progress using only the approximations. In a metric space it says: for every positive epsilon there is N such that d(x_m,x_n)<epsilon whenever m and n are at least N. This compares the entire remaining tail.
 
@@ -4443,7 +4443,7 @@ Return the changed assumptions together with the construction, theorem or obstru
 
 Choose between revised theories by the work they enable and the costs they impose. One can admit more objects, another can make a needed construction available, and another can retain an effective procedure. FPF's ordinary characterization and choice methods apply when these alternatives must be compared; the present method supplies their mathematical consequences.
 
-Use the changed result to reformulate a model, modify a method, or pose the next mathematical problem. For a new conjecture, state which further relation might hold under the retained assumptions. A later failure reopens the assumption or inference on which the failed use depends.
+To revise a model or method, locate the affected step. Where a new result or construction is available, substitute it and check what the next step requires. To pose a new problem, ask what still follows up to a failed step. Which consequence of the old assumption did that step use? Could that consequence alone suffice? State any extra premise separately. If a construction survives, ask which relations its outputs still preserve. Where possible, test the conjecture on a case that separates the theories (§4.3, MATH.23 §§4.1–4.3). A later failure reopens the assumption or inference on which the failed use depends.
 
 ### MATH.22:5 - Archetypal Grounding
 

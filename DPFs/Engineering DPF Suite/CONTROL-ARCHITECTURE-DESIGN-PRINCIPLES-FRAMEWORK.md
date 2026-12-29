@@ -930,7 +930,7 @@ Organizational hierarchies and biological analogies make layered pictures persua
 
 ### CAD.1:8 - Common Anti-Patterns and How to Avoid Them
 
-“Slow is accurate; fast is inaccurate” merges optimization quality, model fidelity and tracking error. State the quantity and comparison. “Three layers are necessary” replaces construction with a diagram; derive only the separations the problem needs. A planner that ignores actuator feasibility hands its original problem to the tracker; retain that interaction in the next construction.
+“Slow is accurate; fast is inaccurate” merges optimization quality, model fidelity and tracking error. State the quantity and comparison. “Three layers are necessary” replaces construction with a diagram; try a single loop when designing the controller. Which decisions can share the available observations and still take effect in time, including communication and computation (§4.2)? Separate them only where needed. When planning and tracking are separate, check which commands the tracker can execute with the available actuator capacity and constrain the plan accordingly.
 
 ### CAD.1:9 - Consequences
 

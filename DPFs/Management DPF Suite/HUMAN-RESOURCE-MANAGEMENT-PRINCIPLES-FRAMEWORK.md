@@ -397,7 +397,7 @@ These questions inspect the construction. An adequate description does not estab
 
 ### HRM.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**Policy bundle as proof of coherence.** Test the dependencies in the actual work. **Productivity as health evidence.** Obtain the separate professional result. **Training as the universal repair.** Compare changed work and competent provision before selecting human acquisition. **Consensus as the completion condition.** Preserve legitimate disagreement and use the applicable decision or exit process.
+**Policy bundle as proof of coherence.** Test the dependencies in the actual work. **Productivity as health evidence.** Obtain the separate professional result. **Training as the universal repair.** Before deciding that someone needs to learn the job, compare changing the work with having it done by someone or something already capable of doing it (§4.3). **Consensus as the completion condition.** Preserve legitimate disagreement and use the applicable decision or exit process.
 
 ### HRM.1:9 - Consequences
 
@@ -636,7 +636,9 @@ Use the comparison alongside market grounds, progression rules, applicable oblig
 
 #### HRM.3:4.3 - Construct a coherent reward arrangement
 
-Where the terms still need designing, start with what is already owed. Choose a reference offer for comparable duties, workload and period. For each material difference, ask whether it changes the continuing job, a temporary condition or a result still to be achieved. Try reflecting the first in base terms, the second in a supplement for its duration and the third in a conditional payment. Job evaluation alone fixes no unique amount. Use supported comparisons and the available budget to construct alternative amounts and progression points. See §5 for a change in continuing responsibility.
+Where the terms still need designing, start with what is already owed. Look for an offer covering comparable duties, workload and period (§4.2). If none fits the whole job, look at what your organization or comparable employers pay for the duties in question. For each material difference, ask whether it changes the continuing job, a temporary condition or a result still to be achieved. Try reflecting the first in base terms, the second in a supplement for its duration and the third in a conditional payment. Job evaluation alone fixes no unique amount. Try amounts from those comparisons within the available budget.
+
+To design a progression rule, start with what better terms should recognise or encourage (§4.1). What would the person have to do or learn? Would staying in the job or taking on a responsibility serve that aim? Try that as a qualifying condition. What evidence would show that the person met it, and when would the new terms take effect (§4.2)? See §5 for a change in continuing responsibility.
 
 Give the parties a single account of base pay or bands, supplements, progression, variable pay, benefits and other terms. Explain what justifies each, who can use it and when it starts or ends.
 

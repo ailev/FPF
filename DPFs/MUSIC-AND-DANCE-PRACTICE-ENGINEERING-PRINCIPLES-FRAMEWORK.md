@@ -1590,7 +1590,7 @@ If the same whole suffices for the work, measure, authority and boundary under c
 
 #### MDPE.24:2.2 - Identify the candidate and any prior whole
 
-Choose a candidate boundary from the claim. Hold the local practice fixed and vary its connections with other performers or organizations. Then hold the result attributed to the whole fixed and vary how it was produced. Trace differences that change the recipient’s decision through the relevant parts and wholes. Keep any relation between them on which the conclusion depends. A participant, a performance, the Method that performances share and the knowledge that teachers maintain can enter that explanation through different relations. For comparison with a prior whole, establish that whole’s identity through change, its parts and relevant participants.
+Choose a candidate boundary from the claim. Hold the local practice fixed and vary its connections with other performers or organizations. Then hold the result attributed to the whole fixed and vary how it was produced. Trace a difference through the relevant parts and wholes if it could change the answer to the recipient’s question, the grounds for that answer or the choice of how to organize the work. Keep any relation between them on which the conclusion depends. A participant, a performance, the Method that performances share and the knowledge that teachers maintain can enter that explanation through different relations. For comparison with a prior whole, establish that whole’s identity through change, its parts and relevant participants.
 If a transition matters and those grounds are disputed, compare the proposed identity rules and their consequences. A genre, scene, school or
 platform name can help locate it. Establish what the name denotes and what holds that entity together.
 
@@ -5199,7 +5199,7 @@ A scoring rule, syllabus, policy, event page or model can establish what an arra
 
 #### MDPE.13:3.3 - Examine how selection may affect later practice
 
-For a consequential selection or visibility rule, ask what it encourages and what a participant might change in response. Use evidence from the relevant work to establish what changed. To attribute that change to the rule, examine evidence that distinguishes its influence from other plausible causes.
+To suggest how a selection or visibility rule might affect later practice, follow a variant through selection (§3.4). What could a participant learn from the rule or its outcome in time to change their next contribution? Try changing a feature they control and check what the rule would then admit, reward or show. Could the rule alone change what reaches the audience with the same work on offer? Use evidence from the relevant work to establish what changed. To attribute that change to the rule, examine evidence that distinguishes its influence from other plausible causes.
 
 Examples of **feedback hypotheses** include:
 
@@ -6006,7 +6006,7 @@ To answer the inquiry,
 1. name the question, subject, relevant population, place, period and intended use,
 2. identify the work, methods, participants, artifacts and events that the records concern,
 3. connect each finding to its source and limits,
-4. compare plausible histories where the available evidence permits different explanations that matter,
+4. compare plausible histories where the available evidence permits different explanations that matter (for a shared feature, use §3.4 to check who could have learnt it from whom in time and consider a common source or independent responses to similar constraints),
 5. identify any embodied, performative, technical or present-use evidence still needed, and
 6. return the historical finding or its bearing on the choice in question.
 
@@ -7446,7 +7446,7 @@ Assure the result by checking that:
 | --- | --- |
 | “These are the levels of Dance or Music.” | Name the subjects and relations; keep Method, Work, System, representation, capability, and cultural views distinct. |
 | “They overlap, so one is part of or above the other.” | State overlap, parthood, and scale independently. |
-| “First train, then perform, so training is the lower level.” | Keep capability-development Work and later performance separate; inspect obtained capability during performance only when it changes the conflict. |
+| “First train, then perform, so training is the lower level.” | Distinguish training from later performance. If the finding or proposed response depends on what the performer can do, check the required action under the conditions of that performance. Use suitable existing evidence where it suffices. |
 | “The metric improved, so the practice improved.” | Identify the protected result and burdens on others. Use suitable existing observations and identify any outcome they leave open. Obtain further evidence when its attainable contribution warrants the burden or an applicable requirement calls for it. |
 | “The camera shows the whole conflict.” | State the represented subject, preserved and hidden distinctions, and receiving use. |
 | “The judging categories are explicit, so agreement and cultural fit will improve.” | Compare available evidence about judge agreement by criterion. For cultural fit, consider the relevant practitioners, format, improvisation and continuation. A proposed test is appropriate when a feasible comparison could resolve a material question at a justified cost or an applicable obligation requires it. |

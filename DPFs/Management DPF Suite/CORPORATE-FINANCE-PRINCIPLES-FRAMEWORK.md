@@ -2624,7 +2624,7 @@ A policy based on a proportion of earnings makes distributions move with that ea
 
 To find a regular payout the cash plan can support, project usable cash after debt service but without distributions. Use the financing plan being assessed, including any conditions on payouts (FIN.11 §4.2, FIN.12). If other flows stay fixed, `n` equal payouts of `d` reduce that balance by `n × d`. At each required date from the first payout onward, divide the projected balance above reserve **without payouts** by the number due by then. Check intervening lows too. Cash retained in a strong year may fund a distribution in a weaker one. Take the lowest bound. Protection extends only to the dates and states covered by the calculation. Before the first payout check the reserve directly. A shortfall even without payouts calls for a changed plan. Recalculate if distributions affect funding or other flows. A strong year can fund a special return without supporting a recurring one.
 
-Consider investor expectations and information effects when proposing a change. A regular payout can be relied on by some owners, while a reduction can convey information or change their willingness to hold the interest. These effects need evidence about the company and audience; an announcement does not mechanically create or destroy a fixed amount of value. Explain the financial cause and the proposed policy so the decision maker can use the resulting advice under FIN.16.
+Compare the proposed payment and explanation with the information investors have received about the business and its payout policy. From prior announcements, payment history and investors’ stated plans, ask who might count on another payment. Distinguish groups whose information or reliance differs. Separately, what might each group infer about the business from this proposal, even for a first or one-time payment? Consider how either effect could change their willingness to keep their investment. Where the evidence runs out, compare the proposals under the different responses still plausible. These effects need evidence about the company and audience; an announcement does not mechanically create or destroy a fixed amount of value. Explain the financial cause and the proposed policy so the decision maker can use the resulting advice under FIN.16.
 
 
 
@@ -4541,7 +4541,7 @@ Can the record, arrangement or bound resolve the named decision for the relevant
 
 ### FIN.19:8 - Common Anti-Patterns and How to Avoid Them
 
-Forcing every view into one hierarchy hides cross-cutting relations; trace the relevant work, claims or descriptions across that hierarchy. Calling two spreadsheets two financial positions confuses description with subject; reconcile their meaning. Fixing a treasury conflict by delaying all operating payments moves the failure; compare that consequence.
+Forcing every view into one hierarchy hides cross-cutting relations; trace the relevant work, claims or descriptions across that hierarchy. Calling two spreadsheets two financial positions confuses description with subject; reconcile their meaning. Before deferring operating payments to cover a cash gap, check which dates you may change, what work depends on each payment and what the delay would cost. Compare the two schedules for payment coverage and the effect on that work (§§4.4, 4.6).
 
 ### FIN.19:9 - Consequences
 

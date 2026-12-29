@@ -615,7 +615,7 @@ If two of the six records are preventive removals and exposure stays at 56,000 h
 
 ### MNT.3:6 - Bias-Annotation
 
-The part found damaged at dismantling can attract all causal attention even when an upstream condition produced its damage. Work-order codes can favour the easily named component over installation, operating or maintenance-induced causes. Check those alternatives only where they can change the receiving answer.
+The part found damaged at dismantling can attract all causal attention even when an upstream condition produced its damage. Work-order codes can favour the easily named component over installation, operating or maintenance-induced causes. Complete any prescribed checks. For further investigation, compare the installation and operating history with the onset of the fault. Which accounts could still change the finding, its grounds or the repair (§4.1)?
 
 ### MNT.3:7 - Conformance Checklist
 
@@ -1302,7 +1302,7 @@ A supported current-use answer closes this question. It does not claim long-term
 
 ### MNT.10:8 - Common Anti-Patterns and How to Avoid Them
 
-“Part replaced” is used as evidence of service. Establish the functioning the recipient needs with applicable evidence. Perform a required test. For an open question, consider existing records, a sufficient bound or a test that could settle it. “It ran unloaded” becomes permission for full-duty operation. Qualify the operating envelope or obtain the evidence that changes that use.
+“Part replaced” is used as evidence of service. Establish the functioning the recipient needs with applicable evidence. Perform a required test. If functioning remains uncertain, what loss of service could escape the checks already made? Look for a record, a bound or a permitted test that distinguishes adequate from inadequate performance under the conditions of use (§4). “It ran unloaded” becomes permission for full-duty operation. Limit the finding to the duty covered or show why it extends to full load. Check permission to resume use separately (MNT.11).
 
 Every historical test is repeated after a small change. Reopen the affected claims, while preserving any concrete requirement for the current verification.
 
@@ -1599,7 +1599,7 @@ Compare credible programme alternatives. Retain a sound existing arrangement, ch
 
 When a deliberate improvement is selected, use [FPF E.23](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#e23---quality-improvement-loop-method)'s loop at this subject: name the programme arrangement and the maintenance contribution sought, choose the evaluation that will judge it, perform the selected change only when authorized, and compare the changed arrangement through the same relevant measures. Selection, implementation and observed effect remain different facts.
 
-Choose further fleet inquiry only when its attainable result can change the decision enough to warrant its design, access, measurement, interpretation and displaced work. If current evidence supports retaining the policy or fixing a known support deficiency, return that answer now. Sparse or incomparable data withholds the stronger causal claim, not every programme decision.
+Establish what the programme requires you to check and report, and by when. For optional inquiry, ask which differences in failures, exposure or service the available records or observations could reveal. Would their effect on the fleet assessment, its grounds or the proposed change to the programme justify the design, access, measurement, interpretation and displaced work? If current evidence supports retaining the policy or fixing a known support deficiency, return that answer now. Sparse or incomparable data withholds the stronger causal claim, not every programme decision.
 
 Return the decision with the population and evidence limits that affect its use. Identify the recurrence, changed duty, support failure or new professional result that would reopen it. A long-term learning question can remain open while today's programme answer is complete.
 
@@ -1623,13 +1623,13 @@ Fleet averages can hide the units with the greatest exposure or service conseque
 
 Are the population and the programme decision clear? Do event meanings, exposure and observation conditions support the comparison? Are causal and descriptive claims distinguished? For a proposal, do the grounds support the expected contribution and account for work or exposure moved to another team? For a claim covering all districts or a guaranteed service level, do the evidence and combination rule cover the districts, demands and periods the commitment names? If implementation or improvement is claimed, is that claim supported separately from the proposal?
 
-An adequate retained programme or qualified fleet account is a completed answer. Further inquiry needs its own attainable contribution and burden justification.
+An adequate retained programme or qualified fleet account is a completed answer. Further optional inquiry needs its own attainable contribution and burden justification.
 
 ### MNT.13:8 - Common Anti-Patterns and How to Avoid Them
 
 Fewer reported failures can answer a question about the number reported. To compare event rates, establish comparable events and exposure. To choose a policy, connect the difference to what that policy can change. A dashboard target is improved by recoding failures rather than changing functioning. Preserve event meaning and compare the actual programme contribution.
 
-Every incomplete causal explanation becomes a research programme. Return the supported maintenance decision first and select only the inquiry that can improve the next use.
+Every incomplete causal explanation becomes a research programme. Preserve evidence at risk of loss for checks and reports still due. Give the supported finding or maintenance decision without waiting for a complete explanation. Before requesting optional data, identify which uncertainty about failures or service they could resolve and who needs the answer.
 
 ### MNT.13:9 - Consequences
 
@@ -1843,7 +1843,7 @@ A supported simple bound can complete the question. A comprehensive architecture
 
 Both jobs are approved, so the programme is assumed feasible. Check the whole shared demand. A second team is added on paper while both depend on the same specialist or tool. Check whether the teams can draw on independently available resources.
 
-A schedule conflict becomes a universal reorganization project. Use the smallest constraint or structure set that resolves the present coordination question.
+A schedule conflict becomes a universal reorganization project. Trace when each job needs access, support or continued service and which demands interfere. One unavoidable clash can rule out a schedule. To promise both jobs, check that their requirements can all be met together (§4).
 
 ### MNT.15:9 - Consequences
 
@@ -1902,7 +1902,7 @@ Select a deliberate change only when its attainable contribution warrants the wh
 
 Keep proposal, performed intervention, changed practice and measured maintenance effect separate. A completed, authorized change to terminal access can satisfy an order for access. To establish a change in practice or functioning, compare the relevant earlier and later work or performance on a suitable basis. To attribute that change to the intervention, also establish how the intervention contributed. Training completion can establish a training result; it does not by itself establish adoption, reliability improvement or safer work.
 
-Return the supported continuation and its population, period and uncertainty. A new survey or experiment is selected only for a worthwhile attainable answer. When the existing evidence supports retaining a practice or fixing a known access problem, return that answer without requiring a full cultural study.
+Return the supported continuation and its population, period and uncertainty. Carry out any required check on the agreed terms. Before adding a survey or experiment, identify the claim about practice that needs evidence. What would practitioners do or report differently if the claim were false? Could you observe that difference at a cost the answer justifies? When the existing evidence supports retaining a practice or fixing a known access problem, return that answer without requiring a full cultural study.
 
 ### MNT.16:5 - Archetypal Grounding
 
@@ -1922,7 +1922,7 @@ Visible experts and day-shift work can dominate the account while contractors an
 
 Is the question about availability, enactment by particular practitioners, a joint handover, or change across the stated population and period? Can the available evidence settle it, including a threshold or a claim disproved by one observed omission? Are transmission, enactment, recognition, selection and retention distinguished where the conclusion depends on them? Are proposed changes, performed actions and observed effects separately supported? Does a selected intervention address an actual relation or condition rather than only a label?
 
-A qualified current account or supported continuation can close the request. New inquiry and stronger causal claims need their own attainable contribution and evidence.
+A qualified current account or supported continuation can close the request if it also meets any requirements for checks and reporting. Justify any additional inquiry you elect to make by what it can establish at the cost involved. A stronger causal claim needs evidence of the intervention’s contribution.
 
 ### MNT.16:8 - Common Anti-Patterns and How to Avoid Them
 

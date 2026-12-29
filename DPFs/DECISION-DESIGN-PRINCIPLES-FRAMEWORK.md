@@ -474,7 +474,7 @@ Use this pattern when one wording of “the problem” is becoming naturalized e
 
 Start with a question of your own, an opportunity you notice in the work or a question someone brings you. A professional engagement can supply a question through `PSDA.11`. Use `PSDA.12` when participation, affected Systems, duties, interests or dissent call for its work. Construct formulations that change what needs explanation, what evidence would count or what responses merit consideration. Return their differences to the inquiry.
 
-Comparing frames early lets the practitioner see what a familiar brief assumes before building models or alternatives. When one formulation already fits and no credible rival could change the answer or its grounds, use that formulation. For alternatives to a settled problem use `PSDA.5`. For management of an archive or search front use `C.18`.
+Comparing frames early lets the practitioner see what a familiar brief assumes before building models or alternatives. If a difficulty prompted the question, imagine it resolved. What could still prevent the recipient from doing what they set out to do (§4.2)? If the work already succeeds, what else could the recipient use its result for (§4.1)? When one formulation already fits and no credible rival could change the answer or its grounds, use that formulation. For alternatives to a settled problem use `PSDA.5`. For management of an archive or search front use `C.18`.
 
 #### PSDA.1:1.1 - Working Distinctions
 
@@ -852,7 +852,7 @@ The lead had set aside simultaneous checks because only one inspector had been a
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “Everything is connected, so include everything.” | Include only what can change the named receiving use; preserve material exclusions and triggers. |
+| “Everything is connected, so include everything.” | Follow the recipient’s work to the activities and resources it depends on. Could the same overall result conceal a difference between parts the recipient must explain or act on (§4.2)? Keep what matters to the agreed use and record significant exclusions and when to revisit them. |
 | “Outside scope means irrelevant.” | State outside-for-now, consequence of error, and reopen condition. |
 | “The model boundary is the problem boundary.” | Let formulations and concerns challenge available variables and model convenience. |
 | “Draw the system boundary.” | Name the problem-structuring cut; establish any System-boundary or exact contextual-membership claim through its direct pattern. |
@@ -894,7 +894,7 @@ A problem boundary expresses which considerations matter to the receiving inquir
 
 **Use this when** one diagram, spreadsheet, simulation, or agreed story is being asked to explain a contested situation, represent everyone's concerns, predict consequences, and identify the best intervention. Also use it when several models exist but their different subjects, assumptions, or meanings make their combined result unclear.
 
-Start with the question the recipient needs to answer. Use a model that can answer the question or supply a needed part of the answer. Add another when it addresses a material omission, supports a needed comparison or provides independent grounds for a claim the recipient will rely on.
+Start with the question the recipient needs to answer. Use a model that can answer the question or supply a needed part of the answer. To look for an omission, compare possible situations the model treats alike. Would the recipient need different answers (§4.2)? Add another when it addresses a material omission, supports a needed comparison or provides independent grounds for a claim the recipient will rely on.
 
 The account connects a model’s claims about its subject with the diagram, table or other expression through which the reader can inspect those claims. Identify what the model represents, such as a pump, a service arrangement or a proposed change.
 
@@ -1167,7 +1167,7 @@ If an important premise cannot be established in time, identify the supported pr
 
 #### PSDA.4:4.4 - Combine contributions through explicit joins
 
-For one adequate answer, use a sufficient method directly. When choosing the best approach, include combinations that could improve on it. Honour any required combination. For a proposed combination, identify what each operation or outside provider must supply for the whole result. The method may require a result and permit it to come from earlier work. If the brief requires fresh performance, commission or carry out that work. For an independent opinion, establish who formed it and on what basis. An earlier opinion may qualify when the brief permits reuse and its grounds still apply. Some parts pass an output to another part. Others contribute separately under a rule that combines their results. Establish which relation the whole requires, what makes the results usable together and how a failed contribution affects the answer. Compare the remaining preparation, time and expertise with what is available.
+For one adequate answer, use a sufficient method directly. If no single method suffices or you need the best approach, trace the conclusion or action the inquiry must support back to what a single method leaves missing or could do better. Which other method could supply that evidence, judgement or operation? Try adding it or replacing the weaker part. When choosing the best approach, include promising combinations in the comparison. Honour any required combination. For a proposed combination, identify what each operation or outside provider must supply for the whole result. The method may require a result and permit it to come from earlier work. If the brief requires fresh performance, commission or carry out that work. For an independent opinion, establish who formed it and on what basis. An earlier opinion may qualify when the brief permits reuse and its grounds still apply. Some parts pass an output to another part. Others contribute separately under a rule that combines their results. Establish which relation the whole requires, what makes the results usable together and how a failed contribution affects the answer. Compare the remaining preparation, time and expertise with what is available.
 
 An attributed concern map can supply candidate objectives. To turn them into numerical weights, use weights set by the authorized rule or decision where they apply. If the intended weights must express the participants’ preferences, establish the relevant value assumptions and use qualified elicitation evidence. A qualitative scenario supplies an analysis condition. Its probability needs separate grounds. Where a conversion lacks those inputs, keep the results in their original meanings.
 
@@ -1441,7 +1441,7 @@ A repairer has two qualified ways to restore a machine. To choose between them, 
 
 **Scope:** alternatives for bounded decision inquiries. **Lenses:** **Prag** tests useful differences; **Onto/Epist** separates proposed arrangements from facts; **Arch** exposes combinations and dependencies; **Gov** preserves protected conditions and later authority; **Did** replaces label lists with intelligible candidates.
 
-Incumbency, sponsor anchoring, technology availability, and novelty bias can each shrink or distort the set. Challenge the omitted mechanism and baseline, not merely the number of ideas. Counter the opposite bias toward endless variety by asking which attainable candidate could change the comparison or the grounds for it.
+Incumbency, sponsor anchoring, technology availability, and novelty bias can each shrink or distort the set. Try dropping a means the proposals share. How else could you obtain the result? Check what continuing the present work would achieve (§§4.2, 4.5). Counter the opposite bias toward endless variety by asking which attainable candidate could change the comparison or the grounds for it.
 
 ### PSDA.5:7 - Conformance Checklist
 
@@ -1922,7 +1922,7 @@ For disagreeing models, locate the overlapping claim and examine scope, input, r
 
 #### PSDA.7:4.5 - Form a discriminating question
 
-Which uncertainty matters enough to investigate? Start with two possible answers to the question you need to settle, whether for advice or for a choice of your own. Work back to the conditions under which each would hold ([PSDA.9 §4.4](https://fpf.tools/PSDA.9:4.4)). Which joint possibilities are still open? What could a source tell you in time that would separate them? For a threshold, ask on which side the premise lies, whether equality is allowed and what evidence could leave the matter open. Specify the subject, horizon and grounds required for this use.
+Which uncertainty matters enough to investigate? What do you need to establish, whether for advice or for a choice of your own? To find possible answers, trace the calculation or reasoning behind the claim. Vary its premises in combinations the evidence still allows (§§4.1–4.4). Where could the conclusion or its grounds differ? For two possible answers, work back to the conditions under which each would hold ([PSDA.9 §4.4](https://fpf.tools/PSDA.9:4.4)). Which joint possibilities are still open? What could a source tell you in time that would separate them? For a threshold, ask on which side the premise lies, whether equality is allowed and what evidence could leave the matter open. Specify the subject, horizon and grounds required for this use.
 
 Can the answer settle **one remaining decision**? Group cases by everything the decision maker could distinguish in time, including the report or its absence. Choose one available response per group. Can those responses be carried out as one rule? For a guarantee, the response must meet the request in every case in its group. If the question is which action is best, showing it is allowed does not suffice. To rule out a guarantee it suffices to find one group with no permissible response, or one in which each response fails in some case. Different responses can fail in different cases. For an agreed chance of success, test the whole rule across the covered cases and check any individual guarantees separately. What further distinction would help?
 
@@ -2012,7 +2012,7 @@ Precision bias favors a number over an honest set or gap. Confidence rhetoric ca
 | Give three scenarios equal probability because three were drawn. | Retain scenario-conditional claims until a distribution is justified. |
 | Average incompatible model outputs. | Locate the disputed proposition and keep the alternative assumptions or exact gap. |
 | Discard uncertainty common to all candidates. | Check whether it changes absolute admissibility or shows that all fail. |
-| Commission more data without a decision question. | State which possible answer could change the comparison or its use. |
+| Commission more data without knowing what it is for. | What must the recipient establish? Vary the conditions the claim rests on within the limits of the evidence (§4.5). Which observation could change the finding, its grounds, the comparison or how the recipient may use it? |
 | Replace missing holder evidence with another holder’s success. | Use evidence of transfer or applicability to the receiving holder. Seek a missing qualified result when warranted, or give the limit. |
 
 ### PSDA.7:9 - Consequences
@@ -2663,7 +2663,7 @@ Recover assignment, capability, permission, responsibility, conflict, commitment
 
 #### PSDA.11:4.3 - Bound the subject, horizon, receiving Work, and consequence
 
-State the holder or subject at the grain where the requested conclusions about alternatives or consequences apply. Add the relevant configuration, place, population, operating condition, and interval only when they change the answer. State the receiving decision or Work and the horizon over which the return is expected to remain useful.
+State the holder or subject at the grain where the requested conclusions about alternatives or consequences apply. Add the relevant configuration, place, population, operating condition, and interval where they distinguish what you were asked to assess, the grounds you need or the answers you owe. State the receiving decision or Work and the horizon over which the return is expected to remain useful.
 
 If competing boundaries could change the advice or the service delivered, identify what would be missed or wrongly included. An agreed order can already settle which party and work belong in a one-time engagement. When affected Systems, missing participants, duties, interests, or representation can change the engagement, continue with `PSDA.12`. When several formulations would change the findings, their grounds or the indicated actions, continue with `PSDA.1`. When included and excluded concerns need a deliberate scope decision, continue with `PSDA.2`.
 
@@ -2977,7 +2977,7 @@ For an unlike case, “access granted” can mean that permission was issued whi
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “The stakeholder register is complete.” | Ask which plausible consequence bearer or participation condition could change the receiving use. |
+| “The stakeholder register is complete.” | Follow the change into the work of those using the service. Whose access or burden could change? Check whose account could reach the inquiry and which omissions matter to its use (§§4.2–4.3). |
 | “Everyone agreed in the workshop.” | Preserve who expressed what, under which channel and limits; establish consensus only through its direct basis. |
 | “The community representative speaks for residents.” | Establish whom the representative can speak for and about what, any material dissent, and any remaining limit. |
 | “Affected means invited.” | Discover consequence bearers independently of participation. |
@@ -3262,7 +3262,7 @@ If a material mandate, competence, conflict or admissibility condition cannot be
 
 #### PSDA.14:4.2 - Recover what the available premises support
 
-For every premise that can change the disposition, recover its claim, exact subject and configuration, source or supplier, applicable window, intended use, uncertainty and reliance limit. Use `A.15.9` to establish which results each assessor may see, what each must still supply and which further requests are worth making. Rely on an adequate result within its limits. Use `A.10` when the source-to-use account remains implicit or a needed reproducible account is missing.
+What does the recipient need each option to achieve? Trace how the proposed work would produce that result and what would justify preferring one option if a comparison is due. Vary the conditions those arguments rely on in combinations still possible on the evidence. What could change in the advice or its grounds (`PSDA.7` §4.5)? For each premise on which the advice or its justification depends, recover its claim, exact subject and configuration, source or supplier, applicable window, intended use, uncertainty and reliance limit. Use `A.15.9` to establish which results each assessor may see, what each must still supply and which further requests are worth making. Rely on an adequate result within its limits. Use `A.10` when the source-to-use account remains implicit or a needed reproducible account is missing.
 
 Read a comparison as a result over particular alternatives under particular values, evidence and assumptions. A `PSDA.9` robustness result contributes where it can affect the advice or its grounds for the same configuration and horizon. It neither entails the whole recommendation nor authorizes the later decision. Preserve the `PSDA.6`, `PSDA.7`, `PSDA.8` comparison basis needed to interpret it.
 
@@ -3394,7 +3394,7 @@ If a check fails, repair the affected claim or state its supported limits. Retur
 | Copy the highest score into “we recommend” | Recover the candidate domain, preference/evidence conditions and decision-support inference; retain a partial order when that is all they support. |
 | Make a stronger recommendation by omitting an inconvenient branch | State the compared subset and the unclosed alternative or objection, with its effect on the answer. |
 | Treat a specialist answer as the whole advice | Preserve supplier scope and compose only the inference that this recipient's question still needs. |
-| Use a probe as the default answer to uncertainty | Identify the question, how its answer could affect the advice, the attainable evidence, exposure, delay and stopping condition. |
+| Use a probe as the default answer to uncertainty | Trace how the proposed course would meet the recipient’s requirements (§4.2). Vary the conditions it relies on in combinations the evidence still allows. Where the advice or its grounds differ, ask which of those conditions actually hold. What could a probe reveal in time? Would that warrant the exposure, effort and delay? When would you stop? |
 | Turn delivery or agreement into authorization | For a claim about a later choice or authorization, establish who decided, their authority and the act that made it effective. For a communication problem, establish what the intended recipient understood and supply any needed clarification. |
 | Offer a universal development prescription | Recover holder-specific premises; return the smallest gap where human, organization and AI evidence differ. |
 | Hide a blocker behind a long report | Lead with what cannot yet be responsibly recommended and the exact result that could change it. |
@@ -4196,7 +4196,7 @@ Architectural tidiness can hide moved burden. Inspect the participant, specialis
 
 | Anti-pattern | Why it fails | Better move |
 | --- | --- | --- |
-| Turn the agenda into the architecture. | A sequence hides actual overlap, shared attention and authority conditions. | Recover the relations that change the current result. |
+| Turn the agenda into the architecture. | A sequence hides actual overlap, shared attention and authority conditions. | Trace the result back to the action where the contributions must meet. Could one activity change the information or occupy a resource the other needs at that point? Check what actually happened (§§4.2–4.3). |
 | Solve the model and declare the engagement complete. | Technical closure can exclude an unanswered interpretation or participation condition. | Qualify the technical return and preserve the missing contribution. |
 | Separate everything to remove friction. | Extra handoffs can increase delay, exclusion and inconsistent assumptions. | Compare the moved burden with the interference the separation would avoid, or the interference it did remove. |
 | Add a challenger and claim absent people were represented. | A prepared perspective does not establish their participation or consent. | Keep the source and representation limit; use a qualified existing contribution, obtain a needed one where feasible, or state the representation gap. |
@@ -4381,7 +4381,7 @@ When assessing a consequence, compare the observation with the intended result a
 
 Distinguish a useful local outcome from an explanation of why it occurred. An improved return might reflect the exercise, prior experience, a more skilled facilitator, additional time, a different problem, easier evidence or changed authority. Identify the alternatives the evidence leaves open.
 
-When the next question is how this practice may develop, retain credible rivals whose difference can change the answer; do not manufacture a fixed number. Return the supported forecast or continuation with its material uncertainty. Select a new discriminating observation only when it is obtainable and worthwhile for that question. For competing accounts of transmission, trace both what practitioners could learn from each other and what a tool made visible or supplied itself. Compare settings where one route changes and the other remains available. If both vary, qualify any claim about the separate effects. To test independent use on unfamiliar material, keep the difficulty and change the material. Leave the practitioner to find the occasion for the judgement. A question that points to it tests what happens after a cue. Keep the help ordinarily allowed and check who did which part (§§5.1–5.2).
+When the next question is how this practice may develop, retain credible rivals whose difference can change the answer; do not manufacture a fixed number. Return the supported forecast or continuation with its material uncertainty. Select an optional discriminating observation only when it is obtainable and worthwhile for that question. For competing accounts of transmission, trace both what practitioners could learn from each other and what a tool made visible or supplied itself. Compare settings where one route changes and the other remains available. If both vary, qualify any claim about the separate effects. To test independent use on unfamiliar material, keep the difficulty and change the material. Leave the practitioner to find the occasion for the judgement. A question that points to it tests what happens after a cue. Keep the help ordinarily allowed and check who did which part (§§5.1–5.2).
 
 Use `B.5` and `B.5.2` for hypotheses and testable consequences, `C.28` for an actual causal claim, and `A.3.3` only if a state-space and transition-law claim is needed. An ordinary uncertainty about continuation does not require a mathematical cultural-evolution model.
 
@@ -4531,7 +4531,7 @@ An open link can limit a claim about a population or cause while leaving a local
 | Make every receiving practice copy the source exactly | Compare the necessary meaning with actual access, capability and participation conditions; qualify an adaptation or retain a separate branch. |
 | Treat a team title as intervention authority | Establish who may make the named change and the basis for that authority. For a precise Agent claim, use the performer and assignment evidence in §4.1. |
 | Call one project choice population selection | State who chose what locally. For a population claim, use evidence covering selection or continuation across the relevant practitioners. |
-| Infer causation from a better-looking result after training | Establish what the observation covers and which explanations remain plausible. Test a causal claim when the requested conclusion needs it and the test is worthwhile. |
+| Infer causation from a better-looking result after training | Establish what the observation covers and which explanations remain plausible. If a test is required, carry it out on the agreed terms or report what prevents it. Otherwise test a causal claim when the requested conclusion needs it and the test is worthwhile. |
 | Use popularity or publication counts as a fitness score | State what the measurement observes and recover the professional consequence that matters. |
 | Keep intervening until all cultural links are proved | Return the bounded finding or decision, material uncertainty and any next observation that has been justified. |
 
@@ -5030,7 +5030,7 @@ Proposal bias treats the suggested technology as the problem's boundary. Agreeme
 
 | Misuse | Why it fails and what to do instead |
 | --- | --- |
-| Start by drawing every actor and goal. | A large picture can still miss the consequential question. Begin with the receiving use and add a relationship when it can change the answer. |
+| Start by drawing every actor and goal. | A large picture can still miss the consequential question. From the intended use, trace each needed result back to the work that could supply it. Add a relationship when it matters to the answer or its grounds (§4.1). |
 | Count favorable arrows or satisfied goals. | Counts hide the meaning and strength of the grounds, necessary combinations and protected conditions. Use the qualified consequence analysis and explain the returned profile. |
 | Treat a supplier name as delivered work. | A named provider may lack access, time, competence or an accepted assignment. Use evidence of delivery to claim that work was supplied. To assess a proposal, establish its needed conditions or state the gap. |
 | Interpret an assumption as a result. | “If installed” cannot establish an installation date. Retain the assumption with the conditional answer and return the missing investment or operating premise. |

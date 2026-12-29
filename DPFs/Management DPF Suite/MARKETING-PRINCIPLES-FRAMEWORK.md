@@ -376,7 +376,7 @@ The scope must be large enough to retain the result and small enough to investig
 
 #### MKT.1:4.2 - Recover the roles and the alternatives available to each
 
-Identify who does the work, chooses, pays, gives permission or maintains the offering, and who is materially affected. Record only distinctions that change the present question. The same participant may choose, pay and use the result. One organisation may contain several independent opportunities; its name is not a single goal or purchasing state.
+Identify who does the work, chooses, pays, gives permission or maintains the offering, and who is materially affected. Keep distinctions that affect the answer or what you need to establish it. The same participant may choose, pay and use the result. One organisation may contain several independent opportunities; its name is not a single goal or purchasing state.
 
 For each consequential role, ask what useful result or protection matters, what effort or exposure it would accept, what it can decide, and what it would do without this proposal. Verify an attributed authority when the next action relies on it. A friendly contact may supply insight while having no ability to commit a budget or permit access.
 
@@ -464,7 +464,7 @@ Descriptive categories can become stereotypes when inferred characteristics stan
 | Misuse | Repair |
 | --- | --- |
 | Treat every employee of a named organisation as sharing one need and buying state. | Recover the opportunities and consequential roles within it. |
-| Use an easy database attribute as proof of a shared problem. | Check whether it predicts a difference that changes the offer or action in the actual cases. |
+| Use an easy database attribute as proof of a shared problem. | Compare how people with the attribute do the work. Do they all face the difficulty (§4.2)? To check whether the attribute predicts it, compare cases without it too. For a common offer, test the fit (§4.3). |
 | Fragment every customer into a separate persona. | Retain common work and supply conditions where a reusable offer remains valid. |
 | Call willingness to discuss a product established demand. | Preserve it as the particular response observed and test the missing use or acquisition condition. |
 
@@ -800,7 +800,7 @@ The instructor then changes a superficial cue and presents another pair, so succ
 
 ### MKT.3:6 - Bias-Annotation
 
-Teams can overvalue the channel they know, treat every reply as interest, or attribute silence to insufficient pressure. Start with a response that would change a real decision and include informed refusal among useful outcomes. Existing familiarity, prior contact and self-selection can all help an invitation work; preserve those conditions when interpreting the attempt.
+Teams can overvalue the channel they know, treat every reply as interest, or attribute silence to insufficient pressure. Start with what you need to learn or decide. Which condition of use or participation can the recipient clarify in time (§4.1)? An informed refusal can be useful. Existing familiarity, prior contact and self-selection can all help an invitation work; preserve those conditions when interpreting the attempt.
 
 ### MKT.3:7 - Conformance Checklist
 
@@ -1046,7 +1046,7 @@ A conversion target can encourage treating informed refusal as failure or hiding
 
 | Misuse | Repair |
 | --- | --- |
-| Interpret every delay as a need for more persuasion. | Identify the unanswered condition and its competent owner. |
+| Interpret every delay as a need for more persuasion. | Compare what the next step requires with what each participant can do now (§4.2). Who can clear any obstacle? When waiting is warranted, what event should prompt a return? |
 | Make a trial easy to enter by hiding the work needed to use or end it. | Explain the preparation, support, end and next decision with the offer. |
 | Optimise a checkout while the offer promises an unavailable service. | Repair or reduce the proposal before improving acquisition. |
 | Require every customer to traverse every sales stage. | Use the live prerequisites and skip a question already answered sufficiently. |
@@ -1384,7 +1384,7 @@ Providers can define success by the activity their product records or by the res
 | Misuse | Repair |
 | --- | --- |
 | Translate every customer goal into the product's usage metric. | Recover the receiving activity and an observation of the useful difference. |
-| Sell first and assume all parties want the same outcome. | Discover consequential differences and agree a limited supported contribution. |
+| Sell first and assume all parties want the same outcome. | Ask what each party could do with the other’s help (§4.1). Agree on what they can and want to supply, narrow the proposal or withdraw it. |
 | Assign every stalled use to customer motivation. | Check access, design, capability, actual supply and the current goal. |
 | Present a list of suppliers as a complete support arrangement. | Obtain each necessary contribution and connect it to the relevant work. |
 | Keep a completed or unsuitable programme active to preserve renewal. | Reconsider the useful next contribution and permit a good ending. |
@@ -1667,7 +1667,7 @@ Challenge the connection that would justify the intended intervention. Establish
 
 **What can we infer when the record ends?** Ask whether the activity in question would necessarily have left a trace available to us by now. Only then can the absence of that trace rule it out. Keep the recorded encounters fixed and vary what the customer could have done outside them. Would we choose the same response on the same grounds? If the response or its justification could change, identify the difference worth checking, obtain evidence where appropriate or qualify the decision (§5.1).
 
-For a map of possible futures, preserve the variations that could change the intervention. Trace what each continuation requires. Test the proposed action against all the histories still possible when the provider must choose. When later evidence can change the response, check which actions remain open until it arrives. A rule covering the permitted variations can establish the answer directly. Retain a feasible current arrangement among the alternatives. A route that needs a new service returns a construction question to MKT.9 and its engineering suppliers.
+For a map of possible futures, preserve the variations that could change the intervention or the grounds you must give for it. Trace what each continuation requires. Test the proposed action against all the histories still possible when the provider must choose. When later evidence can change the response, check which actions remain open until it arrives. A rule covering the permitted variations can establish the answer directly. Retain a feasible current arrangement among the alternatives. A route that needs a new service returns a construction question to MKT.9 and its engineering suppliers.
 
 #### MKT.8:4.5 - Select an intervention, inquiry or justified non-change
 
@@ -1730,8 +1730,8 @@ Provider records favour visible contacts and successful completions. A customer 
 
 | Misuse | Repair |
 | --- | --- |
-| Fill a standard funnel before finding the problem. | Start from the decision and retain the activity that could change it. |
-| Treat several people's accounts as one observed customer. | Identify whose account supports each step. Check that the conditions can hold together and preserve differences that would change the decision. |
+| Fill a standard funnel before finding the problem. | Keep an adequate proposal. If the choice or the reasons you must give still need checking, start with the customer’s aim and hold the known contacts fixed. Could waiting, seeking permission or doing the work elsewhere change your choice or its grounds (§§4.2, 4.4)? |
+| Treat several people's accounts as one observed customer. | Identify whose account supports each step. Check that the conditions can hold together and preserve differences that would change the decision or its grounds. |
 | Turn a missing record into proof that nothing happened. | Would this action necessarily have left a trace available by now (§4.4)? If so, its absence rules out that action. Otherwise keep the alternatives open and seek an outside account if it could change the decision or its grounds. |
 | Infer a cause from the order of boxes. | Establish the needed causal basis through MKT.10 or return a narrower explanation. |
 | Announce an improved journey after redrawing its map. | Obtain the actual changes and evidence of their receiving use. |
@@ -1770,13 +1770,13 @@ Use this pattern when a known offer or form of help must be matched to a particu
 
 The result is a proposal the customer can use, a comparison or the range they can choose from. Give the grounds, supply conditions and a possible next action. If a required contribution is missing, identify what to construct. Personalization changes the proposal or help in response to relevant differences. Addressing a person by name does not tailor the proposal to a consequential difference.
 
-The intended reader understands the service or can obtain a competent account of it and its availability. A direct request for a known suitable variant can be fulfilled without constructing a detailed customer profile. Collect further information or develop a new variant only when the customer’s use calls for it.
+The intended reader understands the service or can obtain a competent account of it and its availability. A direct request for a known suitable variant can be fulfilled without constructing a detailed customer profile. Carry out any checks the assignment or applicable rules require. Seek additional information only when it could change the proposal, the comparison or their grounds (§4.2). Develop a new variant only when the customer’s use calls for it.
 
 ### MKT.9:2 - Problem
 
 A team can personalize the expression while leaving the offered service unsuitable. It can also select a plausible option from stale or irrelevant data, or promise a combination whose required work conflicts. Automated ranking makes a selection repeatable but can repeat the same unsupported assumption at greater scale.
 
-Connect a particular customer's useful result and consequential conditions to actual variants and their supply. Gather only the information that can alter that comparison. Preserve a way to correct the grounds, decline the proposal or return an absent contribution to its proper constructor.
+Connect a particular customer's useful result and consequential conditions to actual variants and their supply. Carry out required checks. Seek further information only where it could change the comparison or the grounds the customer needs (§§4.1–4.2). Preserve a way to correct the grounds, decline the proposal or return an absent contribution to its proper constructor.
 
 ### MKT.9:3 - Forces
 
@@ -2379,7 +2379,7 @@ Use an existing sufficient answer directly. If the assignment also requires a ne
 
 An organisation can collect abundant feedback without learning what its next decision requires. A buyer's stated preference may concern acquisition rather than use. A score after delivery may omit a difficulty that appears later. A striking interview may reveal a possible explanation while leaving its prevalence unknown. Combining these observations into one customer metric loses the question each can answer.
 
-Construct the inquiry from the receiving decision and the available customer material. When the decision is still poorly understood, examining an actual attempt can first reveal the relevant difficulty and alternatives. When those are established, work backward to the answer needed, then forward from obtainable observations to a warranted answer. Distinguish who performed the work, who or what supplied each observation, and what you infer from it. Attribute a personal account to the person who gave it.
+Construct the inquiry from what the recipient needs to decide or establish and the available customer material. If the question is still unclear, examining an actual attempt can first reveal the relevant difficulty and alternatives. When those are established, work backward to the answer needed, then forward from obtainable observations to a warranted answer. Distinguish who performed the work, who or what supplied each observation, and what you infer from it. Attribute a personal account to the person who gave it.
 
 ### MKT.12:3 - Forces
 
@@ -2518,7 +2518,7 @@ The team can release a permitted joint count without disclosing individual repli
 
 ### MKT.12:6 - Bias-Annotation
 
-Easy-to-reach customers, recent complaints and vivid successful transitions can dominate the account. Look for a missing case that could reverse the decision or narrow the conclusion. A supplier can also prefer the question its existing dashboard can answer. Begin with the decision before deciding which available measure to use.
+Easy-to-reach customers, recent complaints and vivid successful transitions can dominate the account. Look for a missing case that could reverse the decision or narrow the conclusion. A supplier can also prefer the question its existing dashboard can answer. If the question is unclear, follow an attempt. Where could someone drop out before you would hear from them (§4.3)? Choose a measure for what the recipient needs to decide or establish.
 
 An investigator, including a service working with authorized material, can select a contrast, compare accounts and draw an inference. Keep the claims connected to the sources and inspect meaning, disagreement and omitted cases. A buyer’s account can support what that buyer experienced. If you need to credit the investigation, establish who selected the contrast, drew the inference or independently checked it.
 
@@ -2918,7 +2918,7 @@ Prestigious names, easy contacts and visible engagement can displace less conspi
 
 | Anti-pattern | Correction |
 | --- | --- |
-| Treating one organisation as one buyer with one state. | Separate opportunities, participants and simultaneous conditions that change action. |
+| Treating one organisation as one buyer with one state. | Which results can people accept separately (§4.1)? Distinguish the opportunities and who participates in each. Keep track of simultaneous demands wherever they affect what you do or must explain (§§4.4, 4.6). |
 | Calling a sector list a justified programme. | Establish the common useful contribution and conditions of use. |
 | Sharing a message while repeating or omitting all preparation. | Construct the reusable work, local adaptations and prepared receiving teams. |
 | Comparing communication costs while omitting service and exceptions. | Compare complete alternatives for the same result and period. |

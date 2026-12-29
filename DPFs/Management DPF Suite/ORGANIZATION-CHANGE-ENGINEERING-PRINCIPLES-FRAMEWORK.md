@@ -1583,7 +1583,7 @@ Use an adequate existing description and institutional basis when they answer th
 
 Confusion between vacancy, holder change and description revision is enough to start. For a conclusion that a position exists, a current position claim needs its owning organization, direct establishment basis, identity-bearing criteria, continuation condition, scope, interval, and evidence.
 
-When the organization is free to choose, compare ways to sustain the same contribution over the same horizon. A task or project arrangement can include explicit receivers, paid coordination and handover time, replacement, workload limits and access to support; do not compare a position with an unsupported labor market. Ask what must remain when the current assignment ends or its holder leaves. If current assignments and an existing institutional basis already provide the needed continuity, return that arrangement to `OCE.6`. If the organization needs a separately identifiable position through vacancy and successive appointments, recover or propose the rule that establishes it. If an applicable bylaw already requires an office, a position-free alternative would first require an authorized change to that rule.
+When the organization is free to choose, compare ways to sustain the same contribution over the same horizon. A task or project arrangement can include explicit receivers, paid coordination and handover time, replacement, workload limits and access to support; do not compare a position with an unsupported labor market. Ask what must remain when the current assignment ends or its holder leaves. If current assignments and an existing institutional basis already provide the needed continuity, return that arrangement to `OCE.6`. If the organization needs a separately identifiable position through vacancy and successive appointments, recover or propose the rule that establishes it. To draft one, look in the charter or the organization’s decisions for who can establish positions and by what act. Propose when that act would take effect and which contributions the organization would still expect after a change of holder. Follow the work a successor would have to do. Which decisions or access would that person need, and who could supply them? If an applicable bylaw already requires an office, a position-free alternative would first require an authorized change to that rule.
 
 #### OCE.5:4.0 - One first position description
 
@@ -2941,7 +2941,7 @@ Sponsor-centred inquiry can turn valid objections into resistance. Fear of conse
 
 | Anti-pattern | Better action |
 | --- | --- |
-| “People resist change; communicate more.” | Recover one episode and distinguish the causes that imply different repairs. |
+| “People resist change; communicate more.” | What was missing, distorted or too costly in the work? For a claim about a group, use evidence covering the group and period (§4.1). For a particular occasion, could the person act in time? Did they recognise when to act? What happened if they tried? Compare explanations that could change what you do, what you conclude or why. If one response works across them, keep it. Say what remains open (§4.2). |
 | Commission training for an access, authority or workload defect. | Repair that condition and reassess the remaining human target. |
 | Declare culture changed after a workshop. | Follow practice transmission, receiving consequences and later peer use. |
 | Suppress objections to protect momentum. | Test whether the objection exposes a design, protection or contribution problem. |
@@ -3885,7 +3885,7 @@ Sponsor power can hide burdens accepted by someone else. Identify the affected p
 
 | Anti-pattern | Better move |
 | --- | --- |
-| “One metric worsened; redesign the whole organization.” | Recover the challenged premise and what must be revised as a result. |
+| “One metric worsened; redesign the whole organization.” | Trace the change in the figure to the work counted and how it was measured (OCE.13). Which commitment, assignment or other condition does the evidence call into question, if any? Check whether a local correction would suffice. |
 | “The sponsor approved it, so every condition is satisfied.” | Separate the sponsor's scope from other authority, protection, assignment and provision results. |
 | “The revised chart is now the organization.” | Identify which decisions and relations actually took effect and which contribution remains unrealized. |
 | “We can always roll back.” | Qualify the former holder, access, obligations, support and present recovery conditions. |
@@ -4530,7 +4530,11 @@ Choose an addition only for a useful difference it can attain in that window. Ch
 
 Use an existing response when it addresses the established difficulty. If it falls short, consider materially different ways to supply the missing contribution. The following moves apply under different conditions.
 
-When an inadequate example obscures the move, let practitioners compare an actual organization-change result with the deficient example. Make the missing distinction visible in critique, preserve the exact source and a counterexample, and arrange a later opportunity to use it. For example, compare a filled organization chart with a recoverable evidence-supply and receiving-decision relation; ask what each lets the receiving practitioner decide.
+When an example may obscure the move, ask what the recipient needs to do. Where possible, let practitioners compare the example with the result of actual work. If they need to learn to make the comparison, let them try before you explain the difference.
+
+To look for a counterexample, ask what information, authority or help the recipient would need. Keep what the example shows and vary a condition it leaves open. Could that prevent the recipient from acting in time or from justifying a conclusion? Check that the variation fits the work. A constructed case can challenge the example. To say what practitioners did, use actual evidence.
+
+If the comparison reveals a missing distinction, explain it, preserve the exact source and any counterexample, and arrange a later opportunity to use the distinction. For example, give practitioners a completed organization chart. Can they tell who must supply which evidence to whom, for what decision and by when? Compare what they can tell from the chart with what they can establish by following that evidence to the person who uses it.
 
 For misdirected recognition, change what the group asks contributors to show. A case can be recognized for tracing an actual contribution, exposing an authority limit, comparing serious alternatives or preserving conflicting consequences. Let practitioners challenge the judgement and show why a different form still supplies the result. A facilitator's permission to change peer feedback is not authority to change an employer's appraisal, credential or pay rule.
 
@@ -4610,7 +4614,7 @@ In a conditional follow-up, the provider's prepared question already asks which 
 
 ### OCE.17:6 - Bias-Annotation
 
-Prestige can make a copied example appear valid; inspect the actual receiving result and a serious countercase. Survivor bias can hide departed or excluded practitioners; include their experience when it could change the account. A facilitator can prefer visible events over slow, less visible work opportunities; distinguish the event from later use and its costs.
+Prestige can make a copied example appear valid. Check what the recipient actually obtained where records or observations allow it. Try to find a case in which copying the example would fail (§4.4). Survivor bias can hide departed or excluded practitioners; include their experience when it could change the account. A facilitator can prefer visible events over slow, less visible work opportunities; distinguish the event from later use and its costs.
 
 Judge continuation by the work the practice enables. Preserve dissent that reveals a poor Method, unsuitable conditions or a less burdensome valid variant.
 

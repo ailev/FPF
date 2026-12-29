@@ -858,7 +858,7 @@ The constructed p is a family member, not yet an estimate from data. MMP.7 compo
 
 ### MMP.11:6 - Bias-Annotation
 
-Familiar formulas can turn an assumed shape into an unnoticed restriction. Flexible fitting can conceal a different commitment: the selected inputs, architecture and loss still determine which functions can be obtained. Recover those choices when they affect the receiving result.
+Familiar formulas can turn an assumed shape into an unnoticed restriction. Even for a flexible model, check which functions the chosen inputs and architecture allow it to represent (§4.3). If the result depends on how a function was fitted, check the model definition and the fitting records. What data and loss or other criterion did the procedure use? How did it choose among candidates (CMP.7 §4.4)? Leave unsupported choices open.
 
 A subject law can also be applied outside its range or boundary. Preserve its grounds and allowed discrepancy. If no supported structural restriction is available, an unrestricted family can be a reasonable candidate for a bounded use; further structure must earn its place through the subject question.
 
@@ -1598,7 +1598,7 @@ Now a register names a fixed cohort of N independent attempts, each with the sam
 
 With the original failure-reporting probability 1/4, the likelihood for p is proportional to `p^k (1-p)^(N-k)`. Its maximum is at k/N for `0 ≤ p ≤ 1`. If failures are logged independently with probability r(p) depending on p, include `r(p)^j (1-r(p))^(N-k-j)` for j logged failures. This can move the maximum while leaving the cohort fraction unchanged. Analyzing just the submitted entries loses the information in the register.
 
-This is a change in the team's observing method. Use A.3.2.DE to describe the proposed rule for the people who must decide whether to introduce it. Show how they could verify the link to each attempt and the coverage of successes. Use C.32.MWA.PP to compare who can carry out and support the two recording procedures. To decide whether to introduce the register, consider what knowing the cohort fraction and any gain in estimating p would change in the team's work.
+This is a change in the team's observing method. Use A.3.2.DE to describe the proposed rule for the people who must decide whether to introduce it. Show how to match each report to a single attempt in the register and count each success once. Could an attempt succeed without leaving a matching report? Check how the procedure ensures coverage or compare the log with an independent account of outcomes for the cohort. Where coverage is uncertain, qualify the inference from missing reports. Use C.32.MWA.PP to compare who can carry out and support the two recording procedures. To decide whether to introduce the register, consider what knowing the cohort fraction and any gain in estimating p would change in the team's work.
 
 #### MMP.7:5.2 - Preserve a common influence across readings
 
@@ -2000,7 +2000,7 @@ The problem is to construct the inference needed by the receiving use while pres
 
 ### MMP.13:4 - Solution
 
-Specify the target and the intended uncertainty claim. Combine the record law with the inferential assumptions needed for that claim, derive the estimator or posterior, and propagate it to the target. When a premise or target changes the result, revise the affected calculation. Compare a plausible alternative assumption only when doing so can change the use or returned claim. Return the sufficient result at the scope the calculation supports.
+Specify the target and the intended uncertainty claim. Combine the record law with the inferential assumptions needed for that claim, derive the estimator or posterior, and propagate it to the target. When a premise or target changes the result, revise the affected calculation. Make any required comparisons. For an optional comparison, ask whether a plausible alternative assumption could change the claim, its grounds or its use (§4.6). Return the sufficient result at the scope the calculation supports.
 
 #### MMP.13:4.1 - Fix the target before choosing a fitting routine
 
@@ -2095,9 +2095,9 @@ Then obtain the numerical answer with the needed accuracy. To preserve a one-sid
 
 Check the derivation at the level needed for its use. In a finite model, normalization, enumeration or an exact calculation may suffice. For an approximate frequentist procedure, simulation at fixed parameter values can expose bias or coverage failures under the assumed law. For a posterior computation, a suitable simulation-based calibration check draws parameters and data from their joint model and tests the inference computation. These are different checks. Agreement under a model does not establish that the model describes the subject.
 
-Select these checks for an unresolved claim. An applicable exact result can suffice. Data generated for a simulation add no observations of the subject.
+Follow any prescribed checking procedure. Where only the claim needs establishing, an applicable exact result can suffice. Choose further checks for what remains unresolved. Data generated for a simulation add no observations of the subject.
 
-When a premise or target changes, recalculate the affected target and uncertainty; reuse unaffected results. Compare a plausible alternative dependence, prior scale, inclusion probability or target-population weight only when that comparison can change the intended use or returned claim. State whether an altered result comes from changed records, changed assumptions or a changed target, and keep a material disagreement visible.
+When a premise or target changes, recalculate the affected target and uncertainty; reuse unaffected results. For an optional sensitivity check, compare a plausible alternative dependence, prior scale, inclusion probability or target-population weight only if it could change the claim, its grounds or its intended use. State whether an altered result comes from changed records, changed assumptions or a changed target, and keep a material disagreement visible.
 
 If predictions fail, use MMP.14 to locate the discrepancy and test a revision. Draw on the subject method and MMP.11 for a change to the model family. If an intervention effect still needs identification, use MMP.15. Consider a new observation when the existing result is insufficient.
 
@@ -2207,7 +2207,7 @@ Bayesian and frequentist results are compared by the conclusions they support. A
 - The observation law retains consequential recording, dependence and stopping assumptions.
 - The estimator's repeated-use claim or the posterior's conditioning assumptions are recoverable; normalization or coverage has an applicable basis.
 - Joint uncertainty is propagated to the target. Parameter uncertainty, future-observation variation and numerical error are distinguished.
-- A change affecting the result is carried through the affected target and uncertainty calculation. A sensitivity comparison addresses a live alternative that can change the use or returned claim; an unchanged sufficient inference needs none.
+- A change affecting the result is carried through the affected target and uncertainty calculation. Any required sensitivity comparisons are complete. An optional comparison addresses a plausible change that could affect the claim, its grounds or its use. An unchanged inference sufficient for that use needs no further comparison.
 - The returned conclusion is sufficient for its use or names the missing contribution.
 
 ### MMP.13:8 - Common Anti-Patterns and How to Avoid Them
@@ -2484,7 +2484,7 @@ Preserve the intended use, the role of each data portion and the compatible alte
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Fit the overall mean and infer adequacy for every conditional forecast | Compare the feature on which the receiving use depends. |
+| Fit the overall mean and infer adequacy for every conditional forecast | Which conditions define the requested forecast? What could vary enough to affect its use while the overall mean stays fixed? Compare that feature in predicted and observed records under those conditions, allowing for the expected variation (§§4.1–4.3). |
 | Call every residual an error in the model | Compare with the model's permitted variation and relevant numerical or recording error. |
 | Simulate latent states and compare them with selected records | Pass replications through the recording law that produced the observations. |
 | Treat a predictive tail fraction as the probability that the model is wrong | Retain the reference distribution and the probability statement it supports. |
@@ -2825,7 +2825,7 @@ Now change the offer itself: it teaches a technique that can improve success wit
 
 Predictive success invites reading inputs as controls. Readily measured variables invite unjustified adjustment, while unmeasured common causes disappear for lack of a data column. Construct the causal account from the subject process.
 
-Failure of a familiar criterion can instead encourage unnecessary data collection. Search more broadly when the answer matters, and report any derivation the search leaves open. Check that calculation has not substituted a convenient population or intervention version for the requested one.
+Failure of a familiar criterion can instead encourage unnecessary data collection. If further search is worthwhile, locate the step that failed. Could a measured intermediate outcome or another available study connect the intervention to the outcome under the stated assumptions (§§4.2–4.4)? Check whether a bound settles the question. Say which step remains unjustified if the search is inconclusive (§4.5). Check that calculation has not substituted a convenient population or intervention version for the requested one.
 
 ### MMP.15:7 - Conformance Checklist
 
@@ -2846,7 +2846,7 @@ These conditions recognize a constructed identification result. They do not esta
 | --- | --- | --- |
 | Change a predictor value and call the prediction an effect | Conditions on naturally selected cases rather than specifying an intervention | Define the intervention target and derive its relation to the available law |
 | Adjust for every recorded variable | Can block part of the requested effect or open a collider path | Justify the selected variables for that target |
-| Treat no adjustment set as nonidentifiability | Misses mediated or other identifying constructions | Seek a justified broader derivation or a real obstruction |
+| Treat no adjustment set as nonidentifiability | Misses mediated or other identifying constructions | Check the paths through measured intermediates or try an identification procedure with the graph, target and available laws (§4.3). For a claim of ambiguity, seek compatible models that disagree on that target or establish an applicable obstruction (§4.5). |
 | Pool experimental, selected and target records as one population | Changes the probability law behind the expression | Retain source conditions and derive the transport or selection correction |
 | Fill unsupported cells by regression and claim data-only identification | Hides extrapolation assumptions | State the additional response restriction or return a bound |
 | Treat a prior, fitted mechanism or simulation as fresh causal evidence | Conceals disagreement among compatible causal models | Show which assumption selected the answer and what the records distinguish |
@@ -3080,7 +3080,7 @@ The same-unit relation is part of the model. Its appropriateness in a physical, 
 | Recognizable failure | Repair |
 | --- | --- |
 | Use the population input law after receiving information about the case. | Condition under the factual account before evaluating its alternative response. |
-| Independently simulate two marginals and interpret the pairs as the same units. | Construct or bound the joint response law the interpretation needs. |
+| Independently simulate two marginals and interpret the pairs as the same units. | If the question depends on pairing, use the same underlying input for both actions in the model. Account for any evidence about the case (§§4.2–4.4). Given only the marginals, vary the pairing within those laws and any further restrictions to bound the requested comparison (§4.5). |
 | Replace a nested intermediate value by its population mean. | Compute the intermediate response for each common input before evaluating the outer mechanism. |
 | Report a uniquely identified answer because one chosen model yields a number. | Examine the target across the admissible models, or report the result as conditional on that model. |
 | Demand a benefit probability for a choice determined by expected outcomes. | Recover the criterion and use the sufficient marginal comparison. |
@@ -3359,10 +3359,10 @@ These conditions concern the mathematical design and its stated assumptions. The
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
 | Maximize a difference before deriving the record | Saturation, selection or aggregation can erase it | Compare the obtainable records, as in :5.1 |
-| Demand disjoint supports for every useful test | Discards informative but uncertain observations | Construct the required error or decision comparison |
+| Demand disjoint supports for every useful test | Discards informative but uncertain observations | Where the same record can arise under different hypotheses, try alternative responses to it (§4.4). Compare the resulting error rates or losses with the recipient’s requirements. |
 | Average away an unknown without a probability basis | Hides the assumption deciding which design looks best | Retain conditional cases or supply the probability law |
-| Maximize information about every model parameter | Can favor learning that leaves the receiving question unchanged | Select the target or consequences that matter |
-| Treat the best candidate as an adequate account | A closed comparison can select a poor explanation of the subject | Use a consequential mismatch to reopen the family |
+| Maximize information about every model parameter | Can favor learning that leaves the receiving question unchanged | What must the recipient establish or choose? Group the remaining cases by the answers or actions they allow (§4.1). Which observations could help the recipient tell when a different answer or action is needed (§§4.3–4.5)? |
+| Treat the best candidate as an adequate account | A closed comparison can select a poor explanation of the subject | Check each candidate against the records that matter to the use (§4.6). If all fail, use MMP.14 to reexamine the subject or recording assumptions. |
 | Require new data whenever models disagree | Spends effort even when the answer is already sufficient | Compare with the attainable use of current information |
 | Interpret an adaptive sample as if it were fixed in advance | Can invalidate the claimed uncertainty or error property | Derive the law for the actual choices and stopping rule |
 
@@ -3970,7 +3970,7 @@ For the scalar bounded case in :5.1, interpolation answers the needed comparison
 
 Use this pattern when the required answer combines models whose shared quantities, representations or scales differ. One model may return an average while another needs a distribution. Two simulations may exchange a flow at different times. Two statistical analyses may reuse the same prior or observations.
 
-Begin at one exchange that affects the answer. Identify what the supplying model returns, what the receiving model uses it to mean, and the relation needed to connect them. A matching variable name or software interface leaves that relation to be constructed.
+Begin at one exchange that affects the answer. To find one, trace the quantities in the required result back to the models that supply them (§4.1). Identify what the supplying model returns, what the receiving model uses it to mean, and the relation needed to connect them. A matching variable name or software interface leaves that relation to be constructed.
 
 The result is a joint formulation: component models with their shared quantities, interface relations and the assumptions needed to use their combined answer. It may expose a missing closure, incompatible conditions or a dependency that an available simulator cannot realize. The first useful result can be that obstruction, or a restricted coupled answer sufficient for the work.
 
@@ -5093,7 +5093,7 @@ These conditions recognize a constructed candidate. Acceptance for a particular 
 | Treat an equal expression as an implemented change | No performer has a different reusable rule | Reconstruct the changed work or return a redescription |
 | Preserve only the final value | An early result, explanation or independent contribution can disappear | Compare the full result needed by the recipient |
 | Remove a repeated operation without recovering its role | Shared failure or stale input replaces an independent or updated contribution | Distinguish reusable calculation from renewed observation |
-| Read a parallel expression as available capacity | The candidate assumes resources that cannot perform the work together | Supply or revise the allocation and its burden |
+| Read a parallel expression as available capacity | The candidate assumes resources that cannot perform the work together | From the steps in each branch, find who could perform them, with what resources and for how long (§4.4). Try assignments and orders that fit the available times. If demands conflict, could you separate the step that needs the shared resource? Check combined loads, deadlines and costs (MMP.21 §§4.3–4.5). |
 | Choose a smaller model cost with missing inputs | The preferred ordering cannot be performed | Recover the prerequisite and recompute the alternative |
 | Demand a new trial for every conditional design | Further evidence can cost more than it changes the decision | Use C.11.DUA and return the supported candidate or incumbent |
 

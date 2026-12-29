@@ -1102,7 +1102,7 @@ The method favours participants having a real part in forming what they will do.
 
 | Invited mistake | Better action |
 | --- | --- |
-| Treat a shared complaint as agreement to the founder's solution. | Reconstruct the experience and compare the direction with the people whose action it requires. |
+| Treat a shared complaint as agreement to the founder's solution. | Reconstruct what happened. With the people whose work the proposal needs, compare what it would change with what matters to them. What, if anything, has each agreed to do? |
 | Announce consultation after every consequential decision has been made. | State the actual open questions and the binding decisions; let relevant input change the former. |
 | Explain non-participation through a personality or motivation label. | Inspect the actual contribution, participant's account and conditions before choosing a response. |
 | Make an accepted direction permanent consent to later sacrifices. | Return a consequential change in burden or purpose to the affected participants and decision holders. |
