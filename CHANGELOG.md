@@ -2,6 +2,16 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 29 December 2026 — What can we do together even while we disagree?
+
+The [preceding release](https://github.com/ailev/FPF/tree/a2f5bb3e788518b996f6b48e4c57fa5e7ad63c15) asked what different schools can explain together. The revised method starts one step earlier. Can the schools agree on every term and still leave you unable to proceed? Try using what each achieves. [Formulate the problem](https://fpf.tools/C.39.SMS:4.1.1) where the work stops, or follow up on a new possibility. Keep what you want to accomplish, why it matters and how you could recognise success on a [problem card](https://fpf.tools/C.22.2:2.1). [Try the synthesis from the original work](https://fpf.tools/C.39.SQ:4.2), including any task the cards missed. Two accounts of a moving object may let you [aim a telescope](https://fpf.tools/C.39.SMS:5.6) while you still need a different observation to tell the accounts apart.
+
+The advice on [changing how you devise methods](https://fpf.tools/C.39.PAR:4.2) used to start by asking for a condition to preserve. It now distinguishes two ways to begin. If you know what the result must do, try a proposal and work out when it meets the requirement. If you have only a correction, try correcting the item itself. Could changing a rule or step that produced it give the same correction? Where else would the effects differ? That can help you discover what to require in the first place.
+
+[When you go from an argument to a formula and back](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1), you can recover the statement exactly and still lose the way to construct an answer. The new comparison separates what you changed in the language, the model and the way of reasoning. Can the reader still make the choices that matter, at the right time?
+
+If you write or commission a method, [check what your opening instruction assumes](https://fpf.tools/E.8:4.2.1.1). Which of those things was the reader supposed to learn to find? [Try the instructions with the examples and the tools](https://fpf.tools/C.45:4.3). Even a correct answer can come with an action you never meant to invite.
+
 ## 29 December 2026 — Starting from a report, a new capability or a promise
 
 The [preceding release](https://github.com/ailev/FPF/tree/7b0e481c4aa1462e7cf4da185334e6b87bb2a3fa) gave readers ways to make a first proposal in the patterns. The Library and Suite references and the opening guides in individual books now show how to begin more of that work directly.
