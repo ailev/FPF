@@ -6,7 +6,7 @@ A pattern language for sustaining health while people keep, recover or develop t
 
 - **Version:** 27 December 2026
 - **Edition:** 1
-- **Status:** Draft
+- **Status:** Stable
 - **Publication:** [FPF Library — Health and Life Participation](https://github.com/ailev/FPF/blob/main/DPFs/HEALTH-AND-LIFE-PARTICIPATION-DPF.md)
 
 Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms.
@@ -17,9 +17,9 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [HLP.1 - Keep, Recover or Develop an Ability to Take Part](https://fpf.tools/HLP.1) | Draft | What do I want to keep doing, regain or learn? | The person’s aims, opportunities, health and available support. |
-| 2 | [HLP.2 - Develop Performance While Protecting the Next Attempt](https://fpf.tools/HLP.2) | Draft | Can I meet a new demand and be ready when it recurs? | The activity, its demands and recovery between attempts. See HLP.1 for wider participation. |
-| 3 | [HLP.3 - Choose Prevention That Preserves Participation](https://fpf.tools/HLP.3) | Draft | Could prevention itself limit participation? Whose outcomes are still unknown? | The people concerned, what can still change and what can be observed. See C.25 §19.3 for joint outcomes. |
+| 1 | [HLP.1 - Keep, Recover or Develop an Ability to Take Part](https://fpf.tools/HLP.1) | Stable | What do I want to keep doing, regain or learn? | The person’s aims, opportunities, health and available support. |
+| 2 | [HLP.2 - Develop Performance While Protecting the Next Attempt](https://fpf.tools/HLP.2) | Stable | Can I meet a new demand and be ready when it recurs? | The activity, its demands and recovery between attempts. See HLP.1 for wider participation. |
+| 3 | [HLP.3 - Choose Prevention That Preserves Participation](https://fpf.tools/HLP.3) | Stable | Could prevention itself limit participation? Whose outcomes are still unknown? | The people concerned, what can still change and what can be observed. See C.25 §19.3 for joint outcomes. |
 
 # Health and Life Participation DPF Readme
 
@@ -60,7 +60,7 @@ A new goal reopens [the comparison of means](https://fpf.tools/HLP.1:4.1). A new
 ## HLP.1 - Keep, Recover or Develop an Ability to Take Part
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.1:1 - Problem frame
 
@@ -80,7 +80,7 @@ An aid may increase freedom while making some unaided performances harder to obs
 
 Ask what the person wants to be able to do, rather than how often they must do it. Find when, where, how often and with what assistance it must be possible, and what must still be possible afterwards. Include a choice to abstain. Ask what they would miss if the occasion went away. That can uncover a purpose achievable another way. Ask which properties of the experience, the body or the manner of doing it matter in their own right. Keep them when comparing alternatives. Seek the person's account in a form they can use. Establish the scope of any representation; distinguish the person's wishes from a helper's aims.
 
-Reconstruct the last relevant opportunities, including those declined, cut short or never offered. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
+For past activity, ask the person about the last relevant occasions where possible. Use available evidence such as schedules and offers to help distinguish opportunities they took, declined or cut short from those they never had. For a first visit, trace a possible date through the available arrangements, including the return trip. A proposed route can still leave actual participation unknown. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
 
 #### HLP.1:4.2 - Find what makes the activity possible
 
@@ -151,7 +151,7 @@ WHO's [ICF](https://www.who.int/classifications/international-classification-of-
 ## HLP.2 - Develop Performance While Protecting the Next Attempt
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.2:1 - Problem frame
 
@@ -169,7 +169,7 @@ The best attempt may be exceptional. Keeping a place may depend on concealing a 
 
 #### HLP.2:4.1 - Find the adaptation the next occasion requires
 
-Describe the performance the person wants to acquire, the conditions that make it difficult, how soon they want to repeat it and what they want to do in between. Compare occasions of similar demand and different technique, preparation or recovery. Which part remains difficult even when the person knows what to do? What can they sustain with a cue but cannot yet initiate, pace or stop for themselves? What is possible once but not again when needed?
+Describe the performance the person wants to acquire, the conditions that make it difficult, how soon they want to repeat it and what they want to do in between. If the activity is new, trace the proposed sequence with the person before any attempt. Use what is known about the familiar parts and mark what their combination still leaves open. Where records or accounts are available, compare occasions of similar demand and different technique, preparation or recovery. Which part remains difficult even when the person knows what to do? What can they sustain with a cue but cannot yet initiate, pace or stop for themselves? What is possible once but not again when needed?
 
 Use those differences to choose what to develop. A change of technique can reduce the demand. Practice can make a choice available under pressure. Physical adaptation may alter the response to the same demand. They can occur together. A professional may need to assess an unexpected response before any further attempt. The wish to perform sets neither safe exposure nor readiness.
 
@@ -224,7 +224,7 @@ The attempt supplies practice, evidence and an exposure that can change the very
 ## HLP.3 - Choose Prevention That Preserves Participation
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.3:1 - Problem frame
 
@@ -250,7 +250,7 @@ If the relevant action is the same for all findings, consider making it availabl
 
 #### HLP.3:4.2 - Keep the outcome observable when contact changes
 
-Begin with the people and activities the measure could affect, including people who would never seek the service. Specify when they enter the comparison and whose later experience is relevant. Follow the route by which a benefit or a difficulty would become known under each alternative. Which contact might success remove? Which contact might a burden make impossible? Which new participants might access bring in?
+Begin with the people and activities the measure could affect, including people who would never seek the service. Specify when they enter the comparison and whose later experience is relevant. Follow the route by which a benefit or a difficulty would become known under each alternative. Start with a source you could use and trace what would bring each person to its notice. A class attendance list, for instance, can lose sight of someone who changes classes, no longer needs help or cannot return. Check whose later experience the source would miss and who might appear for the first time.
 
 Before the last contact that could disappear, seek an acceptable independent way to learn about later health and participation. Agree with the person what can be learned, by whom, when and with what right to decline. Check access and burden for the very groups likely to go missing. If contact itself supplies help, specify that help in the comparison. Preserve a route to needed care irrespective of participation in evaluation.
 
@@ -266,7 +266,7 @@ Test what the separate counts already settle [on the unit that matters](https://
 
 Count a confirmed joint success only with evidence that both conditions held together as required. For bounds on actual successes with incomplete follow-up, start with the known joint successes. For the upper limit add at most the unresolved cases that could still meet both criteria. With only separate totals on the same population, use confirmed successes on each criterion in the lower bound above. For the upper bound, allow every unknown to be favourable. A missing report establishes neither loss of opportunity nor harm.
 
-What do the bounds settle for each decision and each question about health and participation? A minimum is met if the lower bound reaches it and missed if the upper bound falls short. Otherwise, what could raise the lower bound to that minimum or bring the upper bound below it? Seek only the evidence still needed for a decision, a separate finding or a required check. Link observations only when necessary and permitted for that purpose. Respect each person's choice about further contact. If the answer remains open, limit the claim to what the bounds establish.
+What do the bounds settle for each decision and each question about health and participation? A minimum is met if the lower bound reaches it and missed if the upper bound falls short. Otherwise, for counts, work out how many more successes the lower bound would need to reach the minimum. For a negative finding, work out how many possibilities must be excluded to bring the upper bound below it. Check what a further report could settle before asking for it. Seek only the evidence still needed for a decision, a separate finding or a required check. Link observations only when necessary and permitted for that purpose. Respect each person's choice about further contact. If the answer remains open, limit the claim to what the bounds establish.
 
 #### HLP.3:4.4 - Return to the choice of protection
 

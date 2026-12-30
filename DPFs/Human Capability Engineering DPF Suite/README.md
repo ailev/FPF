@@ -17,24 +17,24 @@ Framework and method links open readable text on fpf.tools or Markdown sources i
 
 | Your question | Open |
 | --- | --- |
-| Does a person's difficulty require a capability change? | [Diagnose whether capability, misconception or behaviour limits work (HCD.3)](https://fpf.tools/HCD.3). The needed result may instead be a tool, condition, explanation or specialist contribution. |
+| Does a person's difficulty require a capability change? | [Diagnose whether capability, misconception or behaviour limits work (HCD.3)](https://fpf.tools/HCD.3). Trace the first difficulty back to what the person could use then. They may need access to a tool, time to act, an explanation or a specialist’s help. |
 | How can I teach someone to use a general idea in their own project? | [Show how the idea directs a question in the language of the work (HCD.6.1:4.2.1)](https://fpf.tools/HCD.6.1:4.2.1). To assess their own choice, [distinguish what they selected from what a cue supplied (HCD.12:4.3)](https://fpf.tools/HCD.12:4.3). |
 | The explanation is ready. What should learners try before they hear it? | [Choose what they could attempt or compare and how to use it in the explanation (HCD.6.2)](https://fpf.tools/HCD.6.2:4). |
 | How do explanation, varied experience and participation combine in learning? | [Connected learning cases (HCD.Application:10)](https://fpf.tools/HCD.Application:10), covering language, partnered movement, a clerk's work and an engineering team. |
 | Why does a familiar movement fail? What can the performer feel and change, and what happens when they try? | [Model the bodily contribution to a movement (SOM.1)](https://fpf.tools/SOM.1). Suitable technique and physical conditions remain necessary. |
 
-Choose an entry by the work it will let you do. For example, a performance can settle whether to accept today’s result. To assign a person the next job, identify the actions they must take with the support they will have. To design practice, identify the action learners must perform, the choices entrusted to them and the conditions the work requires. A task with a fixed partner can be practised as given. If later work includes a change of partner or setting, establish what the learner must be able to adjust. When the result depends on several contributions, trace [how the participants’ actions work together (HCE.Reference:3)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference3---how-do-the-contributions-meet-in-a-whole-action).
+Choose an entry by the work it will let you do. For example, a performance can settle whether to accept today’s result. To assign a person the next job, identify the actions they must take with the support they will have. To design practice, follow a job of this kind from what starts it to the result someone will use. Check what those relying on it and the learner want to achieve. Try changing what a helper supplies. Find what the learner must notice, choose and do, and under which conditions. A task with a fixed partner can be practised as given. If later work includes a change of partner or setting, establish what the learner must be able to adjust. When the result depends on several contributions, trace [how the participants’ actions work together (HCE.Reference:3)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference3---how-do-the-contributions-meet-in-a-whole-action).
 
 For teaching, [check who has the expertise to choose tasks, recognise performance and offer a useful correction (HCE.Reference:4.2)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference42---connect-subject-expertise-learning-design-and-teaching). A course, completed exercise or another performer's output alone does not show the person's capability in later work.
 
-[The learner’s part as help changes (HCE.Reference:4.3)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference43---revise-the-professional-arrangement-when-the-learning-promise-changes). When help on the job changes, find out what the person will still have to decide. What can you give them now that brings the decision within reach while leaving it theirs? Who can cover the work until they are ready?
+[The learner’s part as help changes (HCE.Reference:4.3)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference43---revise-the-professional-arrangement-when-the-learning-promise-changes). When help on the job changes, find out what the person will still have to decide. If the learner must choose what to observe, give them the information they would have when making that choice, including any readings already available. Let them choose the next observation before showing what it would reveal. To practise interpreting observations they will receive on the job, give them the observations without the recommendation. Arrange qualified cover for any work due before they are ready.
 
 ## Frameworks in this Suite
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.390 |
-| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.089 |
+| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.507 |
+| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.095 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
 
@@ -46,7 +46,7 @@ The [Human Capability Engineering Architectural Reference](HUMAN-CAPABILITY-ENGI
 
 ## Capability and continuing development
 
-Successful work with external help may meet the immediate need without the person learning the helper's method. Learning a known method can also be a complete bounded result. Continuing development asks a further question: what new attainable problems and ways of further development does the acquired capability make available?
+Successful work with external help may meet the immediate need without the person learning the helper's method. Learning a known method can also be a complete bounded result. For continuing development, go back to a task that was beyond reach. Try the step that used to block it. A new skill can also open up work nobody had considered. Look for another use of what the person can now do and a chance to learn from that use.
 
 Use [Core's connected development method (C.40.OD)](https://fpf.tools/C.40.OD) for that wider undertaking and this Suite for its human mechanisms. The Reference distinguishes [the different results (HCE.Reference:1)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference1---what-is-being-changed-and-for-which-result).
 

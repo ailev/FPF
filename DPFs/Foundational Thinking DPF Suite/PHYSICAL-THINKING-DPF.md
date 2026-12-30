@@ -63,7 +63,7 @@ To cite this edition: Anatoly Levenchuk, *Physical Thinking DPF*, [FPF Library r
 
 Bring the physical question from your work. A useful answer may need a physical account, a consequence derived from it, and an observation that distinguishes what remains unresolved. The worked connections below show how one method's result becomes another's input, where an existing result lets you enter, and which changed condition sends you back.
 
-When you are to build the physical account, start with what the recipient will decide or explain. Trace each needed quantity to the body, region or exchange it describes and to the time it concerns. Try holding a proposed summary fixed while changing the arrangement or preparation. If the answer can change, keep the distinction responsible or bound its influence. For uses promised together, determine which observations must concern the same body or preparation and which require deliberately different preparations. Keep the shared history or the controlled difference on which their combined interpretation depends. Check that obtaining one observation still permits the others the work requires. A known law, record or bound may already settle the commissioned question.
+When you are to build the physical account, start with the prediction, measurement, explanation or decision the recipient needs. Trace each needed quantity to the body, region or exchange it describes and to the time it concerns. Try holding a proposed summary fixed while changing the arrangement or preparation. If the answer can change, keep the distinction responsible or bound its influence. For uses promised together, determine which observations must concern the same body or preparation and which require deliberately different preparations. Keep the shared history or the controlled difference on which their combined interpretation depends. Check that obtaining one observation still permits the others the work requires. A known law, record or bound may already settle the commissioned question.
 
 Use the Table of Contents and each pattern's title and Problem frame for other questions or direct help. The bodies explain their methods, prerequisites, examples and return conditions. Each case states the physical theory and mathematics it uses.
 
@@ -139,7 +139,7 @@ You may know a physical definition, solve a supplied equation or run a simulator
 
 Physical Thinking supplies methods for constructing and changing those connections. Its ten patterns constrain an unknown law, choose an effective description, construct evolution and collective behavior, develop similarity and analogues, make distinctions observable, compare rival accounts and derive physical limits. They are methods used across physical subjects. Particular material laws, devices and experimental techniques enter as the physical knowledge needed by an application.
 
-The reader may conduct an investigation, design a system, interpret a result, or work with specialists and AI. Begin with the consequence the work calls for. If it is still unclear, compare the preparation or input you have or could arrange with the response you observed or seek. Which bodies or fields could carry an influence from one to the other? What would you need to explain, predict or control along that path (PHY.5 §§4.1–4.2)? A useful outcome can be a possible construction, a conditional prediction, a bound, a failed physical premise or a next question whose answer would change the work.
+The reader may conduct an investigation, design a system, interpret a result, or work with specialists and AI. Begin with the consequence the work calls for. If it is still unclear, compare the preparation or input you have or could arrange with the response you observed or seek. From the place of preparation, follow possible transfers of momentum, energy, matter or a signal through contacts and fields. From an observed response, work backwards to what could have changed there. Look for a link whose presence or strength would change a prediction, an explanation or a way to control the response (PHY.5 §§4.1–4.2). A useful outcome can be a possible construction, a conditional prediction, a bound, a failed physical premise or a next question whose answer would change the work.
 
 You need to follow what the quantities represent and what the proposed physical laws assume, or obtain an explanation of the missing contribution. The mathematical preparation depends on the chosen method: a similarity calculation, a differential evolution and a quantum measurement use different constructions. Each pattern states the preparation for its own cases. Use a worked solution to follow how a physical premise enters the prediction. To see which steps a learner can perform in a changed situation, use an earlier attempt that shows this or set a new task if needed. To devise one, take a step in the physical reasoning and vary a condition it relies on. Examine the learner’s work with the help available to them (§5). To credit the learner with choosing the premises, check what the task and that help left open and how the learner made the choice.
 
@@ -210,7 +210,7 @@ Consider a body moving through a medium with positive speed v. The work needs to
 
 If the available travel distance is 0.6 m, the two accounts give different answers. At 0.8 m, both meet the clearance requirement within the two-law comparison. The initial measurement also admits a cubic resistance `D=k*v³` with `k=1 N·s³/m³`, giving `m*(1/v_1-1/v_0)/k=1 m` over this speed interval. The cubic law therefore rules out a 0.8 m guarantee over the full admitted class. A tighter class may support a positive guarantee when its added premises are warranted. Report the conditional distances when distance is the requested quantity. Neither of the two-law comparisons licenses extrapolation to zero speed or a new physical regime.
 
-**Expose the difference that matters.** At a maintained speed of 0.5 m/s the two candidate laws predict force magnitudes of 0.5 N and 0.25 N. An available calibrated force indication with error bounded by 0.02 N separates their ranges [0.48,0.52] and [0.23,0.27] N. A reading of 0.25 N excludes the linear candidate. If that comparison requires a new readout, PHY.9 supplies its construction. To answer the original clearance question over a wider class, work back from the distance integral over the whole speed interval. Other admissible laws can agree at both measured speeds and differ in between. A sufficient bound on the integral settles clearance throughout its domain. A suitable direct distance measurement can settle it for the observed run.
+**Expose the difference that matters.** Below the common calibration speed the linear prediction exceeds the quadratic one. In the stated units the gap is `v−v²=1/4−(v−1/2)²`, so the largest gap on this interval occurs at 0.5 m/s. At that maintained speed the linear and quadratic laws predict force magnitudes of 0.5 N and 0.25 N. An available calibrated force indication with error bounded by 0.02 N separates their ranges [0.48,0.52] and [0.23,0.27] N. A reading of 0.25 N excludes the linear candidate. If that comparison requires a new readout, PHY.9 supplies its construction. To answer the original clearance question over a wider class, work back from the distance integral over the whole speed interval. Other admissible laws can agree at both measured speeds and differ in between. A sufficient bound on the integral settles clearance throughout its domain. A suitable direct distance measurement can settle it for the observed run.
 
 The steady comparison can inform coasting only if the retained instantaneous-response and material premises cover both preparations. PHY.5 examines a consequential wake, relaxation time or other omitted state if that transfer is doubtful. A memory effect can require a different evolution rather than a new value of the old coefficient.
 
@@ -234,7 +234,7 @@ Several failures recur in the bodies:
 | An unsuccessful experiment is assigned to the subject law alone | Inspect the preparation, interaction and readout premises that also produced the prediction. |
 | Every uncertainty launches another experiment | Use a sufficient bound or conditional result; compare further inquiry with what it can change. |
 
-When asking a learner to choose a physical account, give them the intended use and the physical facts and limits they would have at work. Leave them to decide which participants to include, which differences to resolve and how the conclusion reaches that use. A worked derivation with a specified boundary and law can show how to apply them. Credit the choice when the work shows that the learner made it, including in an earlier case. To establish a change in that learner’s capability, compare with what the learner could do previously under comparable conditions of assistance. A laboratory may now obtain results through a newly available service even if the technician’s skill is the same. For a claim about the effect of training, ask how performance would have changed over the same period without it. Look for comparable work done without that training. How were people selected, what other practice or help did they have, and could those differences account for the observed change? Limit the claim to what the evidence supports (C.28 §4.16).
+When asking a learner to choose a physical account, give them the intended use and the physical facts and limits they would have at work. Leave them to decide which participants to include, which differences to resolve and how the conclusion reaches that use. A worked derivation with a specified boundary and law can show how to apply them. Credit the choice when the work shows that the learner made it, including in an earlier case. To establish a change in that learner’s capability, compare with what the learner could do previously under comparable conditions of assistance. A laboratory may now obtain results through a newly available service even if the technician’s skill is the same. For a claim about the effect of training, ask how performance would have changed over the same period without it. Look for comparable work done without that training. Use assignment records and earlier attempts to compare starting conditions. Trace later practice and help to their sources. Practice that the training itself enabled can be part of its effect. Independently added help could explain a gain even without the training. Limit the claim to what the evidence supports (C.28 §4.16).
 
 ## PHY.Reference:6 - Consequences and Architectural Rationale
 
@@ -317,7 +317,7 @@ Retain the status of the premises. A studied physical law, an idealization and a
 
 #### PHY.4:4.2 - Construct the transformation of the situation
 
-Describe what happens to every relevant participant and condition under the proposed change. If an apparatus is rotated, what happens to gravity, nearby surfaces, an applied field and its preparation? If two participants are exchanged, which material properties and connections move with them?
+To look for a symmetry, try interchanging two participants or carrying one direction or position into another. Look for anything in the surroundings or interactions that would favour one over the other. Apply the change to the participants, their interactions and the surroundings on which the prediction depends. If an apparatus is rotated, what happens to gravity, nearby surfaces, an applied field and its preparation? If two participants are exchanged, which material properties and connections move with them?
 
 Separate two comparisons:
 
@@ -396,7 +396,7 @@ Now the body is oriented or the environment has an aligned surface. Include its 
 
 A rotation fixing w can now change n. The earlier argument that fixed all inputs while rotating a perpendicular output component is no longer available.
 
-For example, one admissible linear resistive family is:
+To try a linear law, resolve w into its projection `(n dot w)*n` and the remaining perpendicular velocity. Try resistance coefficients `alpha+beta` along n and `alpha` across it. Adding the two opposing force contributions gives one possible family:
 
 `F(w,n)=-alpha*w-beta*(n dot w)*n`.
 
@@ -410,7 +410,7 @@ If n is fixed in the laboratory while only the body motion changes, retain that 
 
 Two identical chambers at the same temperature exchange one kind of particle through a symmetric passage. Let a and b be their concentrations. Let `J(a,b)` be the signed mean particle current. Count crossings from chamber 1 to chamber 2 positively and crossings from 2 to 1 negatively, then take the mean net rate. Assume this current depends on the two concentrations at that instant, with no additional passage state or directional bias from the surroundings.
 
-Keep the chamber labels and the positive counting direction fixed, and exchange the concentrations in the two preparations. Because the chambers and passage are symmetric and the surroundings supply no bias, this physical exchange predicts a reversed measured transfer rate:
+Keep the chamber labels and the positive counting direction fixed, and exchange the concentrations in the two preparations. Because the chambers and passage are symmetric and the surroundings supply no bias, the exchange reverses the predicted mean net rate in the fixed counting direction. A single count in a finite interval can still fluctuate.
 
 `J(b,a)=-J(a,b)`.
 
@@ -544,7 +544,7 @@ Follow the influence from preparation or input to the consequence. Identify what
 
 Obtain the governing physical relations at the detail needed for this comparison. A studied theory, measured response or working hypothesis can supply them; retain which of these is being used. PHY.4 helps constrain an unresolved law. MMP.11 constructs its remaining mathematical family.
 
-Derive characteristic sizes or rates from these relations and the proposed regime. Compare contributions to the same physical change. For time scales, compare relaxation with the fastest relevant forcing and with the interval of use. For spatial scales, compare a variation length with the scale of material structure or transport. An energy comparison may determine which states can be appreciably excited.
+For a balance, estimate how much the stored quantity must change and the rate an exchange could supply. Dividing the change by a nonzero rate gives a time scale to investigate. Use ranges or integrate the rate if it varies materially. Derive the other characteristic sizes or rates from the physical relations and regime. Compare contributions to the same physical change. For time scales, compare relaxation with the fastest relevant forcing and with the interval of use. For spatial scales, compare a variation length with the scale of material structure or transport. An energy comparison may determine which states can be appreciably excited.
 
 Inspect the coupled arrangement. A coupling can change a relaxation rate or create a collective mode. For a proposed rapidly adjusting state, ask whether small departures from its proposed response decay while the retained variables change. A response near loss of stability can become slow even though one component, considered alone, relaxes rapidly.
 
@@ -554,7 +554,7 @@ Scaling the equations as in PHY.1 can put these scales on a common basis. A narr
 
 Select the variables and interactions needed by the consequence. They may describe individual participants or collective quantities such as a displacement field, concentration or slowly changing amplitude.
 
-For a part that adjusts rapidly, first determine what it adjusts *to*. Substitute that response into its coupling with the retained part. The resulting force, constraint or transport remains in the effective account. In the motor example, eliminating rapidly changing current retains its effect on torque and damping.
+For a rapidly adjusting part, first determine what it adjusts to. To try a steady response, hold the slower inputs fixed and solve for a response with no further change in the fast variable. Perturb that response in the fast equation and check whether the departure decays. Then check how closely it can be followed as the slower inputs vary (§4.4). Substitute that response into its coupling with the retained part. The resulting force, constraint or transport remains in the effective account. In the motor example, eliminating rapidly changing current retains its effect on torque and damping.
 
 For a collection of unresolved processes, determine which of their effects remain:
 
@@ -639,7 +639,7 @@ For the stated values, this speed-departure bound at 0.05 s is about 0.026064 ra
 
 #### PHY.5:5.2 - Decide when a chain can be treated as a continuous medium
 
-A physicist deciding how much spatial detail a model must keep starts from the observable. Which wave patterns will the apparatus excite, and how accurately must the model predict the motion of a crest or the travel of a narrow wave packet whose distortion still permits tracking its envelope at the group speed? Compare the predictions of the discrete and continuous models across the relevant wavelengths. Use the reference speed specified for the error allowance. The following chain gives different corrections for crest and packet speeds even though the continuous model gives them the same value.
+A physicist deciding how much spatial detail a model must keep starts from the observable. Use the drive and preparation, or a measured displacement profile, to estimate the wavelengths present. Trace what the detector follows. A crest calls for phase speed. Tracking the envelope of a narrow packet with sufficiently little distortion calls for group speed. Use the accuracy needed for that observation. Compare the predictions of the discrete and continuous models across the relevant wavelengths. Use the reference speed specified for the error allowance. The following chain gives different corrections for crest and packet speeds even though the continuous model gives them the same value.
 
 Consider an infinite ideal one-dimensional chain with identical masses m, spacing a and linear springs of stiffness kappa. Each mass moves a small distance u_j from its reference position. The balance is
 
@@ -719,7 +719,7 @@ MMP.9 supplies the method for mathematical elimination; PHY.1 uses an effective 
 
 [Celani, Bo, Eichhorn and Aurell](https://arxiv.org/abs/1206.1742) (2012) provide the observable-specific counterexample used in :5.3. Adopt the comparison of the physical result before and after the limit. Their thermal-gradient result qualifies an otherwise successful position reduction; it does not rule out overdamped modeling for the position questions it answers.
 
-The synthesis combines controlled omission, retained coupling and use-specific comparison. It favors the least costly description that supplies the needed consequence under the established physical conditions. Memory kernels, white-noise diffusion and a fully resolved model are alternative constructions with different requirements, selected by the question.
+The synthesis combines controlled omission, retained coupling and use-specific comparison. It favors the least costly description that supplies the needed consequence under the established physical conditions. To compare a memory kernel, a white-noise diffusion and a fully resolved model, trace how earlier motion and unresolved fluctuations affect the quantity sought over the observation interval. Check which descriptions retain those effects accurately enough with the available data.
 
 ### PHY.5:12 - Relations
 
@@ -798,7 +798,7 @@ Identify which terms remain undetermined. A momentum balance may need forces; a 
 
 For each unresolved interaction that affects the answer, state how its response depends on the physical conditions. Use an applicable theory, an established material response, an available measurement or a stated working hypothesis. PHY.4 helps constrain a law whose form is unknown; MMP.11 helps represent its remaining freedom.
 
-Recover the conditions under which the relation is used. Does it describe the current state, dependence on earlier states, a spatial gradient, an average response or fluctuations? Does it assume a settled contact, a constant material parameter or a particular preparation? Supply the configuration relations needed to connect that response to the retained variables.
+Trace the relation to its derivation or measurement. Compare what was varied, held fixed and averaged with the intended preparation. Check for omitted history or gradients, changes in material properties and fluctuations that averaging can hide. A law measured after contact settles may miss the initial response. Supply the configuration relations needed to connect that response to the retained variables.
 
 Keep physical restrictions that the chosen description relies on. A passive damping law transfers mechanical energy into other forms; it does not destroy total energy. If that heating changes the response during the intended use, include the resulting dependence. A fitted or learned response can also supply a relation, but its construction or other evidence must establish the physical restrictions it respects and the range in which it can be used.
 
@@ -808,7 +808,7 @@ When several physically plausible laws remain, derive what each changes in the r
 
 State what a connection makes common and what it transfers. Match quantities, units, frames and orientations at that connection. Equal values require a physical reason: two locations in contact can still have a finite resistance or an intervening store. If the connection has its own consequential dynamics, describe those dynamics.
 
-Combine the part balances through the common transfer. Transfers internal to the combined boundary cancel when they describe the same exchange over the same interval. Retain conversions between quantities and energy forms. For an energetic connection, derive its power expression from the physical variables; variable names such as *potential* and *flow* alone do not establish their product as power.
+Combine the part balances through the common transfer. Transfers internal to the combined boundary cancel when they describe the same exchange over the same interval. Retain conversions between quantities and energy forms. To find the power at one connection, identify the energy transferred there during a short interval. If you use the change in stored energy, account for the other transfers and conversions in that balance. Choose a positive direction. Divide the signed transfer there by the duration to get average power. For instantaneous power take the limit as the duration tends to zero, where that limit exists. For the capacitor in §5.3 differentiating `C*v^2/2` at constant C gives `v*(C*v')`, voltage times current into storage. Names such as *potential* and *flow* alone do not establish their product as power.
 
 Keep the equations as simultaneous relations while constructing the physical account. They can include derivatives, algebraic constraints, spatial dependence or statistical response. In a differential-algebraic description, some relations constrain values while others describe change. Which variable is solved for is a later mathematical or computational choice; changing that order need not change the physical interaction.
 
@@ -816,7 +816,7 @@ Eliminate a variable only while retaining the relation or reconstruction needed 
 
 #### PHY.6:4.5 - Make the preparation compatible with the connected account
 
-Supply the independent initial, boundary and driving conditions needed by the requested evolution. Substitute the proposed preparation into the connected relations. Solve for dependent initial values and reactions. Preserve the difference between a physical initial condition and a numerical starting guess.
+Trace the preparation up to the chosen starting instant. Separate what was set before connection from what the supports and drive impose at that instant and afterwards. From these facts propose the independent initial, boundary and driving conditions needed for the evolution. Substitute the proposed preparation into the connected relations. Solve for dependent initial values and reactions. Preserve the difference between a physical initial condition and a numerical starting guess.
 
 For a twice differentiable motion, differentiate a continuing smooth position constraint along the motion to obtain necessary conditions on velocity and acceleration. Where differentiation loses restrictions, use a regular form of the constraint or check admissible motions directly. Solve these with the balances for the initial motion and reactions. An electrical connection can constrain initial potentials. A spatial description needs boundary conditions appropriate to its transport and response. Determine which conditions can be chosen freely and which follow from the others.
 
@@ -1028,7 +1028,7 @@ These choices can change the resulting motion. A missing velocity-dependent inte
 
 State the consequence needed and the physical situation it concerns. Choose the retained participants, interactions and regime. PHY.5 helps decide which physical detail matters.
 
-Recover an applicable variational principle from the physical theory, or propose one with a stated physical basis and conditional use. Identify what it assigns to a history and what property the realized history is required to have. A stationary action, minimum energy at equilibrium and a dissipative variational rule impose different conditions. Select the one appropriate to the question.
+Recover an applicable variational principle from the physical theory, or propose one with a stated physical basis and conditional use. Identify what it assigns to a history and what property the realized history is required to have. A stationary action, minimum energy at equilibrium and a dissipative variational rule impose different conditions. Try to move a retained part in a way its supports allow. Trace which forces would act and what energy could pass to the surroundings. Compare these contributions with those the principle includes. A test for a resting configuration can leave the response to a sudden release entirely open.
 
 For a smooth classical configuration history `q(t)`, a common form is
 
@@ -1040,7 +1040,7 @@ If the action or its physical grounds are missing, identify the interaction or a
 
 #### PHY.7:4.2 - Construct the histories and their action
 
-Choose coordinates or fields that represent the retained physical configuration. State how they recover the physical quantities needed by the question. Include the time dependence of that recovery: for a position `r=F(q,t)`, velocity is `r_dot=F_q*qdot+F_t`. The second term describes motion of the chosen mapping, such as a moving support.
+Try varying one position or orientation at a time, moving the connected parts as the constraints require. Use the settings you can vary independently as candidate coordinates. Try to reconstruct the configuration from them, including any choice between branches. For a distributed system try a field of local values. State how they recover the physical quantities needed by the question. Include the time dependence of that recovery: for a position `r=F(q,t)`, velocity is `r_dot=F_q*qdot+F_t`. The second term describes motion of the chosen mapping, such as a moving support.
 
 For a classical mechanical description with the appropriate conservative interactions, construct kinetic energy from those velocities and potential energy from the interactions, then use `L=T-V`. Check the interaction rather than infer this form from the word *energy*. A velocity-dependent coupling, a dissipative interaction or an eliminated environment can require another term or another principle.
 
@@ -1108,7 +1108,7 @@ Varying theta with fixed temporal endpoints gives
 
 `m*l^2*theta_ddot+m*g*l*sin(theta)=0`.
 
-For `l=1 m`, `g=10 m/s^2` and initial `theta=pi/6`, the angular acceleration is `-5 rad/s^2`. The radial reaction need not be solved to obtain that consequence. It can be recovered from the physical acceleration if a later question concerns the rod load.
+For `l=1 m`, `g=10 m/s^2` and initial `theta=pi/6`, the angular acceleration is `-5 rad/s^2`. The radial reaction need not be solved to obtain that consequence. For the rod load project the force balance towards the pivot. Gravity contributes `-m*g*cos(theta)`, so the inward force from the rod must be `m*l*theta_dot^2+m*g*cos(theta)`. We still need the speed at that angle.
 
 **Changed support.** Prescribe a horizontal pivot position X(t). The physical position becomes `x=X(t)+l*sin(theta)` while y is unchanged. Differentiating the complete position gives
 
@@ -1311,7 +1311,7 @@ Retain correlations while forming collective quantities. For a finite collection
 
 `Var(sum_i X_i) = sum_i Var(X_i) + 2 sum_(i<j) Cov(X_i,X_j)`.
 
-Linearity of the mean needs no independence assumption. The variance equals the sum of individual variances when the total covariance contribution, `2 sum_(i<j) Cov(X_i,X_j)`, is zero. Pairwise zero covariance is sufficient, and independence is a stronger sufficient condition. Retain the dependence supplied by the physical arrangement.
+Linearity of the mean needs no independence assumption. The variance equals the sum of individual variances when the total covariance contribution, `2 sum_(i<j) Cov(X_i,X_j)`, is zero. Pairwise zero covariance is sufficient, and independence is a stronger sufficient condition. Trace how the units were prepared together. If they share a fluctuating input, first combine their responses at a given input, then average the resulting law over that input. Drawing the input afresh for each unit can lose the shared fluctuation.
 
 A mean may be all that the question needs. When excursions matter, derive a relevant variance, tail probability or bound. Preserve units and the normalization used for comparison: the variance of a total and that of a per-constituent average differ by the square of the constituent count.
 
@@ -1333,7 +1333,7 @@ Decide whether a finite system and the requested observable permit the limiting 
 
 An ensemble mean at time t and a time average along one history answer different questions. To use the latter as an estimate of the former, examine the relevant dynamics, preparation and observation duration.
 
-Derive or obtain a relaxation or correlation time for the selected observable. Compare it with the duration available and with any external drive. A stationary distribution can exist while equilibration is too slow for the experiment. An invariant portion of state space can preserve dependence on the initial preparation. A theorem about an infinite-time average supplies no finite settling time by itself.
+Use a known relaxation or correlation time for this observable where it applies. To estimate a settling time, follow the observable from the allowed preparations under the same drive. Use the evolution law to find a time after which the response stays within the specified tolerance for the rest of the observation interval, if such a time exists. For stationary fluctuations, estimate the covariance below from pairs of readings at different time lags or obtain it from the model. Compare the time over which departures or correlations persist with the available duration and the time scale of the drive. Finite records can leave slower changes unresolved. A stationary distribution can exist while equilibration is too slow for the experiment. An invariant portion of state space can preserve dependence on the initial preparation. A theorem about an infinite-time average supplies no finite settling time by itself.
 
 For a stationary scalar process A(t) with covariance C(tau)=Cov(A(t),A(t+tau)), the variance of its average over duration T is
 
@@ -1351,7 +1351,7 @@ A Monte Carlo sampler can deliberately use artificial transitions to obtain a di
 
 Make the comparison needed for the finding or decision, including any comparison the assignment requires. A small case can reveal a lost correlation. An available observation can distinguish two preparations. A changed observation interval can expose an invalid equilibrium approximation. Retain a sufficient conditional answer when further evidence would not justify its cost; C.11.DUA governs that choice.
 
-Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. The next question may concern controlling fluctuations, constructing a different preparation or choosing a more informative observable.
+Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. To choose a more informative measurement, work back through the calculation of the observed probabilities. Vary a feature of the preparation and check how that could change the answer to the physical question. Look for two preparations that call for different answers yet are difficult to distinguish in the available trials. They may even give identical probabilities for every recorded outcome. Trace how the readout hides or weakens the difference. Try changing the interaction or readout where this happens (PHY.9 §§4.1–4.2). Compare the resulting probabilities for the two preparations. If these differ, work out what repeated trials can establish with the available detectors (§5.2, PHY.9 §4.2). The next task can also be to control fluctuations or to prepare the system differently.
 
 ### PHY.8:5 - Archetypal Grounding
 
@@ -1371,7 +1371,7 @@ Under the stated independence approximation, the count K is binomial:
 
 `P(K=k) = choose(400,k) (1/4)^k (3/4)^(400-k)`.
 
-It has mean 100 and variance 75, giving a standard deviation about 8.66 units. If the receiving requirement is that the count differs from 100 by less than 50 in at least 96% of preparations, Chebyshev gives `P(|K-100|>=50)<=75/2500=0.03`. The bound guarantees at least 97% within the specified range, enough for this decision.
+It has mean 100 and variance 75, giving a standard deviation about 8.66 units. If the aim is a probability of at least 0.96 that the count in a preparation drawn under this model differs from 100 by less than 50, Chebyshev gives `P(|K-100|>=50)<=75/2500=0.03`. The probability in the model is at least 0.97. A particular finite series can have a smaller fraction in range. To establish the probability bound of 0.96 for the device, cover the effects of the approximations too. A bound of one percentage point on the resulting increase in failure probability would suffice.
 
 Now suppose the excited energy has three distinguishable states at the same Delta, with the same equilibrium and independence premises. Their total weight is three times larger. The excited probability becomes 1/2, the mean count 200 and the variance 100. The energy gap alone no longer supplies the previous count.
 
@@ -1395,7 +1395,7 @@ A readout designed only from the individual mean would predict the same zero sig
 
 Now retain the paired preparation but read only one spin from each pair. The sum of those fifty outcomes has variance 50, because different pairs were prepared independently. The zero-variance conclusion applied to a complete-pair sum, not to an arbitrary selected subset.
 
-This calculation uses joint states and a stated measurement. Common-axis anticorrelation alone would also be compatible with other preparations; it does not identify the singlet uniquely. Recovering entanglement would require a different question and suitable measurements. Detector errors or correlations between pairs would change the recording law or the preparation premise.
+**Could we have inferred the singlet from those pairs of opposite signs along z?** The probabilities in the z basis come from squared magnitudes. Changing the relative sign leaves them unchanged. Try the plus sign in the pair state above. Both states give opposite signs along z. To reveal the difference, seek an outcome to which both terms contribute amplitudes. If you can turn both analysers, try measuring both spins along x on freshly prepared pairs. With aligned axes the positive x state is `(|up>+|down>)/sqrt(2)`. The amplitude for two positive results is `(1 ± 1)/(2 sqrt(2))`. The two terms add for the plus state and cancel for the singlet. Expanding the other outcomes gives equal signs for the plus state and opposite signs for the singlet. Each plus-state pair then contributes +2 or −2 with equal probability, each singlet zero. For fifty independent pairs the respective variances of the new sum are `50 × 4 = 200` and zero. This distinguishes the two ideal predictions. Establishing entanglement against a wider set of alternatives takes its own argument. Detector errors or correlations between pairs would change the recording law or the preparation premise.
 
 #### PHY.8:5.3 - Derive transport from persistent microscopic motion
 
@@ -1480,7 +1480,7 @@ Compare the excited-count question in :5.1. A physically appropriate equilibrium
 
 [Korbel and colleagues, *Quo vadis, stochastic thermodynamics?*](https://arxiv.org/abs/2604.26601), 2026, examines hidden variables, memory and limits of thermodynamic interpretation. Sections II and V matter here: a reduced stochastic description may retain memory, and observable irreversibility does not automatically determine physical dissipation. Use a physical energetic account for a heat claim. For the transport question in :5.3, the density-current account and its diffusion reduction answer the same late-time mean-square question; the current adds useful content when the early response is required. A larger microscopic simulation would cost more without improving the analytic comparison for this observable.
 
-The examples give predictions from specified preparations and models. To use a prediction as evidence that a particular device meets its requirement, establish that the preparation, dynamics and readout apply to that device. More demanding equilibrium, quantum or driven-system questions can require specialized physical and mathematical results. Their use retains the preparation, observable and time conditions that make the result transferable.
+The examples give predictions from specified preparations and models. To use a prediction for a particular device, identify the quantity and range of use that matter to the recipient. Establish that the preparation, dynamics and readout apply to that device. Carry the uncertainty through to any comparison with a limit (§5.1). For example, [Bernien et al. (2013), pp. 86–89, Figs. 1 and 3](https://qutech.nl/wp-content/uploads/2017/03/Heralded-entanglement-between-solid-state-qubits-separated-by-three-metres.pdf#page=4) grouped trials by whether the same or different photon detectors fired in the two rounds. The same detector in both rounds indicated the plus state and different detectors the minus state. The spin measurements supplied a separate check. Both groups favoured opposite spin readouts in Z. With microwave rotations for X readout on both qubits, the plus group favoured equal signs and the minus group opposite signs. The two arrows there denote the 0 and −1 sublevels of a spin-1 system. The comparison of correlations in §5.2 carries over to those two levels with the corresponding controls. Converting those arrows into angular momenta by the spin-½ formula in that example would be wrong. The fifty pairs and ideal variances are our calculation. More demanding equilibrium, quantum or driven-system questions can require specialized physical and mathematical results. Their use retains the preparation, observable and time conditions that make the result transferable.
 
 ### PHY.8:12 - Relations
 
@@ -1535,7 +1535,7 @@ The difficulty is constructing the conditions of a useful comparison. A familiar
 
 #### PHY.1:4.1 - Choose the physical result and the proposed change
 
-Name the original arrangement and the comparison arrangement. Say what each does and what the comparison is intended to reveal. Distinguish a proposed experiment from an observed one.
+Describe the original arrangement and any proposed comparison. If you need to devise one, take a practical limit on what you can build or observe. Try changing a scale in the original arrangement to meet it. For example, try fitting the part carrying the effect of interest into the space on the test bench. Use §§4.2–4.5 to find which other changes this would require. Say what each does and what the comparison is intended to reveal. Distinguish a proposed experiment from an observed one.
 
 Specify the result at the detail needed for its use: total extension under a load, the location of a maximum, a response after a stated duration, or a distribution of repeated outcomes. Include the location, interval and preparation when they affect that result. A request for average deformation differs from a request for deformation at every point.
 
@@ -1555,7 +1555,7 @@ Bring the preparation into the same account. Geometry, contacts, constraints and
 
 #### PHY.1:4.3 - Express the comparison through meaningful scales
 
-Choose reference quantities from the physical question. A reference length might be a gap rather than the total apparatus length; a response time might be compared with the duration of forcing. Explain that choice in the working terms.
+Choose reference quantities for the effects that matter to the comparison. For a varying field, estimate how far apart two points must be for its value to change appreciably, or how long the change takes at one point. Keep distinct scales if the answer depends on both a rapid change and a slow one. A gap may set the length scale even in a large apparatus. Compare the response time with the duration of forcing where that comparison matters. Explain that choice in the working terms.
 
 For a quantity q, choose a positive reference magnitude Q with the same units and write `q=Q*q_hat`. The number q_hat is its value in that scale. When the law concerns a difference from a reference q0, use `q=q0+Q*q_hat` and carry q0 through the substitution. This matters, for example, when an absolute pressure and a pressure difference enter different relations.
 
@@ -1589,7 +1589,7 @@ Use an existing result when it resolves the mismatch at the required strength. A
 
 #### PHY.1:4.6 - Use the comparison and follow a changed question
 
-Translate the obtained result into the original quantity, position and time. State the physical conditions on which that translation depends. A short derivation can supply the whole explanation; give another contributor the settings, correspondence and any unresolved premises their use depends on.
+Translate only the result the comparison supports. For a matched field, locate the required point and instant in the original scales (§4.3). Use the same scaled coordinates to locate the corresponding reading in the comparison. Convert that reading to its scaled value and apply the original reference magnitude and offset to recover the required quantity. State the physical conditions on which that translation depends. A short derivation can supply the whole explanation; give another contributor the settings, correspondence and any unresolved premises their use depends on.
 
 If a material experiment performs the comparison, include the effects of preparing, driving and reading it where they affect the inference. C.29.3 supplies this connection when the physical evolution performs a computation. A numerical solution has its own discretization and calculation errors under C.29.2. Keep those errors separate from a changed physical mechanism.
 
@@ -1748,7 +1748,7 @@ Use this pattern when you want to understand or investigate a physical situation
 
 Here the **target** is the situation about which you want to learn. The **source** is the physical arrangement whose behavior supplies the analogy. The source may first be a thought construction: interacting bodies, material, fields or devices whose behavior can be reasoned about. It can then be expressed mathematically, simulated or built, according to the contribution the work needs.
 
-Start with one target behavior and ask what physical interaction could produce it in a source. If two target parts affect one another, for example, ask what connection in the proposed source transmits that influence. The first result is a source construction, a consequence obtained from it, and an account of what that consequence permits you to infer or try in the target.
+Pick one change in the target. Trace what must move, accumulate or pass between parts to produce it. Look for a familiar process that could do that work in the source (§4.2). The first result is a source construction, a consequence obtained from it, and an account of what that consequence permits you to infer or try in the target.
 
 You need the physical laws and the mathematical or qualitative reasoning the proposed construction requires. You can supply these contributions or use applicable results from other sources. A ready analogue with a sufficient explanation of its use can be used directly. PHY.1 helps when the remaining difficulty is constructing conditions for a change of scale. C.29.1 helps when the physical constructions are available and the unresolved work is the correspondence between their mathematical descriptions.
 
@@ -1782,7 +1782,7 @@ Keep the first construction as small as that question permits. For a question ab
 
 #### PHY.2:4.2 - Propose mechanisms by the physical effect they supply
 
-Ask which physical effects the source must supply. It might, for example, retain or transfer a quantity, oppose or amplify a response, or constrain a motion. Then choose physical processes that can perform those contributions under known laws.
+Trace how the target responds to a change of input. If the response persists after the input stops, try a process that stores something or sustains motion. If changing one part affects another, try a transfer or a shared constraint. In a known balance, pair the changing quantity in the target with one in a familiar law. Pair their rates of change next. Use the signs and units to work out what could supply, oppose or amplify the change.
 
 **What must the connection do?** Express the target law in the proposed source quantities, including the conversion of time. Substitute the contributions already realised. In a balance, move them to the other side to expose the missing term. Recover its required signs and sizes at both ends of the connection. If the term depends on earlier motion, derive how it must change and what initial value it needs. Which available process stores such a quantity and changes it in response to those inputs? Substitute its law back into both balances. Matching one end can leave an unintended load on the other.
 
@@ -1818,13 +1818,13 @@ Manipulate the source according to its proposed laws. Start with a small input, 
 
 Trace the obtained consequence back through its physical and mathematical premises. A computation can determine a property of the proposed source model. Interpreting an apparatus reading adds the account of the apparatus. Applying either result to a physical target adds the target correspondence and the physical premises used there. An existing explanation can supply the required premises.
 
-If the target mechanism remains proposed, use the result as a consequence of that hypothesis. Ask what change would make competing mechanisms disagree. This can reveal a useful intervention, a different observation interval or a parameter relation to examine. MMP.7 helps when the proposed distinction must be expressed through recorded data; C.11.DUA determines whether obtaining that distinction is worth the effort.
+If the target mechanism remains proposed, use the result as a consequence of that hypothesis. If you need to distinguish competing mechanisms, trace how each could produce the response. Try varying an input on which the responses depend differently, or compare them before a delayed step can act (PHY.10 §4.2). Work out the consequences for each mechanism. This can reveal a useful intervention, a different observation interval or a parameter relation to examine. MMP.7 helps when the proposed distinction must be expressed through recorded data; C.11.DUA determines whether obtaining that distinction is worth the effort.
 
 Different sources can contribute complementary results. One may expose an invariant or a bound, another the effect of noise or a difficult regime. Compare them for the usefulness, range and cost of the required contribution. C.18 §4.4 checks which candidates are non-dominated under the declared comparison. Use G.5 to state whether the retained members are alternatives for later choice or all included for a named use. E.23 supports repeated improvement when a stated evaluation can judge the changed source.
 
 #### PHY.2:4.6 - Return to the target and change the useful part
 
-Use the result in the target work: choose a preparation, interpret an observation, propose a mechanism, reject a construction, or change the design of an experiment. Explain the physical route that makes the result relevant. EXD.3, in Explanation Design DPF, helps coordinate the words, diagram and equations another participant needs to recover that reasoning. C.2.8 characterizes the structure a recipient can extract with their available preparation and effort.
+Use the result in the target work: choose a preparation, interpret an observation, propose a mechanism, reject a construction, or change the design of an experiment. Explain the physical route that makes the result relevant. EXD.3, in Explanation Design DPF, helps coordinate the words, diagram and equations another participant needs to recover that reasoning. If you need to establish which relations a reader can recover from the explanation with the preparation, access and time available, use C.2.8. For instance, let a colleague set up the source after a change in the target preparation. Check how they derived the settings and which parts of the explanation they used.
 
 When a consequence fails or the question changes, locate the affected connection. Did the chosen source law fail, did connection change the source behavior, did computation or observation distort the result, or did the target correspondence omit an important difference? B.5.MPC.R supports this diagnosis. Revise the physical mechanism, state, preparation or correspondence that the failure implicates and retain the contributions that still work.
 
@@ -1922,7 +1922,7 @@ A familiar source can be easier to imagine than a suitable one. Follow the behav
 
 ### PHY.2:9 - Consequences
 
-The method can create a useful source where retrieval of a ready analogy fails. Construction exposes missing interactions, incompatible physical requirements and consequences that were difficult to see in the target. Those discoveries can refine both the source and the question.
+The method can create a useful source where retrieval of a ready analogy fails. Construction exposes missing interactions, effects that the proposed connections cannot produce together and consequences that were difficult to see in the target. Those discoveries can refine both the source and the question.
 
 Its cost is reasoning about two physical situations and their connection. An elaborate apparatus or simulation can be unnecessary when a short construction answers the question. The source can also become misleading if its convenient mechanism is carried into the target beyond the inference it supports.
 
@@ -2001,7 +2001,7 @@ The difficulty is to construct a physical comparison that exposes the wanted dif
 
 #### PHY.9:4.1 - Specify the physical distinction and conditions
 
-Name two physical possibilities that the work needs to distinguish, or a quantity range within which an estimate is needed. State where and when the property is sought. A pressure before connecting a probe and the pressure maintained during readout can be different targets.
+Start with the physical possibilities the work needs to distinguish. If the distinction is still open, follow the intended use of the reading. Try the range of physical states still possible when the reading will be used. Trace how a change of state would affect the next operation. If the conclusion, its grounds or the choice changes, compare states on either side of the change. A bound covering the whole range may already settle the question. For an estimate requested in its own right, start from the specified range and precision. State where and when the property is sought. A pressure before connecting a probe and the pressure maintained during readout can be different targets.
 
 Choose the needed consequence. Detecting a change, estimating a value and deciding which side of a limit applies place different demands on the same arrangement. C.16 provides the characteristic and scale; C.16.IR determines what a given indication can resolve.
 
@@ -2011,7 +2011,7 @@ Include the conditions the work permits you to change. A prepared reference, imp
 
 Change the sought property in the physical account. Which interaction would then transfer a different amount, change a transition or alter the motion of something you can observe? Follow that dependence through the coupled equations. If the same property also enters the opposing effect, substitute both dependences before selecting the probe. When they cancel, look for a source you can impose independently on one side of the balance. PHY.4 can constrain an unknown law. PHY.6 or PHY.7 can construct the relevant physical evolution.
 
-For a proposed arrangement, ask what differs in the complete predicted record, including reference readings, between the selected physical possibilities under the same preparation. Reject an arrangement whose whole record is insensitive for this question even if it uses a well-established effect. When another available arrangement could change the choice, compare the distinctions it can resolve and the resources it requires. The falling-body case in :5.1 shows why the occurrence of a quantity in one equation is insufficient.
+For a proposed arrangement, ask what differs in the complete predicted record, including reference readings, between the selected physical possibilities. Keep the measurement procedure fixed across the comparison. Change the subject’s preparation when that is the difference you seek to detect. Reject an arrangement whose whole record is insensitive for this question even if it uses a well-established effect. Find the step at which the distinction disappears. If an interaction leaves a difference that the detector misses, look for a controlled operation that converts it into a change the detector can register (§5.3). If even the probe state carries no observable difference, try changing the preparation or interaction. When another available arrangement could change the choice, compare the distinctions it can resolve and the resources it requires. The falling-body case in :5.1 shows why the occurrence of a quantity in one equation is insufficient.
 
 Identify what supplies a reference. A known imposed quantity, a second preparation or a stable response can make the comparison interpretable. State the physical relation that allows the reference to be transported into this measurement. Numerical labels on two devices do not establish that relation.
 
@@ -2033,7 +2033,7 @@ A reference can also select which part of a response is read. A phase-sensitive 
 
 Construct the coupled subject-probe account for the duration that matters. Determine whether connecting the probe changes the sought quantity, changes only another quantity, or leaves its relevant value effectively unchanged. Use the physical coupling rather than a universal claim that measurement must disturb the target.
 
-If the wanted value precedes coupling, derive how it can be recovered from the disturbed response, or change the arrangement to reduce the consequential disturbance. Keep uncertainty in that recovery. When correction is poorly determined, a different interaction or a conditional range can be more useful than more decimal places.
+If the wanted value precedes coupling, start the coupled evolution from each possible earlier state. For a reading in hand, retain the starting values consistent with the record, what is known about the settings used and the allowed errors. When designing the measurement, try to find two starting values that would need to be distinguished but could yield the same record with the proposed settings. For random readings compare how likely the same record would be at the two starting values (§4.5). If the remaining range of possible starting values is too wide for the intended use, try reducing the disturbance or measuring the exchange with the probe. Keep uncertainty in that recovery. When correction is poorly determined, a different interaction or a conditional range can be more useful than more decimal places.
 
 Compare the retained effect with the allowed error or decision margin. Loading, finite response time and backaction matter through their consequences for this question. PHY.5 helps justify an approximation.
 
@@ -2051,7 +2051,7 @@ When the order asks for several results from one preparation, determine which ob
 
 #### PHY.9:4.6 - Obtain a first result and revise the physical arrangement
 
-Work an admissible preparation through to its predicted readout and interpretation. This can establish possible operation and reveal a missing contribution before an instrument is built. For a reading already received, consider the states compatible with that reading and the other information the recipient has. A decision can be justified when it is acceptable in all those states. For an instrument promised to support decisions over a range, establish a usable rule for every readout possible in that range. Different readouts may call for different decisions. One ambiguous readout can defeat a guarantee while leaving another readout decisive. For an error-probability requirement, use the appropriate record laws and error criterion. Return the supported resolution and its range.
+Work an admissible preparation through to its predicted readout and interpretation. This can establish possible operation and reveal a missing contribution before an instrument is built. For a reading already received, consider the states compatible with it and the recipient’s other information. For a decision, group the possible states by the readings and other information the recipient can have by the time of the choice. Allow for a late or missing reading when either is possible. For a guarantee, an action chosen on that information must work in every state still possible given that information. To promise such a choice across the range, give one feasible rule for choosing from the information available in time, including what to do if a reading can fail to arrive. Different readouts may call for different decisions. One ambiguous readout can defeat a guarantee while leaving another readout decisive. For a limit on the probability of error, establish which preparations it covers and whether it applies to each or to an average. Trace how each preparation gives rise to possible readings, including any failure to report. For an average, sum or integrate the conditional error probabilities with the weights of the specified distribution of preparations. If the mix is uncertain, check whether the conclusion holds across the possible mixes. Seek tighter frequency bounds where the answer still depends on them. Use the resulting probabilities or bounds to test the proposed rule on the stated terms (MMP.8 §4.3). Return the supported resolution and its range.
 
 Change a condition that could defeat the intended use. Check the shared premise of a subtraction, the range of an inverse, the time available for a response or the disturbance caused by the probe. Return to the smallest implicated part of the arrangement.
 
@@ -2115,7 +2115,7 @@ where gamma is a known coupling coefficient and sigma_z has eigenvalues +1 and -
 
 Prepare |0>. Evolution multiplies it by a global phase; measurements of this state cannot reveal that phase. Increasing t alone does not create a readable field dependence.
 
-Instead prepare `|+>=(|0>+|1>)/sqrt(2)`. Evolution produces a relative phase `phi=gamma B t`. Reading sigma_z still gives equal probabilities and is uninformative about phi. A controlled rotation before detection permits a sigma_x or sigma_y measurement. The model predicts means cos(phi) and sin(phi). Together their exact values determine phase modulo 2 pi. Repeated preparations give a finite series of outcomes for each readout from which those means can be estimated.
+To make a relative phase, include both components. By the two eigenvalues, their phases evolve at different rates when the coupling to the field is nonzero. Try equal amplitudes by preparing `|+>=(|0>+|1>)/sqrt(2)`. Evolution produces a relative phase `phi=gamma B t`. Reading sigma_z still gives equal probabilities and is uninformative about phi. To make the phase affect a probability, combine the two amplitudes before squaring their magnitude. Projecting onto `|+>` gives the probability `|1 + exp(i phi)|²/4 = (1 + cos(phi))/2`. A calibrated rotation before detection can implement this sigma_x measurement. To distinguish phases with opposite sines and the same cosine, shift the readout reference by a quarter turn. Use the positive eigenstate `(|0>+i|1>)/sqrt(2)` for a sigma_y measurement on another preparation. The two means are cos(phi) and sin(phi). Together their exact values determine phase modulo 2 pi. Repeated preparations give a finite series of outcomes for each readout from which those means can be estimated.
 
 For gamma=1 rad/(s·field-unit), t=1 s and B=pi/3 field-units, the ideal means are 1/2 and sqrt(3)/2. They select phi=pi/3 modulo 2 pi. On the supplied range `-pi < gamma B t <= pi` those ideal responses identify a unique field. A finite run can give the same outcome sequence at nearby field values in that range. For a conclusion about the measured field, infer the supported precision or uncertainty from the outcomes and their sampling law.
 
@@ -2262,7 +2262,7 @@ If intervention on the subject is unavailable, look for an accessible physical c
 
 #### PHY.10:4.3 - Construct the experiment that can realize the contrast
 
-Translate the mathematical change into physical preparation and operation. For a controlled change, establish how the input will be imposed. For a naturally occurring contrast, establish how to recognize the relevant conditions and obtain a comparable observation. In either case identify the required preparation or background and the observable response. Include timing when a transient, memory or change of state is decisive.
+For a controlled change, trace the required input back through the apparatus to the settings and supply it would need. Under each account work out what the apparatus must deliver throughout the test. Look for settings you can choose before knowing which account applies. For a naturally occurring contrast, establish how to recognize the relevant conditions and obtain a comparable observation. In either case identify the required preparation or background and the observable response. Include timing when a transient, memory or change of state is decisive.
 
 Determine which shared conditions must survive. Maintaining geometry, material state or a reference can be more consequential than increasing the number of readings. When the intervention itself changes one of these conditions, either include that change in both predictions or construct another contrast.
 
@@ -2304,7 +2304,7 @@ Develop a subsequent test from what remains unresolved. One outcome can identify
 
 When a revision changes the physical account, propagate it to the mathematical formulation, computation and interpretation that depend on it. Use B.5.RR and B.5.MPC.R for the corresponding reasoning and cross-contribution revision.
 
-For a decision about the physical accounts, stop investigating when the obtained distinction suffices or another test has no worthwhile bearing on the decision. A separately commissioned test has its own completion conditions. Preserve a promising unresolved physical question when it opens a useful later construction or investigation.
+For a decision about the physical accounts, stop investigating when the obtained distinction suffices or another test has no worthwhile bearing on the decision. For a separately commissioned test, check which preparation, observations and report are due. Carry out the agreed work or report what prevents it even if the calculation already answers the physical question. Preserve a promising unresolved physical question when it opens a useful later construction or investigation.
 
 ### PHY.10:5 - Archetypal Grounding
 
@@ -2316,7 +2316,7 @@ At v=1 m/s, an earlier calibrated force comparison places the true drag between 
 
 At 1 m/s the two laws allow the same range of forces. Repeating the measurement at that speed may narrow the coefficient estimates, but it cannot distinguish the two laws. Impose v=2 m/s while retaining specimen geometry and the fluid conditions on which the coefficients depend. L predicts a force between 1.9 and 2.1 N; Q predicts between 3.8 and 4.2 N. With an additional bounded force-readout error of ±0.1 N, the possible indications lie in [1.8,2.2] N and [3.7,4.3] N. They are disjoint.
 
-The drive and readout must sustain that comparison. Under Q the required mechanical power can reach 8.4 W, since P=Fv. A 5 W drive cannot establish the proposed steady speed for every admitted Q response. A 10 W drive at that speed can meet this particular power demand, while its other operating limits remain relevant.
+The drive and readout must sustain that comparison. Under Q the required mechanical power can reach 8.4 W, since P=Fv. A 5 W drive cannot establish the proposed steady speed for every admitted Q response. A 10 W drive at that speed can meet this particular power demand, while its other operating limits remain relevant. With 5 W, try a smaller change. At 1.5 m/s the largest steady demand is `1.05 × 1.5³ ≈ 3.54 W` under Q and `1.05 × 1.5² ≈ 2.36 W` under L. Even allowing for readout error, L gives at most 1.675 N and Q at least 2.0375 N. For the following readings return to the proposed 2 m/s test with adequate drive power.
 
 Suppose the comparison returns 2.05 N. It is compatible with L and incompatible with Q under the stated ranges and conditions. A return of 2.9 N instead disagrees with both. It prompts examination of the retained physical regime, parameter constraints and readout; it does not justify selecting whichever nominal curve is closer.
 
@@ -2354,7 +2354,7 @@ Apply a refocusing rotation at time tau and read the signal at 2 tau. In the ide
 
 For Gamma=10 s⁻¹ and tau=0.1 s, the predicted refocused signals are 1 and approximately 0.135. The intervention exposes a difference hidden by the equal free decays.
 
-A physical pulse has finite duration, range and accuracy. Its response over the occupied frequency range, other relaxation during the sequence and readout error must be included where they can change this separation. For illustration, if their combined effect on each predicted normalized signal is bounded by 0.05, the predicted indication intervals around 1 and 0.135 remain disjoint. This bound is a condition of that proposed implementation, not supplied by the ideal calculation.
+A physical pulse has finite duration, range and accuracy. Use the pulse response and preparation to bound how much signal lies outside the effective frequency band. For the offset distribution in S, integrate the density over the two excluded tails. Their total probability times two bounds the error in the normalized mean if each affected contribution can change from one unit vector to another. Include errors inside the band, other relaxation and readout error as well. For illustration, if their combined effect on each predicted normalized signal is bounded by 0.05, the predicted indication intervals around 1 and 0.135 remain disjoint. This bound is a condition of that proposed implementation, not supplied by the ideal calculation.
 
 If the pulse cannot refocus a consequential part of the ensemble, a small return can have that cause as well as irreversible dephasing. Change the pulse or reference comparison, retain its bounded effect, or leave the interpretation conditional. A partial echo can also motivate an account with both static variation and changing noise. If the comparison is performed, its result can guide the choice of hidden dynamics to retain.
 
@@ -2461,17 +2461,17 @@ Construct the complete proposed transformation, identify the physical restrictio
 
 #### PHY.3:4.1 - Specify the physical change and what must remain usable
 
-Start with the proposed input and output. Include the range of inputs and the performance required on them. For a machine expected to handle an unknown input, ask whether one fixed arrangement must work throughout that range or whether the arrangement may be chosen after learning the input. For fluctuating processes, distinguish a guarantee on every run from an average or an allowed failure probability. MMP.8 supplies that formulation when the choice or information condition is difficult.
+Start with the proposed input and output. Use any specified input range and performance criterion. To derive a limit from use, follow the output to the next operation. Vary what arrives and when, and establish which changes would prevent that operation. Trace the inputs back to the preparations that can occur. Include any agreed limits separately. For a machine expected to handle an unknown input, ask whether one fixed arrangement must work throughout that range or whether the arrangement may be chosen after learning the input. For fluctuating processes, distinguish a guarantee on every run from an average or an allowed failure probability. Use MMP.8 to construct a rule when the available information limits what the operator can choose.
 
 Follow the resources that can participate in the transformation: material, energy, prepared states, information about the input, external controls and connections to the surroundings. Describe their relevant initial and final conditions. A charged auxiliary, a memory that accumulates records and an initially correlated pair can be consumed resources even if the visible output is unchanged. Use the physical theory to decide which such differences matter to the proposed restriction.
 
-**Can the device do it again?** Which [features of the state](https://fpf.tools/A.3.3.TR:4.1) determine whether the next use can succeed? Return to an identical state is needed only when the requested operation or the physical argument requires it. A changed device may still work. Restoring one measured quantity can leave another resource exhausted. Include the physical effects and cost of any reset. For a series of operations start each one with what the preceding one actually leaves, including any replenishment allowed between them. To guarantee repetition, check that the proposed method [finishes the job](https://fpf.tools/A.3.3.TR:4.5) for each input still required from each reachable starting condition. Does every allowed outcome leave the means for the remaining uses? For unrestricted repetition, show that the device starts and finishes each operation within [a set of conditions that suffices for the next](https://fpf.tools/A.3.3.TR:4.4).
+**Can the device do it again?** Which [features of the state](https://fpf.tools/A.3.3.TR:4.1) determine whether the next use can succeed? Return to an identical state is needed only when the requested operation or the physical argument requires it. A changed device may still work. Restoring one measured quantity can leave another resource exhausted. Include the physical effects and cost of any reset. For a series of operations start each one with what the preceding one actually leaves, including any replenishment allowed between them. To guarantee repetition, check that the proposed method [finishes the job](https://fpf.tools/A.3.3.TR:4.5) for each input still required from each reachable starting condition. For a fixed number of uses, work back from the last. Retain an earlier choice only if every possible outcome still permits the remaining work. At each choice the controller needs an action that works in all cases it cannot distinguish by then. For unrestricted repetition, show that the device starts and finishes each operation within [a set of conditions that suffices for the next](https://fpf.tools/A.3.3.TR:4.4).
 
 The result is a physical transformation with its allowed side effects and input conditions. Keep an unspecified preparation visible as an unresolved premise. It can be useful to derive a conditional bound before that premise is settled.
 
 #### PHY.3:4.2 - Establish which physical restrictions cover the candidate mechanisms
 
-Select the physical account that connects the requested change with a conserved quantity, an ordered change, a preserved relation or another necessary condition. State its regime and the systems to which it applies. A local balance law can require a larger boundary when something crosses it; a law for a closed process can require explicit surroundings when the proposed device exchanges matter or information.
+Follow the requested output back to its possible supplies. Try a balance if all mechanisms must draw on the same stores or exchanges. If that leaves the request open, look for a law restricting the direction of change or relating what one device can do to different inputs (§4.3). State its regime and the systems to which it applies. A local balance law can require a larger boundary when something crosses it; a law for a closed process can require explicit surroundings when the proposed device exchanges matter or information.
 
 Explain why every process or device covered by the conclusion admits the chosen description. MMP.10:4.4 supplies this coverage requirement. Physically, it can mean including a reservoir and its controller, representing an unobserved auxiliary, or admitting all interactions allowed by the theory instead of only one circuit. Restrict the conclusion to the processes or devices described if this coverage remains incomplete.
 
@@ -2503,7 +2503,7 @@ Distinguish a necessary bound from attainability. A proposed device can satisfy 
 
 #### PHY.3:4.5 - Change the proposal at the premise that controls the result
 
-Return the physical consequence in the terms of the working question. For a proposal outside the bound, identify a consequential change: supply a previously forbidden resource, allow a side effect, narrow the input family, relax precision or reliability, or change the condition for reuse. Derive the affected comparison again for the chosen change. Keep the original result for its original premises.
+Return the physical consequence in the terms of the working question. For a proposal outside the bound, trace the shortfall to the terms in the inequality or to the combination of inputs that violates the law. If the commission allows a change, try to supply a previously forbidden resource, allow a side effect, narrow the input family, relax precision or reliability, or change the condition for reuse. Derive the affected comparison again for the chosen change. Keep the original result for its original premises.
 
 When the obstruction disappears, the next question may require a mechanism, an approximation or another limiting principle. PHY.2 can help construct a physical analogue for that inquiry; PHY.1 supplies physical similarity if transferring between regimes is the next difficulty. If the new question concerns an unfamiliar mathematical construction, obtain that contribution from Mathematical Thinking. B.5.MPC helps divide and reconnect those contributions among the contributors.
 

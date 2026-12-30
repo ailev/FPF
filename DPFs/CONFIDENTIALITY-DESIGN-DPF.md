@@ -6,7 +6,7 @@ A pattern language for doing shared work while protecting what the work itself c
 
 - **Version:** 27 December 2026
 - **Edition:** 1
-- **Status:** Draft
+- **Status:** Stable
 - **Publication:** [FPF Library — Confidentiality Design](https://github.com/ailev/FPF/blob/main/DPFs/CONFIDENTIALITY-DESIGN-DPF.md)
 
 Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms.
@@ -17,8 +17,8 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [CONF.1 - Arrange the Work Without Giving Away the Protected Fact](https://fpf.tools/CONF.1) | Draft | What could someone infer from our actions, even if every message is permitted? | The work to preserve, the observer’s prior knowledge and the fact to protect. |
-| 2 | [CONF.2 - Preserve Confidentiality Through Handover, Exit and Partial Disclosure](https://fpf.tools/CONF.2) | Draft | What changes when someone leaves, even without a successor? | Any remaining work or duties, prior knowledge and current authority. See CONF.1 for what the work reveals. |
+| 1 | [CONF.1 - Arrange the Work Without Giving Away the Protected Fact](https://fpf.tools/CONF.1) | Stable | What could someone infer from our actions, even if every message is permitted? | The work to preserve, the observer’s prior knowledge and the fact to protect. |
+| 2 | [CONF.2 - Preserve Confidentiality Through Handover, Exit and Partial Disclosure](https://fpf.tools/CONF.2) | Stable | What changes when someone leaves, even without a successor? | Any remaining work or duties, prior knowledge and current authority. See CONF.1 for what the work reveals. |
 
 # Confidentiality Design DPF Readme
 
@@ -44,7 +44,7 @@ Use established protections for storage and communication within their assessed 
 
 ## CONF.Reference:3 - A connected application
 
-A funder wants to know whether at least eight of ten participants reached both agreed outcomes. Each outcome occurred for nine of the same ten. At most two missed either one. The funder can establish the minimum without learning anyone's pair of outcomes. For a minimum of nine the overlap matters. An authorised evaluator could return the threshold decision if it and prior reports together respect the terms. When one participant leaves and only their result is in doubt, that same decision may reveal it. Reconsider the question, audience and subsequent reporting before making a new promise. See [HLP.3 §4.3](https://fpf.tools/HLP.3:4.3).
+A funder wants to know whether at least eight of ten participants reached both agreed outcomes. Each outcome occurred for nine of the same ten. At most two missed either one. The funder can establish the minimum without learning anyone's pair of outcomes. For a minimum of nine the overlap matters. An authorised evaluator could return the threshold decision if it and prior reports together respect the terms. Suppose the report still covers the original ten after one leaves. If the funder knows that exactly eight of the other nine reached both outcomes, a decision on the threshold of nine settles whether the departing participant reached both. Reconsider the question, audience and subsequent reporting before making a new promise. See [HLP.3 §4.3](https://fpf.tools/HLP.3:4.3).
 
 ## CONF.Reference:4 - Limits and return
 
@@ -57,7 +57,7 @@ Use [D.7](https://fpf.tools/D.7:4) to test joint feasibility once the protection
 ## CONF.1 - Arrange the Work Without Giving Away the Protected Fact
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### CONF.1:1 - Problem frame
 
@@ -81,7 +81,7 @@ Establish the actual terms. A ban on giving out a document, a restriction on usi
 
 #### CONF.1:4.2 - Design from the decisions, not from the files
 
-For each participant ask what they must be able to decide, do, verify or contest. Compare situations in which they would have to act differently. Which differences do they need to know themselves? Could a participant already entitled to see the facts perform that part and send a narrower finding? What grounds for checking, contesting or complying must accompany it? Preserve freedom to choose where it was promised.
+For each participant ask what they must be able to decide, do, verify or contest. Try that part of the work with what the participant already knows. Where a response could fail, compare what it would achieve with what the participant needs to do or establish under the actual terms. Trace the shortfall to the step where a fact about the case matters. Vary that fact within the permitted cases and try the same response again. Which differences do they need to know themselves? Could a participant already entitled to see the facts perform that part and send a narrower finding? What grounds for checking, contesting or complying must accompany it? Preserve freedom to choose where it was promised.
 
 Try doing the work with a single response across several situations. Find the actions that meet all obligations and are actually available in each. Keep a common action only if it lies in all the sets. If none does, find out whether an earlier choice created the conflict. Vary the preparation, move the decision or provide an alternative means. If the very result owed to a participant necessarily tells that participant the protected fact, no packaging of that same result can meet both terms. Seek a competent change or decline the incompatible undertaking.
 
@@ -97,7 +97,7 @@ For each reachable account at each protected time, inspect the protected answers
 
 Try withholding a distinction, grouping outputs, changing the visible preparation, moving an operation inside an authorised setting or separating tasks where separation can be maintained. Retest the work including evidence and challenge. Rerun the inference from the start under the new rules: a newly predictable action can reveal the very distinction removed from the message.
 
-Several possible answers can have very unequal likelihoods. For a requirement about probability or statistical release, obtain a justified model of what observations reveal, including repeated use, prior information and the specified measure of protection. Logical alternatives alone do not establish it. If a required test cannot be made, limit the release or obtain specialist review. Keep independent duties concerning access, purpose and retention even if no inference is possible.
+Several possible answers can have very unequal likelihoods. If the protection sought limits what an observer may learn in probabilistic terms, including from published statistics, obtain a justified model of what observations reveal, including repeated use, prior information and the specified measure of protection. Logical alternatives alone do not establish it. If a required test cannot be made, limit the release or obtain specialist review. Keep independent duties concerning access, purpose and retention even if no inference is possible.
 
 ### CONF.1:5 - Archetypal Grounding
 
@@ -144,7 +144,7 @@ The observable consequences of an arrangement are themselves evidence. The last 
 ## CONF.2 - Preserve Confidentiality Through Handover, Exit and Partial Disclosure
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### CONF.2:1 - Problem frame
 
@@ -180,7 +180,7 @@ If some disclosure has occurred, distinguish what was possible to learn, what wa
 
 #### CONF.2:4.4 - What can still be done?
 
-Find who could take the decisive step with the evidence, authority and means retained. Could those entitled to challenge a decision still do so without reopening unrelated material? If the duty is to keep that possibility open, the opportunity may need protection now even though no challenge is due for consideration. If a demonstration is required, arrange an authorised trial. When action falls due, establish what the responsible party actually does.
+Find who could take the decisive step with the evidence, authority and means retained. Where someone may contest a decision or finding, start with what they could dispute, even if nobody has objected. Trace it back to the evidence they would need and follow the authorised route from the person entitled to object to whoever can act in time. Check whether that route would reopen unrelated material. A duty to preserve the opportunity to challenge may call for action now. If a demonstration is required, arrange an authorised trial. When action falls due, establish what the responsible party actually does.
 
 Can a former participant still act through the previous arrangement? Check both protection and the work that remains possible. Where permitted, notify those relying on earlier terms of any change in what they can use, in time to revise their plans. Reopen the comparison when the purpose, affiliation, audience or publicly available knowledge changes.
 

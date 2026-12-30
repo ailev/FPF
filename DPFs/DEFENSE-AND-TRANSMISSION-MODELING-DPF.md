@@ -132,7 +132,7 @@ DTM.1 starts with the work and recipients. Suppose the benefit to a switching te
 
 DTM.2 separates hearing about the method from being capable and authorized to use it. If no eligible team encounters it, an attractive gain does not produce adoption. If teams cannot execute the method, a better announcement does not supply that capability.
 
-DTM.3/.6 connect partner composition to the gain from switching. With f the share of relevant partners already using it, the gain is 2−0.5−3(1−f). It is −0.9 at f=0.2 and 0.9 at f=0.8. The relation is compatibility-mediated facilitation, not proof that participants irrationally reject novelty. DTM.4 identifies the positive-gain threshold f>0.5, while keeping that comparison separate from a dynamic law of adoption.
+DTM.3/.6 connect partner composition to the gain from switching. With f the share of relevant partners already using it, the gain is 2−0.5−3(1−f). It is −0.9 at f=0.2 and 0.9 at f=0.8. Before using f for your team, check what you pay to convert (DTM.3 §4.4). One partner might send most of the files. The relation is compatibility-mediated facilitation, not proof that participants irrationally reject novelty. DTM.4 identifies the positive-gain threshold f>0.5, while keeping that comparison separate from a dynamic law of adoption.
 
 An available adapter costing 0.4 and reducing the conversion coefficient to 0.2 gives gain 0.94 at f=0.2. Its engineering method must establish the promised exchange and cost. A change in who bears conversion cost requires recomputing the consequences for both sides.
 
@@ -142,7 +142,7 @@ Return the answer to the teams’ decision. If a team seeks a positive gain over
 
 ## DTM.Reference:4 - Which operations belong to the work being protected?
 
-Which operations constitute this work, and which results or conditions does it use? Start with what the customer commissioned. For example, suppose this order requires the team to deliver a result and perform a fresh check on the procedure used in this delivery. The check, the decision it informs and the observation it needs can then be related within that work. The roles in the table describe this arrangement.
+Which operations constitute this work, and which results or conditions does it use? Follow the result to where someone uses it. Trace back which operations produce it and what each draws on. Where a customer commissioned the work, check what they asked the team to deliver or do. For example, suppose this order requires the team to deliver a result and perform a fresh check on the procedure used in this delivery. The check, the decision it informs and the observation it needs can then be related within that work. The roles in the table describe this arrangement.
 
 | Work in this arrangement | Contribution that must be available | Condition imposed by the whole |
 | --- | --- | --- |
@@ -163,7 +163,7 @@ The reference of protection remains explicit throughout: who is protected from w
 
 A first result can be a bounded relation with a discriminating next observation. To choose the observation, trace what the proposed relation would change in the work or its continuation. Would you be able to observe a difference from what another account allows? For an interaction, try modelling the same work without the proposed link (DTM.6 §§4.4–5). More detailed modeling can help when it changes the explanation, prediction or choice.
 
-For a connected use, ask:
+For a connected use, follow the result of one inquiry to where the next uses it. Compare what the earlier account establishes with the event or quantity the next account takes for granted. For a team adopting a procedure, follow what reaches the team into its work and any further exchange. For example, a download can precede first use by a month. Then ask:
 
 - Does the account distinguish the continuing variant, its realization and a copied description?
 - Does the transmission law refer to the receiving event actually counted?
@@ -263,17 +263,17 @@ Classifying the whole situation as “parasitism” conceals which of these mech
 
 Choose the unit whose continuation is in question. For a working practice, distinguish the method used, a description of it, its competent execution and the participants capable of teaching it. For a device or program, distinguish installed instances from the design and its revisions.
 
-State the criterion by which a later occurrence counts as continuation or a changed variant. A short operational distinction may suffice: “a report prepared with this procedure and checked against independent measurements,” rather than “the same culture.” Where learning changes the method, retain that change for DTM.2.
+To decide what counts as continuing the practice, take the work someone will rely on. Could they get the same output while skipping a step they must perform or learn? Include that step in deciding which later attempts count. For a question about circulation of a text, use the text itself. A short operational distinction may suffice: “a report prepared with this procedure and checked against independent measurements,” rather than “the same culture.” Where learning changes the method, retain that change for DTM.2.
 
 Who performs the work? What lets them continue? Trace how the provider, allocated time, communication channel or archive contributes where it matters.
 
 #### DTM.1:4.2 - Recover the enabling relation
 
-Ask what contribution would be absent if the supporting participant or resource were unavailable. Describe the resulting loss and whether another available contribution could replace it. Distinguish dependence on one supplier from dependence on the kind of contribution.
+Follow the recipient’s work with the available inputs, leaving the disputed support out. At the first step that could no longer proceed, trace what it used back to the source. Consider other ways to finish the work too. Describe the resulting loss and whether another available contribution could replace it. Distinguish dependence on one supplier from dependence on the kind of contribution.
 
 For example, the practice may need an external solver, without needing this particular solver. Alternatively, its records may be readable only by the present service. These relations call for different continuations: obtaining a substitute, making the representation portable, changing the practice, or accepting the dependence for the intended work.
 
-When withdrawal would disrupt the work, ask what follows from the terms, capacities and alternatives already established. A binding access condition can settle what would become unavailable on withdrawal. For a result that already reached its recipient, ask whether the proposed change could still affect its use. Where the model leaves consequential alternatives open, use a justified comparison, narrow the conclusion or state the remaining uncertainty. A conclusion about dependence under withdrawal and a claim of harm during supported use have different premises.
+When withdrawal would disrupt the work, ask what follows from the terms, capacities and alternatives already established. Check which uses the terms would still permit after withdrawal and which the recipient could actually carry out with the resources left. For a result that already reached its recipient, ask whether the proposed change could still affect its use. Where the model leaves consequential alternatives open, use a justified comparison, narrow the conclusion or state the remaining uncertainty. A conclusion about dependence under withdrawal and a claim of harm during supported use have different premises.
 
 #### DTM.1:4.3 - Compare results for the affected participants
 
@@ -314,7 +314,7 @@ If the comparison removes the alleged harm, stop the harmful-variant branch. If 
 
 Consider a hypothetical team whose old process yields 10 acceptable analyses per week. With a service it yields 14 at an additional cost affordable for the work. During an outage of that service, the old process could still deliver 10 under the stated conditions. The new process delivers 4 without a substitute. A tested substitute can deliver 9.
 
-The method produces three separate comparisons. Current supported output improved by 4. Current outage exposure is larger than before. Replaceability would reduce that exposure, but would not preserve all normal output. None of these differences alone proves exploitation. The next action depends on the required continuity, supplier conditions and cost of the substitute.
+The method produces three separate comparisons. Current supported output improved by 4. Current outage exposure is larger than before. Replaceability would reduce that exposure, but would not preserve all normal output. None of these differences alone proves exploitation. Trace which of the recipients’ tasks could still proceed with four analyses a week and which with nine. Check the deadlines, any service commitments, the terms of supply and the cost of substitution before recommending a change.
 
 If the supplier benefits from continued use, that fact also does not settle parasitism: both parties may benefit. Evidence that a supplier deliberately obstructs portability would introduce a further causal claim, not retroactively change these numerical comparisons.
 
@@ -462,7 +462,7 @@ If competing variants or mechanisms could explain the same uptake, retain those 
 
 #### DTM.2:4.4 - Describe what the recipient obtains
 
-After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Keep the change conditional on the source, receiving conditions and chosen event.
+After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Compare what reached the recipient with what they took up or could reconstruct on the assumptions of the model. To distinguish two procedures in use, try a task on which they call for different moves. Check what the instructions or a helper supplied before attributing a revision to the learner. State which source, circumstances of reception and event your account of the change covers.
 
 For discrete alternatives let K(i|j) be the probability that uptake from source variant j yields recipient variant i. Include an unclassified outcome whenever it is possible, or restrict both K and the incoming flows to classified uptake. Each source column sums to one. With accepted flows, failure before uptake has already reduced those flows. Include refusal in K only if starting instead from encounters before acceptance.
 
@@ -476,7 +476,7 @@ This does not require copying fidelity or a fixed biological analogue. A revised
 
 #### DTM.2:4.5 - Connect observation and further transmission
 
-State which observed records estimate each event or term. A download can identify access, a trial can identify attempted execution, and an independently checked result can support a performance claim. None automatically supplies the next event.
+Trace a recorded view or attempt to what triggered the entry. Check who could have made it, whether retries create more entries and which attempts could go unrecorded. State which records support each count or estimate. A download can identify access, a trial can identify attempted execution, and an independently checked result can support a performance claim. None automatically supplies the next event.
 
 If uptake changes the recipient's ability or incentive to transmit, hand that dependence to DTM.3. If recipients stop using the variant, represent that transition separately from failure to adopt. The output is the event account plus the resulting law and its source of uncertainty; it is not a requirement to estimate every possible parameter.
 
@@ -614,7 +614,7 @@ A person's ability to coordinate a turn and a robot controller's learned paramet
 
 #### DTM.3:4.2 - Convert the state into a transmission contribution
 
-Determine the quantity delivered to the next model. Examples include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
+Work back from the question the next model must answer. To estimate how many pupils still need help, compare what each can do with what the next task calls for. A count of correct performances could come from one pupil or from many. Trace each performance to the learner and the help received if those differences matter. To forecast bookings, look at how many pupils sign up among those offered another lesson on comparable terms. Use evidence of need in that forecast if it helps explain uptake. Other contributions to a receiving model include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
 
 Preserve the event selected in DTM.2. If each encounter is eligible for a repeatable success, the expected success count is the sum of its event probabilities. With n comparable encounters and common probability p, that count is np; this expectation does not require independence.
 
@@ -644,7 +644,7 @@ Choose the population result from the question. For a mean event contribution q(
 
 Who counts as a partner? If each exchange can require conversion, group the exchanges by the partners involved and the formats each can use then. Weight by the work at stake. One frequent correspondent can account for most of it. If the team instead pays once to qualify a partner, count the qualifications. To estimate what a proposed change could enable, include the exchanges that could not take place under the old arrangement ([C.36 §4.2](https://fpf.tools/C.36:4.2)).
 
-To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Test that approximation, rather than choosing a fixed number of classes.
+To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Compare the prediction using the summary with that for the different groups. For a later lesson, try two classes with the same reported readiness but different numbers of newcomers. Check whether the time needed from the teacher could change what the class can do.
 
 Return to MMP.18 if shared quantities, units, conservation, state boundaries or incompatible assumptions prevent composition.
 
@@ -820,7 +820,7 @@ Use analytical reasoning, validated numerical calculation or a justified qualita
 
 Model what the contemplated action changes. A one-time alteration of current use changes an initial condition. Continuing support, a compatibility adapter or a revised recognition rule can change a rate or a dependence. A newly available variant changes the candidate set.
 
-Follow the trajectory during the action and after its removal. Ask whether the post-action state remains in the same region of attraction, enters another one, or encounters a different law because capabilities, resources or variants have changed.
+Follow the trajectory during the action and after its removal. For instance, after a training subsidy ends, find out which instructors can still teach and which classes can still meet. Compare that provision with what the previous calculation assumed. Use the law supported for the new conditions to check whether the practice returns to its former regime or takes another course (§4.3).
 
 For an intended return, identify the route and means needed to realize it. Lowering a parameter is insufficient if a necessary alternative has been lost or an endpoint is invariant under the model. Use C.36.RP and the relevant domain method to obtain an unavailable contribution; do not invent it as a free change in the state variable.
 
@@ -975,7 +975,7 @@ C.36 supplies the cultural relations; DTM.1 identifies the variant and affected 
 
 #### DTM.5:4.2 - Recover contribution weights and within-group change
 
-Establish the source relation at the detail the question requires. For a particular procedure, trace which groups supplied its content. For a change in a population mean, supported group counts and means, or bounds on them, can suffice even when individual continuations cannot be identified. Equal membership gives no grounds on its own for equal contribution.
+Establish the source relation at the detail the question requires. For a particular procedure, follow a step back through the versions its authors used. Look for the proposed source in drafts and in the exchanges that preceded the change. A match alone leaves independent invention possible. For a change in a population mean, supported group counts and means, or bounds on them, can suffice even when individual continuations cannot be identified. Equal membership gives no grounds on its own for equal contribution.
 
 **How many sources and how many results?** Identify the sources of each distinct receiving unit. For a question about participation, count that unit once for every source that helped produce it. For the number of results, take the union. If only the separate counts survive, check which results might be shared. With free overlap among sets of distinct results, [count each result once](https://fpf.tools/C.44:4.6). The total ranges from the largest individual count to the sum, capped by the size of the population if known. For [two contributions in a known population](https://fpf.tools/C.36:4.2), what else can the totals tell you? Knowing who contributed can settle one question and leave the division of credit open (§5.5).
 
@@ -985,7 +985,7 @@ Locate the first difference between what reached the recipient and what they rec
 
 #### DTM.5:4.3 - Decompose the aggregate change
 
-For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Use groups with positive source weight. The weights π_g sum to one. For this calculation the mean contribution w̄ must be positive. The source-attributed contributions must cover that part without omission or double counting.
+For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. For example, if source units are people and the credits count procedures, divide each group’s credited procedures by its original head count to get w_g. Use groups with positive source weight. The weights π_g sum to one. For this calculation the mean contribution w̄ must be positive. The source-attributed contributions must cover that part without omission or double counting.
 
 For a group assigned zero continuation weight in this decomposition, the weighted transmitted mean and `Δz_g` for that group are undefined. Keep its initial weight and mean in `z_old` and the covariance, with `w_g = 0`. Sum transmitted means and changes only over groups with positive contribution. A known source may receive zero weight under an accounting convention. If the weight denotes an observed count, a missing record warrants zero only when the evidence establishes absence.
 
@@ -1054,7 +1054,7 @@ If the two groups instead supply equal counts at the same transmitted shares, th
 
 #### DTM.5:5.2 - A copied method can change without being selected
 
-Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Did the learner ever see the choice between the two procedures (§4.2)?
+Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Check the version and demonstration available before the learner’s attempt. If neither showed the check, look for another way the learner could have known about it before attributing the omission to a choice (§4.2).
 
 The next action is to study reconstruction with DTM.2 and the relevant learning or notation method. Calling the change selection would direct attention away from how the recipient obtained the new variant.
 
@@ -1173,7 +1173,7 @@ Do not call one variant a competitor merely because its name occupies a neighbor
 
 #### DTM.6:4.2 - Recover the intermediary
 
-Ask what the first variant changes that the second uses or encounters. Possibilities include a resource, a shared response, compatibility with partners, prerequisite capability or the contact network.
+Follow what the first variant takes up, releases, teaches or changes, from preparation through any later effects. Trace the second variant’s use or spread back to what it needs or encounters. Look for a connection where and when it could make a difference. Possibilities include a resource, a shared response, compatibility with partners, prerequisite capability or the contact network.
 
 For the selected relation, identify the changing quantity or condition, its effect on the second variant and any return effect. Use observations of that relation where possible. Retain independent action or common external cause when the connection remains unresolved.
 
@@ -1265,7 +1265,7 @@ To test whether conversion work explains refusal, look for a change in that work
 
 A group encounters a useful construction but cannot reconstruct its diagrammatic operations. A notation-learning practice may change that capability. The proposed connection is therefore capability → reconstruction of the transmitted method, not contact → uptake alone.
 
-Compare reconstruction on unfamiliar tasks with and without notation practice, accounting for prior knowledge and exposure. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
+Give learners a new task that changes a dependency shown in the diagram. Let them find the relevant operation, redraw the connection and use it to solve the task before showing the solution. Compare reconstruction with and without notation practice, accounting for prior knowledge, exposure and other help. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
 
 ### DTM.6:6 - Bias-Annotation
 
@@ -1377,7 +1377,7 @@ observed signal → recognition or decision
 
 The signal may be a description, measured output, recommendation or observed behavior. The grant may be admission to a catalogue, execution by an agent, access to a shared resource or repeated recommendation.
 
-For each arrow, ask what makes it operate. Distinguish an automatic controller from a person's judgement and from a standing allocation rule. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
+Take one case of support being granted. Use observations or a reliable account to work back to the signal available in time and the rule or judgement used. Then follow the grant to what the performer could actually use and what the recipient got. Where only the order of events is known, treat the proposed influence as a hypothesis. Distinguish an automatic controller from a person's judgement and from a standing allocation rule. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
 
 #### DTM.7:4.3 - Locate the mismatch and the continuation feedback
 
@@ -1399,7 +1399,7 @@ Only the first warrants the diversion account as stated. The others can still re
 
 Choose a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
 
-Define eligible occasions before the support or selection you are comparing can change inclusion. Follow them over comparable intervals, including those that never reach the report. If their outcomes are missing, could the possible results for them reverse the comparison? A difference among reported successes alone cannot answer that question.
+Define eligible occasions before the support or selection you are comparing can change inclusion. Follow them over comparable intervals, including those that never reach the report. Check what the missing outcomes could change in the comparison. For a share of cases resolved, use each group’s full eligible count as the denominator when known and positive. For a lower bound suppose none of the missing outcomes was a resolution. For an upper bound suppose they all were. Compare the lower share for one group with the upper share for the other. If those bounds leave the order open, check which results can occur together before claiming that a reversal is possible. A difference among reported successes alone cannot answer that question.
 
 Observe the activity in conditions where the signal actually governs support, and check the work result independently. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
 
@@ -1576,7 +1576,7 @@ In a quantitative model, change the particular operation or relation the action 
 
 Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of the current job, what can be obtained from earlier work, and which other obligations call on the same performers or resources. Use C.32.MWA where several contributions must operate together.
 
-**Can we distinguish what we mean to exclude?** Find the last point at which the person responsible can recognise it and still act. What can they establish by then? Check the action on everything they still have to treat alike. Is there a way to protect the work throughout that group? If no common action suffices, seek an earlier observation, change what is admitted or find another way to carry out the work. Establish who may change admission and when that change takes effect (§5.3).
+**Can we distinguish what we mean to exclude?** Work back from the last chance to prevent the loss, allowing time for the response and any approvals. Compare what the person responsible can see by then on a submission that should pass and one that should be held. If they look the same, the distinction may come too late. Check the action on everything they still have to treat alike. Is there a way to protect the work throughout that group? If no common action suffices, seek an earlier observation, change what is admitted or find another way to carry out the work. Establish who may change admission and when that change takes effect (§5.3).
 
 **What will replace a lost contribution?** Work back from each remaining obligation to the latest time a replacement could take over. Can those who depend on it get access and use it by then? Check the transition itself and the resources needed to support the old and new arrangements together. Follow the records and permissions needed for later service, inquiry or [reconsideration](https://fpf.tools/DTM.9:4.5). Use the existing development and operational methods to obtain missing contributions. A different tool, partner or division of work may suffice (C.36.RP).
 
@@ -1619,7 +1619,7 @@ For a deadline, start instead with 30 unresolved results. Ten more arrive before
 
 #### DTM.8:5.3 - Protecting exchange without rejecting a useful new method
 
-A group receives work in a new format. Some submissions lose the units on conversion. A rule to exclude the unreliable procedure needs a usable distinction, authority to act and another way to continue required exchanges (§4.4). Suppose the format name alone is visible before acceptance and both procedures use that name. A ban covers both. Could an authorised reviewer obtain the conversion record in time and tell which procedure produced the submission? If either procedure can lose the units, test the correspondence with the original.
+A group receives work in a new format. Some submissions lose the units on conversion. A rule to exclude the unreliable procedure needs a usable distinction, authority to act and another way to continue required exchanges (§4.4). Suppose the format name alone is visible before acceptance and both procedures use that name. A ban covers both. Could an authorised reviewer obtain the conversion record in time and tell which procedure produced the submission? If either procedure can lose the units, match each relevant field to the quantity and unit in the original. Check what value the receiving calculation actually uses after conversion. Without that evidence the procedure name alone leaves the submission in doubt.
 
 Compare a verified adapter, a more informative check and a change in the receiving work. Can the reviewer use the original and complete the check while the submission can still be corrected? The engineers must establish whether the exchange succeeds. DTM.2 and DTM.6 examine the effect on adoption. If the check itself changes participation or prevents the next assessment, return to [DTM.9 §5.4](https://fpf.tools/DTM.9:5.4).
 
@@ -1766,7 +1766,7 @@ Where variants can change, trace a step that the response disrupts or leaves unt
 
 **Could the evidence arrive in time?** Begin with the rule for revising the decision. Recover the present assessment and work back to a sequence of admissible findings that could change it. Count only observations that the restriction still permits and that can reach the responsible person in time. For a finite sequence of review opportunities, start with the present assessment and apply every still possible update at the first opportunity. Carry each resulting assessment and its remaining permissions forward to the next. Include missed opportunities where allowed. Use the actual dependencies among findings, permissions and schedules. With all feasible extensions and only those extensions retained at each step, the resulting histories are exactly the possible ones. Merge histories only when they give the same options, information and consequences for the remaining decision.
 
-If no history can reach reconsideration by the deadline, new evidence through this route cannot change the decision in time. One favourable history gives a possibility. To promise a timely decision, seek one review procedure that works for every continuation it allows. Each reviewer must be able to follow it using only what they can tell by each decision. Distinguish the promise to review from a promise to lift the restriction. Where the rule itself changes whose results can be observed, compare the covered and excluded work before generalising from recorded outcomes (§5.4).
+If no history can reach reconsideration by the deadline, new evidence through this route cannot change the decision in time. One favourable history gives a possibility. To promise a timely decision, seek one review procedure that works for every continuation it allows. Try one set of instructions at a time. Follow all possible responses to the choices those instructions prescribe, including any permitted omissions. For each decision, including whether to wait, group the histories still reachable under those instructions by what the reviewer can tell when that decision is due. Keep a decision only if it is justified throughout its group. Work back through the review slots. Keep an earlier choice only if it is possible throughout the cases the reviewer still cannot tell apart and leaves a way to finish after every possible report or missed report. If reviewers work separately, try their instructions together, giving each the same instruction wherever their own information is the same. Distinguish the promise to review from a promise to lift the restriction. Where the rule itself changes whose results can be observed, compare the covered and excluded work before generalising from recorded outcomes (§5.4).
 
 Return the condition under which the response helps, its adverse effects, sensitivity to uncertain relations and the observation that would change the choice. “Protection works” is too broad when the result holds only for one variant or one recipient.
 
@@ -1836,7 +1836,7 @@ A rule based only on the latest outcome would release the format after the first
 
 Suppose three authorised test slots remain before the purchasing decision and no other update is possible. Starting from the same score, a success gives the lowest next score and the update increases with the previous score. Thus even the lowest reachable score after three tests is 0.4096. A fourth appointment with the reviewer could let the team cross the threshold if all four tests succeed. It must leave time to check the result and notify the buyer. Reserving it can displace other work. It cannot ensure approval. With only the original three slots, the buyer can already plan on the hold remaining.
 
-Suppose some teams now obtain approval. Their successful exchanges leave open what would have happened to excluded teams. Compare what each team needed to send and which conversions were tested. Before applying their results to the excluded teams, establish what makes these uses comparable or obtain separate permitted evidence. The subject control and learning methods determine how the evidence changes the next decision.
+Suppose some teams now obtain approval. Their successful exchanges leave open what would have happened to excluded teams. Compare what each team needed to send and which conversions were tested. Before applying their results to the excluded teams, compare the required fields, units and reading software with the ones actually tried. Show that the tested conversions cover the needed uses or obtain separate permitted evidence. The subject control and learning methods determine how the evidence changes the next decision.
 
 ### DTM.9:6 - Bias-Annotation
 

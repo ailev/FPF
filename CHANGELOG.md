@@ -2,6 +2,30 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 30 December 2026 — What a proof lets a practitioner do
+
+The [preceding edition](https://github.com/ailev/FPF/tree/471664ac441f48c38a36064dddaed493e9ed5740) showed how to recover a method behind a formula. This edition shows how to find what connects the argument to the work, how to check that connection and how to teach the method without asking readers to infer it from an illustration.
+
+**What follows from the mathematics?** Each case may admit an action that works. To choose on partial information, group the cases by what the chooser can tell at the time. Within each group [intersect the sets of available, successful actions](https://fpf.tools/C.39.SQ:4.2). For a single decision with finitely many groups and no further constraints, a rule that guarantees success exists exactly when every intersection is nonempty.
+
+**What makes the rule usable?** [Identify the participants and operations](https://fpf.tools/E.7:4.1) that give the argument its meaning across disciplines. Show how the chooser can recognise the group, find a common action and carry it out in time. If [the recipient is entitled to choose](https://fpf.tools/C.32.LCA:4.4), preserve every option they must remain free to select. Establish separately which actions carry a promise of success.
+
+**How do you find what to change?** You could already [start from a correction](https://fpf.tools/C.39.PAR:4.2). You can also start before anyone asks for one. Follow a contribution into the work it serves. Find the first action that depends on it. Compare what is available then with what that action needs. Try changing what arrives, when it arrives or how it is used. Reconsider a [test that can pass while the work still fails](https://fpf.tools/C.39.RQ:4.1.1).
+
+**What changes in professional practice?**
+
+- **Systems engineering.** An agreement sets a delivery deadline. The [recipient’s operation](https://fpf.tools/SYSE.2:4.0) determines how late the result can still be useful. Work back from that operation, allowing time to check and use the result. If the agreement permits a later arrival, the agreement alone cannot guarantee timely use. [Design the acceptance trial](https://fpf.tools/SYSE.2:4.6) to expose that gap. Establish separately who can revise the agreement.
+- **Management accounting.** [Derive the spending limit](https://fpf.tools/MA.10) from available funding or expected revenue and the financial outcome to be secured. Check which activity designs fit both the limit and the available capacity. Funding can provide the basis even where the service has no selling price.
+- **Teaching.** To [recognise a teaching practice](https://fpf.tools/HCD.17:4.3), establish what the teacher did on each occasion and apply the same criterion across occasions. To judge independent performance, [recover what the teaching arrangement had already supplied](https://fpf.tools/HCD.19:5.2) before attributing the choice to the learner.
+
+**How much can you infer from a representation?** A change of [notation](https://fpf.tools/C.2.3:4.3) can make a rule easier to check while leaving [the same possibilities open](https://fpf.tools/B.5.MR:4.2). Trace each value to [how it was obtained](https://fpf.tools/C.29:4.1.4). Before [using a term twice](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1), establish what has to agree across its uses.
+
+**What should an author put back?** [Try the widest and the easiest plausible readings](https://fpf.tools/E.10:7.4) of a short instruction. Distinguish assumptions, observations, preferences and commitments where they [call for different work](https://fpf.tools/F.19:4.3.1). When [combining methods from different schools](https://fpf.tools/C.39.SMS:4.2), set their finished solutions aside together. Recover the moves each school taught, including how to [arrive at the first choice](https://fpf.tools/E.8:4.2.1.1). Supplying a ready answer at the start can silently make that choice for the reader.
+
+**Which version am I reading?** All published patterns are marked `Stable` in the text and contents. This corrects 28 Core and 14 DPF labels carried over from working copies. The label identifies the published version. The changes described here have their own scope.
+
+Some section titles have changed. A saved link may open the earlier title in quotation marks. Follow the link beneath it to the current explanation. You can also search by pattern identifier and section number.
+
 ## 29 December 2026 — What can we do together even while we disagree?
 
 The [preceding release](https://github.com/ailev/FPF/tree/a2f5bb3e788518b996f6b48e4c57fa5e7ad63c15) asked what different schools can explain together. The revised method starts one step earlier. Can the schools agree on every term and still leave you unable to proceed? Try using what each achieves. [Formulate the problem](https://fpf.tools/C.39.SMS:4.1.1) where the work stops, or follow up on a new possibility. Keep what you want to accomplish, why it matters and how you could recognise success on a [problem card](https://fpf.tools/C.22.2:2.1). [Try the synthesis from the original work](https://fpf.tools/C.39.SQ:4.2), including any task the cards missed. Two accounts of a moving object may let you [aim a telescope](https://fpf.tools/C.39.SMS:5.6) while you still need a different observation to tell the accounts apart.

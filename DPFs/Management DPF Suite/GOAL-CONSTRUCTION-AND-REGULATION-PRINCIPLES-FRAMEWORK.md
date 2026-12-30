@@ -21,7 +21,7 @@ Framework text: Anatoly Levenchuk, with AI assistance. [CC BY 4.0](https://creat
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [GOALS.12 - Pursue a goal from agreement to revision](#goals12---pursue-a-goal-from-agreement-to-revision) | Draft | How do we carry an agreed aim through to a result? What must we still be able to change? Is that contribution essential (§4.3)? | GOALS.1–4, GOALS.6–7, GOALS.10; C.43 |
+| 1 | [GOALS.12 - Pursue a goal from agreement to revision](#goals12---pursue-a-goal-from-agreement-to-revision) | Stable | How do we carry an agreed aim through to a result? What must we still be able to change? Is that contribution essential (§4.3)? | GOALS.1–4, GOALS.6–7, GOALS.10; C.43 |
 | 2 | [GOALS.1 - Choose the goal and the kind of reliance it creates](#goals1---choose-the-goal-and-the-kind-of-reliance-it-creates) | Stable | purpose; ambition; forecast; commitment; research; learning; maintenance | C.43; OPS.21; STR.7; HCD |
 | 3 | [GOALS.2 - Construct evidence of achievement and a jointly sufficient KR set](#goals2---construct-evidence-of-achievement-and-a-jointly-sufficient-kr-set) | Stable | objective; key result; outcome; proxy; cohort; completion; qualitative evidence | GOALS.1; OPS.15; HCD.11; subject criteria |
 | 4 | [GOALS.3 - Make a goal set feasible across commitments and shared capacity](#goals3---make-a-goal-set-feasible-across-commitments-and-shared-capacity) | Stable | priorities; BAU; shared specialist; alignment; dependencies; resource conflict | GOALS.1; OPS.19; OPS.13; LDR.2 |
@@ -32,7 +32,7 @@ Framework text: Anatoly Levenchuk, with AI assistance. [CC BY 4.0](https://creat
 | 9 | [GOALS.8 - Use goal evidence in conversations, recognition and personnel decisions](#goals8---use-goal-evidence-in-conversations-recognition-and-personnel-decisions) | Stable | CFR; feedback; recognition; compensation; promotion; privacy; attribution | LDR.1; HRM.1–3; OPS.22; GOALS.2 |
 | 10 | [GOALS.9 - Acquire, sustain or replace the practice of working with goals](#goals9---acquire-sustain-or-replace-the-practice-of-working-with-goals) | Stable | adoption; OKR learning; capability; culture; support; practice cost; retirement | HCD; OCE.9–10; GOALS.1–8, GOALS.10; C.11.DUA |
 | 11 | [GOALS.10 - Design how goal measures guide the choice of work](#goals10---design-how-goal-measures-guide-the-choice-of-work) | Stable | incentives; priority; allocation of effort; selection; reward hacking; ties. Can the same priorities govern what we offer and what may replace it (§4.5)? | GOALS.1–3; C.11; ECO.5; MA.9; OPS.22; GOALS.11 |
-| 12 | [GOALS.11 - Build a priority scale for offers and replacements](#goals11---build-a-priority-scale-for-offers-and-replacements) | Draft | Ranking; ties. Can one scale preserve both the offers and the right to change them? How many ranks (§4.4)? What would we have to tell apart (§4.5)? | GOALS.10; C.40; PSDA.6; CAD.3 |
+| 12 | [GOALS.11 - Build a priority scale for offers and replacements](#goals11---build-a-priority-scale-for-offers-and-replacements) | Stable | Ranking; ties. Can one scale preserve both the offers and the right to change them? How many ranks (§4.4)? What would we have to tell apart (§4.5)? | GOALS.10; C.40; PSDA.6; CAD.3 |
 
 # Goals and OKR Readme
 
@@ -70,7 +70,7 @@ These entries help you find a useful first operation. If you have been asked to 
 - **Question:** What must the agent obtain, what may it do, and how will completion or an impasse be recognized?
 - **First useful result or blocker:** A usable assignment with available inputs, action limits, completion evidence and a continuation arrangement suited to the actual runtime.
 - **Start with:** GOALS.7.
-- **Stop or return:** Use an ordinary bounded instruction when it suffices. Obtain a missing decision or access condition from its holder before the dependent action.
+- **Stop or return:** Use an ordinary bounded instruction when it suffices. Obtain any missing decision from those authorised to make it. Before relying on access, check both permission and what the configured agent can actually reach. If necessary access is missing, ask whoever can provide it or arrange an authorized alternative before the dependent action.
 
 ### Practical-Use Cards
 
@@ -266,7 +266,7 @@ Evidence of successful local use supports that use. Measured improvement in orga
 ## GOALS.12 - Pursue a goal from agreement to revision
 
 **Type:** Method pattern.
-**Status:** Draft.
+**Status:** Stable.
 
 ### GOALS.12:1 - Problem frame
 
@@ -290,7 +290,7 @@ Giving the performer room to choose can make a promise feasible. A recipient may
 
 #### GOALS.12:4.1 - Start with the reliance the work must support
 
-What will you do differently if you get the result, get only part of it or have to wait? When someone else will use it, ask them. What condition must hold for that use and when? Include what must stay as it is, for whom and for how long. If participants give different answers, find where the difference matters to the result, its grounds or the action. Use [GOALS.1 §4.2](https://fpf.tools/GOALS.1:4.2) to settle which claim each person is making.
+Take the job that depends on the result. Compare what the user can do with the whole result, with part of it and after a delay. Trace the first step that would change back to what it needs and by when. Ask the user if you can. Where the use is still uncertain, check the aim with GOALS.1 §4.1. Include what must stay as it is, for whom and for how long. If participants give different answers, find where the difference matters to the result, its grounds or the action. Use [GOALS.1 §4.2](https://fpf.tools/GOALS.1:4.2) to settle which claim each person is making.
 
 A forecast gives a reason to expect an outcome. A commitment can give someone grounds to build their own work around it. A shortfall against an ambition can justify trying something different even while the forecast holds and the obligations are being met. Take the commitments in force, including those outside the improvement effort, into the choice of means. For an inquiry, specify the question that a well-founded finding would help to settle. The answer may still be uncertain after competent work. Who needs the investigation, who needs a definite answer, and what could each do if the answer remained open?
 
@@ -301,7 +301,7 @@ Start with how the work would actually produce the wanted condition. Who can do 
 Now follow that **same work** in two directions.
 
 * **Afterwards, what would establish achievement?** Start with the people or cases the goal covers. Could all the proposed signs be present and the result still be missing for some of them? Use [GOALS.2 §4.3](https://fpf.tools/GOALS.2:4.3) to test the signs together. Can this way of working hide exceptions, remove the evidence or change who gets counted? If so, change the work or obtain evidence that will survive it. Ask whether making success on this test an advantage in [selecting the next job](https://fpf.tools/GOALS.10) would change what gets attempted.
-* **In time to act, what could warn us?** Start from the harm a late correction could no longer prevent. Which change of plan could prevent it? When could somebody still arrange and carry out that change? Work back through the time to act, decide, pass on the news and notice the danger. If you need an earlier indication, consider what would happen if it were wrong. A warning can justify preparing a substitute before it justifies abandoning the original plan. A later confirmation may still be essential for acceptance.
+* **In time to act, what could warn us?** Start from the harm a late correction could no longer prevent. Trace the likely failure back to a step someone could still change. Try securing its missing input, substituting another way to do it or protecting the recipient directly. Find the latest time each remedy could still work. Work back through the time to act, decide, pass on the news and notice the danger. If you need an earlier indication, consider what would happen if it were wrong. A warning can justify preparing a substitute before it justifies abandoning the original plan. A later confirmation may still be essential for acceptance.
 
 Place both observations and the work they require into the proposed course of action. Can they still be made and used at the right times? If asking, waiting or preparing changes what is possible, compare the changed courses. Where [planning and correction run at different rates](https://fpf.tools/C.43:4.1.5), check what the people doing the work can still correct before the next revision takes effect. Return a shortfall to the timing of that revision or to the means they need now. [Trace the warning and the proof of delivery](#goals125---archetypal-grounding).
 
@@ -341,7 +341,7 @@ When you hand over the work, try the next decision with what the successor will 
 
 #### GOALS.12:4.5 - Follow the work back to the aim
 
-Carry out the work by the chosen subject methods. What has changed for the recipient? Check what was attempted and what it produced, including partial results, people left waiting and effects on other commitments. For a claim of improvement, what was the alternative? For a claim of achievement, apply the agreed test to the work actually covered. For a claim that the method caused the improvement, compare with what would have happened without it.
+Carry out the work by the chosen subject methods. What has changed for the recipient? Check what was attempted and what it produced, including partial results, people left waiting and effects on other commitments. For a claim of improvement, use the agreed comparison where there is one. Otherwise identify what you claim to have improved on. Check how differences in the work, population or period affect that comparison. For a claim of achievement, apply the criterion for that goal to the work it covers. Use the agreed test where one applies. For a claim that the method caused the improvement, compare with what would have happened without it.
 
 At a warning or a change in what matters, use [GOALS.4](https://fpf.tools/GOALS.4) to decide what to continue, correct, replace or end. Which grounds changed? If a substitute has become available, try §4.3 again before renewing the reserve. If the warning no longer reaches anyone able to respond, change the way work is assigned or protected. If the result is no longer wanted, find out who still relies on it. A changed aim can make a new promise sensible while the old one remains in force.
 
@@ -425,9 +425,9 @@ A goal needs enough stability to orient action and enough revisability to respon
 
 #### GOALS.1:4.1 - Recover the desired condition and its grounds
 
-Use an obligation or an adopted purpose directly where it settles the choice. Otherwise start with the work. If you know the decision or operation to be helped, what lets it succeed now and where does it break down? If the recipient is still unknown, follow what someone produces to its next use. Who uses it, and what does it let them do? When the handover succeeds, what did the recipient have to add or redo? Who else could use the result, and what keeps them from doing so? Ask what would become possible with different help, timing or terms of access. Check a proposed benefit against the work of the people who would receive it. If the contribution itself is still to be found, [STR.5 §4.1](https://fpf.tools/STR.5:4.1) offers other ways to look for it.
+Use an obligation or an adopted purpose directly where it settles the choice. Otherwise start with the work. If you know the operation or decision, trace an attempt or plan from the inputs to what the user can do afterwards. Compare what each step needs with what actually arrives. If you know only the product, trace where it goes or what operation could use it. Include what the recipient has to add or redo, even on a successful handover. To look for other users, consider the same job with less help, time or access. Find who faces those limits and whether the result would help them. Check a proposed benefit against the work of the people who would receive it. If the contribution itself is still to be found, [STR.5 §4.1](https://fpf.tools/STR.5:4.1) offers other ways to look for it.
 
-Keep the local result fixed. Could the recipient still be unable to act in time? Find which condition of use could fail. Which conditions are you responsible for securing? Who can supply what they require, and what would you need from them? When several recipients may rely on the result, identify the combinations of claims the work must support ([§5](#goals15---archetypal-grounding)).
+Keep the local result fixed. Work back from when the user could put the result to use. Check any deadline. Compare the time, access and help each step requires with what the user can secure. Establish what any applicable agreement obliges you to provide. For any shortfall, find who controls the missing provision and what it takes to obtain it in time. When several recipients may rely on the result, identify the combinations of claims the work must support ([§5](#goals15---archetypal-grounding)).
 
 Now keep the intended use fixed. Try another way to supply what made it possible, including what the recipient had to add. If it works, check whether the original contribution is also required in its own right. If your decision depends on whether a contribution is indispensable, [test the alternatives on the same terms in GOALS.12 §4.3](https://fpf.tools/GOALS.12:4.3).
 
@@ -534,7 +534,7 @@ Simple measures aid attention and comparison; omitted conditions can defeat thei
 
 #### GOALS.2:4.1 - Construct the achievement claim from a good result
 
-What would the recipient accept as achievement, for whom and by when? Keep the protected conditions in the comparison. Apply the criterion in force. To design one, compare a good result with a nearby failure. What difference would change the judgement? For continuing service, choose the window over which the condition matters. For a finite task, state what closes it and how unfinished work remains visible. For a capability, identify performance under the relevant support and variation.
+Establish what the recipient would accept as success, for whom and by when. Apply the criterion in force. To design one, follow the intended use with the recipients and sketch a result that would let them proceed. Keep any limits set by an applicable rule or commitment. Establish who can adopt the proposed criterion (GOALS.1 §4.1). Try changing when the result arrives, what it includes, who gets it or what help they have. Keep the other terms fixed where possible. Look for two cases on opposite sides of a limit. In which could the recipient proceed, and which, if either, would breach a rule or commitment? Use differences that change the answer to design the test. For continuing service, choose the window over which service must hold. For a finite task, state what closes it and how unfinished work remains visible. For a capability, identify performance under the relevant support and variation.
 
 Would an intermediate contribution complete the assignment? If a further effect is due, establish why to expect it and how to check it ([§5](#goals25---archetypal-grounding)). Which observation could justify acting in time to help? Proof of the final result may arrive too late. An earlier signal can justify intervention while leaving achievement open ([GOALS.4 §4.1](https://fpf.tools/GOALS.4:4.1)).
 
@@ -562,7 +562,7 @@ If you use a weighted mean, could high marks hide a mandatory failure? Suppose t
 
 **Would that exclude a permitted success?** For finitely many possible scores with both successes and failures, compare the lowest score of a success with the highest score of a failure. If the former is higher, it can serve as the cutoff. Otherwise any cutoff admitting that success admits that failure. If different answers were lost in the total, change the combination rule. If even the individual answers can coincide, return to §4.2 for the missing evidence ([§5](#goals25---archetypal-grounding)). Keep an unknown outcome open. Check separately whether supplying evidence was itself required.
 
-To test the need for a particular KR, look for a permitted success without it. If you find one, the KR may still identify an alternative route, give an early warning or express a separate demand. State its use. When designing a complete rule, revise any requirement that would exclude that success. If an existing rule conflicts with the objective, report the difference to whoever can resolve it.
+To test the need for a particular KR, look for a permitted success without it. If you find one, the KR may still identify an alternative route, give an early warning or track a separate obligation or aim. State its use. When designing a rule to recognise every permitted success, change the test that would exclude this one. Keep any independent obligation in force. If an existing rule conflicts with the objective, report the difference to whoever can resolve it.
 
 **What must go together?** Follow the [deliveries (OPS.11.1 §4.4)](https://fpf.tools/OPS.11.1:4.4) to the unit the goal concerns. Try assigning the second part to a different case for the same recipient, keeping both totals fixed. Would that break the promise? If so, count the parts together only for the same case and recipient. Try varying any other link on which fulfilment depends. Count people only when receipt of both parts by the person suffices. Count each qualifying unit once, however many records describe it.
 
@@ -661,11 +661,11 @@ For each material goal, use GOALS.1 to distinguish its desired result, forecast,
 
 #### GOALS.3:4.2 - Recover the actual dependencies
 
-Start with a way to obtain the wanted result. Work back from each use. Who could supply what, by when and on what terms? Confirm this with the providers. Include what it takes to demonstrate success and to intervene while a correction can help ([GOALS.12 §4.2](https://fpf.tools/GOALS.12:4.2)). Now ask each provider who else depends on that work or needs the same means at the same time. This can reveal a commitment outside the group setting the goals.
+Use an existing plan or sketch one by working back from each use. Take the last step the recipient needs and trace its inputs to people or services able to supply them. Confirm what they could provide, when and on what terms. Include what it takes to demonstrate success and to intervene while a correction can help ([GOALS.12 §4.2](https://fpf.tools/GOALS.12:4.2)). Now ask each provider who else depends on that work or needs the same means at the same time. This can reveal a commitment outside the group setting the goals.
 
 Would another way still meet the need? What has to be ready before work starts? What must be available alongside it? A shared theme alone creates no such dependence. Compare substitutes on their own terms. In some circumstances it is access to an alternative that must be secured now ([GOALS.12 §4.3](https://fpf.tools/GOALS.12:4.3)). Recheck the combined plan when a substitution changes what anyone can still use.
 
-**One objective or linked local goals?** Suppose each team delivers its part. Could the whole still fail? Look for a missing contribution or a choice the teams must make together. Linked goals may suffice when each team can meet its terms and the parts fit. Agree who will deliver what to whom, when, how they will judge it and who must respond to an exception. Where the parties must make trade-offs together, a shared objective can guide them. Identify who can settle the trade-off. Use the teams’ own goal lists if their contents and the way they were adopted already establish the agreement. Merely repeating a KR does not establish it.
+**One objective or linked local goals?** Try fitting together results that meet each team’s own terms. Vary dates, formats and decisions each team is free to choose. Where the combined result could still fail the user, even with everything delivered on time, trace the shortfall to a missing contribution or a choice the teams must make together. Linked goals may suffice when each team can meet its terms and the parts fit. Agree who will deliver what to whom, when, how they will judge it and who must respond to an exception. Where the parties must make trade-offs together, a shared objective can guide them. Identify who can settle the trade-off. Use the teams’ own goal lists if their contents and the way they were adopted already establish the agreement. Merely repeating a KR does not establish it.
 
 Combine demands at the times the means must be available. Include preparation, coordination, checking, learning, maintenance and recovery where they occupy the limiting resource. A single performance can meet two goals if it supplies both recipients with what their terms require by their respective deadlines. Count that use once, adding any extra work the second use entails. Two separately promised performances each need provision. Access to data, time for a professional decision or a recipient’s response can become the limiting condition even when AI reduces other work. [Compare separate uses with work that can count for both goals (§5)](#goals35---archetypal-grounding).
 
@@ -764,7 +764,7 @@ Frequent observation can permit timely action while consuming attention or inter
 
 #### GOALS.4:4.1 - Choose an occasion that can change the work
 
-Recover the goal, achievement criterion, forecast, commitment and means in force. Which observation could change what you do next? When could a correction still protect the recipient? Work back from its effect to the latest time to act, communicate, decide and obtain the warning. A finding about achievement may come too late. Use a periodic review, an event signal or another arrangement that can reach someone able to act in time ([C.43 §4.5.1](https://fpf.tools/C.43:4.5.1)).
+Recover the goal, achievement criterion, forecast, commitment and means in force. Suppose a contribution is lost or the recipient can no longer use it as planned. Trace the work to the earliest sign someone could observe. Compare the time left with what it takes to restore or replace the contribution or protect the recipient another way (GOALS.12 §4.2). Work back from when the response must take effect to when someone can still act, communicate, decide and obtain the warning. Check whether acting at the limit counts. A finding about achievement may come too late. Use a periodic review, an event signal or another arrangement that can reach someone able to act in time ([C.43 §4.5.1](https://fpf.tools/C.43:4.5.1)).
 
 **How long could we leave between checks?** Start from the event that could call for action and the time by which the response must take effect. How long could each warning wait from when it becomes available to the cutoff of a review that includes it? Bound the wait before the first cutoff too. Make sure even a warning from the last event in scope can reach a review within that bound. Between successive cutoffs, a warning that just misses one waits at most one interval if it remains available and the next review includes it. Check how the rule treats arrival at the cutoff.
 
@@ -784,7 +784,7 @@ Look for the earliest point at which the plausible accounts differ. What could s
 | --- | --- |
 | Evidence is missing, stale or refers to another population. | Repair or qualify the observation before making the dependent judgement. |
 | An action called for by the plan was missed. | Find what prevented it. If provision failed, obtain what was missing, change the allocation or seek a change in the commitment from whoever can authorize it. |
-| The action was performed and the expected result did not follow. | Establish what that outcome shows about the goal and the method under the agreed conditions. Report it. If another decision remains, consider continuing, changing the method, investigating the cause or stopping on the grounds available. |
+| The action was performed and the expected result did not follow. | Compare the circumstances of the attempt with those the plan assumed. Establish what this outcome shows about the goal and the method in the actual circumstances and what carries over to any circumstances covered by a promise. Report it. If another decision remains, consider continuing, changing the method, investigating the cause or stopping on the grounds available. |
 | The goal remains difficult and worthwhile, and useful means are available. | Keep a justified next action or revise the action, help or provision where the evidence warrants a change. |
 | The recipient's need or governing priority changed. | Reconsider the goal with the authorized owner and affected participants. |
 | The result meets the achievement criteria for the specified population and period. | Apply the agreed terms for closing the finite goal or accepting this period of service. Continue any outstanding or recurring duties. |
@@ -912,7 +912,7 @@ Make the relevant goals and current interpretations accessible to those who need
 
 Set the initial review rhythm from how quickly evidence can change action, the work's horizon and the burden on participants. A periodic check-in can combine actual result, forecast, evidence basis, material obstacle and the next decision. If a threatened dependency cannot wait, [work back from the last useful correction](https://fpf.tools/GOALS.4:4.1) to the event that should trigger a warning. Would participants notice it in time as they work? If you interrupt them, what could they still change and what would it cost them to resume? Existing working conversations can supply this result without another meeting.
 
-Use GOALS.4 to distinguish a data problem, failed means, missing provision, worthwhile stretch and obsolete aim. Make the resulting decision effective at its owner. Leave an adequate continuation unchanged when no useful correction is called for. A reporting norm that punishes unwelcome forecasts should be addressed through the actual consequence arrangement in GOALS.8 and OCE; exhorting honesty while preserving the conflicting incentive leaves the obstacle in place.
+Use GOALS.4 to distinguish a data problem, failed means, missing provision, worthwhile stretch and obsolete aim. Take the finding to whoever can change the arrangement. If a change is agreed, check when it takes effect and whether the people affected can act on it (GOALS.4 §4.4). Leave an adequate continuation unchanged when no useful correction is called for. A reporting norm that punishes unwelcome forecasts should be addressed through the actual consequence arrangement in GOALS.8 and OCE; exhorting honesty while preserving the conflicting incentive leaves the obstacle in place.
 
 Use CFR—conversations, feedback and recognition—to make help, learning and contributions visible. GOALS.8 develops the work, including privacy and personnel-use boundaries. Find out whose work made a needed contribution possible, particularly where another team received the credit. What did the other team obtain or decide as a result? Distinguish the help provided from any effect attributed to it ([§5](#goals55---archetypal-grounding)). The organizational result may depend on work absent from an individual's own KR list.
 
@@ -1016,7 +1016,7 @@ For a learning goal, state the later task, conditions, allowed assistance and ev
 
 #### GOALS.6:4.3 - Bridge an adopted intention to suitable action
 
-When the person accepts the goal and the difficulty is acting on a suitable intention, an implementation intention can connect a recognizable situation to an instrumental response. Work back from the action to the last occasion on which starting it would still help. Which earlier signal will the person actually encounter ([§5](#goals65---archetypal-grounding))? If an occasion passed, [did the person notice it and recall the intention](https://fpf.tools/A.15.8:4.2.1)? Could they act then? Choose a cue they can notice and a response that can help. Rehearse or clarify the connection if needed. Revisit it when conditions require another response. Gollwitzer and Sheeran's planning review supports this way of planning. The person still needs the skill, means and reason to pursue the goal.
+When the person accepts the goal and the difficulty is acting on a suitable intention, an implementation intention can connect a recognizable situation to an instrumental response. Work back from the action to the last occasion on which starting it would still help. Follow the person’s usual work up to that point. Look for something they encounter while they can still act, such as the arrival of a request in a queue they use ([§5](#goals65---archetypal-grounding)). If an occasion passed, [did the person notice it and recall the intention](https://fpf.tools/A.15.8:4.2.1)? Could they act then? Choose a cue they can notice and a response that can help. Rehearse or clarify the connection if needed. Revisit it when conditions require another response. Gollwitzer and Sheeran's planning review supports this way of planning. The person still needs the skill, means and reason to pursue the goal.
 
 Use a simpler arrangement when adequate: a ready work space, an agreed protected interval, a direct reminder or an existing routine may answer the difficulty. The choice follows the observed problem and the person's feasible conditions. Keep the next action small enough to be performed but large enough to make a useful contribution; a tiny activity that avoids the hard operation is no substitute for it.
 
@@ -1113,7 +1113,7 @@ If you want to develop or assess a person’s judgement, [which decision is thei
 
 #### GOALS.7:4.3 - Make continuation possible across the real boundary
 
-Can the agent recover the current goal, the decisions and evidence it depends on, what was accepted and what remains? Keep enough of the original request and its grounds to detect a change of purpose. Distinguish a proposal from a revision in force. Who changed what, when and why? When does it take effect? [Update the work that depends on it](https://fpf.tools/GOALS.12:4.5). Check that the next session can identify the sources and the conditions for reusing each result. Use the existing account if it suffices. Where an interruption could erase a decision or leave the effect of an action uncertain, preserve what is missing as the work proceeds. Put it where the agent can recover it.
+Try to resume the next action or decision using only what the agent could recover after a stop. Compare the reconstructed goal, grounds, accepted results, outstanding work and obligations with the current assignment and the work actually done. Keep enough of the original request and its grounds to detect a change of purpose. Distinguish a proposal from a revision in force. Who changed what, when and why? When does it take effect? [Update the work that depends on it](https://fpf.tools/GOALS.12:4.5). Check that the next session can identify the sources and the conditions for reusing each result. Use the existing account if it suffices. Where an interruption could erase a decision or leave the effect of an action uncertain, preserve what is missing as the work proceeds. Put it where the agent can recover it.
 
 Choose the continuation arrangement from the actual system. A persistent execution can continue within its budget. A new session may need explicit recovery of the task and saved work. Scheduled later work requires an effective scheduling mechanism. A written promise to return later does not establish that mechanism. Before relying on it, verify the relevant supported behavior and identify what happens at interruption or exhaustion.
 
@@ -1227,7 +1227,7 @@ For development, distinguish supported practice from performance used for conseq
 
 #### GOALS.8:4.3 - Recognize an evidenced contribution
 
-Start with what you can acknowledge about this person’s work. Separate making a contribution in time, its use by another participant, its effect on their choice and the outcome attributable to it. Was that choice still open? Could the recipient have made the same choice at the same time without this contribution? To credit someone with preventing a loss, establish how the response averted it and why the loss would otherwise have occurred, taking the other protections then available into account ([§5](#goals85---archetypal-grounding)).
+Start with what you can acknowledge about this person’s work. Separate making a contribution in time, its use by another participant, its effect on their choice and the outcome attributable to it. Put the arrival of the contribution beside the recipient’s earlier plans and the time of the choice. Check which other grounds and means the recipient already had for making that choice then. To credit someone with preventing a loss, establish how the response averted it and why the loss would otherwise have occurred, taking the other protections then available into account ([§5](#goals85---archetypal-grounding)).
 
 What individual acts follow from the shared result? Ask who must have acted for that result to have been obtained under the arrangements that actually operated. Try to account for it without the contribution in question. If another route was possible under the actual conditions and fits everything you observed, look for evidence that distinguishes the routes before attributing the work. Check who devised the solution, who performed the work and who arranged it separately where the distinction matters. Recognize what the evidence supports at each scope (§5).
 
@@ -1314,7 +1314,7 @@ Acquisition uses capacity that also serves current work. Whole-task practice sup
 
 #### GOALS.9:4.1 - Define the contribution the practice must supply
 
-Start with the receiving task. What would the performer have to notice, construct or decide, and what help will be available? A particular forthcoming assignment can be supported by comparable earlier work. For a claim spanning different tasks or conditions, take the way of working used or proposed for one task. Would it still work in the other conditions with the help available there? What would the performer have to change or keep doing, and what evidence supports that performance across the range? Distinguish the operation a person has to supply from one you will supply for them ([§5](#goals95---archetypal-grounding)).
+Start with the receiving task. What would the performer have to notice, construct or decide, and what help will be available? A particular forthcoming assignment can be supported by comparable earlier work. For a claim spanning different tasks or conditions, take the way of working used or proposed for one task. In each new setting compare what that way requires at each step with what the performer can obtain there. At a shortfall, identify the replacement work or help needed and follow the revised method through the remaining steps. Check what supports performance of the whole task with the help available there, using comparable attempts or, where needed, a trial (§4.3). State what the evidence covers. Distinguish the operation a person has to supply from one you will supply for them ([§5](#goals95---archetypal-grounding)).
 
 Inspect available results first. A skilled team with an adequate current practice may already supply the required contribution. Reuse it and address any remaining gap. When a result is missing, distinguish a subject-method omission, a human capability gap, unavailable provision, an ineffective assignment or a participation/consequence conflict. OCE.10 supplies the organizational investigation when rival explanations change the remedy.
 
@@ -1340,7 +1340,7 @@ Arrange access to the method, current definitions and help. Provide continuing s
 
 #### GOALS.9:4.5 - Revise the practice by its contribution and full burden
 
-Observe whether the practice addresses the original difficulty and which condition causes a failure. Repair the method, learning, tools, assignment or consequence arrangement at its actual owner. A repeated failure after the same correction calls for reconsidering the explanation of its cause. More sessions or a larger goal template are useful only if they supply the missing contribution.
+Return to occasions when the practice was needed, including those on which nobody used it. Trace what the participants could do, what they did and what reached the recipient. Compare possible causes of any shortfall (§4.1). Work with whoever can change the method, training, tools, assignment or incentives involved. A repeated failure after the same correction calls for reconsidering the explanation of its cause. More sessions or a larger goal template are useful only if they supply the missing contribution.
 
 Compare the new arrangement with the competent baseline. For a forecast, include the work expected to cease, its replacement where its functions are still needed, and the grounds for those assumptions. To report savings already realized, establish what actually ceased and what effort the replacement, transition and continuing support required. Include checking and interruptions even where the direct effort falls (§5).
 
@@ -1356,7 +1356,7 @@ Retain, simplify, extend, replace or end the practice according to its useful co
 
 ### GOALS.9:6 - Bias-Annotation
 
-A successful enthusiastic team can conceal requirements absent elsewhere. State retained help, available data, participation and workload conditions when extending the practice. Access to an AI or a course is an enabling condition, while the needed contribution and evidence depend on how it is used.
+A team’s success can depend on help, access or spare time another team lacks. Trace how the first team carried out a difficult step and check what the next team could use there. State retained help, available data, participation and workload conditions when extending the practice. Access to an AI or a course is an enabling condition, while the needed contribution and evidence depend on how it is used.
 
 ### GOALS.9:7 - Conformance Checklist
 
@@ -1371,7 +1371,7 @@ A successful enthusiastic team can conceal requirements absent elsewhere. State 
 
 **Rollout completion as capability:** observe the actual goal-work contribution and its required variation.
 
-**Training for an authority or resource failure:** obtain the missing condition or change the arrangement at its owner.
+**Training for an authority or resource failure:** trace the blocked step to the permission or resource it needs. Obtain it from those who can supply it in time or agree on a different way to do the work with those entitled to decide.
 
 **Mandatory independent mastery:** retain competent assistance when it meets the actual goal; establish independence where that is the required result.
 
@@ -1466,7 +1466,7 @@ For a risk-neutral chooser paid a fixed sum plus a fee per verified unit, compar
 
 Compare a wanted option with a rival. Subtract the rival’s return at zero fee from the wanted option’s return at zero fee. Add the fee times the difference in expected units (wanted minus rival). A strict advantage requires a positive total. More expected units give a strict lower bound on the fee, fewer a strict upper bound. At equal expected counts compare the returns at zero fee. If risk, timing or the value of other work matters, use the comparison appropriate to this participant.
 
-Suppose the chooser maximizes expected return and can take **any** tied maximum. With at least one option available, every maximizing choice is acceptable precisely when each unacceptable rival loses to some acceptable option. Otherwise the best unacceptable return at least matches the best acceptable one, if any. For each rival keep fees that let **at least one** acceptable challenger beat it. Take the union over those challengers, then intersect the results across **all** unacceptable rivals and situations sharing the fee. If the work depends on participation, a tie for first place allowing refusal fails the test. Apply payment and other feasibility limits.
+Suppose the chooser maximizes expected return and can take **any** tied maximum. With at least one option available, every maximizing choice is acceptable precisely when each unacceptable rival loses to some acceptable option. Otherwise the best unacceptable return at least matches the best acceptable one, if any. For each rival keep fees that let **at least one** acceptable challenger beat it. Compare the fee ranges across **all** unacceptable rivals and situations sharing the fee. Keep a fee only if it passes this test against every such rival in every such situation. Different options can defeat different rivals. If the work depends on participation, a tie for first place allowing refusal fails the test. Apply payment and other feasibility limits.
 
 If the chooser can instead settle for a return within a margin of the best as in §4.3, require the corresponding margin against every unacceptable rival, including refusal when applicable. This works because a highest acceptable return exists whenever any acceptable allocation is available. It must clear the required margin against each rival, even if different challengers were used to establish the bounds. If no fee survives the applicable test, this fee scheme cannot give the guarantee under these assumptions.
 
@@ -1476,7 +1476,7 @@ If the chooser can instead settle for a return within a margin of the best as in
 
 #### GOALS.10:4.5 - Can one priority rule serve several situations?
 
-Which facts will the rule use to give priority? When it awards the next job to **any** highest scorer, what must defeat each unacceptable job? If customers must see a range, which jobs have to tie at the top? What would it cost to leave one out? Now take each permitted change of work. What would the same comparison allow the performer to give up? Use §4.3 to decide which losses to prevent and which changes to protect.
+List the facts the rule can use at assignment. Where **any** top scorer can win, put each unacceptable job beside the available jobs that could beat it. If customers see all and only the highest scorers, tie the jobs that must appear together at the top. Check what each omission would cost. Now apply the same priorities to each change of work and trace what the performer could give up. Use §4.3 to decide which losses to prevent and which changes to protect.
 
 For one strict order of categories where any acceptable choice will do, [choose the next category that can safely come first](https://fpf.tools/GOALS.11:4.2). For a promised display or a rule allowing a replacement exactly when it maintains or increases priority, [derive the comparisons](https://fpf.tools/GOALS.11:4.3). When both decisions use one score per category, [fit them together](https://fpf.tools/GOALS.11:4.4). Check the required comparisons in both directions. Must an offer outrank a possible replacement to keep it off the initial list while the right to switch requires at least as high a score for the replacement ([§5.2](https://fpf.tools/GOALS.10:5.2))?
 
@@ -1573,7 +1573,7 @@ For the grounds of the ordering and scale constructions in §4.5, see [GOALS.11 
 ## GOALS.11 - Build a priority scale for offers and replacements
 
 **Type:** Method pattern.
-**Status:** Draft.
+**Status:** Stable.
 
 ### GOALS.11:1 - Problem frame
 
@@ -1658,7 +1658,7 @@ Try adding each of the facts that can break the chain, one at a time in separate
 
 #### GOALS.11:4.6 - Take the priorities back to the work
 
-The order calculation is exact for fixed sets and comparisons. Different situations need not occur together for their demands on the same standing rule to conflict. But can every situation used in the argument still arise **under that rule**? If the priorities themselves change what gets offered or attempted, reconstruct the reachable choices under each proposed rule. A conflict confined to cases the rule prevents cannot refute it. Check what the prevention itself costs the recipients.
+The order calculation is exact for fixed sets and comparisons. Different situations need not occur together for their demands on the same standing rule to conflict. But can every situation used in the argument still arise **under that rule**? Start before the first offer. Follow the responses each proposed rule allows, including declining or waiting. After each response work out which jobs, evidence and time would still be available for the next choice. Use actual booking or submission terms to rule out a sequence. A conflict confined to cases the rule prevents cannot refute it. Check what the prevention itself costs the recipients.
 
 If the scale fails, ask which decision it would be better to make separately. Could you show the whole set and test a proposed replacement on its merits? If someone can authorize exceptions, include those choices too. If the scale works, check with the performer how the promised [range can actually be supplied](https://fpf.tools/CUST.4:4.2.1) and what [choices the implementation preserves](https://fpf.tools/CAD.3:4.4). Can the customer exercise the right while it is useful?
 
@@ -1670,7 +1670,7 @@ If the scale fails, ask which decision it would be better to make separately. Co
 
 Now suppose the shop is allowed to rank jobs only by the time left until collection, with every order due today having less time left than any order due tomorrow. The clerk obtains the time both batches became available for scheduling and each promised collection time, and passes on the interval. The press can give priority to the shorter interval even if it may not rank customers by either time separately. If the clerk obtains the second time only after assigning the slot, return to §4.5: this distinction would arrive too late.
 
-**The draft on offer (§§4.3–5).** In [the editor’s choice](https://fpf.tools/GOALS.10:5.2), the full draft with the extension must beat the complete shorter one at first, yet the editor wants to be able to switch to the shorter one. The resulting conflict survives even with a distinct category for every draft. Change what is shown or use a separate condition for the switch.
+**The draft on offer (§§4.3–5).** In [the editor’s choice](https://fpf.tools/GOALS.10:5.2), the full draft with the extension must beat the complete shorter one at first, yet the editor wants to be able to switch to the shorter one. The resulting conflict survives even with a distinct category for every draft. If the editor agrees, offer both complete drafts initially. To keep the original offer, propose allowing a switch on request when the shorter draft preserves both prices and their applicable limitations (GOALS.10 §5.2).
 
 **Who can stop the revisions (§§4.4, 4.6)?** This time either complete draft may already be in use, independently of its score. Only those two drafts are eligible and their scores stay fixed. Each time the editor receives a draft, the service holds it for five minutes. Up to and including the end of the fifth minute the editor may request a switch exactly when the other draft scores at least as high. The service takes ten minutes to supply the replacement. The same terms apply again. Without a timely request the service delivers the current draft. Delivery takes another five minutes and must finish within 25 minutes of first showing the editor a draft.
 
