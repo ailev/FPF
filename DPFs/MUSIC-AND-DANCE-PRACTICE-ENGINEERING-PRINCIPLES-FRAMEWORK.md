@@ -778,13 +778,7 @@ Revisit a distinction when new evidence changes the question or the answer that 
 
 #### MDPE.8:2.1 - Begin with the question or decision
 
-If you have only a name or a request such as “save this dance”, follow a performer, teacher or listener through an occasion they would like to keep or make possible. From their account, a record or your proposed occasion, pick out what they need to do or experience and what might prevent it. Check that interpretation against the request. State the question in the terms of the work. For a decision, identify the choice and who will use the result. For example, ask one of the following.
-
-- Which Zouk teaching and partnering change should we trial next?
-- Can this robot–instrument configuration perform the selected material under live tempo changes?
-- What limited the pair’s use of this figure in the recorded social improvisation?
-- Should this festival change its judging and presentation arrangement?
-- What must be rebuilt before this nearly lost repertoire can be performed again?
+If you have only a name or a request such as “save this dance”, follow a performer, teacher or listener through an occasion they would like to keep or make possible. From their account, a record or your proposed occasion, pick out what they need to do or experience and what might prevent it. Check that interpretation against the request. State the question in the terms of the work. For a decision, identify the choice and who will use the result. For the difference between explaining one performance and deciding what to change, see §§4.1–4.3. For a record intended for reuse, see §4.4.
 
 If the subject remains unclear, say which ambiguity prevents an answer. A record that already settles what happened can complete a question about that performance.
 
@@ -1019,9 +1013,7 @@ primary subject of this brief. Identify any other undertaking whose result or us
 
 At the scale the brief concerns, ask whether the outcome depends on how parts are organized or used together. Follow those relations as far as they can change what the recipient must explain, design or do. A brief confined to one event can stop at that event. Two briefs about the same performance might concern a player’s entrance or how the ensemble keeps its shared entrance while the player varies a phrase. Where possible hold the player’s part fixed and vary the others. If they must change together, trace why. A new tempo may change everyone’s preparation time. Compare feasible versions and keep the shared constraint in the brief. If the answer changes, include the relation that accounts for the change. At the chosen scale decide what the model must distinguish. The sounding order can suffice to describe the entrance. To design how the players find it, the model may also have to show which cue each can perceive in time. Follow a contribution from another practice as far as the commission needs it.
 
-A festival project may change the system that produces one event while investigating whether its curation
-and teaching support development of a style. Results from that event concern the specified
-occasion. A claim about the whole series or the style needs evidence at the corresponding scale.
+A finding about one occasion supports a claim about a series or a style only to the extent that the evidence covers that claim. An earlier activity can use up an opportunity the later work needs. Trace what each participant will have done by then. If the assessment needs a first encounter, check that one will still be possible on the agreed terms (§4.1).
 
 For an engineered system, use an existing suitable engineering result or obtain the one
 the project still needs. The table locates the corresponding systems engineering methods.
@@ -1302,7 +1294,7 @@ or MDPE.1 to clarify it. Change a figure, instrument or setting. What must parti
 
 #### MDPE.21:2.2 - Recover the current reproduction architecture
 
-For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances rely on the same performers, providers or equipment, check when and under what conditions the shared contribution is available. For recurrence, start at the later performance. Follow one needed response back to the material or encounter that could teach it and the occasions that could keep it in use. Check rehearsal records or ask the performers what reached them, what they practised and where they used it. The questions below help locate missing contributions. Use the methods in §7 for the ones you need.
+For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances rely on the same performers, providers or equipment, check when and under what conditions the shared contribution is available. Check eligibility at the time of use, allowing for earlier encounters. Where one performer cannot fill two parts at once, find an assignment that works for all the parts together. One candidate for each part taken separately need not suffice (§4.1). For recurrence, start at the later performance. Follow one needed response back to the material or encounter that could teach it and the occasions that could keep it in use. Check rehearsal records or ask the performers what reached them, what they practised and where they used it. The questions below help locate missing contributions. Use the methods in §7 for the ones you need.
 
 | Architecture concern | Practical question |
 | --- | --- |
@@ -1315,11 +1307,7 @@ For a historical question, trace the performance to the conditions that made it 
 | Memory and recurrence | Which embodied capability, repertoire, archive, curriculum, instrument setting, venue practice, or recurring event makes later recovery possible? |
 | Supporting environment | Which schools, ensembles, venues, platforms, instruments, software, providers, archives, or event series enable or constrain the other relations? |
 
-**What would have to happen again?** Separate the actions that make up one performance from the way performers keep a practice going. An action can contribute to both. For example, in one dance, bodily coordination, a response to a partner, execution of a figure, use of a style and participation in an event can coincide. A partner who picks up the response and uses it elsewhere can help the practice spread.
-
-For a musical example, suppose an ensemble plays a phrase in response to a cue. A recording may show where the phrase fits in that performance. To explain how it entered the repertoire, trace who selected or repeated the phrase. Who kept it available, by what means and for whom? Could the original players bring it back without teaching anyone else?
-
-If the aim is for substitutes to enter on cue, find out what they use to recognize the cue and when they come in. Two players could learn from the same recording without learning from each other. A substitute could also play the phrase at a rehearsed time. Vary the timing of the cue in rehearsal. Does the entry follow it? That test can distinguish ways of playing. For the history of transmission, trace which sources each player used. To judge what a particular source contributed to learning, use a comparison that separates the effect of that source from prior skill and other help ([MDPE.17:3.5](#mdpe1735---establish-what-the-receiver-did)).
+**What would have to happen again?** Separate the actions that make up one performance from the way performers keep a practice going. An action can contribute to both. To distinguish recurrence by the same performers from transmission, trace who selected or repeated the response, how each performer acquired or recovered it and what kept it available. Look for a shared source. To distinguish a response to a cue from a rehearsed sequence, find an occasion when the two would lead to different actions. For the history of transmission, trace which sources each performer used. To judge what a particular source contributed to learning, use a comparison that separates the effect of that source from prior skill and other help ([MDPE.17:3.5](#mdpe1735---establish-what-the-receiver-did)).
 
 When the performers change, keep the evidence for what the original group can reproduce. Check which parts of its practice the new performers can recover and which need further support.
 
@@ -1459,7 +1447,7 @@ equipment and proposed participation. The produced works can be studied where th
 recurrence concerns the relations that let other participants perform or adapt the practice.
 
 A proposal could emphasize choir capability, model and dataset interaction, teaching for a receiving group, or exhibition circulation
-and memory. For another performance by the original choir, examine the people, musical relations and support that occasion requires. When another group is intended to take up the practice, establish whether it can learn or otherwise obtain and perform those relations with the support available to it. An adequate record or an argument covering the required conditions can suffice. Use a representative test where the decision still needs one. Recordings, publicity and a successful installation
+and memory. For another performance by the original choir, examine the people, musical relations and support that occasion requires. When another group is intended to take up the practice, establish whether it can learn or otherwise obtain and perform those relations with the support available to it. An adequate record or an argument covering the required conditions can suffice. Use a representative test where the decision still needs one. If an entry coincides with both a cue and a rehearsed time, the timing alone leaves its source open. In an agreed rehearsal, vary the cue so the two timings differ. Which does the entry follow on that occasion? Recordings, publicity and a successful installation
 bear on the work produced and its presentation. For later recognition or retention, examine the relevant participants over time.
 
 #### MDPE.21:4.4 - One commissioned work
@@ -1594,13 +1582,7 @@ Choose a candidate boundary from the claim. Hold the local practice fixed and va
 If a transition matters and those grounds are disputed, compare the proposed identity rules and their consequences. A genre, scene, school or
 platform name can help locate it. Establish what the name denotes and what holds that entity together.
 
-For a choreo-camp, compare the wider commercial-dance scene with a proposed cross-city network.
-Recurring provision, teaching, migration and publication might link providers, teachers and learners
-as constituents, customers or other participants. Establish which relations form the network. For
-a festival, an existing producer might organize one edition. A continuing series organization
-may have different operations, commitments and an identity that persists between editions.
-
-Grouping accounts of several festivals can reveal a recurring pattern. Take a booking or cancellation between editions. Trace who could move it, whose schedules that bound, and who actually honoured the change. Compare this with independent bookings under the same name. What, if anything, connects those festivals into a continuing organization?
+For a claim about continuity across occasions, trace what carried over from one occasion to the next. For a commitment, who could change it and whom would that bind? For a result, what later work depended on it and how? Check whether separate arrangements under one name could account for the same evidence (§4.3).
 To identify a whole, establish the actual constituents, the relations through which
 they compose it, the other construction conditions in `A.1` and the criterion for
 its proposed kind. A macrovariable or a different view can guide that investigation.
@@ -1625,7 +1607,7 @@ a repertoire through teacher turnover does require evidence of that continuity.
 | Influence on participants | Which arrangements change what performers train, creators make, teachers teach, partners expect or events and media present? How do they reach the participants affected? |
 | Persistence and identity | The candidate remains identifiable across turnover of individual Agents, artifacts, events, venues, or trends under a stated reidentification rule. |
 | Temporal scale | How long does the relevant arrangement, commitment or memory persist in the whole compared with the work that depends on it? For example, what evidence connects the same teaching practice across successive teaching assignments? |
-| Larger-assembly compatibility | Identify a rule by which a larger scene, discipline, organization or cultural ecology could integrate the candidate. Establish whether its boundary, interfaces and identity can satisfy that rule. |
+| Larger-assembly compatibility | Identify a rule by which a larger scene, discipline, organization or cultural ecology could integrate the candidate. Establish whether its boundary, the required connections and its continued identity can satisfy that rule. |
 
 If an assignment is offered as evidence of continuity, use `A.2.1` to identify its kind, the relation it
 establishes, the participants and its extent. Examine whether the work performed, a maintained result or
@@ -1656,7 +1638,7 @@ relation. The novelty or importance of a change alone says little about the iden
 #### MDPE.24:2.5 - Establish which whole carries the claim
 
 For a first identification, or when the existing whole cannot carry the claim, establish all six construction conditions of `A.1`
-and the separate criterion for the candidate’s kind. Use the evidence for that candidate to
+and the separate criterion for the candidate’s kind. Use A.1 §4.3 to find the relation for that kind. What can the participants do together, what do the claims explain together or how does one operation contribute to a method? Follow the corresponding relation into a possible larger whole. Use the evidence for that candidate to
 explain why the particular boundary, architecture, capability, continuity or effect belongs to it.
 
 Identify the whole that bears the claim, its boundary, constituents and relevant interfaces, and how it persists through change.
@@ -1908,7 +1890,7 @@ To find what a preference or design assumes, try removing a feature the maker ke
 
 #### MDPE.9:2.2 - Produce materially different candidates
 
-Start with existing versions. To generate another, find what a part contributes and how else to supply it. What work does the doubling do? Try keeping a pitch in one instrument while freeing the answering part to breathe. When either change alone loses the exchange, change both parts together.
+Start with existing versions. To generate another, find what a part contributes and how else to supply it. Where two parts supply the same feature, try keeping it in one while freeing the other for the response. If changing either alone breaks the exchange, change both together (§4.2).
 Identify the derivation, edition, configuration or relation that distinguishes each candidate for the comparison.
 
 A material difference could change the answer or the choice for the intended use. It may concern
@@ -1928,7 +1910,7 @@ Work back one join at a time. For each ending keep the ways of approaching it th
 
 For a set piece, choose a sequence that works from the available start. For a live choice, keep the promised continuations available together until the players can tell which one to take ([MDPE.3 §2.6](#mdpe326---establish-coordination-and-examine-an-unresolved-relation)). If a player or section drops out, recheck the new neighbours and any later return that depended on the lost contribution.
 
-For performers who already know the constituent material, [Build and adapt a whole rhythmic performance from learned sections](#mdpe947---build-and-adapt-a-whole-rhythmic-performance-from-learned-sections) explains how to choose the form's sections, connect them and change the arrangement when phrase density, duration or participants change.
+Where the beat continues, check the time taken by the counted units and the fastest actions required within them separately. A change in subdivision can alter both. Include preparation and closing figures in the time for the whole. For performers who already know the constituent material, [Build and adapt a whole rhythmic performance from learned sections](#mdpe947---build-and-adapt-a-whole-rhythmic-performance-from-learned-sections) explains how to choose the form's sections, connect them and change the arrangement when phrase density, duration or participants change.
 
 #### MDPE.9:2.3 - Use adequate grounds and select a needed trial
 
@@ -2196,6 +2178,8 @@ Recover the seed well enough to vary it. A path, timing distribution, support, p
 
 **Can you change the quality of a transition while keeping its landmarks?** Hold the positions and arrival times fixed. Vary where the movement gathers speed, sustains effort, changes direction or comes to rest. Which change of energy, timing or use of space can a partner feel or a spectator see? Restore the preceding and following phrases. A change can leave the arrivals intact and alter the impetus for the next movement. If something more compelling emerges, check whether you can change the relation the piece was to develop. Where that relation still matters, keep it perceptible or offer the new idea as a different proposal (§§5.1–2).
 
+For motion along a smooth path parameterized by distance, if the performer must start and finish at rest, try a continuous nonnegative rate profile over the allotted time that vanishes at both ends and has positive integral. Divide its accumulated integral by the full integral to get the fraction of the path covered. Change the profile to change the timing. Check where the performer is when a partner needs the cue (§5.1).
+
 Work back from the response you want at the join. Should the next movement prolong the impulse, resist it or break it off? Try two ways of leaving the preceding movement and arriving at the next. Compare the whole passage from the intended view and from the partner’s position. If the change itself tells the partner how to answer, when can the partner tell the versions apart? Can they still prepare the answer and complete their own phrase? A separate signal may preserve the entrance. If the point of the piece is to answer the quality one perceives, keep that choice in the movement ([a duet in MDPE.Application §2.4](#mdpeapplication24---change-quality-and-relationships-not-only-positions)).
 
 For a mechanical inquiry, derive the effect of the changed quantity under the model. Match each quantity to the motion you can observe or specify. During a jump the hand can rise relative to the body. Its height alone will not tell you how far the centre of mass rose. Check where support ends and returns before using a flight law. For a center of mass in unpowered free flight under constant gravity, with equal takeoff and landing heights and negligible air resistance, ascent and descent take equal times. Over flight time `T`, vertical speed falls to zero in `T/2`. With gravitational acceleration of magnitude `g`, the vertical takeoff speed is `gT/2` and mean vertical speed on ascent is half that. The rise is therefore `gT²/8`. At fixed gravity the required **vertical** takeoff speed of the center of mass grows in proportion to the flight time. The rise grows as the square of that time.
@@ -2262,7 +2246,7 @@ For phrase B, replace each vertical rise by a diagonal to half the sideways reac
 
 #### MDPE.29:5.2 - Case B — Use relativity to generate a spatial duet, not to explain the dancers' bodies
 
-**Situation and source choice.** The maker wants unfamiliar spatial organization with recognizable phrasing. For a segment aligned with relative motion, proper length L_0 is measured in its rest frame. An observer in another inertial frame measures the positions of its endpoints simultaneously in that frame. The relation is L = L_0 sqrt(1 − v²/c²). Half the proper length requires v/c = sqrt(3)/2, about 0.866. Moving a spectator to another seat changes the view of a figure. That change of viewpoint does not perform the simultaneous endpoint measurement in this calculation.
+**Situation and source choice.** The maker wants unfamiliar spatial organization with recognizable phrasing. For a segment aligned with relative motion, proper length L_0 is measured in its rest frame. An observer in another inertial frame measures the positions of its endpoints simultaneously in that frame. The relation is L = L_0 sqrt(1 − v²/c²). The choreographer can take the direction of the change from this relation and choose a scale for that dimension. Moving a spectator to another seat changes the view of a figure. That change of viewpoint does not perform the simultaneous endpoint measurement in this calculation.
 
 For the duet, halve one spatial dimension, preserve the other and retain arrival times. That choreographic operation takes an idea from the calculation. Ordinary changes in a dancer’s reach have their own mechanics. A request to make the duet feel more compressed could invite other transformations. First find out whether the maker wants the particular change in width, another effect on the viewer or freedom to follow a different idea suggested by the duet (§4.2).
 
@@ -2410,7 +2394,7 @@ Map the actions to the instruments and the required sounds. When recovering an e
 
 Identify the relation to preserve, such as exact onset times, relative spacing, hand blocks, transition gaps or the sound at an entry. For each operation under consideration, derive what it would do to that relation and the receiving part. Options include scaling intervals, appending silence or splicing a segment.
 
-For the smooth-toggle family in §5.4, preserve a block of right-hand onsets followed by a block of left-hand onsets, with three pulses between the final onset of one block and the first of the next. Begin with eight pulses and onsets at 0, 2 and 5 under pulse-wise alternation. Split the current cycle into equal halves. Copy the two pulses immediately before and the two immediately after the split, then insert that four-pulse segment between the original halves. The new midpoint has the same `R l | r L` pattern around it, so the splice can be repeated. Each such extension adds one audible stroke to each block, preserves the parity of the shifted motions and retains the two transition gaps.
+For the smooth-toggle family in §5.4, preserve a block of right-hand onsets followed by a block of left-hand onsets, with three pulses between the final onset of one block and the first of the next. Start the eight-pulse cycle with the right hand at pulse 0. Alternate hands on every pulse, sounding only 0, 2 and 5. Capitals mark attacks and lower-case letters mark silent motions. Split the current cycle into equal halves. Copy the two pulses immediately before and the two immediately after the split, then insert that four-pulse segment between the original halves. The new midpoint has the same `R l | r L` pattern around it, so the splice can be repeated. Each such extension adds one audible stroke to each block, preserves the parity of the shifted motions and retains the two transition gaps.
 
 Compare the changed span with the receiving accompaniment and entry. A correct twelve-pulse part can fail a requirement to return to the same phrase every eight pulses. If the change fits the score, a separate question may concern the performer’s capacity to realize it.
 
@@ -2629,10 +2613,7 @@ Work from the actual performance question. Identify the material, configuration,
 result and musical or technical criterion. Trace what the change could cost the performer or others and what must be preserved while pursuing it (§2.3). Relate these to representative
 work. Specify a period of qualification or a currentness condition if the claim needs one.
 
-“Know Balboa” leaves the target unclear. Can this pair maintain continuous movement while placing a
-partner-readable weight arrival across the specified phrase and tempos? If the phrase also requires free-leg
-accents, assess the regular pulse and the placement of those accents together. For a marimba robot the
-question might concern its dynamic and timing range over a specified repertoire and gesture configuration.
+For a target that requires two contributions at once, see §4.1. For a machine, see §4.3.
 
 When a style name or copied example leaves the target unclear, identify the distinction to retain, the operations that produce it and what the performer can do with the intended support. If the claim concerns understanding, use evidence of what the learner can explain or apply. [MDPE.Application:5.3](#mdpeapplication53---connect-style-method-structure-and-acquisition) develops this use of E.23.CDI:4.2.1. The comparison can establish what the performer understood or could do. If the target is unmet, use that finding to identify any needed change in description, method, learning or provision.
 
@@ -2671,7 +2652,7 @@ For human learning, find the first difficulty under the conditions that matter. 
 
 **Choose help by what it leaves the learner to do.** If two cues are confused, let the learner compare them where they lead to different responses. If the learner can tell them apart but cannot produce the response, demonstrate or practise a change they can control. For a bodily correction, find a difference they can feel, see or hear in time and check what the movement achieves ([SOM.1 §4.3](https://fpf.tools/SOM.1:4.3)). If both parts work alone, practise the overlap where they compete, then return to the passage and its continuation. An improvement that vanishes on rejoining tells you where to look again. Use [RHY.12 §4.2](https://fpf.tools/RHY.12:4.2) to build a rhythmic exercise or [E.23.CDI §4.2](https://fpf.tools/E.23.CDI:4.2) to choose assistance for the capability at issue.
 
-If the learner can play an accent wherever asked but has trouble finding a place, help them hear what each choice does to the other part. If the learner can play the answering part and the partner can reproduce the accent the learner proposes, let them exchange parts. Otherwise keep the parts with their players. Ask the learner to compare what comes through with and without the accent. Ask whoever played the reply whether the accent made it harder to enter or continue, and where. Then have the learner shape their own part in a fresh passage [without a suggested placement](#mdpe1046---learn-to-vary-accents-over-a-continuing-pulse).
+If the learner can perform a prescribed action but has trouble choosing it, let them compare what each alternative does for the phrase and what it lets them or another performer do next. Where the choice affects another part, compare the performers’ accounts of the exchange. If each can play both parts, try letting them exchange roles. Leave the choice open in a fresh passage [as in the accent exercise](#mdpe1046---learn-to-vary-accents-over-a-continuing-pulse).
 
 If the learner will teach others, let them decide what to demonstrate and what to leave open. To help after that choice, take a condition the demonstration relied on. Change it so copying the result would fail. Show the learner how to let the next performer notice the problem and try a correction before supplying one (§4.6). Check what the next performer can recognise and change. Trace what came through the teaching and what the performer supplied ([MDPE.17 §3.5](#mdpe1735---establish-what-the-receiver-did)).
 
@@ -2883,7 +2864,7 @@ In one example, request the midpoint accent, then a later subdivision while keep
 
 Select further practice from the intended work. The relevant variation may concern a sequence, intensity, tempo, phrase, allocation or partner. Start under conditions suitable for detecting a change, then vary the demand that matters. [RHY.12:4.2.1](https://github.com/ailev/FPF/blob/main/DPFs/EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md#rhy12421---derive-practice-from-the-pulse-and-accent-construction) develops the shared pulse-and-accent exercise and its feedback.
 
-When performance without a teacher’s count is required, withhold that extra cue in the transfer check. Feedback can follow the phrase. Keep the music, partner contact or accompaniment that belongs to the intended performance and will be available there. Playing a requested sequence in new places can show accurate placement while the pulse continues. The performer can still choose the preparation or stroke if the instruction leaves it open. To assess selection of accent places, give the performer a musical purpose, such as bringing out the close of a phrase while leaving the next player’s entrance clear. Leave the positions to the performer and listen to the complete exchange. A suitable earlier arrangement in which the performer made that choice can supply the evidence. A tempo or reference change can test synchronization. Relevant earlier and later performances can support a retention claim.
+When performance without a teacher’s count is required, withhold that extra cue in the transfer check. Feedback can follow the phrase. Keep the music, partner contact or accompaniment that belongs to the intended performance and will be available there. To help a learner choose an accent, let the players exchange parts if each can play the other’s contribution. Otherwise keep their own parts. Compare the exchange with and without the accent. Ask the player answering it where the accent made entering or continuing harder, if it did. Playing a requested sequence in new places can show accurate placement while the pulse continues. The performer can still choose the preparation or stroke if the instruction leaves it open. To assess selection of accent places, give the performer a musical purpose, such as bringing out the close of a phrase while leaving the next player’s entrance clear. Leave the positions to the performer and listen to the complete exchange. A suitable earlier arrangement in which the performer made that choice can supply the evidence. A tempo or reference change can test synchronization. Relevant earlier and later performances can support a retention claim.
 
 **Can the learner pass on how to find an accent?** Ask the learner to show a second player how to [find a possible accent in the shape of a line](https://fpf.tools/RHY.11:4.4.1) and compare the exchange with and without the extra emphasis. Then have the learner set a new task in which the answering voice needs a different space to breathe. What does the second player still have to decide? If the learner supplies all the accent places, the second player can show how to execute them. To pass on the choice, leave the second player to discover whether an accent obscures the answer, change the placement or stroke where needed and test the exchange. Accept an existing placement when it still works. Trace what the second player actually took up and what they found independently ([MDPE.17 §3.5](#mdpe1735---establish-what-the-receiver-did)).
 
@@ -3037,7 +3018,7 @@ Use the general holon and Systems Engineering criteria when determining whether 
 
 #### MDPE.3:2.3 - Choose views for the performance question
 
-Take an action the arrangement needs to support, such as a joint entry. For a new arrangement, start with what the participants need to do together. Where a plan or evidence of a performance exists, trace the action to what it depends on. A cue sheet can say who should look up and when. If a screen could hide the gesture, add positions and sightlines. Choose views that let you settle the missing relation for the action in question.
+Take an action the arrangement needs to support, such as a joint entry. For a new arrangement, start with what the participants need to do together. Where a plan or evidence of a performance exists, trace the action to what it depends on. For a cue, find what could prevent each performer from identifying it in time (§4.7). Choose views that let you settle the missing relation for the action in question.
 
 | Concern | What to make visible |
 | --- | --- |
@@ -3049,7 +3030,7 @@ Take an action the arrangement needs to support, such as a joint entry. For a ne
 | Participation and decision rights | Who performs, leads, follows, conducts, controls, authorizes, refuses, interrupts, or changes the Method. |
 | Material and description use | How scores, choreography, recordings, prompts, generated material, rule cards, and cue sheets enter Work without becoming performers. |
 
-Where several views concern the same performing arrangement, follow the participants and connections that matter to the question across those views. For an entrance, match the cue and stage positions to the performers’ assignments for the same version and occasion. A substitute may have kept the part and changed seats. One view may organize functions, another physical links or mutual cues. A configuration drawing can settle what it specifies. Use evidence of the actual setup for the claim that the parts and interactions were in place.
+Where several views concern the same performing arrangement, follow the participants and connections that matter to the question across those views. Match assignments, positions and connections for the same version and occasion. A change of performer can preserve a part while changing who can see whom. One view may organize functions, another physical links or mutual cues. A configuration drawing can settle what it specifies. Use evidence of the actual setup for the claim that the parts and interactions were in place.
 
 #### MDPE.3:2.4 - Name load-bearing relations and interfaces
 
@@ -3337,7 +3318,7 @@ For an articulation within continuing support, identify what sustains the moveme
 
 If a touch without weight is required, start at the moment the foot comes free. Add the time to reach the floor. From the next required position or transfer, work back by the time to release and return, including any preparation that has to follow. Check whether the return may finish just as the transfer begins. If the foot must be ready earlier, exclude that boundary and allow for any specified wait. Look for a touch between those limits, allowing time for the contact itself. Choose a permitted time and check the approach and return together. Compare another time if a different placement might serve the phrase better. If only one time works and you need another, look for a permitted change in how the foot approaches and leaves the floor. If none works, identify what must change in the approach or continuation to make room for the touch.
 
-Suppose the free foot turns before it takes weight and the dancers may accent either event. Compare the two versions through the partner’s next action. If the pair signals the transfer by a change of pressure, what happens when the accent on the turn feels like that signal? If the partner starts to transfer too soon, repeat the turn with a smaller excursion of the free foot, letting the supporting side continue its pulse. Save the change of pressure that signals a transfer for the agreed moment. Is the turn still distinct? Can the partner now distinguish the signal and still transfer in time? If the turn loses its character before the false invitation disappears, try emphasising the arrival of weight. Keep the version that makes the gesture clear and leaves the partner able to continue.
+If an accent could be mistaken for a cue, find what the partner relies on to distinguish the cue. Try reducing or moving the accent without changing that signal or the support. Compare both partners’ continuations. If the gesture loses its character before the false signal disappears, try another permissible accent. Keep the cue distinct and timely and check that the gesture survives (§5).
 
 Change linked actions together when changing either alone would break the phrase. Restore the passage. For example, prepare earlier, reduce an excursion, take another available path or assign the articulation to a free body part. Reject a change that removes required timing or movement quality. If the action remains unavailable, identify the missing contribution. When further performance is wanted, obtain suitable instruction, assistance or another means and reassess the passage. “Prepare the free foot and return it before the transfer while support continues” gives instruction a specific target.
 
@@ -3355,7 +3336,7 @@ A performer can return attention to a familiar detail to change movement quality
 
 Identify the entry conditions of the next organization, including support, free body parts, direction, ongoing movement, an accessible cue and any timing relation the piece requires. Compare these with the actual or specified exit from the preceding passage. Check the connection for both participants. The same foot label may have different functions for the two partners.
 
-When the exit supplies what the entry needs, establish how both partners know when to change. They may enter on the same agreed musical event. Where the entry depends on one partner’s choice, make that choice perceptible in time for the other to prepare. If the exit leaves a required condition missing, construct a connecting action that provides the needed support, facing, free part or preparation time. Place it in time for the next action and within the musical phrase when the work specifies that relation. For an actual performance claim, examine evidence of the pair using that connection.
+When the exit supplies what the entry needs, establish how both partners know when to change. They may enter on the same agreed musical event. Where the entry depends on one partner’s choice, make that choice perceptible in time for the other to prepare. Work back to the first preparation that differs between the continuations. If a cue or reply can go unnoticed, check that each dancer’s response still fits what the other might do (MDPE.3 §2.6). If the exit leaves a required condition missing, construct a connecting action that provides the needed support, facing, free part or preparation time. Place it in time for the next action and within the musical phrase when the work specifies that relation. For an actual performance claim, examine evidence of the pair using that connection.
 
 Examine the whole interval across the change. Compare when preparation became detectable with the last time the partner could still respond (§4.2). To ask what guided them, use their account or a passage where the cue and the count part company. Locate changes of support for both dancers against any required musical events. Compare their exits with the next entry. This can show whether continuation was possible. For what happened next, follow the performance beyond the join. Assess felt clarity, movement and musical timing from the evidence for each.
 
@@ -3559,7 +3540,7 @@ partner interaction and an Urban Kiz method simultaneously. When these relations
 
 When sound, movement, a partner’s or audience’s response, running code, equipment or safety changes what can be done next, find the first action that would have to differ. Has its preparation already committed the performer? Once the attack is over, can the performer still shorten or sustain the sound? For a sung vowel, check how long the singer can sustain it. For a triggered sound of fixed duration, check what the player can still prepare or change in the next entry. Check what the instrument allows and what the performers agreed to vary. Keep the effect that matters and try changing how it is produced. Who else uses the present action as a cue? Follow the change into their response and use what actually happens to choose the next move. A score, recommendation, signal or response can inform that choice. Use [A.15.7 §4.2](https://fpf.tools/A.15.7:4.2) for the facts, intended result, authority and conditions for stopping.
 
-**What can guide the accent now?** In [rehearsal](https://fpf.tools/RHY.11:4.4.1) you can hear both parts through the end before choosing another version. In performance, find what distinguishes the possible replies while you can still shape your part. A breath may reveal an early pickup in time to shorten a stroke. Can you hear it over your own playing? If you can tell in time, use the stroke that suits the reply. Until then, keep a preparation from which you can play either stroke. If you must commit sooner, try one stroke that leaves room for both replies. If none works, fall back on the agreed response to a missing cue or omit an optional accent. For the next exchange, arrange an earlier indication or change the phrase. Evidence first available at the end of the movement or on replay can guide a later attempt. If the partner must answer the quality of a movement, use a difference they can feel or see in the movement itself. A separate signal may tell them when to enter while leaving that choice open.
+**What can guide the accent now?** In [rehearsal](https://fpf.tools/RHY.11:4.4.1) you can hear both parts through the end before choosing another version. In performance, find what distinguishes the possible replies while you can still shape your part. Check whether you can still pick out the difference while performing your part. Keep the remaining responses available until you can tell which to use, where the passage permits it. If you must commit sooner, try a single action compatible with every reply still possible (§4.5.3). If the cue is missing, check whether the agreed fallback or omitting an optional accent fits every continuation still possible. If no action works in time, identify what the present arrangement cannot guarantee. For the next exchange, try an earlier indication or a permitted change to the phrase. Evidence first available at the end of the movement or on replay can guide a later attempt. If the partner must answer the quality of a movement, use a difference they can feel or see in the movement itself. A separate signal may tell them when to enter while leaving that choice open.
 
 To explain a past choice, compare what was fixed, left open and available to the performer then with what they used. An ending heard for the first time by the audience could have been selected from two rehearsed endings. Look for what was already prepared, when a further difference first appeared and who introduced it. A change in one part may have obliged a partner to adjust another. If the last rehearsal is missing, the performance can still establish what sounded while leaving its invention open.
 
@@ -3922,11 +3903,11 @@ Follow the rules of the event. For example, NAWCSA:2.1 rules out asking the same
 
 #### MDPE.28:4.2 - Obtain a next action from what is actually available
 
-After disengaging, identify what the answer establishes. “Ren declined this invitation” states the event. “Nobody here wants to perform with me” adds a claim about other people. A reason Ren offered can be reported as Ren’s explanation. Otherwise leave the reason open where the evidence does.
+After disengaging, take the answer as evidence about this invitation. Report a reason the person gave as their account. Leave the reason open where the evidence does. Their answer alone tells you neither what others will choose nor what the rest of the evening holds.
 
-Choose what you want and can currently do. You might listen, take a break, talk with someone who wants company, make another appropriate invitation or leave. Identify any place, means or permission the particular action needs. “Sit in the available chair and listen to the next piece” gives an action a person can take. A different invitation still gives its recipient an independent choice.
+If you want to do something next, look at what you can do where you are, what you can reach and who is willing to join or help. Check access, means and permission when you would act. You can take an available option, change your mind or identify what is missing (§4.3). A further invitation leaves the answer to its recipient.
 
-If the seat is accessible and you are free to use it, the break may already be available. Take it if you want to. A reliable observation or account of your taking the break can establish what you did, and you can decide again afterwards. If a wanted action remains beyond reach, identify what is missing. Disappointment may continue during a perfectly usable break.
+Use observations or an account of the action to establish what happened. You can take that action and still feel disappointed (§5).
 
 #### MDPE.28:4.3 - Find out what help is wanted, available or needed
 
@@ -3958,7 +3939,7 @@ When the task is learning, agree on the aim with the learner. To establish that 
 
 Alex invites Ren, who says “No, thank you.” Alex replies, “Why? Just one piece.” That response keeps the invitation open. In an agreed role-play, a teacher demonstrates a brief acknowledgement, stepping away from the exchange and leaving Ren free to choose what to do. Alex tries again and ends the invitation.
 
-Alex then says, “That proves the evening is a failure.” The teacher and Alex distinguish Ren’s answer from that wider interpretation. Alex chooses to sit at the edge and listen to one piece. The seat is available, Alex takes the break and still feels disappointed. This establishes a continuation Alex actually used and preserves Alex’s account of the feeling.
+Alex then says, “That proves the evening is a failure.” The teacher and Alex distinguish Ren’s answer from that wider interpretation. Alex chooses to sit at the edge and listen to one piece. The seat is available, Alex takes the break and reports still feeling disappointed. This establishes a continuation Alex actually used and preserves Alex’s account of the feeling.
 
 In another attempt Alex knows the wanted action but stays near Ren rehearsing what to say. Alex wants help leaving the exchange, and a willing friend offers to walk together to the seat. They take the break. Alex could instead decline the offer and choose to stay and listen. If Alex still wants the break and cannot take it, identify what remains unavailable and ask whether Alex wants a different contribution.
 
@@ -4105,9 +4086,7 @@ process or use a recording. For a past use, ask what the arrangement made possib
 - The musical, movement, interaction, authorship or participation qualities that matter to that use.
 - Where relevant, who may make artistic or safety decisions, what permissions apply and who may refuse or stop.
 
-Choose an extent that fits the question. A festival organizer may coordinate a
-programme of several performances. A pair can investigate one dance at a party.
-A recording team may trace one take into a later release. For a programme, establish what the promise covers and which performances share a constraint. Two simultaneous sets may each require the same sound operator at a different stage throughout the interval. Their requirements and the operator’s availability can settle that scheduling question before either set plays.
+Choose an extent that fits the question. For a programme, establish what the promise covers. Follow each contribution across the performances the programme covers. When several need it, compare their combined demands with what can be supplied, including preparation and changeovers. If the acts can vary, check the combinations the programme admits. An incompatibility can settle feasibility before rehearsal.
 
 #### MDPE.5:2.2 - Find the specialist results relevant to the use
 
@@ -4144,9 +4123,7 @@ For an ending or invitation to voluntary partnered performance, [MDPE.27](#mdpe2
 First examine the available layout, earlier rehearsals and observations for the stated conditions. They may establish compatibility, identify a conflict or leave a specific question open. For that question, compare what a rehearsal,
 sound check, floor trial, costume run, camera or network test, or access walk-through could establish with the cost of obtaining it. Use a representative test when justified and feasible, with the required safety and permissions.
 
-A floor trial may show whether dancers could change direction at the intended density. A sound check can reveal whether a performer hears a cue
-at event volume. A camera test can show whether the frame includes the live code, and an existing recording can show whether the rhythmic event
-required for a later lesson was captured. Claims about what an audience saw or a learner understood need evidence about those recipients.
+Match the reach of each observation to the claim. Which positions, times and interactions could differ in ways the test leaves open? For a claim about the combined arrangement, establish those relations together or narrow the finding (§4.3). Claims about what an audience saw or a learner understood need evidence about those recipients.
 
 Report what the available evidence establishes under its conditions, including the result of any probe. For a production decision, compare what performers and audiences could do or perceive with the artistic aim. Check what the crew can provide and which terms and permissions apply (§2.3). The authorized decision maker may accept the arrangement, request a change or stop.
 
@@ -4263,10 +4240,7 @@ For the production account, credit Shimon with the marimba performance described
 
 #### MDPE.5:4.7 - Direct-Method stop
 
-A small acoustic duo uses its established performance-and-venue method. The existing result identifies the
-performers, material, room, permissions, safety, performance, recording, audience access and relevant limits. It
-can answer a question about the concert or inform the next choice directly. Return to MDPE.5 when a change of medium,
-participating group, specialist contribution or intended use leaves a question about the combined arrangement.
+Use a suitable production result directly. Return to §2.3 if a change of medium, participants, provision or purpose leaves the combined effect open.
 
 ### MDPE.5:5 - Checks and Common Repairs
 
@@ -4343,9 +4317,7 @@ Begin with the question the observation should answer.
 > Identify the subject, the conditions and who or what could observe it. Use a comparison
 > when the question requires one. State what the evidence establishes and any material limit.
 
-For example, a teacher choosing a Balboa exercise can compare three instructions. Ask the
-receiving partner which directions were clear or ambiguous and relate the account to the movement and
-sound. A claim about wider recognition needs evidence of recognition in the relevant population.
+For a choice that reported experience can support while the timing remains uncertain, see §4.1. A claim about wider recognition needs evidence of recognition in the relevant population.
 
 A first result identifies the subject and question, the indication, its observer or instrument,
 the method, the conditions and the representation. Give the finding, any comparison it uses
@@ -4471,7 +4443,7 @@ question? If further evidence is needed, which observation or comparison could s
 | interview, report, rating, or commentary | experienced meaning, control, judgement, recognition, reasons | recall, framing, demand, competence, and population limits |
 | corpus, event record, platform count, or archive | availability, distribution, recurrence, and lineage clues | actual use, recognition, selection, value, and undocumented practice |
 
-Before comparing versions, vary a feature the record leaves open. Try to obtain two performances that would give the same record but call for different judgements. For intervals between attacks an onset sequence can suffice. The same pitch at every sample can hide a fresh attack. The same onsets can allow different releases before the next entry. To tell an overlap from a gap, place the onset and end of each relevant sound against a shared reference. Decide what counts as the end for this comparison. Sound can continue after a key is released. Given the duration of the sound under that convention, add it to the onset time to find the end. Check which of these distinctions the notation, interval vector or geometric diagram preserves. When the question concerns the notation itself, inspect the marks and their timing rules.
+Before comparing versions, vary a feature the record leaves open. Try to obtain two performances that would give the same record but call for different judgements. For intervals between attacks an onset sequence can suffice. The same pitch at every sample can hide a fresh attack. The same onsets can allow different releases before the next entry. To tell an overlap from a gap, place the onset and end of each relevant sound against a shared reference. Decide what counts as the end for this comparison. Sound can continue after a key is released. Given the duration of the sound under that convention, add it to the onset time to find the end. Check which of these distinctions the notation, interval vector or geometric diagram preserves. To compare corresponding metrical positions, establish a common origin and unit and place attacks, durations and rests against them (§4.3). When the question concerns the notation itself, inspect the marks and their timing rules.
 
 For continuity, weight arrival or pressure, follow the movement or contact over the interval in question. Could the action have stopped and resumed between observations (§4.1)? To judge whether a cue came in time for a partner, find when that partner could perceive the difference. Is there a time when they could do so and still recognise the cue, prepare and respond within the required interval? Check whether the boundary itself counts. Allow for timing uncertainty in the cue and the response. If no timing fits the evidence, check the time references and report any unresolved conflict. If at least one timing fits and all that fit give the same answer, use it. Otherwise keep the uncertainty or seek a finer observation that could settle the question. To say what the partner followed, examine their response and the other cues available then ([MDPE.15 §4.6](#mdpe1546---examine-or-design-a-representative-trial)).
 
@@ -4503,7 +4475,7 @@ Combine values directly only when the comparison relation is meaningful. Timing 
 trials under one definition. Partner readability, performer effort, safety, novelty, access, and cultural value
 usually require several criteria, a trade-off, or a veto rather than one average.
 
-**Who changed between performances?** Divide the number of eligible dancers who used the method by the number eligible, counting each dancer once. For a rate per appearance, count each eligible appearance of each dancer. For use by a pair per dance, count each eligible dance by the pair once. In each case divide the count with use by the corresponding total. To separate changes in use within groups from a change in the mix, [weight the earlier rates by each group’s new share of the denominator](https://fpf.tools/Library.Reference:1.4.24). What further change comes from substituting the new rates? For overlapping groups, form combinations of memberships so that each unit counts once. If counts are incomplete, vary the eligible units and their use in each group as the evidence permits. Match all the totals at once, retaining any known links across performances. For a finite set of possibilities, compare the resulting values or prove what bounds hold and how each extreme can be attained. If only bounds are supported, give those. If none fits, check the counts, groups and periods. Report a rate only for a nonzero total. An absent group has no observed rate for that period. Leave open any conclusion that depends on the missing comparison.
+**Who changed between performances?** Divide the number of eligible dancers who used the method by the number eligible, counting each dancer once. For a rate per appearance, count each eligible appearance of each dancer. For use by a pair per dance, count each eligible dance by the pair once. In each case divide the count with use by the corresponding total. Trace how units could enter the record. Who could use the method without appearing there, and whose repeated appearances could give them more weight? Account for those differences before extending the finding to the intended population (§4.4). To separate changes in use within groups from a change in the mix, [weight the earlier rates by each group’s new share of the denominator](https://fpf.tools/Library.Reference:1.4.24). What further change comes from substituting the new rates? For overlapping groups, form combinations of memberships so that each unit counts once. If counts are incomplete, vary the eligible units and their use in each group as the evidence permits. Match all the totals at once, retaining any known links across performances. For a finite set of possibilities, compare the resulting values or prove what bounds hold and how each extreme can be attained. If only bounds are supported, give those. If none fits, check the counts, groups and periods. Report a rate only for a nonzero total. An absent group has no observed rate for that period. Leave open any conclusion that depends on the missing comparison.
 
 To identify a change by a particular performer or pair, link the observations. With one result per member in each of two rounds and only totals for the same group, see how many successes in the second round could fit among the first round’s successes. Any excess must come from the others. The lower bound is zero if all can fit. At the opposite extreme, assign as many second successes as possible to those others. This bounds the number who succeeded only the second time. Use comparable tasks and help to assess a gain in ability. If the pairs changed, start again with the unit that persisted ([MDPE.Application §1.4](#mdpeapplication14---choose-and-perform-one-local-change)).
 
@@ -4815,9 +4787,7 @@ If the project has yet to choose the distinction, take an action the performer o
 - The consequences of a false positive, false negative, late response or uncertainty, where they affect the criterion.
 - Any decision that will use the assessment. If the task is to determine what the holder recognized on an earlier occasion, state that question.
 
-For a festival teaching decision, specify which two movement and partner-interaction variants of Urban Kiz learners
-should distinguish and which music, clothing or teacher cues may vary. A past event can instead raise the narrower
-question of whether these participants could tell the two enacted movements apart under the observed conditions.
+For a past task, establish what these participants could distinguish with the cues then available (§4.2).
 
 #### MDPE.23:2.2 - Ground the distinction and expose cue leakage
 
@@ -4857,7 +4827,7 @@ When development is requested, choose a direct method suited to the target and a
 - singing, clapping, stepping, movement, or partner response tied to the same rhythmic relation;
 - changing tempo, instrument, performer, view, orientation, body, partner, or venue while preserving the target
   difference;
-- moving among notation, syllables, sound, movement, force and geometry. When the correspondence is missing, start with one event you can mark in both accounts, such as an entry against an audible beat. Move it while keeping the beat to see which signs change. Demonstrate that connection and let the learner try a new passage (§4.3). Some signs may stand for different events (§4.1).
+- moving among notation, syllables, sound, movement, force and geometry. When the correspondence is missing, start with one event you can mark in both accounts, such as an entry against an audible beat. If keeping the reference is in doubt, check whether the learner can follow it on its own. Move the event while keeping the reference fixed to see which signs change. Demonstrate that connection and let the learner try a new passage (§4.3). Some signs may stand for different events (§4.1).
 - fading a teaching demonstration, label, fixed order or costume cue that would disclose the answer under the intended conditions, while keeping authorized support;
 - interleaving neighbouring styles or variants when discrimination is the goal; and
 - training machine recognizers on varied carriers and performers while protecting a held-out transfer set.
@@ -4880,7 +4850,7 @@ Report the recognizer’s response and the cues and assistance present. Reappear
 
 #### MDPE.23:2.6 - Test transfer without the teaching answer
 
-For a transfer claim, use applicable existing evidence or compare a qualified reference performance with performance under changed conditions representative of the intended use. Use held-out material when the claim involves unfamiliar examples. Keep the target relation and the permitted support, and vary cues relevant to the transfer claim. For retention, compare an earlier performance with a suitable later observation, taking elapsed time and intervening practice into account. A teaching choice or a finding about one occasion can finish without a stronger claim.
+For a transfer claim, use applicable existing evidence or compare a qualified reference performance with performance under changed conditions representative of the intended use. Use held-out material when the claim involves unfamiliar examples. Specify what must still be new and to whom when each response is due. Track exposure within the test as well as before it. If past presentations and the selection rule can disclose an answer, change the selection or limit the claim. A balanced set and independent draws need not support the same criterion (§4.2). Keep the target relation and the permitted support, and vary cues relevant to the transfer claim. For retention, compare an earlier performance with a suitable later observation, taking elapsed time and intervening practice into account. A teaching choice or a finding about one occasion can finish without a stronger claim.
 
 Choose a response that shows whether the named holder recognizes the target distinction in the stated task with the help it permits. If the ensemble must recognize a change together and give one answer, use evidence of that joint response. Separate replies can show which musicians recognized the change individually. If the group’s agreed answer is the majority of the recorded votes, those votes and the rule can also establish its answer. To establish that the ensemble changed tempo together, follow the musicians’ actions in the same passage. For recognition alone, choose a response the holder can give without an additional motor skill.
 For a classifier, hold out performers, recordings, devices, venues or styles as the intended use requires, and examine the error distribution as well as any overall score.
@@ -5105,13 +5075,7 @@ or archive affects which variants are noticed, rewarded, taught, copied or kept.
 teachers, judges, curators, software and archive stewards can contribute in different ways. You may need to
 describe an existing arrangement, compare past arrangements or design a different one. An arrangement can
 favour a variant through its duration rule or display format even when nobody explicitly ranks the variant.
-The following examples show how criteria, formats and attention can affect the work that gets seen or repeated, and what people conclude from it.
-
-- battle rules reward camera-readable movement, while organizers speak as if the result represented social-floor dancing;
-- a school teaches only what fits its progression and then mistakes teachability for the boundary of the style;
-- a music event selects for one stage, duration, equipment, or publication format and silently removes other viable performance Methods;
-- views, applause, attendance, or a jury score stand in for recognition, value, or cultural continuation;
-- performers adapt to judges, teachers, curators, partners, cameras, or recommendation Systems, but nobody treats that feedback as a design effect.
+To find how the setting affects selection, try following the same variant through settings in which different features can guide a choice (§4.1).
 
 Ask how this bounded arrangement lets participants encounter, recognize, compare, select or contest a variant, and, where it matters, how encounter, recognition or selection affected later practice. For a design, ask how those relations should work for the intended use.
 
@@ -5201,14 +5165,6 @@ A scoring rule, syllabus, policy, event page or model can establish what an arra
 
 To suggest how a selection or visibility rule might affect later practice, follow a variant through selection (§3.4). What could a participant learn from the rule or its outcome in time to change their next contribution? Try changing a feature they control and check what the rule would then admit, reward or show. Could the rule alone change what reaches the audience with the same work on offer? Use evidence from the relevant work to establish what changed. To attribute that change to the rule, examine evidence that distinguishes its influence from other plausible causes.
 
-Examples of **feedback hypotheses** include:
-
-- a camera-framed battle may reward large, brief, front-facing distinctions over partner-readable timing;
-- one school progression may favor material that is easy to name and assess over material learned through varied embodied situations;
-- a fixed-duration music programme may exclude slow-form or installation-like performance Methods;
-- a recommendation System may amplify already visible material and make popularity appear self-validating;
-- expert criteria may preserve subtle lineage distinctions while freezing one historical interpretation.
-
 For a consequential feedback hypothesis, identify the affected participant, technical service or practice and the predicted change. Keep alternatives that could change the explanation or choice. Use adequate existing observations. If the question is still open, consider a comparison through MDPE.12 when its attainable result warrants the burden. A common practical choice can be justified even while the cause is uncertain. Use C.28 when a causal conclusion needs further grounds.
 
 #### MDPE.13:3.4 - Compare existing alternatives or develop a different design
@@ -5217,7 +5173,7 @@ For an existing comparison, establish whether there is a consequential differenc
 
 **Which alternatives never reach the chooser?** To design another arrangement, follow a variant from its first possible offer to the choice. Try changing who encounters it, what they can see or hear, or the weight their assessment carries. Who could offer it, gain admission, present the relevant feature and have it considered? Work back from the comparison the chooser needs. Does each route admit a performance in which that difference can be recognised? Find the first condition that can exclude a variant. If admission requires judging a feature that only a performance can reveal, try giving performers a chance to show it before selection. A partner may need to dance with them to judge it. If the variant gets through but disappears from consideration, follow the judgement into the final choice. Check which rules, rights and commitments apply along the changed route, from the first offer through admission, selection and any appeal. Check how the change would affect the other purposes of the selection and whose opportunity it would displace.
 
-**What must survive selection?** To present a single work, one suitable performance can suffice. To teach a choice, identify what the learner must decide. For a choice among interpretations, can the class try different ways of playing the same passage and hear how each shapes the phrase or leaves room for another player? To teach when to change a response, take a passage where it works. Vary the partner’s timing, space or another condition it needs. Try to make the old response fail while another still works. If both passages admit one answer, they may teach that common option. If the lesson requires switching, vary the condition further or try a different passage. Check what the performer can tell before committing (MDPE.3 §2.6). Keep a contrasting passage or arrange for a performer to supply the variation live. Try substituting another selection. What could the next class still decide for itself? If the chosen material will seed later performances, follow what recipients actually see, adopt, alter and in turn offer to others ([MDPE.17 §3.6](#mdpe1736---identify-the-receiving-method-and-its-possible-use)).
+**What must survive selection?** To present a single work, one suitable performance can suffice. To teach a choice, identify what the learner must decide. For a choice among interpretations, can the class try different ways of playing the same passage and hear how each shapes the phrase or leaves room for another player? To teach when to change a response, take a passage where it works. Vary the partner’s timing, space or another condition it needs. Try to make the old response fail while another still works. If both passages admit one answer, they may teach that common option. If the lesson requires switching, vary the condition further or try a different passage. For a set of passages, try to find one response that works throughout. Different pairs may admit different common responses. If the selection forces a change, establish what the learner can use to tell when and how to change. Check what the performer can tell before committing (MDPE.3 §2.6). Keep a contrasting passage or arrange for a performer to supply the variation live. Try substituting another selection. What could the next class still decide for itself? If the chosen material will seed later performances, follow what recipients actually see, adopt, alter and in turn offer to others ([MDPE.17 §3.6](#mdpe1736---identify-the-receiving-method-and-its-possible-use)).
 
 Examples of **arrangement families** include:
 
@@ -5561,9 +5517,7 @@ The movement-translation approach comes from [Stopgap, *Inclusive Choreography �
 
 #### MDPE.6:4.3 - Stop when the direct Method already returns the whole answer
 
-A prosthesis can be designed for Jason Barnes. His playing and his own assessment in a trial can establish particular facts about control, rebound, strokes and synchronization under the tested conditions. DanceAbility offers work on inclusive improvisation for mixed-ability groups. JIZAI ARMS co-design can produce and test an exploratory equipped-body prototype. Use a suitable existing result for the question it already covers.
-
-Use MDPE.6 when a further question concerns how a musical or movement result worked in changed conditions, whether it suits a proposed use, or which treatment to choose. A direct design or trial may already settle the source condition, the receiving question or both.
+Use a suitable design or trial result for the question it covers. If the available result covers the source, check whether it also settles the question about the changed use. Stop there if it does. For an uncovered dependence, return to §3.2.
 
 ### MDPE.6:5 - Recognition and Assurance
 
@@ -5756,7 +5710,7 @@ State which differences are acceptable, which changes are wanted and which would
 
 #### MDPE.17:3.4 - Design support and context variation for the claim
 
-What will the receiver need to notice or decide, with the teacher, recording or device available in the intended setting? What must they do on their own? Where a demonstration hides a choice, show the receiver how to recognise what the next action depends on. Vary the cue so that copying the demonstration could fail. Let the receiver try, compare the response with what the partner or passage needed, and give feedback. To assess unaided recognition, observe a first attempt before pointing out the cue. Keep the help allowed in the intended performance. For earlier work establish what was taught and used. Reuse adequate observations. Design a trial where the answer warrants the effort or say what remains open.
+What will the receiver need to notice or decide, with the teacher, recording or device available in the intended setting? What must they do on their own? Where a demonstration hides a choice, show the receiver how to recognise what the next action depends on. Vary the cue so that copying the demonstration could fail. Let the receiver try, compare the response with what the partner or passage needed, and give feedback. To assess unaided recognition, observe a first attempt before pointing out the cue. Keep the help allowed in the intended performance. For earlier work establish what was taught and used. Reuse adequate observations. Check which receiver actually faced each demand. To rely on a group’s coordination at a disruption, look for evidence about that group at the disruption, even if each member has worked with others (§4.1). Design a trial where the answer warrants the effort or say what remains open.
 
 | Claim | Evidence to seek in existing work or obtain in a trial |
 | --- | --- |
@@ -5785,7 +5739,7 @@ Use the evidence for the part of transmission that the question concerns. The fo
 6. **source contribution** — a suitable comparison supports the causal claim about named content or provider Work; and
 7. **population continuation** — the practice persists in the relevant population, a question addressed by `MDPE.19` and `C.36`.
 
-For example, a recording may establish that a pair performed variant V under conditions K. Say whether there is evidence that they used source S. If use is established but the available evidence leaves its causal contribution open, say so. Report that no test was made only when the evidence establishes that history. If the source was merely present, the finding about the pair’s performance can still stand.
+A performance can be established while source use is unknown. Even known use can leave the effect open. Report that no test took place only when the evidence establishes that history.
 
 Describe an unsuccessful attempt if the evidence establishes it. When a possible method matters but remains unidentified, use the observations for Method recovery.
 
@@ -5885,7 +5839,7 @@ Loria and colleagues’ [marimba study](https://doi.org/10.1038/s41598-026-43485
 
 Consider a separate constructed lesson. Lea and Ren need a short alternating-mallet phrase for their next supervised ensemble rehearsal. Their teacher has one marimba and one forty-minute lesson. The selected direct teaching Method supplies the phrase, grip and stroke instruction, correction and suitable tempo. The remaining question is how to use the shared instrument. After common preparation the lesson can accommodate fifty short practice trials, changeovers, feedback and a final receiving attempt.
 
-In individual blocks, each learner plays twenty-five trials with teacher feedback while the other can study something else. In alternating five-trial blocks, each plays twenty-five trials and watches the other twenty-five. Both arrangements use fifty instrument trials and the same teacher booking. Alternation requires both learners’ attention throughout practice, adds observation and changes the spacing of their playing. The teacher weighs what watching might teach against the loss of time for unrelated study and the change in spacing.
+In individual blocks, each learner plays twenty-five trials with teacher feedback while the other can study something else. In alternating five-trial blocks, each plays twenty-five trials and watches the other twenty-five. Both arrangements use fifty instrument trials and the same teacher booking. Alternation requires both learners’ attention throughout practice, adds observation and changes the spacing of their playing. The teacher weighs what watching might teach against the loss of time for unrelated study and the change in spacing. For a limit on each learner’s total practice instead, see MDPE.10 §2.5.
 
 Both learners can attend the whole lesson. They have difficulty noticing an off-centre stroke before repeating it. The teacher therefore chooses alternation. The observer follows the score, watches the intended landing area and discusses an error at the block break. The teacher provides technical correction. The ensemble permits the score and metronome, so both remain available. In the final attempt each learner plays alone without teacher corrections.
 
@@ -6124,7 +6078,7 @@ Examine what the records can support about the relations relevant to the questio
 - software, model, prompt, data, or control configuration; and
 - present holders, access, transmission opportunities, recognition, selection, and reproduction.
 
-Identify any gap that changes what the recipient can conclude. Existing performance evidence can already establish a past enactment or documented continuation. If further evidence matters, identify an available source, demonstration or other observation that could supply it. Use `MDPE.17` to examine a receiver’s performance and `MDPE.19` for reproduction in the specified population and period.
+Identify any gap that changes what the recipient can conclude. If a record is all that survives of the action, try reconstructing the relation from it. Could another cue, effort or response have left the same trace? A present reconstruction can settle what is possible now. For the earlier event, seek evidence about that occasion (§4.4). Existing performance evidence can already establish a past enactment or documented continuation. If further evidence matters, identify an available source, demonstration or other observation that could supply it. Use `MDPE.17` to examine a receiver’s performance and `MDPE.19` for reproduction in the specified population and period.
 
 #### MDPE.18:3.6 - Return the supported historical account
 
@@ -6748,7 +6702,7 @@ If the same people could perform with some partners, compare a change of partner
 
 #### MDPE.22:3.3 - Compare existing arrangements or develop alternatives
 
-For a choice, compare feasible ways to meet the need, including existing provision. Follow a participant through the proposed change. What else could still prevent the performance? Combine changes when neither works alone. For a dance practised only in class, options could include the following.
+For a choice, compare feasible ways to meet the need, including existing provision. Follow a participant through the proposed change. What else could still prevent the performance? If separate changes leave different obstacles, check whether the combination clears them together. Try leaving out a contribution that may already be supplied another way. Compare what remains available to the user and what it takes to keep it available (§4.5). For a dance practised only in class, options could include the following.
 
 - add a recurring social practice with suitable music and varied partners;
 - change the teaching Method so dancers practise responding to each other in class without the teacher’s prompts;
@@ -6869,7 +6823,7 @@ If social use and platform visibility move in opposite directions, use `MDPE.14`
 
 #### MDPE.22:4.4 - A human–robot dance trial requires an enabling arrangement
 
-A human–robot Balboa performance has succeeded once. Repetition depends on a maintained robot configuration, floor conditions, calibration, a safety operator, two capable human dancers, suitable music, rehearsal time, and festival permission.
+For a proposed human–robot Balboa series, suppose the group needs a rehearsal before each of several performances. It can provide the robot configuration, maintenance, calibration, floor conditions, safety operator, two capable human dancers, music and permissions for each. So far it has secured rehearsal space for just one of the required occasions.
 
 Engineering and maintenance work establish the robot configuration and the conditions for keeping it usable. The dancers’ and operator’s capabilities, their permitted assistance, event arrangements and safety provisions have their own grounds. In this case the missing relation is recurring rehearsal access. Identify which recurring rehearsal access could be secured, on what terms and by whom. Use the relevant observations and commitments to assess feasibility and report the remaining constraint if access is insufficient. Check whether the room and equipment were actually available to these performers at the booked time. To establish that the configured performers rehearsed, examine evidence of their work. Arrange development or another trial if the identified need warrants it.
 
@@ -6887,7 +6841,7 @@ The custodian can allocate four staff days and two paid teacher hours. Three alt
 | Provide a dynamic marker visualization with a source link | The teacher can inspect the articulation that the fitted figure obscures. | Two staff days, one teacher hour to compare it with the recording, and an hour of technical upkeep per month; the linked recording remains available, but the view alone does not identify the relevant cue or explain its teaching significance. |
 | Link that view to the relevant recording interval, spoken cue and a teacher's explanation of its limits | The teacher can compare the visible articulation with the pedagogical encounter and decide what instruction still requires a qualified teacher. | Four staff days, two teacher hours and two paid custodian/technical hours per month; the archive must preserve and serve the connected records, not just the new animation. |
 
-The custodian selects the third treatment. Existing archive tools can provide the links, controlled access and versioned descriptions. The contributors’ agreement permits the named workshop-preparation access and attribution. Permission for unrelated model training or unrestricted redistribution has not been granted under that agreement. The custodian grants the agreed access, the technician is available to maintain the view and the teacher is paid to explain the movement relation and its limits. Continued authorized teaching use of the linked material depends on these arrangements.
+The teacher needs to see the articulation as well as locate the cue. Check the recording with the explanation first. If they already show both, consider that simpler option. Suppose the recording leaves the articulation unclear and the marker view reveals it. Could the teacher match that change to the cue using the source link in the second treatment? Suppose several repetitions look alike and the link identifies only the exercise. Within the available preparation time the teacher needs the link to the exact interval and the explanation of that occurrence. On those assumptions the custodian selects the third treatment. Existing archive tools can provide the links, controlled access and versioned descriptions. The contributors’ agreement permits the named workshop-preparation access and attribution. Permission for unrelated model training or unrestricted redistribution has not been granted under that agreement. The custodian grants the agreed access, the technician is available to maintain the view and the teacher is paid to explain the movement relation and its limits. Continued authorized teaching use of the linked material depends on these arrangements.
 
 Suppose the archive team makes the links and two authorized visiting teachers retrieve the same passage, compare cue and movement, and choose a qualified workshop demonstration. This establishes the archive support and the teachers’ choice of a demonstration. Whether it was given, and what learners did, require evidence of those events. The project has no corresponding observations of learners’ reconstruction, performance or cultural continuation. The archive keeps the treatment for this use within its available continuing support. These events belong to the constructed extension of the Dunham study.
 
@@ -7073,7 +7027,7 @@ Each branch identifies a different relation.
 | Branch | Relation that must be stated | Typical Music-or-Dance use |
 | --- | --- | --- |
 | **part and whole** | Identify the kind of holon, a constituent and the whole to which it belongs. These give two scales of composition. | Performing a more spectacular turn as part of a dance may make it harder for the pair to keep time through the rest of the dance. |
-| **a further comparison** | What varies, and how are the values ordered? For a change in duration, establish how time spent on the part affects the duration of the whole, including pauses and overlaps. Spatial extent and group size have their own relations to the whole. | The dancers add five seconds of suspension to a phrase within its own allowance. The set had three seconds to spare. With no overlap and everything else unchanged, the set now runs two seconds over. |
+| **a further comparison** | What varies, and how are the values ordered? For a change in duration, establish how time spent on the part affects the duration of the whole, including pauses and overlaps. Spatial extent and group size have their own relations to the whole. | Compare the increase in total running time with the time left. An extension to one phrase can fit its own limit yet exhaust the allowance for the set. Count only time that extends the set. |
 | **simultaneous Work** | Work occurrences or parts overlap in a particular interval, or a proposed arrangement requires them at the same time. Overlap establishes neither parthood nor scale. | Phrase Work, partner sensing, floorcraft, audience-facing performance, and event participation compete for attention or space. |
 | **slower constraint** | A teaching, repertoire, judging, platform, event, or institutional arrangement changes more slowly and constrains current Work through a named relation. | A judging system or recommender changes which variants performers prepare or present. |
 | **representation use** | A representation makes particular features available to a recipient and may obscure others important to the intended use. | A camera view, score, sensor or metric may show one partner’s displacement while leaving the contact that guided it uncertain. |
@@ -7160,11 +7114,7 @@ If only the gain is visible, follow the change into the next action and into the
 For a proposal, identify the assumed relations and what the design or available evidence already entails.
 If evidence of actual performance is needed, specify what observation could support or defeat the claim.
 
-A usable entry is:
-
-> During dense-floor social partner-Dance Work, increasing the amplitude and speed of a turn–steps–counter-turn
-> phrase is expected to improve distant-camera visibility while partner-readable weight transfer, floorcraft,
-> rhythmic clarity, and bounded effort may cross their accepted limits.
+For a proposed gain, try holding it fixed. Could the people affected still do what the passage needs from them in the available time and space (§4.1)?
 
 #### MDPE.14:3.2 - Select and support the conflict branch
 
@@ -7176,7 +7126,7 @@ Establish what each account concerns. A question about one phrase can sometimes 
 | Which work overlapped or would have to overlap? | Identify the occurrences or proposed tasks, their common interval, participants, equipment and outcomes that must coexist. |
 | Which further ordering, if any, matters? | Name the variable, the comparison and its grounds. |
 | Which slower arrangement constrains current Work? | Name the judging, teaching, platform, repertoire, event, or institutional relation and the current Work it constrains. |
-| How does the representation affect the inquiry or choice? | Try changing what the partner feels while keeping the filmed steps the same. Trace what the camera or other record shows back to the action. Compare what a viewer can judge with what the intended use requires (MDPE.12 §2.4). |
+| How does the representation affect the inquiry or choice? | Hold the representation fixed and try varying the feature your judgement depends on. Trace what it shows back to the action. Compare what a user can judge with what the intended use requires (MDPE.12 §2.4). |
 
 Distinguish an observed difference, a design hypothesis, an association and a causal contribution. A structural
 relation can explain why two results must be considered together while leaving open the cause of a reported change.
@@ -7211,7 +7161,7 @@ Use the general FPF or direct domain result when it already answers the question
 
 #### MDPE.14:3.4 - Identify or develop responses with different consequences
 
-When a recommendation or decision calls for comparing responses, use the available responses, develop another if needed and identify which relations or burdens differ. To find one, try changing what makes the two demands compete. Give the cue earlier, for example, to free the hand when it is needed for the stroke. Work through both demands again, including any new clash during preparation. Possible responses include
+When a recommendation or decision calls for comparing responses, use the available responses, develop another if needed and identify which relations or burdens differ. To find one, try changing what makes the two demands compete. To test whether a rule is necessary, vary the feature it requires and assess the intended result independently of admission under that rule (MDPE.25 §4.7). A performance that achieves the result without that feature under the conditions of the intended use refutes the need for it there. For an excluded performance, check which provision barred it and who can revise the rule (§4.6). Work through both demands again, including any new clash during preparation. Possible responses include
 
 - change the local movement, articulation, fingering, actuation, phrase, or control relation;
 - change the interface between partners, ensemble members, robot and instrument, performer and cue, or performer
@@ -7592,16 +7542,9 @@ An existing arrangement that meets the requirements can be retained. A failed us
 
 Use an observed episode for a question about what happened. An entry rule or a timetable in force can establish who may join or when the floor is available across the occasions it covers. For a proposed occasion, state the premises. Trace relevant preparation, selection and support before it, then what followed or could follow under the proposed conditions. Determine which contributions and consequences the evidence connects to the episode and where an explanation remains open.
 
-A learner completes a memorized sequence with the instructor, then interrupts an unfamiliar partner who pauses. Perhaps the instructor supplied an unnoticed cue, the lesson rewarded sequence completion, or the contest encouraged practice of a fixed routine. Compare these explanations with limited practice, an unclear signal, an unsuitable track or a partner choosing another activity. Trace when the partner paused, what the learner could sense then, and when the learner committed to continuing. Look for the same task with the instructor’s cue absent or late. To investigate the contest, compare what earned awards with what the learner chose to practise and why.
+Trace the first point where the receiving activity could depend on a contribution made elsewhere. If a skill fails to carry over, compare what the participant could notice before committing, what help was available and what each task rewarded. Look for work where a suspected aid was absent or arrived too late. To investigate an incentive, compare what earned recognition with what participants chose to practise and why. A selection decision can also change access to work. Follow its consequences for the people affected (§§5.1–5.2).
 
-Look for connections that matter to the question. For a proposed repair, identify which can change. For example,
-
-- a classroom result is used as evidence for a different receiving capability;
-- a judge sees amplitude but cannot observe the partner response on which the social use depends;
-- contest recognition controls teaching invitations, so changing the contest can also change someone's livelihood;
-- a long teaching block occupies the only social floor;
-- participants learn from a record that omits the condition under which a movement should be varied or stopped;
-- a retained label groups music, movement and events, and the project mistakenly treats them as one unchanged subject.
+For a repair, find which connection can change. Check what competes for the same time or place, what an observer or record leaves out and whether activities grouped under one name actually call for the same contribution.
 
 Limit the causal claim to what the evidence supports. An association can justify asking how a school or contest contributed to a change in participation. A study of one city and period can suggest what to investigate in another setting.
 
@@ -7684,7 +7627,7 @@ Show what each contribution must supply, whether it is obtainable and what follo
 
 This constructed example stipulates the people, resources and observations used to compare arrangements.
 
-Mara organizes a four-hour Friday event. Sol teaches the introductory class, Jules is available to teach the advanced class, and Ren administers its small contest. The same main floor must accommodate a 90-minute class, 90 minutes of contest activity including changes between rounds, and 60 minutes of open social participation. Advanced performers value the contest and the school gains students from it. Newcomers say they have paid for an evening but spend most of it watching or taking instruction.
+Mara organizes a four-hour Friday event. Sol teaches the introductory class, Jules is available to teach the advanced class, and Ren administers its small contest. Suppose the organizers have also authorized Ren to revise the local entry criterion for this challenge. The same main floor must accommodate a 90-minute class, 90 minutes of contest activity including changes between rounds, and 60 minutes of open social participation. Advanced performers value the contest and the school gains students from it. Newcomers say they have paid for an evening but spend most of it watching or taking instruction.
 
 Mara wants at least 150 minutes on the shared social floor and a feasible challenge for experienced performers. A side studio is available for the first 90 minutes within the budget for rooms and instructors. Before selecting the trial, she confirms adequate sound and space for the advanced class.
 
@@ -7978,7 +7921,7 @@ Use the performed work to determine which account fits. `A.15.1` and `B.1.5.EW` 
 
 If changing the cue also gives a chance to observe the response, measure the elapsed time once. For total effort, add the time each person spends, including preparation and follow-up. The same passage can give a new cue and evidence of how a partner responded (§5.7).
 
-For each reading allow for timing error. Try fitting one response time to all the readings with errors that could occur together (§5.7). A common clock offset moves both readings equally. Check that some timings fit at all. If variation is established, try explaining each response from the proposed signal, allowing time to notice and act. One response too early for that signal can rule it out as the sole guide throughout.
+For timed responses, state the reference event. To distinguish a fixed placement in the phrase from a fixed delay after a cue, compare occasions when the cue falls at different times relative to that placement. Allow for timing error and check that some joint timings fit the observations at all. Could one placement relative to the chosen reference fit them all, allowing only errors that can occur together (§5.7)? A common clock offset moves both readings equally. For a guarantee of meeting each target, check separately whether every timing still possible for that response meets it. If variation is established, try explaining each response from the proposed signal, allowing time to notice and act. One response too early for that signal can rule it out as the sole guide throughout.
 
 Identify a constituent or separate occurrence when its extent, performer, result, resource use or correction matters. Determine which actions overlapped or followed others and which were parts of a larger performance. Two simultaneous actions can be independent.
 
@@ -8238,16 +8181,7 @@ Novelty, diversity, usefulness, recognition, embodied accessibility, technical f
 
 Variation, performance, repair, recombination, teaching, selective use, forgetting and rediscovery can all shape a practice. An early choice can simplify today's work and narrow what later practitioners can do.
 
-Local settings can favor particular differences. For example,
-
-- competition criteria can favor differences judges can perceive,
-- platform promotion can favor easily recognizable or visible work,
-- teachers can favor readily teachable differences,
-- production teams can favor reliable arrangements,
-- a model can favor features represented in its data, objective or interface, and its users can favor particular outputs,
-- performers can favor alternatives within their current skill and access.
-
-A winner under one of these criteria can be worth retaining. Other branches may preserve an embodied or minority practice, a source, access for another performer, a useful comparison or a route to a later combination. Explain their contribution to the intended use.
+Identify which distinctions the current way of selecting makes visible or rewards and which it could lose (§§3.4, 4.3). Retaining the winner can be worthwhile. Other branches may preserve an embodied or minority practice, a source, access for another performer, a useful comparison or a route to a later combination. Explain their contribution to the intended use.
 
 Keeping alternatives takes resources. A catalogue can survive the loss of players, rights, venues, tools or instruction. Find what the evidence establishes about each relevant branch. For a maintenance decision, compare the value and cost of keeping or restoring it with limiting its use, archiving, suspending or removing it.
 
@@ -8329,7 +8263,7 @@ Enrolment, views, bookings, a competition result or declining use can support mo
 | causal hypothesis | Identify why an arrangement may have supported retention or loss, plausible alternatives and what the available evidence leaves open. Consider another comparison if it could distinguish the alternatives at a worthwhile cost. A present choice may be supportable under more than one explanation. |
 | bounded causal finding under `C.28` | Identify the attributable effect, the conditions it covers and any material limit. A further decision belongs to its authorized holder. |
 
-For example, suppose the electronic branch appeared at only one of four recent events. Equipment, venue rules, readiness, curation, audience response and sampling could all matter. A venue rule can establish an access constraint. A claim that latency led curators to reject the branch needs supporting evidence of that relation. The event count or a bounded availability finding may already answer the question.
+For the difference between a record of use, a restriction in force and evidence for why a branch was passed over, see §4.3.
 
 Follow a score, model output or count back to what it records. With the same count of events, try varying whether a performer had access, was offered a place or could use the equipment in time. If the alternatives would mean different upkeep decisions, look for booking records, setup checks or performers’ accounts that can distinguish them. A different representation may change the finding about a branch or what is worth maintaining. Use a further comparison when its likely contribution warrants the participants' work, expense and delay.
 
@@ -8362,7 +8296,7 @@ Use the direct domain method for any selected trial. Distinguish its plan, execu
 
 #### MDPE.16:3.8 - Remove only for a supported reason
 
-Before removing or merging a branch, identify the use it would leave, why that is warranted and whether the decision can be reversed. Test proposed withdrawals together. Which promised use would lose its last playable version or way to recover one in time? Consider who would lose source access, a minority practice, a comparison or a route to a later combination. Preserve useful source material in the archive and identify any condition that would warrant reconsidering removal.
+Before removing or merging a branch, identify the use it would leave, why that is warranted and whether the decision can be reversed. Test proposed withdrawals together. Which promised use would lose its last playable version or way to recover one in time? Consider who would lose source access, a minority practice, a comparison or a route to a later combination. Preserve useful source material in the archive and identify any condition that would warrant reconsidering removal. When an earlier choice has to keep several later uses open, repeat the joint check in §3.6 on the branches left. Each use can retain a playable version while the remaining versions require incompatible preparations.
 
 
 
@@ -8605,7 +8539,7 @@ For related tasks, start with the direct method.
 | reconstruction bias | A tendency for material to change in a particular direction as people perceive, remember, imitate, teach or reproduce it under stated conditions. To explain population selection, examine how that tendency affects who receives or reproduces variants. |
 | changing prevalence | A change in how common a characteristic is in the specified population and period. State what was counted and how the sampling supports the population estimate. Retention, stability, value and cause have their own grounds. |
 | lineage or reconstructed ancestor | A historical relation or hypothesis. Forecasting from it requires assumptions about what may happen next. |
-| dynamical attractor | Under `A.3.3`, specify a state space, transitions or a law and the conditions and evidence for a basin or stability. Recognition of a style is a separate observation. |
+| dynamical attractor | Specify the state space and dynamics (`A.3.3`), the candidate set and what approaching it means. Establish attraction from the claimed starting states. Check invariance and stability as required by the definition in use (§6). Recognition of a style is a separate observation. |
 | project choice | A decision by a holder with the applicable authority. Wider recognition, selection, transmission, retention or loss depends on what happens in the population. |
 | publication of a forecast | Making it available can affect attention and later observations. To claim an effect, examine who encountered the forecast, what changed and the grounds for the connection. |
 
@@ -8689,7 +8623,7 @@ Representations make different relations visible. In a geometric display, centra
 
 #### MDPE.20:3.4 - Develop trajectories from plausible mechanisms
 
-Follow what participants encounter, choose, change in performance and make available at the next occasion for transmission. When dancers see the same examples, compare what they choose with what they then perform. Suppose six of ten perform A. Perhaps six chose A and everyone copied faithfully. Or five chose A, one who chose B changed it to A and the rest copied faithfully. Suppose next time all ten are assigned B. Faithful copying predicts no A. If each dancer asked to copy B has a one-in-five chance of turning it into A, expect two. This assumed rate fits the example. Those five choices alone would not establish it. Check whether the assignment itself changes how people copy. Carry the resulting performances into the next round according to who can encounter them, while the assumptions hold. Different mechanisms can predict the same outcome. For example,
+Follow what participants encounter, choose, change in performance and make available at the next occasion for transmission. When a distribution of performances is available, work back from it. Try changing who chose each variant and compensating by a change between choice and performance. Could those choices and changes occur together? For a new arrangement, start with the proposed opportunities and state what you assume about choice and reproduction (§§3.2–3.3). For each account, vary what is offered or assigned. Check whether that also changes how participants reproduce it. Use the resulting performances and who can encounter them to derive the next distribution, or the possibilities still open. Continue over the forecast horizon while the assumptions hold (§4.1). Different mechanisms can predict the same outcome. For example,
 
 - **perceptual or reconstructive:** listeners, dancers, teachers, or imitators systematically transform material toward familiar or easier structures;
 - **motor, bodily, instrumental, or robotic:** coordination, effort, morphology, control, latency, or instrument constraints make some variants easier to perform and reproduce;
@@ -8708,7 +8642,7 @@ For a forecast, give each serious trajectory’s mechanism, conditions, expected
 
 #### MDPE.20:3.5 - Derive observations that distinguish the trajectories
 
-Follow each explanation from the same starting conditions. Find the first point at which they predict different actions or frequencies. In §3.4, records of choices before performance can separate the two proposed histories even with the same six performances of A. If that step was hidden, compare what the accounts imply for later work under a change in what is taught or offered. Relevant cases include changes across imitation chains, return after a cue or partner changes, differences in recognition or performance across tempi and venues, continued enactment at later events, and the fate of variants after a teaching, access or selection rule is withdrawn. Identify an observable implication at the scale and under the conditions the claim requires. Identify any observation due and check feasibility before proposing more work.
+Follow each explanation from the same starting conditions. Find the first point at which they predict different actions or frequencies. Records of choices before performance can separate histories that give the same observed distribution (§4.1). If that step was hidden, compare what the accounts imply for later work under a change in what is taught or offered. Relevant cases include changes across imitation chains, return after a cue or partner changes, differences in recognition or performance across tempi and venues, continued enactment at later events, and the fate of variants after a teaching, access or selection rule is withdrawn. Identify an observable implication at the scale and under the conditions the claim requires. Identify any observation due and check feasibility before proposing more work.
 
 First use any adequate observation already available. For an optional observation, ask whether the expected result justifies design, acquisition, participant effort and delay. For any observation, check capability, consent, access, resources and timing. For a selected observation, specify
 
@@ -8769,6 +8703,8 @@ It starts with four serious trajectories:
 
 Toussaint's geometries describe rhythmic structures, equivalences, distances, transformations and neighborhoods. Several of the school's trajectories can produce the same central pattern in a chosen representation. That centrality alone gives no reason to prefer one curriculum on the proposed mechanisms. A curriculum can still be justified on grounds shared by the surviving trajectories.
 
+To see how selection and reproduction can compensate for one another (§3.4), suppose six of ten dancers perform A. Six could have chosen A and all ten copied faithfully. Or five chose A, one who chose B changed it to A and the rest copied faithfully. A record of their choices would distinguish these histories. If all ten are next assigned B, faithful copying predicts no A. A model giving each dancer a one-in-five chance of changing B to A predicts two in expectation. That rate is an assumption. One change among five does not establish it. Check whether assignment itself affects reproduction.
+
 **Published observation and its use in the forecast.** Marjieh and colleagues studied people who chose and sang melodies received through controlled social networks. Differences between network topologies diminished when selection or reproduction bias was removed. The result supports interaction among topology, selection and reproduction in those singing networks. The constructed school can use it as external support for the plausibility of its third trajectory. It still needs local grounds to say that the mechanism explains its dancers' rhythm family.
 
 Suppose two short teaching-chain sessions fit the school's schedule, the team has authority to arrange them, participants agree, and their expected value justifies learner and teacher time and displaced teaching. The team chooses to compare selected and reproduced variants, partner readability and performer burden under two peer-exposure arrangements. Does hearing a variant more often favour its selection? Vary which variant learners hear more often. Compare their choices under otherwise similar conditions. Check reproduction separately. Can they perform the variants they chose?
@@ -8820,7 +8756,7 @@ A new name, manifesto or successful series can identify what people called a ser
 
 #### MDPE.20:4.5 - Constructed feedback: teaching can change what selection recognizes
 
-In the [shared-practice case](#mdpe2551---a-complete-constructed-case-the-evening-that-became-a-qualification-course), Mara and Ren prepare the next three events. Partners value a small pause-and-response variant which fails the challenge's large-visible-change entry rule. Extending the earlier selection pattern would favor large visible changes if the criterion and observers’ recognition stay fixed.
+In the [shared-practice case](#mdpe2551---a-complete-constructed-case-the-evening-that-became-a-qualification-course), return to the point before Ren changes the entry rule (§5.1 of MDPE.25). Suppose Mara and Ren are planning three events on the evidence then available. Partners value a small pause-and-response variant which fails the challenge's large-visible-change entry rule. Extending the earlier selection pattern would favor large visible changes if the criterion and observers’ recognition stay fixed.
 
 Compare two explanations before committing the programme. In a **fixed-preference account**, observers can already distinguish the relevant partner recovery, but continue to value visible display more highly for this event. Better instruction or a closer view need not change their selection; separate display and social opportunities may remain useful. In a **learning-and-selection feedback account**, observers initially miss the small recovery relation or judge it through the display task. Teaching the contrast and making it observable can change which variants they recognize as successful; changed eligibility then gives those variants more encounters, from which performers may construct further variations. This is a conditional loop, not a prediction that teaching inevitably reforms taste or a whole scene.
 
@@ -9152,7 +9088,7 @@ A practitioner can explain which options mattered, how they were compared, what 
 
 Suppose a score was revised to restore an antiphonal response. Suppose also that a rehearsal of the revision, assessed as in `MDPE.15`, supports improved clarity while one articulation judgement remains uncertain. The production team has authority for this choice. Ensemble performers may supply observations or recommendations.
 
-The team can present under the tested conditions, rehearse with the intended room and singer, or revise the uncertain articulation first. It can reject the set for this concert if every option fails a necessary condition, for example when the venue requires confirmation by a deadline that none can meet. Technical suitability can still be open. Choose another rehearsal when it is feasible, its result could change the assessment of safety or musical plausibility and the expected benefit justifies performer time, cost, delay and displaced work. Otherwise use the supported option or report the outstanding limit.
+The team can present under the tested conditions, rehearse with the intended room and singer, or revise the uncertain articulation first. It can reject the set for this concert if every option fails a necessary condition, for example when the venue requires confirmation by a deadline that none can meet. Technical suitability can still be open. If confirmation of the articulation is required, obtain it or report what prevents it. For an optional rehearsal, consider what hearing the articulation in the room could change about the choice or the grounds the team must give. Compare that gain with performer time, cost, delay and displaced work, including the opportunity to revise first (§4.5). Use the supported option or report the outstanding limit.
 
 The rehearsal needs its own available time, venue permission and any required plan. Use existing arrangements where they cover the work.
 

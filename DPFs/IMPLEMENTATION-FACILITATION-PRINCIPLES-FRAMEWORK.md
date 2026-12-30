@@ -253,7 +253,7 @@ Start with the receiving result. Identify the help, contributions and decisions 
 
 #### IS.1:4.1 - Recover the request through the receiving work
 
-Read the request with the work to which its terms apply. Recover the result and the choices left open for each party. A recent case can establish what one person lacked, a service agreement can establish what every shift is owed, and the work schedule can show which demands compete. Use the source or combination that bears on the actual question. Ask the requester to show or describe a case when that can settle a missing premise. For example, a reviewer may need to find which source edition supports a claim before recommending release.
+Read the request with the work to which its terms apply. Recover the result and the choices left open for each party. A recent case can establish what one person lacked, a service agreement can establish what every shift is owed, and the work schedule can show which demands compete. Use the source or combination that bears on the actual question. Ask the requester to show or describe a case when that can settle a missing premise.
 
 Follow the performer’s present work to where the help would enter. For a first assignment, take a job the recipient expects and try planning how it would reach them with the contributions already available. Locate the step that still needs help and check what would make its result usable. Use the available work and accounts. When the performer or receiver holds missing information, obtain it from them where possible. A single practitioner may both perform the work and use its result.
 
@@ -287,13 +287,13 @@ A practical way to expose ambiguity is to ask: “If this attempt reveals that t
 
 Agree what information the helper receives, how it will be used and who will receive the result. Where support and evaluation coincide, explain that relationship before inviting candour. A useful arrangement may separate confidential problem-solving from a formal assessment, share only agreed task evidence, or use another qualified performer. Explain what can remain confidential and what the applicable rules require you to disclose.
 
-**Can you use the same evidence for a new decision?** Try to answer the new question from what actually happened, including who chose the work, who could see the relevant facts and what the helper had already supplied. Where a different allocation of work would give the same record, look for evidence from the point where the actions would have differed. Check whether that evidence is available for this use and who can make the new decision. If that person could authorize a new attempt, what choice would the participant still have to make in it?
+**Can you use the same evidence for a new decision?** Try to answer the new question from what actually happened, including who chose the work, who could see the relevant facts and what the helper had already supplied. Where a different allocation of work would give the same record, look for evidence from the point where the actions would have differed. Check whether that evidence is available for this use and who can make the new decision. If that person could authorize a new attempt, what choice would the participant still have to make in it? If the participant must notice when to act, check whether the way you selected or introduced the work has already told them. Where the job allows it, leave them a genuine opportunity to decide that no intervention is needed (§5.1).
 
 For voluntary participation, establish consent from the participant’s applicable agreement. Membership and the sponsor’s enthusiasm do not establish it. For an employee or contracted provider, distinguish an existing obligation from optional participation. Use the governing rule to settle a question of rights, or obtain the missing decision from its holder.
 
 #### IS.1:4.4 - Agree a support undertaking that fits the receiving work
 
-Choose a result that meets the undertaking the parties can agree to. If they agree to start with part of the work, establish what it supplies and who remains responsible for the rest. For a failed source lookup, this might mean establishing where it failed, agreeing on a permitted repair and making the repaired route available to the reviewer on the next case. A meeting is useful where it supplies the needed contribution.
+Choose a result that meets the undertaking the parties can agree to. If they agree to start with part of the work, establish what it supplies and who remains responsible for the rest. For a bounded repair, agree where the service failed, what change is permitted and how the recipient can use it on the next eligible occasion (§5.1). A meeting is useful where it supplies the needed contribution.
 
 Establish which inputs and contributions a feasible undertaking needs. Look for a smaller arrangement when it would help the recipient make a choice or meet a constraint. Check that they can be supplied together at the relevant time. If they cannot, compare changing the first result, rescheduling, obtaining another supplier, using a qualified incumbent or stopping.
 
@@ -440,7 +440,7 @@ For a particular attempt, establish the occasion, relevant input, interpretation
 
 Trace the actual or proposed work to the result the receiver needs. Locate a blocked step or a completed step whose output fails to meet that need. Use suitable records, observations or the performer’s explanation. Trace the relevant dependency back to its inputs and forward to its consequences. Use B.1.5.EW when the action’s contribution to the encompassing work remains unclear.
 
-Finding a source edition can support a judgement about a claim which, in turn, informs a release recommendation. Check whether the retrieved passage supports the claim. If the source is unavailable, identify which part of the recommendation depended on it. Use any independent evidence that supports the claim, and qualify the remainder. If two reports agree, establish what the release rule requires. Two authorized reviewers can independently judge the same recorded comparison. Two repetitions with a common faulty reference may share the error the measurement check was meant to detect. Trace the judgements or measurements to their origins and test the relevant common dependence. A single comparison may settle the source question. Obtain an additional contribution when the particular independence required for release is still missing.
+Trace each disputed conclusion to the grounds offered for it. Try deriving the conclusion for this case from those grounds. If an input is unavailable or does not apply, retain what independent grounds still establish and identify what remains open. When several contributions are required, establish which judgements or observations have to be independent. Trace their origins. Could one error have passed through several of them? Seek another contribution only where the required basis is still missing (§5.1).
 
 Include a successful contrast when it can distinguish the failure. The same performer using a different source route may reveal an access problem; success with an expert present may instead reveal the expert's missing contribution. Report the assistance supplied in each episode when interpreting the result.
 
@@ -460,6 +460,8 @@ At the step where progress or the result falls short, compare what the performer
 | A completed action returns no wanted value. | What did the receiver need, and what remained unresolved after completion? | Identify the mismatch. Repair the contribution or reconsider the desired action if the undertaking calls for change. |
 
 The table is illustrative. Form another explanation when the case requires it. Several can survive: an unclear instruction and unavailable time can both matter. An available determinant inventory can prompt questions about the relevant operation and its grounds.
+
+When different inputs look alike to the performer, establish what each permits and what the job requires. When the job calls for one suitable response, look for a permitted choice that works for every input still possible. If a proposal fails, check for another common choice. When none works or the job itself requires a distinction, trace where the inputs first differ and how to keep or recover that difference in time. State what remains impossible to promise if the performer cannot tell them apart. Recovering the original input can itself be the job (§5.2).
 
 Silence or non-use can have several explanations. When the question concerns a person’s experience, reason or decision, use their applicable account or seek it where appropriate. A refusal can reflect a burden, an objection or the person’s choice. Obtain needed clinical or other specialist judgement from a qualified professional, or state the limit if it is unavailable.
 
@@ -522,6 +524,8 @@ The source owner repairs the portal. The responsible manager and technical lead 
 Suppose the next supported episode succeeds with one analyst, while a second still cannot compare the two revisions. That different finding opens a bounded HCD question about the second analyst's operation. It does not retrospectively turn the portal failure into a learning defect.
 
 If the manager refuses the change, establish whether another authorized route can get an early challenge considered. Report the shortfall if none can meet the promise. The source repair can still be useful.
+
+Two authorized reviewers can independently judge the same recorded comparison. Two repetitions with a common faulty reference may share the error the measurement check was meant to detect.
 
 #### IS.2:5.2 - An independent carrier needs a different input, not a community
 
@@ -653,7 +657,7 @@ Establish the baseline from what the current arrangement can provide, what it le
 - solve an open problem together when the required knowledge or decisions are distributed;
 - propose a different target or a smaller undertaking to the parties entitled to agree it. For an existing commitment, establish which terms still apply.
 
-For an option whose operation is unclear, follow a relevant input to the output the receiver needs. For example, a coach may ask a reviewer to compare two source editions, identify a changed claim and explain its effect before giving feedback. An adequate instruction or qualified service account can already identify the operation.
+For an option whose operation is unclear, follow a relevant input to the output the receiver needs. For a local instruction, see §5.2. An adequate instruction or qualified service account can already identify the operation.
 
 Identify which subject operations the support must preserve. A learning designer can choose practice and feedback. An engineering criterion requires engineering grounds. A facilitator can organize discussion while the qualified participants supply the technical answer. If a Method is missing, use C.39 and the relevant profession to construct it, or state the dependency if the present work ends at design.
 
@@ -679,7 +683,7 @@ Establish what each party undertakes. For a service, the provider performs the a
 
 Choose the interaction to fit the result. Expert provision can deliver current work. Joint work can connect distributed interpretations or reveal a consequential operation. Teaching and coached practice can develop the recipient’s capability. Facilitation can help participants coordinate choices within their remits. Leadership can secure a contribution, and repairing conditions can make an existing ability usable. Combine approaches when the undertaking needs their distinct contributions.
 
-A forecast review can supply a corrected forecast, help its author learn to judge later forecasts or reveal a defect in the forecasting Method. For today’s forecast, a competent reviewer can supply the complete result. For learning, have the author make the relevant judgement and obtain feedback. If the method is prescribed, the author can learn to use it while its selection remains with another decision holder. A defect in the method can be reported to the holder or subject practice responsible for it.
+If the method is prescribed, distinguish learning to use it from deciding whether to change it. Take a defect in the method to whoever can establish or revise the subject rule.
 
 When an instruction is needed, make it usable where the action occurs. Explain how to recognize the situation, which input the performer needs, what to do, how to inspect the result and when to seek help or stop. Try the instruction with just what the performer has before the choice. If it asks them to judge a change, show how to reach that judgement from the material, unless they already know how or the choice is an exercise before instruction. Use A.3.2.DE if what is missing is a reusable explanation.
 
@@ -893,7 +897,7 @@ Compare alternatives against the promised result. A service can supply a special
 
 For a planned transfer, identify the contribution to move, what the successor needs to do and what the receiver needs from it. Include material exceptions, unfinished cases and the grounds of the current qualification. Establish what is being transferred. An authorized appointment can transfer responsibility before the first request. Delivery of the agreed files may complete a handover of materials. An undertaking to keep a service working also needs a usable connection between those who now provide and receive each necessary contribution.
 
-For a promise of continuing service, establish what the successor can provide across the requests and combinations the undertaking covers. Existing arrangements or previous work may establish that. If a demonstration would resolve a remaining question, arrange one with the necessary access and authority. If the undertaking includes the successor’s first delivery, establish that the promised result reached the receiver as agreed. If the question concerns subsequent use, establish what the receiver did with it. For example, a source-review service may owe a comparison and an interpretable judgement by the release deadline.
+For a promise of continuing service, establish what the successor can provide across the requests and combinations the undertaking covers. Existing arrangements or previous work may establish that. Use §4.4 to decide whether a demonstration is due or would be worth arranging. If so, arrange it with the necessary access and authority. If the undertaking includes the successor’s first delivery, establish that the promised result reached the receiver as agreed. If the question concerns subsequent use, establish what the receiver did with it. For a transfer with separate suppliers, see §5.1.
 
 Identify any continuing dependence on the old provider. A planned overlap may be appropriate. If the outgoing provider still performs the decisive work, qualify the claim that the successor has taken it over. Use HCD if a person needs to learn an operation. Obtain missing permission, staffing, protected time or access from an appropriate source. The ability to perform does not itself supply authority or an absent historical record.
 
@@ -901,7 +905,7 @@ For late questions from earlier work, establish which obligations the governing 
 
 #### IS.5:4.4 - Qualify ordinary use and maintain the contributions that can change
 
-Use existing evidence when it answers the question under the relevant conditions. Check the terms of the undertaking (IS.3 §4.6). If a demonstration is still due, make sure it takes place on the agreed terms, even when earlier work establishes the capability. When further inquiry is optional, what could it change in the finding, its grounds or a decision? Seek that evidence if the gain warrants the effort, delay and work displaced. For example, establish whether the recipient recognized the escalation condition without prompting, or whether the service met demand after its introductory subsidy ended.
+Use existing evidence when it answers the question under the relevant conditions. Check the terms of the undertaking (IS.3 §4.6). If a demonstration is still due, make sure it takes place on the agreed terms, even when earlier work establishes the capability. When further inquiry is optional, what could it change in the finding, its grounds or a decision? Seek that evidence if the gain warrants the effort, delay and work displaced.
 
 Use evidence of the result and the help it required. Correct performance with repeated expert intervention can establish what the combined arrangement achieved. Determine which operations the recipient performed before attributing individual ability. One case can identify a missing input without yielding an estimate of the failure rate.
 
@@ -1409,7 +1413,7 @@ If the lead performs that coordinating operation and a specialist must still ass
 
 #### IS.8:5.2 - Useful AI assistance and the holder's own contribution
 
-Suppose a facilitator uses an authorized AI service to compare de-identified episode accounts. The service proposes three explanations. If the facilitator is learning to judge them, observe the facilitator’s judgement and its consequences. To find out whether the facilitator can generate explanations, arrange another inquiry in which the facilitator tries before the service supplies them (§4.2). If the undertaking promises AI-assisted facilitation, assess the combined work under its access, competence and protection conditions. Reassess an affected conclusion if the model changes or the service becomes unavailable. For a claim that the AI gained a capability, identify the changed system and conditions, whether the change involved training, configuration or altered provision, and evidence of the relevant performance.
+Suppose a facilitator uses an authorized AI service to compare de-identified episode accounts. The service proposes three explanations. If the facilitator is learning to judge them, observe the facilitator’s judgement and its consequences. To judge whether the facilitator can generate explanations, look for work in which they proposed them before seeing suggestions. If a further attempt is needed, leave that choice open with the usual resources available (§§4.2, 4.4). If the undertaking promises AI-assisted facilitation, assess the combined work under its access, competence and protection conditions. Reassess an affected conclusion if the model changes or the service becomes unavailable. For a claim that the AI gained a capability, identify the changed system and conditions, whether the change involved training, configuration or altered provision, and evidence of the relevant performance.
 
 ### IS.8:6 - Bias-Annotation
 

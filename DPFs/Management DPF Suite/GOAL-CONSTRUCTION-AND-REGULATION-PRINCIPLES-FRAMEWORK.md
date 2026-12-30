@@ -817,6 +817,8 @@ Use OPS.22 for operating performance and GOALS.8 for any personnel decision. Not
 
 **Is the improvement still wanted (§4.3)?** Now suppose the last customer relying on that integration retires it and moves to a different service. Continuing to optimize the old importer would no longer supply the valued result. The owner can end the improvement, preserve any remaining support obligation and redirect the available work. The same technical progress has a different meaning under the changed recipient need.
 
+**What ends at the due date (§4.4)?** Suppose the supplier delay in §5 leads to a missed delivery date even after any extension. If the agreement still calls for delivery after the deadline, arrange late delivery and account for the miss. If the duty to deliver expires then, check which remedies remain due. In either case record the missed result. Closing the duty by expiry does not establish delivery.
+
 **Which goal can we close (§4.4)?** A separate investigation has reached its agreed answer: the proposed method does not meet the required accuracy under usable conditions. The inquiry closes successfully, the deployment goal remains unmet, and the decision owner declines deployment.
 
 ### GOALS.4:6 - Bias-Annotation
@@ -1352,7 +1354,7 @@ Retain, simplify, extend, replace or end the practice according to its useful co
 
 **Who can continue (§4.4)?** The first repaired cycle meets its terms with the provider's assistance. That evidence can close a commission for this cycle. For a promise of continuing supported use, establish that participants and the provider can cover the coming work, including timely help with exceptions. If another team is to continue after the provider leaves, establish how its members and any available support can supply the required work together. Use comparable earlier performance where it establishes that conclusion. To establish that it did continue, use evidence from its work after the departure. In this group the service can move bookings under existing priorities. Only the members’ council may adopt different priorities.
 
-**What did we save (§4.5)?** For a constructed cost comparison, 20 participants spend 30 minutes every two weeks on a review: 10 participant-hours per event. Adding 15 minutes adds 5 participant-hours each time. If an existing event serves the same decisions, consider combining the meetings. Count both until one actually stops. If the extra time settles an otherwise costly dependency, its burden may be justified. The arithmetic alone says nothing about the decision's value. Similarly, automating the analysis reduces total effort only if the work saved exceeds the extra work, including checking and interruptions.
+**What did we save (§4.5)?** Suppose the team now settles the dependency in a longer review. The earlier meeting still runs because it also allocates staff. Which preparation, attendance or follow-up has actually ceased? Compare that saving with the extra work in the review and any work transferred to others. Settling the dependency sooner can be worth the added effort even if no time was saved. Include the cost of checking any automated replacement and resuming other work after interruptions.
 
 ### GOALS.9:6 - Bias-Annotation
 

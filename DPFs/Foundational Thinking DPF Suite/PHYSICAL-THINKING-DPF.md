@@ -311,7 +311,7 @@ Name what interacts, what is prepared, what can be exchanged and what response m
 
 Choose candidate quantities from that physical account. Explain how each quantity describes a participant, preparation or interaction. A.3.3.TR supports constructing a state that distinguishes different possible continuations; here the physical account supplies what retains and changes that state.
 
-Decide what kind of relation is being proposed. An instantaneous mean response `y=F(x)` assumes that the chosen current inputs determine that mean. Memory, unresolved states or several possible responses can require a history, additional state, a probability law or a relation admitting several outputs. MMP.10 and MMP.11 express those mathematical choices after the physical conditions are identified.
+Decide what kind of relation is being proposed. An instantaneous mean response `y=F(x)` assumes that the chosen current inputs determine that mean. Memory, unresolved states or several possible responses can require a history, additional state, a probability law or a relation admitting several outputs. MMP.10 and MMP.11 express those mathematical choices after the physical conditions are identified. If the inputs fluctuate and you need the mean response, average the conditional mean over their joint distribution where the mean exists. To use the response at the mean inputs instead, establish equality or bound the error for this use (§5.3, PHY.8 §4).
 
 Retain the status of the premises. A studied physical law, an idealization and a proposed hypothesis can all support reasoning, with different conditions on its use. Use the resulting conditional consequence when it already answers the present question.
 
@@ -340,7 +340,7 @@ For a reversible symmetry of a relation R, the corresponding condition is `R(x,y
 
 Derive the restriction. One useful move is to hold the input fixed under some allowed transformations. A unique response must then stay fixed. For several responses the allowed set may stay fixed while its members move. For a random response test the law, which can be invariant even when a realisation changes. Another is to compare inputs related by a transformation: a value chosen at one constrains the value at the other. MATH.13 develops these mathematical consequences once the physical action has been supplied.
 
-For example, in three-dimensional space, rotations about a nonzero vector w leave w fixed. A vector response determined only by w and unchanged physical conditions must therefore lie along w: any perpendicular component would turn. Rotations between equal-length velocities then make the scalar coefficient depend only on their length. The physical work is establishing that no additional direction or state must also be supplied; :5.1 makes those assumptions explicit.
+For a vector response, see §5.1 for the directions fixed by the allowed rotations and §5.2 for what happens when another input also turns.
 
 If a proposed input was held fixed even though the physical transformation changes it, restore that input and repeat the derivation. The anisotropic case in :5.2 shows how the changed argument opens additional response directions.
 
@@ -536,7 +536,7 @@ Work back from that use to the region, material or interacting bodies whose beha
 
 Include the preparation, forcing, spatial range and observation interval when they affect that answer. For example, the first moment after switching can include a motion that has already decayed when a later reading is taken. A question about a wave's arrival concerns a propagating disturbance and the wavelengths present in it.
 
-Use the working question to choose adequate resolution. If a bound already determines the choice, recovering a detailed trajectory may add nothing to that choice. C.11.DUA helps when the value of further inquiry is uncertain. B.5.MPC connects the mathematical result and its conditions to the physical question.
+Use the working question to choose adequate resolution. If a bound already determines the choice, recovering a detailed trajectory may add nothing to that choice. C.11.DUA helps when the value of further inquiry is uncertain. B.5.MPC connects the mathematical result and its conditions to the physical question. For a relative tolerance, identify the value the allowance is a fraction of. Compare the discrepancy with that allowance, carrying any uncertainty in the reference value through the comparison (§5.2).
 
 #### PHY.5:4.2 - Locate the interactions and compare their scales
 
@@ -808,7 +808,7 @@ When several physically plausible laws remain, derive what each changes in the r
 
 State what a connection makes common and what it transfers. Match quantities, units, frames and orientations at that connection. Equal values require a physical reason: two locations in contact can still have a finite resistance or an intervening store. If the connection has its own consequential dynamics, describe those dynamics.
 
-Combine the part balances through the common transfer. Transfers internal to the combined boundary cancel when they describe the same exchange over the same interval. Retain conversions between quantities and energy forms. To find the power at one connection, identify the energy transferred there during a short interval. If you use the change in stored energy, account for the other transfers and conversions in that balance. Choose a positive direction. Divide the signed transfer there by the duration to get average power. For instantaneous power take the limit as the duration tends to zero, where that limit exists. For the capacitor in §5.3 differentiating `C*v^2/2` at constant C gives `v*(C*v')`, voltage times current into storage. Names such as *potential* and *flow* alone do not establish their product as power.
+Combine the part balances through the common transfer. Transfers internal to the combined boundary cancel when they describe the same exchange over the same interval. Retain conversions between quantities and energy forms. To find the power at one connection, identify the energy transferred there during a short interval. If you use the change in stored energy, account for the other transfers and conversions in that balance. Choose a positive direction. Divide the signed transfer there by the duration to get average power. For instantaneous power take the limit as the duration tends to zero, where that limit exists. Derive any proposed product formula from this transfer or the appropriate energy balance (§5.3). Names such as *potential* and *flow* alone do not establish their product as power.
 
 Keep the equations as simultaneous relations while constructing the physical account. They can include derivatives, algebraic constraints, spatial dependence or statistical response. In a differential-algebraic description, some relations constrain values while others describe change. Which variable is solved for is a later mathematical or computational choice; changing that order need not change the physical interaction.
 
@@ -888,7 +888,7 @@ For the total amount `N(t)=integral_region c(x,t) dx`, integration of the balanc
 
 and therefore `N(t)=N(0)*exp(-k*t)`. The requested total follows from its initial total and the stated boundary and reaction laws. Internal transport need not be solved. Consumption of this species can coexist with conservation of the atoms it transfers into products.
 
-**Changed question.** A local concentration maximum requires the initial spatial distribution and its evolution. The total alone no longer answers. Alternatively, if the reaction rate varies with position, the total rate becomes `-integral_region k(x)*c(x,t) dx`; replacing it by a constant times `N` now needs grounds for that reduction. Return to the spatial distribution or a justified bound when the new use needs it.
+**Changed question.** Different spatial profiles can have the same total and different peaks. For a peak concentration, use any known restriction on the profile that settles the question, or recover the needed spatial information and its evolution. Alternatively, if the reaction rate varies with position, the total rate becomes `-integral_region k(x)*c(x,t) dx`; replacing it by a constant times `N` now needs grounds for that reduction. Return to the spatial distribution or a justified bound when the new use needs it.
 
 
 
@@ -910,7 +910,7 @@ Thus the difference decays with time constant `tau=R*C1*C2/(C1+C2)`, and both po
 
 For `C1=1 F`, `C2=3 F`, `R=2 ohm`, `v1(0)=8 V` and `v2(0)=0 V`, the settled potential is `2 V`, `tau=1.5 s`, and `I(t)=4*exp(-t/1.5) A`, with time measured in seconds.
 
-Stored electrical energy is `H=(C1*v1^2+C2*v2^2)/2`. Substitution gives `H'=-R*I^2`. Its initial and final values are `32 J` and `8 J`, so `24 J` is converted into other energy, here heat in the ideal resistance. More generally, the energy difference is
+Stored electrical energy is `H=(C1*v1^2+C2*v2^2)/2`. For each capacitor, differentiating `C*v^2/2` at constant C gives `v*(C*v')`, voltage times current into storage (§4.4). Substitution gives `H'=-R*I^2`. Its initial and final values are `32 J` and `8 J`, so `24 J` is converted into other energy, here heat in the ideal resistance. More generally, the energy difference is
 
 `C1*C2*(v1(0)-v2(0))^2/(2*(C1+C2))`.
 
@@ -1058,7 +1058,7 @@ Distinguish position constraints from restrictions on velocity that cannot be in
 
 At a fixed time consider the work of each interaction on all allowed virtual displacements. For point forces and a linear space of variations it suffices to use a basis. For each force form its scalar product with the virtual displacement of its point of application. Add these contributions, expressing all displacements through the same independent variations. Their coefficients give the generalized forces on those variations. Zero power along the actual motion tests only one velocity. Dropping an interaction requires zero contribution on all the variations used, or accounting for it elsewhere.
 
-For example, an ideal reaction model for `A(q,t)*qdot+b(q,t)=0` may prescribe zero reaction work on displacements satisfying `A*delta_q=0`. Generalized forces Q are defined by their virtual work, `delta W=Q dot delta_q`. The Lagrange-d'Alembert equations then have the form `d/dt(L_qdot)-L_q=Q+A^T*lambda`, together with the velocity constraint; here Q contains the other forces and `lambda` determines the reactions. This result uses the ideal-reaction premise. Simply putting the velocity constraint into an action with a multiplier is a different construction and need not reproduce it. Use PHY.6 when the balance and reaction description is the sufficient route.
+For example, an ideal reaction model for `A(q,t)*qdot+b(q,t)=0` may prescribe zero reaction work on displacements satisfying `A*delta_q=0`. Generalized forces Q are defined by their virtual work, `delta W=Q dot delta_q`. The Lagrange-d'Alembert equations then have the form `d/dt(L_qdot)-L_q=Q+A^T*lambda`, together with the velocity constraint; here Q accounts for applied forces whose contributions are not already included in L and `lambda` determines the reactions. This result uses the ideal-reaction premise. Simply putting the velocity constraint into an action with a multiplier is a different construction and need not reproduce it. Use PHY.6 when the balance and reaction description is the sufficient route.
 
 #### PHY.7:4.4 - Derive the interior and boundary conditions together
 
@@ -1351,7 +1351,7 @@ A Monte Carlo sampler can deliberately use artificial transitions to obtain a di
 
 Make the comparison needed for the finding or decision, including any comparison the assignment requires. A small case can reveal a lost correlation. An available observation can distinguish two preparations. A changed observation interval can expose an invalid equilibrium approximation. Retain a sufficient conditional answer when further evidence would not justify its cost; C.11.DUA governs that choice.
 
-Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. To choose a more informative measurement, work back through the calculation of the observed probabilities. Vary a feature of the preparation and check how that could change the answer to the physical question. Look for two preparations that call for different answers yet are difficult to distinguish in the available trials. They may even give identical probabilities for every recorded outcome. Trace how the readout hides or weakens the difference. Try changing the interaction or readout where this happens (PHY.9 §§4.1–4.2). Compare the resulting probabilities for the two preparations. If these differ, work out what repeated trials can establish with the available detectors (§5.2, PHY.9 §4.2). The next task can also be to control fluctuations or to prepare the system differently.
+Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. To choose a more informative measurement, work back through the calculation of the observed probabilities. Vary a feature of the preparation and check how that could change the answer to the physical question. Look for two preparations that call for different answers yet are difficult to distinguish in the available trials. They may even give identical probabilities for every recorded outcome. Trace how the readout hides or weakens the difference. Try changing the interaction or readout where this happens (PHY.9 §§4.1–4.3). Compare the resulting probabilities for the two preparations. If these differ, work out what repeated trials can establish with the available detectors (§5.2, PHY.9 §4.2). The next task can also be to control fluctuations or to prepare the system differently.
 
 ### PHY.8:5 - Archetypal Grounding
 
@@ -1561,7 +1561,7 @@ For a quantity q, choose a positive reference magnitude Q with the same units an
 
 Substitute the scaled quantities into the physical relations. Transform derivatives and integrals too: if `x=L*x_hat` and `t=T*t_hat`, then a time derivative contributes a factor 1/T and a spatial derivative a factor 1/L. Divide each equation by an appropriate nonzero reference contribution. The remaining coefficients show which relative effects must be compared.
 
-For example, in a flow whose speed varies by order U over distance L, characteristic convective acceleration is `U^2/L`, viscous acceleration is `nu*U/L^2`, and gravitational acceleration is g. Their ratios to that convective contribution are `nu/(U*L)` and `g*L/U^2`. These estimates compare scales. Evaluate the derivatives to check whether a term vanishes in the actual flow. A different physical account can introduce another contribution and another condition.
+For a product, scale each factor by the physical quantity it represents. A field’s magnitude and its change over the chosen distance may have different scales (§5.1). Check whether the actual derivatives or their combination vanish. A different physical account can introduce another contribution and another condition.
 
 Scale the geometry and preparation as well as the equations. A prescribed forcing history is compared at corresponding scaled times; a boundary profile at corresponding scaled positions. Keep a separately imposed forcing duration as an independent condition unless the work makes it proportional to the chosen response time.
 
@@ -1605,7 +1605,7 @@ Follow how the requested output determines which scale factors must agree.
 
 A team proposes a quarter-size free-surface water experiment to investigate a flow in which inertia, gravity and viscosity may affect the result. The proposed geometry is similar, gravitational acceleration is unchanged, and the same liquid is initially intended. Use an incompressible Newtonian-fluid account. A relevant surface-tension, compressibility or other omitted effect would add a condition to this account.
 
-Let L be characteristic length, U speed, g gravitational acceleration and nu kinematic viscosity. Comparing the acceleration contributions from :4.3 gives the Froude and Reynolds numbers:
+Let the advecting velocity and the variation of velocity over the characteristic length L both have scale U. With kinematic viscosity nu and gravitational acceleration g, the convective, viscous and gravitational acceleration scales are `U^2/L`, `nu*U/L^2` and g (§4.3). Their ratios to the convective scale are `1`, `nu/(U*L)` and `g*L/U^2`. These comparisons give the Froude and Reynolds numbers below.
 
 ~~~text
 Fr = U/sqrt(g*L)
@@ -2025,7 +2025,7 @@ Specify how the subject, probe and reference are prepared before coupling. Then 
 
 For a linear response `rᵢ = aᵢ x + bᵢ z`, let `x` be the target and `z` a common unknown influence. With known coefficients, multiply each reading by the other reading’s coefficient of `z` and subtract. Then `b₂ r₁ − b₁ r₂ = (b₂ a₁ − b₁ a₂) x`. If the influence enters, seek preparations for which this last coefficient is nonzero. A small coefficient can amplify error beyond what the user can accept. Recalculate the uncertainty after cancellation. Establish physically what keeps `x` and `z` common. Reversing an applied force can preserve a shared offset or change it too.
 
-For a quantum probe, choose a prepared state, the parameter-dependent interaction and the measurement together. The physical interaction may be described by a channel taking rho to rho_theta; measurement operators E_k give outcome probabilities `P(k|theta)=Tr(rho_theta E_k)`. Here rho is the prepared state, theta the sought parameter, and the positive operators E_k sum to the identity. If those probabilities do not change with theta, those outcomes alone supply no information about it.
+For a quantum probe, choose a prepared state, the parameter-dependent interaction and the measurement together. The physical interaction may be described by a channel taking rho to rho_theta; measurement operators E_k give outcome probabilities `P(k|theta)=Tr(rho_theta E_k)`. Here rho is the prepared state, theta the sought parameter, and the positive operators E_k sum to the identity. If those probabilities do not change with theta, those outcomes alone supply no information about it. If you can choose the preparation and the proposed state would acquire only an overall phase, look for components that acquire different phase shifts and try a coherent superposition. For a coherent pair, try projecting onto a state with nonzero overlap with each component. Add the two amplitudes for that outcome before taking the squared magnitude. Check whether the relative phase varies with the parameter and changes the outcome probability. Compare the resulting probabilities over the required range (§5.3, PHY.8 §5.2).
 
 A reference can also select which part of a response is read. A phase-sensitive measurement needs a phase reference; a differential displacement needs a reference position. Preserve the conditions that make this reference stable during the comparison.
 
@@ -2251,7 +2251,7 @@ Choose what to vary from the dependence at issue.
 
 - Change an amplitude, scale or operating regime when the accounts predict different dependence on it.
 - Change the time course of a drive when the earlier input made different response laws coincide.
-- Interrupt, reverse or refocus an interaction when the accounts retain different state or memory.
+- Interrupt, reverse or refocus an interaction when the accounts retain different state or memory. For a response that accumulates over time, try reversing the contribution in a later interval. Choose the two durations so that a persistent unknown contribution would cancel. Work out what the same reversal does to contributions that change between intervals. Check how much of the population the intervention can reach (§5.3).
 - Use a symmetry or balance when one account requires a response to vanish or remain within a bound.
 
 Choose the change from the physical dependence at issue. PHY.4 supplies law constraints, PHY.5 examines a regime change and PHY.6-.8 derive the corresponding evolution or collective response.

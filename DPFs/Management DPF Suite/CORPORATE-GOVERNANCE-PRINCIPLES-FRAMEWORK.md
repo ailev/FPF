@@ -399,7 +399,7 @@ FIN.1 frames a financial choice and FIN.16 prepares financial advice; they leave
 
 Use this pattern when a proposed vote, financing, appointment or change of ownership depends on who can receive returns, cast votes, give consent or influence the outcome. It helps a governance practitioner explain those relations for a particular corporation and matter.
 
-Begin with the relevant holders and the rights attached to their interests. A current, sufficient ownership account can be used directly. The first useful result is an answer such as “the founder is entitled to 40% of this distribution and holds 400 of the 460 votes on this resolution. This borrowing also requires a separate class consent.”
+Begin with the relevant holders and the rights attached to their interests. A current, sufficient ownership account can be used directly. For the intended act, show what the relevant rights establish for the outcome in question and what still depends on another vote, consent or action (§§4.1–4.3). Section 5.1 shows how one holder can have a voting majority yet need another holder’s consent.
 
 ### CGOV.2:2 - Problem
 
@@ -547,7 +547,7 @@ Apply the governing conditions to the act and its participants. If the recipient
 
 Return the supported answer to the person or body for whom the authority question was commissioned. A question about an earlier act can end with the authority effective at the time. For a proposed appointment or delegation, the answer identifies who can make it and what governs its effect. It does not make the appointment or delegation; the authorized participants must perform that act under the applicable procedure.
 
-For a routine matter, a short answer can suffice: “The existing purchasing delegation covers this purchase of 80; the limit is 100 and its stated conditions are met.” A disputed major transaction may need the provisions and reasoning retained so another practitioner can examine them. A new matrix or legal opinion is useful only when the receiving question needs it.
+For a routine matter a short answer can name the act and participant and show why the relevant power covers the act on that date or which limit or condition rules it out (§5.1). A disputed major transaction may need the provisions and reasoning retained so another practitioner can examine them. A new matrix or legal opinion is useful only when the receiving question needs it.
 
 ### CGOV.3:5 - Archetypal Grounding
 
@@ -644,7 +644,7 @@ Retain the limits on that allocation. Where a power cannot be delegated, design 
 
 #### CGOV.4:4.2 - Connect the contributions
 
-For each necessary contribution, identify its performer, result, receiver and use. Specify when the result is needed and how an unusable or disputed return is handled. For example, management may provide an investment proposal with alternatives and consequences; the board may request a changed proposal or make the reserved decision; management may then implement within its terms.
+For each necessary contribution, identify its performer, result, receiver and use. Specify when the result is needed and how an unusable or disputed return is handled. If the recipient must still be free to choose, check what could foreclose an alternative, including an earlier commitment or the expiry of an offer. Allow time to examine and use the contribution while the choice remains open. If a commitment has already been made, establish its effect and what the recipient can still decide (§5.1).
 
 Keep the different operations visible. Preparing a proposal, challenging its assumptions, making a decision, carrying out that decision and assessing what happened need not belong to the same participant. They are related through their results; writing them in one column headed “responsibility” can hide the required exchange.
 
@@ -982,7 +982,7 @@ Independence and competence answer different questions. Corporate authority answ
 
 ### CGOV.7:3 - Forces
 
-The decision needs useful judgement within its time and resource constraints. Interested participants may hold essential information, while controlling the review through that information defeats its purpose. A mandatory safeguard must be satisfied or the dependent act limited; discretionary investigation should be chosen for the decision it can improve.
+The decision needs useful judgement within its time and resource constraints. Interested participants may hold essential information, while controlling the review through that information defeats its purpose. A mandatory safeguard must be satisfied or the dependent act limited; weigh what a discretionary inquiry could add to the finding, the decision or the grounds for either against its full burden (§4.1).
 
 ### CGOV.7:4 - Solution
 
@@ -1313,7 +1313,7 @@ To check the control, start with actual payments as well as reported holds. Incl
 
 A small organization reviews payment discrepancies monthly. Its new service accepts payments on any working day, including immediately after that review. A payment becomes irreversible within hours, and the monthly review is the only current means of detecting a discrepancy. It can explain an earlier discrepancy. It cannot guarantee containment before every permitted payment becomes irreversible.
 
-Retain the review for the retrospective use. For early containment, compare when authorized payments may be released, when a discrepancy can be detected and when someone can stop it. A review tied to the release of every batch might suffice. Where permitted payments can escape that window, consider a pre-release control or a timely alert with an available responder. Report the exposure if no permitted arrangement provides the protection required. A small reversible purchase might allow correction at the next monthly review. The present payment needs the earlier response in §4.2.
+Retain the monthly review where required or where its retrospective use justifies the burden. For early containment, compare when authorized payments may be released, when a discrepancy can be detected and when someone can stop it. A review tied to the release of every batch might suffice. Where permitted payments can escape that window, consider a pre-release control or a timely alert with an available responder. Report the exposure if no permitted arrangement provides the protection required. A small reversible purchase might allow correction at the next monthly review. The present payment needs the earlier response in §4.2.
 
 #### CGOV.9:5.3 - The supplier was paid. Was the exception reported?
 
@@ -1595,7 +1595,7 @@ Lena compares the available offer as needed, decides and signs under the existin
 
 #### CGOV.11:5.3 - The same deadline under two procedures
 
-Suppose three directors are eligible to decide a proposal. Under the supplied rules, written approval requires all three. Two form a quorum at a meeting and a majority of votes cast carries the proposal. All have had the required notice and papers. One director is unavailable until after the deadline. The other two can meet in time and question the analyst together. Written approval cannot come in time. The meeting gives them a way to decide. Whether they will approve remains open.
+Suppose three directors are eligible to decide a proposal. Under the supplied rules, written approval requires all three. Two form a quorum at a meeting and a majority of votes cast carries the proposal. All have had the required notice and papers. One director has yet to give the required assent and cannot do so until after the deadline. The other two can meet in time and question the analyst together. Written approval cannot come in time. The meeting gives them a way to decide. Whether they will approve remains open.
 
 Now suppose all three can exchange views in writing, but no two can attend a meeting together before the deadline. If they can resolve their questions and agree to the same terms, they can approve in writing. If one proposes a change, check the new terms under §4.3 before relying on any earlier assent.
 
@@ -1633,7 +1633,7 @@ This requires attention to both judgement and institutional procedure. A valid a
 
 Preparation, deliberation, the corporate act and its record have different roles. Combining them without distinction lets evidence masquerade as power or a record masquerade as an act. Separating them without reconnecting them leaves decision makers with reports they cannot use.
 
-The method connects these contributions through the act being attempted. It accommodates different permitted procedures and uses current authority directly. Its output is the actual corporate decision with its usable conditions.
+The method connects these contributions through the act being attempted. It accommodates different permitted procedures and uses current authority directly. For a new act, return the decision and its conditions or the obstacle to making it. For an inquiry into a past act, return what the evidence establishes and what remains open (§§4.1 and 4.5).
 
 ### CGOV.11:11 - SoTA-Echoing
 
@@ -1744,7 +1744,7 @@ A supplied shareholder agreement gives Ivo a right, after a specified change of 
 
 Ivo identifies the controller as the obligated buyer. A receipt establishes that the controller obtained the required notice on day 29, so Ivo has exercised the demand under this agreement. Payment and registration still lie ahead. A notice delivered only to the company would address a different participant.
 
-If the controller disputes the trigger or price, use the agreement's dispute route and the needed specialist contribution. Preserve the exercised right and identify what still has to be resolved before payment and transfer.
+If the controller disputes the trigger or price, establish which procedure is available under the agreement and applicable rules, what it can settle and what must still be done in time to preserve the claim. Obtain specialist help as needed. Distinguish timely receipt of the demand from the disputed obligation and the steps still due before payment and transfer.
 
 ### CGOV.12:6 - Bias-Annotation
 
@@ -1920,7 +1920,7 @@ Measures can privilege short-term financial results and suppress consequences bo
 | The dashboard removes unfinished work and reports completion. | Recover the population in the undertaking and explain every relevant exclusion. |
 | A loss is treated as proof that the decision-maker breached a duty. | Examine the decision, available knowledge, accepted uncertainty, conduct and applicable duty. |
 | A board requires an operating manager to seek new approval for an already delegated correction. | Use the existing power and reserve governing attention for the unresolved condition. |
-| A promised remedy closes the exception. | Follow whether the remedy operated and whether the required result was achieved. |
+| A reviewer closes an exception as soon as someone promises to correct it. | Identify what would resolve the exception. Establish implementation where owed and examine the effect where the duty or claim calls for it (§4.5). |
 
 ### CGOV.13:9 - Consequences
 
@@ -2009,7 +2009,7 @@ Weigh the expected improvement against the burden of transition and continued us
 
 For the selected change, explain the new powers or contributions, protected conditions, required means and affected pending matters. Determine how current delegations, unfinished decisions and relevant records will be treated. Preserve obligations whose discharge or alteration needs a separate act.
 
-For each pending matter, follow the next required act through each timing of the change that could affect it, including a failure to obtain approval. Use the terms in force to identify who can receive an objection, obtain the evidence and respond. If people must act before learning whether the change took effect, check for a permitted way to preserve the objection and meet the deadline either way. If no common course works, work back from the deadline through the steps each procedure still needs. Find out whether those who must act can learn which procedure applies in time to complete those steps. Allow time to obtain confirmation and work out what to do if it fails to arrive. Report any unresolved risk to the deadline. Check for a gap in authority when the old assignment ends and for conflicting instructions if both continue. Establish how the successor will learn what has already been done, which findings can still be used and what the new assignment and procedure call for them to repeat. Recheck time, access and independence for that work.
+For each pending matter, follow the next required act through each timing of the change that could affect it, including a failure to obtain approval. Use the terms in force at that step to identify who can perform it and what earlier work they can use. Include who can receive and pursue any outstanding objection (§5.2). If people must act before learning whether the change took effect, check for a permitted course that preserves the rights at stake and lets them complete the necessary work in time either way. If no common course works, work back from the deadline through the steps each procedure still needs. Find out whether those who must act can learn which procedure applies in time to complete those steps. Allow time to obtain confirmation and work out what to do if it fails to arrive. Report any unresolved risk to the deadline. Check for a gap in authority when the old assignment ends and for conflicting instructions if both continue. Establish how the successor will learn what has already been done, which findings can still be used and what the new assignment and procedure call for them to repeat. Recheck time, access and independence for that work.
 
 Identify who must understand the new contribution, perform it and obtain its inputs. Establish both the power to act and the ability to exercise it. Which calls on the same people or services can coincide? What can be supplied once for several recipients, and which contributions must be separate ([CGOV.5 §4.3](https://fpf.tools/CGOV.5:4.3))? If the arrangement cannot yet operate, choose a permitted interim arrangement, delay the change where allowed or limit its initial use.
 
@@ -2183,7 +2183,7 @@ Where several alternatives make different worthwhile trade-offs, retain more tha
 
 Use existing cases, observations and source explanations that bear on the proposed operations. Distinguish a recommendation, an observed use, a comparison and a causal claim about consequences.
 
-An assumption missing from the papers may have reached directors another way. Check what they knew before the vote. A rehearsal can show how a revised preparation step brings the assumption into discussion. Improved investment returns would require separate evidence.
+Before attributing a result to the revised method, check what participants knew when they decided and what they could do with that information. A premise missing from the papers may have reached them another way. In a rehearsal, distinguish a premise given to participants from one they had to discover. If the proposed method is meant to reveal it, establish how they found it while the choice was still open (§5.1). An earlier discussion and improved investment returns need different evidence.
 
 Arrange any inquiry or trial the applicable rules require. For optional work, identify what remains uncertain about the proposed operation. Could a timely result change the choice of method, its justification or what the evidence shows about how participants used it? Proceed when that gain warrants the whole burden. C.11.DUA governs that decision. A method can be selected with acknowledged uncertainty; mandatory rights, participation or approval conditions still have to be satisfied for the acts performed.
 
@@ -2215,7 +2215,7 @@ The current method sends the investment paper, hears the sponsor's presentation 
 
 This changes the preparation operations and their order. A proposal merely to display the same paper in another portal would instead change support unless it also changed the operations.
 
-In a permitted rehearsal using an earlier matter, the revised preparation brings the uncertain renewal of a major customer contract into discussion before a proposed commitment. It also requires an additional hour from the secretary. That result supports a bounded choice about preparation; it does not establish a commercial return.
+In a permitted rehearsal using an earlier matter, directors discuss the uncertain renewal of a major customer contract before a proposed commitment. Preparation takes an additional hour of the secretary’s time. The rehearsal shows that the directors could discuss a supplied assumption in time on that occasion. They may already have known where to look. It leaves open whether they could uncover an omitted assumption on a new matter or whether the investment would do better.
 
 The chair introduces the revised preparation for the next applicable matter under existing powers. The board still makes the investment decision through its required procedure. The repertoire preserves what changed, the corporate conditions, the observed contribution and its cost. A later matter that already has adequate preparation can use the existing method without another rehearsal.
 
@@ -2361,7 +2361,7 @@ For an account of what happened, use the operative rule and evidence of the actu
 
 In the other direction, hold the rule fixed. Vary what a participant can do or obtain. Follow the change through each intervening action. Is the contribution still possible? Can another permitted contribution serve the same use? Which decisions remain open (§5.2)?
 
-When circumstances change during a review, repeat both comparisons where they matter. Has the subject, a member’s interest or the permitted use of a finding changed? Reconsider whose participation and which part of the earlier work still count ([CGOV.7 §4.2](https://fpf.tools/CGOV.7:4.2), [CGOV.10 §4.4](https://fpf.tools/CGOV.10:4.4)). Use the governing rule and the available evidence directly where they settle the question. Use a trial where it can distinguish explanations that call for different responses. Keep the required support in place. To test independent recognition, leave the participant the choice of what, if anything, to question.
+When circumstances change during a review, repeat both comparisons where they matter. Has the subject, a member’s interest or the permitted use of a finding changed? Reconsider whose participation and which part of the earlier work still count ([CGOV.7 §4.2](https://fpf.tools/CGOV.7:4.2), [CGOV.10 §4.4](https://fpf.tools/CGOV.10:4.4)). Use the governing rule and the available evidence directly where they settle the question. For an optional trial, weigh what it could establish or improve against its full cost. Try to distinguish explanations that call for different responses. Carry out any required trial. Keep the required support in place. To test independent recognition, leave the participant the choice of what, if anything, to question. Check what the selection of material itself gives away. Where deciding whether to object matters, include occasions that call for no objection, or limit the claim to the cases observed (§5.3, C.32.MWA.PP §4.7.3).
 
 Distinguish failure to meet an achievable requirement from inability to meet it with the available means. If required participation cannot be achieved through the available channel, determine whether another permitted procedure or a different time is available. An unauthorized reduction of the requirement does not repair the performance.
 
@@ -2511,7 +2511,7 @@ Recover the applicable responsibilities, powers and information conditions. Use 
 
 Start with what the commission asks about the practice. An acknowledgement identifying the case, receiving committee and time can establish timely receipt. It can also establish the team’s escalation if it identifies the team as the sender or other grounds connect the transfer to that team. To find where escalation broke down, trace the preparation and transfer of the notice for that same case. A record of preparation in one case and receipt in another can leave both histories incomplete. For a claim about an individual’s capability, establish the work that person carried out under the help conditions in question, including their own choices where the assignment requires them.
 
-Distribution shows that material was sent. For transfer, trace the recipient’s use of an operation to what was supplied. Establish continued use over the period claimed. For selection or rejection, recover who made the choice and on what grounds (C.36).
+Distribution shows that material was sent. For transfer, trace the recipient’s use of an operation to what was supplied. Establish continued use over the period claimed. For selection or rejection, recover who made the choice and on what grounds (C.36). For a claim about several groups, identify which occasions count in each. One missed duty defeats a claim of performance on every required occasion. It need not defeat a claim that each group used the method at least once. For that claim establish a use in each group (§5.2).
 
 The observations need only answer the current question. A known departure can justify arranging a replacement contributor without a study of the entire board's culture. A broader claim about persistence or consequences may remain open.
 

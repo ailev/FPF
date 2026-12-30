@@ -271,7 +271,7 @@ Who performs the work? What lets them continue? Trace how the provider, allocate
 
 Follow the recipient’s work with the available inputs, leaving the disputed support out. At the first step that could no longer proceed, trace what it used back to the source. Consider other ways to finish the work too. Describe the resulting loss and whether another available contribution could replace it. Distinguish dependence on one supplier from dependence on the kind of contribution.
 
-For example, the practice may need an external solver, without needing this particular solver. Alternatively, its records may be readable only by the present service. These relations call for different continuations: obtaining a substitute, making the representation portable, changing the practice, or accepting the dependence for the intended work.
+If a substitute exists, check whether the recipient can transfer what it needs to use it. Where portability is the obstacle, consider changing the representation. The recipient may also change the practice or accept the dependence for this use (§5.1).
 
 When withdrawal would disrupt the work, ask what follows from the terms, capacities and alternatives already established. Check which uses the terms would still permit after withdrawal and which the recipient could actually carry out with the resources left. For a result that already reached its recipient, ask whether the proposed change could still affect its use. Where the model leaves consequential alternatives open, use a justified comparison, narrow the conclusion or state the remaining uncertainty. A conclusion about dependence under withdrawal and a claim of harm during supported use have different premises.
 
@@ -279,11 +279,11 @@ When withdrawal would disrupt the work, ask what follows from the terms, capacit
 
 Recover whose result matters, for which work and over what horizon. A.6.P.RI helps repair expressions such as “our benefit,” “the system is safe” or “they are dependent.”
 
-Choose a feasible comparison: continuing the present arrangement, using an available alternative, or changing one contribution. For each materially affected participant, retain useful output, required expenditure, exposure to failure and capacity for later work where those differences change the choice. The relevant domain methods define and measure these quantities.
+Choose a feasible comparison: continuing the present arrangement, using an available alternative, or changing one contribution. For each materially affected participant, retain useful output, required expenditure, exposure to failure and capacity for later work where those differences matter to the comparison or the choice. The relevant domain methods define and measure these quantities.
 
 A difference is meaningful only against that comparison. If a provider bears a conversion cost in one arrangement and the customer bears it in another, keep both allocations visible. Do not place the cost in an unnamed total and then attribute the resulting advantage to each participant.
 
-For a claim about use, start from the occasions on which the practice could make a difference. For a mean per occasion, divide the occasions into disjoint groups that together cover them all. Weight each group's mean by its share of the occasions (DTM.3 §4.4). A change in the mix can alter the result even when each group's mean stays fixed. Include occasions where a missing partner prevents use.
+For a claim about use, start from the occasions on which the practice could make a difference. For a mean per occasion, divide the occasions into disjoint groups that together cover them all. Weight each group's mean by its share of the occasions (DTM.3 §4.4). A change in the mix can alter the result even when each group's mean stays fixed. Include occasions where a missing partner prevents use. For a rate over disjoint groups with additive outputs and exposures, weight each group’s rate by its share of the denominator. Multiplying a group rate by its positive denominator recovers that group’s contribution to total output. Resolve overlaps and any undefined rates before using this calculation (§5.2).
 
 When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. Complete any required check. For optional investigation, weigh what it could add to the finding or decision against its cost.
 
@@ -440,7 +440,7 @@ A brief account such as “the group saw the method but cannot run the required 
 
 #### DTM.2:4.3 - Choose a contact law that matches the mechanism
 
-Track those who have yet to adopt. If, in each of n periods, the conditional probability of first uptake in that whole remaining group is p, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. Independent contacts with the same probability suffice when all n are available. A rate among those who attend can miss absences and exits.
+Track those who have yet to adopt. If, in each of n periods, a recipient’s probability of uptake conditional on no earlier uptake is p, allowing for missed opportunities, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. Independent contacts with the same probability suffice when all n are available. A rate among those who attend can miss absences and exits.
 
 When uptake needs reinforcement, use the relevant history: distinct supporting neighbours, repeated successful demonstrations, trust, resource availability or a shared commitment. Give repeated and independent sources the effects supported by the case. Repetition may cease to add information, and another contact can discourage uptake.
 
@@ -466,7 +466,7 @@ After determining uptake, specify whether the recipient preserves, reconstructs 
 
 For discrete alternatives let K(i|j) be the probability that uptake from source variant j yields recipient variant i. Include an unclassified outcome whenever it is possible, or restrict both K and the incoming flows to classified uptake. Each source column sums to one. With accepted flows, failure before uptake has already reduced those flows. Include refusal in K only if starting instead from encounters before acceptance.
 
-With accepted source flows a_j, counting each uptake under one source or combination, the receiving flow is:
+Use the source mix among accepted events. The source population alone need not have that mix (§5.1). With accepted source flows a_j, counting each uptake under one source or combination, the receiving flow is:
 
 ~~~text
 b_i = Σ_j K(i|j) a_j.
@@ -517,7 +517,7 @@ If learners miss the coordination, more views may leave performance unchanged. U
 
 Suppose N=100, f=0.2 and β=0.5 per week. There are 80 eligible recipients, each with current hazard 0.1 per week. The instantaneous new-uptake flow is therefore 8 events per week, or 0.08 of the population per week.
 
-For a short interval of 0.1 week with hazards approximately unchanged, the expected first-uptake count is approximately 0.8. With constant hazard throughout that interval, it is 80[1−exp(−0.01)], approximately 0.796. Counting the remaining fraction again would incorrectly reduce the instantaneous flow to 6.4 events per week. If uptake materially changes f during the interval, evolve the changing state rather than holding its initial hazard fixed.
+If the total expected flow stays close to 8 first uptakes per week over 0.1 week, expect about 0.8 in that interval. With constant uptake hazard and no other exit during that interval, it is 80[1−exp(−0.01)], approximately 0.796. Counting the remaining fraction again would incorrectly reduce the instantaneous flow to 6.4 events per week. If uptake materially changes f during the interval, evolve the changing state rather than holding its initial hazard fixed.
 
 ### DTM.2:6 - Bias-Annotation
 
@@ -614,7 +614,7 @@ A person's ability to coordinate a turn and a robot controller's learned paramet
 
 #### DTM.3:4.2 - Convert the state into a transmission contribution
 
-Work back from the question the next model must answer. To estimate how many pupils still need help, compare what each can do with what the next task calls for. A count of correct performances could come from one pupil or from many. Trace each performance to the learner and the help received if those differences matter. To forecast bookings, look at how many pupils sign up among those offered another lesson on comparable terms. Use evidence of need in that forecast if it helps explain uptake. Other contributions to a receiving model include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
+Work back from the question the next model must answer. Could the same count come from one participant or many? For a claim about individual capability, trace performances to the participants and the help they had. To estimate who still needs help, compare what each can do with what their next task requires. For a forecast of uptake from comparable offers, check how many accepted among all those who received such an offer. Use evidence of need if it helps explain uptake. Other contributions to a receiving model include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
 
 Preserve the event selected in DTM.2. If each encounter is eligible for a repeatable success, the expected success count is the sum of its event probabilities. With n comparable encounters and common probability p, that count is np; this expectation does not require independence.
 
@@ -644,13 +644,13 @@ Choose the population result from the question. For a mean event contribution q(
 
 Who counts as a partner? If each exchange can require conversion, group the exchanges by the partners involved and the formats each can use then. Weight by the work at stake. One frequent correspondent can account for most of it. If the team instead pays once to qualify a partner, count the qualifications. To estimate what a proposed change could enable, include the exchanges that could not take place under the old arrangement ([C.36 §4.2](https://fpf.tools/C.36:4.2)).
 
-To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Compare the prediction using the summary with that for the different groups. For a later lesson, try two classes with the same reported readiness but different numbers of newcomers. Check whether the time needed from the teacher could change what the class can do.
+To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Compare the prediction using the summary with that for the different groups. Try two compositions with the same summary. Could they draw on shared resources differently and thereby change the next event?
 
 Return to MMP.18 if shared quantities, units, conservation, state boundaries or incompatible assumptions prevent composition.
 
 #### DTM.3:4.5 - Decide whether a fast process may be reduced
 
-If local adjustment is much faster than changes in adoption, a local equilibrium may provide the needed output. First identify the relaxation time and the population-change time over the conditions being compared. Examine startup and interventions, not only a final stationary point.
+If local adjustment is much faster than changes in adoption, a local equilibrium may provide the needed output. First identify the relaxation time and the population-change time over the conditions being compared. Examine startup and interventions, not only a final stationary point. Starting from admissible initial states, compare or bound the difference in the receiving result with and without the adjustment period. Keep the dynamics if that difference could defeat the conclusion (§5.2).
 
 Retain the local dynamic state when learning delay, fatigue, memory, periodic loading or loss of support changes the prediction. A fast measured response does not establish the absence of slower memory.
 
@@ -679,7 +679,7 @@ x' = α(f)(1−x) − δx
 
 Here f is the share of teams already using the method. Support per user α falls as that share grows, with k describing the load. Readiness decays at rate δ. Revise the law if new users contribute more support than they consume.
 
-Hold f fixed. Setting x′ to zero gives x = α/(α+δ). With α₀ = 1, δ = 0.25 and k = 3, readiness settles near 0.714 at f = 0.2 and 0.541 at f = 0.8. At these common readiness levels the first-use probabilities in §5.1 are about 0.510 and 0.292.
+Hold f fixed. For α+δ positive, setting x′ to zero gives x = α/(α+δ). The deviation from this value decays by a factor exp(−(α+δ)t) in time t, since its derivative is −(α+δ) times the deviation. With α₀ = 1, δ = 0.25 and k = 3, readiness settles near 0.714 at f = 0.2 and 0.541 at f = 0.8. At these common readiness levels the first-use probabilities in §5.1 are about 0.510 and 0.292.
 
 With a fixed population and no departures, the expected increase in the adoption share per period is (1−f) times the mean of q across current users. Adoption changes support, support changes readiness, and demonstrators’ readiness affects further adoption. Use the stationary values only if readiness adjusts much faster than adoption. After an influx of beginners use their actual distribution.
 
@@ -687,7 +687,7 @@ A trial to increase adoption might therefore need additional teaching support. T
 
 #### DTM.3:5.3 - Spread changes compatibility without changing a learner
 
-Consider a group comparing two exchange standards. Let f be the share of its relevant partners on the new standard. Over the same horizon, the group compares switching with continuing. Suppose it pays conversion costs while its old-standard partners keep their process unchanged. Its gain from switching is b−c−l(1−f): improvement b, switching cost c and conversion cost l for the remaining old-standard partner share.
+Consider a group comparing two exchange standards. Suppose conversion would cost the same for each relevant partner over the comparison period. Let f be the share of those partners using the new standard. Over the same horizon, the group compares switching with continuing. Suppose it pays conversion costs while its old-standard partners keep their process unchanged. Let b be the gain over continuing before charging for the switch and for conversion under the new arrangement. With switching cost c and total conversion cost l if all partners stayed on the old standard, the net gain is b−c−l(1−f). For unequal additive costs use shares of conversion cost instead (§4.4).
 
 Here the feedback is through compatible exchanges. No readiness state or training equation is needed. DTM.2 constructs the actual adoption event; the resulting adoption changes f and thus the gain available to later groups. A broadcast announcement is not the same as an authorized, affordable transition.
 
@@ -820,7 +820,7 @@ Use analytical reasoning, validated numerical calculation or a justified qualita
 
 Model what the contemplated action changes. A one-time alteration of current use changes an initial condition. Continuing support, a compatibility adapter or a revised recognition rule can change a rate or a dependence. A newly available variant changes the candidate set.
 
-Follow the trajectory during the action and after its removal. For instance, after a training subsidy ends, find out which instructors can still teach and which classes can still meet. Compare that provision with what the previous calculation assumed. Use the law supported for the new conditions to check whether the practice returns to its former regime or takes another course (§4.3).
+Follow the trajectory during the action and after its removal. Establish which contributors and resources would still be available after withdrawal. Compare them with what the previous calculation assumed. Use the law supported for the new conditions to check whether the practice returns to its former regime or takes another course (§4.3).
 
 For an intended return, identify the route and means needed to realize it. Lowering a parameter is insufficient if a necessary alternative has been lost or an endpoint is invariant under the model. Use C.36.RP and the relevant domain method to obtain an unavailable contribution; do not invent it as a free change in the state variable.
 
@@ -1054,7 +1054,7 @@ If the two groups instead supply equal counts at the same transmitted shares, th
 
 #### DTM.5:5.2 - A copied method can change without being selected
 
-Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Check the version and demonstration available before the learner’s attempt. If neither showed the check, look for another way the learner could have known about it before attributing the omission to a choice (§4.2).
+Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the reconstructed procedure omits a timing check that the teacher performs. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Check the version and demonstration available before the learner’s attempt. If neither showed the check, look for another way the learner could have known about it before attributing the omission to a choice (§4.2).
 
 The next action is to study reconstruction with DTM.2 and the relevant learning or notation method. Calling the change selection would direct attention away from how the recipient obtained the new variant.
 
@@ -1190,11 +1190,11 @@ The construction follows the intermediary:
 
 **Who could switch together?** Take the participants’ actual conditions for switching. Which partners could each participant count on? A conversion service might already cover an exchange. A promised switch could come too late. Check what each participant would gain relative to staying with the old method given the same choices by the others.
 
-Suppose each team in a finite group requires a positive gain. Additional adopters can only help, and teams that switch stay available throughout the period. If teams switching together can serve one another from the start and all other conditions are met, [compare the two ways to begin](https://fpf.tools/C.36.RP:4.6). For individual starts add those who can switch with the partners they already have. For a joint change start with everyone who could take part and remove those whose conditions fail even with all remaining partners. Repeat each calculation until the membership stops changing.
+Suppose each team in a finite group requires a positive gain. Additional adopters can only help, and teams that switch stay available throughout the period. If teams switching together can serve one another from the start and all other conditions are met, [compare the two ways to begin](https://fpf.tools/C.36.RP:4.6). For individual starts add those who can switch with the partners they already have. For a joint change start with everyone who could take part and remove those whose conditions fail even with all remaining partners. Repeat each calculation until the membership stops changing. For individual starts, any team that can start now can still do so after another joins. At a standstill, no team outside the set can be the first to join it on its own. For joint starts the removal argument below applies.
 
 **What would enable a first move?** Work back from the exchanges that would still need conversion. How many of them, or which costly ones, would have to change before the gain becomes positive? Try an adapter, new terms for bearing the cost or a commitment by a partner. Recalculate the gain to everyone affected.
 
-Check what each commitment can supply in time. Two teams could agree on a common format for their first exchange. A team needing instruction first might have to wait for a partner to qualify. In that case count only earlier partners as teachers when testing a joint start. After a group switches, [try the others again with the new teachers](https://fpf.tools/C.36.RP:4.6). Where new adopters can also impose costs, compare feasible combinations with those costs included. A participant who would lose in the full group might gain in a smaller one.
+Check what each commitment can supply in time. Two teams could agree on a common format for their first exchange. A team needing instruction first might have to wait for a partner to qualify. In that case count only earlier partners as teachers when testing a joint start. After a group switches, [try the others again with the new teachers](https://fpf.tools/C.36.RP:4.6). For limited help, try the feasible allocations separately. For each, follow who becomes able to help others in time and check how far the change can proceed. Where new adopters can also impose costs, compare feasible combinations with those costs included. A participant who would lose in the full group might gain in a smaller one.
 
 **Who could keep going once the help ends?** At the next renewal compare continuing the practice with going back, given the same choices by the others. Ignore past outlays common to both choices. Include refunds and costs that would recur. Which partners could still commit for that period?
 
@@ -1251,7 +1251,7 @@ An available adapter costing 0.4 over the same horizon and reducing the conversi
 
 A team switching alone would lose 0.9. Even a pair would give each member only two partners out of five on the new method, a loss of 0.3. All three together give each member three out of five, a gain of 0.3. Thus all three could agree to switch, even though no team or pair meets its condition for going first. If they can commit only one at a time, how many need the adapter? Two. The first team can secure a gain of at least 0.94 with an adapter. The second can count on two partners using the new method. To secure a gain it too needs an adapter. The third can count on three and switch without one. This assumes each adapter serves one team at the stated cost and all three decisions can take effect in time.
 
-**Who needs the adapter if one team needs teaching first?** Call the teams A, B and C. Now C needs a demonstration from A **after A switches**. Allow time for it, keep the gains above and let teams ready at the same time make a joint commitment. The adapter stays with its user throughout. An adapter covers conversion only.
+**Who needs the adapter if one team needs teaching first?** Call the teams A, B and C. Now C needs a demonstration from A **after A switches**. Allow time for the demonstration and keep the gains above. Teams may commit together, but only once each is ready to switch. The adapter stays with its user throughout. An adapter covers conversion only.
 
 With no adapter C cannot go in the first round. That leaves A and B, who would both lose. Give A the adapter. It can go first and teach C. Now B and C can count on A and each other, so both gain 0.3. One adapter suffices. Give it to B instead and C still needs a demonstration. A cannot count on C when deciding whether to go next. With two partners out of five, A would lose 0.3. Giving the adapter to C cannot supply the missing demonstration. The effect of the adapter depends on whose change makes the next one possible.
 
@@ -1584,7 +1584,7 @@ Start from the work to be protected and follow how the proposed action would pre
 
 Pass the distinct outcomes, costs, uncertainties and feasibility conditions to the existing portfolio and decision methods. Retain the unchanged option and a smaller bounded change.
 
-Check combinations for shared resources and inconsistent assumptions. Which valid work must still go through while checking takes place? Find the capacity left for that work at each time it is needed. Compare the work that becomes newly impaired with what can be restored in the same interval (§§5.1–2).
+Check combinations for shared resources and inconsistent assumptions. Which valid work must still go through while checking takes place? Find the capacity left for that work at each time it is needed. Compare the work that becomes newly impaired with what can be restored in the same interval (§§5.1–2). For a limit on expected losses, subtract the limit from the expected loss without the check. If each check prevents the same positive expected amount and those contributions add, divide any positive excess by that amount and round up. Check that this many effective checks can be made in time. If only one check per item counts, this requires at least that many distinct items (§5.1).
 
 To rule out a demand after a cutoff, follow outstanding obligations and each still effective right through its possible exercise and renewal. Can one permitted sequence create a later demand? Stopping new admissions settles the question only if all remaining routes also end in time.
 
@@ -1766,6 +1766,8 @@ Where variants can change, trace a step that the response disrupts or leaves unt
 
 **Could the evidence arrive in time?** Begin with the rule for revising the decision. Recover the present assessment and work back to a sequence of admissible findings that could change it. Count only observations that the restriction still permits and that can reach the responsible person in time. For a finite sequence of review opportunities, start with the present assessment and apply every still possible update at the first opportunity. Carry each resulting assessment and its remaining permissions forward to the next. Include missed opportunities where allowed. Use the actual dependencies among findings, permissions and schedules. With all feasible extensions and only those extensions retained at each step, the resulting histories are exactly the possible ones. Merge histories only when they give the same options, information and consequences for the remaining decision.
 
+For a scalar assessment a bound may settle the question sooner. Suppose every possible update at a review opportunity is nondecreasing in the prior score over a common range. Start at the present score. At each opportunity take the infimum of the results of applying those updates to the previous lower bound, including a missed review where allowed. Provided the bounds remain in that range, monotonicity makes this a lower bound for every reachable score even when some update sequences are impossible. To claim attainment, exhibit an admissible history (§5.4).
+
 If no history can reach reconsideration by the deadline, new evidence through this route cannot change the decision in time. One favourable history gives a possibility. To promise a timely decision, seek one review procedure that works for every continuation it allows. Try one set of instructions at a time. Follow all possible responses to the choices those instructions prescribe, including any permitted omissions. For each decision, including whether to wait, group the histories still reachable under those instructions by what the reviewer can tell when that decision is due. Keep a decision only if it is justified throughout its group. Work back through the review slots. Keep an earlier choice only if it is possible throughout the cases the reviewer still cannot tell apart and leaves a way to finish after every possible report or missed report. If reviewers work separately, try their instructions together, giving each the same instruction wherever their own information is the same. Distinguish the promise to review from a promise to lift the restriction. Where the rule itself changes whose results can be observed, compare the covered and excluded work before generalising from recorded outcomes (§5.4).
 
 Return the condition under which the response helps, its adverse effects, sensitivity to uncertain relations and the observation that would change the choice. “Protection works” is too broad when the result holds only for one variant or one recipient.
@@ -1784,7 +1786,7 @@ B' = B[(1−A−B) − 0.3 − 0.2a − v].
 
 Here u is additional broad checking and v selectively stops established B activity. A, B and remaining capacity are nonnegative. Time and activity are normalized; coefficients are chosen for this example. The equation for a assumes fast adjustment with no consequential memory.
 
-To find a stationary regime set each activity or its growth rate to zero. Check local stability. At coexistence the two diagonal entries of the linearisation are −4A and −1.1B. Its determinant is (4×1.1−2.5×1.4)AB = 0.9AB, so small disturbances decay. For one surviving activity its own growth rate falls with its amount. The missing activity would decline from rarity (A at about −0.0091 per unit time with broad checking, B at −0.23 with selective action). This gives the following locally stable stationary regimes.
+To find a stationary regime set each activity or its growth rate to zero. Check local stability. At coexistence the two diagonal entries of the linearisation are −4A and −1.1B. Its determinant is (4×1.1−2.5×1.4)AB = 0.9AB, which is positive. The trace is negative, so both eigenvalues have negative real part and small disturbances decay. For one surviving activity its own growth rate falls with its amount. The missing activity would decline from rarity (A at about −0.0091 per unit time with broad checking, B at −0.23 with selective action). This gives the following locally stable stationary regimes.
 
 | Condition | A | B | a |
 | --- | ---: | ---: | ---: |

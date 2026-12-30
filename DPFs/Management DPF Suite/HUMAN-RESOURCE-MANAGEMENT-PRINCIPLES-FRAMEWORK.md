@@ -942,7 +942,7 @@ When circumstances, qualified advice or opportunities change, reopen the affecte
 
 ### HRM.5:5 - Archetypal Grounding
 
-An employee's AI-assisted reports remain accurate, but they report profound exhaustion and inability to manage ordinary activity. HR facilitates the applicable medical access and available interim absence or work-change arrangements. It does not diagnose “adrenal fatigue,” interpret the statement as resistance or prescribe prolonged bed rest. The clinical inquiry remains with its qualified supplier.
+An employee's AI-assisted reports remain accurate, but they report profound exhaustion and inability to manage ordinary activity. HR facilitates the applicable medical access and available interim absence or work-change arrangements. Accurate reports establish an outcome of this work. They leave the employee’s ability to continue open. The professional assessment belongs with a qualified provider. HR acts on any resulting advice within its remit.
 
 Suppose the received professional result supports a period away from work and later a limited schedule, with a specified review condition. Under the applicable rules, the authorized owner grants the relevant absence and terms. The work owner reallocates deadlines and coverage; ADM implements the leave and payment instruction. On return, tasks fit the limitation and messages do not create hidden out-of-hours work. HR checks actual provision and obtains the relevant response without distributing the medical history. The constructed example assumes these professional and institutional results; it does not establish that this arrangement is appropriate for every exhausted person.
 

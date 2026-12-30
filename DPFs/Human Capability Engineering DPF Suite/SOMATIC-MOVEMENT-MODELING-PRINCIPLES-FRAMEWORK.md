@@ -340,7 +340,7 @@ A return to the first variant can help the performer notice a contrast again. Us
 
 If the teaching task is to choose a useful comparison, give the performer the movement question and the familiar options available within the practice. Let them decide which conditions to compare and what difference they could notice. If the teacher chooses the contrast, the performer can still learn to distinguish or describe it. Look for evidence of the particular contribution the assignment leaves to them.
 
-In familiar writing, compare the usual pen hold with a slightly lighter hold while the forearm rests in its usual supported position. Return to the usual hold. Do not deliberately increase load to obtain a stronger sensation.
+Do not deliberately increase load to obtain a stronger sensation.
 
 #### SOM.2:4.2 - Locate what is distinguishable
 
@@ -352,15 +352,15 @@ Whether the performer notices an effort and whether it is voluntary are separate
 
 #### SOM.2:4.3 - Connect the contrast to action
 
-To find out whether the performer can still tell the difference while moving, use the variants where the performer needs to act on it. An earlier comparison there under the required conditions can suffice. Relate the performer’s experience to the external result. For a familiar pen stroke, check security, guidance and contact. If a lighter hold changes these together, account for their coordination.
-
-If the lighter hold leaves the pen insecure, restore a secure hold. This limits use of that variant. What change in effort, if any, did the writer notice during the stroke?
+To find out whether the performer can still tell the difference while moving, use the variants where the performer needs to act on it. An earlier comparison there under the required conditions can suffice. Relate the performer’s experience to the external result. If the change disrupts another part of the movement, return to a secure way of performing it. Establish separately what the performer could still distinguish during the movement (§5).
 
 Use SOM.3 to check or develop control of a change the performer can distinguish. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
 
 ### SOM.2:5 - Archetypal Grounding
 
-In the writing comparison, one performer may report a change around the fingers and another a broader change in the hand and forearm. Check whether each can recognize their difference again. When the question concerns choosing or regulating an action, establish what that distinction helps the person do. The appropriate resolution depends on the person and the task.
+For familiar writing, compare the usual pen hold with a slightly lighter hold while the forearm rests in its usual supported position. Return to the usual hold. In the writing comparison, one performer may report a change around the fingers and another a broader change in the hand and forearm. Check whether each can recognize their difference again. When the question concerns choosing or regulating an action, establish what that distinction helps the person do. The appropriate resolution depends on the person and the task.
+
+During the stroke check whether the writer can hold the pen securely, guide it and maintain contact. If the lighter hold leaves the pen insecure, restore a secure hold. What change in effort did the writer notice, if any? If those actions change together, consider how they are coordinated.
 
 Suppose the writer distinguishes the usual and lighter hold while stationary and loses that distinction during the stroke. The writer recognized the change in preparation and missed it during this stroke. How reliably the writer could recognize it in other moving strokes remains open. Another writer might feel the difference while moving and produce the same continuous line with either hold. In that case the mark alone gives no reason to prefer one hold.
 
@@ -518,7 +518,7 @@ Detailed observation helps the performer build a coordination but takes attentio
 
 #### SOM.4:4.1 - Select the needed combination
 
-Identify the actions that must occur together in the chosen interval. Use SOM.1 if the relevant relation is unclear. A writer might need to guide the pen while maintaining contact. A dancer might need to balance, step and keep the relation to a partner.
+Identify the actions that must occur together in the chosen interval. Use SOM.1 if the relevant relation is unclear.
 
 Start with the action or judgement the recipient needs to make, whether it concerns a finished mark or the next movement. Trace the actions that contribute to that result as they unfold. Look where one begins before another ends or they both need the same support or attention. Compare what the performer can do separately with what happens when the actions overlap. A partner who must wait for the turn to finish may need its timing while the writer who receives a finished drawing may need only an unbroken line. Choose the detail that lets that particular recipient act or that lets the performer explain the requested coordination.
 
@@ -526,7 +526,7 @@ A cue about the movement’s effect may already give the required action. Use it
 
 #### SOM.4:4.2 - Assemble from a workable portion
 
-If the whole combination is already available, practise recalling it in the required movement. To extend a partial combination, add a needed change and observe its effect on the actions already working together. If adding the change interferes with the movement, locate the interference. To simplify practice, remove a competing demand or shorten the movement only where the performer will still have to coordinate the actions being learnt. In writing, shorten the drawing if that helps, but keep the support transition when the failure occurs there.
+If the whole combination is already available, practise recalling it in the required movement. To extend a partial combination, add a needed change and observe its effect on the actions already working together. If adding the change interferes with the movement, locate the interference. To simplify practice, remove a competing demand or shorten the movement only where the performer will still have to coordinate the actions being learnt. Keep the transition where the interference occurs (§5).
 
 If checking every part during one movement interrupts it, distribute observations over comparable attempts. Attend to a bodily relation in one attempt and observe a concurrent contribution or movement result in another. Retain differences between attempts and identify any help received from an observer.
 
@@ -659,7 +659,7 @@ The writer relates the break to the change of forearm support and chooses a shor
 
 The writer then joins this portion to the longer stroke and tries the adjustment at the required speed and support. If the earlier visible point disappears on a different drawing, find another cue the performer can use in time, or establish that the transition already works there. A later cue may still help someone asked to recover after a stop. If the adjustment is still unavailable, the point where contact or guidance is lost can guide another familiar variation or a request for instruction.
 
-For a salsa turn, use dance technique to identify the transfer of support, steps and partner interaction. A reduced task must preserve the support change during which the failure occurred. Static positions can show what the dancer does at the endpoints. To assess the turn at the required tempo, use observations in motion at that tempo.
+For a salsa turn, use the steps, support transfer and signals taught for that dance. Keep the critical transfer in a reduced task and judge the full turn in motion at the required tempo. Suppose both dancers finish on time. Each could have followed the music. If a further check is needed, keep the music the same and let the partner choose between familiar, permissible signals calling for different transfers. Can the dancer distinguish them and respond in time? To examine mutual adjustment, follow how the partner in turn responds to the transfer (§4.4).
 
 ### SOM.5:6 - Bias-Annotation
 

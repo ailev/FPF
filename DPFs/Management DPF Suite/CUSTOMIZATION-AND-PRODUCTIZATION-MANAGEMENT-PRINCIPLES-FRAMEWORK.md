@@ -440,7 +440,7 @@ The team attended training. Can they deploy the service? Under [§4.4](https://f
 
 Change the condition: materials obtained for the first customer cannot be shared with a partner. Local provision may continue. The family and delivery work must obtain permitted alternative material or stop that transfer.
 
-In a public library service, the same composition can connect local language and accessibility needs with reusable teaching materials and supported facilitators. Funding and workload replace customer margin as the relevant resource questions. Educational effectiveness still requires educational grounds.
+In a public library service, the same composition can connect local language and accessibility needs with reusable teaching materials and supported facilitators. Suppose the library has a fixed teaching budget and offers the classes free. Check whether preparation and support for those classes leave the funds and facilitator time needed for the places already promised (§4.6). Educational effectiveness still requires educational grounds.
 
 **Why test losses together in [§4.5](https://fpf.tools/CUST.1:4.5)?** The library also offers reserved places in its classes. [If the booking system and its status display fail together, how can the provider tell which bookings to honour?](https://fpf.tools/C.40.OP:4.4.1) Agree how customers can show an independent receipt or obtain the service without that confirmation. A receipt will do if it stays available, establishes the current claim and the facilitator can honour it. If the library reissues a cancelled place and the two holders have indistinguishable receipts, agree how to recognise the cancellation or arrange capacity and terms that let the facilitator admit both claimants.
 
@@ -1093,7 +1093,7 @@ If successive improvisations change the object of the trial, re-establish the qu
 
 #### CUST.5:4.5 - Produce two qualified answers
 
-For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty.
+For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty. If one way of serving the customer fails, trace the obstacle through the other ways the order permits. Rule out the result only if none can deliver it (§5).
 
 If the family owner requested an explanation, state what this delivery establishes about the shared profile on the permitted evidence. For a proposed transferable contribution, recover the consequential deltas, the proposed transferable function or method, the supporting conditions, the local residue and what establishes the proposed range. A contrary case can expose a false boundary. When the argument already covers the permitted combinations, give its conditions. Include hidden work and permission limits. When both recipients asked only for an explanation, an account that answers both questions can complete the work. Identify the next construction or inquiry if the commission calls for it. CUST.3 receives a family candidate; CUST.6 receives a delivery-method candidate.
 

@@ -289,13 +289,13 @@ Use enough detail to distinguish the alternatives open to the participants. A pr
 
 ### ECO.1:4 - Solution
 
-*Whose choice must the calculation support? → What can that person use or exchange, and when? → Which alternative would they give up? → How far does the quoted rate apply? → Who gains, who pays and which transfers could they make in time?*
+*What must the calculation establish, and for whom? → What can the parties use or exchange, and when? → Which alternative would each give up? → How far does the quoted rate apply? → Who gains, who pays and which transfers could they make in time?*
 
 #### ECO.1:4.1 - Identify the economic question and the quantities that matter
 
 Identify what the calculation must establish, whose use or choice it concerns and when the resources matter. If you are choosing the account, start from an action the recipient could take and ask which differences between admissible alternatives could change it. For a question about a total, establish its coverage and date. For a payment decision, keep the total fixed and vary who controls the funds. Could the payer still use them in time? Retain the holdings and transfers that could change the answer ([ECO.Reference §4](https://fpf.tools/ECO.Reference:4)). For a group obligation, follow the rule that makes one member's funds available for another's use. Reuse an MA, FIN or FDM account when it preserves the distinctions that the question requires.
 
-For each quantity that matters to the calculation, check whether it is given as a premise. Otherwise trace it to what set its value. For example, compare a machine charge with the rule for booking time and with any offer for additional hours. If the same figure fits both, find out which was used or give both readings. For each quantity, establish whether it denotes an offer, a completed transaction, a budget allocation, an anticipated exchange, a forgone use or a model weight. Identify relevant quantity, quality, location, timing and access. Which supply and terms does the stated price cover (§5.1)?
+For each quantity that matters to the calculation, check whether it is given as a premise. Otherwise trace it to what set its value. When the same figure fits an allocation rule and an offer, establish which set the figure or keep both readings. For each quantity, establish whether it denotes an offer, a completed transaction, a budget allocation, an anticipated exchange, a forgone use or a model weight. Identify relevant quantity, quality, location, timing and access. Which supply and terms does the stated price cover (§5.1)?
 
 #### ECO.1:4.2 - Connect the comparison to feasible exchange and use
 
@@ -319,7 +319,7 @@ If a missing price matters, identify what can already be established from a rang
 
 #### ECO.1:5.1 - A cheap plan priced in internal credits
 
-The depot manager asks what a quoted figure could buy. “Steel at 500” leaves the unit, grade, terms and obtainable supply open (§4.1). Suppose the repair depot can buy a compatible part for €90 delivered this week. Its spreadsheet prices an internal job at 40 machine credits plus €30 for material. Credits allocate booked machine time. They do not buy more machine time, and the machine has no slot this week. Treating a credit as one euro therefore leaves the apparent €70 plan unsupported. A new internal charge could change the job’s reported cost without changing what the manager can spend.
+The depot manager asks what a quoted figure could buy. Suppose the repair depot can buy a compatible part for €90 delivered this week. Its spreadsheet prices an internal job at 40 machine credits plus €30 for material. Credits allocate booked machine time. They do not buy more machine time, and the machine has no slot this week. Treating a credit as one euro therefore leaves the apparent €70 plan unsupported. A new internal charge could change the job’s reported cost without changing what the manager can spend.
 
 A nearby provider offers the machining this week for €65 if the depot supplies material it must replace for €30. If fit and warranty are equivalent, the two available routes cost €95 and €90. If no matching machining offer can be found, the internal job still lacks a machine slot. Recomputing its allocation does not supply one.
 
@@ -398,7 +398,7 @@ A price can convey information beyond one participant’s knowledge while omitti
 
 ### ECO.2:4 - Solution
 
-*Which exchange changed? → Which of our purchases does it affect? → What could still do the work? → At what volumes would switching pay? → What would we need to know before committing?*
+*Which exchange changed? → Which uses, purchases or sales could it affect? → What could still do the work? → At what volumes would switching pay? → What would we need to know before committing?*
 
 #### ECO.2:4.1 - Establish the changed exchange
 
@@ -408,7 +408,7 @@ Choose the quantity over which the decision changes expenditure. For a purchase 
 
 #### ECO.2:4.2 - Construct feasible responses
 
-When a response is needed, consider what changes the work permits. Trace the input to the operation that uses it. Try cutting the input or delaying it. What would the operation lose? Look for a way to supply that contribution with less of the input, at another time or with something else the operator or a supplier can provide. It may be possible to reduce use per result, substitute an input, change timing or output, increase supply or maintain the present use.
+When a response is needed, consider what changes the work permits. Trace the input to the operation that uses it. Try cutting the input or delaying it. What would the operation lose? Look for a way to supply that contribution with less of the input, at another time or with something else the operator or a supplier can provide. It may be possible to reduce use per result, substitute an input, change timing or output, increase supply or maintain the present use. For additional supply, trace a proposed delivery back to the capacity and inputs it would need and the work it could displace.
 
 For each proposed response, establish the contributions it requires. A substitute may need another tool, skill, inspection or delivery arrangement. Check that it supplies the required function under the conditions of use (§5.1). When that engineering result is missing, use SYSE.9 to obtain and apply it. Use OPS.14 to compare operating alternatives and transition costs, MA.1 for a missing resource account and FIN.6 for an investment comparison if a longer commitment is involved.
 
@@ -628,15 +628,15 @@ Report the attainable combinations, the conditions that remain open or the reaso
 
 Suppose a customer wants to see a working demonstration before ordering a pilot service. The specialist needs €6,000 to prepare it. A successful demonstration could meet the customer’s technical condition for ordering. The funder needs a signed order to release the money. Under the proposed terms no one can pay for the demonstration that would start this sequence (§4.2).
 
-The entrepreneur can risk €1,000. Using an available test facility, the specialist can demonstrate one limited operation for that amount. The customer agrees that successful handling of its sample would settle the outstanding technical question. Price and delivery terms are stated separately. The entrepreneur can commission the limited demonstration from the available €1,000.
+The entrepreneur can risk €1,000. The customer is concerned that conversion may separate a value from its unit or assign it to the wrong record. For that sum the specialist can convert a customer sample at an available test facility. The customer agrees that the technical condition for ordering the pilot is met if each value and its unit survive on the corresponding record in this sample. Price and delivery terms are stated separately. The entrepreneur can commission the limited demonstration from the available €1,000.
 
 If the demonstration succeeds, establish what the customer decides and whether the funder’s order condition is met. If the customer cannot allocate a budget even after technical success, the demonstration cannot resolve that barrier. The diagnosis may suffice. To proceed, the venture would need another customer, a financing arrangement or a different scope. Testing whether the service fits the customer's daily work would require a trial that covers that use.
 
 In another case, each of two sponsors authorizes the release of €500 provided the other €500 is released at the same time. The administrator holds both sums and can release them together once both authorizations arrive, or return them after the deadline. Those resources and powers make simultaneous release possible. Neither sponsor needs to receive the other payment first. Return to §4.2 if either sponsor requires the other payment to have arrived earlier.
 
-#### ECO.4:5.2 - An AI service can explain but cannot commit
+#### ECO.4:5.2 - Who may reserve the funds?
 
-An AI service authorized to prepare an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account. If two buyers may call on the same funds, ask whether the holder can choose their dates. One agreed sequence may allow receipts from the first job to finance the second. If each buyer can independently require the same early date, include the possibility that both do so before relying on those receipts (§4.3).
+An AI service authorized only to prepare and deliver an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account. If two buyers may call on the same funds, ask whether the holder can choose their dates. One agreed sequence may allow receipts from the first job to finance the second. If each buyer can independently require the same early date, include the possibility that both do so before relying on those receipts (§4.3).
 
 ### ECO.4:6 - Bias-Annotation
 
@@ -715,7 +715,7 @@ In a risk-neutral model, let b be the payment received regardless of the test, w
 
 **For a private fact, examine the choices of each relevant type of participant.** Establish who knows what about their own product, needs or circumstances when choosing. A model can stipulate possible types without identifying the actual participant’s type. For each type find its best available later action under each offer, allowing for what it could know then. Use the resulting returns and exposure to compare the offers and nonparticipation.
 
-To find which types a price can attract, start with each type’s best attainable return from refusal. Find where an offer matches or exceeds that return and every competing offer. Intersect the resulting price conditions across the types whose choices the proposal relies on. At a tie check all permitted choices before predicting who accepts.
+To find which types a price can attract, start with each type’s best attainable return from refusal. Find where an offer matches or exceeds that return and every competing offer. For a type meant to decline, find where refusal matches or exceeds its best attainable return from accepting. To require a particular choice, exclude ties unless the choice rule settles them in its favour. Intersect the price conditions for the required choices. For each setting of the other terms under consideration, test whether a single permitted price meets all the bounds (§5.3). At a tie check all permitted choices before predicting who accepts.
 
 To design offers that would lead different types of participants to choose differently, look for a feature they value differently or that costs them different amounts to supply. Try varying that feature and its price. If the difference affects an outcome the parties can verify, such as failure during use, also try making a payment or service depend on that outcome. Compare how far each type’s return moves relative to its alternative. Check each type’s available choices. When different types could choose the same offer, acceptance alone leaves their types unresolved. The exchange can still be worthwhile under a supported mixed or conditional account. When later actions can alter the result, compare the incentives for those actions as well (§5.3).
 
@@ -1084,7 +1084,7 @@ Trace effects beyond a local arrangement. Which resources or services do several
 
 #### ECO.7:4.3 - Test ordinary use and changed conditions
 
-**How much independent use can the rule allow?** At each place and date add usable arrivals to beginning stock, subtract losses and required deliveries, and retain the required reserve. The remainder bounds other withdrawals. Carry the actual balance forward. Use outflows again only where and when they become available downstream. Find the combinations that satisfy all these conditions together. For rights that can be exercised independently, every combination they permit must fit. To allow more in some circumstances, who can see the earlier withdrawals and change the later allocation in time?
+**How much independent use can the rule allow?** For a stock, at each place and date add usable arrivals to beginning stock, subtract losses and required deliveries, and retain the required reserve. The remainder bounds other withdrawals. Carry forward only what remains usable. For capacity that expires, fit all the work that can be required together into the available periods before its deadlines ([§5.2](https://fpf.tools/ECO.7:5.2)). Use outflows again only where and when they become available downstream. Find the combinations that satisfy all these conditions together. For rights that can be exercised independently, every combination they permit must fit. To allow more in some circumstances, who can see the earlier withdrawals and change the later allocation in time?
 
 **Work back to what each participant may decide.** For a single shared stock at one place and time, take finitely many possible situations. In each, the balance above leaves an amount available for discretionary withdrawals. A negative amount already calls for a change. Suppose each participant can take anything from zero to an allowance determined by what that participant can tell at the time. Every combination up to those allowances can occur. With the other flows fixed, the rule protects the required uses exactly when the allowances in each situation sum to at most the amount available there. Drawing all of them together is permitted and leaves the least stock.
 
@@ -1398,7 +1398,7 @@ Physical efficiency, price, demand and total use can refer to different activiti
 
 #### ECO.10:4.1 - State the comparison
 
-Identify the useful result and the resource, activities and period the decision concerns. Choose the unit by asking what two services counted as equal must both deliver. If the same number can conceal a different mix of jobs, quality or human completion work that changes the conclusion, keep the relevant types separate. To calculate total resource use from unit rates, apply each rate to the volume of its own type under that arrangement. Count a shared setup or run once when it serves several orders. A unit selected for billing can differ from the one needed to compare resource use ([§5.2](https://fpf.tools/ECO.10:5.2)).
+Identify the useful result and the resource, activities and period the decision concerns. Choose the unit by asking what two services counted as equal must both deliver. If the same number can conceal a different mix of jobs, quality or human completion work that changes the conclusion, keep the relevant types separate. To calculate total resource use from unit rates, apply each rate to the volume of its own type under that arrangement. Include consumption on unsuccessful attempts once, in those rates or separately. Even with no useful output, count the resources spent. Count a shared setup or run once when it serves several orders. A unit selected for billing can differ from the one needed to compare resource use ([§5.2](https://fpf.tools/ECO.10:5.2)).
 
 For a cap, compare use over the regulated boundary and period with the allowed amount. An adequate reading or bound can finish the job. For the effect of an improvement, also establish how much service would be provided, with what quality and mix, in the comparable period without it. Account for cost, energy and emissions in their respective units. When the decision uses another unit, establish the conversion for this supply, boundary and period. If the conversion is uncertain, can you settle the question throughout its supported range?
 
