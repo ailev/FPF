@@ -86,7 +86,7 @@ A person working with an AI, several collaborating teams and a company with a de
 
 ## What is available
 
-**FPF Core** contains 448 patterns in 25.583 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **38 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and twelve have their own files directly in the DPF catalogue.
+**FPF Core** contains 448 patterns in 25.602 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **38 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and twelve have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
