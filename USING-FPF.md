@@ -55,6 +55,8 @@ To discover which achievements one argument can explain under each school’s as
 
 When the question is how to interpret the sources, F.0.2 compares the consequences of the different readings. That comparison can answer a question in its own right. E.4.CM develops the explanation for a maintained framework contribution. A task-local answer, an available supplier or a sufficient partial result may already meet the need.
 
+**I need to put scattered concepts together.** What would I have to learn from one account to use the other? [Build a shared ontology](FPF-Spec.md#f02oa---build-a-shared-ontology-from-different-accounts) to find and justify the relations. Start here too for a conceptual synthesis within a methodological synthesis, an ontology merge or a question across separately maintained data.
+
 When the question is what someone or something contributed, identify the result at issue and the relation the answer must establish. The work performed, a share credited and the difference a change makes can call for different grounds. [What did it contribute? (Library.Reference:6.1.1)](FPF-LIBRARY-REFERENCE.md#libraryreference611---what-did-it-contribute)
 
 When you restate or delegate a question, use an illustration, or return a local result, recover the work the recipient needs from the original request. If the question has changed in subject, actor, choice or scope, or if the inference from the local result to the original use remains uncertain, use [C.39.QR](FPF-Spec.md#c39qr---return-results-to-the-original-question) to establish what the new result contributes and answer the remaining question. If the work calls for a different question, propose the change to the recipient and explain why.

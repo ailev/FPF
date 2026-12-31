@@ -60,6 +60,8 @@ A mantra presents logical dependencies in an order useful for explanation and re
 
 **[Find and use a synthesis from the question you face](FPF-LIBRARY-REFERENCE.md#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face).** Start from a difficulty, a familiar school or a method you have already tried. What can each practice explain or achieve on its own? Where does one need a result the other supplies? Try to derive their choices from the same reasoning and what each practitioner can establish. [Check what the common explanation adds](https://fpf.tools/C.39.SMS:4.4) beyond using the separate results together. Keep the differences that would change either decision.
 
+**The concepts are scattered. Which relations connect them?** [Build a shared ontology](https://fpf.tools/F.0.2.OA) from the explanations you have. Where can different people or things play the same part? Where must it be the very same one again?
+
 ## From a useful result to further development
 
 The Library is developing as a **methodology of open-ended development**. A result can make a previously unattainable problem approachable; working on that problem can expand both your capabilities and your ways of developing them. The aim is to keep that continuation possible, without a predetermined final level. This includes noticing limitations that have not yet become explicit problems, using existing knowledge, constructing missing methods, and passing useful capabilities and knowledge to others.
@@ -80,13 +82,13 @@ A person working with an AI, several collaborating teams and a company with a de
 
 **Should we adopt it?** Account for the kinds of work you do, how often they occur and the consequences of errors. Compare complete arrangements, including changes to tools, access, assistance, training, review and work displaced or avoided. A single admissible failure can expose a defect. To draw a conclusion across the workload, use evidence or bounds covering all differences that could change the decision. [Design the comparison for its intended use](https://fpf.tools/G.9:4.2).
 
-**New in this edition** · [How to devise and revise a method](CHANGELOG.md#31-december-2026--how-to-devise-and-revise-a-method). A formula can tell us when a proposal would work. How can we [come up with the proposal](https://fpf.tools/C.47:4.3)? And if the search itself hid a better approach, [how could the next investigator find out](https://fpf.tools/C.39.SMS:4.6)?
+**New in this edition** · [How to build a shared ontology](CHANGELOG.md#31-december-2026--how-to-build-a-shared-ontology). Follow [one opportunity to direct attention](https://fpf.tools/C.44:4.1.1) from the choice of what to watch to what an agent did with it. [How to devise and revise a method](CHANGELOG.md#31-december-2026--how-to-devise-and-revise-a-method) shows how to [find a proposal](https://fpf.tools/C.47:4.3) and [reconsider the search](https://fpf.tools/C.39.SMS:4.6).
 
 [What changed in each edition](CHANGELOG.md) · [Earlier introductions and releases](CHANGELOG.md#before-the-dated-release-notes--8-december-2025-to-4-december-2026). The revised history distinguishes changes to methods from changes to how they were explained. It links to the books as issued and to the methods you can use today.
 
 ## What is available
 
-**FPF Core** contains 448 patterns in 25.602 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **38 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and twelve have their own files directly in the DPF catalogue.
+**FPF Core** contains 449 patterns in 25.693 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **38 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and twelve have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
