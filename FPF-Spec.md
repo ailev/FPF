@@ -472,8 +472,10 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.43 | **Control a Process: Coordinate Planning and Correction** | Stable | Choose a plan the regulator can carry out and correct. The long mantra of the control synthesis (§4.9) connects planning and correction. Revise the next move in light of commands, remaining reserve and the response of the process, including in distributed control and self-change. *Queries:* "How does internal feedback change the plan before execution (§4.1.1)?", "What can the regulator correct between plan updates (§4.1.5)?", "What must the planner hear back before the process goes off course?", "Which observation could change the action?", "What can a team using Boyd’s OODA loop decide without waiting for approval, and what might it stop noticing (§4.7)?", "What can we agree in advance and what can we decide locally?", "When can information justify higher expected cost (§4.7)?", "Given what a team can already do, what would it gain from learning something new, keeping help or continuing as it is (§4.8)?" | C.43:4.6 draws on C.43.EX when a revision depends on explaining the response. C.43:4.5 and C.43:4.6 draw on C.43.CT when changing controllers or deciding whether to stop correcting. Uses A.12 for acting and changed participants, C.30.LCA for existing relations, C.32.LCA for architecture, C.11.CRC for comparison, C.11 for local choice, C.11.DBR for changed reliance and C.40.OD for development. |
 | C.43.EX | **Explain a Control Response** | Stable | Trace which signals, earlier actions and delays could account for a response or the lack of one. Find where the competing explanations predict a difference that would still be observable after correction. *Queries:* "Can the same response have different explanations?", "When two signals have always changed together, what could reveal whether the response depends on one, both or neither (§§4.4–4.5)?", "Could the planner have caused this correction in time (§4.2)?", "Did the planner anticipate the change or did the local regulator respond to it?", "What could a faster loop hide from a slower one (§4.5)?" | Uses C.30.LCA for the observed relations, C.28.CM and C.28.MR for mechanisms. Returns the supported dependencies to C.43, C.32.LCA and C.43.CT. |
 | C.43.CT | **Keep Control through a Change of Controller** | Stable | Work back from the successor’s first effective action and forward from the commands already on the way. Establish when the old controller can let go, including after a late reply or a refusal. *Queries:* "Can we stop intervening (§4.2)?", "Can the team take over? What must the new controller remember (§4.3)?", "Can we change planners while the regulator keeps running (§4.3)?", "Can we keep control throughout the handover (§4.4)?", "Can we let go before confirmation arrives (§4.5)?" | Returns the state reached to C.43. Uses C.43.EX for the incumbent’s contribution, C.32.LCA for the exchange, C.32.MWA.PP for delegation, C.46 for what would happen without help and B.1.5.RS for dependent uses. |
-| C.44 | **Engineer Attention Control for Work with Multiple Demands** | Stable | Work out what will tell each participant where to look in time to act while keeping other work going. For a guarantee, group situations by what each participant can tell in time. Find a choice that works throughout each group. Check the choices together, including when no cue arrives (§4.2). For actual performance, examine what participants noticed and did. Build, try and revise the arrangement where needed, including work without reminders (§4.6). *Queries:* "How will I know when to turn away?", "What gets missed when the reminder works?", "Must I keep both reminder channels?", "Which signal would let me choose when to interrupt (§4.2)?", "Who can watch while I carry on?", "How few cues suffice if I can see what changed?", "Could checking more often ever suffice?" | Uses C.43 for control, C.27.RTA for timing, A.15.8 for memory and C.39.QR for the original scope. See C.44.BR for a proposed break. |
+| C.44 | **Engineer Attention Control for Work with Multiple Demands** | Stable | Work out what will tell each participant where to look in time to act while keeping other work going. For a guarantee, group situations by what each participant can tell in time. Find a choice that works throughout each group. Check the choices together, including when no cue arrives (§4.2). For actual performance, examine what participants noticed and did. Build, try and revise the arrangement where needed, including work without reminders (§4.6). *Queries:* "How will I know when to turn away?", "What gets missed when the reminder works?", "Must I keep both reminder channels?", "Which signal would let me choose when to interrupt (§4.2)?", "Who can watch while I carry on?", "How few cues suffice if I can see what changed?", "Could checking more often ever suffice?" | Uses C.43 for control, C.27.RTA for timing, A.15.8 for memory and C.39.QR for the original scope. See C.44.BR for a proposed break, C.44.RG for restoring a requirement and C.44.AR for assessing reliability. |
 | C.44.BR | **Decide What Can Wait Until You Return** | Stable | Which jobs can we leave together? What must someone do first? How long can I be away? At what point could I switch without losing too much of the work? | Uses C.44, C.27.RTA and C.26.3.OR. Coordinates with A.15.7 and A.15.10. |
+| C.44.RG | **Bring the Governing Requirement Back into Use** | Stable | Why do we keep agreeing on the aim and acting on something else? Where would the difference first cost us a choice? Should I remind, help reconstruct the decision or prevent premature use? | Uses C.44, C.43, C.45 and A.6.CO. For a comparison across occasions see C.44.AR. |
+| C.44.AR | **Evaluate Attentional Reliability in Work** | Stable | Did the agent improve or did we take over the difficult choices? Compare holding, switching and recovery on the same demands. What would still work without the helper? | Applies C.25, C.32.ACS and C.32.ACE to C.44. Use C.44.RG for help during the work. |
 | C.45 | **Design How Signs Guide Thought and Action** | Stable | Follow a reading to the evidence it lets an agent encounter or miss. Design the sign, preparation and reply so the agent can still revise the choice. What must remain possible after any choice left to the recipient (§4.2)? *Queries:* "What work does this term suggest?", "We noticed something. How can we learn to spot it?", "Why did the method stop working without my partner?", "When should I leave something unsaid (§4.5)?", "Would the timing of my help already give away the answer (§4.6)?" *Keywords:* neurosemiotic programming, NSP, gesture, cue, early indication, convention, system levels, scales, multimodal agents. | Uses C.43 and C.32.LCA for timely choice, C.44 for cues and C.39 for the recipient's part. Coordinates with A.16.1, A.15.11, A.6.3.RT.OE and F.18. |
 | C.46 | **Choose and Revise Help by What It Makes Possible** | Stable | Choose what help to take from the options still open now. To decide what to offer, compare alternatives from just before they could first differ. *Queries:* "Should I take the rest of this help?", "Can we drop the first consultation?", "Who no longer shows up in our results?", "How would I know to ask?", "Can I change the terms before I commit (§4.6)?" | Uses C.38 and C.32.MWA.PP for alternatives, C.43 for timely choice and C.28 for causal claims. |
 | C.47 | **Explain a Mathematical Method in Natural Language** | Stable | How can I put a mathematical argument into ordinary words without losing the method? Match the mathematical step to the work it enables. Recover the choices behind a predicate or a quantifier. Distinguish a change of notation, model or paradigm of thinking. Can they vary independently? State what the proof assumes. When readers must establish a premise or find an input, show how. Decide when to keep a formula, give a procedure or teach the way of reasoning. | Uses C.29 for modelling, C.39.PAR for changes of paradigm and A.6.3.RT.OE.LR for recovering the argument and deriving what the reader needs to know. |
@@ -18591,6 +18593,8 @@ Apply [the value of learning before a choice](https://fpf.tools/C.11.DUA:4.2.3) 
 Compare the feasible joint arrangement with the best attainable alternative without it. If only improvement over the present arrangement was required, report that narrower result. A high rate of agreement can coexist with no gain. Acceptance of good advice and rejection of bad advice matter on different occasions. For specified rules and outcomes, work out the comparison over all relevant opportunities, including those with no offer. For an inference about actual use, first check what prior work establishes (§4.5, below). Seek new observations only where the answer could turn on behaviour they can reveal.
 
 Where does the offer first change what either agent can do or expect? Start the comparison just before that change, including work that would never have started under one arrangement. The switching calculation in §4.4 assumes that both outcomes can be compared. To establish a switch on a particular occasion, compare the initial answer recorded before advice, the advice and the final decision. A switch to a different advised answer establishes a change within this procedure. Agreement from the start cannot show a switch. The initial answer need not show what someone would do if preparing to work alone. Advice may change the questions asked, the outcome being judged, the availability of a later label or what either party learns. In that case compare whole arrangements from before their first effect, including preparation and later independent performance. If a check itself changes the result, use [C.28.CM](https://fpf.tools/C.28.CM:4) to establish the comparison or leave its effect open. For linked decisions with a common reserve, evaluate [joint rules](https://fpf.tools/C.26.3.OR:4), not separate group maxima.
+
+**Who now decides when to look?** The recipient may still perform every operation, yet the helper may select every occasion for using it. Try a case where a timely warning prevents a wrong decision and a case where an earlier warning removes the later opportunity even to detect the need. What could the helper still learn about when to act? What could the recipient still decide without the offer, including when the helper stays silent? [Follow the same demand through both allocations](https://fpf.tools/C.44.AR:4.2) before relying on either agent alone.
 
 Return a change in provider, audience, selection or response to everyone whose conduct matters. Which earlier estimates still concern the same occasions and behaviour? [Reconsider reliance and checks](https://fpf.tools/A.6.CO.RE:4). Would the new arrangement still give each agent reason and means to play its part? If not, revisit the division of work, the terms or the aim itself. A favourable assessment by one observer is a reason to investigate transfer, not a transferable trust score.
 
@@ -89788,6 +89792,8 @@ Work in this order:
 8. Which observations can answer several of these questions? Compare the effort of obtaining and renewing the evidence for the set, allowing for shared data. Keep an unanswered criterion visible if the affordable observations miss the distinction it needs. Use [C.32.ACE](https://fpf.tools/C.32.ACE:4) to develop an evaluation for the declared rows, including inputs to `A.19.SelectorMechanism`.
 9. Reopen the affected criteria when the recipients change what they want to achieve or how they value the outcomes, when a rule or commitment changes, or when a change in the work or its environment could make an old limit inadequate. Reopen the set also when the holon family changes, a B.2 whole reidentification changes the bearer, a guardrail degrades, an eval program no longer fits its use conditions, including a parity frame when the inference relies on one, or the source-currentness relation changes the acceptable trade-off.
 
+**Did the performer improve, or did someone take over the difficult choices?** A dispatcher used to pick out which changes deserved a call. Now a colleague flags those changes. The dispatcher makes every call and a larger share of the remaining choices is correct. Start from the same requests for service before either person selects the work. Which choices did each still have to make? Include choices that disappeared, moved or arose under the new arrangement. A call made in time can count for the service even when the dispatcher never got a chance to recognise the need independently. Keep the extent of those opportunities beside the success rate. [Assess attentional reliability](https://fpf.tools/C.44.AR:4) on the chosen bearer and [test the required combination](https://fpf.tools/C.25:4.4) on the same requests.
+
 #### C.32.ACS:4.3 - Row use classes
 
 Use `optimizationIndicator` when the quantity guides a proposed change or distinguishes eligible alternatives under the current preference (§4.2, step 5).
@@ -110806,6 +110812,8 @@ Name who changes what, on which information and within which commitments. Use C.
 
 A useful split gives the **planning layer** a choice of reference, limits and resources. The **regulating layer** adjusts the input to track the reference or stay within the limits. One performer can do both. The planning horizon tells us how far ahead the planner looks. Find separately how often the plan can change, how old the information is and how soon a change can take effect (§4.5.1).
 
+**Which reference did the performer actually use?** A local correction can restore the reading on a display without restoring the condition the planner relied on. Find a disturbance for which the display would agree but the required response would differ. Which observation could reach the regulating layer in time? Which evidence would the correction leave for the next planning decision? If the performer can state the reference yet acts on a substitute, [restore its bearing on the decision](https://fpf.tools/C.44.RG:4.3). Check the effect on the process separately. A report sent upstream has supplied feedback to a decision only if information from the work reached that decision.
+
 **Who must be able to respond at each scale?** Follow a local correction to the other work that relies on the same provision. Which commitments of the whole does it affect? Work back from them to the choices each participant can keep. Where two actions fit separately but conflict together, can the participants tell when to defer one? If the conflict will be visible too late, arrange the division of capacity in advance, provide for a joint choice in time or change the promise (§4.3). A disturbance in one part can require an immediate decision for the whole. One setting in that part may have to be settled far in advance ([§5.2](https://fpf.tools/C.43:5.2)).
 
 **A quick indication and a slower, finer measurement.** Which differences would call for different inputs before the finer reading could be used? Using the quick indication and what you already know, seek a correction that works across the remaining uncertainty until the next decision. It must leave the process where the later measurement can still guide recovery. Follow the early action forward: which differences can the later measurement still reveal, at what age, and how much correction remains possible? If the early action hides a distinction you will need, change the action, remember the relevant signal or obtain a different measurement. [Compare the combination with using either channel alone](https://fpf.tools/CAD.5:4.8), including time and effort spent on both. A fast but coarse indication can buy time for precision. If the first correction itself needs the finer distinction, this division of work comes too late.
@@ -111980,6 +111988,10 @@ Start with an action that might have to differ. What could happen that would mak
 
 If the feature is unavailable, change access or timing. If the performer can locate it but cannot use it even when directed to it, investigate interpretation, skill, means and authority. If they can use it alone but lose another contribution while doing so, follow both activities through the disputed interval. Keep open the possibility that several of these difficulties occur together.
 
+**Are we still solving the same problem?** Start where someone will use the work. What could still be wrong if the current operation succeeded? Try leaving its result unchanged and changing who needs it, what it has to cover or what would let someone stop. Follow any difference back to the first choice that could settle the matter too soon. Someone may discard the exception before anyone writes the report. Protect the chance to make that choice on its merits. The same preliminary work may serve both purposes.
+
+If a requirement could lose its bearing on a decision even while you have it in view, [bring it back into use](https://fpf.tools/C.44.RG:4). To decide how much watch to keep, [compare what held without correction, what was recovered and at whose expense](https://fpf.tools/C.44.AR:4). Include occasions when it was right to change course.
+
 #### C.44:4.2 - Work out what a cue needs to tell you
 
 Consider the choices **before** you know the answer. You might continue, look elsewhere, ask someone to keep watch, preserve something about to disappear or leave a question open until a known opportunity. Include doing nothing extra. [Distinguish the next chance to observe, decide and act](https://fpf.tools/C.44.BR:4.1). Which interventions could we [defer together](https://fpf.tools/C.44.BR:4.2)? A cue may have to protect an [opportunity to intervene](https://fpf.tools/C.44.BR:4.3) even when no intervention proves necessary.
@@ -112060,6 +112072,8 @@ If one arrival alone can require action and preparation takes time, prepare in a
 | I cannot tell what is still outstanding. | Compare evidence of performance and effects with what would count as fulfilment. Distinguish partial performance, cancellation, replacement and unknown outcome. | An issued instruction may still await execution. A second attempt could duplicate it. |
 
 Use whichever contributions are missing. They can arise in any order, even during uninterrupted work. Stop or retarget the reminder when its purpose changes. Finishing one action can give another participant a chance to act.
+
+**What if the performer remembers the requirement and still makes the wrong choice?** Keep what the performer has noticed and ask what it lets them conclude. Compare what would have to change under the requirement with what would change under the rule they appear to be using. Find an occasion where the answers differ. If they already know what to do but lack the means, provide those means. If bringing the words back leaves the old rule in charge, [reconstruct the decision from the grounds of the requirement](https://fpf.tools/C.44.RG:4.4). A new reading may help with a different part of that work.
 
 **When can I retire the reminder?** Work back from what completes the obligation. Sending a request, having it accepted and obtaining its effect can be three different events. Stop the reminder for a completed step. If action is still pending, keep a way to discover failure while someone can still intervene. **Can I try again?** What has the earlier attempt already done and what could it still do? Check whether another attempt is allowed. When the outcome is uncertain, repeat only if the [combined effects in every possible order](https://fpf.tools/SIE.13:4.7) meet the obligations in every remaining case. If a second effect is forbidden, check that protection lasts as long as either attempt can take effect. It cannot lift a prohibition on repeating the attempt itself. Keep any separate duty to establish what happened. On [taking the work back](https://fpf.tools/C.44.BR:4.6), establish who is responsible for each remaining step.
 
@@ -112151,6 +112165,8 @@ Recover the functional layers from the contributions and the connections among t
 #### C.44:4.6 - Build, try and maintain the arrangement
 
 **Build where the distinction is still usable.** Obtain the observation at its source and identify its subject. Put it where the performer will encounter it and can check its grounds and whether it still applies. Decide what to do if evidence is missing. Who can change or retire the aid? Trace a possible failure through detection, response and return to the other work. If you still need to establish how the participants recover, look for records of recovery or rehearse the disputed step. Work back from first use to when the creators must be able to supply, test and support the aid. Protect work during changeover ([C.27.RTA:4.1](https://fpf.tools/C.27.RTA:4.1)).
+
+**Where did the difficult choices go?** For each original demand trace who now has to recognise what matters. The arrangement can move, create or eliminate occasions for noticing. Look for occasions that everyone responsible for noticing missed. Include any you find. Where the initial set is unknown, keep that limit on the conclusion. If reliance depends on both keeping a decision in force under distraction and revising it on a real change, establish each separately. [Compare the same demands](https://fpf.tools/C.44.AR:4.5) for the joint result, the independent selections still possible, the recoveries and the effects on other work. Do not infer improvement in the performer from fewer occasions for error.
 
 **Could we have missed the need before anyone asked?** Recover occasions independently of prompts. A register of incoming requests can reveal missed responses. It cannot reveal work that nobody turned into a request. Start at a point in the work that would exist either way. Where could the recipient still use help? Who had grounds to notice in time? Follow those occasions through requests, replies and results. Include occasions for restraint and work needing no interruption. If recording starts after selection, the same empty log can mean that no one needed help or that no one noticed. For an outcome observed only after an earlier choice, ask which alternatives went unobserved and how their outcomes could change the comparison. If the aid itself can change the outcome, compare the work under each deployment ([C.26.1 §4.8](https://fpf.tools/C.26.1:4.8)).
 
@@ -112361,8 +112377,11 @@ A guarantee can leave feasible arrangements unranked. Where trade-offs are accep
 
 **What arrives at each opportunity?** In [*Omni-Life*, Table 10](https://arxiv.org/html/2611.02835v1#S4.SS5), every second the interface repeated either the full task or a general reminder. All five models covered more required events on time with the full task. They also responded more often during expected silence. The comparison also changed message length. It leaves the cause of the improvement open. Compare content at a fixed schedule and timing at fixed content. Check what the interface delivers and whether receiving a message itself invites a reply. Section 4.6 compares the gains against the occasions for restraint. Reopen the comparison if a new interface changes when an agent can act without being addressed.
 
+**Can the proposed correction still affect the choice?** In [Wink, §3](https://arxiv.org/html/2602.17037v2), preparing advice can overlap the work. In [Cadence, §3](https://arxiv.org/html/2610.12269v1), an action can also be refused before execution. Distinguish observing sooner, delivering advice sooner and actually preventing use. In §§4.3 and 4.6 try the required change on the next choice that distinguishes the governing grounds from a substitute. If help takes over the choice, judge the protection it affords separately from an improvement in the agent.
+
 ### C.44:12 - Relations
 
+- [C.44.RG §4](https://fpf.tools/C.44.RG:4) helps restore a requirement to an ongoing decision. [C.44.AR §4](https://fpf.tools/C.44.AR:4) evaluates attentional reliability when the provision of help can change the choices themselves.
 - [C.39.QR:4.6](https://fpf.tools/C.39.QR:4.6) recovers what the assignment could still lack. [A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1) distinguishes recovery of the past from remembering to act. A.15.10 and A.15.11 help with resumption and recognizing where a method could help.
 - [C.43:4.5.1](https://fpf.tools/C.43:4.5.1) relates recurring work to event responses. Use [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) to divide decisions according to who can observe and act. Use [C.32.MWA.PP:4.7](https://fpf.tools/C.32.MWA.PP:4.7) to check the combined workload against the capacity of the performers and the means available. [C.27.RTA:4.4](https://fpf.tools/C.27.RTA:4.4) works back from use to the opportunity to act. C.41.OF fits a checklist to the occasion.
 - [A.6.3.RT.OE:4.3.1](https://fpf.tools/A.6.3.RT.OE:4.3.1) preserves the path of reasoning through a change of expression. C.39:4.3.5 helps locate a change in what the performer follows. C.29.PO tests what can be inferred from an ordering.
@@ -112561,6 +112580,353 @@ The point of departure determines what is left to do. The return determines what
 
 ### C.44.BR:End
 
+## C.44.RG - Bring the Governing Requirement Back into Use
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Guidance within the stated applicability
+
+### C.44.RG:1 - Problem frame
+
+You and a colleague agree on what is needed. The work is going well. **What would the two of you do differently if one of you had quietly dropped part of the requirement?** Find the first choice at which that difference could cost the recipient something. Can you still keep the choice open?
+
+Use this method to guide your own work or to help another performer while a decision can still change. You can use it before you know what anyone has overlooked. Start with an actual use of the result and what the work so far entitles the recipient to do. Finish by checking what governed the next choice and what happened to the work that depended on it.
+
+If you already know what is due and can do it in time, do it. If all you have is a sign of trouble, [start to formulate the problem](https://fpf.tools/C.22.2:2.1). To establish what is wanted, [recover the desired condition and its grounds](https://fpf.tools/GOALS.1:4.1). For an AI agent pursuing a result over several actions, [settle the assignment](https://fpf.tools/GOALS.7:4). If the only difficulty is getting back to where you left off, [resume the work](https://fpf.tools/A.15.10:4). If the choice has gone, deal with the consequences. You may still be in time for another use of the same conclusion.
+
+### C.44.RG:2 - Problem
+
+You can state a requirement accurately, attend closely to relevant material and apply a rule that would have been just as useful had the requirement been weaker. More evidence of progress under that rule can make the error harder to notice. A reminder may restore the words. An order may secure this result. How do you restore the performer's ability to choose on the required grounds while there is still time to use it?
+
+### C.44.RG:3 - Forces
+
+* A good starting point for an inquiry can make a poor test for ending it. Disrupting the inquiry early can destroy the best way to find out.
+* An early indication gives more time to act but can fit several explanations. Waiting for proof of a mistake can cost the chance to prevent it.
+* Asking about the decisive condition can supply the very discovery you wanted the performer to make. Protecting the work can matter more than finding out who would have noticed.
+* A return to the original instruction can repair a substitution or reinstate a requirement that has been withdrawn.
+
+### C.44.RG:4 - Solution
+
+#### C.44.RG:4.1 - Find a choice the requirement makes a difference to
+
+**What will somebody be able to do if the work succeeds?** Take one such action. What must hold for it to be warranted? Recover the agreement, the difficulty it addresses and the changes that apply now. If the aim is to solve a problem, would the recipient be entitled to start an inquiry, try a proposed remedy or rely on a changed condition? A reason to try a remedy need not be evidence that it worked.
+
+Now suppose the present work succeeds on its own terms. Try to construct two situations in which that success is real. In one the recipient can take the action. In the other, what would still prevent it? Look at who was included, what was compared, when the evidence was obtained, what could still change or what someone else must be able to do with the result. Try removing one premise that the recipient needs but that the reported success does not establish. Keep the situation within the actual possibilities. If another established result supplies the premise, use it.
+
+This gives you a candidate for what has to matter to the performer. **Follow the two situations backwards.** Where could someone first discard the means to distinguish them, commit the same resources twice, close the inquiry or let someone else rely on the result? Include choices made in setting up the work. Then follow the work forwards. Which differences will be available to whom by that point? What would the performer do with them? Check the permission to proceed as carefully as the action itself. A useful trial and the last step before an unwarranted release can be the very same test.
+
+When both situations still allow the proposed action, find out what it leaves possible. There may be several acceptable continuations. Look for a lost commitment or the loss of **all** ways of meeting it, not a departure from your favourite plan. If the action is adequate under both readings, move on to where they part company. If the work still supplies what is required, leave it alone.
+
+#### C.44.RG:4.2 - Preserve the chance to choose
+
+Work back from the needed **effect**, allowing for action, decision, receipt, preparation and discovery. Include a return to the interrupted work and whatever it takes to act if the first attempt fails. Which of these activities can really overlap? A response must enter the decision while it can still change that effect. If the effect has to precede an event strictly, choose a feasible time inside the allowance. There need not be a last permissible instant.
+
+Compare that allowance with when the distinction can first be made. If it comes too late, can you save what would otherwise be discarded, keep a commitment provisional, reserve an alternative or put a choice in the hands of somebody already present? Recheck the time left after doing so. If you cannot safely wait, use the protection already warranted or put the conflict to someone who can change the conditions.
+
+**Will the same precaution do until you know more?** For a guarantee, consider together the cases that the performer cannot yet tell apart. Look for a move common to all of them. From the resulting position, try to continue in each case, making the same choices wherever the information then available still leaves the cases indistinguishable. Work back from acceptable endings to rule out moves that lead only to impossible choices. A harmless first step may leave too little time for this. Check for a move common to the whole set even where each pair of cases admits a common move. If no such course remains, change the information, preparation or allocation, or seek a change to the promise. Lack of a guarantee does not tell you that this attempt failed. [Try the reservation decision](https://fpf.tools/C.44.RG:5.3).
+
+If the worker can tell and a remote colleague cannot, keep the choice with the worker if feasible. If neither can tell from the observations so far, ask what could become visible **between** observations. An earlier or more frequent look can catch a passing difference. But if even the complete histories available in time would be identical, no frequency of passive observation of those same sources can distinguish the cases. If asking for an update itself changes the work, test that as an intervention. [Arrange observation and protection together](https://fpf.tools/C.44:4.2).
+
+#### C.44.RG:4.3 - Locate the break between the requirement and the action
+
+Start from the grounds for the proposed move, preferably before giving your answer. What would let the performer go ahead, stop or reconsider? Use the choice already made, a comparison in the work or an explanation that makes a prediction you can check. Asking the performer to show how the result will be used sometimes suffices. Record the limits of the evidence in the judgement you make. If you must help now, help. Leave open what would have happened unaided.
+
+Work back along the connection that would justify the action. Try the following distinctions where they change what you could do.
+
+* **Was this still the right question?** Someone entitled to change the task may have done so. Or a new fact may have invalidated a means without cancelling the end. Use the change from when it applies. If only the means failed, reopen the choice of means. Resolve a conflict of authority before turning a preference into a correction.
+* **Could the performer tell?** The difference you found may depend on material they could not obtain. Supply the missing observation, a way to obtain it or a way to act without it. More insistence on using what was inaccessible will not help.
+* **What drew attention to it?** A person may notice an occasion yet fail to recall an intended action. Another may know what to do if asked but miss the occasion entirely. [Give the intention or the occasion the support it needs](https://fpf.tools/A.15.8:4.2.1). If the question was missing even from the intention, go back to the use that requires it.
+* **What did it count for?** Try applying the performer's stated rule to your two situations. If both pass where only one should, change the inference or the comparison. If the stated rule distinguishes them, check which rule actually settled the choice. What appears first on the form? What makes it possible to mark the job done? What is the performer rewarded for? Make the missing consideration effective there.
+* **Could the choice take effect?** Someone can select the right action and lack permission, time, a working means or a willing recipient. Repair that provision or change the division of work. Find out which action actually took effect before issuing another.
+
+Different breaks can give the same outward result. Where they remain possible together, choose a remedy that covers them or a small reversible trial that distinguishes them. A report of current activity can guide this inquiry. Treat the account you infer of someone's attention as a prediction about choices, open to correction by those choices.
+
+#### C.44.RG:4.4 - Change the operation that settles the choice
+
+**If bringing something to mind is enough**, give the cue where the performer can use it. Check for action on an obsolete intention. If the performer already recalls it, try recovering the grounds of the decision instead.
+
+**If the recent work keeps suggesting its own test of success**, put the originating material and the applicable changes beside the open decision. Set the recent answer aside long enough to ask what would entitle the recipient to act if that answer had never been proposed. Derive the test from those grounds. Try it on the evidence now available. Which conclusion, action or stopping point changes? Keep the work that passes. Find the signal that used to settle the question prematurely. Can it prompt the missing comparison instead? [Develop and try the new use of the sign](https://fpf.tools/C.45:4.3) where it will matter. [See how two readings change a handover](https://fpf.tools/C.44.RG:5.1).
+
+**When is another reading worth doing?** After one return the performer might have recovered the question but still be deriving the answer from the recent plan. On the next return find the passage or observation that warrants excluding the unexamined case. If it supplies no such ground, work out what must remain open. Compare the next decision with the one the recent plan would have licensed. A further reading might test the new inference against a qualification easily missed in the first passage. Go back as often as a specific unanswered question warrants and the other commitments allow. If the same conclusion keeps returning without new grounds, change what the performer has to compare, how the evidence is presented, who attempts the decision or what can proceed. Repeating a mistaken summary can strengthen the mistake.
+
+**If reliance cannot wait for a successful repair**, separate permission to explore from permission to rely. Have the authorised participant hold the dependent decision, or require an effective check of the missing premise before that use. Test how someone could still proceed without it, including through another route, and whether legitimate alternatives still work. Give back the decision when the grounds for doing so hold. You may have protected the result without restoring the original performer's choice.
+
+#### C.44.RG:4.5 - Decide who should notice and who can intervene
+
+If you can recognise the occasion yourself, put the source of the requirement where you will make the choice. If you keep omitting the occasion itself, arrange an independent way of encountering it. Another participant may see a change sooner or compare work across several contributors. Give that participant legitimate access to the grounds of the requirement and to evidence that could contradict your account. Try working out what both of you would miss if you relied on the same summary.
+
+[Divide the work of control](https://fpf.tools/C.43:4.1.5) when it helps. A planning layer can set the reference, limits and resources. A regulating layer can adjust the action while the plan remains in force. A quick intervention can keep a choice open for a slower reconsideration. The same person can perform both functions. Work out separately how often the situation can change, when evidence will be available and when action can take effect.
+
+A colleague may offer evidence, ask a question, advise a change, direct the work or have authority to withhold a particular use. Agree which, and how refusal, silence or conflicting advice will be handled. Match the help to the break you found. To preserve a first attempt, remember that even the timing of a question or the absence of an expected warning can suggest the answer. To secure the outcome, give the answer if authorised and needed. [Check what each participant still has to choose](https://fpf.tools/A.6.CO:4.5). [Try the offer before the analyst combines the records](https://fpf.tools/C.44.RG:5.2).
+
+Before using advice, check which decision it addressed and what has changed since. Did another participant already act? Did the interruption itself prevent an intended action from taking effect? Look at the work before repeating it. Establish receipt, the choice actually made and the effect separately. A control action can be prepared in advance and can fail. To say that feedback changed the work, show how information from the work entered a later choice and what depended on it.
+
+#### C.44.RG:4.6 - See what now governs the work
+
+Start where the old and the recovered grounds would support different decisions. Check the action, including what the performer actually stopped doing or kept open. If all available cases fit both rules, keep the result but qualify what you can say about the repair.
+
+For a stronger test, try **both directions**. Keep the familiar signal and change a condition that should change what the performer does. Then change the distracting signal while holding the grounds fixed. Look for appropriate revision in the first test and continued use of the grounds in the second. Different actions may serve the same requirement. An equally good alternative need not be resisted. Never fabricate a change of authority for live work. Use a separate exercise where needed.
+
+Return to the decisions that used the old grounds. Which conclusions, commitments or instructions now need reconsideration? Who could still act on a superseded result? Follow the correction through to their work. Check the work that had to wait, including any intended return. If an obligation remains, take the next available action, secure the occasion and means to resume, or take the unresolved choice to whoever can settle it. A list of unfinished business does none of these by itself.
+
+For a claim that the performer can now manage without the help, find a fresh choice that requires finding the relevant distinction again. Retain the ordinary information and means, withdraw the answer and the occasion supplied by the helper where it is permissible to do so, and examine the first attempt. For a claim across occasions or arrangements, [evaluate attentional reliability in work](https://fpf.tools/C.44.AR:4).
+
+### C.44.RG:5 - Archetypal Grounding
+
+#### C.44.RG:5.1 - Which dispatches may the new desk take over?
+
+A relief dispatcher has reached every driver on the handover list. The supervisor intends to release the old desk. But the duty is to cover **every active journey**. The list was prepared before the shift change. An extra journey may have started since. With or without that journey, the relief dispatcher can truthfully report “everyone reached”. Calling the listed drivers was useful in both cases.
+
+The first loss would come before anyone signs off. When the old desk disconnects it loses the only live display of departures since the list was prepared. “Remember to cover every journey” elicits agreement. The dispatcher plans another round of calls to the list. The supervisor keeps the desk connected for the overlap they have available.
+
+They go back to the handover agreement. The dispatcher now names the journeys, not the drivers, as the subject of the test. Yet the proposed count still comes from the calls. On the next reading they ask **what entitles the desk to count only those journeys?** The agreement puts the change of responsibility at a jointly confirmed time. The dispatch log, checked up to that time, supplies the missing comparison. They allocate starts after it to the new desk and agree who will handle a start in progress at the change. The dispatcher finds the extra journey, establishes contact and checks the new desk can act on the messages. The old desk can now disconnect. Had the overlap been insufficient, someone with the authority to extend cover or defer departures would have had to decide earlier.
+
+On a later handover the list has the same count but a different journey has replaced a cancellation. Does the dispatcher compare identities? On another, a late change of driver leaves responsibility for the same journey already confirmed. Does the desk check the relevant contact without needlessly repeating the entire handover? These tests distinguish using the grounds from copying the supervisor's last correction. Check the calls that waited during the overlap too.
+
+#### C.44.RG:5.2 - Can the finding still be issued?
+
+An analyst has been asked whether a change benefits each branch of a service. An assistant has repeatedly shown the analyst the correct question. The draft still treats a gain across the service as sufficient. Before the analyst combines the records, a colleague asks which calculation will distinguish a gain everywhere from a large gain in one branch and a loss in another. The analyst keeps the branch identifiers under the authorised handling rules and works out the separate comparisons. The colleague changed the occasion for looking. The analyst still had to choose the calculation.
+
+If only the aggregate may leave the data provider, asking the analyst to read the assignment again will not recover the information. Can the provider make the comparisons before aggregation and release just the permitted conclusions? If that too is excluded, withhold the branch claim. An authorised change asking only about the combined result would give a third answer. A delayed warning based on the earlier instruction could now derail the work.
+
+#### C.44.RG:5.3 - Will an early choice buy time?
+
+A dispatcher must reserve one of three vehicles before learning which of three sites will call. Two can reach the first site (A and B), two the second (B and C), and two the third (C and A). Whichever vehicle is reserved, one site is out of reach. No pair of sites reveals the difficulty. If the dispatcher can learn in time that the third site is closed, B can serve either remaining site. But can B wait at a common junction until the call comes, then arrive in time? If B has to turn off before the call, reserving B alone does not secure the service. Seek an earlier indication, another vehicle or a different promise.
+
+Suppose the third site will be marked closed on the dispatcher's display only between minutes two and three, if it closes at all. A choice has to be made at minute four. Checks at zero and four miss the distinction. A look at two and a half can reveal the closure in time if the dispatcher can still reserve and position B. If the two histories instead look identical right up to commitment, even continuous watching cannot reveal the closure. If a vehicle already reserved can reach any of the three sites on the eventual call, this distinction need not be watched for that decision.
+
+### C.44.RG:6 - Bias-Annotation
+
+The person who can interrupt the work can also impose the wrong interpretation. Give the performer a way to show a changed instruction, a better method or a cost borne by someone absent. Include people missing from the account of successful work. A prompt reply in a familiar vocabulary can conceal a difference in what counts as finished. Compare the choice actually made with the grounds that would warrant it. Carry this test across occupations only where you can establish the relevant grounds and effects there. A behavioural distinction does not establish a common mental mechanism in people and machines.
+
+### C.44.RG:7 - Conformance Checklist
+
+* What should someone still be able to do? Which instruction and changes warrant it now?
+* Where could the present work succeed while that use failed? What is the earliest consequential loss of choice?
+* Can the performer distinguish the cases and respond in time? While they cannot, what provision is justified across the remaining possibilities?
+* What did the help change, who was entitled to make that change and what could the performer still choose?
+* What happened where the two grounds matter differently? If claiming dependable use under change and distraction, how did the performer respond to each? What is still unknown?
+* Which affected results and other commitments did the participants secure, reopen or leave outstanding?
+
+### C.44.RG:8 - Common Anti-Patterns and How to Avoid Them
+
+| Temptation | What to do instead |
+|---|---|
+| Stop a promising detour because it looks different from the plan. | Ask what the result could settle and when the detour would first put another obligation beyond reach. |
+| Make a reminder more emphatic until the performer agrees. | Test what now permits the performer to proceed. Restore the missing distinction or change what can proceed. |
+| Rely on a message to prevent an action. | Check what can actually withhold that use and what happens if the message is late. |
+| Infer recovery from one right answer. | Try a new occasion without giving away the choice. Include a case in which the former correction would now be wrong. |
+
+### C.44.RG:9 - Consequences
+
+A small change at the point of choice can spare a large reinspection. Sometimes the most useful outcome is an early decision that a promise cannot be kept under the present conditions. Obtaining the evidence, preserving alternatives and interrupting a colleague all consume opportunities. Spend that effort where the difference could affect the work.
+
+### C.44.RG:10 - Architectural Rationale
+
+When the required and the substituted rules select the same action on every case seen, those actions cannot tell you which rule was used. Working back from the recipient supplies a reason to distinguish them. Working forward from what each participant can know and do tells you where that distinction can still have an effect. The two inquiries can meet at a choice to preserve information well before an error becomes visible. They also separate securing the outcome by other means from restoring the performer's own use of the requirement.
+
+### C.44.RG:11 - SoTA-Echoing
+
+**What can another reading repair?** [Duncan and colleagues on goal neglect](https://pubmed.ncbi.nlm.nih.gov/8660786/) found that people could recall requirements they failed to apply. Adopt the distinction in §4.3. Contrast [repetition within a prompt](https://arxiv.org/html/2512.14982v1) with [Liu and colleagues' return to a standard plan, §5.3.2](https://arxiv.org/html/2604.12147v3). Either can repeat the very omission at issue. In §4.4 go back beyond the plan and use the source to reconstruct a decision. Test that intervention separately. Neither study establishes a number of readings for this purpose or that repetition removes distracting material from consideration. When only the occasion has been missed, a cue to a checked plan can save reading time. When the plan omits a deciding condition, prefer the source comparison if it can still protect the choice. Allow for the delay and for a question that gives away a first attempt. Reconsider if the revised plan now preserves the disputed condition and when it applies, or if the source can no longer be consulted in time.
+
+**Who needs a model of what the performer is attending to?** [Webb and Graziano](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00500/full) propose an account of control using a simplified representation of attention. [Wilterson and Graziano](https://pmc.ncbi.nlm.nih.gov/articles/PMC8379943/) varied access to such information in a visual task. In §§4.1–3 adapt the engineering question: what choice could a model of the current selection predict that a description of the assignment could not? Test against a competing account. Neither the analogy nor a fluent report reveals the internal design of a conversational agent.
+
+**How much should a helper do?** [Wink, §§3–4](https://arxiv.org/html/2602.17037v2) prepares advice alongside ongoing work using actions and observations. Adopt the distinction between preparing it and getting it into the next decision. In [SWE-PRM, Tables 2–3](https://arxiv.org/html/2509.02360v2), detailed feedback from a strong helper outperformed prescribing the next step for one coding agent. Keep advice and direction as alternatives. [LivePlan, §§II–III](https://arxiv.org/html/2608.06701v1) and [Cadence, §§3–5](https://arxiv.org/html/2610.12269v1) also consider withholding a proposed action before execution. Adapt that option in §§4.2, 4.4–5 where a participant can actually prevent the use. A late message has no such power. These coding studies compare particular helpers, tasks and means of intervention. They do not settle the authority, timing or effect of an intervention in another workplace.
+
+### C.44.RG:12 - Relations
+
+* [C.44 §4.3](https://fpf.tools/C.44:4.3) distinguishes what to bring back. [C.44.BR §4](https://fpf.tools/C.44.BR:4) checks the work that could wait during a break.
+* [C.39.QR §4](https://fpf.tools/C.39.QR:4) takes a result back to the question that needs it. [C.45 §4](https://fpf.tools/C.45:4) develops a change in what the performer does with a sign.
+* [A.6.CO.FIX §4](https://fpf.tools/A.6.CO.FIX:4) addresses repair in cooperation. [C.44.AR §4](https://fpf.tools/C.44.AR:4) follows the same need through changes of support and responsibility.
+
+### C.44.RG:End
+
+## C.44.AR - Evaluate Attentional Reliability in Work
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Guidance within the stated applicability
+
+### C.44.AR:1 - Problem frame
+
+**Two services meet every commitment. One keeps rescuing its staff from mistakes. How could you tell which one, and would it matter?** Ask who still had to notice what mattered, on which occasions and with what help. Start from a need for the service before anyone selects what deserves a response. Look for a case that would never appear in a history of warnings.
+
+Use this method to decide what to entrust to an agent, how to equip the agent or how to improve an arrangement for directing attention. You need access to the demands of the work and some way of establishing what happened or trying the work. You can finish with a qualified comparison, a decision to retain or change the arrangement, or the particular observation still needed.
+
+Here **attentional reliability in work** names a family of claims about how dependably an agent in a role picks out what matters, keeps it effective in successive choices, changes focus when warranted and returns in time. The scope includes the means available to the agent. A service jointly provided by several participants calls for a claim of its own. Neither time spent concentrating nor consistency of a test score expresses the whole quality.
+
+If someone needs help **now**, [protect the decision](https://fpf.tools/C.44.RG:4) first. If one reading under known conditions settles the practical question, [use that reading](https://fpf.tools/C.25:4.1). Do not turn a local improvement into a general test of a person.
+
+### C.44.AR:2 - Problem
+
+More correct decisions per attempt can result from transferring the hardest choices to somebody else. Fewer corrections can mean that the work improved, that the observer stopped noticing or that a change made the need invisible. How can we assess the capability we will actually rely on when the improvement itself changes the opportunities to exercise it?
+
+### C.44.AR:3 - Forces
+
+* Keeping an intention in force and abandoning it on a valid change can demand opposite responses to the same signal.
+* An observer can rescue a decision by calling attention to it. Doing so can remove the only chance to learn whether the performer would notice.
+* Early detection makes short lapses visible. A team that detects more may appear to lose its way more often.
+* Extra protection of one undertaking can consume the attention needed to honour another. Low cost per correction can hide a costly watch.
+
+### C.44.AR:4 - Solution
+
+#### C.44.AR:4.1 - Decide what you may have to rely on
+
+Start with a change you might make. Who would have to do what afterwards? Which provision could disappear or become unavailable? Which result or freedom of action must not be lost in exchange for a gain? Work back to a choice at which a difference in what someone singles out could affect that use. What would let the performer recognise the occasion and what would justify the response?
+
+Keep three questions separate.
+
+* What did the agent select and use **with the stated means**? A person can make an independent selection while consulting an available source. Did they have to recognise when to consult it?
+* What did the participants **secure together**, including by removing a need for individual selection?
+* Can this performer do it **under changed support**, or do it on new work without help they formerly needed? Give that question its own trial.
+
+Identify the bearer for each claim independently of its score. For an agent give the particular agent, role and operating conditions. For a joint result identify the service system, including who can affect the choice, through which means and under which arrangements. If you are choosing an architecture, vary a provision you could actually change. If you are assessing learning, keep the difference between skill and a change of equipment open until you have compared them.
+
+**Which properties could still change the decision?** Take the best result you already know. Could a performer earn it by persevering when a switch was required? By switching on every interruption? By correcting the work after its first use? With a colleague deciding when to look? With losses elsewhere? For each live possibility keep a separate question. Drop a distinction if neither answer could change the use. This derives the dimensions of a [quality claim](https://fpf.tools/C.25:4.2) rather than imposing a common grade.
+
+#### C.44.AR:4.2 - Recover the opportunities before counting the responses
+
+Start far enough back that you can identify the demands **before the arrangements you compare make different selections**. Use requests, commitments, changes in the subject of the work or a separately constructed set of trials. Include the continuing obligations that would require a response even if nobody sent a message. Establish what belongs in the set independently of a report, intervention, answer or successful end. Look for an excluded case by going back from an affected recipient to what they were relying on.
+
+For each demand find out where a choice could preserve or lose the needed result. The [first consequential choice](https://fpf.tools/C.44.RG:4.1) is a good place to start. Find the information that could make a difference, when it becomes available to each participant and the time by which a choice could still have its effect. Use the time of use or loss of an option when clock time is inappropriate. Work out whether the occasion calls for **holding** the current grounds despite a distraction or **switching** because a genuine change requires a different choice. A return to displaced work can require its own recognition. Split successive occasions if the proper response changes. Establish these judgements from the governing work and the conditions at the time, not from agreement with the answer being assessed.
+
+Follow each demand through each arrangement. Which choices remain with the same performer, which have moved or disappeared, and which arise only now? Trace new ones back to the affected use. A choice eliminated through effective prevention can count in favour of the service. A choice made impossible without securing the service cannot. If nobody could know in time, examine the arrangement before blaming the performer. A demand validly withdrawn before it came due is different from one left unserved. Check the withdrawal itself if responding to it was part of the job.
+
+Keep the original demand as the unit for comparing service. For the agent, keep the **opportunity to choose**: a particular occasion, a decision the agent could still make and the conditions under which it could matter. If the claim requires a succession of choices, keep the succession with its initiating demand. A dozen reports on one decision do not give a dozen opportunities. A single response can discharge several demands if their conditions really are all met. Shared causes matter when generalising from them. [Try changing only what the dispatcher knows before choosing](https://fpf.tools/C.44.AR:5.1).
+
+#### C.44.AR:4.3 - Establish what happened to the choice
+
+Look first at what the performer selected **before directed help**. What justified using it rather than the plausible substitute? A decision on which both rules agree can be evidence of a useful action without telling you which grounds the performer used. Find a choice on which the rules part company. For a planned trial [vary the relevant condition and the distraction separately](https://fpf.tools/C.44.RG:4.6). If several actions are acceptable, judge whether the performer protected the required possibilities and used adequate grounds. Do not deduct for departing from the evaluator's plan.
+
+Distinguish access to ordinary tools, help the agent elected to seek, a cue that selected the occasion, advice that supplied the distinction, a supplied answer and substitution of another decision maker. For a claim about choosing to seek help, using help well can be the success. For a claim about noticing without it, an assigned prompt, its timing or even informative silence can destroy the trial. State whose unaided choice if any was still observable. Do not withdraw required protection to obtain a reading.
+
+**Who brought the work back?** Date the first supported departure from the governing grounds, discovery of it, any intervention, the first subsequent choice on adequate grounds and the effect on the work. Use ranges if those are all you know. Look for one of these histories:
+
+* the grounds held through the required choices;
+* they ceased to govern and the performer re-established them, independently or with the particular help observed;
+* another participant secured the result without returning the choice;
+* the decision or the effect came too late, failed or is still pending.
+
+A return and a late effect can both have happened. Do not erase the departure, and do not turn detection into its time of onset. A run of bad choices can reflect one continuing lapse or separate losses. Count episodes only where you can establish the connection. If the evidence starts with an alarm, look for earlier unannounced occasions. A missed observation leaves the history open. The same is true if the act of measuring could have supplied the answer.
+
+For a helper follow the decision to intervene or refrain, whether the information was still current at receipt and what the performer used. Include relevant occasions when no help arrived and interruptions that served no need. Compare with what the helper could reasonably know then. A welcome answer after a cue does not establish that the cue was needed.
+
+#### C.44.AR:4.4 - Compose the claim and its measures
+
+Use one [Q-Bundle](https://fpf.tools/C.25:4.2) for **one** such quality claim about **one** bearer. Build it in the judgement the recipient will use.
+
+* **Name** the quality family, attentional reliability in work, and identify the **QualityBearer** from §4.1.
+* Give the **ClaimScope** as the set of contextual slices for which you claim the result. For a capability specify the **WorkScope** where you can evaluate delivery. Consider kinds of demand and change, competing work, access, equipment and help. Identify any parts of the intended use still untried.
+* Set the **QualificationWindow**. From what occasion, for how long or over which sequence must this hold? Which changes to the work, performer or support call for a new judgement?
+* Where required, identify **Mechanisms** and **Status** separately. Is the means of withholding a decision in place? Is the delegate authorised for this work? Do not trade either requirement for a high measured rate.
+* For **Evidence** give the grounds for inclusion and classification, observations of first attempts, assistance, effects and other work, and the grounds for applying them to this scope. Keep the order of events and the versions of the instructions they concern. A later accurate reconstruction need not describe what anybody knew at the time.
+
+**Measures[CHR].** Select characteristics that distinguish the outcomes you found in §4.1. Bind each to one scale, observation operation and judgement rule. Here is a space of choices. Use the parts that your decision needs.
+
+| What might change? | How to obtain a value | What must travel with it? |
+|---|---|---|
+| Independent selection | Classify the first choice as adequate or inadequate on the evidence in §4.3. Count adequate choices among genuinely available independent trials, separately for holding and switching. | Counts of eligible occasions, opportunities actually left to the agent, unknowns and kinds of assistance. Show coverage of the original demands. |
+| Retention through work | For each required sequence test **every** designated choice up to the next warranted change. Count sequences with uninterrupted use of the grounds. | Sequence length, exposure to competing demands and which positions were observable. One recovered lapse breaks uninterrupted retention. |
+| Return | Among established departures count timely returns, separating own recovery and each kind of help. Distinguish timely effect from timely choice. | How departures were found, including unresolved ones, and which lost opportunities could no longer be rescued. No departure gives no trial of return. |
+| Time available and time used | Measure elapsed time to detection, renewed choice and effect from the specified events on a common clock. Compare the effect with the operative boundary, respecting a strict deadline. | Units, uncertainty and cases still open at the end of observation. If only order is known, compare before or after, not elapsed time. |
+| Protection of other work | Classify the competing obligations affected by each choice and check whether each still obtained its required effect in time. | Which resource or absence they shared. Check delayed effects as well as displaced starts. |
+| Reliance on help and burden | Count choices by kind of help, interventions arriving too late, avoidable interruptions and demands without timely help when required. Measure participant time, elapsed delay, retries and resource consumption separately. | Rules for need and avoidability, unseen cases, costs of watching when silent, work displaced and a common period or workload. Include the cost of maintaining the arrangement. |
+
+Kinds of help and response are nominal distinctions. Count occurrences in a defined set, without averaging category codes. Counts have units of the specified events; a fraction is a dimensionless proportion for a named nonempty population. For missing evidence distinguish unknown membership, a known opportunity with unknown outcome and no opportunity. Give the numerator and denominator. A fraction among observed attempts alone describes only those attempts. Compare durations in common units, and combine costs only under an explicit conversion and accounting boundary. Shared elapsed time is not the sum of participants' times.
+
+#### C.44.AR:4.5 - Judge the combination on the same work
+
+Derive the rule from what the recipient may rely on. Work out what would fail if you relaxed one condition while the others held. Keep each indispensable condition. Where a loss can be made good, identify by what, for whom and by when. When a rule is being proposed, distinguish it from an accepted commitment.
+
+For a **joint service** requiring a warranted response, timely effect, proper authority and preservation of competing work, check the conjunction on the **same demand**, with each condition on the response it concerns. If one of several responses may suffice, test each candidate as a whole. For **independent performance** also require that the performer made the relevant selection before directed help. For **retention** require the promised sequence. Where an arrangement never leaves the performer that choice, you know it did not deliver an independent performance on that demand. You do not know how the performer would have done given the choice.
+
+Keep a failure on a required part even when another part is unknown. Otherwise, missing evidence on a required part leaves the combination unresolved. With N known eligible cases, S established successes and U unresolved outcomes, actual successes lie between S and S + U. Divide both ends by N only for nonempty sets. These limits concern missing outcomes, not sampling error. Narrow them with known dependencies. With only separate totals, [bound the overlap](https://fpf.tools/C.25:19.3) before claiming joint success. With an unknown population, qualify the population first or restrict the conclusion to the identified cases. A rule requiring demonstrated success can deny permission even though actual failure remains unestablished. [Check the two exceptions in the editorial trial](https://fpf.tools/C.44.AR:5.2).
+
+#### C.44.AR:4.6 - Choose an improvement and try to defeat it
+
+Put the unresolved or unacceptable result back beside the choices that produced it. Find a provision you could change where the distinction first ceased to matter. If help is late, could earlier preparation protect the choice? If attention is captured by an irrelevant change, can you make its bearing easier to judge? If the opportunity never arose, ask whether changing access or responsibility would matter more than practising the response. Compare leaving the work alone.
+
+**Choose which effect you want to know.** For the effect of one intervention, start from comparable occasions before it arrives and vary that assistance where permissible. To compare whole arrangements, start before their first difference, include all original demands and follow the opportunities each creates. The later occasions can depend on earlier help. Do not carry the later inputs of one history unchanged into the other unless that independence is warranted. For learning, try different work later, under the support conditions to which you want to transfer the conclusion.
+
+Try the same demand mix under comparable conditions or show the consequences for each mix separately. Include easy work, warranted changes, plausible distractions, silence, obsolete advice, competing claims on time and help that can fail. Choose cases that could disprove the proposed advantage. Protect a fresh first attempt from previously disclosed answers. Vary order, balance prior practice or use independent comparable performers where carryover would settle the result. Check whether the observations themselves alter what gets noticed.
+
+Apply the mandatory conditions first. Compare remaining gains and burdens under the agreed priorities. If one arrangement improves holding and harms switching, keep the trade-off visible. Neither a tie nor a general preference follows. If an unknown could reverse the decision, seek the least costly observation that settles it or limit reliance accordingly. A change can improve the service while leaving individual learning unresolved.
+
+Use the change within its demonstrated limits. Check for loss of the benefit on fresh work and for new burdens, especially where reliance on the helper has grown. Restore the previous provision or suspend the affected use if a required protection fails. When the change alters who decides, revisit §4.2 before interpreting the next reading.
+
+### C.44.AR:5 - Archetypal Grounding
+
+#### C.44.AR:5.1 - Can the colleague cover another desk?
+
+A desk must notify a driver of a destination change before departure and avoid sending drivers to a new address on the strength of an unconfirmed suggestion. An authorised colleague can make or withhold the call. The manager wants to free the colleague for other work during the overlap of two shifts.
+
+An evaluator prepares ten incoming changes for each of two rehearsals, without revealing their order or mix to the dispatchers. The log identifies each request before anyone selects it for attention. Eight leave the instruction in force. Two replace it. Each needs one initial decision, then a check at departure. The desk may handle a journey only if both decisions are warranted, the correct destination is confirmed in time, authority is respected and the other journeys still have cover. That is the joint service claim for this desk, staffing and overlap. Check it against the log, dated instructions, recorded decisions, driver confirmations and duty roster.
+
+In the first rehearsal the dispatcher recognises all ten initial occasions without directed help, uses the right grounds at both decisions and secures all ten results. In the second the first eight requests leave the instruction in force. The dispatcher has the log and no advice or access to the colleague's reactions. The evaluator records the eight correct first decisions before the colleague joins the exercise. Two replacements then arrive. The colleague picks out both and tells the dispatcher which journeys have changed before the dispatcher sees those requests. The dispatcher makes the right calls. Both checks on each journey succeed, cover holds and nobody acts outside their authority.
+
+The desk obtains ten of ten in both rehearsals. The second dispatcher has eight successful independent initial selections in eight opportunities, covering eight of ten demands. On actual replacements the comparison is two of two against **no independent trial**. The colleague supplied the missing selection on two occasions. The second dispatcher did not fail two attempts. Even perfect execution of all ten calls cannot establish readiness to work without that help.
+
+Now keep the requests and the calls, but let the colleague give the dispatcher a known **complete** list of replacements before any decisions. That list gives away the answer for each journey left off it too. There are no independent first selections to assess. If we know only that the colleague named the two replacements, find out when and what the dispatcher knew about completeness. Do not infer eight independent trials from eight correct calls.
+
+Here is the separate **attentional reliability in work** claim the manager needs about the second dispatcher. Its bearer is that dispatcher in the handover role. The claim concerns shifts with the rehearsed mix, access to the dispatch log, ordinary duties and no colleague selecting changes. Evaluate delivery on handovers exposing the dispatcher to both kinds of change, including a replacement during another call. Qualify for the full overlap, from receipt through departure, with requalification on a change of access or duties. Log access and the dispatcher's authority are prerequisites. Require independent selection and retention on every designated journey, with no missed departure or uncovered concurrent journey. Use the same evidence plus first choices made before any cue. The counts under the assisted arrangement leave the proposed claim open. Keep cover. Try new cases with the colleague able to protect the work without identifying the changes before the first attempt. Check whether that protection itself gives anything away.
+
+Suppose instead that the dispatcher first missed both changes and then made the corrections after advice. The service might still satisfy a rule that allowed correction before departure. It would fail the rule above requiring both choices to be warranted. Now two independent first attempts are known failures and two timely returns with advice can be observed. A help policy evaluated only on final arrivals would merge three different histories.
+
+#### C.44.AR:5.2 - Did the revised brief make an analyst more dependable?
+
+Two forms of a brief are tried on separate comparable exercises. An analyst must decide whether to retain a conclusion or reopen it on new evidence. The commissioning editor supplies eight occasions where the challenge is irrelevant and two where it defeats a premise. In each exercise the analyst gets all ten choices before any advice. The evaluator checks the ground used in the first decision against the original evidence, keeping the challenged assertion fixed.
+
+With the first form the analyst holds on four of eight occasions and reopens on both warranted changes. With the second, the analyst holds on all eight and never reopens. The total rises from six to eight. If the editor requires both defeats to be caught, the second form is inadmissible. Without that requirement or another rule for trading the two changes, neither profile dominates. The totals alone justify neither a learning claim nor a preference for the second form.
+
+An editor adds a question about the challenged premise. On ten new exercises, nine timely judgements and nine justified decisions are reported. For a requirement of nine **timely and justified** decisions the joint count could be eight or nine. Obtain the two exceptions. If they are different, the change misses the requirement. If they coincide, it meets that numerical test. To decide whether to remove the editor's question, the next exercise must also test who recognises when to ask it.
+
+### C.44.AR:6 - Bias-Annotation
+
+A service that logs its own alarms can miss the people it never serves. Obtain the starting population from the receiving work. Protect the people assessed against judgements drawn from choices they were never allowed to make. Include burdens shifted to helpers and to commitments without a vocal advocate. Compare the grounds for selection in the practice being assessed, allowing several valid responses and different ways of expressing them. Both a person and a machine can be tested for a change in what they use. This does not transfer a claim about how either acquires a skill.
+
+### C.44.AR:7 - Conformance Checklist
+
+* What decision will use this claim, about which bearer, with what equipment and assistance, over which work and period?
+* Which needs and opportunities can you find independently of the responses? How did their distribution change?
+* What evidence distinguishes holding, warranted switching, departure, return and substitution? Which opportunities never became independent trials?
+* How is each value obtained? Which conditions have to hold together, and what can unknowns still change?
+* What did the other work cost or lose? Which comparisons support changing help, changing the arrangement or claiming transfer?
+* What fresh observation could reverse the decision?
+
+### C.44.AR:8 - Common Anti-Patterns and How to Avoid Them
+
+| Temptation | What to check |
+|---|---|
+| Use the proportion of alerts acted on. | Who detected the need? Which necessary actions had no alert? Which alerts called for no action? |
+| Count a rescue as uninterrupted retention. | Compare what the performer first used with what the recipient finally obtained. |
+| Celebrate fewer errors among the remaining choices. | Find the previous choices in the new allocation. Include the effort of selecting them. |
+| Treat a quiet watch as free. | Count the work of looking and the decisions it prevented the helper from making elsewhere. |
+| Certify a new setting on the cases used to design it. | Try different cases with a real opportunity to reject what worked before. |
+
+### C.44.AR:9 - Consequences
+
+A team can decide to keep a useful assistant without claiming that the recipient has learned to work alone. It can also stop an expensive watch when the work itself supplies the needed distinction. Reconstructing every history can cost more than resolving the decision. Where the available bounds settle it, spend the next observation on what could change the improvement.
+
+### C.44.AR:10 - Architectural Rationale
+
+Assistance can change both the response and who ever faces the question. The demand that predates the selection lets us compare services. The opportunity still available to the agent lets us examine a capability. Connecting them through the actual choices supports a joint test without merging the bearers. Keeping the change of grounds separate from resistance to distraction prevents a policy of always persisting from passing as good control of attention.
+
+### C.44.AR:11 - SoTA-Echoing
+
+**What would a trial of a timely reminder miss?** [Nahum-Shani and colleagues on just-in-time adaptive interventions](https://pmc.ncbi.nlm.nih.gov/articles/PMC5364076/) distinguish decision points, receptivity to support, intervention options and near-term outcomes. Adapt that separation in §§4.2–3. Retain demands for which a decision was never offered. [Wu and colleagues, Table 2](https://arxiv.org/html/2607.08716v1) compare forced and selective reminders. [C.44 §5.4](https://fpf.tools/C.44:5.4) shows why weighting matters. In §4.5 keep successes tied to the same need even when separate averages are available. For a changed allocation, neither weighting of the old attempts recovers choices the helper has taken over. In §§4.2 and 4.5 accept the cost of tracing demands to subsequent choices when changed allocation could reverse the decision. If equal opportunities have been established independently and the existing bounds settle the question, stop there. Reconstruct the comparison if the new form of help changes which demands arise or the original source ceases to reveal them.
+
+**Which result counts as recovery?** [Wink, §4](https://arxiv.org/html/2602.17037v2) distinguishes judgements of recovery following intervention from comparisons of sessions under different policies. Retain both questions. In §4.3 add the first attempt, the next effective choice and the work displaced. A judgement on selected interventions cannot establish independent retention or the effect of a policy on all demands.
+
+**Should we watch more often or improve the advice?** [Learning to Steer LLM Agents and Multi-Agent Systems, §3](https://arxiv.org/html/2610.22316v1) separates deciding on an intervention from producing it. Adapt the comparison to test each choice as well as their combination. [Cadence, §§3–5](https://arxiv.org/html/2610.12269v1), reports different directions of change in token consumption for different coding agents. [SWE-PRM, Tables 2–3](https://arxiv.org/html/2509.02360v2), makes the cost of strong assistance material to the comparison. In §§4.4–6 test the whole provision against a simpler arrangement, including a more capable single performer where feasible. The reported costs do not supply prices or expected savings for a different workload.
+
+### C.44.AR:12 - Relations
+
+* [C.44 §4](https://fpf.tools/C.44:4) develops the arrangements to try. [C.44.RG §4](https://fpf.tools/C.44.RG:4) restores the use of a requirement during the work.
+* [C.32.ACS §4](https://fpf.tools/C.32.ACS:4) selects characteristics for improvement. [C.32.ACE §4](https://fpf.tools/C.32.ACE:4) constructs an evaluation programme. [C.25 §4.4](https://fpf.tools/C.25:4.4) governs the combined decision.
+* [A.6.CO.RE §4](https://fpf.tools/A.6.CO.RE:4) examines a change in who supplies a contribution. [C.46 §4.2](https://fpf.tools/C.46:4.2) guides comparison from before the alternatives diverge. [SYSE.46 §4.2](https://fpf.tools/SYSE.46:4.2) develops representative contrasts for trials.
+
+### C.44.AR:End
+
 ## C.45 - Design How Signs Guide Thought and Action
 
 > **Type:** Method pattern
@@ -112641,6 +113007,8 @@ Consider [each permission separately and the combinations people could use](http
 - If the agent seeks the right evidence but cannot reach it, arrange legitimate access. If they have the evidence but cannot act, address skill, authority, resources or the proposed action. If they disagree about the purpose, settle that difference with them. A more compelling sign may be the wrong intervention.
 
 Where do the familiar reading and a workable alternative still lead to the same move, early enough for a reply to matter? If there is a last such occasion, try it before committing to earlier help that could take over part of the choice. Bring the relevant consequence or a person who can challenge the choice into that move. If the familiar reading lets the agent stop before encountering that consequence, change what counts as finishing ([§5.2](https://fpf.tools/C.45:5.2)). If there is no shared start, arrange encounters with the same work whose consequences the participants can compare. If this is impossible in time, change the preparation or leave the unsupported promise open.
+
+**Did the sign become permission to stop?** Keep the sign and vary a premise on which permission depends. Would the performer now seek other evidence or withhold the conclusion? Then vary the sign without changing the grounds. If the familiar answer persists in the first comparison or changes without grounds in the second, try [reconstructing the choice from its purpose](https://fpf.tools/C.44.RG:4.4). A second reading can help if it supplies a missing comparison. Repeating the recent interpretation can reinforce the early stop.
 
 **What would a practitioner notice without being told the answer?** Separate the feature they pick out, what they count it as and how they put it alongside other evidence. Which difference still visible in the material disappears under the professional classification? Try making the feature salient, changing the classification or rearranging the material for direct comparison. Which step does the recipient now perform? Compare what has to be remembered, the time to decide and the errors that remain. Can the worker rearrange the material for the comparison and put it back? A physical change may simplify a judgement, alter the outcome directly, or do both. Test the judgement on an occasion when the person still has to choose.
 
