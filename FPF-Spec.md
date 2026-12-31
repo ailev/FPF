@@ -476,6 +476,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.44.BR | **Decide What Can Wait Until You Return** | Stable | Which jobs can we leave together? What must someone do first? How long can I be away? At what point could I switch without losing too much of the work? | Uses C.44, C.27.RTA and C.26.3.OR. Coordinates with A.15.7 and A.15.10. |
 | C.45 | **Design How Signs Guide Thought and Action** | Stable | Follow a reading to the evidence it lets an agent encounter or miss. Design the sign, preparation and reply so the agent can still revise the choice. What must remain possible after any choice left to the recipient (§4.2)? *Queries:* "What work does this term suggest?", "We noticed something. How can we learn to spot it?", "Why did the method stop working without my partner?", "When should I leave something unsaid (§4.5)?", "Would the timing of my help already give away the answer (§4.6)?" *Keywords:* neurosemiotic programming, NSP, gesture, cue, early indication, convention, system levels, scales, multimodal agents. | Uses C.43 and C.32.LCA for timely choice, C.44 for cues and C.39 for the recipient's part. Coordinates with A.16.1, A.15.11, A.6.3.RT.OE and F.18. |
 | C.46 | **Choose and Revise Help by What It Makes Possible** | Stable | Choose what help to take from the options still open now. To decide what to offer, compare alternatives from just before they could first differ. *Queries:* "Should I take the rest of this help?", "Can we drop the first consultation?", "Who no longer shows up in our results?", "How would I know to ask?", "Can I change the terms before I commit (§4.6)?" | Uses C.38 and C.32.MWA.PP for alternatives, C.43 for timely choice and C.28 for causal claims. |
+| C.47 | **Explain a Mathematical Method in Natural Language** | Stable | How can I put a mathematical argument into ordinary words without losing the method? Match the mathematical step to the work it enables. Recover the choices behind a predicate or a quantifier. State what the proof assumes. When readers must establish a premise or find an input, show how. Decide when to keep a formula, give a procedure or teach the way of reasoning. | Uses C.29 for modelling, C.39.PAR for changes of paradigm and A.6.3.RT.OE.LR for recovering the argument and deriving what the reader needs to know. |
 | C.36.P | **Clarify Cultural-Evolution Wording for a Claim or Action** | Stable | Use when culture, style, tradition, genre, scene, practice, technique, platform, regime, attractor or developmental-machinery wording hides an object, relation or claim needed to understand a claim or decide what to do. State what the expression means here, then use C.36 for a cultural-evolution case or the pattern governing the recovered claim. Generic development, evolution or lineage ambiguity uses E.10.DEV first. | **Builds on:** E.10, E.10.ARCH, E.10.DEV, C.36, F.17, F.18, F.9. **Coordinates with:** E.10.MOVE, A.3.1, A.3.2, A.15, C.18, C.19, G.5, G.11. |
 | C.36.RP | **Sustain and Renew Shared Ways of Working** | Stable | When participants, tools or questions change or a discovery should spread, locate what is missing. Arrange access, acquisition or redistribution of the method. Carry through to actual use when commissioned. Otherwise give the proposal and remaining work. *Queries:* "Who can apply or adapt this method when the device or question changes?", "Which understanding must remain with its receiver?", "How can a discovery become usable by other agents?", "Who needs help now for the work to continue later (§4.6)?", "Will the new users be able to teach their successors?", "Who will find the next piece of work when the original host leaves (§4.6.1)?" | **Specializes:** C.36. **Uses:** E.23.CAE and E.23.CDI for capability questions, B.5.RC, B.5.RA and B.5.MPC for reasoning, and C.40 for further variations, C.18 for retaining possibilities and C.19 for exploration over a live search pool. |
 | C.36.MC | **Qualify and Develop a Method Culture** | Stable | What did participants in a population invent, receive, retain, use or change? Which choices did the teacher supply? For a capability to be developed, connect the available account and support to the decisions recipients need to make. | C.36 and C.36.RP; C.20 only for a Discipline claim; A.6.RCD; A.3.1 and A.15.1 for admitted Method enactment; capability-development suppliers. |
@@ -959,7 +960,7 @@ Use [C.39.QR](#c39qr---return-results-to-the-original-question) to choose what t
 - **Situation:** A working question needs a mathematical construction, or a proposed representation may omit something that changes the answer.
 - **Question:** What do you want to know or make possible? Would two jobs that look alike on paper call for different work? When you combine models, which results must you connect and what has to hold for them to apply together? See `C.37.MM:4.1`.
 - **First useful result or blocker:** A calculation, bound, construction, obstruction or distinguishing observation, with its interpretation; alternatively, the missing relation or operation.
-- **Start with:** `C.29:4.1`. The definitions and premises may settle a purely mathematical question. For an application, trace the result you want back to something you can observe, calculate or change. Follow how you could use it to obtain the result and try expressing that dependence. If using a proposed answer requires looking something up, hold the answer fixed and try varying what you found within the limits of the task. Trace the effect on the next operation and include any dependence that matters there. Show what the quantities and operations represent there and which ones you introduced only to do the calculation. To uncover a missing distinction, try changing the work in a way the representation would not show. Reconsider the representation if the answer, the grounds or a choice you need could change. For help in finding a mathematical construction see `C.29:4.2b`. Use an adequate local equation or algorithm directly when no representation question remains. When the text lets you check an answer but you need a way to find one, see `A.6.3.RT.OE.LR:4.4.1` for the change in reasoning and `A.6.3.RT.OE.LR:4.5.1` for what the explanation assumes you can already do.
+- **Start with:** `C.29:4.1`. The definitions and premises may settle a purely mathematical question. For an application, trace the result you want back to something you can observe, calculate or change. Follow how you could use it to obtain the result and try expressing that dependence. If using a proposed answer requires looking something up, hold the answer fixed and try varying what you found within the limits of the task. Trace the effect on the next operation and include any dependence that matters there. Show what the quantities and operations represent there and which ones you introduced only to do the calculation. To uncover a missing distinction, try changing the work in a way the representation would not show. Reconsider the representation if the answer, the grounds or a choice you need could change. For help in finding a mathematical construction see `C.29:4.2b`. Use an adequate local equation or algorithm directly when no representation question remains. To explain a mathematical method in natural language, start with `C.47`. When the text lets you check an answer but you need a way to find one, see `A.6.3.RT.OE.LR:4.4.1` for the change in reasoning and `A.6.3.RT.OE.LR:4.5.1` for what the explanation assumes you can already do.
 - **Stop or return:** Stop when the consequence answers the present use. Return when a changed assumption, lost distinction or execution condition could change the answer or its justification. Validate correspondence to a phenomenon when the intended reliance requires it under `C.29:4.5a`.
 
 Use a known sufficient method directly. To combine contributions within one Suite, consult its Reference. For connections across Suites or standalone DPFs see Library.Reference. Suite Reference authors use `E.11.DSG`. For framework publication use `E.11.PFP`. Use `A.15.6` when *project*, *process*, or *case* hides the subject, `A.1.1` for model-use organization, `C.22.PFR` for an actual-problem claim, and `A.6.REL` for an obtaining relation.
@@ -23655,7 +23656,7 @@ Use this when **someone can recover the structure and the answer yet miss how to
 
 As the author, give the next person a way to recover the reasoning with the choices that still belong to them. As the interpreter, work out what the account lets you reconstruct, which turns remain open and what would settle them. An account can leave several sound approaches open on purpose.
 
-Perhaps you can check an answer against a formula but cannot yet produce one. Or what sounds like an instruction tells you only what to assume. In either case, [follow the step from the practice into the formal expression and back](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). You may have to devise a way to carry it out. If you are writing about that translation, the reader needs to see how you made it. To [derive what a reader needs to know](https://fpf.tools/A.6.3.RT.OE.LR:4.5.1), start from the inference or action you plan to teach.
+Perhaps you can check an answer against a formula but cannot yet produce one. Or what sounds like an instruction tells you only what to assume. In either case, [follow the step from the practice into the formal expression and back](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). You may have to devise a way to carry it out. To [explain a mathematical method in natural language](https://fpf.tools/C.47), start with the choices you had to make in that translation. To [derive what a reader needs to know](https://fpf.tools/A.6.3.RT.OE.LR:4.5.1), start from the inference or action you plan to teach.
 
 If the job just needs a usable arrangement for a known operation, use [A.6.3.RT.OE](https://fpf.tools/A.6.3.RT.OE:4). If the problem arises even without an expression, [find your position in the reasoning](https://fpf.tools/C.39.SC:4). To establish whether an argument warrants the conclusion use [B.5.RA](https://fpf.tools/B.5.RA:4). A faithful account can disclose a mistake.
 
@@ -23729,6 +23730,8 @@ Say which result carries over, where the new operation starts, why it is availab
 ##### A.6.3.RT.OE.LR:4.4.1 - How do I formalize an argument and get a usable method back?
 
 *What do I need to work out? → What has someone already worked out for me? → Which operation will the formal expression let me perform? → What did I have to decide to write it? → How will the next person make that decision and use the result?*
+
+[For the short method of writing the explanation, start with C.47](https://fpf.tools/C.47). Here we work out how to choose the mathematical objects, derive a procedure and check what the change of reasoning preserves.
 
 **Translate the thinking as well as the words.** A mathematician can read “take a condition you need to preserve” as the start of an argument about a given property. An engineer can read it as an instruction to discover what must keep working through a change. To ask whether an explanation teaches either step, study what the author put into words and what a reader can do with those words. Continuing the proof or redesigning the equipment can leave that question unanswered.
 
@@ -78893,7 +78896,7 @@ For each available instruction, follow preparation, execution and readout in eac
 
 For a finite nonempty set of prerequisites that stay available, the last to become ready determines the first possible start if they suffice together. If a prerequisite can lapse, find the start times that would keep it available for as long as needed. Do this for each prerequisite and take the times common to all. If none remain, the proposed start conditions cannot be met together. Otherwise check whether there is a first such time and whether work would actually start then (E.7 §4.1). See §7.6 for a transfer between practices.
 
-To teach this transfer, show how you found the relation in the first practice and how to look for it or bring it about in another. If an explanation in words requires the reader to reconstruct a formula, supply its interpretation and show how to use it, or teach the reasoning directly in the practice ([A.6.3.RT.OE.LR §4.4.1](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1)). The same marks can have different uses. Different constructions can serve the same purpose.
+To teach the transfer between practices, show how you found the relation in the first practice and how to look for it or bring it about in another. [C.47](https://fpf.tools/C.47) shows how to explain that reasoning in ordinary language. If an explanation in words requires the reader to reconstruct a formula, supply its interpretation and show how to use it, or teach the reasoning directly in the practice ([A.6.3.RT.OE.LR §4.4.1](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1)). The same marks can have different uses. Different constructions can serve the same purpose.
 
 #### C.29:4.2 - Mathematical Lens Use Principle
 
@@ -98572,7 +98575,7 @@ To put the change into effect, trace each step to what the person or device must
 
 Trace each approach to the first commitment that would rule out the other finish. Stop just before that commitment. Try bringing forward just the part of the later work that would [reveal the difference](https://fpf.tools/C.39.INV:4.3.1). You may be able to make **one unfinished result** that lets you discover which finish you need. For each possible answer, check that you can still finish in the time and with the means left. Allow for getting no answer if that can happen.
 
-**Did I change paradigm?** Predict where your next attempt would first differ. Vary the task with the same tools, then the tools on the same task. Try the old approach with the new notation too. If you formalized a method or put a formula into words, [separate changes to the rules of expression, the model and the way of reasoning](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Look across tasks for a change in the questions you raise, how you generate proposals or what earns your acceptance.
+**Did I change paradigm?** Predict where your next attempt would first differ. Vary the task with the same tools, then the tools on the same task. Try the old approach with the new notation too. If you formalized a method or put a formula into words, [separate changes to the rules of expression, the model and the way of reasoning](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). For the return to the reader, [derive the instructions from the choices the reader still has to make](https://fpf.tools/C.47:4.3). Look across tasks for a change in the questions you raise, how you generate proposals or what earns your acceptance.
 
 To assess your own invention, [keep the first attempt](https://fpf.tools/C.39:4.3.4.10) before seeing the proposed change. Leave the question open too if finding it is part of the work. Recover what you had already seen, including hints in the choice of material. Distinguish noticing a difference, devising a comparison and actually making it. If the record starts with the answer, leave its origin open.
 
@@ -113010,6 +113013,116 @@ Start with existing records you may use, unless that would risk losing evidence 
 
 ### C.46:End
 
+## C.47 - Explain a Mathematical Method in Natural Language
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Normative
+
+### C.47:1 - Problem frame
+
+**Use this when** explaining a mathematical method in ordinary language or recovering the mathematics behind an instruction.
+
+**Put the mathematical step beside the step the reader needs to take.** Where the mathematician can assume something, the practitioner may have to find it out, choose it or make it happen. Explain how to do that part of the work. Read your words back into the mathematics to see what they allow.
+
+For readers who know the method, the result and its grounds may suffice.
+
+### C.47:2 - Problem
+
+“Choose a change that preserves the required property.” Even an engineer who knows the mathematics may have to guess what must keep working, who relies on it and how to find a suitable change.
+
+### C.47:3 - Forces
+
+Professional terms help readers recognise their work. Symbols keep dependencies in view across a long argument. A short procedure can save a difficult inference or make the very choice the reader needs to learn.
+
+### C.47:4 - Solution
+
+#### C.47:4.1 - Find what the mathematics lets the reader do
+
+Start before the reader knows the answer. Complete “Given …, I can now …, because …” in their terms. Name what they can count on, the operation to teach and its grounds.
+
+**From the work to the model.** Follow a result to the first comparison, prediction or change that uses it. Vary what the job leaves open. Express what depends on it. “Exceeds” gives a yes or no. If the next step uses the amount of the excess, keep the measurements or their difference.
+
+**From the model to the work.** Restore the professional names. Trace each quantity to its definition and, where needed, how to obtain it. For a predicate, name what can go in each place, what it asserts about those things and what makes it true. Faced with “check the conditions”, find the first conclusion that uses the check and work back to the facts it needs.
+
+Structural resemblance suggests a reading. Test it against definitions, how the data were produced and the use of the answer. Try a broader and a narrower reading. Where several fit, say what follows on all of them and what turns on the difference.
+
+#### C.47:4.2 - Separate three changes a rewrite can hide
+
+* **Model and level of abstraction.** For the same question, what can each model rule out? To use a mathematical result (L4) across disciplines (L3), explain what relation in the work warrants the inference and what it lets practitioners do. Show how a discipline establishes that relation (L2). A local rule (L1) may settle a choice. An account of one occasion (L0) may tell us what someone chose. A formula fits any of [these levels](https://fpf.tools/B.5.MR:4.3). Models may refine different aspects at each.
+* **Language and degree of formalization.** For one model, identify the conventions needed to interpret each expression. Pseudocode can fix the order while leaving a verb unexplained. Ordinary words can express a proof.
+* **Paradigm of thinking.** With the same notation, try another way to pose the problem, generate proposals or justify stopping. Logic can specify which answers qualify. A search procedure must generate candidates. Thinking in functions can help you combine transformations. Explain any change of model the new way of reasoning requires.
+
+#### C.47:4.3 - Restore the work hidden in a verb
+
+Follow “take” to its first use. For an assumption, keep the “if”. For a fact to establish, give the observation, record or calculation that settles it. For a property to preserve, trace who relies on it and what would fail without it.
+
+For each quantifier, name the range. Try a second substitution. Say which choices stay fixed and which can change. For “choose”, **return to the last step where you can still try a proposal** before the argument reduces the answer to “yes”.
+
+* **Check a proposal.** For a step that finishes with a definite output, substitute that output into the requirement. Explain how to check the resulting condition on the inputs.
+* **Find one answer.** Try reading the test backwards. Undo a reversible calculation to find what input would work. With a complete finite list and a test that settles each entry, scan the list. To invent a proposal, look for [an operation that produces a needed effect](https://fpf.tools/C.39:4.3), even as a by-product. Try it with available inputs. Use a shortfall to locate what to change. Check the whole proposal again. Say what the search has ruled out when you stop.
+* **Guarantee the result.** For one decision, drop any move that fails in a situation the chooser cannot yet rule out. Show how to identify and use a remaining move in time. For successive decisions, regroup by what each person can then tell. [Check the choices together](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1) through every possible outcome. To leave the choice to someone else, work back from each promised option to what must be ready. Show how one preparation keeps them all open.
+
+To express a procedure as a rule, try replacing a step. Name what its replacement must still supply. Look for a substitute your rule would admit that defeats the purpose. Restore the missing requirement.
+
+**For a synthesis across schools**, start from the work each school teaches in its own terms. Trace a step from premises to conclusion. Try the inference with another school’s premises. Where it fails, look for a missing relation or keep the arguments separate. For results needed together, hold each fixed and vary what connects them. Explain any dependence that changes the joint conclusion.
+
+#### C.47:4.4 - Decide what to say, show or teach
+
+Try a familiar operation first. Tell a colleague what to look for, how to proceed and why it works. Where words hide a dependency, put the formula beside them and read it in professional terms. Demonstrate a difficult correspondence. Say what still holds when the example changes.
+
+Set the example aside. Try another reading of a verb, a repeated name or the range of “each”. On every reading the text and professional conventions allow, [work back from the next step to what the reader needs](https://fpf.tools/A.6.3.RT.OE.LR:4.5.1). Derive it using only their available help and skills. Exclude the skill you promised to teach. After a shortcut use only what remains available, even in a later chapter. Look for another route around a missing step. Check what the new wording permits. If readers must be able to follow any instruction safely, one unwarranted move defeats that assurance.
+
+Among explanations that preserve timely action and the reader’s choices, compare costs. Count each reader’s savings from the first use onwards against the cost of learning and retaining the new way of thinking. Teach the paradigm when that pays or the reader needs it to devise variations.
+
+### C.47:5 - Archetypal Grounding
+
+A designer writes “For every load, choose a suitable setting.” Here `P(l,s)` means “at speed `s` the machine can finish a batch of size `l` within one shift.” The capacity chart has one row per possible batch size, listing all speeds that work. The chart and each list are finite and nonempty.
+
+`∀l ∃s P(l,s)` allows a different speed for each size. When the operator knows the size and can set the speed for that batch, write “Read the batch size on the order. Choose a speed from its row.”
+
+If one speed must work for every size, the designer needs `∃s ∀l P(l,s)`. Write “Start with the first row. Cross out any speed missing from another row.” Each survivor works throughout. Every speed excluded fails for some size. If none remain, no single speed will do. Give the operator all the survivors if the choice is theirs.
+
+The order may give a range before the exact size is known. Use everything the operator can establish by the time the speed must be set. Apply the same test to just the rows for sizes still possible.
+
+The same issue arises in “There is an explanation for every school’s result.” A book can give a different argument in each chapter. For a [common inference](https://fpf.tools/C.39.SMS:4.3.2), show which reasoning stays the same as you substitute each school’s premises.
+
+### C.47:6 - Bias-Annotation
+
+Experts can supply a missing inference from memory. Derive it with the reader’s preparation and access. For actual understanding by a person or AI agent, examine their work.
+
+### C.47:7 - Conformance Checklist
+
+* Can the reader tell what each mathematical relation concerns and how to establish it?
+* Can they start, justify the result and still make the choices entrusted to them?
+* Where could the wording license more than the source warrants?
+
+### C.47:8 - Common Anti-Patterns and How to Avoid Them
+
+**Solving the problem inside the passage.** Follow the mathematics to the difficult step. Then write the explanation a colleague would use at that point.
+
+**Printing the reviewer’s verdict.** If “this does not prove …” leaves the work open, say what the reader can decide and where to look next. If readers need to learn how to start a proof, show a first move. If finding it is the exercise, leave that move to them. [Read the final passage in their role](https://fpf.tools/F.19:4.3).
+
+### C.47:9 - Consequences
+
+If the model lost a distinction the reader needs, go back to the work. Where the available evidence leaves the matter open, say what the reader can still decide.
+
+### C.47:10 - Architectural Rationale
+
+Comparing operations exposes what a glossary misses, even when all the displayed answers agree.
+
+### C.47:11 - SoTA-Echoing
+
+**When does a change of wording leave work unexplained?** [Duval](https://doi.org/10.1007/s10649-006-0400-z) distinguishes working within a register of representation from converting between registers. [Morante-Rodríguez and colleagues](https://doi.org/10.1007/s10649-026-10549-7) discuss how a learner might make a conversion by following instructions. In §4.1 we start from what the reader can count on. In §4.4 we check what they can still work out without the demonstration. Matching terms may suffice for a familiar operation.
+
+[Vroom](https://doi.org/10.1016/j.jmathb.2022.100992) relates students’ readings of quantified statements to their grammar. In §4.3 we ask whether a choice can change on a second substitution. [Tanswell and Inglis](https://mjinglis.github.io/files/LanguageOfProofs.pdf) document imperatives in proofs. We ask what the verb assigns in the proof and what the practitioner would have to do. Omit the extra explanation when shared conventions settle both.
+
+### C.47:12 - Relations
+
+[Choosing a mathematical model](https://fpf.tools/C.29:4.2b) · [Changing the paradigm of reasoning](https://fpf.tools/C.39.PAR:4.1) · [Deriving a procedure from an argument](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1) · [Deriving the preparation an explanation assumes](https://fpf.tools/A.6.3.RT.OE.LR:4.5.1)
+
+### C.47:End
+
 ## C.36.P - Clarify Cultural-Evolution Wording for a Claim or Action
 
 > **Tech-name:** `CulturalEvolutionWordingUsePrecisionRestoration`
@@ -121610,7 +121723,7 @@ Where several schools contribute, [compare what each teaches people to find](htt
 
 Find what the step uses or assumes and why someone would take it. Where people want different things from the same result, follow what each could do with it and, where possible, check with them what they value. Keep an inferred preference open to correction. Check a promise against the terms the parties accepted. Where the work permits, try changing one of these grounds while keeping the others fixed. Allow for changes that have to go together. Follow the change to the first place a practitioner would have to act differently, draw a different conclusion or give a different reason. Show how to tell, in time, which situation they face. If they cannot tell, try the same action in all the situations they still have to allow for. Show what they can already establish or do on those grounds. Where no action works throughout, investigate whether a change is possible. If so, show [how to obtain a timely distinction or prepare for different outcomes](https://fpf.tools/C.39.PAR:4.4). If a change is out of reach, explain what prevents it. Follow the consequences into the later steps.
 
-A formula can be the shortest way to teach the step. To choose a representation, take a change that matters to the practitioner. Trace what could produce it and try expressing that dependence ([C.29 §4.2b](https://fpf.tools/C.29:4.2b)). When moving between formulas and words, [recover the operation as well as the statement](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Name what each term denotes. Show where to get the known values and which ones are still to be found. For repeated terms, check whether the argument needs the same object, whether equal values suffice or whether the reader may choose afresh each time. For a mathematical result in its own right, give the definitions, assumptions and argument it needs. For a practical conclusion, identify what in the argument represents something in the work and what serves only the calculation. Read each application of the correspondence back as a claim about the job. Check it against its grounds, such as a premise of the proposed design, an observation, an agreement or what the equipment can do. Where the source matters, try keeping the value fixed and changing where it came from. Would the inference still hold? Show what follows and how to use it.
+To [explain a mathematical method in natural language](https://fpf.tools/C.47), start with the step the reader has to take. A formula can be the shortest way to teach it. To choose a representation, take a change that matters to the practitioner. Trace what could produce it and try expressing that dependence ([C.29 §4.2b](https://fpf.tools/C.29:4.2b)). When moving between formulas and words, [recover the operation as well as the statement](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Name what each term denotes. Show where to get the known values and which ones are still to be found. For repeated terms, check whether the argument needs the same object, whether equal values suffice or whether the reader may choose afresh each time. For a mathematical result in its own right, give the definitions, assumptions and argument it needs. For a practical conclusion, identify what in the argument represents something in the work and what serves only the calculation. Read each application of the correspondence back as a claim about the job. Check it against its grounds, such as a premise of the proposed design, an observation, an agreement or what the equipment can do. Where the source matters, try keeping the value fixed and changing where it came from. Would the inference still hold? Show what follows and how to use it.
 
 Now try the first step with what the reader will have. Where a short phrase could hide a choice, read it as applying to every case it suggests. Then try to finish with just one convenient case. Look for anything the words let you omit or add to the job (E.10 §7.4, MG-DA-T2). Where another plausible reading would send a colleague to the wrong item or calculation, supply what distinguishes the readings. Do the same with a graph, program or verbal rule. When the expression forces one answer where the work requires different ones, recover the lost distinction (§4.2.1.2, E.7:4.1). Where a common answer works, explain why.
 
@@ -122246,7 +122359,7 @@ The working reader is a Method engineer or domain-framework author. Start with a
 
 The first useful result is a brief account of how to organize the language. State the problem that brings the user to the language, each needed contribution and what it concerns, the relation between contributions that matters for this use, and where to stop or return.
 
-One direct MethodDescription can be the correct answer. Use A.3.2.DE without a language when it already serves the use. Use E.11.PFP alone when only public arrangement or navigation is missing.
+One direct MethodDescription can be the correct answer. For a mathematical method, first try [expressing the reasoning in the language of the work](https://fpf.tools/C.47). Use A.3.2.DE without a language when it already serves the use. Use E.11.PFP alone when only public arrangement or navigation is missing.
 
 ### E.8.ML:2 - Problem
 
@@ -154136,6 +154249,8 @@ Read and revise a sentence, row, paragraph, list or short section as a whole, al
    Test discourse load: keep each optional member for its distinct contribution; reduce repeated coordination and modifier chains that make the reader retain needless branches or postpone the governing message. Length is a reason to inspect the series. Decide from what the series contributes. If a series hides an FPF kind, relation, or structure that ordinary reading cannot recover, use the pattern that defines or tests it, or return the unresolved meaning as a blocker.
 7. **Foreground, rewrite, and compare.** Put the governing event, claim, requested action, or decision before optional atmosphere, examples, caveats, and catalogues. Read the beginning, the working inference and its conclusion in the setting where the passage will be used. How would a practitioner explain this choice to a colleague about to act on it? Try that wording. Use the terms of their work and keep the grounds, limits and any required degree of assurance. Where usage is uncertain, look at how practitioners discuss the same decision. When transfer beyond the profession is promised, can someone outside the example’s profession recognize the difficulty, follow the operation and tell what it permits them to conclude in their own work? Where readers must decode a local story to find out why they are reading it, bring the governing question forward and connect the local facts to the inference as it is made. An answer commissioned about a particular case can begin with that case. A pattern’s grounding section can open with the situation it illustrates. A prerequisite may come first when it is needed for safe interpretation or action. Write concisely. Check that readers can still tell what is asserted or denied about each participant and recover each detail that affects their action. Keep the established terms. Such detail can include quantity or threshold, sequence or timing, criterion or tolerance, exception, and applicability.
 
+   **Who needs this part of the argument?** Imagine passing the work to a colleague. Say what you would tell them to look for, how to use it and when to reconsider. Now say what you would tell someone checking your reasoning. Where these differ, put the grounds the colleague needs beside the decision they affect. For a reader who has to justify the choice, show where to find those grounds in the work. In an exercise, leave the learner the step they are to devise. For a [mathematical method in ordinary language](https://fpf.tools/C.47), recover what the author took as given. Where readers must establish it, show how.
+
    Compare before and after: any unsupported change of kind, relation, scope, use, currentness, or operational effect is a loss and blocks the rewrite unless another accepted decision authorizes it.
 
 Keep ontology visible only where it carries the sentence. A term-source or type annotation is needed only when it changes how the reader identifies the object, kind, relation, slot, use, publication boundary, admissible use, or applicable rule. A record, card, table, schema, data structure, dashboard, or named form remains apparatus unless it carries one of those values.
@@ -154296,7 +154411,7 @@ An earlier or source claim, an observed recurring mistake, a serious competing p
 
 Use the smallest clear correction for a grounded guard. When responsibility matters, name who decides what and when. When a past account and a rule in force today serve different uses, identify the period and source of each ([§5.4](https://fpf.tools/F.19:5.4)). Keep material negation, documented anti-patterns, fair disputes and safety stops when their polarity or boundary is itself the claim.
 
-**What should a colleague do with the warning?** Once the warning has earned its place, try it at the decision it affects. If it says only that one observation “does not prove” a claim, recover what the observation lets the reader do, what remains open and what would settle it. Where action must wait, say which action and why. If the task is to prove a claim or check an argument, identify the premise or inference at issue. Keep an explicit prohibition when the work requires one (§5.4).
+**What should a colleague do with the warning?** Once the warning has earned its place, try it at the decision it affects. When you write that an observation “does not prove” a claim, say what the reader can do with it, what remains open and how to settle that question. Try acting on the last sentence with the context the reader will have. If it travels separately, try it with what accompanies it there. Even after a useful instruction, a warning can leave the reader to invent the next move. If it changes nothing for this reader, try leaving it out. Where action must wait, say which action and why. If the task is to prove a claim or check an argument, identify the premise or inference at issue. Keep an explicit prohibition when the work requires one (§5.4).
 
 
 
@@ -154338,7 +154453,7 @@ Correct recovery of what the text asserts and the subject-matter warrant or prac
 
 Keep wording that already serves the reader. Where a change is needed, return the repaired text or identify the meaning that still needs to be established. Do not require a separate record for each facet of the reading, whether a form, card, table, progress row, or written answer.
 
-After changing words or syntax, reread the changed sentence with the passages needed to determine its referents, predicate, participants, contrast, modality, support, action, and result. Revisit a directly affected instruction wherever it appears. If the recipient gets a task, summary or criterion separately, read that text with what will accompany it there. Does it still preserve the relation or choice on which the commissioned work depends?
+After changing words or syntax, reread the changed sentence with the passages needed to determine its referents, predicate, participants, contrast, modality, support, action, and result. Revisit a directly affected instruction wherever it appears. If the recipient gets a task, summary or criterion separately, read that text with what will accompany it there. Does it still preserve the relation or choice on which the commissioned work depends? Try the exchange in §4.3, step 7, on the words you will issue, including any correction suggested during review. If the correction tells the reviewer what to check, recover what the person receiving the advice needs to do or understand.
 
 **Can the reader still get the result for which you cited a source?** Find the claim, operation or choice for which you used the source. Try omitting its contribution or using a competing account. Trace the reason for any difference to the first step it affects in your passage. Try that step before and after the rewrite with the illustration covered. If the source sets a limit, show on paper where the advice would cease to apply. Where the source supplies a finding, check what it establishes for this use and what assumptions let you carry it over. The citation and the conclusion can both survive the loss of the deciding step. Restore that step or a usable route to it. Say what the source warrants, what you have changed or derived and what would make you reconsider. See [§5.1](https://fpf.tools/F.19:5.1), [E.8 §11](https://fpf.tools/E.8:11) and [C.39.SQ §4.5](https://fpf.tools/C.39.SQ:4.5).
 

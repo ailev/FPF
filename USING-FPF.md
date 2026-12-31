@@ -143,6 +143,8 @@ Explain the relations you used in the language of the work. When examining a met
 
 ## Learn the contribution the work needs
 
+**How do I explain a mathematical method in natural language?** [C.47](https://fpf.tools/C.47) takes you from a formula, proof or procedure to what the next person can do. Keep the “if” while a premise is only assumed. If the reader must establish it or find an input, show how.
+
 **Can I recover the method from the words?** When a mathematical argument is written in ordinary language, take the first relation it uses. Identify what it says about the things you work on. Find out which choices must stay the same and which can vary. Read “take” in context. The author may have assumed an input for the sake of the argument. If you have to obtain it, look for how to do that in your practice. [Go from an argument to a formula and back to the work](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1).
 
 **Does the explanation give me that step?** Work back from the result to what you would need to know and do. Follow each route forwards with the preparation and help you can count on. An expert may supply a missing step from memory. [Check what the text permits and what it requires you to supply](https://fpf.tools/A.6.3.RT.OE.LR:4.5.1). To establish what someone actually learnt or used, look for evidence in their work.
