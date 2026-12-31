@@ -51,7 +51,7 @@ Use an adequate known answer directly. To build or adapt a method, use C.39:4.2�
 
 **What can several schools teach us together?** Start from [the choice you face](FPF-LIBRARY-REFERENCE.md#libraryreference112---find-and-use-a-synthesis-from-the-question-you-face). For each operation, identify what the practitioner works on and what the operation changes, keeps working or lets them establish (A.3.1 §4.1). Follow that contribution into any operation that needs it, even if the schools name it differently. An answer to the question asked can be sufficient on its own. For an account of actual use, trace the second operation’s inputs back to their sources. Check whether the first supplied the result in question. Could it supply what the next one needs in time? Check for competition over shared means even where the operations exchange no results.
 
-To discover which achievements one argument can explain under each school’s assumptions, [build or revise a synthesis](FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices). To [judge what it adds](FPF-Spec.md#c39sq---evaluate-and-improve-a-synthesis), change a premise. Which choices could the practitioner now revise using the common explanation?
+To discover which achievements one argument can explain under each school’s assumptions, [build or revise a synthesis](FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices). To [judge what it adds](FPF-Spec.md#c39sq---evaluate-and-improve-a-synthesis), change a premise. Which choices could the practitioner now revise using the common explanation? What assumptions did the author introduce in choosing or translating the material? [Could evidence against them get through the same selection?](https://fpf.tools/C.39.SMS:4.6)
 
 When the question is how to interpret the sources, F.0.2 compares the consequences of the different readings. That comparison can answer a question in its own right. E.4.CM develops the explanation for a maintained framework contribution. A task-local answer, an available supplier or a sufficient partial result may already meet the need.
 
@@ -143,7 +143,7 @@ Explain the relations you used in the language of the work. When examining a met
 
 ## Learn the contribution the work needs
 
-**How do I explain a mathematical method in natural language?** [C.47](https://fpf.tools/C.47) takes you from a formula, proof or procedure to what the next person can do. Keep the “if” while a premise is only assumed. If the reader must establish it or find an input, show how.
+**How do I explain a mathematical method in natural language?** [C.47](https://fpf.tools/C.47) takes you from a formula, proof or procedure to what the next person can do. Keep the “if” while a premise is only assumed. If the reader must establish it or find an input, show how. If the mathematics only tests a proposal and the reader must devise one, look for work that produces the required effect. [Derive what to do first](https://fpf.tools/C.47:4.3).
 
 **Can I recover the method from the words?** When a mathematical argument is written in ordinary language, take the first relation it uses. Identify what it says about the things you work on. Find out which choices must stay the same and which can vary. Read “take” in context. The author may have assumed an input for the sake of the argument. If you have to obtain it, look for how to do that in your practice. [Go from an argument to a formula and back to the work](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1).
 
