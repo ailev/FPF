@@ -4,7 +4,7 @@ Use the notes to decide which methods to revisit. Links on method names lead to 
 
 **December 2026** · [31 · Writing a mathematical method in words](#31-december-2026--explain-a-mathematical-method-in-natural-language) · [31 · Explaining a choice](#31-december-2026--where-did-the-choice-go) · [31 · Choosing a model](#31-december-2026--what-do-i-need-to-model-to-explain-this-method) · [31 · Explaining a mathematical argument](#31-december-2026--from-a-mathematical-argument-to-a-method-you-can-use) · [30](#30-december-2026--which-subjects-does-a-rule-cover) · [29](#29-december-2026--what-can-we-do-together-even-while-we-disagree) · [28](#28-december-2026--find-the-step-that-settles-your-question) · [27](#27-december-2026--what-can-we-do-with-the-results-of-several-practices) · [24](#24-december-2026--which-alternatives-deserve-another-look) · [23](#23-december-2026--what-can-a-good-answer-leave-open) · [22](#22-december-2026--what-would-give-me-a-reason-to-look-again) · [21](#21-december-2026--how-do-people-learn-to-devise-a-test-and-teach-others-to-choose-one) · [20](#20-december-2026--recover-designs-excluded-by-an-obsolete-rule) · [19](#19-december-2026--what-can-your-team-still-change-after-a-supplier-leaves) · [18](#18-december-2026--which-findings-survive-a-change-of-instrument-or-supplier) · [17](#17-december-2026--who-chose-what-to-compare) · [16](#16-december-2026--what-must-i-keep-now-to-use-information-that-arrives-later) · [15](#15-december-2026--when-does-the-way-we-obtained-a-result-change-the-decision) · [14](#14-december-2026--what-will-we-know-when-we-have-to-choose) · [13](#13-december-2026--how-can-we-invent-an-operation-our-present-methods-lack) · [12](#12-december-2026--which-actions-belong-together-and-what-passes-between-them) · [11](#11-december-2026--what-will-a-common-method-let-practitioners-do) · [10](#10-december-2026--what-did-we-overlook-and-what-could-we-have-known) · [8](#8-december-2026--learning-a-method-choosing-a-new-problem-and-starting-work-on-it) · [7](#7-december-2026--who-makes-the-choice-and-what-must-they-be-able-to-do) · [6](#6-december-2026--which-order-does-a-position-belong-to) · [5](#5-december-2026--which-uses-must-the-design-cover-which-differences-must-the-model-preserve) · [Earlier changes, back to December 2025](#before-the-dated-release-notes--8-december-2025-to-4-december-2026)
 
-The earlier notes follow the dates of the accounts. Where a revision was recorded on a different date, the link gives that date in Moscow time. The notes describe what changed then. Later clarifications here leave the original editions available.
+The earlier notes follow the dates of the accounts. If the revision was recorded on a different date in UTC, the edition link gives its UTC date. The notes describe what changed then. Later clarifications here leave the original editions available.
 
 ## 31 December 2026 — Explain a mathematical method in natural language
 
@@ -44,7 +44,7 @@ The earlier notes follow the dates of the accounts. Where a revision was recorde
 
 ## 31 December 2026 — From a mathematical argument to a method you can use
 
-[Preceding edition](https://github.com/ailev/FPF/tree/4434196b18f2b8cd50da334ec143d8f2ce0be2ed)
+[Revision recorded 30 December UTC](https://github.com/ailev/FPF/tree/e10e121138f3db5ea5bcf375445870c9e4d22900) · [Preceding edition](https://github.com/ailev/FPF/tree/4434196b18f2b8cd50da334ec143d8f2ce0be2ed)
 
 **What does the mathematics say in ordinary words?** [Express and Reconstruct a Line of Reasoning](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1) already linked arguments, formulas and procedures. It now shows how to recover a predicate from a practitioner’s sentence. In a comparison, replace the names with places other things could fill. State what the comparison says about them. Which choices may vary each time, and which must work throughout? To carry an argument across fields, show how practitioners in each field can establish the premises for the same inference. [Read a formula in both directions](https://fpf.tools/Library.Reference:1.4.25).
 
@@ -382,7 +382,7 @@ For each plan, add up simultaneous demands by resource and time, counting shared
 
 ## 24 December 2026 — Can we still use the changeover plan?
 
-[Edition](https://github.com/ailev/FPF/tree/f6057dce3efaab9812a30fce48823855959bdaa8) · [Preceding edition](https://github.com/ailev/FPF/tree/760d0c01aff92ffc95d8926d197f55f120b5b4d2)
+[Revision recorded 23 December UTC](https://github.com/ailev/FPF/tree/f6057dce3efaab9812a30fce48823855959bdaa8) · [Preceding edition](https://github.com/ailev/FPF/tree/760d0c01aff92ffc95d8926d197f55f120b5b4d2)
 
 [Reassessing a test](https://fpf.tools/SYSE.19:4.1) and [allowing time for recovery](https://fpf.tools/SYSE.11:4.1.1) were already possible. [SYSE.20 now connects these decisions](https://fpf.tools/SYSE.20:4.1.7). Find the first operation that relies on the changed evidence. Work back from completion and from the service you must be able to restore, including during testing. Rejoin the old plan wherever every possible test outcome leaves the team able to proceed or recover as agreed.
 
@@ -390,7 +390,7 @@ To find the latest start, allow for the response to each possible report, includ
 
 ## 24 December 2026 — Arrange shared help without giving away the work
 
-[Edition](https://github.com/ailev/FPF/tree/760d0c01aff92ffc95d8926d197f55f120b5b4d2) · [Preceding edition](https://github.com/ailev/FPF/tree/52ee3bcc645a7dff0014db13aa5cf75016bea66f)
+[Revision recorded 23 December UTC](https://github.com/ailev/FPF/tree/760d0c01aff92ffc95d8926d197f55f120b5b4d2) · [Preceding edition](https://github.com/ailev/FPF/tree/52ee3bcc645a7dff0014db13aa5cf75016bea66f)
 
 [Design the work and its backup together](https://fpf.tools/C.32.MWA.PP:4.7.3). At the last chance to send help, group the situations the coordinator cannot yet distinguish. Identify who might have to receive help and whose own attempt it could spoil. A conflict for the same team calls for better information or a different intervention. Otherwise [check the combined demand on the shared time](https://fpf.tools/Library.Reference:9.2.8).
 
@@ -398,7 +398,7 @@ To find the latest start, allow for the response to each possible report, includ
 
 ## 24 December 2026 — How a sign guides what people notice and do
 
-[Edition, part 1 of 2](https://github.com/ailev/FPF/tree/52ee3bcc645a7dff0014db13aa5cf75016bea66f) · [Preceding edition](https://github.com/ailev/FPF/tree/9e34aedb9624e454d32487aac3cb9675565d76d2)
+[Revision recorded 23 December UTC, part 1 of 2](https://github.com/ailev/FPF/tree/52ee3bcc645a7dff0014db13aa5cf75016bea66f) · [Preceding edition](https://github.com/ailev/FPF/tree/9e34aedb9624e454d32487aac3cb9675565d76d2)
 
 [C.45](https://fpf.tools/C.45) follows a familiar reading into the action it prompts. Trace which evidence the person would encounter along that path. If they could miss the only reason to reconsider, change the sign, the preparation or the opportunity for a reply.
 
@@ -406,7 +406,7 @@ To find the latest start, allow for the response to each possible report, includ
 
 ## 23 December 2026 — What can a good answer leave open?
 
-[Revision recorded 24 December, part 2 of 2](https://github.com/ailev/FPF/tree/52ee3bcc645a7dff0014db13aa5cf75016bea66f) · [Preceding edition](https://github.com/ailev/FPF/tree/9e34aedb9624e454d32487aac3cb9675565d76d2)
+[Edition, part 2 of 2](https://github.com/ailev/FPF/tree/52ee3bcc645a7dff0014db13aa5cf75016bea66f) · [Preceding edition](https://github.com/ailev/FPF/tree/9e34aedb9624e454d32487aac3cb9675565d76d2)
 
 [Try the next decision](https://fpf.tools/E.11.FIND:4) with just what the recipient will have. If it still calls for a guess, look for the missing fact or method. [Include the work after the first plausible answer](https://fpf.tools/E.11:4.6.3) when weighing the cost of further guidance.
 
@@ -592,7 +592,7 @@ When the method has no familiar name, [locate the step where you would have to g
 
 ## 22 December 2026 — What would give me a reason to look again?
 
-[Revision recorded 23 December](https://github.com/ailev/FPF/tree/017297a3f7493cd835ae898adebc5fa179576877) · [Preceding edition](https://github.com/ailev/FPF/tree/4f2ece17f0a03994781037126715cf2840540941)
+[Edition](https://github.com/ailev/FPF/tree/017297a3f7493cd835ae898adebc5fa179576877) · [Preceding edition](https://github.com/ailev/FPF/tree/4f2ece17f0a03994781037126715cf2840540941)
 
 [Varying a successful search](https://github.com/ailev/FPF/blob/4f2ece17f0a03994781037126715cf2840540941/CHANGELOG.md#L5-L9) may still leave you [looking only where your first idea directed you](https://fpf.tools/Library.Reference:9.4.6). [Take a source you skipped and recover the reason](https://fpf.tools/B.5.PI:4.1). Find a change that would defeat it. Trace where you could notice the effects while you still have time to consult the source.
 
@@ -600,7 +600,7 @@ When the method has no familiar name, [locate the step where you would have to g
 
 ## 22 December 2026 — How can I change a search that keeps succeeding?
 
-[Revision recorded 23 December](https://github.com/ailev/FPF/tree/4f2ece17f0a03994781037126715cf2840540941) · [Preceding edition](https://github.com/ailev/FPF/tree/c744398eb0c3b88f94d50bad0ee2d75b509ef8c4)
+[Edition](https://github.com/ailev/FPF/tree/4f2ece17f0a03994781037126715cf2840540941) · [Preceding edition](https://github.com/ailev/FPF/tree/c744398eb0c3b88f94d50bad0ee2d75b509ef8c4)
 
 [Separate changes that can stand alone](https://github.com/ailev/FPF/blob/c744398eb0c3b88f94d50bad0ee2d75b509ef8c4/CHANGELOG.md#L5-L7). [Compare the first attempt with the result delivered](https://fpf.tools/Library.Reference:9.1.1.1). Better preparation and better repairs by a partner can produce the same success. [Try building a recurring correction into the way you generate proposals](https://fpf.tools/C.39:4.3.4.4). If no repair is apparent, [vary one contribution](https://fpf.tools/C.40:4.6) and observe whether another compensates. Compare what originally produced the response with what sustains it today.
 
@@ -608,7 +608,7 @@ When the method has no familiar name, [locate the step where you would have to g
 
 ## 22 December 2026 — Which changes should reach practitioners together?
 
-[Revision recorded 23 December](https://github.com/ailev/FPF/tree/c744398eb0c3b88f94d50bad0ee2d75b509ef8c4) · [Preceding edition](https://github.com/ailev/FPF/tree/ee3cbde7297ce8a02f8e733674c94b0f711e3b19)
+[Edition](https://github.com/ailev/FPF/tree/c744398eb0c3b88f94d50bad0ee2d75b509ef8c4) · [Preceding edition](https://github.com/ailev/FPF/tree/ee3cbde7297ce8a02f8e733674c94b0f711e3b19)
 
 [Once you have devised a method](https://github.com/ailev/FPF/blob/ee3cbde7297ce8a02f8e733674c94b0f711e3b19/CHANGELOG.md#L5-L7), [try one proposed change while others keep working as before](https://fpf.tools/C.31:4.1.1). Trace which operations still fit together, which conclusions still have support and who can still [reach the explanation](https://fpf.tools/E.8.ML:4.3.1). For a complete, nonempty finite list of feasible combinations, count distinct choices in each group. They combine freely exactly when the product of these counts equals the number of distinct combinations on the list. Those dependencies may call for different groupings [in FPF](https://fpf.tools/E.4.FPF:4.1) or [another practice](https://fpf.tools/Library.Reference:10.1).
 
@@ -616,7 +616,7 @@ When the method has no familiar name, [locate the step where you would have to g
 
 ## 22 December 2026 — Choose a way of thinking that helps you devise methods
 
-[Revision recorded 23 December](https://github.com/ailev/FPF/tree/ee3cbde7297ce8a02f8e733674c94b0f711e3b19) · [Preceding edition](https://github.com/ailev/FPF/tree/4d32e969f2e96638b4d659020faa63d944a80d7e)
+[Edition](https://github.com/ailev/FPF/tree/ee3cbde7297ce8a02f8e733674c94b0f711e3b19) · [Preceding edition](https://github.com/ailev/FPF/tree/4d32e969f2e96638b4d659020faa63d944a80d7e)
 
 [Trying another method](https://github.com/ailev/FPF/blob/4d32e969f2e96638b4d659020faa63d944a80d7e/CHANGELOG.md#L5-L7) changes one attempt. To [generate a family of methods](https://fpf.tools/Library.Reference:7.3.3.3), [reopen a choice you habitually settle](https://fpf.tools/C.39:4.3.4.4). Start from operations you know and follow their effects. Then start from the effect you need and work back until you reach an operation you could carry out or would have to invent.
 
@@ -724,7 +724,7 @@ For [finance](https://fpf.tools/FIN.18:4.2), [governance](https://fpf.tools/CGOV
 
 ## 22 December 2026 — How can one argument yield methods in several fields?
 
-[Edition](https://github.com/ailev/FPF/tree/50938fb9bf4983689185df854daf4c2a14510a82) · [Preceding edition](https://github.com/ailev/FPF/tree/983e9b2ad2313607c9f04240f22bdf1957821dcc)
+[Revision recorded 21 December UTC](https://github.com/ailev/FPF/tree/50938fb9bf4983689185df854daf4c2a14510a82) · [Preceding edition](https://github.com/ailev/FPF/tree/983e9b2ad2313607c9f04240f22bdf1957821dcc)
 
 [Who chose a decisive comparison?](https://github.com/ailev/FPF/blob/983e9b2ad2313607c9f04240f22bdf1957821dcc/CHANGELOG.md#L5-L11) The preceding account traced that choice. [C.39](https://fpf.tools/C.39:4.3.4) shows how to devise one. Start with what rival explanations predict differently, or [start with an operation](https://fpf.tools/Library.Reference:9.1.1.1) and find a question it can settle. [Distinguish interpretation, evaluation, inference, rewriting and execution](https://fpf.tools/Library.Reference:7.3.3). [Vary the operation and its grounds separately](https://fpf.tools/C.39:5.5).
 
@@ -788,7 +788,7 @@ The preceding edition asked which premises have to concern the same thing. [C.39
 
 ## 21 December 2026 — How to derive several schools’ methods from one explanation
 
-[Edition](https://github.com/ailev/FPF/tree/dbda8a39518578629b103a3c2aad64efdc466dea) · [Preceding edition](https://github.com/ailev/FPF/tree/0dde9410c3c98038891a2d6b02832531023b462c)
+[Revision recorded 20 December UTC](https://github.com/ailev/FPF/tree/dbda8a39518578629b103a3c2aad64efdc466dea) · [Preceding edition](https://github.com/ailev/FPF/tree/0dde9410c3c98038891a2d6b02832531023b462c)
 
 Using several methods together can settle the immediate question. [F.0.2](https://fpf.tools/F.0.2:4.6) and [C.39](https://fpf.tools/C.39:4.3.3) go further. Build a common account of the distinctions, relations and operations behind each school’s results. Derive its method again in its own terms, identifying the premises its practitioners still have to supply.
 
@@ -796,7 +796,7 @@ Using several methods together can settle the immediate question. [F.0.2](https:
 
 ## 20 December 2026 — Recover designs excluded by an obsolete rule
 
-[Revision recorded 21 December](https://github.com/ailev/FPF/tree/0dde9410c3c98038891a2d6b02832531023b462c) · [Preceding edition](https://github.com/ailev/FPF/tree/db9a4244b7b79b5ce67d141567d4aacde738ee46)
+[Edition](https://github.com/ailev/FPF/tree/0dde9410c3c98038891a2d6b02832531023b462c) · [Preceding edition](https://github.com/ailev/FPF/tree/db9a4244b7b79b5ce67d141567d4aacde738ee46)
 
 After a requirement lapses, past decisions can hide a second reason for the same restriction. [For a finite set of rules requiring one part whenever specified parts occur together](https://fpf.tools/C.39.SMS:4.4), start with those parts and add everything the surviving requirements force. If the old restriction demands more, you have a design it would wrongly exclude. Reverse the comparison to look for false acceptance.
 
@@ -804,7 +804,7 @@ After a requirement lapses, past decisions can hide a second reason for the same
 
 ## 20 December 2026 — When can a design be built from compatible pairs?
 
-[Revision recorded 21 December](https://github.com/ailev/FPF/tree/db9a4244b7b79b5ce67d141567d4aacde738ee46) · [Preceding edition](https://github.com/ailev/FPF/tree/ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec)
+[Edition](https://github.com/ailev/FPF/tree/db9a4244b7b79b5ce67d141567d4aacde738ee46) · [Preceding edition](https://github.com/ailev/FPF/tree/ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec)
 
 [C.39.SMS](https://fpf.tools/C.39.SMS:4.3.4) gives a construction for finitely many positions. Take three feasible designs and keep each choice made by at least two of them. If every such partial design has a feasible completion, individually feasible choices at distinct positions can coexist whenever each pair can. Starting from designs that realise each pair, combine them to cover progressively longer groups. If no completion exists for one triple, it exposes a constraint that pair checks miss.
 
@@ -812,7 +812,7 @@ After a requirement lapses, past decisions can hide a second reason for the same
 
 ## 20 December 2026 — Find the fewest ordered scales and the tests that require them
 
-[Revision recorded 21 December](https://github.com/ailev/FPF/tree/ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec) · [Preceding edition](https://github.com/ailev/FPF/tree/ccd67d0720b563d4605643baf58d2b51cfa7c139)
+[Edition](https://github.com/ailev/FPF/tree/ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec) · [Preceding edition](https://github.com/ailev/FPF/tree/ccd67d0720b563d4605643baf58d2b51cfa7c139)
 
 [Grouping tests into ordered scales](https://fpf.tools/C.29.PO:4.2.3) already used a maximum matching. Group equivalent tests. Give each group a row and a column. In its row mark the column of every strictly stronger group. Pick as many marks as possible with no shared row or column, linking tests into chains. [The same search](https://fpf.tools/C.39.SMS:4.3.3) now also gives a smallest set of rows and columns covering all possible links. Groups with neither row nor column in the cover are mutually incomparable. They show exactly why the chains need that many scales.
 
@@ -988,7 +988,7 @@ For [reports needed after a withdrawal](https://fpf.tools/C.2:5) or [calibration
 
 ## 20 December 2026 — Can a successor carry out the method and adapt it?
 
-[Edition](https://github.com/ailev/FPF/tree/5dc73a388291eb6738c942a428670c4df4646cac) · [Preceding edition](https://github.com/ailev/FPF/tree/f155e7a59240066932c610a130b41d9dec01c605)
+[Revision recorded 19 December UTC](https://github.com/ailev/FPF/tree/5dc73a388291eb6738c942a428670c4df4646cac) · [Preceding edition](https://github.com/ailev/FPF/tree/f155e7a59240066932c610a130b41d9dec01c605)
 
 [Revising a design after a supplier leaves](https://github.com/ailev/FPF/tree/f155e7a59240066932c610a130b41d9dec01c605) requires a plan the next practitioner can execute. [Construct a permitted action](https://fpf.tools/A.3.1.QM:4.1.1) with their equipment, rights and observations. [Recheck what connects the finding to the recommendation](https://fpf.tools/C.39.QR:4.4) when the recipient changes.
 
@@ -1008,7 +1008,7 @@ For [reports needed after a withdrawal](https://fpf.tools/C.2:5) or [calibration
 
 ## 19 December 2026 — What can your team still change after a supplier leaves?
 
-[Revision recorded 20 December](https://github.com/ailev/FPF/tree/f155e7a59240066932c610a130b41d9dec01c605) · [Preceding edition](https://github.com/ailev/FPF/tree/4d7650afcd350a22dce87d42393b9429ebf96001)
+[Edition](https://github.com/ailev/FPF/tree/f155e7a59240066932c610a130b41d9dec01c605) · [Preceding edition](https://github.com/ailev/FPF/tree/4d7650afcd350a22dce87d42393b9429ebf96001)
 
 [The preceding edition](https://github.com/ailev/FPF/tree/4d7650afcd350a22dce87d42393b9429ebf96001) addressed moving a check while proposals were on their way. This edition follows the choices your team needs when a new order calls for a design the old process never delivered.
 
@@ -1166,7 +1166,7 @@ Systems engineering extends this comparison to [answers supplied by the evaluati
 
 [Edition](https://github.com/ailev/FPF/tree/61422ebbcebd40e5d5b9b37b3e800fb8c12d4802) · [Preceding edition](https://github.com/ailev/FPF/tree/0bc3f5ed4d35d80c3ac7b88b132107e11d0580d0)
 
-[Earlier on 18 December](https://github.com/ailev/FPF/tree/0bc3f5ed4d35d80c3ac7b88b132107e11d0580d0) you could reconsider an assumption or a request. [Keep every requirement](https://fpf.tools/C.39:4.3.4) and ask which decisions the design forces to agree. [Find a smallest set of choices to free](https://fpf.tools/B.5.QD.CF:4.3) that meets every known conflict. Try the design again. If another conflict appears, reconsider the whole set. A successful construction attaining the lower bound establishes the minimum.
+[In the revision recorded on 17 December UTC](https://github.com/ailev/FPF/tree/0bc3f5ed4d35d80c3ac7b88b132107e11d0580d0) you could reconsider an assumption or a request. [Keep every requirement](https://fpf.tools/C.39:4.3.4) and ask which decisions the design forces to agree. [Find a smallest set of choices to free](https://fpf.tools/B.5.QD.CF:4.3) that meets every known conflict. Try the design again. If another conflict appears, reconsider the whole set. A successful construction attaining the lower bound establishes the minimum.
 
 [To plan changes along a sequence](https://fpf.tools/C.39.RO:5.1), preserve the positions of the observations. With known offsets, one tolerance and freedom to switch between observations, extend each block until the next offset would put its range above twice the tolerance. Use the midpoint of the extremes and start the next block at the first offset that did not fit. This minimises the number of switches at the observed positions. [Allowing nonconsecutive observations to share a correction](https://fpf.tools/C.39.RO:5.2) can require fewer groups. A sorted record may establish why a constant correction fails and lose the information needed to place the switches. [Distinguish missing information from limits of the equipment](https://fpf.tools/C.39.RO:4.6) and [check what holds between measurements](https://fpf.tools/C.39:5.3) before extending use.
 
@@ -1176,7 +1176,7 @@ This release added the publication path to six Engineering Reference links in th
 
 ## 18 December 2026 — What can the next developer try after a rejection?
 
-[Edition](https://github.com/ailev/FPF/tree/0bc3f5ed4d35d80c3ac7b88b132107e11d0580d0) · [Preceding edition](https://github.com/ailev/FPF/tree/69ae0c32e91c4c89a4b22bb922c820275f690181)
+[Revision recorded 17 December UTC](https://github.com/ailev/FPF/tree/0bc3f5ed4d35d80c3ac7b88b132107e11d0580d0) · [Preceding edition](https://github.com/ailev/FPF/tree/69ae0c32e91c4c89a4b22bb922c820275f690181)
 
 [A summary sufficient for a verdict](https://fpf.tools/C.18:4.1) may omit which alternative to change. Before discarding results, try making the next choice from the summary alone. [Systems engineering](https://fpf.tools/SYSE.22:5) applies this to choosing a build for a final trial. [The Engineering Reference](https://fpf.tools/library/DPFs/Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE/Engineering.Reference:21.4) shows when a changed requirement reopens development.
 
@@ -1186,7 +1186,7 @@ When action must precede a report, [find a first command that leaves a feasible 
 
 ## 18 December 2026 — Will the rule already in use work with the new reports?
 
-[Edition](https://github.com/ailev/FPF/tree/69ae0c32e91c4c89a4b22bb922c820275f690181) · [Preceding edition](https://github.com/ailev/FPF/tree/ebd00b1713072e1492a91dca38f3d29d4bed6660)
+[Revision recorded 17 December UTC](https://github.com/ailev/FPF/tree/69ae0c32e91c4c89a4b22bb922c820275f690181) · [Preceding edition](https://github.com/ailev/FPF/tree/ebd00b1713072e1492a91dca38f3d29d4bed6660)
 
 A new delivery arrangement may allow a good choice while [the installed rule](https://fpf.tools/C.43:4.2) makes a poor one. If [several rules fit earlier work](https://fpf.tools/B.1.5.RS:4.3), find an input on which they disagree or one permitted change that works for all of them. [Earlier delivery can change the action](https://fpf.tools/B.1.5.RS:5.4). [Check its effect across participants](https://fpf.tools/C.32.LCA:4.4.1).
 
@@ -1196,7 +1196,7 @@ A new delivery arrangement may allow a good choice while [the installed rule](ht
 
 ## 18 December 2026 — What does a successor inherit when a service changes?
 
-[Edition](https://github.com/ailev/FPF/tree/ebd00b1713072e1492a91dca38f3d29d4bed6660) · [Preceding edition](https://github.com/ailev/FPF/tree/10656c5925b6c2de9eb42b08277776786b24484e)
+[Revision recorded 17 December UTC](https://github.com/ailev/FPF/tree/ebd00b1713072e1492a91dca38f3d29d4bed6660) · [Preceding edition](https://github.com/ailev/FPF/tree/10656c5925b6c2de9eb42b08277776786b24484e)
 
 [The previous edition](https://github.com/ailev/FPF/blob/10656c5925b6c2de9eb42b08277776786b24484e/CHANGELOG.md) traced a result into the work that used it. [Before matching services to requests by label alone](https://fpf.tools/F.18:4.3.2), compare two offers that satisfy the same request. If a second request distinguishes them, equality of one label per offer and request cannot reproduce every match. [Check what the naming reference identifies](https://fpf.tools/F.17:6) and [which conclusions hold in each direction](https://fpf.tools/F.9:4.2). [The stock comparison](https://fpf.tools/SIE.6:5) shows how to use a partial answer. If stock on hand falls short, the order cannot be filled from free stock. Otherwise check reservations.
 
@@ -1490,7 +1490,7 @@ When [the reasoning changes course](https://fpf.tools/A.6.3.RT.OE:4.3.1), check 
 
 ## 15 December 2026 — Which decisions rely on the same result?
 
-[Edition](https://github.com/ailev/FPF/tree/cb1465acebdc4a60862bc1a6912393a6dfa5a861) · [Preceding edition](https://github.com/ailev/FPF/tree/ae6f86c9c436a2ca0e009eddaf96c87eddec3cde)
+[Revision recorded 14 December UTC](https://github.com/ailev/FPF/tree/cb1465acebdc4a60862bc1a6912393a6dfa5a861) · [Preceding edition](https://github.com/ailev/FPF/tree/ae6f86c9c436a2ca0e009eddaf96c87eddec3cde)
 
 [Trace each decision back to its grounds](https://fpf.tools/C.39.QR:4.6), then follow a changed result to every other decision that used it. Several may need checking even if only one answer changes. Work back from the original request too, in case the plan omitted a decision. When [explaining the connections](https://fpf.tools/A.6.3.NAR:4.3.1), preserve the performer’s freedom to choose an order. [Try the wording at the next use](https://fpf.tools/F.19:4.3.1), including across a figure or section break.
 
@@ -1633,7 +1633,7 @@ The next revision asks how to recover [the priority actually used](https://fpf.t
 
 ## 8 December 2026 — Learning a method, choosing a new problem and starting work on it
 
-[Edition](https://github.com/ailev/FPF/tree/4d41bbdc142b072a3c0d57bd3ada09f3f6e63333) · [Preceding edition](https://github.com/ailev/FPF/tree/3c428609818d98dfc25f0662fc51a26bab5f12ab)
+[Revision recorded 7 December UTC](https://github.com/ailev/FPF/tree/4d41bbdc142b072a3c0d57bd3ada09f3f6e63333) · [Preceding edition](https://github.com/ailev/FPF/tree/3c428609818d98dfc25f0662fc51a26bab5f12ab)
 
 [Learning with support](https://fpf.tools/C.40.JD:4.5) can meet the entire request. To credit a participant with [directing their next inquiry](https://fpf.tools/C.40.NP:4.2), trace what they noticed in a result, which problem they chose and what they did to pursue it. A [feasible first step](https://fpf.tools/MATH.23:4.6) suffices for a proposal. To report a start, identify the operation performed and what it yielded.
 
