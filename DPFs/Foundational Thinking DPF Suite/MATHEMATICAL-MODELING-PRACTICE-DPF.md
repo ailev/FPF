@@ -22,7 +22,7 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Modeling DPF*, [FPF Libra
 
 | Unit | Title | Use |
 | --- | --- | --- |
-| Readme | [Mathematical Modeling - Readme](#mathematical-modeling---readme) | Follow worked connections between modeling methods. |
+| Readme | [Mathematical Modeling - Readme](#mathematical-modeling---readme) | Start with the question, even before choosing variables. Follow how one modeling result supplies the next operation. |
 | Architectural Reference | [Mathematical Modeling DPF Architectural Reference](#mathematical-modeling-dpf-architectural-reference) | Understand the connected methods, their rationale, sources and limits. |
 | MMP.Reference:1 | [Problem frame - Make a mathematical question useful](#mmpreference1---problem-frame---make-a-mathematical-question-useful) |  |
 | MMP.Reference:2 | [Problem and forces - Choose what the model must retain](#mmpreference2---problem-and-forces---choose-what-the-model-must-retain) |  |
@@ -106,7 +106,7 @@ Use an adequate model, theorem or argument where its premises hold. Which choice
 You can ask an assisting agent: “Explain the result and give feedback in the language of my work, without framework jargon.”
 
 
-If a composed physical model cannot continue after a diode switches or a rope becomes taut, use [MMP.20](#mmp20---obtain-a-computable-continuation-when-physical-constraints-change). Start with the old and new equations and the values inherited at the event. Obtain a consistent next state and computable segment, or identify what prevents continuation, such as a missing law or incompatible constraints. Its circuit and rope examples include executable code and show what changes when the impact law or event changes.
+If the active constraints of a coupled physical model change, check whether the state reached at the event satisfies the new equations. When the continuation is in doubt, use [MMP.20](#mmp20---obtain-a-computable-continuation-when-physical-constraints-change). Start with the old and new equations and the values inherited at the event. Obtain a consistent next state and computable segment, or identify what prevents continuation, such as a missing law or incompatible constraints. Its circuit and rope examples include executable code and show what changes when the impact law or event changes.
 
 ### MMP-OBSERVATION-TO-ACTION - Turn an observing model into a workable instruction
 
@@ -192,7 +192,7 @@ To apply the bound to another population or physical decay process, establish th
 
 **4. Recover the comparison if the question changes.** A later inquiry may ask which cases would have benefited from the other response, rather than which response minimizes future expected loss. [MMP.19](#mmp19---construct-and-bound-a-mathematical-counterfactual-comparison-under-a-causal-model) constructs the relation between a case's alternative responses. For an observed case, MMP.7 and MMP.13 first recover what its factual record implies about the underlying conditions; C.28.MR then changes the mechanism while retaining that case information.
 
-Check what the available laws determine. In MMP.19:5.2, two models have identical action-specific success probabilities and identical randomized records, but give different answers about the same observed case under the other action. MMP.19 returns that ambiguity; a feasible observation is considered through MMP.16 only if it could resolve a useful distinction. Returning to the future expected-outcome criterion can make the unresolved same-case relation irrelevant. The earlier choice is then usable without that extra inquiry.
+Check what the available laws determine. In MMP.19:5.2, two models have the same success probability for each action and give every action–outcome pair the same probability under fair random assignment. Yet for a case observed to succeed under action 1, they give different probabilities of success under action 0. MMP.19 returns that ambiguity; a feasible observation is considered through MMP.16 only if it could resolve a useful distinction. Returning to the future expected-outcome criterion can make the unresolved same-case relation irrelevant. When the expected outcomes already settle the choice, no such inquiry is needed for it.
 
 The connection can stop at a sufficient existing choice. The needed comparison determines whether to construct a report, a continuing instruction or a same-case counterfactual.
 
@@ -279,7 +279,7 @@ A change of question can change what the two models must exchange. Suppose the r
 - **Situation:** A request can be left unassigned or assigned option 0 or 1. The data format uses a presence bit and an option bit.
 - **Question:** Does counting the records count the intended assignments?
 - **First useful result or blocker:** A representation with three possibilities per request, or weights that correct duplicate representations. When the presence bit is zero, either option bit denotes the same absent assignment.
-- **Start with:** [MMP.10 - Construct and Revise a Mathematical Constraint Formulation](#mmp10---construct-and-revise-a-mathematical-constraint-formulation), especially :5.2. Construct a valid representation, then determine whether its multiplicities preserve the requested count or sampling law.
+- **Start with:** [MMP.10 - Construct and Revise a Mathematical Constraint Formulation](#mmp10---construct-and-revise-a-mathematical-constraint-formulation), §4.3 (worked case in §5.2). For records that each represent one object, check that every intended object is covered. Add the weights of the records for each object and compare with its required weight. For counting, give each object unit weight.
 - **Stop or return:** Use a sufficient count or representation. Reopen the translation when requirements or the requested operation change; a representation adequate for finding an assignment can still distort counting.
 
 # Mathematical Modeling DPF Architectural Reference
@@ -358,7 +358,7 @@ A question about the same case under another action needs a further connection. 
 
 [MMP.8](#mmp8---formulate-information-dependent-choices-mathematically) separates circumstances from choices and specifies when information arrives. It then formulates whether the work needs a fixed decision or an instruction depending on an available report, and whether performance is required for each admitted circumstance or on average under a stated probability law.
 
-This formulation can expose a change needed in the work itself: try observing earlier or distinguishing another circumstance. Check who could permit a different action. If a different result might serve, check it with those who rely on the result. Take any proposed change of terms to those entitled to agree to it. C.39 develops a missing way to obtain the result; B.1.5.CM constructs and qualifies the proposed composition of observing and acting Methods. Their timing and resource demands return as premises of the mathematical question.
+This formulation can expose a change needed in the work itself: try observing earlier or distinguishing another circumstance. Check who could permit a different action. If a different result might serve, compare what it would let each recipient do with what their work calls for. Ask the recipients about any unresolved use that could change the choice. Take any proposed change of terms to those entitled to agree to it. C.39 develops a missing way to obtain the result; B.1.5.CM constructs and qualifies the proposed composition of observing and acting Methods. Their timing and resource demands return as premises of the mathematical question.
 
 An information-dependent instruction needs both an obtainable report and a participant able to act on it at the stated time. Check this condition for the combined method. A correct reporting law and a correct decision calculation can still describe an instruction that the proposed work cannot perform.
 
@@ -392,7 +392,7 @@ The Readme illustrates two further connections: carrying intervention consequenc
 
 ### MMP.Reference:3.7 - Constituent actions in ongoing work
 
-While constructing a model of recorded observations, summing over unrecorded alternatives can be part of forming the observation law, within the modeling inquiry already under way. If the observing procedure changes from recording a below-threshold result to omitting the case entirely, that local operation must follow the changed selection rule. Mathematical calculation and knowledge of the subject may both be available while the intermediate description of observation is missing. MMP.7 helps construct the recorded-data law; the applicable conditions of that procedure come from its source or a qualified contributor.
+To place a calculation in the modeling work, follow its result into the inference that needs it. Establish which relations make that calculation applicable and who can supply them. For example, while constructing a model of recorded observations, summing over unrecorded alternatives can be part of forming the observation law, within the modeling inquiry already under way. If the observing procedure changes from recording a below-threshold result to omitting the case entirely, that local operation must follow the changed selection rule. Mathematical calculation and knowledge of the subject may both be available while the intermediate description of observation is missing. MMP.7 helps construct the recorded-data law; the applicable conditions of that procedure come from its source or a qualified contributor.
 
 FPF B.1.5.EW helps recover these constituent–whole connections; B.1.5.RS examines a proposed replacement. For a decision about the model, follow the recorded-data law into the inference that uses it. For designing the inquiry, establish whether its method requires the investigators to derive that law themselves or permits an applicable result from the measuring team. To say how a particular investigation obtained its result, identify the derivation or supplied calibration that it actually used. These questions need different evidence even when the reported probabilities agree.
 
@@ -400,7 +400,7 @@ FPF B.1.5.EW helps recover these constituent–whole connections; B.1.5.RS exami
 
 When the proposed operations are already known, MMP.21 compares the consequences of their order, combination and allocation. Identify what each recipient can observe now and in later uses, including what they can learn by combining replies. Represent shared state and each shared resource once. A mathematical bound can reject an arrangement before implementation. A construction shows what works in the model. To use it, match each operation to an available performer, input, time and resource and check that the assignments can hold together. C.32.MWA.PP receives the result together with its practical assumptions and moved burden.
 
-When the mathematics instead suggests a new way of working, MMP.22 reconstructs the candidate rule. Sharing a deterministic preparation can preserve results. Copying a reading cannot supply a second independent measurement, even if the worst possible error of the average stays the same. Reordering first-failure checks can save expected effort. To report every failed condition, skip a check only if the remaining evidence establishes its outcome and the check itself is optional. The transformation must therefore retain the full required result and yield operations whose inputs and support are attainable. A.3.1.MV retains a reusable variant, while a changed description or one Work schedule keeps its own subject.
+Use MMP.22 to devise a different way of working. Trace the desired improvement back to an operation that limits it. Try combining that operation with a step that uses its result. Can you derive the needed result directly? Map the changed calculation back to what each performer could do (MMP.22 §§4.1–4.4). Sharing a deterministic preparation can preserve results. Copying a reading cannot supply a second independent measurement, even if the worst possible error of the average stays the same. Reordering first-failure checks can save expected effort. To report every failed condition, skip a check only if the remaining evidence establishes its outcome and the check itself is optional. The transformation must therefore retain the full required result and yield operations whose inputs and support are attainable. A.3.1.MV retains a reusable variant, while a changed description or one Work schedule keeps its own subject.
 
 Use the existing way or a cheaper direct construction when it already supplies the needed consequence. Mathematical construction can establish a needed dependency, identify a preserved result or reveal a new possibility.
 
@@ -424,7 +424,7 @@ A modeller explaining the reduction can say, “Our **state description** is the
 
 Now transfer only from the first buffer. One admissible model, `A = 0.8*I`, leaves 6.4 there. Another, `A = 0.8*[[0,0],[1,1]]`, leaves none there. Both give the same total. Under the same holding requirement, 7 free units still suffice. The first model rules out a guarantee that capacity 4 suffices for the first buffer. Whether 4 suffices for the actual transfer is still open when either distribution is possible. If unloading during transfer is allowed, the receiver needs space for the peak jointly accumulated amount under the allowed transfers and withdrawals. Return to the retained model family to ask which differences can affect the local amount. An observation may justify its cost if it could establish whether the first buffer’s contents will fit or change the receiver choice (C.16.IR and C.11.DUA). The revised use changes what the model must preserve while leaving the total calculation valid for its original question.
 
-Other bodies show different mathematical work: representing partial functions without distorting the requested count, deriving a bound after removing population detail, and constructing an unknown response while preserving its shape. Use their worked cases to learn the corresponding operations and their limits. The choice among those operations follows the difficulty, not the example's subject.
+When several records stand for one object, use MMP.10 §4.3 to recover the intended count. For a bound after removing detail from an evolution model, trace what that detail contributed (MMP.9 §§4.2–4.3). To let an unknown response vary while preserving known properties, construct a family under those restrictions (MMP.11 §4.2). Each method shows how to apply the construction in §5.
 
 ## MMP.Reference:5 - Conformance Checklist - Can the result do its intended work?
 
@@ -487,7 +487,7 @@ Source changes matter when they alter an operation, its assumptions, its practic
 
 B.5.QD helps turn a result or obstruction into a further question. A model can expose a distinction or make a comparison possible before it supplies a numerical answer. If the question is fixed, identify which part of its answer this change enables. A bound on all compatible parameter values can settle a threshold while leaving a request for the value in a particular run open. If choosing a new direction belongs to the modeler, assess the further question by the mathematical or practical work it could enable.
 
-For a question about acquiring or transferring modeling capability, identify the performer who needs it and the preparation and support required for later work. Use Human Capability Development (HCD) for a person’s learning, Explanation Design (EXD) when a recipient needs an explanation, and the appropriate development method for another performer. To assess the choice of a model, offer the working question and usual evidence before showing the equations. Inspect which quantities the performer can obtain and how they connect the calculation to the work. Checking a supplied calculation can leave both choices open.
+For a question about acquiring or transferring modeling capability, identify the performer who needs it and the preparation and support required for later work. Use Human Capability Development (HCD) for a person’s learning, Explanation Design (EXD) when a recipient needs an explanation, and the appropriate development method for another performer. To assess a model choice, establish how to obtain its inputs, derive what follows from the chosen relations and check whether the result under its intended interpretation answers the working question (§§3.1–3.3). For evidence of independent choice, look for work done before a hint or a supplied equation identified which quantities to use or how to relate them. If current ability is still in question and a new observation would help, give the performer the working question and usual evidence. Leave those choices open and check what the performer chose and what help they used. Checking a supplied calculation alone cannot establish independent choice.
 
 For evaluating alternatives and improving them, reuse FPF's characteristic, comparison and development methods. Define the consequences that matter for the question, including approximation, explanatory use, effort and ability to revise the model when relevant. Different models may supply different contributions. The next modeling operation follows the deficiency or opportunity that comparison identifies.
 
@@ -555,7 +555,7 @@ For a function or shape over an infinite domain, identify the family selected by
 
 State what a well-formed assignment represents. It may specify one complete candidate or retain properties shared by several. For a finite function with Boolean graph entries `r_ij`, totality and single-valuedness together require exactly one selected entry per row. For a partial function allow zero or one, with zero meaning no output. Injectivity adds at most one per column.
 
-**Can we use both representations together?** Derive a condition that makes them refer to the same object. With output variables and indicators, require `r_ij=1` exactly when the output at i is defined and equals j. Check both directions. Every intended object must still have a joint representation. Every joint representation must give consistent answers for that object under all operations needed. Include the cost of keeping them consistent (§5.1).
+**Can we use both representations together?** Derive a condition that makes them refer to the same object. With output variables and indicators, require `r_ij=1` exactly when the output at i is defined and equals j. To retain the full set of objects, check both directions. Every intended object must still have a joint representation. Every joint representation must give consistent answers for that object under all operations needed. If you deliberately keep only part of the set, establish what the restricted formulation can answer (§§4.2, 4.4). Include the cost of keeping them consistent (§5.1).
 
 Express the original constraints on that same assignment. Use conjunction for simultaneous conditions, disjunction for allowed alternatives and implication when one choice imposes a condition. An implication alone supplies no timing. Use time quantities or a sequence when order matters. Replacing a joint relation by bounds on its separate variables requires showing that the lost dependence cannot change the answer (§5.3).
 
@@ -574,7 +574,7 @@ Choose the direction of the correspondence from the conclusion the recipient nee
 Match that reach to the requested result:
 
 - To use a witness, recover the object and show that it meets the restrictions of the original problem.
-- To conclude that no intended object exists from inconsistency of the formulation, every intended object must have a representation in it.
+- To infer impossibility from an inconsistent formulation, show that the existence of a solution to the original problem would imply a satisfying assignment. Start with an arbitrary solution. Represent it directly or show how it would yield a solution within the represented family (§4.2).
 - To infer all possible values, translate the quantity as well as the admissible cases; C.16.IR supplies the projection question.
 - To optimize, translate the objective and preference as well as feasibility. Distinguish a bound from a value attained by an object.
 - To count or sample objects, account for multiple representations of the same object. One representation per object is one solution; weighting or grouping representations can be another.
@@ -641,7 +641,7 @@ Compactness can hide duplicate records or omitted possibilities. Judge the repre
 
 ### MMP.10:7 - Conformance Checklist
 
-- Can the reader identify a candidate object before interpreting the variables, including what is supplied, unknown or selectable?
+- From the original question or the operation the result must support, describe what would count as one candidate before choosing variables. Separate what is supplied, what is to be inferred, what can be chosen and what can vary independently of that choice (§4.1).
 - Do domains, units, shared quantities and definedness express the intended possibilities?
 - Which assignments are meaningful? What objects do they represent? How do the facts, rules or assumptions in the original problem restrict those objects?
 - Do conditions that must hold together refer to the same assignment? Are alternatives and conditional restrictions preserved?
@@ -762,7 +762,7 @@ A penalty during fitting offers a different construction: it discourages violati
 
 Choose a representation whose operations fit the required use and available resources. A table can represent a finite function. A basis expansion or program can retain a useful structure. A neural representation can supply a flexible adjustable function. The meaning of its inputs and outputs, and the retained relations, remain part of the model.
 
-Check two different questions. Does every admitted parameter setting produce a relation allowed by the construction? Does the construction cover all relations needed for the present conclusion? A witness may need only one candidate; an impossibility claim over all admissible models needs coverage of that whole family or another sufficient argument.
+Check two different questions. Does every admitted parameter setting produce a relation that satisfies the retained conditions on the subject (§§4.1–4.2)? Does the construction cover all relations needed for the present conclusion? A witness may need only one candidate; an impossibility claim over all admissible models needs coverage of that whole family or another sufficient argument.
 
 State restrictions introduced by knots, basis functions, regularity, network architecture or domain truncation when they can change the answer. A numerical fit inside the restricted family answers for that family. If its consequence is sufficient, a more flexible family may add only cost. If the missing case matters, change the representation.
 
@@ -890,7 +890,7 @@ A subject law can also be applied outside its range or boundary. Preserve its gr
 | Fit each contribution independently despite a shared identity | The fitted whole can violate the identity. | Build the shared quantity or joint condition into the family. |
 | Treat a penalty as an enforced relation | A small fitting loss can conceal a consequential violation. | Match the construction and obtaining method to the allowed discrepancy. |
 | Treat a finite fitted family as all admissible relations | A failure inside it becomes an unsupported impossibility claim. | State its restrictions and widen or bound the family when the question needs it. |
-| Identify parameters when only a consequence is needed | Work is spent resolving distinctions that do not change use. | Apply the observation relation to the receiving consequence. |
+| Identify parameters when only a consequence is needed | Work is spent resolving distinctions that do not change use. | Use the observation relation to find which models still fit. Check that some do. Derive the consequence across them. A shared answer or a sufficient bound can settle the question (§4.5). |
 | Transfer an observational fit to an intervention without modeling the mechanism change | Models agreeing on observed behavior can imply different intervention effects. | Construct the mechanism replacement and the alternatives it can distinguish. |
 
 ### MMP.11:9 - Consequences
@@ -901,7 +901,7 @@ The cost is constructing and checking the representation. Strong restrictions re
 
 ### MMP.11:10 - Architectural Rationale
 
-Constructing the free part through the retained relations makes the reason for a property inspectable. A shared transfer preserves a total because the same quantity enters with opposite signs. In §5.1 the response is nondecreasing because each increment is an integral of a nonnegative function divided by the positive total H. Those reasons remain available when coefficients or learned functions change.
+To see what the construction preserves, substitute an arbitrary permitted choice of the adjustable part into the coupled relations. Derive the property with that choice still open (§§4.2–4.4). A shared transfer preserves a total because the same quantity enters with opposite signs. In §5.1 the response is nondecreasing because each increment is an integral of a nonnegative function divided by the positive total H. Those reasons remain available when coefficients or learned functions change.
 
 Separating function, representation and receiving consequence also permits economical inference. Many representations of the same function need not be distinguished. Functions that agree on the needed consequence may remain as alternatives. A new intervention can make a formerly irrelevant difference decisive.
 
@@ -940,7 +940,7 @@ Revisit the chosen family when new subject knowledge changes its restrictions, a
 
 Use this pattern when a mathematical problem mixes quantities you may choose with quantities you do not control, or when a proposed solution depends on information that arrives too late. A solver can find a configuration for each possible circumstance while leaving you unable to select one in advance. A simulation can show a successful continuation because it chose an environmental value that the acting system cannot choose.
 
-Start with the result the working arrangement must achieve. When the choice is yours to model, identify the participants who can act, the choices available to each, and what each can know in time. A proposal for one action can then be checked directly. For a proposed rule, check whether its prescribed choice can be made from the information available at the time. The rule may assign different actions in circumstances the chooser cannot distinguish. For one chooser who must guarantee success in every case, ask whether each available observation admits an action that works in all circumstances compatible with it. For a probability or expected-loss requirement, evaluate the outcomes of a rule using the timely information and any permitted randomization under that criterion. For joint action, establish that the participants’ own choices can produce the required result together. A conflict can require a different policy, information or decision time. A rule that already meets the requirement can be used as it stands.
+Start with the result the working arrangement must achieve. When the choice is yours to model, identify the participants who can act, the choices available to each, and what each can know in time. A proposal for one action can then be checked directly. For a proposed rule, check whether its prescribed choice can be made from the information available at the time. The rule may assign different actions in circumstances the chooser cannot distinguish. For one chooser who must guarantee success in every case, find which actions work in all circumstances compatible with each possible report. Check that one allowed rule can make these choices together (§4.4). For a probability or expected-loss requirement, evaluate the outcomes of a rule using the timely information and any permitted randomization under that criterion. For joint action, establish that the participants’ own choices can produce the required result together. A conflict can require a different policy, information or decision time. A rule that already meets the requirement can be used as it stands.
 
 The result is a mathematical formulation of the available choices and the requirement they must satisfy, including their dependence on information. It can establish a feasible fixed choice, a policy, a counterexample to the proposal or the missing contribution. This is a general modeling method for design, prediction and control questions. Use it to formulate the question before selecting a solver or a control algorithm.
 
@@ -1128,8 +1128,8 @@ Optimization tools encourage viewing every variable they can assign as an availa
 
 | Failure in this work | Repair |
 | --- | --- |
-| A solver changes an external load or unknown state to satisfy the goal. | Treat it as a circumstance and apply the required quantifier. |
-| A separately optimal action for every future is presented as one available strategy. | Group cases by the information available at the decision; require a common action within each group. |
+| A solver picks a favourable circumstance and treats it as the performer’s choice. | Trace what the performer can change by the deadline. One favourable circumstance may settle possibility. For a guarantee, cover every circumstance in scope. For a risk limit, identify the event and which uncertainties the probability covers (§§4.1–4.3). |
+| A separately optimal action for every future is presented as one available strategy. | For each chooser, group histories by what that chooser can tell in time. Use one choice per group for a deterministic rule. For a randomised rule, use the same distribution within each group and only draws the choosers can actually use or share. Test the resulting choices together under the promised criterion (§§4.2–4.4). |
 | A favourable outcome or an empty set of outcomes passes for guaranteed performance. | Establish feasibility and check the goal over all allowed outcomes. |
 | A larger uncertainty set is called safer without examining its subject meaning or cost. | Check which circumstances can occur together. Trace the effects of a failure in each case and check what protection the work calls for and which cases any agreement covers. |
 | The team insists on a better observation just to choose an action even though one action already works in every case. | Use the common action if it suffices. Meet any separate observation requirement. Weigh what an optional observation could add against its cost. |
@@ -1140,7 +1140,7 @@ The formulation prevents computation from supplying unavailable control or fores
 
 ### MMP.8:10 - Architectural Rationale
 
-Quantifier order and permitted dependence express different aspects of the working problem. 'For each circumstance there is an action' concerns a family of possible solutions. An executable policy also needs a way to select its action from obtainable information. Grouping indistinguishable circumstances makes that additional condition visible and gives a constructive test for finite cases.
+Quantifier order and permitted dependence express different aspects of the working problem. 'For each circumstance there is an action' concerns a family of possible solutions. An executable policy also needs a way to select its action from obtainable information. For a finite deterministic choice, give each chooser one action to select per distinguishable report. Try assignments of actions to these reports, keeping each assignment fixed wherever the same chooser gets the same information. Test the combined actions in every admitted circumstance for a guarantee (§4.4). If randomisation is permitted, establish which draws the participants can use and how they affect the required probabilities.
 
 This mathematical formulation can describe physical adjustment, resource allocation or computational interaction. Its source premises and available actions differ across those practices. The method keeps those differences explicit while reusing the same reasoning about choices and information. It complements FPF's continuation and computation methods by constructing the mathematical answer condition they consume.
 
@@ -1294,7 +1294,7 @@ When the available information is a set of possible circumstances, evaluate a po
 
 A stage-by-stage worst-case calculation is justified only if the retained description preserves which continuations remain possible. In particular, one unknown parameter fixed throughout a run cannot silently take a different worst value at each stage. Retain the possible parameters coupled to the costs already incurred under each, even when those costs were unobserved. Keep whole trajectories if needed. :5.4 shows a choice reversed by losing this dependence.
 
-**Who can act on the next observation?** A technician can change the next test after seeing a reading. A colleague who gets only the final report may have to use the same rule after several different readings. Plans made separately after each reading can rely on the colleague interpreting the same report in two incompatible ways. For a guarantee, [keep track of which rules for the colleague still work](#mmp16451---which-tests-and-what-report-will-let-someone-else-decide).
+**Who can act on the next observation?** Separate the choices that can depend on a reading from those that must still agree across branches. An observer who sees a reading can use it to choose the next test. Someone acting on the final report must use one rule wherever the same report and local information arrive. For one final decision on a reliably delivered report, suppose the possibilities are finite, the tests bounded in number and the observer remembers the history. To guarantee success, [keep track of which rules for the recipient still work](#mmp16451---which-tests-and-what-report-will-let-someone-else-decide). For a proposed test, keep rules that work after every possible reading. If the observer can forget, check the observer’s choices across indistinguishable histories too.
 
 Likewise, a terminal threshold depends on the accumulated amount. Retain that amount if it is observed; otherwise retain the uncertainty about it together with the other relevant state. In :5.3, current expected gain is enough to compare one objective but insufficient for another.
 
@@ -1413,11 +1413,11 @@ A model with one decision maker can also conceal information held separately by 
 
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
-| Latest reading called the state | Histories with different resources or beliefs become indistinguishable. | Compare the histories' allowed actions and continuation, then retain the missing distinction. |
+| Latest reading called the state | Histories with different resources or beliefs become indistinguishable. | Compare the available actions and continuations on histories sharing that reading. Restore what matters to the requested choice, value or explanation. A common action can suffice despite different forecasts (§4.3). |
 | Future knowledge used now | A policy selects a branch before its observation arrives. | Place observations and commitments on the same decision timeline. |
 | Immediate score treated as total value | Resource use or information acquisition changes the future comparison. | Include the continuation under each current action. |
 | Every objective written as a sum of immediate rewards | A terminal target or policy constraint changes meaning. | Preserve the criterion and augment the state or formulation where it needs history. |
-| Independent worst values substituted for one fixed unknown | The calculation creates a trajectory excluded by the model. | Preserve coupling across stages or explicitly adopt the enlarged uncertainty set. |
+| Independent worst values substituted for one fixed unknown | The calculation creates a trajectory excluded by the model. | Keep the same unknown throughout each admitted trajectory (§4.5). A larger set can yield a conservative bound. Before using its exact worst case as the answer, justify that case for the original task or agree a changed task. |
 | Convergence treated as decision sufficiency | A solver can converge for a representation that loses relevant history. | Identify the solved problem and evaluate the returned policy under the intended model. |
 
 ### MMP.8.SD:9 - Consequences
@@ -1434,7 +1434,7 @@ The construction begins with available histories because they expose which infor
 
 Prediction contributes the distribution or set needed to describe a continuation. Decision modeling additionally specifies allowable actions and how consequences are accumulated and compared. In :5.3, identical transition knowledge supports different policies after a change of goal. In :5.2, identical diagnostic accuracy has different value after a change of timing.
 
-A full history tree is a serious alternative to state compression. For a small problem it is often the clearest and cheapest model. A fixed plan is adequate if it remains feasible throughout and future information cannot improve on it under the chosen criterion. For a proposed observation, check which choices could still use it when its result arrives (§5.2). For larger problems, a justified compact state makes repeated questions reusable by computational methods.
+A full history tree is a serious alternative to state compression. For a small problem it is often the clearest and cheapest model. For a feasibility question a fixed plan can suffice if it works throughout. To claim it is optimal, rule out a better admissible plan, including another fixed plan as well as any policy using later information (§§4.4–4.5). For a proposed observation, check which choices could still use it when its result arrives (§5.2). For larger problems, a justified compact state makes repeated questions reusable by computational methods.
 
 The continuation relation describes the mathematical problem consumed by those methods. It does not prescribe a solver or the worth criterion. This keeps model construction usable in physical operations, investigation, computational work and method design without replacing their subject methods.
 
@@ -1566,7 +1566,7 @@ Identify how the requested quantity depends on theta or on a future outcome. Two
 
 **What can still be decided?** With a known law of the records, consider the target over **all** joint laws that produce it under the stated assumptions. For finite cases, give each allowed subject–report pair a nonnegative probability. Sum over subject cases for each report and equate the sum to that report's probability. Impose the recording rule and any other restrictions, including common parameters across reports. No solution means the assumptions conflict. With solutions, minimize and maximize the target over them or bound it in the direction that matters. To claim endpoint values, exhibit laws that attain them. Keep track of excluded endpoints when the decision uses equality.
 
-For a binary result that is either reported truthfully or missing, add the probability of a reported success to the probability of a missing result multiplied by the success rate among missing cases. This gives the overall success rate. Use zero for the missing contribution if none are missing. Without further restrictions, assigning all missing cases to failure or all to success attains both limits. If the procedure or the subject law restricts the assignments, rederive the limits. When the question compares two actions, use the same law for both. A bound on their difference across admissible laws can settle the choice even when their separate ranges overlap or neither total is known (MMP.22 §4.5).
+For a binary result that is either reported truthfully or missing, add the probability of a reported success to the probability of a missing result multiplied by the success rate among missing cases. This gives the overall success rate. Use zero for the missing contribution if none are missing. Without further restrictions, assigning all missing cases to failure or all to success attains both limits. If the procedure or the subject law restricts the assignments, rederive the limits. When comparing two actions, hold the underlying assumptions fixed across the comparison. Use each admissible law for both if the actions leave it unchanged. If an action changes how outcomes or reports arise, derive the law under each action from the same account of the mechanisms (§4.4, C.28). A bound on their difference across admissible laws can settle the choice even when their separate ranges overlap or neither total is known (MMP.22 §4.5).
 
 A finite sample usually leaves the record law itself uncertain. Use MMP.13 to account for sampling when drawing population conclusions. A known count in a fixed cohort can settle a question about that cohort directly.
 
@@ -1636,7 +1636,7 @@ The visible dataset invites treating its rows as the whole observation procedure
 
 ### MMP.7:7 - Conformance Checklist
 
-- Can a reader identify the unit and scope of the target, how the observing procedure turns those units into records, and every distinction between reports that can affect this inference?
+- From the question, specify the unit and scope of the target. Trace how the procedure can record or omit each unit. If two reports are treated alike, show why their difference cannot affect this inference (§§4.1–4.4).
 - Do the subject and recording factors describe the stated procedure, including what it fixes and what it reveals?
 - How did you account for unobserved alternatives? Justify the sum, integral or conditioning step you used.
 - Was selection based on a hidden value, a noisy reading or both? Does the law normalize the reports actually sampled? Why would omitting a recording factor preserve the inference?
@@ -1652,7 +1652,7 @@ The visible dataset invites treating its rows as the whole observation procedure
 | Reported-case frequency is substituted for population frequency despite selective reporting. | Derive the included-case law and relate it to the population rate under the recording assumptions. A one-sided bound can settle a threshold question. Find the full range when required. Account separately for sampling uncertainty. |
 | An interval report is replaced by an event at its endpoint. | Sum or integrate the joint subject-and-recording law over the underlying values that can produce the report. |
 | A shared influence is averaged out independently for each reading. | Keep a fixed parameter common to all affected readings. For a shared random influence, check whether it cancels in the requested contrast. Otherwise average their joint law over the same draw. |
-| A likelihood is read as a probability distribution over the unknown parameter. | Supply the inferential method that turns it into the requested result. |
+| A likelihood is read as a probability distribution over the unknown parameter. | For a fixed record, compare how likely it is under different parameter values (§4.4). To obtain a posterior law for the parameter, supply a justified prior and update it with that likelihood (MMP.13). |
 | A fitted model is trusted because its simulator reproduces its own assumptions. | Separate computational agreement from the subject comparison needed for the use. |
 
 ### MMP.7:9 - Consequences
@@ -1665,7 +1665,7 @@ The observation procedure connects the subject to the data used in inference. Ke
 
 The factors are chosen for the procedure and question. Their order as a probability factorization does not establish a causal direction in the represented world. Several factorizations can describe one joint law; the subject account and intervention question determine any causal interpretation.
 
-This method uses C.16's measurement and resolvability work while supplying the probability operations those patterns leave to statistical modeling. To derive the law of the records, work out when to condition on inclusion, integrate a shared influence once or use a tail probability. The recording procedure determines the operation.
+This method uses C.16's measurement and resolvability work while supplying the probability operations those patterns leave to statistical modeling. Trace what each underlying case can produce. Average the chance of the requested report over the law of those cases (§§4.2–4.3). The sampling plan tells you whether to condition on inclusion or keep the count as evidence. A random influence shared by several readings enters their joint calculation once. A fixed timeout gives a tail probability when reaching that time without the event is exactly what the report records.
 
 ### MMP.7:11 - SoTA-Echoing
 
@@ -1813,7 +1813,7 @@ For a smoothing scale or a stopping time, derive how the scale affects both cont
 
 Repeat the comparison when the reference, penalty or observations change. An empirical selection rule needs evidence for the intended use. A few numerical trials can reveal a failure. A guarantee needs an argument covering the stated variation.
 
-If no supported strength gives the needed sensitivity and tolerable loss, narrow the target or return the missing contribution. A stronger penalty can make outputs nearly constant while leaving them useless for the question.
+If no supported strength gives the needed sensitivity and tolerable loss, check whether a less sensitive quantity would serve and obtain agreement to any change of the promised result (§4.6), or identify what is missing. A stronger penalty can make outputs nearly constant while leaving them useless for the question.
 
 #### MMP.12:4.5 - Separate recovery error from solving error
 
@@ -1946,7 +1946,7 @@ This method extends compatible-case interpretation by constructing the recovery 
 
 ### MMP.12:11 - SoTA-Echoing
 
-**How should a needed reconstruction be stabilized at the available accuracy?** Compare direct inversion or least squares, a sufficient bound (C.16.IR) and regularization. In §5.1 the sign needs only the bound. The nominal split requires a gain of at most 50 with the original errors. With the tighter observation, direct inversion with gain 100 meets the error limit with no shrinkage. To minimize worst-case absolute error over the new interval, choose its midpoint instead.
+**How should a needed reconstruction be stabilized at the available accuracy?** Compare direct inversion or least squares, a sufficient bound (C.16.IR) and regularization. Start with the quantity the recipient will use. If a bound settles the question, stop there. Otherwise compare how much each rule amplifies the admitted errors and what it loses even on exact records (§§4.2–4.5). In §5.1 a bound settles the sign without selecting a split. Direct inversion has gain 100. When the measurement error bound drops to 0.002, its contribution to the contrast error is at most 0.2, within the unchanged limit of 1. We can then obtain a nominal split without shrinkage. To minimise worst-case absolute error for a given record, compare estimates over all compatible target values. For a closed bounded interval of real values, its midpoint attains that minimum when any real estimate is permitted.
 
 **Adopt** the separation of propagated error and bias in [Clason, *Regularization of Inverse Problems*, Chapter 4, (4.2) and (4.4), Chapters 6–7](https://arxiv.org/pdf/2001.00617v4#page=35). A discrepancy rule with threshold `tau*delta` for `tau>1` can accept a residual larger than delta. This is why §§4.4–4.6 distinguish selection, compatibility and the target criterion. Check the assumptions on the forward operator for the result you use. Justify the penalty by properties of the subject or by the stated purpose of a nominal selection. Reopen the choice when a simpler recovery suffices or a change in errors or model defeats the selected strength.
 
@@ -2091,7 +2091,7 @@ This includes both uncertainty in unknowns and the modeled variation of a new ou
 
 `Var(Y_new|y) = E[Var(Y_new|theta,y)|y] + Var(E[Y_new|theta,y]|y).`
 
-The second term alone concerns uncertainty in the conditional mean. It is not the full predictive variance.
+The second term alone concerns uncertainty in the conditional mean. It gives the full predictive variance only if the expected conditional variance is zero.
 
 For a frequentist prediction set, construct a region of past and future records with at least the required probability under each admitted parameter value. Given the observed past, return the future values paired with it in that region. The set covers the future exactly when the pair belongs to the region. This gives repeated-sampling coverage over the pair. Coverage conditional on a particular past needs a separate argument.
 
@@ -2113,7 +2113,7 @@ If predictions fail, use MMP.14 to locate the discrepancy and test a revision. D
 
 #### MMP.13:4.7 - Return the conclusion at its established meaning
 
-Return the target, the estimate or distribution, the meaning of its uncertainty, and the assumptions whose variation changes its use. Identify a numerical approximation limit separately. Give the receiver enough to distinguish a frequentist coverage claim, a posterior probability and a predictive claim without consulting the fitting software.
+Return the target, the estimate or distribution, the meaning of its uncertainty, and the assumptions whose variation changes its use. Identify a numerical approximation limit separately. Say whether the claim concerns an unknown quantity or a future outcome. For either target, state what varies across repetitions in a coverage claim or what prior and records a posterior probability depends on (§§4.3–4.5).
 
 Use the sufficient result. C.11.DUA helps compare another observation, a changed formulation, more computation or action with remaining uncertainty when that choice is live. B.5.RR carries a changed premise through the reasoning; MMP.8 receives inference when a choice needs its consequences and preferences.
 
@@ -2181,7 +2181,7 @@ B is independent of the individual errors, shared by all readings in one setup, 
 
 `Var(mean(Y))=1+1/4.`
 
-The confidence interval for mu widens to [7.809,12.191]. Treating B as a fresh independent error on each row would instead give variance 2/4 and understate the uncertainty. More readings in this same setup reduce the individual-noise term but leave the calibration term.
+The confidence interval for mu widens to approximately [7.809,12.191]. Treating B as a fresh independent error on each row would instead give variance 2/4 and understate the uncertainty. More readings in this same setup reduce the individual-noise term but leave the calibration term.
 
 Prediction also depends on what stays shared. A new reading in the same setup has the same B, which cancels in `Y_new-mean(Y)`; the prediction-error variance remains 1+1/4. A reading in a new setup with independent B_new has variance `1+1+1+1/4=3.25` for that error, giving approximately [6.467,13.533].
 
@@ -2213,7 +2213,7 @@ Bayesian and frequentist results are compared by the conclusions they support. A
 
 ### MMP.13:7 - Conformance Checklist
 
-- The unit, weighting where relevant, conditions and scope of the inferential target fit its receiving use. Nuisance unknowns and the subsequent decision remain identifiable separately.
+- The unit, weighting where relevant, conditions and scope of the inferential target fit its receiving use. Distinguish the target from the other unknowns in the observation model and from any later choice of action. Check whether uncertainty in those unknowns affects the target (§§4.1–4.2).
 - The observation law retains consequential recording, dependence and stopping assumptions.
 - The estimator's repeated-use claim or the posterior's conditioning assumptions are recoverable; normalization or coverage has an applicable basis.
 - Joint uncertainty is propagated to the target. Parameter uncertainty, future-observation variation and numerical error are distinguished.
@@ -2227,7 +2227,7 @@ Bayesian and frequentist results are compared by the conclusions they support. A
 | A confidence interval is read as posterior probability for the observed interval. | State which object varies under the probability law and which claim the construction supports. |
 | A likelihood curve or penalized optimum is treated as a posterior distribution. | Supply and normalize the prior-likelihood construction before using posterior probabilities. |
 | A derived result is computed only from parameter means or separate standard errors. | Transform the joint inference; retain nonlinear effects and covariance. |
-| More readings are assumed to remove a shared uncertainty. | Derive the variance under the actual dependence, as in :5.2. |
+| More readings are assumed to remove a shared uncertainty. | Trace the shared term through the quantity you need. It may cancel in a difference or persist in an average. If it is random, use its joint law. For an unknown fixed offset, check what the observations can distinguish (§§4.2, 4.5 and §5.2). |
 | Smaller Monte Carlo error is reported as less subject uncertainty. | Qualify the computed summary separately from the distribution it summarizes. |
 | The prior or fitted model is changed without recalculating the receiving conclusion. | Carry the revised assumption through the target and uncertainty calculation. |
 
@@ -2247,7 +2247,7 @@ This preserves the distinction from inverse-problem regularization, numerical co
 
 **Carrying fitting into the required conclusion.** **Adopt** target-specific propagation of joint uncertainty rather than reporting a coefficient table or substituting parameter means. [Gelman, Vehtari and McElreath, *Statistical Workflow*, §§1.3–1.6 and 1.10, author manuscript dated 5 December 2025 for the 2026 article](https://sites.stat.columbia.edu/gelman/research/published/Statistical_Workflow_article.pdf) explains how dependencies, derived quantities and calibration affect both Bayesian and non-Bayesian workflows. This changes :4.1 and :4.5–4.6. A claim that the chosen model fits the subject still needs evidence for that model. In :5.1 and :5.3 the extra calculation is small and produces the requested probability or workload estimate. Reopen when another construction gives the same target meaning and uncertainty at lower effort, or when changed dependencies defeat the propagation.
 
-**Uncertainty near a parameter boundary.** A common default is the normal standard-error interval, which collapses in :5.1. **Adopt** binomial tail inversion when its fixed-sample coverage is the requirement; **retain** a posterior alternative when its prior-conditional probability is wanted. [NIST/SEMATECH e-Handbook, §7.2.4.1](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) supplies the explicit comparator and small-sample construction. The few tail calculations cost little here and repair the degenerate result; discreteness can make coverage conservative. A posterior requires the additional prior and can change materially with it. This comparison governs :4.3–4.4 and :5.1, not a universal preference for exact intervals. Reopen for a changed sampling law or a justified approximation that meets the same coverage need more efficiently.
+**Uncertainty near a parameter boundary.** A common default is the normal standard-error interval, which collapses in :5.1. Check the distribution of the statistic at and near the boundary under the actual observation plan (§4.3). For a fixed number of independent trials with one common event probability, **adopt** binomial tail inversion when its coverage is wanted. **Retain** a posterior alternative when the requested probability conditions on the data under a stated prior. [NIST/SEMATECH e-Handbook, §7.2.4.1](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) supplies the explicit comparator and small-sample construction. The few tail calculations cost little here and repair the degenerate result; discreteness can make coverage conservative. A posterior requires the additional prior and can change materially with it. This comparison governs :4.3–4.4 and :5.1, not a universal preference for exact intervals. Reopen for a changed sampling law or a justified approximation that meets the same coverage need more efficiently.
 
 **Inference when observations determine stopping.** **Adapt** the simultaneous coverage construction in :4.3 when the observation plan allows a data-dependent stopping time. The guarantee concerns the chance that the intervals each contain their respective target simultaneously over the times considered. [Howard et al., *Time-uniform, nonparametric, nonasymptotic confidence sequences*, §1 and equation (1), arXiv:1810.08240v9](https://arxiv.org/html/1810.08240v9) supplies the stronger guarantee and its cost in interval width. Check that the sampling process meets the assumptions of the particular sequence you use. A fixed-time method can suffice for the observation plan it covers. Reopen when the actual stopping rule changes or a narrower valid construction improves the needed inference at comparable effort.
 
@@ -2301,7 +2301,7 @@ The working problem is to construct a comparison that can expose the relevant mi
 
 ### MMP.14:4 - Solution
 
-**Choose a consequential discrepancy → construct comparable predictions → locate the mismatch → change the implicated assumption → recalculate and compare the consequence → return the warranted use.**
+**Choose a discrepancy that could affect the use → compare like predictions and records → trace any mismatch → if a repair is justified, recalculate and compare its consequences → return the supported use or the remaining uncertainty.**
 
 #### MMP.14:4.1 - Choose the prediction and the discrepancy together
 
@@ -2363,7 +2363,7 @@ Then formulate a small number of plausible revisions. Show the changed mathemati
 
 | Located feature | Possible construction to examine |
 | --- | --- |
-| Residual means vary with an omitted input | Replace $m_0(x)$ by $m_0(x)+b\thinspace h(x)$, with a subject-admissible function $h$; estimate $b$ and recalculate the relevant conditional response. |
+| Residual means vary with an omitted input | For an omitted input $z$, try $m_0(x)+b\thinspace h(x,z)$ with a subject-admissible $h$. Estimate $b$ where the records support it and recalculate the conditional response. If $z$ will be missing at prediction time, average over its law given the information then available or qualify the forecast (§4.2). |
 | Dispersion varies by input while the mean remains adequate | Replace constant error scale by a positive function $s(x)$; compare conditional spread and the receiving tail probability. |
 | Residual sequences have dependence absent from the model | Model joint errors. A covariance can suffice for the variance of a sum. For tail risk, derive the block or horizon law, for instance from a recurrence $e_t=\rho e_{t-1}+\eta_t$ with specified initial and innovation laws. |
 | Available records exclude outcomes the prediction includes | Change the recording or selection component using the established inclusion rule; predict the retained records, keeping the latent law separately visible. |
@@ -2511,9 +2511,9 @@ Comparable predictions cost work. Adaptive repair consumes assessment informatio
 
 ### MMP.14:10 - Architectural Rationale
 
-B.5.TC aligns competing accounts; B.5.RR carries a changed premise into its consequences. Here the practitioner constructs a conditional discrepancy distribution, a predictive replication or a withholding scheme as the prediction requires.
+B.5.TC aligns competing accounts; B.5.RR carries a changed premise into its consequences. Here the practitioner constructs a comparison sensitive to a failure of the prediction in use. A direct comparison of bounds can suffice. For statistical predictions, §4.2 gives ways to condition, replicate or withhold records.
 
-MMP.13 determines inference under a model. This method examines where that model fails a needed prediction and changes a component before inference is repeated. MMP.7 prevents a change in recording from being mistaken for a change in the subject. MMP.11 supplies admissible replacement relations, while the subject method determines what those relations purport to represent.
+MMP.13 determines inference under a model. This method examines where that model fails a needed prediction and whether a component needs changing. A narrower use can remain sound without refitting. MMP.7 prevents a change in recording from being mistaken for a change in the subject. MMP.11 supplies admissible replacement relations, while the subject method determines what those relations purport to represent.
 
 A discrepancy alone leaves its cause open. Compare the conditional predictions, reproduce the selection rule or bound the numerical error to locate the failure.
 
@@ -2732,7 +2732,7 @@ The selected groups instead give $E[Y\mid A=1]=0.8(0.20)+0.2(0.80)=0.32$ and $E[
 
 This positive average effect is conditional on the causal account; the table does not prove exchangeability. An already supported account and sufficient estimate need no new experiment.
 
-If batch sizes differ, the fractions of batches alone do not give the two item-level means. In this table the within-condition increases are both 0.10. For the same target population of items under both modes, every mixture of the two conditions therefore gives the same increase. The question about improvement can be settled even when the two separate probabilities remain unknown. If the mode also changes which items are produced, specify the population whose improvement is at issue.
+If batch sizes differ, the fractions of batches alone do not give the two item-level means. Weight each batch by the number of target items it represents. Check whether the table and the causal assumptions still apply to items on that basis. If they do, the within-condition increases are both 0.10. For the same target population of items under both modes, every mixture of the two conditions therefore gives the same increase. The question about improvement can be settled even when the two separate probabilities remain unknown. If the mode also changes which items are produced, specify the population whose improvement is at issue.
 
 #### MMP.15:5.2 - Use a mediator, then withdraw a pathway exclusion
 
@@ -2844,7 +2844,7 @@ Failure of a familiar criterion can instead encourage unnecessary data collectio
 - The derivation uses the laws supplied by the recording and selection procedures.
 - Every causal substitution has an assumption or applicable graphical argument; every final data factor is available on its required support.
 - The witness or complete-method obstruction covers the target and scope claimed, including the given laws for a claim about those laws. An unfinished search is reported separately.
-- A returned bound is justified for all compatible cases; sharpness is claimed only with an attainability argument.
+- Justify a returned bound for every compatible case. To show it is sharp, show how to attain it or approach it arbitrarily closely. Claim attainment only in the first case.
 - Estimation uncertainty, causal assumption dependence and computational approximation retain their different meanings.
 - The result reflects changes that affect its derivation or use. A sufficient existing result does not trigger an obligatory new study.
 
@@ -2920,7 +2920,7 @@ Start with the intended use, the observations about the case or population, and 
 
 The mathematical prerequisites are function evaluation and the probability operations used in the chosen construction. A qualified contributor can supply them. The meaning of the variables, observations and interventions still needs subject knowledge. Small finite cases can be calculated by hand.
 
-For a population intervention effect, use MMP.15 and C.28.MR directly. A choice maximizing expected realized outcome under each action can also need only those intervention distributions, conditional on the information available before acting. Constructing a joint counterfactual law is useful when the receiving question depends on it.
+For a population question settled by the separate intervention laws, use MMP.15 and C.28.MR directly. A choice maximizing expected realized outcome under each action can also need only those intervention distributions, conditional on the information available before acting. Constructing a joint counterfactual law is useful when the receiving question depends on it.
 
 ### MMP.19:2 - Problem
 
@@ -3089,7 +3089,7 @@ The same-unit relation is part of the model. Its appropriateness in a physical, 
 
 | Recognizable failure | Repair |
 | --- | --- |
-| Use the population input law after receiving information about the case. | Condition under the factual account before evaluating its alternative response. |
+| Use the population law for a comparison that depends on what was known about the case. | For an explanation now, use the relevant case evidence. To assess a choice as it stood, use only what reached the chooser in time. Condition under the factual account before changing the mechanisms (§4.3). |
 | Independently simulate two marginals and interpret the pairs as the same units. | If the question depends on pairing, use the same underlying input for both actions in the model. Account for any evidence about the case (§§4.2–4.4). Given only the marginals, vary the pairing within those laws and any further restrictions to bound the requested comparison (§4.5). |
 | Replace a nested intermediate value by its population mean. | Compute the intermediate response for each common input before evaluating the outer mechanism. |
 | Report a uniquely identified answer because one chosen model yields a number. | Examine the target across the admissible models, or report the result as conditional on that model. |
@@ -3232,7 +3232,7 @@ The comparison need not be a probability calculation. A guaranteed separation, a
 
 For two attainable closed intervals of readings, with endpoints `L₁(d), U₁(d)` and `L₂(d), U₂(d)`, solve `U₁(d) < L₂(d)` or `U₂(d) < L₁(d)` within the feasible range. Equality admits a shared endpoint. Apply saturation and rounding before this comparison. Disjoint outer bounds suffice. Where the bounds overlap, establish that a common record is attainable before excluding the setting. With a second reading, require the same unknowns to explain both where the preparation preserves them. A change of input can defeat the compensation found in MMP.11:4.5.
 
-**If the purpose is to secure one acceptable action**, include every candidate action in a finite list. For each action derive the records possible when that action would be unavailable or would fail, taking account of what the design itself consumes or changes. Exclude settings where one record belongs to all those sets. At that record every choice could fail. Otherwise each possible record leaves an action that works throughout its compatible cases. Check that the decision maker can implement those choices together. For a statistical objective compare the record laws under §4.4 even when exact separation is impossible.
+**To secure one acceptable action**, look for a choice that remains feasible and succeeds for every case compatible with the record (§4.3). For finitely many actions, try the following construction on the complete list. For each action derive the records possible when that action would be unavailable or would fail, taking account of what the design itself consumes or changes. Exclude settings where one record belongs to all those sets. At that record every choice could fail. Otherwise each possible record leaves an action that works throughout its compatible cases. Check that the decision maker can implement those choices together. For a statistical objective compare the record laws under §4.4 even when exact separation is impossible.
 
 For a small set of designs, calculate the selected criterion directly. For a large set, use the applicable search or numerical method from Computational Thinking. Count the cost of evaluating a design as part of the work. If approximate criteria cannot reliably order close candidates, return that uncertainty, retain several designs, or refine the calculation where a changed ranking matters.
 
@@ -3368,7 +3368,7 @@ These conditions concern the mathematical design and its stated assumptions. The
 
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
-| Maximize a difference before deriving the record | Saturation, selection or aggregation can erase it | Compare the obtainable records, as in :5.1 |
+| Maximize a difference before deriving the record | Saturation, selection or aggregation can erase it | Apply the recording procedure to each possible response (§4.2). Compare the resulting sets or laws for the distinction at issue (§4.3). See :5.1 for a contrast lost on recording. |
 | Demand disjoint supports for every useful test | Discards informative but uncertain observations | Where the same record can arise under different hypotheses, try alternative responses to it (§4.4). Trace each error or delay into the recipient’s work. Check the applicable limits for each kind of error, including separate rates where specified. Where expected loss guides the choice, compare the proposed rules by that loss, including the cost of obtaining and using the observation. Include acting without it when allowed. |
 | Average away an unknown without a probability basis | Hides the assumption deciding which design looks best | Retain conditional cases or supply the probability law |
 | Maximize information about every model parameter | Can favor learning that leaves the receiving question unchanged | What must the recipient establish or choose? Group the remaining cases by the answers or actions they allow (§4.1). Which observations could help the recipient tell when a different answer or action is needed (§§4.3–4.5)? |
@@ -3382,7 +3382,7 @@ The next observation becomes a constructed part of modeling: a specified change 
 
 Good designs depend on assumptions about records and their use. A computed optimum can change when the observer, cost, model family or research horizon changes. For expensive searches, a sufficient feasible design may be more useful than a more precisely optimized proposal.
 
-In methodology, the same construction helps compare alternative accounts of a working method. Choose a case or observation that makes their consequential disagreement visible. The construction applies regardless of who performs the procedure. The subject method supplies what can be changed and observed.
+In methodology, the same construction helps compare alternative accounts of a working method. From the same starting information, derive what each account allows the performer to do and what would follow. Different prescriptions can settle a question about the accounts themselves. To find out what a performer actually does, look for existing records that would distinguish those possibilities before designing a new observation (§§4.1–4.5). The construction applies regardless of who performs the procedure. The subject method supplies what can be changed and observed.
 
 ### MMP.16:10 - Architectural Rationale
 
@@ -3535,7 +3535,7 @@ in the **rate** when t exceeds h. For `t ≤ h` this truncation introduces no er
 
 Suppose a finite group has equal weights and a common concave response function. Only the mean is prescribed, and each initial value can lie anywhere in the same closed bounded interval. By concavity the response at that mean bounds the mean response from above. Equal starting values attain it. To find the minimum, take any two interior values. Add a shift to one and subtract it from the other. Allow either sign while keeping both in the interval. The sum of their responses is concave in the shift, so one endpoint of the allowed shifts gives a sum no greater than the original one. At least one more member is then at a boundary. Repeat while two interior values remain. At most one value is now interior. For the given group size, the total fixes how many lie at each endpoint and the remaining value, if any. For a convex response reverse the bounds. Extra restrictions on the members may exclude these extremal groups.
 
-**Can you omit a transient or keep just its lasting effect?** Identify the parameter and the class over which smallness is claimed: initial values, inputs, horizon and required error. Derive or bound the contribution integrated over that horizon. A small coefficient can multiply a large hidden value, and a fast transient can shift the later state. If the accumulated contribution settles to a finite shift, try adding that shift to the initial value. Compare the resulting trajectory with the source, since the retained dynamics may also respond to the adjustment. Bound the remaining error over the times of interest, including the effect of any uncertainty in the adjustment (§4.4). Section 5.3 shows how to find a starting time that guarantees the required accuracy.
+**Can you omit a transient or keep just its lasting effect?** Identify the parameter and the class over which smallness is claimed: initial values, inputs, horizon and required error. Derive or bound the contribution integrated over that horizon. A small coefficient can multiply a large hidden value, and a fast transient can shift the later state. If the accumulated contribution settles to a finite shift, try adding that shift to the initial value. Compare the resulting trajectory with the source, since the retained dynamics may also respond to the adjustment. Bound the remaining error over the times of interest, including the effect of any uncertainty in the adjustment (§4.4). If the starting time is free, find a time from which the error bound stays within tolerance for the rest of the required horizon across the admitted starts and inputs. For a decreasing bound it suffices to check its value there (§5.3).
 
 A learned closure is another possible approximation to the missing contribution. Specify what its inputs contain and how its output enters the retained update. Pairs of retained inputs and source contributions can support fitting, but different hidden states can give different contributions at the same retained input. A fitted conditional mean then answers a distribution-dependent question; it is not an all-cases replacement of those contributions. When probability is needed, MMP.7 helps construct the law of the sampled or recorded training cases. Use the resulting closure at its intended inputs and horizon before drawing the corresponding predictive conclusion.
 
@@ -3809,7 +3809,7 @@ For a scalar test $r(x)\leq b$, a justified bound $e(x)$ gives an immediate rule
 
 - if $\widehat r(x)+e(x)\leq b$, the bound supports the test;
 - if $\widehat r(x)-e(x)>b$, the bound rules it out;
-- otherwise this bound alone leaves the test open. Check whether all the cases and constraints together rule out one side (§5.1).
+- otherwise this bound alone leaves the test open. Try constructing two responses consistent with all the case data and constraints, one meeting the limit and one exceeding it. Two such responses show that the premises leave the comparison open. To rule one side out, trace what a response on that side would imply at the known inputs. When an exact value attains a bound, check what equality forces in its derivation (§5.1).
 
 An observed maximum error at finitely many cases is not automatically a bound over $D$. A statistical coverage result retains its sampling and calibration conditions and its pointwise, marginal or simultaneous meaning. A fitted uncertainty indicator can guide the next query without supplying such a result.
 
@@ -3833,7 +3833,7 @@ Make the evaluation rule, input meanings and region, selected responses, and con
 
 When the surrogate enters an inverse problem or an uncertainty calculation, propagate its approximation in the observation metric and into the requested conclusion. A small forward-response error can matter greatly along a poorly resolved direction. Use an existing bound if it settles the requested conclusion throughout the intended range. If an inverse problem remains open, MMP.12 helps determine what ambiguity survives and what regularization changes. Use MMP.13 where the conclusion still needs an inference or uncertainty analysis under the supported assumptions. Treating the replacement as an exact likelihood or forward relation can give a tighter answer than its construction supports.
 
-Reopen the construction when the input region, source assumptions or receiving operation changes. A new question about an intervention may need causal identification or a mechanism supplied by the subject practice, even if the old predictions remain accurate. A new request for explanation needs the relevant relations, not only the same output number. Trace the step the reader needs to explain. If the fit is your only ground for a proposed relation, try changing that relation while keeping the fitted responses fixed. For routing, two rules could match the fitted deliveries yet split demand differently when a channel fails. Check what the reader can infer from the replacement itself (C.2.8) and supply any missing grounds from the source and the operating practice (EXD).
+Reopen the construction when the input region, source assumptions or receiving operation changes. A new question about an intervention may need causal identification or a mechanism supplied by the subject practice, even if the old predictions remain accurate. A new request for explanation needs the relevant relations, not only the same output number. Trace the step the reader needs to explain. If the fit is your only ground for a proposed relation, try changing that relation while keeping the fitted responses fixed. For routing, two rules could match the fitted deliveries yet split demand differently when a channel fails. Derive the step from the replacement and what the reader already knows (C.2.8). Where the same fit permits a different conclusion, supply the missing grounds from the source and the operating practice (EXD) or leave the explanation open.
 
 ### MMP.17:5 - Archetypal Grounding
 
@@ -4081,9 +4081,9 @@ A point estimate can suffice for the receiving use. To replace a distribution by
 
 #### MMP.18:4.6 - Return the coupled result and localize a failure
 
-Return the combined formulation with the exchanged quantities and assumptions needed to reproduce the required result. The subject recipient must be able to interpret that result, including any approximation or unresolved interface contribution that changes its use.
+Return the combined formulation with the exchanged quantities and assumptions needed to reproduce the required result. Use the recipient’s units, reference points and rules for interpreting the exchanges (§§4.1–4.3) to derive what follows in their work. Carry through any approximation or unresolved contribution that changes that conclusion.
 
-Check the consequence at the scope of the claim. An interval balance gives the net transfer. For a question about the first time a level was reached, apply the time laws already available to the receiver. On each history find the times of attainment. They may be absent or have no earliest member. An exact time is warranted if every history first reaches the level at that time. A guarantee of reaching it by a deadline needs only that every history reaches it by then. A joint posterior likewise accounts for the supplied data under its dependence assumptions. Using it for a particular physical process requires grounds for those assumptions in that process.
+Check the consequence at the scope of the claim. An interval balance gives the net transfer. For a question about the first time a level was reached, apply the time laws already available to the receiver. First check that at least one history fits the joint conditions. On each such history find the times of attainment. They may be absent or have no earliest member. An exact time is warranted if every history first reaches the level at that time. A guarantee of reaching it by a deadline needs only that every history reaches it by then. A joint posterior likewise accounts for the supplied data under its dependence assumptions. Using it for a particular physical process requires grounds for those assumptions in that process.
 
 If a result fails, locate whether the problem lies in the quantity identification, map, closure, component law, dependence or computation. Repair that contribution and its affected consumers. For a physical question, B.5.MPC.R coordinates a change crossing the physical, mathematical and computational accounts.
 
@@ -4170,11 +4170,11 @@ These conditions recognize the coupled model. Establishing its subject applicabi
 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
-| Connect equal names as equal quantities | Different intervals, references or populations become silently identified | Construct the quantity correspondence before exchanging values |
+| Connect equal names as equal quantities | Different intervals, references or populations become silently identified | Follow the same event or state through both models. Derive which reported values can occur together as the circumstances vary (§4.2) |
 | Use an interpolation because the tool offers it | A total or constant field may be altered | Derive the preservation condition from the receiving use |
 | Pass an average into an arbitrary nonlinear operation | Retained means may allow different responses | Vary what the mean leaves open (§4.3). Use a sufficient bound or obtain the missing contribution from the finer model or a justified closure |
 | Treat software call order as the subject law | Inserts a delay or leaves same-instant relations unsatisfied | Formulate the joint conditions, then choose their computation |
-| Preserve the final balance and claim the trajectory | Intermediate timing remains unresolved | Retain the temporal information required by the question |
+| Infer a trajectory from the final balance alone | Different time courses can give the same balance | Use any supported time law with the balance. Vary the remaining histories and compare what each establishes about the requested event or time (§4.6). |
 | Multiply fitted component distributions | Can duplicate a prior or shared records | Recover and combine the actual likelihood and dependence contributions |
 | Reuse an isolated closure under changed feedback | The coupled system can leave the closure's supported regime | Revise its supply conditions or use a suitable richer component |
 
@@ -4200,7 +4200,7 @@ Conservation and probabilistic coherence are different preservation questions. B
 
 **Choose a map by what it preserves.** The current preCICE documentation, “Mapping configuration,” distinguishes sum-preserving maps, constant-field interpolation and weighted integral preservation. The adopted move in :4.2 is to derive the required map property from the exchanged quantity. The documentation gives specialized algorithms for mesh data. A cheap nearest-neighbor map can suffice when its error and preserved quantities fit the use. [Source](https://precice.org/configuration-mapping).
 
-**A common unknown needs a coherent joint distribution.** Goudie and colleagues, *Joining and splitting models with Markov melding* (2019; arXiv v3), §3, constructs combinations through shared variables and addresses inconsistent marginal priors. This supplies a serious alternative to informal transfer of fitted summaries. The simple common-prior case in :4.5 and :5.2 is adopted here; more general pooling requires its additional assumptions. [Read version](https://arxiv.org/html/1607.06779v3). Manderson and Goudie, *Combining chains of Bayesian models with Markov melding* (2023), extends the construction to distinct shared quantities along a chain while retaining their dependence. That extension matters when one shared variable cannot represent all interfaces; an arbitrary network or dependent evidence still requires its own joint construction. [Source](https://arxiv.org/html/2111.11566v2).
+**Combining Bayesian models through a common unknown calls for a coherent joint distribution.** Goudie and colleagues, *Joining and splitting models with Markov melding* (2019; arXiv v3), §3, constructs combinations through shared variables and addresses inconsistent marginal priors. This supplies a serious alternative to informal transfer of fitted summaries. The simple common-prior case in :4.5 and :5.2 is adopted here; more general pooling requires its additional assumptions. [Read version](https://arxiv.org/html/1607.06779v3). Manderson and Goudie, *Combining chains of Bayesian models with Markov melding* (2023), extends the construction to distinct shared quantities along a chain while retaining their dependence. That extension matters when one shared variable cannot represent all interfaces; an arbitrary network or dependent evidence still requires its own joint construction. [Source](https://arxiv.org/html/2111.11566v2).
 
 **Scale interfaces can need learned or derived closures.** Sanderse and colleagues, *Scientific machine learning for closure models in multiscale problems: a review* (2024), §2, locates the missing contribution when reduction and evolution do not commute. That result supports :4.3's return to MMP.9 or a suitable surrogate. A learned closure is one candidate alongside derived memory, retained state and sufficient bounds; its isolated fit does not settle its coupled use. [Source](https://arxiv.org/html/2403.02913v2).
 
@@ -4560,14 +4560,14 @@ Use this checklist when deciding whether the computed continuation can answer th
 | Drop a conflicting equation solely to obtain a square system | Can remove the common balance or a required final constraint | Preserve those equations and use the constrained array construction |
 | Treat a perfect matching as numerical invertibility | Misses parameter-dependent or algebraic singularities | Examine the actual Jacobian and the resulting solve |
 | Treat a time command as a boundary crossing | Introduces a geometric fact the event did not supply | Reconstruct the event or obtain the missing physical action |
-| Reuse a reduction after its parameter relation changes | Evolves a different model | Return to the joint mode equations and derive a suitable reduction |
+| Reuse a reduction without checking a parameter relation it relies on | The reduced law may no longer follow from the mode equations | Substitute the changed parameters into the joint equations. Check the elimination again. If it fails, solve those equations directly or derive another reduction (§5.1). |
 | Reduce the integration step to select an impact law | Adds precision without determining the physical continuation | Specify the law or resolve a finite contact model |
 
 ### MMP.20:9 - Consequences
 
 The model can supply a next state together with the equations and conditions that make its continuation meaningful. A failure can be localized to the component laws, event, consistency constraints, structural processing or numerical computation.
 
-A different coefficient of restitution reopens the event law and next mode. A changed R/L relation reopens the circuit reduction. A tighter requested numerical tolerance changes the computation while preserving a justified physical restart. An unresolved impact law remains a modeling question even when a solver returns a consistent point.
+A change to the event law can change which mode can follow (§5.3). A change to a premise used in eliminating variables calls for checking that reduction (§5.1). A tighter numerical tolerance can require a more accurate computation while leaving a justified physical restart intact. An unresolved impact law remains a modeling question even when a solver returns a consistent point.
 
 The construction costs more than executing a supplied reset. Use it where that reset or its admissibility is missing. Large arrays require appropriate symbolic and numerical support, and a singular or unsupported event can require a richer physical model.
 
@@ -4855,7 +4855,7 @@ When the comparison is used for a decision, the following content must be recove
 | Failure | Repair |
 | --- | --- |
 | Compare pictures whose underlying arrangements are identical. | Identify the changed relation or finish with a change of description. |
-| Infer combined adequacy from isolated component success. | Model the connection and establish the property needed of the combination. |
+| Infer combined adequacy from isolated component success. | Trace what each operation needs back to what the others or the environment can supply in time (§§4.2–4.3). Derive what follows for the combination. Where completion matters, check what lets the work start and progress (§4.4). |
 | Treat associativity as permission to reorder work. | Check where both orders can run. Compare the replies and the states left for subsequent work, even when there is no immediate reply. Verify the required agreements and check every other obligation. |
 | Give each branch a private copy of shared state or resources. | Follow all reads and changes to the same state. Recompute the combined load on reusable capacity and the running balance of consumables. |
 | Infer a guarantee from one successful run or from different plans for futures the chooser cannot distinguish. | For a report of what happened, limit the conclusion to the runs observed. For a guarantee, cover every required input and continuation. For a deterministic policy, make the same local choice wherever the chooser still has the same information. Check each response and every combination of choices covered by the guarantee. |
@@ -4990,7 +4990,7 @@ The equality covers that result. Include intermediate responses, errors and reso
 
 If the setting can depend on advance information, repeat the intersection within each group of inputs the performer must treat alike. If one implementation must translate settings, check that it can actually select and install each match in time. Reuse of the same setting across several operations requires their conditions together. Separate matches at successive steps can be incompatible.
 
-**When can a change of order save work?** At each point keep all outcomes consistent with the evidence so far. Stop when the required answer follows for all of them and every separately required action and report has been secured. If a later answer cannot change the final decision but could still change a timely warning, include that warning in the required result (C.43 §4.1.1).
+**When can a change of order save work?** At each point keep all outcomes consistent with the evidence so far. If none remain, resolve the conflict in the evidence or assumptions before using the model to decide the case. Otherwise stop when the required answer follows for all remaining outcomes and every separately required action and report has been secured. If a later answer cannot change the final decision but could still change a timely warning, include that warning in the required result (C.43 §4.1.1).
 
 For a finite procedure with additive effort, take each step with a positive chance of being reached and multiply its expected cost conditional on reaching it by that probability. Sum over the steps. This works because an unperformed step contributes zero. Count a shared preparation once and include each repeated use at its actual cost. Recompute the probabilities and costs for the proposed order. A change in effort can leave elapsed time unchanged or increase it. For each possible course also determine what must be stored at once and what must pass between performers (§4.4). A smaller expected effort can still leave a method unusable at a peak.
 
@@ -5012,7 +5012,7 @@ Compare the work saved with the extra work of storing, sending and checking unde
 
 Keep the Method question separate from surrounding changes. The candidate may require a tool, capability, permission or assignment; those are conditions for using it. Changing only such a condition can enable the same Method rather than create a new one. A.3.1 determines Method identity; B.1.5.CM constructs and qualifies a claimed Method whole.
 
-Write the proposed rule in the language of the work, with the mathematical account available for deriving or revising it. An engineer should be able to explain what a performer would do differently without repeating a formalism they cannot interpret.
+Write the proposed rule in the language of the work, with the mathematical account available for deriving or revising it. Read the rule with the operations and conventions available to the engineer. From it derive what the performer would do differently, when and on what grounds. Compare that procedure with the transformation in §4.3. In particular, would the words let someone change a setting that has to stay fixed, or take away a choice the performer must retain? Restore how to make the choice wherever the procedure still depends on an unexplained formula.
 
 #### MMP.22:4.5 - Compare the candidate and return what is supported
 
@@ -5100,9 +5100,9 @@ These conditions recognize a constructed candidate. Acceptance for a particular 
 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
-| Treat an equal expression as an implemented change | No performer has a different reusable rule | Reconstruct the changed work or return a redescription |
-| Preserve only the final value | An early result, explanation or independent contribution can disappear | Compare the full result needed by the recipient |
-| Remove a repeated operation without recovering its role | Shared failure or stale input replaces an independent or updated contribution | Distinguish reusable calculation from renewed observation |
+| Treat an equal expression as an implemented change | No performer has a different reusable rule | Trace a transformed operation from its inputs to its users. Identify who could do what differently on future occasions and what that would take (§4.4). If the work stays the same, report what the new description gives you. |
+| Preserve only the final value | An early result, explanation or independent contribution can disappear | Follow every use of the steps you would change. Check what must reach whom and by when, including grounds for an explanation and any work someone must perform independently (§§4.1–4.2). |
+| Remove a repeated operation without recovering its role | Shared failure or stale input replaces an independent or updated contribution | Trace what each repetition contributes (§4.1). Check whether the users may share its result, need fresh evidence or must each reach their own judgement. Retain any required performance even if its outcome is known (§4.3). |
 | Read a parallel expression as available capacity | The candidate assumes resources that cannot perform the work together | From the steps in each branch, find who could perform them, with what resources and for how long (§4.4). Try assignments and orders that fit the available times. If demands conflict, could you separate the step that needs the shared resource? Check combined loads, deadlines and costs (MMP.21 §§4.3–4.5). |
 | Choose a smaller model cost with missing inputs | The preferred ordering cannot be performed | Recover the prerequisite and recompute the alternative |
 | Demand a new trial for every conditional design | Further evidence can cost more than it changes the decision | Use C.11.DUA and return the supported candidate or incumbent |

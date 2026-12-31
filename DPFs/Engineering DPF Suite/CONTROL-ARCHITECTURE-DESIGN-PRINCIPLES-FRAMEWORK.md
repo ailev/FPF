@@ -125,7 +125,7 @@ $$
 e^+=Fe+Hz+Gv+w-BK\eta.
 $$
 
-CAD.3 therefore receives the effective forcing $W\oplus(-BK)V_\eta$. For every admitted nominal state and command, its state and input tests become
+Use the request limits $U$ and disturbance set $W$ of CAD.5 §§4.6–4.7. If the actuator can deviate from the request, allow for this both in the plant update and when finding which requests respect the applied-input limits. CAD.3 therefore receives the effective forcing $W\oplus(-BK)V_\eta$. For every admitted nominal state and command, its state and input tests become
 
 $$
 \lbrace Pz\rbrace\oplus E\subseteq X,\qquad
@@ -194,7 +194,7 @@ A layered control architecture divides decisions while controlling one connected
 
 The difficult question is therefore not just which operation follows another. It is whether the chosen decomposition, models, command meanings, error bounds, feasible commands and execution arrangement can all be true of the same closed loop. A later result can change an earlier design premise. The four Methods are separately usable because these questions arise independently; their results must still agree wherever one receives another.
 
-A useful control split preserves the whole task by making its lost interactions explicit. The exchanged command and its timing determine the error that the lower behavior must contain; the containment consumes state clearance and actuator authority, so it limits what the upper decision may request. Those limits reshape the useful model, horizon and decomposition, while the resources needed to compute and execute them change timing again. Compare and realize this connected choice under one demand, and return a changed condition to the premise it invalidates.
+To check a proposed split, follow each interaction lost in separating the calculations. Derive the tracking error under the exchanged command, its timing, the loop dynamics and the allowed uncertainties. The state clearance and actuator authority needed to contain that error limit what the upper decision may request. Those limits reshape the useful model, horizon and decomposition, while the resources needed to compute and execute them change timing again. Compare and realize this connected choice under one demand, and return a changed condition to the premise it invalidates.
 
 ### CAD.Reference:4.2 - Why these four contributions belong together
 
@@ -272,7 +272,7 @@ A whole-use inspection therefore asks whether the selected split has a useful re
 
 ### CAD.Reference:4.8 - Source boundaries, bias and future change
 
-The constructions compared in the patterns answer different quantitative questions. The reader should not assemble their conclusions into a theorem that none states. The cost-elimination branch, sampled linear margins, continuous error-based safety transfer, reference governing and a specific two-layer co-design each retain their own models and qualifications. The direct derivations and explicit returns here make a first use possible without claiming complete coverage of control engineering.
+The constructions compared in the patterns answer different quantitative questions. To combine two results, derive the premises of the receiving calculation from the first result and the other assumptions for this same loop. State any additional premise still needed. The cost-elimination branch, sampled linear margins, continuous error-based safety transfer, reference governing and a specific two-layer co-design each retain their own models and qualifications. The direct derivations and explicit returns here make a first use possible without claiming complete coverage of control engineering.
 
 The running linear case makes computations transparent but can bias intuition toward easy matching, full-state access and deterministic timing. Its general lesson is to derive and reconnect the consequences of a split. Its numerical margins, feasible domain and fallback remain local to the stated model.
 
@@ -284,7 +284,7 @@ The first quantitative use needs a usable plant model, initial conditions, uncer
 
 The methods do not promise arbitrary nonlinear or learned-controller synthesis, identification of an unknown plant, security of a communication channel, or certification of a physical installation. Those tasks require their own methods. An unsupported disturbance envelope or an unbounded communication delay can defeat a mathematically correct conclusion here. Obtain the missing model or guarantee, restrict the intended use, or retain the negative result. The separate continuous-time branch in CAD.3:4.5 needs its stated derivative, Lipschitz and forward-containment premises; sampled constraints do not establish intersample safety.
 
-A proposed architecture, a mathematically qualified model and a physically qualified implementation support different claims. The practitioner should be able to answer which observation times and executed inputs were used, which error bound holds over the allowed run, which one action works for all compatible states, what preserves continuation, and how computation realizes those conditions. The full patterns supply these tests.
+A proposed architecture, a mathematically qualified model and a physically qualified implementation support different claims. For a guarantee, reconstruct the usable observations and applied inputs at each decision. Bound the error over the allowed run and find one command per information state that works for every compatible history (CAD.5 §§4.4–4.7). Check the required continuation (CAD.3 §4.4) and whether execution meets the assumed timing (CAD.4 §4.3). To establish what happened in a run, follow the actual observations and commands to actuation (CAD.2 §4.3).
 
 The examples favor transparent linear calculations and explicitly bounded uncertainties. Exact sets can be expensive and outer sets conservative. A stochastic expected-cost task may justify a different estimator and schedule; CAD.5:11 compares that alternative. An unqualified biological analogy or a component score cannot replace the chosen model and control criterion.
 
@@ -437,7 +437,7 @@ A practical realization can use a replay buffer, an observer with equivalent suf
 At each action time, use the following causal order:
 
 1. Propagate the previous representation using the executed input and the allowed disturbance.
-2. Incorporate each newly available packet at its sample time, then obtain the current-state projection.
+2. Constrain the retained histories by each new packet at its sample time and by what the arrival pattern, including silence, implies under the delivery rule (§4.3). Then obtain the current-state projection.
 3. Use the projection for a current-state estimate. Choose an action from the full information available by the decision time, including any dependence between past observations and future disturbances. The projection alone suffices when it preserves the admissible actions and continuations needed for the duty. Apply the action by its deadline and retain the executed input for the next update.
 
 Once no future packet can refer to a state older than $D$, project it out if the retained representation still preserves every constraint it places on future disturbances, observations and actions. This is different from throwing away the dependence between retained states. Duplicate packets do not supply additional independent information. In a bounded-set construction, independent noise need not be assumed: common error sources must be represented jointly or enclosed conservatively. With an uncertain timestamp, use the union of the admissible timestamp hypotheses, not their intersection.
@@ -464,7 +464,7 @@ $$
 r(d)=|a|^d\epsilon+q\sum_{i=0}^{d-1}|a|^i.
 $$
 
-The propagated center includes every executed input. The second term is uncertainty about unobserved disturbances; a more accurate old sample does not remove it.
+Propagate the centre through the same updates, adding each executed input’s effect and the centre of the disturbance interval used for the radius $q$. For $|w|\le q$ the latter centre is zero. The second term in the radius covers uncertainty about unobserved disturbances. A more accurate old sample does not remove it.
 
 For a multidimensional plant, a finite-window construction gives a sufficient bound without requiring every sensor to observe every coordinate. Take available samples with times $\tau_i\in[k-L,k]$, subtract their known input responses, and stack them:
 
@@ -494,7 +494,7 @@ $$
 
 The Minkowski sum $\oplus$ adds all allowed elements of its operands. This enclosure may be conservative because the same disturbances occur in both terms; it does not assume their independence. If the extra uncertainty matters, substitute the stacked noise expression into the estimation error. Collect the coefficients of each shared disturbance before bounding the result over the original joint set (§5.5). Cover the admissible window and schedule modes by a common bound or by mode, including startup from $X_0$. Poor conditioning of $O$ can make a full-rank window useless for the required control margin.
 
-Full-state observability is sufficient for this construction, not necessary for the task. A stable hidden component may have a small enough reachable set; a reduced state from :4.4 may suffice. If the window has no left inverse, return to the compatible-set construction and the required actions rather than declaring every such design impossible.
+Check the rank of $O$ for the samples actually available by the deadline. Full column rank gives the left inverse above. Observability with all scheduled samples does not ensure that a shorter or interrupted window has that rank. The task itself may need less. A stable hidden component may have a small enough reachable set; a reduced state from :4.4 may suffice. If the window has no left inverse, return to the compatible-set construction and the required actions rather than declaring every such design impossible.
 
 #### CAD.5:4.6 - Establish control under that information
 
@@ -854,7 +854,7 @@ When a qualified existing loop has adequate tracking and disturbance rejection b
 
 #### CAD.1:4.2 - Separate decisions because their information and effects differ
 
-Start from the inputs available to the unsplit controller. Change one allowed choice and propagate both responses under the same conditions. Follow the difference through the duty or until its remaining effect can no longer matter to the duty. To find a need for information, vary a condition the controller might miss and check whether the same command could still work. Bound the cost of obtaining the needed observations and computing the command. Group decisions when their information, effects and timing support one useful calculation or law. For each proposed group, distinguish the control function, the operations that implement it and the equipment that executes them. Several functions may share a processor, and one function can depend on operations performed by several devices. Check the control or execution relation that matters to the original problem before drawing a part–whole conclusion from the layer diagram.
+Start from the inputs available to the unsplit controller. Change one allowed choice and propagate both responses under the same conditions. Follow the difference through the duty or until its remaining effect can no longer matter to the duty. Vary what the controller cannot tell apart before acting. For each possible history, work out which commands could still meet the duty. Look for one command common to all those histories and a way to continue on each subsequent report. If the planner needs the full choice, compare the sets of commands themselves (CAD.5 §§4.1, 4.6). Bound the cost of obtaining the needed observations and computing the command. Group decisions when their information, effects and timing support one useful calculation or law. For each proposed group, distinguish the control function, the operations that implement it and the equipment that executes them. Several functions may share a processor, and one function can depend on operations performed by several devices. Check the control or execution relation that matters to the original problem before drawing a part–whole conclusion from the layer diagram.
 
 **Would faster decisions help?** [Work back from when the correction must take effect](https://fpf.tools/C.43:4.5). Find when an uncorrected response could first miss the target or breach a limit. From the plant dynamics determine when the drive can still correct it. Work back through the steps that must wait for the sample, allowing for queues and concurrent work (CAD.4 §4.3). Subtracting separate upper bounds for sequential steps can give a sufficient cutoff. Before excluding a later sample, check whether the delays can occur together and whether the correction would then be too late. Try planning without the faster dynamics and bound their effect under tracking (§4.3).
 
@@ -1022,7 +1022,7 @@ e^+=Fe+Hz+Gv+w,
 F=A+BK,\quad H=AP+BQ-PA_p,\quad G=BR-PB_p.
 $$
 
-This calculation makes three design choices visible. K changes error correction; P and Q determine whether the nominal state evolution can match; R determines input matching. Solving $H=0$, when possible, removes the nominal state residual. If a mismatch remains, retain $Hz$ in the error equation and bound it, or redesign the interface. A stable F does not remove forced error from H, G or w.
+$K$ changes the error correction. To cancel $Hz$ for every $z$, solve $BQ=PA_p-AP$. To cancel $Gv$ for every $v$, solve $BR=PB_p$ with the same reconstruction $P$. If $P$ is still open, keep its output conditions from §4.1. A column of either right-hand side outside the range of $B$ rules out that match for this $P$. If the plan restricts the pairs $(z,v)$, check $Hz+Gv$ on those pairs. The terms can cancel there even when neither matrix vanishes. Bound any remaining mismatch or redesign the interface. A stable F does not remove forced error from H, G or w.
 
 Use MMP.9 to construct and qualify a reduced model before relying on it here. A fitted upper model with unexamined hidden-state memory is not made adequate by a convenient matrix dimension.
 

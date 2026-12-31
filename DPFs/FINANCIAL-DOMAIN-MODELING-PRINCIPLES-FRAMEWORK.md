@@ -50,7 +50,7 @@ Start with what someone wants to establish, explain or do. If someone requested 
 - **Situation:** A better score is reported as a benefit to a borrower, but the financial change is unclear.
 - **Question:** What did the service change for this participant, and what remains unresolved?
 - **First useful result or blocker:** A supported contribution to the participant's result, an unchanged financial outcome, or a missing term or event.
-- **Start with:** FDM.5 to examine how the service was used. Use a position or event method if the claimed change depends on a question still open.
+- **Start with:** FDM.5 to trace use of the output to the participant’s financial result. To assess a gain, compare with a feasible alternative and justify which alternative the participant would have used or how the choice varies (FDM.5 §4.4). Use a position or event method if the claimed change depends on a question still open.
 - **Stop or return:** Report the established contribution and any material limit. Reconsider a term, occurrence or link to the participant’s outcome when the conclusion depends on it.
 
 A scoring team improves the accuracy of its output and wants to explain the benefit to a borrower. Use [FDM.5](#fdm5---trace-a-financial-service-to-a-participants-result) to identify how the score affects the decision. If the applicable rule gives this borrower the same decision and terms at both scores, the gain in accuracy produces no difference through that route. That can answer the question. A claim that the borrower spent less time supplying information requires its own comparison.
@@ -101,7 +101,7 @@ When a flow must be derived, use FDM.1:4.2 to establish the operative terms and 
 
 Use FDM.5 to trace a service output through its use to a participant’s financial result. If the connection depends on the meaning of a position or the effect of an event, establish that contribution. In the other direction, a known financial change may raise a question about whom it served. Follow the connection needed for the task. When the answer depends on the path or timing of a transfer within a group, trace the debit, receipt and any funds still in transit far enough to establish the position at the relevant cutoff. Across a period that includes both postings, the fee may be the group’s only external cash cost. Which of these answers the question depends on whose funds are at issue and which alternative is being compared.
 
-Interpreting a payment under a contract can be part of deriving the remaining obligation and thus of explaining the borrower’s position. Use [FPF B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work][EW] when you need to establish how those actions contribute to the present modeling work or which capability is missing. FDM.4:5.2 shows why correct subtraction may leave the position unresolved. The bank transfer itself is an occurrence the modeler can observe, even while building the account.
+Interpreting a payment under a contract can be part of deriving the remaining obligation and thus of explaining the borrower’s position. Use [FPF B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work][EW] when you need to establish how those actions contribute to the present modeling work or which capability is missing. The modeler can establish that funds arrived, by observation or from records, and still need the terms in force at the time to decide whether the receipt reduced the debt (FDM.4:5.2). The transfer and the work of interpreting it can occur at the same time.
 
 ## FDM.Reference:3 - Connect models by the financial question
 
@@ -138,7 +138,7 @@ A founder-group account, legal-entity account and portfolio-risk account can all
 
 Give the criterion and use for each grouping. To sum balances, check the parties, dates, currencies, restrictions and relations the aggregate depends on. One organizational tree may suffice for a report and omit a relation another question needs. Use [SIE.5 through SIE.6][SIE] to resolve identity or composition where necessary.
 
-Suppose X and Y have 100 between them in the same currency. Both balances are nonnegative, available for immediate payment at the due time, and there are no other claims, transfers or sources. Can X pay 60? Balances of 20 and 80 or of 80 and 20 both fit the total and give opposite answers. If Y can hold at most 40, X has at least 60 and can pay. If a different report puts the total available to both at no more than 55, X cannot pay 60. Neither decision needs an exact split. A reporting elimination of an intragroup receivable and payable affects that report. For a change to the debt itself, establish the effective agreement or event.
+Suppose X and Y have 100 between them in the same currency. At the due time both balances are nonnegative. Each party can immediately pay any amount up to its own balance and can draw only on that balance. There are no other claims, transfers or sources. Can X pay 60? Balances of 20 and 80 or of 80 and 20 both fit the total and give opposite answers. If Y can hold at most 40, X has at least 60 and can pay. If a different report puts the total available to both at no more than 55, X cannot pay 60. Neither decision needs an exact split. A reporting elimination of an intragroup receivable and payable affects that report. For a change to the debt itself, establish the effective agreement or event.
 
 A financial service can depend on several kinds of relation. An agreement can contain a guarantee clause. The creditor holds the right it grants, and the guarantor may perform by paying the creditor. The creditor may then spend the cash received on equipment. A service model can connect those actions, parties and positions without treating the creditor or the acquired equipment as parts of the agreement. To choose how far to follow each relation, change the use of the same payment: its receipt can answer a collection question, while a question about discharge also needs the application of the receipt under the terms.
 
@@ -158,7 +158,7 @@ A score presented as a benefit or a group balance presented as available cash gi
 
 The loan and group-funding cases connect a description to the financial relation it concerns and to what using it changes for a participant. A tool supplier can deliver information to a different decision maker. An authorized automated service can itself act on the information. Establish a duty or permission from the applicable institutional conditions and distinguish it from its description. When assessing increased admissions, consider suitability, legitimate refusals and the purposes of the participants under those conditions.
 
-Use [FPF A.2.8][DUTY] for duties, [FPF A.2.8.PER][PER] for permissions and [FPF A.2.9][ACT] for communicative work. Use ADM for the administrative question in the case. These distinctions matter when a financial term or record leaves the actual right, duty, permission or act unclear.
+Use [FPF A.2.8][DUTY] for duties, [FPF A.2.8.PER][PER] for permissions and [FPF A.2.9][ACT] for communicative work. Use [ADM.2–4][ADM] to identify administrative participants, when an arrangement takes effect and what its records establish. Use [ADM.7–10][ADM] to check evidence, permission, usable provision or fulfilment. These distinctions matter when a financial term or record leaves the actual right, duty, permission or act unclear.
 
 A data dictionary may answer a question about a term. For a fixed obligation, a statement of the amount and due date may suffice. To derive how performance depends on choices or conditions, use an event model. To establish how a service output was used and what it contributed, examine its role in the work of the participant concerned. Combine these accounts where the question connects them. Reconsider an affected conclusion when terms, institutional conditions, observed behavior or intended use change its basis.
 
@@ -461,7 +461,7 @@ Check the following for the stated use of the boundary.
 
 ### FDM.2:8 - Common Anti-Patterns and How to Avoid Them
 
-**Funding X by summing X and Y.** Identify any relation and event that would make Y’s funds available to X. If none is established, keep their balances separate for X’s payment question.
+**Counting other members’ cash as the debtor’s.** Establish how the debtor can use that money through an authorized route in time to pay. If no such route is established, keep the balances separate for this payment (§§4.3–4.4).
 
 **Reading a guarantee as cash in advance.** Use the actual trigger, beneficiary and payment conditions. The guarantee may answer a recovery question while leaving the immediate funding question open.
 
@@ -477,7 +477,7 @@ Maintain several structures when their different uses justify the work, such as 
 
 The method begins with the consequence because there is no single group boundary that settles every financial question. It retains underlying positions so that aggregation can be interpreted and revised.
 
-A single reporting tree is adequate when its rule and the receiving use match. Separate-entity accounts suffice for an isolated debtor question. Several connected views become useful when support, exposure and reporting differ. Their connection uses SIE's existing identity and composition methods, with the financial relations supplied here.
+A single reporting tree is adequate when its rule and the receiving use match. The debtor’s own accounts can suffice when they establish the facts needed about that debtor. For payment, check what the debtor can use and which instruction it can issue in time (§4.4). Several connected views become useful when support, exposure and reporting differ. Their connection uses SIE's existing identity and composition methods, with the financial relations supplied here.
 
 ### FDM.2:11 - SoTA-Echoing
 
@@ -489,7 +489,7 @@ Which positions use the same limit is itself a question about terms. In the [Sus
 
 [AASB 10 §§5–20 and B86–B88][AASB10] illustrate the reporting operation. A tally of shares can miss a contractual right to direct the relevant activities. For this control test, power, exposure or rights to variable returns, and the ability to affect those returns through that power must coincide in the investor (§4.4). Consolidated statements on that basis require consistent accounting policies and adjustments eliminating intragroup balances. Apply the provisions that govern the report once its boundary is established. A different reporting basis calls for its own treatment.
 
-In the X–Y example, common group membership and an obligation to provide support produce different financial conclusions. Revisit an affected conclusion when membership, support terms, restrictions, reporting basis or the receiving question changes.
+Group membership can explain a shared exposure. For support, distinguish what the debtor can expect, what it can claim and what it can use in time (§§4.3–4.4, §5.1). Revisit an affected conclusion when membership, support terms, restrictions, reporting basis or the receiving question changes.
 
 ### FDM.2:12 - Relations
 
@@ -566,7 +566,7 @@ For an [ACTUS][ACTUS] implementation, inspect the selected contract type’s sch
 
 For a family of contracts, identify the allowed starting states, terms and event combinations at the scope of the claimed result. For agreement on a full payment schedule, establish every required dated flow throughout the family. Relate the internal states to the extent needed for that argument. Establish their transitions as well when the receiving use requires them. For a payment decision, a preserved bound at the relevant date can determine the answer throughout even when exact amounts or intermediate states differ. The correspondence can follow from the event rules and their composition, a preserved relation sufficient for the receiving question, or a complete comparison over a finite family. One permitted mismatch refutes the proposed correspondence at the affected output.
 
-To check a correspondence by following events, first establish that the starting conditions can hold together. For every permitted starting position, identify the corresponding model state and verify the required results at that point. From any position and model state that match, consider every possible next event under the terms, including the expiry of an unexercised right. Can the model represent each event’s effects? Verify the required result at each relevant date. Show that the new position and model state still match on the same grounds. If the match holds initially and survives each step, it holds after any finite sequence. If the user is to rely on all the alternatives the model offers, check the converse too. Trace each offered alternative back to a permitted course under the agreement.
+To check a correspondence by following events, first establish that the starting conditions can hold together. For every permitted starting position, identify the corresponding model state and verify the required results at that point. From any position and model state that match, consider every possible next event under the terms, including the expiry of an unexercised right. Can the model represent each event’s effects? Verify the required result at each relevant date. Show that the new position and model state still match on the same grounds. If the match holds initially and survives each step, it holds after any finite sequence. If the user is to rely on all the alternatives the model offers, check the converse too. Trace each offered alternative back to a permitted course under the agreement. For a choice that has to be made before the outcome is known, check when each party learns what it can act on (§4.2.2). For a proposed plan to work, each party must be able to follow it with the same action in every history that party still cannot tell apart at the time (FDM.2 §4.4).
 
 ##### FDM.3:4.2.2 - Construct enough state and preserve the different dates
 
@@ -602,7 +602,7 @@ A calculation can establish the amount due for one payment. For a family of cont
 
 For a scenario, state the assumptions that affect the result, such as market values, option exercise, default or recovery. Derive the conditional flows. A probability or expectation needs a basis appropriate to the claim, including explicitly supplied weights for a conditional calculation.
 
-For a forecast by a cutoff, derive the amount received in each outcome and, for a funding question, how much the recipient can use by then. Include late or absent payments. For finitely many mutually exclusive outcomes that cover the possibilities, calculate the expected amount by weighting the amount in each outcome by its probability and summing the products. For the chance of meeting a need, sum the probabilities of the outcomes in which the usable funds meet it. When the need or other funds also vary, test them together in each outcome (§4.5). A mean receipt can exceed the need even when some receipts fall short.
+For a forecast by a cutoff, derive the amount received in each outcome and, for a funding question, how much the recipient can use by then. Include late or absent payments. Where choices affect receipts or coverage, use one plan the parties can carry out with what each knows when choosing (FDM.2 §4.4). Use the outcomes and probabilities for that plan. For finitely many mutually exclusive outcomes covering all possibilities, multiply the amount received in each outcome by the probability of that outcome and sum the products to obtain the expected receipt. For the chance of covering a need, sum the probabilities of the outcomes in which usable funds meet it. When the need or other funds vary, test them together in each outcome (§4.5). A mean receipt can exceed the need even when some receipts fall short.
 
 To estimate probabilities from past performance, select comparable exposures using information available at the start of each forecast period. Follow them over the same horizon. For a complete group of equally weighted cases, the share reaching an outcome estimates its probability if the group represents the cases being forecast. Account for missing observations and changes in terms, payers or conditions. Check the estimates against frequencies in further comparable cases. If the basis supports scenarios alone, report the conditional amounts or bounds.
 
@@ -710,7 +710,7 @@ Check the following at the scope of the result requested. A conclusion that foll
 
 1. The relevant arrangements, parties and terms are identified, with an adequate starting state where the answer depends on it.
 2. Event conditions, amounts, currencies, timing and state updates follow the applicable terms or explicit assumptions.
-3. The representation retains the branches and ordering that can change the answer. A claim for a whole family states which starting positions and continuations the reasoning covers.
+3. The representation retains the branches and ordering that can change the answer. For a claim about a whole family, show why the required results hold for all admitted starting positions and continuations. If users can choose among the alternatives offered by the model, check that the terms permit them and that users can make those choices in time (§§4.2.1–4.2.2).
 4. Contractual, scenario, expected and actual flows remain distinguishable.
 5. Missing terms and uncertain inputs are exposed where they affect the result.
 6. A valuation or decision claim uses the further method and evidence it requires.
@@ -745,7 +745,7 @@ In FINOS CDM’s [Event Model, version 7.0.0][CDM-EVENT], use the distinction be
 
 For an alternative to §5.3, the [Sustainable Oils guaranty][GUARANTY] §2.1(a) provides for written demand and an exception in bankruptcy. Section 2.2 subordinates the guarantor’s specified rights of recovery while the stated conditions hold. Applying a single percentage to unpaid principal would miss both the route to payment and the restriction on subsequent recovery. Read these provisions with the cap and reinstatement rules in FDM.2:11.
 
-When assessing an ACTUS or CDM implementation, derive the events from the agreements it must represent. Compare its conventions and outputs with that derivation (§5 shows how to derive the events). Use [SIE.3 through SIE.4][SIE] for reuse and correspondence, and FDM.4 for actual effects. Revisit a mapping if changes in terms, state, event behavior or implementation edition affect its use.
+When assessing an ACTUS or CDM implementation, derive the events from the agreements it must represent. Compare its conventions and outputs with that derivation (§§4.2–4.3). For a family, check the range of terms and event sequences the comparison covers (§4.2.1). See §5 for worked contrasts. Use [SIE.3 through SIE.4][SIE] for reuse and correspondence, and FDM.4 for actual effects. Revisit a mapping if changes in terms, state, event behavior or implementation edition affect its use.
 
 ### FDM.3:12 - Relations
 
@@ -976,7 +976,7 @@ A longer-term outcome may depend on conditions outside the service provider’s 
 
 ### FDM.5:4 - Solution
 
-*Whose result matters? → What reached them? → Who used it and for what? → What changed in the duty or the funds available in time? → What would the participant have obtained otherwise?*
+*Whose result matters? → What does the service supply, to whom? → Which part must we establish or design, from delivery through use to the effect on this participant? → For a gain, what would the participant obtain otherwise?*
 
 #### FDM.5:4.1 - Name the participant and intended result
 

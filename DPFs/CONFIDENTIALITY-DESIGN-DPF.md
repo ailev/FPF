@@ -22,7 +22,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 # Confidentiality Design DPF Readme
 
-**What must remain unknown to whom, and what must each person still be able to find out or do?** Follow the work from preparation to the last observable consequence. Change what has to be revealed. Test whether the work and the protection still hold together.
+What does the undertaking restrict for each participant or observer? Distinguish learning a fact from using, retaining or passing it on. What must each person still be able to establish or do? Trace the work from preparation to the last observable consequence. Try sharing less or moving a task. Check the work and the protection together.
 
 - [Design the arrangement](https://fpf.tools/CONF.1:4) when each disclosure appears justified but their combination could betray a confidence.
 - [Change the arrangement](https://fpf.tools/CONF.2:4) when participants, rights or purposes change, or a disclosure may already have occurred.
@@ -44,7 +44,7 @@ Use established protections for storage and communication within their assessed 
 
 ## CONF.Reference:3 - A connected application
 
-A funder wants to know whether at least eight of ten participants reached both agreed outcomes. Each outcome occurred for nine of the same ten. At most two missed either one. The funder can establish the minimum without learning anyone's pair of outcomes. For a minimum of nine the overlap matters. An authorised evaluator could return the threshold decision if it and prior reports together respect the terms. Suppose the report still covers the original ten after one leaves. If the funder knows that exactly eight of the other nine reached both outcomes, a decision on the threshold of nine settles whether the departing participant reached both. Reconsider the question, audience and subsequent reporting before making a new promise. See [HLP.3 §4.3](https://fpf.tools/HLP.3:4.3).
+A funder wants to know whether at least eight of ten participants reached both agreed outcomes. Each outcome occurred for nine of the same ten. Each outcome was missed by one person. Even if those are different people, at least eight reached both. The two totals alone settle this threshold and leave each individual’s pair of outcomes open. For a minimum of nine the overlap matters. An authorised evaluator could return the threshold decision if it and prior reports together respect the terms. Suppose the report still covers the original ten after one leaves. If the funder knows that exactly eight of the other nine reached both outcomes, a decision on the threshold of nine settles whether the departing participant reached both. Reconsider the question, audience and subsequent reporting before making a new promise. See [HLP.3 §4.3](https://fpf.tools/HLP.3:4.3).
 
 ## CONF.Reference:4 - Limits and return
 
@@ -148,7 +148,7 @@ The observable consequences of an arrangement are themselves evidence. The last 
 
 ### CONF.2:1 - Problem frame
 
-**Use this when** a participant leaves, an existing result is to be reused, or part of a secret may already be known. Stop unauthorised uses when required. Find what continuing work needs and what the former participant may still know.
+**Use this when** a participant leaves, an existing result is to be reused, or part of a secret may already be known. Stop unauthorised uses when required. Identify what work and duties remain and who may use which facts now. For each observer, including anyone who has left, trace what they could already know and what they can infer from the change (§§4.1–4.3).
 
 ### CONF.2:2 - Problem
 

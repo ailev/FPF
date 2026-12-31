@@ -51,13 +51,19 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 | 8 | [DTM.8 - Compare Protective Actions against Continuing or Spreading Activity by Target and Remaining Effects](#dtm8---compare-protective-actions-against-continuing-or-spreading-activity-by-target-and-remaining-effects) | Stable | contact; established activity; consequence; restoration; feasible protection | DTM.1–3; FPF C.32.MWA |
 | 9 | [DTM.9 - Model Damage and Feedback from Protective Responses to Continuing or Spreading Activity](#dtm9---model-damage-and-feedback-from-protective-responses-to-continuing-or-spreading-activity) | Stable | costly response; memory; differential sensitivity; protection backfires | DTM.3/.4/.6/.8; MMP.9 for reduction, MMP.18 for coupling; FPF C.30.LCA |
 
+## Links from earlier editions
+
+### “DTM.7:4.5 - Design the smallest consequential correction”
+
+[DTM.7:4.5 - Find where a correction would change the result](#dtm745---find-where-a-correction-would-change-the-result).
+
 # Defense and Transmission Modeling DPF Readme
 
 ## Practical entries
 
 These are selected examples. Bring the work, question and observed difficulty you actually have. If none fits, use the Table of Contents and the direct patterns.
 
-Start with what you need to do with the answer. You might need to explain why an existing practice continues, recommend a change that protects a useful contribution, or establish what people actually did. Identify which choices remain yours and what result another participant is to supply. Ask an assisting agent to help with that work in the language you use. A short causal argument can settle a question. Use a quantitative model when its assumptions and distinctions support the required conclusion.
+Start with what you need to do with the answer. You might need to explain why an existing practice continues, recommend a change that protects a useful contribution, or establish what people actually did. Identify which choices remain yours and what result another participant is to supply. If you use an assistant, describe the work in your own terms. Trace the proposed explanation to the effects on the work and the grounds for them. For a count, check which event each entry represents. Mark any relation the assistant has proposed for you to check. A short causal argument can settle a question. Use a quantitative model when its assumptions and distinctions support the required conclusion.
 
 ### DEPENDENCE — A useful service is being called a parasite
 
@@ -65,7 +71,7 @@ Start with what you need to do with the answer. You might need to explain why an
 - **Question:** What changes for the participants while support is available, if it disappears, and under an available substitute?
 - **First useful result or blocker:** A comparison that separates current usefulness, interruption exposure and replaceability, or an identified unknown that changes the decision.
 - **Start with:** [DTM.1](#dtm1---distinguish-dependence-cooperation-and-parasitic-use).
-- **Stop or return:** Stop if that account settles the choice. Study spread only when continued uptake or changing dependence remains material.
+- **Stop or return:** Stop if that account settles the question about dependence or the choice at hand. Study spread only when continued uptake or changing dependence remains material.
 
 ### Practical-Use Cards
 
@@ -76,7 +82,7 @@ These examples retain longer inquiries across several methods. The repeated word
 - **Situation:** A proposed practice appears useful, but existing checks or exchange conditions restrict its use.
 - **Question:** Which restriction protects needed work, and which change could preserve that work while allowing the useful contribution?
 - **First useful result or blocker:** An account of the restriction and the work it protects. For a commission to design a change, a way to retain that work while enabling the proposed contribution, or the unresolved condition that prevents such a design.
-- **Mantra:** Name whose work changes; recover uptake and its conditions; separate protection from its costs; test the resulting continuation and return to evidence.
+- **Mantra:** Trace what the check protects. Try supplying that result another way. Compare who could adopt the change, what they could still do and what it would cost. Distinguish the predicted effects from what actually continued.
 - **Start with:** DTM.1 for the work and consequences. Use DTM.2 or DTM.3 when use or a capability to use the practice matters, DTM.6 for interaction, DTM.8 or DTM.9 for protection and DTM.4 for persistence. Follow the dependency that still affects the commission.
 - **Stop or return:** An absent capability is not resistance. Return to the subject learning or engineering method; stop the harmful-variant branch if the alleged harm is ruled out. For uncertain consequences compare conditional accounts (DTM.1 §4.4).
 
@@ -94,7 +100,7 @@ These examples retain longer inquiries across several methods. The repeated word
 - **Situation:** Removing a harmful arrangement also removes a contribution on which useful work depended.
 - **Question:** How can the needed function be recovered and sustained through another tool, method or division of work?
 - **First useful result or blocker:** A feasible replacement contribution, its acquisition need and the conditions for its continued use.
-- **Mantra:** Identify the contribution the work still requires. Design a way to supply it under the new arrangement. For a claim of recovery, establish that the work obtained it under the conditions in question.
+- **Mantra:** Follow the work until it needs the lost contribution. Try supplying it from another source or changing how the next step is done. Check access and time through the changeover. To establish recovery, trace what the work actually obtained under the new conditions.
 - **Start with:** DTM.8 with FPF C.36.RP; DTM.2/.3 connect acquisition and transmission, and DTM.4/.6 test continuation under the changed arrangement.
 - **Stop or return:** A feasible design can complete an order for a replacement arrangement. To establish actual recovery, trace the contribution through the work that depended on it. Records of ordinary work can settle that question. Arrange a further trial when the existing evidence leaves a consequential uncertainty or the trial itself was commissioned.
 
@@ -348,7 +354,7 @@ A focus on immediate output can hide future exposure; a focus on unaided perform
 
 **Dependence is damage.** Replace the inference with the enabling relation and a comparison of supported, interrupted and alternative work.
 
-**Spread is approval.** Obtain evidence of the work's result separately from counts of adoption.
+**Spread is approval.** Adoption can follow from lack of alternatives (§2). For a claim of approval, look for an attributable endorsement of this use. For a claim of benefit, compare the work with and without it under §4.3.
 
 **The organization benefits, so everyone benefits.** Restore recipients and cost allocation before combining outcomes.
 
@@ -440,11 +446,11 @@ A brief account such as “the group saw the method but cannot run the required 
 
 #### DTM.2:4.3 - Choose a contact law that matches the mechanism
 
-Track those who have yet to adopt. If, in each of n periods, a recipient’s probability of uptake conditional on no earlier uptake is p, allowing for missed opportunities, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. Independent contacts with the same probability suffice when all n are available. A rate among those who attend can miss absences and exits.
+Track those who have yet to adopt. If, in each of n periods, a recipient’s probability of uptake conditional on no earlier uptake is p, allowing for missed opportunities, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. One sufficient model is n independent opportunities, each of which would lead to uptake with probability p if the recipient had yet to adopt. A rate among those who attend can miss absences and exits.
 
 When uptake needs reinforcement, use the relevant history: distinct supporting neighbours, repeated successful demonstrations, trust, resource availability or a shared commitment. Give repeated and independent sources the effects supported by the case. Repetition may cease to add information, and another contact can discourage uptake.
 
-For a threshold, group the possible histories by whether they reach it. Within each group add the probabilities of mutually exclusive histories, weighting each by the probability of uptake given that history to predict uptake. To predict only whether the threshold is reached, sum the probabilities of the qualifying histories alone. For a fixed number of independent yes-or-no opportunities with equal probability, all sequences with the same count have equal probability. Multiply the probability of one such sequence by the number of ways to place its successes.
+For a threshold, group the possible histories by whether they reach it. To predict uptake, average the conditional chances of uptake over the distribution of histories. For discrete histories, add the probability of each mutually exclusive history multiplied by its conditional chance of uptake. To predict only whether the threshold is reached, use the probability of the qualifying group. For a fixed number of independent yes-or-no opportunities with equal probability, all sequences with the same count have equal probability. Multiply the probability of one such sequence by the number of ways to place its successes.
 
 For an eligible recipient, the first-use hazard h gives probability approximately hΔt in a short interval Δt. At constant h with no other exit this gives 1−exp(−hΔt). A competing exit shortens the opportunity. With only uptake and one competing exit, constant hazards h and d per unit time and h+d positive, the probability of uptake by t is the probability of leaving eligibility times the share leaving through uptake, `(1−exp(−(h+d)t)) h/(h+d)`.
 
@@ -456,13 +462,13 @@ new-uptake flow J = S h = N(1−f)βf          [events per unit time]
 flow of population share j = J/N = βf(1−f) [share per unit time].
 ~~~
 
-Here β combines the supported encounter and conditional-uptake rates. The factor 1−f belongs to the eligible population, not again inside its per-recipient hazard. This is one two-state construction, not a universal law. Network, institutional or broadcast exposure may require recipient-specific hazards; sum those over the actual eligible set. New participants, departures and return to eligibility require their own transitions.
+For example, if an eligible recipient encounters others at instantaneous rate c, a fraction f of those encounters are with users and the chance of uptake on such an encounter is q, the resulting uptake hazard is c f q. Here β = c q. The factor 1−f belongs to the eligible population, not again inside its per-recipient hazard. This is one two-state construction, not a universal law. Network, institutional or broadcast exposure may require recipient-specific hazards; sum those over the actual eligible set. New participants, departures and return to eligibility require their own transitions.
 
-If competing variants or mechanisms could explain the same uptake, retain those alternatives and use MMP.16 to find a distinguishing observation. A fitted contact coefficient does not establish the missing mechanism.
+If competing variants or mechanisms could explain the same uptake, compare their predictions under the proposed change. Keep the rivals and any conclusion they support in common. If distinguishing them matters, use MMP.16 to check what existing records settle and which further observation, if any, could resolve the question. A fitted contact coefficient does not establish the missing mechanism.
 
 #### DTM.2:4.4 - Describe what the recipient obtains
 
-After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Compare what reached the recipient with what they took up or could reconstruct on the assumptions of the model. To distinguish two procedures in use, try a task on which they call for different moves. Check what the instructions or a helper supplied before attributing a revision to the learner. State which source, circumstances of reception and event your account of the change covers.
+After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Compare what reached the recipient with what they took up or could reconstruct on the assumptions of the model. For the proposed procedures, derive the moves each allows from the same starting material. A move permitted by only one shows a difference. For a claim about actual use, look for evidence of such a choice in the work. A move both allow can leave attribution open. Consider a new task only if it could settle a worthwhile remaining question. Check what the instructions or a helper supplied before attributing a revision to the learner. State which source, circumstances of reception and event your account of the change covers.
 
 For discrete alternatives let K(i|j) be the probability that uptake from source variant j yields recipient variant i. Include an unclassified outcome whenever it is possible, or restrict both K and the incoming flows to classified uptake. Each source column sums to one. With accepted flows, failure before uptake has already reduced those flows. Include refusal in K only if starting instead from encounters before acceptance.
 
@@ -503,7 +509,7 @@ Tool access may change uptake. Teaching the operation that distinguishes A from 
 
 In a constructed three-neighbour case, each neighbour independently provides a relevant endorsement with probability 0.4. If one endorsement is sufficient, the chance of reaching that threshold is 1−0.6³=0.784. If two are required, it is 3×0.4²×0.6+0.4³=0.352.
 
-Both numbers concern the specified endorsement condition, not actual adoption. A recipient may still lack resources or choose not to proceed. Dependence among neighbours invalidates this binomial calculation; three repetitions from one source are not necessarily three independent endorsements.
+Both numbers concern the specified endorsement condition, not actual adoption. A recipient may still lack resources or choose not to proceed. Without independence the three individual probabilities alone no longer justify the binomial calculation. Use the probabilities of the joint histories (§4.3). Three repetitions from one source need not be independent endorsements.
 
 The useful result is a choice between mechanisms to investigate, rather than adjusting one transmission coefficient until both stories appear to fit.
 
@@ -581,7 +587,7 @@ C.36 supplies creation, transmission, reconstruction and selection as distinct c
 
 A learner becomes able to demonstrate a method only after practice. Growing adoption can overload shared teaching support. An installed standard changes which exchanges need conversion. A model that holds these conditions fixed can therefore predict the wrong continuation even if its separate local descriptions are reasonable.
 
-The first result is a coupled account: which participant state changes which transmission or uptake event, and which population change feeds back to participants. It may be two connected ordinary sentences or a small mathematical model. Use MMP.18 for the general work of reconciling mathematical descriptions once these subject relations have been identified.
+Identify how a change in a participant affects spread, how spread affects participants, or how both effects interact. Trace each effect that matters over the chosen period to the state or event it changes (§§4.1–4.3). The resulting account may be two connected ordinary sentences or a small mathematical model. Use MMP.18 for the general work of reconciling mathematical descriptions once these subject relations have been identified.
 
 If participant change has no material effect on the receiving question over its horizon, retain the simpler transmission model.
 
@@ -618,7 +624,7 @@ Work back from the question the next model must answer. Could the same count com
 
 Preserve the event selected in DTM.2. If each encounter is eligible for a repeatable success, the expected success count is the sum of its event probabilities. With n comparable encounters and common probability p, that count is np; this expectation does not require independence.
 
-First uptake by a recipient is different: after it occurs, later encounters cannot create that recipient's first uptake again. For n periods with the same probability p of first uptake conditional on no earlier success, including those who miss a contact or leave, the probability of uptake is 1−(1−p)^n. More generally, let p_k be the chance of first uptake at opportunity k conditional on no earlier uptake and the stated history. Compose those conditional chances along that history; if histories vary, also account for their probabilities. Alternatively, update the eligible recipient set as events occur.
+First uptake by a recipient is different: after it occurs, later encounters cannot create that recipient's first uptake again. For n periods with the same probability p of first uptake conditional on no earlier success, including those who miss a contact or leave, the probability of uptake is 1−(1−p)^n. More generally, let p_k be the chance of first uptake at opportunity k conditional on no earlier uptake and the stated history. For each k, find the probability of reaching that opportunity without earlier uptake. If it is positive, multiply it by the average of p_k over the histories of those who reach it without earlier uptake. Add the contributions across opportunities. Each first use enters once. For discrete histories you can instead multiply the probability of reaching each such history by its p_k and sum. That probability already allows for no earlier uptake. Alternatively, update the eligible recipient set as events occur.
 
 Aggregate first-uptake probabilities over distinct eligible recipients, not encounters. For a continuous-time model, sum their hazards to obtain the population flow as in DTM.2. This preserves the quantity passed to DTM.4.
 
@@ -666,7 +672,7 @@ Average the probabilities across demonstrators. Mean(x²) = mean(x)² + variance
 
 Here the mean and variance suffice for the next prediction, as does the mean of q. Record readiness instead as z = x² and the same law reads q = z. The information needed depends on what the reported mean averages.
 
-Readiness measurements alone cannot establish the law. To test it, follow demonstrations into first use.
+Readiness measurements alone cannot establish the law. For a claim about actual uptake, look for comparable demonstrations at each readiness level, including those followed by no uptake. Compare the observed proportions of first uses among eligible recipients with the probabilities predicted at those levels. Seek further observations under §4.2 only where the distinction matters.
 
 #### DTM.3:5.2 - Growth can reduce the support available to each learner
 
@@ -681,13 +687,13 @@ Here f is the share of teams already using the method. Support per user α falls
 
 Hold f fixed. For α+δ positive, setting x′ to zero gives x = α/(α+δ). The deviation from this value decays by a factor exp(−(α+δ)t) in time t, since its derivative is −(α+δ) times the deviation. With α₀ = 1, δ = 0.25 and k = 3, readiness settles near 0.714 at f = 0.2 and 0.541 at f = 0.8. At these common readiness levels the first-use probabilities in §5.1 are about 0.510 and 0.292.
 
-With a fixed population and no departures, the expected increase in the adoption share per period is (1−f) times the mean of q across current users. Adoption changes support, support changes readiness, and demonstrators’ readiness affects further adoption. Use the stationary values only if readiness adjusts much faster than adoption. After an influx of beginners use their actual distribution.
+With a fixed population and no departures, the expected increase in the adoption share per period is (1−f) times the mean of q across current users. Adoption changes support, support changes readiness, and demonstrators’ readiness affects further adoption. Use the stationary values when the error they introduce over the period is small enough for the comparison (§4.5). Fast adjustment helps, but check the starting states too. After an influx of beginners use their actual distribution.
 
 A trial to increase adoption might therefore need additional teaching support. The equation does not prove that such support exists or how to teach the missing operation; those are provider questions.
 
 #### DTM.3:5.3 - Spread changes compatibility without changing a learner
 
-Consider a group comparing two exchange standards. Suppose conversion would cost the same for each relevant partner over the comparison period. Let f be the share of those partners using the new standard. Over the same horizon, the group compares switching with continuing. Suppose it pays conversion costs while its old-standard partners keep their process unchanged. Let b be the gain over continuing before charging for the switch and for conversion under the new arrangement. With switching cost c and total conversion cost l if all partners stayed on the old standard, the net gain is b−c−l(1−f). For unequal additive costs use shares of conversion cost instead (§4.4).
+Consider a group comparing two exchange standards. Suppose conversion would cost the same for each relevant partner over the comparison period. Suppose exactly those partners who use the new standard can make the exchanges in question without conversion after the switch. Let f be their share. Over the same horizon, the group compares switching with continuing. Suppose it pays conversion costs while its old-standard partners keep their process unchanged. Let b be the gain over continuing before charging for the switch and for conversion under the new arrangement. With switching cost c and total conversion cost l if all partners stayed on the old standard, the net gain is b−c−l(1−f). For unequal additive costs use shares of conversion cost instead (§4.4).
 
 Here the feedback is through compatible exchanges. No readiness state or training equation is needed. DTM.2 constructs the actual adoption event; the resulting adoption changes f and thus the gain available to later groups. A broadcast announcement is not the same as an authorized, affordable transition.
 
@@ -761,7 +767,7 @@ MMP.18 connects the models. MMP.9 tests what a simpler description of their evol
 
 A method may decline when few groups use it yet persist once compatible partners or supporting capabilities become common. A brief reduction can be followed by return to the same regime. A favorable gain from switching may still produce no uptake when no capable, authorized recipient receives the proposal.
 
-The first result is a conditional account of possible continuation: whether a rare variant grows in a specified environment, what can maintain it, and what would change the reachable regime. Use the relevant mathematical methods to establish the properties of the chosen model; this pattern selects and connects the questions that a spread claim must answer.
+Start with the continuation in question. Is it growth from rarity in a specified environment, persistence from an established position or return after a change? Follow the practice from the relevant starting conditions using the model of spread that applies at each stage. Give the conditions for the continuation at issue (§§4.2–4.5). Use the relevant mathematical methods to establish the properties of the chosen model; this pattern selects and connects the questions that a spread claim must answer.
 
 For an immediate one-off choice with no reliance on persistence or later return, a comparison of the available actions may be sufficient.
 
@@ -810,7 +816,7 @@ Where reinforcement or compatibility matters, examine finite initial amounts as 
 
 Could the partners needed for that start actually switch? When a participant's gain depends on which partners switch, [compare individual and joint starts](#dtm643---build-the-dependence-from-the-relation) before using a proposed initial state. A feasible start can still lead to decline when temporary help ends. [Who could still gain by continuing together](#dtm643---build-the-dependence-from-the-relation)?
 
-**Which way will the practice move?** For a single share with a continuous net rate depending only on that share, take a closed bounded interval it cannot leave and assume unique solutions. Subtract the rate of losses from the rate of gains. A starting share at a zero of this net rate stays there. Mark every zero. Between zeros the sign cannot change, and a trajectory cannot pass through a stationary solution. Follow the sign from the starting share towards the next zero. A nonzero rate at a proposed limit would keep the share moving by an amount bounded away from zero per unit time nearby. Thus the limiting share is a zero. For temporary support start the calculation again at the share reached on withdrawal, using the law that then applies.
+**Which way will the practice move?** For a single share with a continuous net rate depending only on that share, take a closed bounded interval it cannot leave and assume unique solutions. Subtract the rate of losses from the rate of gains. A starting share at a zero of this net rate stays there. Otherwise follow the sign from the starting share to the first zero in that direction. To justify a proposed limit, show that the rate vanishes there and keeps the required strict sign from the start up to it. Continuity and the invariant interval ensure there is such a zero. A trajectory cannot pass through a stationary solution. A nonzero rate at a proposed limit would keep the share moving by an amount bounded away from zero per unit time nearby. Thus the limiting share is a zero. For temporary support start the calculation again at the share reached on withdrawal, using the law that then applies.
 
 With several amounts growing at rates `xᵢ gᵢ(x)`, a stationary candidate has each amount zero or its per-unit rate zero. Solve those conditions together. Reject inadmissible candidates. Test a feasible small return of each missing contribution as well as perturbations of those present. A strictly positive continuous per-unit rate at the candidate implies growth from a small reintroduction while the state stays nearby. A zero rate there leaves the response to a perturbation open.
 
@@ -942,7 +948,7 @@ The pattern uses existing mathematical stability and continuation methods. Its c
 
 A shortcut can gain users inside every team while teams that use it less contribute more of the next period's procedures. Conversely, a practice can be costly to a current member while supporting a group's continued operation. These situations require distinguishing units of continuation and the processes that change their weights.
 
-The first result is a decomposition of the observed or modeled change, followed by an account of which parts have a supported selection mechanism. The decomposition alone does not establish causation or justify privileging a higher level.
+Trace the receiving units to their sources. That can settle a question about origins even when the shares of credit remain open. To explain an aggregate change, separate shifts in contribution weights from changes in what was passed on. Establish which parts, if any, have a supported selection mechanism. The decomposition alone does not establish causation or justify privileging a higher level.
 
 For comparing the current performance of two organizations without a question about differential continuation, use the existing evaluation and choice methods.
 
@@ -985,7 +991,7 @@ Locate the first difference between what reached the recipient and what they rec
 
 #### DTM.5:4.3 - Decompose the aggregate change
 
-For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. For example, if source units are people and the credits count procedures, divide each group’s credited procedures by its original head count to get w_g. Use groups with positive source weight. The weights π_g sum to one. For this calculation the mean contribution w̄ must be positive. The source-attributed contributions must cover that part without omission or double counting.
+For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Divide the contribution credited to each group by its original amount in the same source units used to form π_g. Thus π_g w_g is the group’s credit per unit of the whole source population. For example, if source units are equally weighted people and the credits count procedures, divide each group’s credited procedures by its original head count to get w_g. Use groups with positive source weight. The weights π_g sum to one. For this calculation the mean contribution w̄ must be positive. The source-attributed contributions must cover that part without omission or double counting.
 
 For a group assigned zero continuation weight in this decomposition, the weighted transmitted mean and `Δz_g` for that group are undefined. Keep its initial weight and mean in `z_old` and the covariance, with `w_g = 0`. Sum transmitted means and changes only over groups with positive contribution. A known source may receive zero weight under an accounting convention. If the weight denotes an observed count, a missing record warrants zero only when the evidence establishes absence.
 
@@ -1014,7 +1020,7 @@ z_new − z_old = c (z_cov − z_old) + (1−c)(z_ext − z_old).
 
 An unknown external composition requires its own bounds. For a binary variant share and known c, the possible new share lies between c z_cov and c z_cov + 1−c until the external composition is constrained (§5.4). If the receiving population is nonempty and entirely external to the identified groups, its mean is the external mean. If there are no receiving units at all, the count of continuations is zero. A mean property among those continuations and a change to that mean are undefined. MMP and the relevant mathematical methods supply the calculation.
 
-This identity does not tell why w or Δz has the observed value. Call them between-source and within-contribution changes until the causal interpretation is established. If the units are collectives, redefine z and w for collective continuation before using either term (§5.3).
+In the decomposition of `z_cov − z_old`, call the covariance term the between-source change and the weighted mean of the transmitted changes the within-contribution change. For partial coverage, scale both by c and account for the external part separately. The decomposition does not establish what caused the observed contributions or changes. If the units are collectives, redefine z and w for collective continuation before using either term (§5.3).
 
 For a question needing no scalar aggregate, retain the corresponding source and change table. Do not invent a total score solely to use the formula.
 
@@ -1022,7 +1028,7 @@ For a question needing no scalar aggregate, retain the corresponding source and 
 
 Did any units arrive from outside the groups? Account for their contribution to the mean separately ([§4.3](#dtm543---decompose-the-aggregate-change), [worked example in §5.4](#dtm554---external-arrival-changes-the-receiving-mean)). For within-group selection, identify the process by which variants contribute differently under the group's conditions. For a between-group explanation, identify what group property changes survival, contribution, recruitment or successor formation.
 
-Could a difference in access, support, age or observation completeness produce the same decomposition? Trace the occasions available to each group, how choices were made within them and what was actually observed. Check contact with the source separately from exposure to the material (§5.1 and [C.36 §4.2](https://fpf.tools/C.36:4.2)). Choose a distinguishing observation with MMP.16 and the applicable research method.
+Could a difference in access, support, age or observation completeness produce the same decomposition? Trace the occasions available to each group, how choices were made within them and what was actually observed. Check contact with the source separately from exposure to the material (§5.1 and [C.36 §4.2](https://fpf.tools/C.36:4.2)). Use MMP.16 and the applicable research method to compare the predictions with existing records. Seek further evidence if the remaining explanations imply different answers to a question that matters and the observation could distinguish them.
 
 **Where could a change matter?** Hold the opportunities to contribute fixed and compare choices and results within them. Then keep those responses fixed where justified and change who gets the opportunity. Which change could account for the difference? When access itself changes responses, compare them under the new conditions. Before recommending an intervention, establish what could bring about the required change and which other contributions depend on the same support (§5.1).
 
@@ -1054,7 +1060,7 @@ If the two groups instead supply equal counts at the same transmitted shares, th
 
 #### DTM.5:5.2 - A copied method can change without being selected
 
-Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the reconstructed procedure omits a timing check that the teacher performs. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Check the version and demonstration available before the learner’s attempt. If neither showed the check, look for another way the learner could have known about it before attributing the omission to a choice (§4.2).
+Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the reconstructed procedure omits a timing check that the teacher performs. With no change in weights, any change in the mean belongs to the within-contribution term. Under the rules for reading the notation, could a procedure without the check meet every instruction? If so, those instructions alone permit the omission. To explain this omission, examine what the learner had seen, what they could infer and what they actually did. Even access to a demonstration need not establish a deliberate choice (§4.2).
 
 The next action is to study reconstruction with DTM.2 and the relevant learning or notation method. Calling the change selection would direct attention away from how the recipient obtained the new variant.
 
@@ -1140,7 +1146,7 @@ Multilevel change is not simply the same selection calculation repeated at large
 
 Two procedures may draw on the same limited capacity. One practice may teach a notation needed by another. A shared response to both may restrict them unequally. These are different mechanisms; identifying the connection comes before choosing an equation.
 
-The first useful result is a dependence of one variant's execution, continuation or transmission on the other, through a named relation that can be investigated. The result includes the independent-action comparison and an observation that could distinguish the explanations.
+Trace what one variant could change for the other (§§4.2–4.5). Compare how the other variant would be executed, continued or transmitted with and without that connection under otherwise comparable conditions. State what follows under each account. If independent action or a common external cause could also explain the findings, identify evidence that could distinguish the accounts or say why the question remains open.
 
 If the question concerns only two interacting components, with no continuation or transmission of variants, ordinary subject modeling is sufficient.
 
@@ -1148,7 +1154,7 @@ If the question concerns only two interacting components, with no continuation o
 
 Correlation between variants does not establish competition or facilitation. They may share favorable conditions, reach the same audiences or be counted differently. Conversely, fitting each variant separately can miss a real interaction and recommend a change that releases the other.
 
-A useful model must show what one variant changes for the other. It must also distinguish an immediate effect, a later feedback and the effect of changing the intervention itself.
+For each proposed interaction, show what one variant would change for the other and how. Distinguish any immediate effect, later feedback and effect of changing the intervention itself.
 
 ### DTM.6:3 - Forces
 
@@ -1167,7 +1173,7 @@ A useful model must show what one variant changes for the other. It must also di
 
 Use DTM.1/.2 to identify what continues and how a transmitted instance is recognized. State whether the current result is successful execution, persistence in a participant, uptake elsewhere or a consequence for an affected party.
 
-Choose the comparison at comparable conditions: what would change if the other variant were absent, held fixed or prevented from changing the suspected intermediary? These are different comparisons. A feasible observation or intervention must support the one used.
+Choose the comparison at comparable conditions: what would change if the other variant were absent, held fixed or prevented from changing the suspected intermediary? These are different comparisons. For a conditional result, specify what stays fixed and derive the consequences under each arrangement. To attribute an actual change, establish what evidence supports that comparison (§4.5).
 
 Do not call one variant a competitor merely because its name occupies a neighboring category. Two differently named methods can draw on different resources; two instances of the same named method can compete for a limited one.
 
@@ -1212,7 +1218,7 @@ For establishment of a rare variant, evaluate its continuation in the environmen
 
 #### DTM.6:4.5 - Choose a distinguishing observation and pass the result on
 
-Use MMP.16 to identify an observation or permissible comparison that differs between the coupled account and its serious alternative. If removing one variant also changes resources, staffing and audience, the result alone does not isolate the proposed mechanism.
+Use MMP.16 to compare what the coupled account and its serious alternative predict for observations available to you. If the difference matters, examine existing evidence first. Seek a further permissible comparison only if it could resolve a consequential question. Where both accounts support the conclusion needed, give the common result and its grounds. If removing one variant also changes resources, staffing and audience, the result alone does not isolate the proposed mechanism.
 
 Return the conditional dependence, comparison and unresolved alternatives. DTM.3 links the effect to transmission between participants; DTM.4 investigates persistence. Use DTM.7 to investigate a suspected diversion of a shared mechanism from its intended result. Ordinary resource competition does not establish diversion or intent.
 
@@ -1229,7 +1235,7 @@ A' = A(2R − 0.2 − a)
 B' = B(R − 0.3 − 0.2a).
 ~~~
 
-These illustrative coefficients are stipulated, not measured. Two connections are now visible: both use R, and a restricts A more strongly. Holding activity fixed, an increase in a lowers both instantaneous growth rates. Over time, loss of A also releases capacity for B. The sign of B's eventual change cannot be read from its direct response term alone.
+These illustrative coefficients are stipulated, not measured. Two connections are now visible: both use R, and the per-unit effect of a is stronger for A. Holding activity fixed, an increase in a lowers both per-unit rates, by Δa for A and 0.2Δa for B. The changes in A′ and B′ are −AΔa and −0.2BΔa respectively. Over time, loss of A also releases capacity for B. The sign of B’s eventual change cannot be read from its direct response term alone.
 
 DTM.9 completes this example by modeling how a is formed and calculating the later outcome. If a real procedure catalogue does not have the assumed capacity competition or differential checking effect, this model is not its explanation. A distinguishing investigation must recover those relations.
 
@@ -1237,7 +1243,7 @@ DTM.9 completes this example by modeling how a is formed and calculating the lat
 
 Suppose the proposed method gives a group a benefit of 2 units over a fixed horizon and costs 0.5 to adopt. Exchange with a partner using the old method remains possible through manual conversion. The switching group bears conversion cost 3 per unit share of old-method partners.
 
-If f is the share of its relevant partners already using the proposed method, its gain relative to continuing is:
+Let f be the share of relevant partners with whom the group could use the proposed method without conversion over that period. Include partners in a binding joint start if they will be ready in time. Assume the rest require conversion at the stated cost. The gain relative to continuing is as follows.
 
 ~~~text
 g(f) = 2 − 0.5 − 3(1−f).
@@ -1265,7 +1271,7 @@ To test whether conversion work explains refusal, look for a change in that work
 
 A group encounters a useful construction but cannot reconstruct its diagrammatic operations. A notation-learning practice may change that capability. The proposed connection is therefore capability → reconstruction of the transmitted method, not contact → uptake alone.
 
-Give learners a new task that changes a dependency shown in the diagram. Let them find the relevant operation, redraw the connection and use it to solve the task before showing the solution. Compare reconstruction with and without notation practice, accounting for prior knowledge, exposure and other help. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
+Take a dependency that changes. From the diagram and the rules the group knows, derive which connections must now be redrawn and what operation follows. Repeat with the rules taught by the notation practice. If a required connection follows only with the added rule, identify what that rule supplies. To assess actual learning, first look for comparable work with and without the practice, allowing for prior knowledge, exposure and other help. If a fresh task would settle an important remaining question, vary the dependency and let learners find the operation, redraw and use the connection before showing the solution. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
 
 ### DTM.6:6 - Bias-Annotation
 
@@ -1280,7 +1286,7 @@ A second bias is to treat observed dominance as intrinsic superiority. A variant
 - A connecting relation supports the dependence, or competing explanations remain explicit.
 - Independent action is compared with the coupled account under stated conditions.
 - Immediate effects, later feedback and the relevant horizon remain distinguishable.
-- A selected observation can discriminate a consequential alternative.
+- If the conclusion needs a distinction between explanations, what evidence supports it or leaves it open? A proposed observation should discriminate a consequential alternative.
 - The model does not turn ordinary interaction into evidence of capture, harm or intent.
 
 ### DTM.6:8 - Common Anti-Patterns and How to Avoid Them
@@ -1333,7 +1339,7 @@ Compared with using an interaction coefficient alone, recovering the intermediar
 
 A procedure catalogue can recommend a method because its description resembles a trusted entry, while the method does not produce the required result. A coordination arrangement can keep rewarding a measured output after the connection between that output and the intended work has broken.
 
-Start by tracing one grant of support from its recognition signal to its actual consequence. The first useful result is the possible diversion point, a supported alternative explanation and a check that could distinguish them.
+Start by tracing one grant of support from its recognition signal to its actual consequence. The first useful result is the possible diversion point, a supported alternative explanation and what would distinguish them or why the issue remains open.
 
 If two variants simply compete for a resource under the arrangement's intended rules, use DTM.5/.6. Difference of interests, dependence or local failure alone does not establish diversion.
 
@@ -1397,21 +1403,21 @@ Only the first warrants the diversion account as stated. The others can still re
 
 #### DTM.7:4.4 - Compare a causal change with a serious alternative
 
-Choose a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
+Trace the rule from signal to grant and onward (§4.2). Could it reward a result that fails the intended work and thereby sustain the procedure? Show how, or identify what prevents that continuation. For an unresolved causal claim, look for a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
 
 Define eligible occasions before the support or selection you are comparing can change inclusion. Follow them over comparable intervals, including those that never reach the report. Check what the missing outcomes could change in the comparison. For a share of cases resolved, use each group’s full eligible count as the denominator when known and positive. For a lower bound suppose none of the missing outcomes was a resolution. For an upper bound suppose they all were. Compare the lower share for one group with the upper share for the other. If those bounds leave the order open, check which results can occur together before claiming that a reversal is possible. A difference among reported successes alone cannot answer that question.
 
-Observe the activity in conditions where the signal actually governs support, and check the work result independently. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
+For a claim about actual behaviour, use records of activity where the signal actually governs support, and check the work result independently. Seek fresh observations if they can settle a material question still open. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
 
 The comparison must not assume the distinction it is meant to establish. If the only reason a method is labeled unreliable is that it is unfamiliar, filtering that label cannot validate the diagnosis.
 
 Consider an alternative such as unequal resources, unsuitable tasks, changed operating conditions or a conflict over the intended objective. Use MMP.16 and the subject research method to distinguish it. A single sequence of events can locate a hypothesis without confirming its cause.
 
-#### DTM.7:4.5 - Design the smallest consequential correction
+#### DTM.7:4.5 - Find where a correction would change the result
 
 Once the relation is supported, consider changing the signal, its interpretation, the grant rule, the available operation or feedback from the actual result. Recover the required authority and practical means separately.
 
-DTM.8 compares these actions with reducing consequences or restoring the function. DTM.9 examines their costs, false restrictions and feedback on other variants. Test whether the correction still admits legitimate use and whether another route would reproduce the same mismatch.
+DTM.8 compares these actions with reducing consequences or restoring the function. DTM.9 examines their costs, false restrictions and feedback on other variants. Trace the legitimate uses through the proposed rule. Can each still obtain the support it needs? Trace where the same mismatch could still secure support or recur under the changed arrangement. Distinguish what the rule permits from the grants that could occur in practice. Use evidence of actual responses where the answer depends on how participants adapt.
 
 Return the mechanism and conditions, not a permanent classification of an agent as a parasite. Evidence of deliberate manipulation may matter to the receiving practice, but is not needed to model an unintentional diversion and cannot be inferred from benefit alone.
 
@@ -1430,7 +1436,7 @@ description similarity → recommendation → trial use
 
 The intended contribution—helping users obtain the advertised work result—is absent from the loop. This is a diversion hypothesis, not yet a finding about a real catalogue.
 
-A discriminating comparison examines the recommendation relation and tests the methods on suitable tasks with the necessary prerequisites. If descriptions do not affect access, the proposed first link is false. If B succeeds under its stated conditions, poor outcomes may instead reflect unsuitable use. If result failure is established but recommendations do not feed continuation, the recurrence mechanism needs another explanation.
+Check what the recommendation rule uses. From the material and preparation promised for B, derive how a user could perform the necessary operation. If a prerequisite is absent from every available route, the description leaves a gap. A user who supplies it independently could still succeed. For claims about actual use, compare recommendations and outcomes on suitable tasks with the stated prerequisites (§4.4). If descriptions do not affect access, the proposed first link is false. If B succeeds under its stated conditions, poor outcomes may instead reflect unsuitable use. If result failure is established but recommendations do not feed continuation, the recurrence mechanism needs another explanation.
 
 One possible correction is to connect recommendation to demonstrated result under recoverable conditions. Its cost, errors and effect on new useful methods remain questions for DTM.8/.9. It is not enough to replace one unexplained reputation score with another.
 
@@ -1440,7 +1446,7 @@ Suppose a team receives support for the number of completed cases, while downstr
 
 Check whether support depends on the count and whether extra support keeps the early-closing procedure in use. Check resolution and the cost to downstream users separately. Rewarding closure can sustain an ineffective procedure even when everyone follows the stated rules.
 
-Follow a comparable sample of incoming cases for the same length of time. Find when users could resume their work and which cases remained unresolved, including cases never closed. Compare resolution over that period with administrative closure. Faster closure alone leaves the effect on resolution open.
+For an estimate of actual resolution, use existing records of comparable incoming cases over the same length of time, allowing for missing outcomes (§4.4). Follow a further sample only if it could resolve a consequential uncertainty. Find when users could resume their work and which cases remained unresolved, including cases never closed. Compare resolution over that period with administrative closure. Faster closure alone leaves the effect on resolution open.
 
 #### DTM.7:5.3 - Resource competition is not necessarily diversion
 
@@ -1460,7 +1466,7 @@ Another bias is to presume that a local beneficiary designed the failure. The ca
 - The signal, decision, granted support and actual consequence remain distinct.
 - A specific mismatch and its role in continuation are supported or labeled as hypotheses.
 - Contested objectives, ordinary competition and implementation error have not been silently reclassified as diversion.
-- A feasible comparison can distinguish a consequential alternative.
+- What comparison distinguishes the explanations, or what remains unresolved under the available evidence?
 - Proposed corrections retain legitimate use, costs, authority and possible feedback.
 - The conclusion concerns a mechanism rather than a permanent kind of person or group.
 
@@ -1770,7 +1776,7 @@ For a scalar assessment a bound may settle the question sooner. Suppose every po
 
 If no history can reach reconsideration by the deadline, new evidence through this route cannot change the decision in time. One favourable history gives a possibility. To promise a timely decision, seek one review procedure that works for every continuation it allows. Try one set of instructions at a time. Follow all possible responses to the choices those instructions prescribe, including any permitted omissions. For each decision, including whether to wait, group the histories still reachable under those instructions by what the reviewer can tell when that decision is due. Keep a decision only if it is justified throughout its group. Work back through the review slots. Keep an earlier choice only if it is possible throughout the cases the reviewer still cannot tell apart and leaves a way to finish after every possible report or missed report. If reviewers work separately, try their instructions together, giving each the same instruction wherever their own information is the same. Distinguish the promise to review from a promise to lift the restriction. Where the rule itself changes whose results can be observed, compare the covered and excluded work before generalising from recorded outcomes (§5.4).
 
-Return the condition under which the response helps, its adverse effects, sensitivity to uncertain relations and the observation that would change the choice. “Protection works” is too broad when the result holds only for one variant or one recipient.
+Return the condition under which the response helps, its adverse effects, sensitivity to uncertain relations and what evidence, if any, could change the choice in time. If none can do so, give the limiting argument. “Protection works” is too broad when the result holds only for one variant or one recipient.
 
 ### DTM.9:5 - Archetypal Grounding
 
@@ -1786,7 +1792,7 @@ B' = B[(1−A−B) − 0.3 − 0.2a − v].
 
 Here u is additional broad checking and v selectively stops established B activity. A, B and remaining capacity are nonnegative. Time and activity are normalized; coefficients are chosen for this example. The equation for a assumes fast adjustment with no consequential memory.
 
-To find a stationary regime set each activity or its growth rate to zero. Check local stability. At coexistence the two diagonal entries of the linearisation are −4A and −1.1B. Its determinant is (4×1.1−2.5×1.4)AB = 0.9AB, which is positive. The trace is negative, so both eigenvalues have negative real part and small disturbances decay. For one surviving activity its own growth rate falls with its amount. The missing activity would decline from rarity (A at about −0.0091 per unit time with broad checking, B at −0.23 with selective action). This gives the following locally stable stationary regimes.
+To find a stationary regime set each activity or the bracket giving its per-unit growth rate to zero. Check local stability. At coexistence the two diagonal entries of the linearisation are −4A and −1.1B. Its determinant is (4×1.1−2.5×1.4)AB = 0.9AB, which is positive. The trace is negative, so both eigenvalues have negative real part and small disturbances decay. For one surviving activity its own per-unit growth rate falls as its amount increases. The missing activity would decline from rarity at the indicated per-unit rates (A at about −0.0091 per unit time with broad checking, B at −0.23 with selective action). This gives the following locally stable stationary regimes.
 
 | Condition | A | B | a |
 | --- | ---: | ---: | ---: |
@@ -1812,11 +1818,11 @@ With h=r=1, the three rows above give stationary L of approximately 0.37778, 0.6
 
 If groups with established B share the same settled internal regime and between-group spread is slower, an illustrative coupling is z'=βBz(1−z)−γz, with z the fraction of groups in which B is established. At β=2 and γ=0.5, the positive stationary fractions are approximately 0.19643 for the baseline and 0.55645 for broad checking. The zero state remains invariant without an introduction.
 
-Reducing h or increasing r can improve the local consequence without changing B and therefore without changing this spread law. Conversely, for γ positive and βB below γ the fraction of established groups declines, even with new uses elsewhere. Explain why groups leave at rate γ. A change in β alone leaves internal activity in remaining groups untouched. DTM.8 explains the distinct intervention targets. If affected groups differ materially or are still learning, use DTM.3 to repair the coupling instead of inserting an unsupported average B.
+Reducing h or increasing r can improve the local consequence without changing B and therefore without changing this spread law. Conversely, if γ is positive and βB is below γ, any positive z declines. Even the new establishments counted by βBz(1−z) cannot offset departures at rate γz. Explain why groups leave at rate γ. A change in β alone leaves internal activity in remaining groups untouched. DTM.8 explains the distinct intervention targets. If affected groups differ materially or are still learning, use DTM.3 to repair the coupling instead of inserting an unsupported average B.
 
 #### DTM.9:5.3 - A successful restriction may leave another continuation route
 
-In the selective-action regime, A=0.45 and a=0.9. Consider a hypothetical rare alternative B* that is unaffected by v and has response sensitivity 0.1 instead of 0.2. Its initial growth rate under the same resource account is:
+In the selective-action regime, A=0.45 and a=0.9. Consider a hypothetical rare alternative B* that is unaffected by v and has response sensitivity 0.1 instead of 0.2. Its limiting per-unit growth rate as it enters at low activity under the same resource account is:
 
 ~~~text
 (1−0.45) − 0.3 − 0.1×0.9 = 0.16.
@@ -1836,7 +1842,7 @@ For a small constructed case, let m be a retained warning score. The rule holds 
 
 A rule based only on the latest outcome would release the format after the first success. Neither rule is justified by this arithmetic alone. Establish which exchanges were tested and what evidence warrants admission. If the restriction prevents every new test and the score has no other update, m remains 0.8 and the restriction sustains its own lack of new evidence (§4.5).
 
-Suppose three authorised test slots remain before the purchasing decision and no other update is possible. Starting from the same score, a success gives the lowest next score and the update increases with the previous score. Thus even the lowest reachable score after three tests is 0.4096. A fourth appointment with the reviewer could let the team cross the threshold if all four tests succeed. It must leave time to check the result and notify the buyer. Reserving it can displace other work. It cannot ensure approval. With only the original three slots, the buyer can already plan on the hold remaining.
+Suppose three authorised test slots remain before the purchasing decision and no other update is possible. Starting from the same score, a success gives the lowest next score and the update increases with the previous score. After at most three tests the score is therefore at least 0.4096. Equality requires three successive successes. Even if they cannot occur together, the bound suffices. A fourth appointment with the reviewer could let the team cross the threshold if all four tests succeed. It must leave time to check the result and notify the buyer. Reserving it can displace other work. It cannot ensure approval. With only the original three slots, the buyer can already plan on the hold remaining.
 
 Suppose some teams now obtain approval. Their successful exchanges leave open what would have happened to excluded teams. Compare what each team needed to send and which conversions were tested. Before applying their results to the excluded teams, compare the required fields, units and reading software with the ones actually tried. Show that the tested conversions cover the needed uses or obtain separate permitted evidence. The subject control and learning methods determine how the evidence changes the next decision.
 
@@ -1855,7 +1861,7 @@ The opposite bias treats any costly response as unjustified. A response may rema
 - Local consequence measures do not silently stand for every recipient's welfare.
 - A selective action has an implementable distinction or remains a conditional alternative.
 - Possible variant change is not reported as observed or inevitable change.
-- The result states conditions and return observations, rather than recommending indiscriminate escalation.
+- What evidence could prompt reconsideration, or what prevents it from doing so in time? State when the response helps and what it costs.
 
 ### DTM.9:8 - Common Anti-Patterns and How to Avoid Them
 
