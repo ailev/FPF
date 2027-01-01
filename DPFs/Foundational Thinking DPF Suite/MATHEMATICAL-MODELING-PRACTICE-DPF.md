@@ -1256,7 +1256,9 @@ At the terminal time, the conditional expected terminal contribution must also d
 
 The comparison covers the actions and histories for which the policy is to be used, including alternatives to the former policy. A match only along recorded behavior can hide distinctions that another action makes consequential. Predicting irrelevant observations is unnecessary when their differences affect neither the criterion nor future choices.
 
-When the test fails, determine whether the difference affects the requested value, explanation or choice. Restore the missing distinction when it matters to that result. An unspent resource, elapsed time, accumulated amount or belief over an unknown mode can be the needed addition. If the repair is expensive, retain the history tree, restrict the claimed use, or use a bound sufficient for the present comparison. Two histories with different forecasts can still support the same action when that action dominates under both.
+**Which policies are we keeping?** Even with the same physical transitions, rewards and best expected value, losing a signal can rule out a policy that relied on it. For an earlier deterministic policy, hold the task fixed and try to choose each action from what the performer will still have, including earlier actions and any retained evidence. At each decision, could two histories that now look alike call for different actions under that policy? If so, the performer cannot reproduce it from those observations. If the required action agrees throughout each such group, assign that action to the group. Check that the performer can identify the group and act in time, starting from one feasible preparation. Carry this check through all histories that the policy can encounter under the intended conditions. A choice in the old model also needs an available counterpart with the required consequences. To preserve a choice **among** policies, establish when the choice is made. Can one preparation support every option still due? At each decision group the possible policy choices and histories by what the performer can tell in time. Can they make the required move across each whole group? Instructions for just the next move can suffice. Identify the policy itself where that is also due. For one optimal decision rule, it can suffice to retain the grounds for finding and implementing one that attains the value ([MMP.22 §4.3](https://fpf.tools/MMP.22:4.3)).
+
+When the retained state fails the sufficiency test for expected gain, determine whether the difference affects the requested value, explanation or choice. Restore the missing distinction when it matters to that result. An unspent resource, elapsed time, accumulated amount or belief over an unknown mode can be the needed addition. If the repair is expensive, retain the history tree, restrict the claimed use, or use a bound sufficient for the present comparison. Two histories with different forecasts can still support the same action when that action dominates under both.
 
 For an approximate summary, determine how its errors can change the action comparison. Carry errors in current gains and in expected continuation through the selected horizon, using an applicable bound or model criticism. If computed action values each have justified absolute error at most e relative to the intended model and criterion, a largest value more than `2e` above every rival has the same maximizing action. If the margin test is inconclusive, examine the differences between complete action values under the same admissible errors. An uncertain additive gain common to the alternatives cancels in their difference. Their order may therefore be known even while their individual values remain uncertain. To recommend one maximizing action, it suffices to establish that it does at least as well as every rival throughout the uncertainty. A claim of a unique maximizer also has to exclude ties. If the remaining uncertainty can change the requested conclusion, report it or refine the relevant bound. A small prediction error on a training sample alone does not supply this guarantee.
 
@@ -2313,7 +2315,9 @@ Use the specified prediction target, horizon and circumstances when these are gi
 
 Recover the model and its observation law. Retain units, inputs, initial conditions, exposure, recording rules and material dependence. Separate unknown parameters from assumptions such as constant response, independent errors or complete recording.
 
-Choose a discrepancy $D$ that can reveal the failure that matters for this use.
+**What if all the comparisons agree?** Start with what the prediction will be used for. What would have to change to reverse a decision or invalidate its grounds? Try changing that feature while keeping the reported comparisons fixed. Can the observation rule hide the change? Could two effects offset each other? Use the proposed change to construct a rival account. If it fits the subject, derive what each account predicts for a record a practitioner could obtain, including how that record would be selected. Agreement can suffice if the remaining differences cannot matter for the assigned use.
+
+Where a check is still needed, choose a discrepancy $D$ that could reveal the failure that matters for this use.
 
 - Conditional bias can be exposed by mean residuals within relevant input ranges, rather than a mean over all inputs.
 - A tail count $D(y)=\sum_i 1\lbrace y_i>u\rbrace$ asks whether the model accounts for excursions beyond the consequential level $u$.
@@ -2394,9 +2398,9 @@ You can recalculate with available held-out records, derive the affected consequ
 
 Return the changed relation or distribution, retained assumptions, relevant comparison, and consequence to use or recalculate. Include ambiguity where it affects use. A short explained calculation can suffice.
 
-For a methodological use, return which discrepancy reveals the omitted distinction, how to produce comparable predictions, and which component to reconsider. For an unresolved subject use, identify the missing contribution instead of a generic demand for more data.
+If the available records can reveal the disputed difference, say how. For a methodological use show how to choose the discrepancy, produce comparable predictions and find which component to reconsider. If the recording rule hides the difference, explain why and what use remains supported. If the answer is still open, identify the missing contribution. Keep any observation the work itself requires.
 
-Recognition starts with a consequential disagreement. Assurance depends on the claim: algebra establishes a recalculated consequence; a computational check establishes its numerical execution; an appropriate comparison with observations supports the bounded subject use. Reopen when the target, regime, recording law, relevant evidence or consequential error requirement changes.
+Start from a consequential disagreement or from a use for which agreement so far could hide a costly error. What would the observation process have let you see? Assurance depends on the claim: algebra establishes a recalculated consequence; a computational check establishes its numerical execution; an appropriate comparison with observations supports the bounded subject use. Reopen when the target, regime, recording law, relevant evidence or consequential error requirement changes.
 
 ### MMP.14:5 - Archetypal Grounding
 
@@ -2486,12 +2490,12 @@ Preserve the intended use, the role of each data portion and the compatible alte
 
 ### MMP.14:7 - Conformance Checklist
 
-- The questioned prediction and a discrepancy that can change its use are recoverable.
+- The reader can recover the prediction at issue, what difference would matter and how the records could reveal it, what prevents that or what remains to establish.
 - Observed and predicted quantities share the relevant inputs, recording meaning, unit and dependence conditions.
-- The replication, conditioning or withholding construction supports the stated interpretation.
+- Any replication, conditioning or withholding used supports the stated interpretation.
 - Computational error and ordinary model-permitted variation have not been silently treated as subject-model failure.
 - A proposed repair names the changed mathematical component and its subject basis; unresolved alternatives remain visible where consequential.
-- The receiving consequence has been recalculated, and the role of data reused during repair is stated where it limits assessment.
+- The conclusion reaches the intended use. Recalculate the consequence of any repair and state where reuse of the data limits assessment.
 - The result gives a warranted use, restriction or missing contribution, without imposing new evidence acquisition on a sufficient existing answer.
 
 ### MMP.14:8 - Common Anti-Patterns and How to Avoid Them

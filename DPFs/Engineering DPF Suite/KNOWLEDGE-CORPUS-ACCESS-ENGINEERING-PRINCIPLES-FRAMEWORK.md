@@ -1241,7 +1241,7 @@ When source reading is paginated, the reader needs an edition or snapshot identi
 
 Use the interface’s output limits. Compare the bounds of the portions the recipient can actually read with those of the required unit. Mark any uncovered span even if the request completed successfully. Resume at the first uncovered position. Request a smaller portion if necessary, verify the continuation boundary and continue until the needed unit is complete. If the interface reports no usable boundaries, obtain a return with verifiable coverage or state the remaining uncertainty. [What if the source was saved in full?](#kcaedeliver51---room-for-the-qualifying-note)
 
-A method can span more than one call, provided the recipient can retain or revisit the dependencies it needs. Very long sources may require an external notebook of source-addressed intermediate results and selective rereading. The notebook can omit distinctions in the original. Preserve the exact return path and reread the relevant original when its omitted distinction becomes live.
+A method can span more than one call, provided the recipient can retain or revisit the dependencies it needs. Very long sources may require an external notebook of source-addressed intermediate results and selective rereading. The notebook can omit distinctions in the original. What in the next job or in the note could tell the reader to return? Could several passages require attention on the same evidence? [Find what may need rereading](https://fpf.tools/KCAE.MEMORY:4.3) and check that access and time will suffice. Preserve the exact return path and reread the relevant original when its omitted distinction matters.
 
 #### KCAE.DELIVER:4.4 - Choose a delivery arrangement the runtime can perform
 

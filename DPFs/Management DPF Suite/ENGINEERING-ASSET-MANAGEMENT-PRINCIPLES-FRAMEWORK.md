@@ -130,11 +130,11 @@ If the tariff also applies to future bills, use it to update the price premise f
 
 ### EAM-PRACTICE - Improve how asset decisions are made
 
-- **Situation:** Appraisals repeatedly fail or consume avoidable effort despite usable individual asset plans.
-- **Question:** What should change in the way the decisions are produced?
+- **Situation:** Appraisals repeatedly fail or consume avoidable effort despite usable individual asset plans. The appraisals can also agree while overlooking an obligation or excluding a better plan.
+- **Question:** Is the way we reach these decisions still adequate? If it needs changing, where should we start?
 - **First useful result or blocker:** Supported advice about the arrangement, method or continued practice, or a result needed to decide.
 - **Start with:** [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system) for the working arrangement, [EAM.15](#eam15---decide-whether-and-how-to-change-engineering-asset-management-methods) for the selection method, or [EAM.16](#eam16---deliberately-continue-and-change-engineering-asset-management-culture) for use and continuation among practitioners.
-- **Stop or return:** Answer the identified recurring difficulty; change another part of the practice when its contribution matters to that answer.
+- **Stop or return:** Stop when the grounds settle whether to keep or change the arrangement, method or practice for this decision. Return to another part of the practice where the answer depends on it.
 
 In [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system)'s appraisal office, mismatched station identifiers cause six hours of rework a week. A maintained correspondence and responsibility for returning mismatches would take twelve hours to establish and half an hour a week to maintain. Over ten comparable weeks, that is seventeen hours against sixty hours of continued rework, if the repair removes the mismatch. The comparison supports proposing the bounded repair; examine later appraisals to see whether it helps. Use [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis) to establish the applicable unit correspondence. If assigned work exceeds available time under adequate existing responsibilities, [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system) uses OPS to compare operating adjustments. If organizational responsibilities or decision rights must change, or agreed responsibilities must become workable, it uses [OCE.9](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) to exercise an appraisal from request to usable result and an unmatched-unit return.
 
@@ -462,7 +462,7 @@ Choose an available edition containing [Use a record for one configuration-depen
 
 **Compare your reasoning.** Q2 supports the specified cost claim at 15: it covers the actual V2 modification, the needed scope and the applicable commercial period. Q1 remains a quotation for V1 despite its later issue date. Q2's issue before installation does not prevent it from describing the later installed configuration. If the installed version is uncertain, use a record or inspection that identifies this unit’s configuration. If the quotation’s coverage is uncertain, use its terms or seek clarification from the supplier. Keep the cost conditional while either uncertainty matters. A quotation alone does not establish future service performance; independently applicable water-demand information remains usable.
 
-Revise your answer where its grounds differ from this account. Then try the following changes before reading their discussions.
+Where your reasoning differs, check the configuration, dates and costs each argument covers. Keep an independently supported answer and revise any conclusion that lacks grounds. Then try the following changes before reading their discussions.
 
 **Changed time.** The decision is now required at 21. Configuration and work scope are unchanged, and no renewed Q2 terms have been supplied. What remains supported?
 
@@ -1648,9 +1648,9 @@ When the source of repeated failures is unclear, follow the affected decisions a
 
 ### EAM.15:1 - Problem frame
 
-Use this pattern when the reusable way of making asset decisions no longer answers current questions, or when a new technique could improve it. A condition ranking fails a coupled investment choice, a forecasting model no longer fits demand, or a new optimizer promises improvement without accounting for its data and interpretation burden.
+Use this pattern when you need to know whether the way you make asset decisions still answers the questions that matter or a new technique could improve it. A condition ranking fails a coupled investment choice, a forecasting model no longer fits demand, or a new optimizer promises improvement without accounting for its data and interpretation burden.
 
-Begin with the working question and the reusable operation that may need change. Return an adequate existing Method, a supported change or an explicitly qualified candidate. A new standard edition or tool release alone is not a reason to replace the repertoire.
+Start with what the decision must secure for the service. Trace how the appraisal could reveal a shortfall or rule out a programme. Return an adequate existing Method, a supported change or an explicitly qualified candidate. A new standard edition or tool release alone is not a reason to replace the repertoire.
 
 ### EAM.15:2 - Problem
 
@@ -1662,9 +1662,13 @@ Reusable Methods improve consistency while their assumptions can fail as assets 
 
 ### EAM.15:4 - Solution
 
-Name the asset-management result and present difficulty. Recover the current way of obtaining it: operations, necessary inputs, comparison rules, applicability, useful result and stopping conditions. Distinguish a Method question from missing data, a tool failure or an organizational bottleneck.
+**What must the appraisal settle?** Is one programme that meets the service obligations enough? Do you need the best outcome, all the programmes that tie for it, or a choice you can still exercise after inspection? Identify the reasons the decision maker must give. Recover what the current method takes into account, which alternatives it builds and compares and what can stop the search. If it already supplies the result and grounds required, use them. A decision about one programme can be settled even when the question about future use of the method remains open.
 
-If you need an alternative, follow the work that produces the asset-management result to a step that falls short or takes substantial work. What does the recipient need from that step? If it loses a distinction, try preserving it until the comparison is made. If earlier evidence could settle the question, check which other obligations still require the step or its result before proposing an earlier stop (A.3.1.MV §4.4). Compare the existing way with materially different alternatives on the same question. Consult the relevant current technical sources, preserve their scope and identify what each alternative changes in practice. A different rate or asset price can be an input change; a different eligibility or selection rule can change the reusable way of doing.
+**Could two appraisals miss the same thing?** Work back from the service owed. Compare that duty with the demand recorded, including outstanding requests and users who could not get service ([EAM.4 §4.2](https://fpf.tools/EAM.4:4.2)). Where a demand could be missing, keep the reported figures and vary that demand within the conditions of use. Could the recommendation fail an obligation, miss a better plan or lose a required justification ([EAM.16 §4](https://fpf.tools/EAM.16:4))?
+
+Even with complete demand figures, which combinations of work could never reach the comparison? Follow a job through the first rule that could discard it. Would sharing an outage with other work reverse a comparison of individual costs? To protect one best outcome, look for a feasible replacement ranking at least as high for every feasible programme excluded, or show why the others could not improve on the best retained choice. Check the replacements among the programmes **retained**. If you must return all the best programmes, has the rule also kept every one that could tie for first place ([EAM.9 §4](https://fpf.tools/EAM.9:4))? To protect a later choice, can the crews prepare once and honour every promised option using what they will know in time ([EAM.10 §4.3](https://fpf.tools/EAM.10:4.3))?
+
+**Which step would we change?** At the first gap, distinguish missing information, a tool failure or an organisational bottleneck from a rule that gives the wrong answer even with every input available. If the comparison discarded a possible winner, try admitting the combination before changing the cost estimates. To reduce effort, look for costly work even if the selection was sound. What does the recipient need from that step? If it loses a distinction, try preserving it until the comparison is made. If earlier evidence could settle the question, check which other obligations still require the step or its result before proposing an earlier stop (A.3.1.MV §4.4). Compare the existing way with materially different alternatives on the same question. Consult the relevant current technical sources, preserve their scope and identify what each alternative changes in practice. A different rate or asset price can be an input change; a different eligibility or selection rule can change the reusable way of doing.
 
 Test the claim made for the method. To choose a comparison case, start with an asset-management task in the intended range. If the methods handle a condition differently, try varying it within that range. Compare what each can establish with the information available at the time and what work it takes. One admissible failure refutes a guarantee over the stated class. A proof about the selection rule, or an exhaustive comparison for a defined finite set, can establish what it returns under those premises. To judge the effort and quality of work in practice, establish what practitioners actually did with the information and resources available.
 
@@ -1690,7 +1694,7 @@ Successful demonstrations can overrepresent easy cases and expert users. Compare
 
 ### EAM.15:7 - Conformance Checklist
 
-Is the changed object a reusable operation, an input, a description or a tool? Does the comparison use the same practical question and preserve applicability? Is the gain supported at the scope claimed, with full burden and candidate status visible?
+What could the proposed procedure leave out before comparison? Does that loss matter for the result, reasons or choice promised? Is the changed object a reusable operation, an input, a description or a tool? Does the comparison use the same practical question and preserve applicability? Is the gain supported at the scope claimed, with full burden and candidate status visible?
 
 ### EAM.15:8 - Common Anti-Patterns and How to Avoid Them
 

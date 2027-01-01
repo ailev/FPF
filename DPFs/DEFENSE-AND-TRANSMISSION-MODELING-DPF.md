@@ -42,7 +42,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 | :--- | :--- | :--- | :--- | :--- |
 | 5 | [DTM.5 - Separate Selection Within and Among Collectives](#dtm5---separate-selection-within-and-among-collectives) | Stable | within-group gain; aggregate change; counted unit; differential continuation | DTM.1/.2; MMP.16 |
 | 6 | [DTM.6 - Model Competition and Facilitation between Variants](#dtm6---model-competition-and-facilitation-between-variants) | Stable | shared capacity; compatibility; joint adoption and continued use after help ends (§4.3); facilitation; indirect release; long-run effects from different initial allocations (§4.4) | DTM.1/.2; MMP.11/.16 |
-| 7 | [DTM.7 - Locate Diversion of a Shared Control or Cooperation Mechanism](#dtm7---locate-diversion-of-a-shared-control-or-cooperation-mechanism) | Stable | proxy versus result; access and support; unintentional diversion | DTM.1/.2; FPF C.30.LCA; MMP.16 |
+| 7 | [DTM.7 - Locate Diversion of a Shared Control or Cooperation Mechanism](#dtm7---locate-diversion-of-a-shared-control-or-cooperation-mechanism) | Stable | proxy versus result; access and support; unintentional diversion. What could keep support in place even without a fresh signal? | DTM.1/.2; FPF C.30.LCA; MMP.16 |
 
 ## Part III — Protective action and its consequences
 
@@ -61,7 +61,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 ## Practical entries
 
-These are selected examples. Bring the work, question and observed difficulty you actually have. If none fits, use the Table of Contents and the direct patterns.
+These are selected examples. Bring the work, the question and any difficulty you have already observed. If none fits, use the Table of Contents and the direct patterns.
 
 Start with what you need to do with the answer. You might need to explain why an existing practice continues, recommend a change that protects a useful contribution, or establish what the participants actually did. Identify which choices remain yours and what result another participant is to supply. If you use an assistant, describe the work in your own terms. Trace the proposed explanation to the effects on the work and the grounds for them. For a count, check which event each entry represents. Mark any relation the assistant has proposed for you to check. A short causal argument can settle a question. Use a quantitative model when its assumptions and distinctions support the required conclusion.
 
@@ -86,12 +86,12 @@ These examples retain longer inquiries across several methods. The repeated word
 - **Start with:** DTM.1 for the work and consequences. Use DTM.2 or DTM.3 when use or a capability to use the practice matters, DTM.6 for interaction, DTM.8 or DTM.9 for protection and DTM.4 for persistence. Follow the dependency that still affects the commission.
 - **Stop or return:** An absent capability is not resistance. Return to the subject learning or engineering method; stop the harmful-variant branch if the alleged harm is ruled out. For uncertain consequences compare conditional accounts (DTM.1 §4.4).
 
-#### DIVERSION — A spreading procedure undermines the work
+#### DIVERSION — Could continuing support conceal a loss?
 
-- **Situation:** A frequently reused procedure receives continuing support while its recipients report worse results.
-- **Question:** Does support favor a misleading signal, do selection conditions favor the variant, or is another mechanism responsible?
-- **First useful result or blocker:** A causal account that distinguishes the explanations relevant to this report, or the distinction that available evidence cannot settle. If a response is also commissioned, compare changes that address the supported cause.
-- **Mantra:** Establish the consequence; trace support and continuation; distinguish diversion from selection; compare response targets; check what persists or changes afterward.
+- **Situation:** A procedure keeps receiving support. Could the basis for continuing it conceal a loss to its users? Look also where users have already reported one.
+- **Question:** What could still secure support if the procedure stopped serving its purpose? Is that happening? Does the arrangement help the procedure persist? If it also spreads, what accounts for that?
+- **First useful result or blocker:** Identify how a loss could escape notice or what would reveal it. To explain actual persistence, distinguish diversion from the alternatives or say what the evidence leaves open. For a proposed response, compare changes that address the supported cause.
+- **Mantra:** Which result is at risk? What sustains support? What could reveal the loss? For an actual loss, distinguish the explanations. Compare responses when a change is needed. Check what persists afterwards.
 - **Start with:** DTM.1 → DTM.7 or DTM.5; use DTM.6/.3 for consequential interactions and spread, DTM.8/.9 for response, and DTM.4 for return.
 - **Stop or return:** Retain competing explanations if the observation does not distinguish them. A protection proposal needs the actual means and authority to perform it.
 
@@ -1118,7 +1118,7 @@ The phrase “higher-level success” also invites a value judgement. Name what 
 
 ### DTM.5:8 - Common Anti-Patterns and How to Avoid Them
 
-**The aggregate did not change, so nothing happened.** Recover both components and their possible cancellation.
+**The aggregate did not change, so nothing happened.** Separate the changes between sources from the changes within their contributions. Could one have offset the other? If you traced only part of the receiving population, account for the rest before explaining the whole. Bounds on its contribution can suffice (§4.3).
 
 **A profitable team has higher reproductive success.** Establish the continuation unit and contribution relation; profit may explain one, but does not define it.
 
@@ -1376,11 +1376,11 @@ Compared with using an interaction coefficient alone, recovering the intermediar
 
 ### DTM.7:1 - Problem frame
 
-**Use this when** a shared arrangement keeps granting access, attention, resources or further use, yet the resulting activity fails the work it was meant to support—and this relation may help the activity continue.
+**Use this when** a shared arrangement keeps granting access, attention, resources or further use, and you suspect that the very way it provides that support could sustain an activity that no longer serves its purpose. For a risk assessment, what could keep support in place while the work suffers? For a finding of diversion, establish what happened and how it sustained the activity.
 
 A procedure catalogue can recommend a method because its description resembles a trusted entry, while the method does not produce the required result. A coordination arrangement can keep rewarding a measured output after the connection between that output and the intended work has broken.
 
-Start by tracing one grant of support from its recognition signal to its actual consequence. The first useful result is the possible diversion point, a supported alternative explanation and what would distinguish them or why the issue remains open.
+Start where support began or could have been reconsidered. Trace what kept it in place and what the recipient got. The first useful result can be a possible diversion point, a supported alternative explanation or the distinction you still need to settle.
 
 If two variants simply compete for a resource under the arrangement's intended rules, use DTM.5/.6. Difference of interests, dependence or local failure alone does not establish diversion.
 
@@ -1388,7 +1388,7 @@ If two variants simply compete for a resource under the arrangement's intended r
 
 Calling an arrangement “captured” can replace the causal account with a presumed adversary. Conversely, checking each component against its local specification can miss that a successful sequence now supports another result.
 
-The practical question is which relation converts a signal into support, how that support changes the relevant outcome, and whether the resulting activity feeds its own continuation. Intention is a separate claim.
+The practical question is what secures or sustains support, how that support changes the relevant outcome, and whether the resulting activity feeds its own continuation. Intention is a separate claim.
 
 ### DTM.7:3 - Forces
 
@@ -1409,11 +1409,11 @@ Name the shared arrangement and what its participating parties are entitled to e
 
 Use an applicable agreement, objective or established function to identify the intended result. A preferred outcome asserted by one observer does not by itself define misuse by everyone else.
 
-DTM.1 supplies the consequences and dependence account. If a practice is merely unfamiliar and no relevant adverse effect or violation has been established, stop the diversion claim.
+DTM.1 supplies the consequences and dependence account. If a practice is merely unfamiliar and no relevant adverse effect or violation has been established, stop the diversion claim. A question about what the arrangement could miss may still be open. Take a result the parties have grounds to expect. Work back to the first change that could deprive them of it while leaving the usual sign of success intact. Could anyone discover and report that change in time?
 
 #### DTM.7:4.2 - Follow one grant of support
 
-Recover the relation in ordinary terms:
+When support is granted on a signal, recover the relation in ordinary terms:
 
 ~~~text
 observed signal → recognition or decision
@@ -1424,15 +1424,17 @@ observed signal → recognition or decision
 
 The signal may be a description, measured output, recommendation or observed behavior. The grant may be admission to a catalogue, execution by an agent, access to a shared resource or repeated recommendation.
 
-Take one case of support being granted. Use observations or a reliable account to work back to the signal available in time and the rule or judgement used. Then follow the grant to what the performer could actually use and what the recipient got. Where only the order of events is known, treat the proposed influence as a hypothesis. Who decided on the grant? A controller may apply a standing rule. A person or a service could exercise a choice within it or simply carry out a decision made elsewhere. Trace which signal or instruction guided the grant and who could revise it. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
+**What if support continues by default?** Find the terms and resources that let it continue. When could someone last have reviewed, changed or withdrawn it? What could they learn by then? Would a warning have reached them if the procedure itself had stopped working? If the usual source of warnings also depends on that procedure, look for evidence from the work it is meant to serve. Where nobody could intervene, follow what sustained the arrangement and when that could change (DTM.9 §4.5).
+
+For an actual grant, take one occasion. Use observations or a reliable account to work back to the signal available in time and the rule or judgement used. Then follow the grant to what the performer could actually use and what the recipient got. Where only the order of events is known, treat the proposed influence as a hypothesis. Who decided on the grant? A controller may apply a standing rule. A person or a service could exercise a choice within it or simply carry out a decision made elsewhere. Trace which signal or instruction guided the grant and who could revise it. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
 
 #### DTM.7:4.3 - Locate the mismatch and the continuation feedback
 
-Compare what the recognition signal warrants with what the granted operation produces. A mismatch can lie in an unreliable signal, an inappropriate interpretation, the decision rule, the available action, or the subject model connecting action to result.
+Compare what warrants granting or continuing support with what the supported work delivers. What does a signal, or the absence of a warning, actually establish? A mismatch can lie in an unreliable signal, an inappropriate interpretation, the decision rule, the available action, or the subject model connecting action to result.
 
-Ask why the signal and result have separated. Selection on a noisy measure can favor unusually overestimated cases; unfamiliar operating conditions can invalidate a formerly useful relation; changing the measured variable or the participant's response to the rule can alter that relation. These explanations call for different corrections and do not all imply diversion.
+Where the signal and the result diverge, ask why. Selection on a noisy measure can favor unusually overestimated cases; unfamiliar operating conditions can invalidate a formerly useful relation; changing the measured variable or the participant's response to the rule can alter that relation. These explanations call for different corrections and do not all imply diversion.
 
-Then recover how the grant affects continuation of the variant: more encounters, successful executions, source visibility, resources for further use or inheritance by a later procedure. DTM.2/.3 construct that continuation relation.
+Trace how granting or continuing support affects the variant’s continuation. Look for more encounters, successful executions, source visibility, resources for further use or inheritance by a later procedure. DTM.2/.3 construct that continuation relation.
 
 Keep three possibilities separate:
 
@@ -1444,11 +1446,11 @@ Only the first warrants the diversion account as stated. The others can still re
 
 #### DTM.7:4.4 - Compare a causal change with a serious alternative
 
-Trace the rule from signal to grant and onward (§4.2). Could it reward a result that fails the intended work and thereby sustain the procedure? Show how, or identify what prevents that continuation. For an unresolved causal claim, look for a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
+Trace what grants or sustains support, including what happens when nobody intervenes (§4.2). Could it reward a result that fails the intended work and thereby sustain the procedure? Show how, or identify what prevents that continuation. For an unresolved causal claim, look for a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
 
 For a comparison on the same occasions, define eligibility before the support or selection you are comparing can change inclusion. For the effect on the service as a whole, also identify whom the change would bring in or deter. Start with those the service is meant to reach and the work it should support. Under each rule follow which requests would arise, which could be served and what that would leave for other work. Distinguish a change in demand from a change in resolution on comparable work. Follow all eligible occasions in each comparison over comparable intervals, including those that never reach the report. Check what the missing outcomes could change in the comparison. For a share of cases resolved, use each group’s full eligible count as the denominator when known and positive. For a lower bound suppose none of the missing outcomes was a resolution. For an upper bound suppose they all were. Compare the lower share for one group with the upper share for the other. If those bounds leave the order open, check which results can occur together before claiming that a reversal is possible. A difference among reported successes alone cannot answer that question.
 
-For a claim about actual behaviour, use records of activity where the signal actually governs support, and check the work result independently. Seek fresh observations if they can settle a material question still open. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
+For a claim about actual behaviour, use evidence from the arrangement that granted or sustained support. Where the proposed explanation relies on a signal, establish how it governed support there. Check the result of the work independently. Seek fresh observations if they can settle a material question still open. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
 
 The comparison must not assume the distinction it is meant to establish. If the only reason a method is labeled unreliable is that it is unfamiliar, filtering that label cannot validate the diagnosis.
 
@@ -1504,7 +1506,7 @@ Another bias is to presume that a local beneficiary designed the failure. The ca
 ### DTM.7:7 - Conformance Checklist
 
 - The shared arrangement, intended result and relevant parties are recoverable.
-- The signal, decision, granted support and actual consequence remain distinct.
+- Identify what grants or sustains support. Distinguish any signal and decision from continued support, what it might cause and what has happened.
 - A specific mismatch and its role in continuation are supported or labeled as hypotheses.
 - Contested objectives, ordinary competition and implementation error have not been silently reclassified as diversion.
 - What comparison distinguishes the explanations, or what remains unresolved under the available evidence?
@@ -1822,6 +1824,8 @@ Where variants can change, trace a step that the response disrupts or leaves unt
 For a scalar assessment a bound may settle the question sooner. Suppose every possible update at a review opportunity is nondecreasing in the prior score over a common range. Start at the present score. At each opportunity take the infimum of the results of applying those updates to the previous lower bound, including a missed review where allowed. Provided the bounds remain in that range, monotonicity makes this a lower bound for every reachable score even when some update sequences are impossible. To claim attainment, exhibit an admissible history (§5.4).
 
 If no history can reach reconsideration by the deadline, new evidence through this route cannot change the decision in time. One favourable history gives a possibility. To promise a timely decision, seek one review procedure that works for every continuation it allows. Try one set of instructions at a time. Follow all possible responses to the choices those instructions prescribe, including any permitted omissions. For each decision, including whether to wait, group the histories still reachable under those instructions by what the reviewer can tell when that decision is due. Keep a decision only if it is justified throughout its group. Work back through the review slots. Keep an earlier choice only if it is possible throughout the cases the reviewer still cannot tell apart and leaves a way to finish after every possible report or missed report. If reviewers work separately, try their instructions together, giving each the same instruction wherever their own information is the same. Distinguish the promise to review from a promise to lift the restriction. Where the rule itself changes whose results can be observed, compare the covered and excluded work before generalising from recorded outcomes (§5.4).
+
+**Who would do the work?** If a finding can still change a decision in time, who stands to gain by looking for it and passing it on? If you rely on payment for that work, [what could the parties verify and pay for](https://fpf.tools/ECO.5:4.2)? An earlier deadline can remove the use for one decision while leaving another use or an obligation to investigate.
 
 Return the condition under which the response helps, its adverse effects, sensitivity to uncertain relations and what evidence, if any, could change the choice in time. If none can do so, give the limiting argument. “Protection works” is too broad when the result holds only for one variant or one recipient.
 

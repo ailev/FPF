@@ -33,7 +33,7 @@ For teaching, [check who has the expertise to choose tasks, recognise performanc
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.570 |
+| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.576 |
 | [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.097 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
@@ -46,7 +46,7 @@ The [Human Capability Engineering Architectural Reference](HUMAN-CAPABILITY-ENGI
 
 ## Capability and continuing development
 
-Successful work with external help may meet the immediate need without the person learning the helper's method. Learning a known method can also be a complete bounded result. For continuing development, go back to a task that was beyond reach. Try the step that used to block it. A new skill can also open up work nobody had considered. Look for another use of what the person can now do and a chance to learn from that use.
+Successful work with external help may meet the immediate need without the person learning the helper's method. Learning a known method can also be a complete bounded result. For continuing development, go back to a task that was beyond reach. Try the step that used to block it. A new skill can also open up work nobody had considered. Look for another use of what the person can now do and a chance to learn from that use. When the work succeeds, what, if anything, did the learner quietly supply? Could they [help the author spot a need](https://fpf.tools/HCD.23:4.3) or [find a use for the same reasoning in another project](https://fpf.tools/HCD.25:4.1)?
 
 Use [Core's connected development method (C.40.OD)](https://fpf.tools/C.40.OD) for that wider undertaking and this Suite for its human mechanisms. The Reference distinguishes [the different results (HCE.Reference:1)](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md#hcereference1---what-is-being-changed-and-for-which-result).
 

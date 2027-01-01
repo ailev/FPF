@@ -1679,7 +1679,7 @@ Construction and repair should address the actual decision arrangement at warran
 
 ### MA.9:4 - Solution
 
-For a new or substantially changed use, construct its relation to action in §4.0. For a suspected effect of an established arrangement, enter the unresolved explanation in §§4.1–4.3. Use the existing account and arrangement where they are adequate. A construction can expose a need for evidence, and an investigation can return to design.
+For a new or substantially changed use, construct its relation to action in §4.0. To reconsider an existing arrangement, try §4.0 even when every request was served. Look for work where better information could have changed a decision. Who stood to gain by obtaining it or passing it on, and who would bear the cost? For an internal service, could it have been worthwhile for the organisation to find out whether to order, yet too costly for the unit that would have to ask? For an effect you already suspect, enter the unresolved explanation in §§4.1–4.3. Use the existing account and arrangement where they are adequate. A construction can expose a need for evidence, and an investigation can return to design.
 
 #### MA.9:4.0 - Construct the information use with the decision arrangement
 
