@@ -20,7 +20,7 @@ A Suite brings together constituent disciplines and explains how their knowledge
 | Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
 | [Engineering](Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 101 | 3.902 |
-| [Management](Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 206 | 7.060 |
+| [Management](Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 206 | 7.064 |
 | [Foundational Thinking](Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.469 |
 | [Human Capability Engineering](Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 35 | 1.667 |
 
@@ -40,8 +40,8 @@ These twelve standalone frameworks have their own files here. A shared folder gr
 | [Economic Reasoning and Coordination (ECO)](https://fpf.tools/ECO) · [Markdown](ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md) | Compare exchange, incentives and commitments. Establish whose resource use can change, which claims can be met together and when a unit saving changes total demand. | 11 | 0.226 |
 | [Financial Domain Modeling (FDM)](https://fpf.tools/FDM) · [Markdown](FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md) | Model financial positions, rights and obligations. Derive conditional contract flows, assess funds available by a due date, and establish what occurred or what incomplete records still determine. | 5 | 0.167 |
 | [Defense and Transmission Modeling (DTM)](https://fpf.tools/DTM) · [Markdown](DEFENSE-AND-TRANSMISSION-MODELING-DPF.md) | Explain how practices persist and spread, how they help or impair work, and how protective action changes those outcomes. | 9 | 0.226 |
-| [Confidentiality Design (CONF)](https://fpf.tools/CONF) · [Markdown](CONFIDENTIALITY-DESIGN-DPF.md) | Keep a fact from being inferred from the work itself while preserving the means to do and check it. Reconsider what can be protected when a participant leaves. | 2 | 0.033 |
-| [Health and Life Participation (HLP)](https://fpf.tools/HLP) · [Markdown](HEALTH-AND-LIFE-PARTICIPATION-DPF.md) | Preserve, restore or develop an ability to take part. Relate a change in activity or support to health, recovery and prevention, including outcomes lost to follow-up. | 3 | 0.049 |
+| [Confidentiality Design (CONF)](https://fpf.tools/CONF) · [Markdown](CONFIDENTIALITY-DESIGN-DPF.md) | Keep a fact from being inferred from the work itself while preserving the means to do and check it. Reconsider what can be protected when a participant leaves. | 2 | 0.035 |
+| [Health and Life Participation (HLP)](https://fpf.tools/HLP) · [Markdown](HEALTH-AND-LIFE-PARTICIPATION-DPF.md) | Protect health or seek relief even when activities stay the same. Keep, regain or develop an ability, including when help already makes participation possible. Relate prevention and recovery to daily life and find whose outcomes may go unobserved. | 3 | 0.052 |
 | [Embodied Rhythmics (RHY)](https://fpf.tools/RHY) · [Markdown](EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md) | Recognize, represent, alter and perform rhythmic relations. Relate the actions of one or several performers to each other and to any reference the passage requires. | 14 | 0.396 |
 | [Music and Dance Practice Engineering (MDPE)](https://fpf.tools/MDPE) · [Markdown](MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Create, configure, perform, learn and transmit music and dance practices, including changes in tools, environments and styles. | 28 | 1.271 |
 
