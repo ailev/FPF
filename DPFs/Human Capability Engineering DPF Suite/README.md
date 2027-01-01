@@ -33,8 +33,8 @@ For teaching, [check who has the expertise to choose tasks, recognise performanc
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.528 |
-| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.095 |
+| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 30 | 1.570 |
+| [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.097 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
 
@@ -52,7 +52,7 @@ Use [Core's connected development method (C.40.OD)](https://fpf.tools/C.40.OD) f
 
 This is the human specialization of [Engineering](../Engineering%20DPF%20Suite/). Use [Management](../Management%20DPF%20Suite/) when the required change concerns an organization's capability, commitments, authority or resources. A person can use a suitable individual activity directly. When choosing how people will practise their roles, [compare individual and group arrangements (HCD.20)](https://fpf.tools/HCD.20) if the choice is open. When a shared activity calls for a group, [arrange its membership and contact (HCD.21)](https://fpf.tools/HCD.21).
 
-When their later work depends on how people respond to one another, [design practice for the required coordination (HCD.22:4.2.1)](https://fpf.tools/HCD.22:4.2.1). In designing the practice, establish what each role must receive and when it can still act on it. To assess an actual interaction, trace which contribution reached the recipient and how the recipient used it.
+When the learner’s later work requires coordination with other participants, including a service that responds to the learner’s actions, [design practice for the required coordination (HCD.22:4.2.1)](https://fpf.tools/HCD.22:4.2.1). In designing the practice, establish what each role must receive and when it can still act on it. To assess an actual interaction, trace which contribution reached the recipient and how the recipient used it.
 
 Developing an AI or robot requires its own mechanisms; a common capability question does not justify transferring human learning or somatic methods unchanged. For an agent's execution procedure and its testing, the [Engineering entries](../Engineering%20DPF%20Suite/#choose-an-entry) lead to SYSE.47 and SYSE.46. Other technical changes require the methods for the system.
 
