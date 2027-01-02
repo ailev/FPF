@@ -859,6 +859,8 @@ Where different responses are needed, trace the adjustment to whoever can recogn
 
 Consider common ownership or organizational change when decision rights, incentives or adaptation costs make it a credible alternative. Include the costs of directing the work after the change. If the former decision maker used to notice when to adapt, check who would seek that information and pass it on under the new terms. Apply ECO.5 §4.2 to any change in the return from doing that work. If this alternative is chosen, use OCE and CGOV for the required organizational construction and corporate actions.
 
+**Would anyone still see a reason to renegotiate?** Follow a change in demand from the first customer affected. Who would learn of it under each arrangement? If the new provider screens requests before passing them on, what would it gain by reporting an unmet need that calls for a change in its own contract? Compare a right to reopen the terms with a way for customers to raise the matter directly. Include the cost, delay and incentives to use each. If the parties must [devise a new service together](https://fpf.tools/C.32.CT:4.3), reconsider who could make a proposal and what each could still do if negotiations failed.
+
 #### ECO.6:4.3 - Choose an arrangement for the required adaptations
 
 Compare like intended service and disturbance conditions, including investment exposure, operating performance, delay, enforcement and exit. Use conditional comparisons when a future disturbance cannot be assigned a defensible probability. A finding about what one party would fail to recover at exit gives only part of this comparison. Include the cost of the safeguard even in the continuations in which nobody leaves.

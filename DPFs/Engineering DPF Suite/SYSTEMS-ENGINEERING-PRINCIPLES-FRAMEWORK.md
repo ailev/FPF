@@ -1060,7 +1060,7 @@ Recurring tensions include:
 
 **Try to change the verdict while keeping the description true.** Keep the local result fixed. What else could happen before the receiving operation uses it? Now keep the reported result of the whole fixed. What could vary at a part or at one recipient? Two possible situations with the same description and different verdicts show where the description falls short. Trace the difference to a connection or condition that the engineer can establish, reproduce or change.
 
-Use the [systems mantra](https://fpf.tools/A.1.STM:4.1) to follow the work and [A.22](https://fpf.tools/A.22:4.1) to select the structure that matters. If the parties still have to establish which situations to support, [develop the tests with them](https://fpf.tools/SYSE.2:4.1), including disrupted operation and recovery. Obtain any needed specialist judgement. Reuse what already settles the choice.
+Use the [systems mantra](https://fpf.tools/A.1.STM:4.1) to follow the work and [A.22](https://fpf.tools/A.22:4.1) to select the structure that matters. If the parties still have to establish which situations to support, [establish who can develop the tests together](https://fpf.tools/SYSE.2:4.0) and work out the tests with them. Which situations should the tests cover? What should the system do, including during disruption and recovery? Obtain any needed specialist judgement. Reuse what already settles the choice.
 
 #### SYSE.16:4.1 - Perform the Move
 
@@ -1507,7 +1507,7 @@ These questions arise before construction. We need to derive the behaviour to de
 
 #### SYSE.2:4.0 - Express the behaviour of the black box as acceptance tests (ATDD)
 
-**At engineering time**, design the system’s observable behaviour. Draw on knowledge of the use, of how to build the system and of how it could fail. Where those perspectives belong to different participants, develop the tests together.
+**At engineering time**, design the system’s observable behaviour. Draw on knowledge of the use, of how to build the system and of how it could fail. Where those perspectives belong to different participants, check first whether the project also requires independent verification or validation. Who could challenge the choice of situations after helping to design the tests? Who would still be eligible to give the required assessment? [Resolve any conflict of assignments](https://fpf.tools/C.32.CT:4.4) and develop the tests with those who can take part.
 
 Take an activity that should become possible or continue (§4.1). Walk through it with what the participants already have. Where a step would fail, come too late or take extra help, compare what reaches the recipient with what they could use at that step. Imagine that the missing contribution reaches them in time. Follow what that would let them do next. For a proposed contribution, try the activity with and without it, leaving the other means available. Vary what arrives or when. Trace the effects on other parts of the work (§4.3). Even when another route works, compare what each route takes and achieves from the same starting point (§4.4).
 
@@ -1520,6 +1520,8 @@ Apply this [at each relevant scale](https://fpf.tools/A.1.STM:4.1). Where one sy
 #### SYSE.2:4.1 - Start with one decision-changing use situation
 
 Start from [the use](https://fpf.tools/A.1.STM:4.1). If you still need to find one for an existing design, begin with its effects ([§4.3](https://fpf.tools/SYSE.2:4.3)). Use a reliable account, watch the work, try it yourself or ask for a demonstration. Which operation takes up the result? Find where it would make a difference. What becomes possible with it? What goes wrong or takes extra work without it? That can reveal a need nobody mentioned. If a feature has been requested, try the work with exactly that feature, simulating it if necessary. What difficulty remains? Check separately what, if anything, has been promised.
+
+If the use could be served in several ways, [compare the proposed contributions](https://fpf.tools/A.1.USE:4.2). Could a change to the operating method, training or another system supply the effect? Try that alternative under the same loads and access conditions. What behaviour at this system’s boundary would suffice now? You can propose and examine that behaviour before anyone undertakes to provide it. Where a rule prescribes a response or a supplier has promised one, keep the source, scope and terms in view. A different response could serve the use and still need an authorised change to the rule or agreement.
 
 [Name the role in that work](#sysereference2---one-system-can-appear-in-several-engineering-structures). Locate the action in which the contribution matters, even if it will be automated. For a creator, work back from what its products must do to what the creator must do for them. For joint work [establish what the participants have undertaken](https://fpf.tools/SYSE.1:4.4.1).
 
@@ -8861,6 +8863,8 @@ Work back from that outcome through the system and its surroundings. Where do th
 
 **From design rationale to assurance in use.** For a design already chosen, look in the decision and its supporting calculations for the prediction that justified it. If the grounds are missing, reconstruct a prediction from the design and intended use (§4.1). Check it without attributing it to the earlier decision maker. What did it assume about the parts, their interaction and the surroundings? Match each assumption to what was built, what is connected and how it operates. Which [acceptance test](https://fpf.tools/SYSE.2:4.6) or observation could expose a difference? Use appropriate results from making and testing the system. Following a prescribed procedure establishes a property of the product only if you can show how that procedure secures it under these conditions.
 
+A component can meet its specification while the assembled system fails in use. What interaction could account for that difference? Keep each component within its limits and vary the timing, load or connection within the conditions of use. If the failure is possible, find a design constraint that prevents it or a way to detect and address it. A proof that the failure cannot occur on the stated conditions still leaves the question of whether they hold in service.
+
 For each claim the decision relies on, identify:
 
 
@@ -8897,6 +8901,8 @@ If the evidence already exists, recover its direct result and the grounds needed
 reuse or update the account without another WorkPlan. Use `A.10` when the source-to-use account is implicit
 or must remain replayable. If these neighbouring results supply no compatible basis, use a qualified direct
 source or state the gap limiting the present answer.
+
+If the parts will be assessed separately, take the interaction on which the claim depends. Take one faulty assembly and one way the evidence could reach all the assessors together. For each assessor, include everything they could use by the time they decide, including any earlier findings. Could they have just that information on an assembly they must approve? The assembly forcing approval may differ from one assessor to the next. If all are forced to approve and their approvals suffice for acceptance, this fault can pass. Where a verdict changes what later assessors learn, follow the decisions in order and check that the evidence could still arise together. [Find the evidence needed together](https://fpf.tools/C.32.MWA.PP:4.6.1). Compare testing the assembled system, establishing compatibility from the separate tests and changing the interface to prevent the mismatch. Include how an assessor could challenge the assumptions shared by the tests.
 
 For a remaining gap where inquiry is discretionary, ask: **what attainable result could change reliance or make a needed use
 admissible?** Use `C.11.DUA` to compare obtaining it with proceeding on the present basis, narrowing the claim,

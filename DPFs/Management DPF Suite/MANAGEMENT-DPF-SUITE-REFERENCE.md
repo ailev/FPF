@@ -226,6 +226,8 @@ Product management connects decisions about a continuing product or product fami
 
 This makes product management broader than one development project. Research can change which product should exist. An operating limitation can change the offer. An installed cohort can impose obligations after new sales stop. Product management carries these consequences into product decisions while obtaining the subject contributions needed to justify them. It need not absorb the whole disciplines of engineering, marketing, finance or operations, and its holder's authority depends on the actual organizational arrangement.
 
+**Who can negotiate a change in what the product does?** Trace a proposed feature into the work it would enable. What could [the product and its users supply in different ways](https://fpf.tools/A.1.USE:4.2)? If the feature competes with a change to the architecture, compare the use lost by delaying the feature with the repairs and limits on future service that delaying the redesign could entail ([GOALS.1 §4.1](https://fpf.tools/GOALS.1:4.1)). Who can find out what users would value, who can vary the design and who can commit the resources or change the offer? Start from those decisions before choosing who should do the work.
+
 #### Management.Reference:3.3.1 - The repertoire and the knowledge that connects it
 
 Begin with the consequential uncertainty or decision. Existing qualified results may already settle many questions. The table shows how the work fits together. Its rows can be used in different orders, and one position can cover several.

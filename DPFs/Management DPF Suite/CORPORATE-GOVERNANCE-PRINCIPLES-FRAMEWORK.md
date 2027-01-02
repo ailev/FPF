@@ -441,6 +441,8 @@ Follow indirect relations one link at a time. Identify what each link transmits.
 
 Distinguish what holders can do alone or together. To establish that an outcome is attainable, trace a permitted route through the votes, appointments or consents it needs and show one way to secure them together. To test whether this holder’s support is necessary for an attainable outcome, specify what would count as support and try to reach the outcome without it. One such route disproves necessity. To establish necessity, rule out all such routes. To test whether the holder can block an otherwise attainable outcome, fix a course open to that holder and try to achieve the outcome through the others’ remaining choices. One course that defeats every permitted route suffices. To rule out that blocking power, show how the others could still succeed for each course open to the holder. That leaves a further question if the others need to secure the outcome without knowing the holder’s choice. They need one way to act on what they can tell in time that succeeds whatever the holder does. For a decision in stages, a course can include a different response to each notice that reaches the holder in time. For a small number of choices, set out those responses, keeping the same response wherever the holder would have the same information. Apply the others’ rights to that plan. Repeat for the other permitted plans before ruling out a veto. If a coalition must secure the outcome, check its members’ instructions together on what each can tell by their own deadline. Under a majority of votes cast, voting against can stop a motion that would pass if the holder abstained. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
 
+**Do several motions have to pass together?** Check that each holder could give all the consents you count on from them under their instructions and the rules on conflicts of interest. A possible majority for each motion separately can leave the package out of reach. If the body needs a consistent position, could [different winning coalitions carry incompatible motions](https://fpf.tools/C.11.GD:4.4)? Check who can return a revised proposal to the holders and when the mandate or vote has to be renewed. Use CGOV.11 for the validity of the act.
+
 #### CGOV.2:4.4 - Return the decision-relevant account
 
 Give the receiver the holdings or relations needed to understand the result, the applicable conditions and the consequence for the matter. A table or graph is useful when several relations must be held together; a short calculation can suffice for a simple class vote.
@@ -1419,6 +1421,8 @@ For needed new work, establish the appropriate provider, mandate, access, capabi
 
 Examine threats arising from prior design, management responsibility, fees or other material relationships. Consider separately who controls the function’s mandate, access and reporting and who can exercise objective judgement on this work. Apply the relevant prohibitions and safeguards. If a required condition fails, seek a permissible change of assignment or provider. Until it is met, leave the dependent conclusion open. Organizational separation can support independence without eliminating the need for communication. A provider's title does not establish the conditions of this engagement.
 
+Before assigning advisory work, consider the later opinion the board may need. Would advice on the proposal, choosing its controls and taking responsibility for running them have the same consequences for eligibility? [Check the terms of the engagement](https://fpf.tools/C.32.CT:4.4) while the board can still reserve an eligible provider. Then ask what would expose an error shared by the adviser and the independent assessor. A second engagement can still rely on the same incomplete selection of transactions.
+
 Make material limitations visible when accepting the engagement. When the question concerns actual operation, establish which period could have been observed and whether the arrangement was even in force then. If the period lies ahead, the provider may be able to examine the design now. What narrower question can be answered in time (§5.2)?
 
 #### CGOV.10:4.3 - Enable the engagement without taking over its conclusion
@@ -1553,6 +1557,8 @@ Recover the participants entitled or required to receive notice, the information
 
 Give participants the proposal, material alternatives, reasons, uncertainties and conditions in a form they can use. Preserve the limits of a specialist recommendation or assurance conclusion. CGOV.8 supplies the needed information-provision work; CGOV.10 helps interpret a scoped assurance result when one is relevant.
 
+If an amendment is foreseeable, try it against each participant's authority. Who could accept new terms and who would have to return for instructions? Where a different body, new notice or renewed consultation could be needed, allow time for it before relying on a decision date.
+
 Resolve a missing condition only as far as the act needs. Preparation may continue while a required consent is pending. Where further analysis is discretionary, ask what it could add to the decision or its justification and whether that gain warrants its burden.
 
 #### CGOV.11:4.3 - Deliberate on the actual choice
@@ -1562,6 +1568,8 @@ Put the proposed act and its alternatives before the eligible participants. Give
 Use adequate specialist work directly. For a gap in a required contribution, establish what can still go ahead. For an optional inquiry, apply §4.2. Decision Design methods can help structure a difficult choice while the corporate participants retain their own judgement.
 
 If the proposal changes during deliberation, check the changed scope against authority, notice, consent and information conditions. Approval of a lower amount, a trial or a different counterparty may be a different act from the one prepared. Carry forward the grounds that still hold. Even if the proposal stands, a change of interest may affect [who can take part](https://fpf.tools/CGOV.6:4.2). Recheck [the reviewer’s independence](https://fpf.tools/CGOV.7:4.2) and [what the opinion still supports](https://fpf.tools/CGOV.10:4.4) wherever their grounds have changed.
+
+When the board can use an earlier expression of views, [check what survives the amendment](https://fpf.tools/C.11.GD:4.6). Could members who answered alike on the original motion have grounds to answer differently now? Keep any instructions that still apply. Obtain fresh authority where needed and put the actual matter through the applicable procedure.
 
 #### CGOV.11:4.4 - Perform the permitted decision procedure
 
@@ -2009,7 +2017,7 @@ Use a sufficient current answer directly. Where a material rule is ambiguous or 
 
 #### CGOV.14:4.3 - Choose the response and make any transition workable
 
-If a proposal is still missing, start with the power or support that falls short (§4.1). Try changing who can act on that matter, within what limits and with what support (OCE.14 §4.3). Compare the resulting alternatives. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. If a binding condition excludes the current arrangement, keep it as the basis for comparison. Use [OCE.14 §4.4](https://fpf.tools/OCE.14:4.4) to compare complete alternatives.
+If a proposal is still missing, start with the power or support that falls short (§4.1). Try changing who can act on that matter, within what limits and with what support (OCE.14 §4.3). If the change would combine votes in a new way, could the rule [let incompatible answers to linked questions pass](https://fpf.tools/C.11.GD:4.4) even when each voter’s position is consistent? When choosing one alternative, [how could the order of voting affect the winner](https://fpf.tools/C.11.GD:4.5)? Compare the resulting alternatives. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. If a binding condition excludes the current arrangement, keep it as the basis for comparison. Use [OCE.14 §4.4](https://fpf.tools/OCE.14:4.4) to compare complete alternatives.
 
 Weigh the expected improvement against the burden of transition and continued use. A permitted existing arrangement may already meet the need. If a comparison is due, include what participants could gain or give up by changing it. For a proposed change, test the transition before recommending it.
 
