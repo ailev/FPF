@@ -6100,7 +6100,7 @@ State whether the finding comes from observation, attribution to a source, corro
 
 Identify the aspect of lineage the question concerns. Relevant histories can include
 
-- musical or movement material and the uses people made of it;
+- musical or movement material and how performers or other participants used it;
 - bodily or instrumental technique;
 - Method or teaching line;
 - event, venue, platform, or participation form;
@@ -6743,7 +6743,7 @@ Use relevant findings from `MDPE.12`, `MDPE.13`, `MDPE.17`, `MDPE.18` or `MDPE.1
 
 If a change is wanted, select the relation by its expected contribution and the cost of changing it, including effects on other work. A recurring social practice, another qualified teacher, instrument maintenance, an audience comparison or better access to one archive passage may address the need. Use an existing arrangement when it already supplies the requested relation.
 
-**Why was the opportunity unused?** Start with the people the occasion was meant to serve, including those missing from the attendance list. Could they learn about it, [gain admission](#mdpe1334---compare-existing-alternatives-or-develop-a-different-design) and use what was on offer when they needed it? A musician might get a place but miss the sound check. A dancer might find a willing partner only after the last suitable track. Trace a missed occasion to the first break, then ask what else would have prevented participation had that break been repaired. Could each intended participant have gained the required admission in time for a turn? Check whether arriving at the cutoff counts. If every permitted route would have been too late for every turn, that rules out performing through those routes. To establish interest or reasons for declining, look for evidence from those concerned. Empty places can leave demand unknown.
+**Why was the opportunity unused?** Start with the intended participants, including those missing from the attendance list. Could they learn about it, [gain admission](#mdpe1334---compare-existing-alternatives-or-develop-a-different-design) and use what was on offer when they needed it? A musician might get a place but miss the sound check. A dancer might find a willing partner only after the last suitable track. Trace a missed occasion to the first break, then ask what else would have prevented participation had that break been repaired. Could each intended participant have gained the required admission in time for a turn? Check whether arriving at the cutoff counts. If every permitted route would have been too late for every turn, that rules out performing through those routes. To establish interest or reasons for declining, look for evidence from those concerned. Empty places can leave demand unknown.
 
 If the same people could perform with some partners, compare a change of partners with a change of instruction. Keep track of who met whom and who lacked a partner. Follow the proposed exchanges in both directions. A new match can cost someone else their only chance to practise. Recheck what help each participant gives, what each learns and who could meet again after the extra support ends.
 

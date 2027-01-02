@@ -1238,6 +1238,8 @@ To forecast unserved requests, establish which requests fall due in each relevan
 
 Keep the expectation on its evidential basis. If a change of action or provision is being considered, forecast what follows under that change and leave the current forecast available. When the required result has no supported activity arrangement, MA.10 develops alternatives across the offer, work and provision. An economic allowance can direct that search; it does not create attainable cost reductions or usable capacity.
 
+When the business plan starts with required earnings, trace the revenue needed to earn them back to orders, terms and collections. [Who can still refuse](https://fpf.tools/STR.8:4.1)? Preserve the required revenue as a condition on the plan. To forecast it, seek evidence of those parties’ choices. Vary only the threshold for a bonus. If that would change the number reported with no change in demand evidence, how could the forecaster report an unwelcome estimate in time for the [decision on the goal](https://fpf.tools/GOALS.1:4.2)?
+
 #### MA.6:4.4 - Return the connected accounts and required decision
 
 Return the comparison or forecast the recipient commissioned. If the difference calls for a choice within that commission, show the available actions and who can choose. If an existing arrangement supplies the response, use its actual terms. Preserve the original assumptions when a subsequent choice changes the outlook.

@@ -33,6 +33,9 @@ Bring a situation and a decision, result or opportunity worth exploring. You can
 | Diagnose why an AI agent repeatedly fails and choose what to change | [AI capability and execution (Library.Reference:9.3.4)](https://fpf.tools/Library.Reference:9.3.4). Compare what the job required with what the agent received, did and delivered, including an attempt with no delivery. Find the earliest gap you can establish. If an input was available, check where the agent used it or lost it. Compare attempts to see whether the same gap recurs. If the input never arrived, inspect delivery. If it arrived, check whether the agent could recognise and use it in time. Compare the instructions and context the agent actually received on each attempt. Check which tools it could call, what access they had and which results came back before it acted. |
 | Find a way to obtain a result when the familiar answer is insufficient | [Find and develop a way to obtain a result (FPF C.39)](https://fpf.tools/C.39). It connects existing answers, missing constructions and the use that needs the result. |
 | Work out what question to answer, bring a finding back to it, or explain how a whole works | [Return results to the original question (C.39.QR)](https://fpf.tools/C.39.QR) helps you choose the work before your first reply. Ask what could have the property or undergo the change the recipient wants to understand, and how the material in front of you bears on it. [Develop an account of the whole subject (C.39.WA)](https://fpf.tools/C.39.WA) shows how to explain its organization and the contributions of its parts. |
+| Find what a different discipline takes for granted, even when everything works | [Start where you would stop looking](https://fpf.tools/B.5.PI:4.1.1). What could change while your reason to continue still holds? Find who would have to reconsider. Then examine the reasons *they* rely on in their own work. |
+| Decide whether we are pursuing the right goal | [What would this make possible, for whom and at whose expense?](https://fpf.tools/C.48:4) Compare the use with the opportunity forgone. What could our success prevent others from doing? |
+| Find a method by the terms of a familiar school | [Translate a term at the decision](https://fpf.tools/F.17:9.1). What does it entitle you to infer? Try [team roles](https://fpf.tools/C.32.CT:4.3.2), [model comparison](https://fpf.tools/B.5.MR:4.2) or [the language of goals](https://fpf.tools/C.48:4.2). |
 | Decide what to make while the means are still open | [Develop a concept for a whole in use](https://fpf.tools/A.1.USE:4). If the proposed delivery were perfect, what could still prevent the recipient from using it? |
 | Form a team or change direction together | [Design a creator team and its work together](https://fpf.tools/C.32.CT:4). Who could help us discover what to offer? What would we lose by involving them too early or too late? |
 | Choose how a group will decide | [Compare representation, the agenda and ways of deciding](https://fpf.tools/C.11.GD:4). What authority will the group need, which answers must fit together and how could it reconsider? |
@@ -95,16 +98,16 @@ A person working with an AI, several collaborating teams and a company with a de
 
 ## What is available
 
-**FPF Core** contains 454 patterns in 26.595 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **38 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and twelve have their own files directly in the DPF catalogue.
+**FPF Core** contains 455 patterns in 26.689 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **38 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and twelve have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
 | DPF Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 101 | 3.912 |
-| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 206 | 7.092 |
+| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 101 | 3.913 |
+| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 206 | 7.101 |
 | [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.477 |
-| [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 35 | 1.675 |
+| [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 35 | 1.676 |
 
 The [DPF catalogue](DPFs/) lists the twelve further frameworks and opens each Suite's files. Suite totals sum their constituent framework texts; separate Suite References and README pages are excluded. Character counts include spaces and original line breaks.
 
